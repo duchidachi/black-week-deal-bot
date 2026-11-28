@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/coffre-fort-arregui-socket-25l-invisible-prise-de-courant-vendeur-tiers-3473684",
-  "https://www.dealabs.com/bons-plans/bose-surround-speaker-3473683",
-  "https://www.chollometro.com/ofertas/tissot-prx-40-mm-esfera-roja-cristal-de-zafiro-y-acero-inoxidable-2095101",
-  "https://www.chollometro.com/ofertas/john-wick-1-otro-dia-para-matar-blu-ray-2095100",
-  "https://www.chollometro.com/ofertas/john-wick-capitulo-3-parabellum-bd-blu-ray-2095099",
-  "https://www.chollometro.com/ofertas/cortina-rasgada-bd-blu-ray-2095098",
-  "https://www.chollometro.com/ofertas/amazfit-up-ows-auriculares-bluetooth-53-oido-abierto-y-control-tactil-2095097",
-  "https://www.chollometro.com/ofertas/adventure-of-samsara-ps5-2095096",
-  "https://www.chollometro.com/ofertas/the-relic-first-guardian-standard-edition-ps5-2095094",
-  "https://nl.pepper.com/aanbiedingen/bosch-mum-serie-2-keukenmachine-mums2ew00-700-w-wit-at-amazon-430094",
   "https://nl.pepper.com/aanbiedingen/lego-pokemon-eevee-430104",
   "https://www.hotukdeals.com/deals/philips-40inch-tv-5050830",
   "https://www.hotukdeals.com/deals/ritual-advent-calender-price-reduction-5050829",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/pepe-jeans-pepe-bf-3p-briefs-hombre-pack-de-3-2095711",
   "https://www.chollometro.com/ofertas/nike-air-max-sndr-gtx-gore-tex-2095709",
   "https://www.hotukdeals.com/deals/mophie-30w-usb-c-gan-charger-zagg-magsafe-case-for-iphone-1817-pro-max-ps998-ps1597-delivered-at-scan-5051181",
-  "https://www.hotukdeals.com/deals/furn-nathalie-festive-bows-printed-duvet-cover-set-berrypine-5051182"
+  "https://www.hotukdeals.com/deals/furn-nathalie-festive-bows-printed-duvet-cover-set-berrypine-5051182",
+  "https://www.mydealz.de/deals/beurer-hd-75-nordic-heizdecke-kuschelige-warmedecke-in-kunstfelloptik-mit-6-temperaturstufen-2885043",
+  "https://www.mydealz.de/deals/vaude-trailsaddle-compact-black-uni-satteltasche-arschrakete-2885041",
+  "https://www.mydealz.de/deals/2-paar-extraweite-kompressions-kniestrumpfe-fur-kraftige-waden-2xl-4xl-2885040",
+  "https://www.mydealz.de/deals/bosch-gwx-18v-10-c-professional-winkelschleifer-2885038",
+  "https://www.mydealz.de/deals/philips-kaffeevollautomat-lattego-5400-serie-schwarz-12-spezialitaten-2885039",
+  "https://www.dealabs.com/bons-plans/sodastream-terra-bouteille-co2-1l-3474078",
+  "https://www.dealabs.com/bons-plans/sonos-sub-mini-3474077",
+  "https://www.hotukdeals.com/deals/tower-cerastone-t81276-forged-5-piece-pan-set-with-non-stick-coating-and-soft-touch-handles-182022-cm-saucepans-5051187",
+  "https://www.hotukdeals.com/deals/only-sequin-back-detail-bow-mini-dress-in-black-5051185",
+  "https://www.hotukdeals.com/deals/kitchen-academy-12pcs-induction-hob-pots-and-pans-set-non-stick-gray-5051184"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795901647.6454797,
-  "ebay": 1795901332.5127497
+  "ebay": 1795902266.6695096
  },
  "ebay_seen": {
   "187110721591": 139.1,
