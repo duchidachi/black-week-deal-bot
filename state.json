@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-28T17:57:59+00:00"
+   "checked": "2026-11-28T21:34:20+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-star-trek-uss-enterprise-ncc-1701-d-3473295",
-  "https://www.chollometro.com/ofertas/reebok-nfx-trainer-2-zapatillashombre-tallas-40-41-42-43-y-alguna-mas-2095093",
-  "https://www.chollometro.com/ofertas/rune-factory-guardians-of-azuma-nintendo-switch-2095091",
-  "https://www.chollometro.com/ofertas/mochila-viaje-cabina-avion-40x30x25-2095090",
-  "https://www.chollometro.com/ofertas/k-pop-idol-stories-road-to-debut-playstation-5-2095089",
-  "https://www.chollometro.com/ofertas/cicaplast-baume-b5-la-roche-posat-40ml-2095088",
-  "https://www.chollometro.com/ofertas/braun-series-7-afeitadora-electrica-hombre-72-n1200si-negro6999eur-con-reembolso-2095087",
-  "https://www.chollometro.com/ofertas/play-doh-hasbro-swirlin-smoothies-batidora-de-juguete-solo-5-unidades-para-los-mas-rapidos-2095086",
-  "https://www.chollometro.com/ofertas/minority-report-2002-steven-spielberg-blu-ray-2095085",
   "https://www.chollometro.com/ofertas/confidencial-black-bag-4k-uhd-blu-ray-2095084",
   "https://www.chollometro.com/ofertas/essence-colorete-liquido-baby-got-blush-10ml-2095083",
   "https://www.chollometro.com/ofertas/boksa-para-zapatillas-reebok-2095082",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/ryobi-drilling-driving-kit-100-piece-5051177",
   "https://www.hotukdeals.com/deals/thunderobot-mix2-mini-pc-ryzen-7-8745hs-32gb-ddr5-ram-1tb-nvme-ssd-radeon-780m-usb4-ps539-at-amazon-5051176",
   "https://www.hotukdeals.com/deals/5-x-screen-protectors-plus-5-x-cases-of-various-colours-for-samsung-watch-ultra-2-sold-by-jvchengxi-uk-5051174",
-  "https://www.hotukdeals.com/deals/lego-iconic-trainer-moments-poke-ball-decor-72154-5051173"
+  "https://www.hotukdeals.com/deals/lego-iconic-trainer-moments-poke-ball-decor-72154-5051173",
+  "https://www.mydealz.de/deals/mc-donalds-app-adventskalender-24-tage-23-geschenke-2885027",
+  "https://www.mydealz.de/deals/cosy-twist-alltagssocken-89-baumwolle-bequem-formstabil-hautfreundlich-2885036",
+  "https://www.mydealz.de/deals/roborock-saros-10r-2885035",
+  "https://www.dealabs.com/bons-plans/nike-homme-victori-one-slides-3474074",
+  "https://www.dealabs.com/bons-plans/lisseur-sechant-2-en-1-ghd-duet-style-noir-3474073",
+  "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-razer-basilisk-v3-pro-35k-capteur-focus-pro-35k-chroma-rgb-noir-3474071",
+  "https://www.chollometro.com/ofertas/american-tourister-urban-groove-ug16-mochila-mujer-mochila-urbana-ligera-con-gran-espacio-de-almacenamiento-2095707",
+  "https://www.chollometro.com/ofertas/elige-el-plugin-vst-que-quieras-y-llevatelo-por-poco-mas-de-1eur-universal-audio-por-tiempo-limitado-2095706",
+  "https://www.hotukdeals.com/deals/rechargeable-car-dehumidifier-bag-2x300g-reusable-cars-moisture-absorbers-5051179"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795899804.2988396,
+  "geizhals": 1795901647.6454797,
   "ebay": 1795901332.5127497
  },
  "ebay_seen": {
@@ -1743,8 +1743,8 @@
   "https://www.mydealz.de/deals/switchbot-ki-art-frame-73-mit-farb-e-ink-display-2846558"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1795901472.8241537,
-  "blocked_since": 1795890587.7509997
+  "blocks": 1,
+  "pause_until": 1795905260.9499612,
+  "blocked_since": 1795901660.949963
  }
 }
