@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/columbia-konos-globetrot-2094931",
-  "https://www.chollometro.com/ofertas/zwilling-professional-s-taco-con-cuchillos-inoxidable-made-in-germany-2094930",
-  "https://nl.pepper.com/aanbiedingen/lidl-plus-cadeaukalender-1-tm-24-dec-430082",
-  "https://www.hotukdeals.com/deals/under-armour-tech-mens-zip-long-sleeve-3-colours-with-dfc-code-free-delivery-for-members-5050735",
-  "https://www.hotukdeals.com/deals/benriach-27-year-old-whisky-1996-milroys-vintage-reserve-43214-429-70cl-5050734",
   "https://www.hotukdeals.com/deals/scream-the-original-trilogy-4k-uhd-suitable-for-18-years-and-over-5050733",
   "https://www.hotukdeals.com/deals/aautoglym-custom-wheel-cleaner-kit-5050732",
   "https://www.mydealz.de/deals/black-week-bei-kramer-pferdesport-2884708",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/ljuego-metaphor-refantazio-para-playstation-5-2095558",
   "https://www.chollometro.com/ofertas/comfee-87l-nevera-pequena-con-congelador-de-encimera-blanco-2095557",
   "https://www.chollometro.com/ofertas/distorsor-de-voz-para-ninos-2095556",
-  "https://www.hotukdeals.com/deals/dyson-v15-detec-absolute-cordless-vacuum-5051097"
+  "https://www.hotukdeals.com/deals/dyson-v15-detec-absolute-cordless-vacuum-5051097",
+  "https://www.mydealz.de/deals/mercedes-benz-glc-400-4matic-avantgarde-elektro-suv-489-ps-94-kwh-akku-bis-673-km-wltp-800-volt-technik-panorama-neufahrzeug-m-kurz-2884962",
+  "https://www.mydealz.de/deals/prime-bosch-aerotwin-a331h-heckscheibenwischer-330mm-wischblatt-audi-seat-skoda-vw-a-331-h-2875434",
+  "https://www.dealabs.com/bons-plans/air-jordan-1-taille-40-a-505-3473974",
+  "https://www.chollometro.com/ofertas/algunos-hombres-buenos-ed-2025-4k-uhd-blu-ray-blu-ray-2095560",
+  "https://www.hotukdeals.com/deals/vw-ns-door-handle-lock-70s-80s-models-febi-bilstein-5051099"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795890573.8462741,
-  "ebay": 1795891193.5720057
+  "ebay": 1795892114.588843
  },
  "ebay_seen": {
   "187110721591": 139.1,
