@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/vevor-dieselheizung-8kw-2884811",
-  "https://www.chollometro.com/ofertas/ambientador-de-coches-armor-all-podium-series-hanging-car-air-freshener-eliminador-de-olores-para-coche-hasta-40-dias-de-frescura-2095168",
-  "https://www.chollometro.com/ofertas/iphone-air-256-gb-dorado-azul-negro-2095170",
-  "https://www.chollometro.com/ofertas/casio-mts-rs100d-reloj-solar-con-cristal-de-zafiro-y-brazalete-de-acero-disponible-en-azul-y-negro-2095169",
-  "https://www.chollometro.com/ofertas/juego-de-cubiertos-de-camping-de-6-piezas-2095167",
-  "https://www.chollometro.com/ofertas/perfume-yves-rocher-para-mujer-naturelle-agua-de-tocador-fresca-y-floral-75-ml-perfume-para-mujer-notas-de-bergamota-jazmin-y-cedro-2095165",
-  "https://www.chollometro.com/ofertas/stronger-with-you-100ml-edp-2095164",
-  "https://www.chollometro.com/ofertas/manta-de-camping-calida-compacta-multifuncional-200144cm-2095163",
-  "https://www.chollometro.com/ofertas/gafas-inteligentes-meta-adventurer-negro-clasico-lentes-transparentes-camara-12-mp-video-3k-2095162",
-  "https://www.chollometro.com/ofertas/monitor-gaming-curvo-ultrawide-acer-nitro-ed340curj0bmiipx-de-34-wqhd-3440-x-1440-219-120-hz-2095161",
-  "https://www.chollometro.com/ofertas/pantalon-de-montana-izas-davis-w-elastico-y-de-secado-rapido-2095160",
-  "https://nl.pepper.com/aanbiedingen/lego-pokemon-eevee-72151-bouwpakket-voor-volwassenen-anime-model-set-figuur-met-beweegbare-ledematen-en-oren-woondecoratie587-onderdelen-430107",
-  "https://www.hotukdeals.com/deals/lotmos-remote-solar-pir-security-lights-motion-sensor-3-modes-5m-cable-waterproof-2-x-ps2159-prime-exclusive-sold-by-lotmos-uk-fba-5050874",
-  "https://www.hotukdeals.com/deals/shark-powerdetect-cordless-vacuum-cleaner-auto-empty-pet-refurb-ip3251ukt-5050872",
   "https://www.hotukdeals.com/deals/save-30-on-a-ps100-spend-on-joseph-joseph-items-over-200-included-at-amazon-5050848",
   "https://www.mydealz.de/deals/lokal-30-auf-google-play-guthabenkarte-am-gutschein-kiosk-bei-rewe-zb-100eur-guthaben-fur-70eur-2884816",
   "https://www.mydealz.de/deals/marvels-spider-man-2-playstation-5-inkl-gratisversand-bei-amazon-2884813",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/viewsonic-34-va-qhd-1440p-ultrawide-180hz-1ms-curved-gaming-monitor-5051227",
   "https://www.hotukdeals.com/deals/bmw-connected-drive-20-off-week-5051226",
   "https://www.hotukdeals.com/deals/columbia-mens-newton-ridge-plus-ii-waterproof-mid-rise-trekking-and-hiking-boots-black-5051225",
-  "https://www.hotukdeals.com/deals/blackview-wave-7c-sim-free-unlocked-mobile-phone-16gb-ram-128gb-rom-android-16-smartphone-656-hd-5051224"
+  "https://www.hotukdeals.com/deals/blackview-wave-7c-sim-free-unlocked-mobile-phone-16gb-ram-128gb-rom-android-16-smartphone-656-hd-5051224",
+  "https://www.mydealz.de/deals/kea-sonntagsangebote-20-auf-viele-artikel-nur-heute-im-onlineshop-2885078",
+  "https://www.dealabs.com/bons-plans/veste-impermeable-et-isolante-regatta-caspen-homme-isotex-15-000-warmloft-doublure-polaire-tailles-s-a-xxl-trekkinn-3474126",
+  "https://www.dealabs.com/bons-plans/isinwheel-s9-trottinette-electrique-500w-legere-et-pliable-3474125",
+  "https://www.chollometro.com/ofertas/shark-stainforce-limpiador-portatil-quitamanchas-y-olores-2095779",
+  "https://www.chollometro.com/ofertas/gant-reg-archive-shield-ss-t-shirt-camiseta-hombre-pack-de-1-tallas-xxl-3xl-4xl-2095778",
+  "https://www.chollometro.com/ofertas/helly-hansen-active-primaloft-chaqueta-reversible-tallas-s-m-l-xxl-2095776",
+  "https://www.chollometro.com/ofertas/ssd-externo-sandisk-extreme-portable-4tb-blanco-ip65-1050-mbs-35010eur-con-mimediamarkt-2095777",
+  "https://nl.pepper.com/aanbiedingen/steam-ruins-to-fortress-early-access-claim-voor-15-december-2026-gratis-daarna-eur699-430106",
+  "https://www.hotukdeals.com/deals/peppa-pig-talk-sing-peppa-doll-english-version-5051233",
+  "https://www.hotukdeals.com/deals/womens-hunter-tartan-tall-wellington-boots-5051232",
+  "https://www.hotukdeals.com/deals/dyson-airwrap-origin-hair-styler-dryer-curls-waves-prussian-blue-5051231",
+  "https://www.hotukdeals.com/deals/lego-horizon-adventures-nintendo-switch-wcode-5051230",
+  "https://www.hotukdeals.com/deals/rab-mens-axion-pro-jacket-5051229",
+  "https://www.hotukdeals.com/deals/bluey-tumbling-tower-game-54-wooden-blocks-stacking-family-game-age-3-5051228"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795905344.885665,
-  "ebay": 1795905951.461286
+  "ebay": 1795906872.488344
  },
  "ebay_seen": {
   "187110721591": 139.1,
