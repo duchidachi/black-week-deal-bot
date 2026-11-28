@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lampe-gifi-3473699",
-  "https://www.dealabs.com/bons-plans/fnac-pc-portable-lenovo-yoga-slim-7-14q8x9-145-oled-90-hz-ecran-tactile-copilotpc-snapdragon-x-elite-16go-ddr5-512go-bleu-cosmique-3473698",
-  "https://www.chollometro.com/ofertas/sudaderas-jack-jones-hoodie-logo-hoodie-varios-colores-2095117",
-  "https://www.chollometro.com/ofertas/pantalon-tecnico-izas-artaso-w-de-mujer-elastico-y-repelente-al-agua-2095115",
-  "https://www.chollometro.com/ofertas/guitarra-electrica-ibanez-rg460dx-blh-blue-haze-por-398eur-pvp-448eur-487eur-en-thomann-2095114",
   "https://www.hotukdeals.com/deals/6pcs-exfoliating-gloves-exfoliating-wash-gloves-white-pink-blue-5050842",
   "https://www.hotukdeals.com/deals/theraface-mask-glo-ps20610-w-hair-and-grooming-discount-code-5050841",
   "https://www.hotukdeals.com/deals/geekom-a5-2027-mini-pcamd-ryzen-7-7730u16gb-ramup-to-64gb500gb-ssd-5050840",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
   "https://www.hotukdeals.com/deals/bench-mens-gaudino-hooded-puffer-jacket-blackcharcoal-5051199",
   "https://www.hotukdeals.com/deals/lego-harry-potter-book-nook-hogwarts-express-76450-deal-on-purchase-of-2-5051198",
-  "https://www.hotukdeals.com/deals/gabbys-dollhouse-203cm-gabby-doll-5051197"
+  "https://www.hotukdeals.com/deals/gabbys-dollhouse-203cm-gabby-doll-5051197",
+  "https://www.mydealz.de/deals/muller-haribo-lakritz-schnecken-filial-lieferung-2885054",
+  "https://www.mydealz.de/deals/rewe-paderborner-pilsner-2-kasten-20-x-05l-liter-070-eur-2885052",
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-high-rise-skinny-jeans-light-wash-20-long-5051204",
+  "https://www.hotukdeals.com/deals/ps9-cashback-for-free-experian-account-sign-up-5051203",
+  "https://www.hotukdeals.com/vouchers/15-off-everything-ps40-spend-5051202"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795901647.6454797,
+  "geizhals": 1795903502.5371792,
   "ebay": 1795903188.223221
  },
  "ebay_seen": {
