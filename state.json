@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/sony-wf-1000xm6-wireless-noise-cancelling-headphones-refurb-5050854",
-  "https://www.hotukdeals.com/deals/iphone-15-pro-refurbished-128gb-good-ps379-very-good-ps449-excellent-ps499-5050850",
-  "https://www.hotukdeals.com/deals/espa-pro-glow-skin-quenching-serum-30ml-gradual-tan-skincare-5050853",
-  "https://www.hotukdeals.com/deals/teamgroup-elite-16gb-ddr5-4800mhz-cl40-desktop-ram-low-11v-on-die-ecc-lifetime-warranty-simple-reliable-ddr5-upgrade-5050852",
-  "https://www.hotukdeals.com/deals/shin-chan-endless-summer-and-coal-town-double-pack-switch-2-pre-order-5050851",
-  "https://www.mydealz.de/deals/benriach-12-j-46-amontillado-cadenheads-single-malt-scotch-whisky-whiskybase-8463-2884803",
-  "https://www.preisjaeger.at/deals/dji-osmo-action-4-adventure-combo-4k120fps-action-kamera-373667",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-max-270-chalk-sanddrift-linen-white-tailles-du-355-au-43-3473723",
-  "https://www.dealabs.com/bons-plans/the-cornermacif-ecouteurs-sans-fil-samsung-galaxy-buds-4-pro-3473722",
-  "https://www.dealabs.com/bons-plans/logitech-g-g923-volant-de-course-et-pedales-pour-playstation-pc-3473720",
-  "https://www.chollometro.com/ofertas/funko-bitty-pop-display-harry-potter-hogwarts-castle-with-dumbledore-2095150",
   "https://www.chollometro.com/ofertas/vaqueros-jack-jones-jjimike-jjoriginal-st-171-noos-comfort-fit-tiro-medio-corte-conico-y-lavado-desgastado-2095145",
   "https://www.chollometro.com/ofertas/mini-pc-amd-ryzen-5-7640hs-ddr5-12gb-512gb-ssd-windows-11-2095144",
   "https://www.chollometro.com/ofertas/tommy-hilfiger-crossover-mujer-bolso-2095143",
@@ -1558,7 +1547,18 @@
   "https://www.mydealz.de/deals/ghostbusters-o-sos-fantomes-alle-4-teile-4k-ultra-hd-mit-deutschem-ton-2885066",
   "https://www.dealabs.com/bons-plans/kyo-kombucha-citron-gingembre-bio-33cl-3474104",
   "https://www.dealabs.com/bons-plans/machine-expresso-krups-mini-maestro-250g-de-cafe-moulu-2-verre-double-paroi-10-cl-3474103",
-  "https://www.dealabs.com/bons-plans/gifi-50-immediat-sur-les-sapins-et-illuminations-de-noel-3474102"
+  "https://www.dealabs.com/bons-plans/gifi-50-immediat-sur-les-sapins-et-illuminations-de-noel-3474102",
+  "https://www.mydealz.de/deals/glas-villa-mit-vulkan-aussicht-ubernachtung-in-costa-rica-inkl-outdoor-whirlpool-2-personen-2885068",
+  "https://www.mydealz.de/deals/rollei-pocket-cam-weiss-vlog-kamera-48mp-1080p-tragbare-vlogging-camera-180-kippbarer-kamerakopf-169-display-prime-2885069",
+  "https://www.dealabs.com/bons-plans/apple-watch-ultra-42026-en-titane-noir-bracelet-ocean-noir-translucide-3474107",
+  "https://www.dealabs.com/bons-plans/ddr5-5-so-dimm-3474106",
+  "https://www.dealabs.com/bons-plans/switch-hdmi-bidirectionnel-ugreen-4k-60hz-2-entrees1-sortie-ou-1-entree2-sorties-hdr-cec-dolby-atmos-3474105",
+  "https://www.chollometro.com/ofertas/dead-island-definitive-edition-pc-key-steam-2095761",
+  "https://www.chollometro.com/ofertas/adorno-navideno-arbol-con-luces-lazo-led-en-forma-de-lazoplateado-2095760",
+  "https://www.chollometro.com/ofertas/science4you-super-circuito-de-canicas-para-ninos-juego-con-canicas-incluidas-marble-run-113-piezas-2095759",
+  "https://www.chollometro.com/ofertas/vans-spicoli-sunglasses-gafas-unisex-adulto-2095758",
+  "https://www.chollometro.com/ofertas/guerlain-lhomme-parfum-2095757",
+  "https://nl.pepper.com/aanbiedingen/jabra-evolve2-buds-anc-oordopjes-430139"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795903502.5371792,
+  "geizhals": 1795905344.885665,
   "ebay": 1795905028.6675265
  },
  "ebay_seen": {
@@ -1743,8 +1743,8 @@
   "https://www.mydealz.de/deals/switchbot-ki-art-frame-73-mit-farb-e-ink-display-2846558"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1795905260.9499612,
+  "blocks": 2,
+  "pause_until": 1795912545.4622571,
   "blocked_since": 1795901660.949963
  }
 }
