@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/chaudiere-gaz-a-condensation-ariston-cares-s-24-eu-3301637-24-kw-echangeur-inox-classe-a-kit-fumisterie-inclus-caldaiemurali-3473668",
-  "https://www.dealabs.com/bons-plans/smartphone-68-google-pixel-11-pro-xl-256-go-via-bonus-reprise-de-250eur-3473667",
-  "https://www.dealabs.com/bons-plans/stray-sur-pc-dematerilise-steam-3473666",
-  "https://www.chollometro.com/ofertas/pasado-de-vueltas-blu-ray-will-ferrell-2095058",
-  "https://www.chollometro.com/ofertas/lego-speed-champions-maquina-del-tiempo-de-regreso-al-futuro-juguete-de-construccion-9-anos-77256-2095054",
   "https://www.chollometro.com/ofertas/ziener-kiana-gore-tex-guantes-de-esqui-para-deportes-de-invierno-impermeables-transpirables-calidos-mujer-en-4-tamanos-2095053",
   "https://www.chollometro.com/ofertas/zapatillas-reebok-classic-az-tallas-33-36-365-375-y-385-2095052",
   "https://www.hotukdeals.com/deals/any-100ml-bottle-for-ps15-5050811",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/tp-link-archer-ge800-router-gaming-wifi-7-tribanda-puertos-multigigabit-2095680",
   "https://www.chollometro.com/ofertas/bissell-powerclean-furguard-aspiradora-sin-cable-280w-4091n-2095678",
   "https://www.chollometro.com/ofertas/calvin-klein-premium-terry-ck-micro-logo-jogg-lv04lh217g-pantalones-deportivos-hombre-2095677",
-  "https://www.chollometro.com/ofertas/disney-store-oficial-set-de-juego-con-minimuneca-de-vaiana-2095676"
+  "https://www.chollometro.com/ofertas/disney-store-oficial-set-de-juego-con-minimuneca-de-vaiana-2095676",
+  "https://www.mydealz.de/deals/flaconiparfumdreamscb-prada-lhomme-leau-eau-de-toilette-100ml-o-50ml-46404387eur-parfumo-herrendufte-topliste-platz-132-2885017",
+  "https://www.mydealz.de/deals/tcl-85x11l-sqd-mini-led-85-zoll-fernseher-4k-smart-tv-google-tv-hdr10-tiefstpreis-2885014",
+  "https://www.mydealz.de/deals/solo-stove-sammeldeal-bis-zu-82-rabatt-auf-die-uvp-2885016",
+  "https://www.preisjaeger.at/deals/oo-turmol-super95-fur-129eurliter-an-3-tankstellen-in-wels-ried-gmunden-bis-montag-1200-373665",
+  "https://www.hotukdeals.com/deals/samsung-hw-q990hxu-1114ch-q-series-soundbar-with-subwoofer-rear-speaker-titan-black-5051164"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795897960.6520069,
-  "ebay": 1795898567.392092
+  "ebay": 1795899489.5294263
  },
  "ebay_seen": {
   "187110721591": 139.1,
