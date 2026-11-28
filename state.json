@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/blue-orange-taco-cat-goat-cheese-pizza-the-high-energy-party-game-race-to-slap-the-deck-5050550",
-  "https://www.mydealz.de/deals/iphone-16-pro-256-gb-vodafone-unlimited-2999-euro-gigakombi-2884547",
-  "https://www.mydealz.de/deals/tommy-jeans-damen-t-shirt-kurzarm-1xl-prime-2884546",
-  "https://www.preisjaeger.at/deals/15-auf-alles-bei-thalia-ausser-bucher-373647",
-  "https://www.dealabs.com/bons-plans/lot-de-10-steaks-haches-charal-grand-cru-race-charolaise-ou-limousine-1kg-via-818eur-en-bon-dachat-3473332",
-  "https://www.dealabs.com/bons-plans/panasonic-cordless-phone-kx-tg6821-single-silver-with-answering-machine-3473366",
-  "https://www.dealabs.com/bons-plans/hnor-600-5g-512-go-noir-version-ue-3473361",
-  "https://www.dealabs.com/bons-plans/lego-disney-43269-le-chiot-des-101-dalmatiens-3473365",
-  "https://www.dealabs.com/bons-plans/shure-sm7b-3473364",
-  "https://www.dealabs.com/bons-plans/figurines-lego-de-onze-max-demogorgon-et-holly-3473363",
-  "https://www.dealabs.com/bons-plans/lego-stranger-things-11370-3473362",
-  "https://www.chollometro.com/ofertas/ebook-amazon-kindle-2026-16-gb-ultima-generacion-pantalla-6-16gb-wifi-5-fino-ligero-y-rapido-grafito-2094587",
-  "https://www.chollometro.com/ofertas/tcl-c1-proyector-portatil-4k-compatible-googletvnetflixapv-integrees-mini-proyector-full-hd-2094584",
-  "https://nl.pepper.com/aanbiedingen/kerstvrouw-lego-40875-laagste-ooit-430033",
   "https://www.hotukdeals.com/deals/stanley-1913-classic-wide-mouth-hip-flask-023l-hammertone-green-5050554",
   "https://www.hotukdeals.com/deals/mcvities-wafer-rolls-with-hazelnut-cream-filling-170g-ps140-ps120-max-ss-discount-at-checkout-5050553",
   "https://www.hotukdeals.com/deals/costa-calma-fuerteventura-spain-4-nights-in-4-bluesea-golden-beach-incl-flights-all-inclusive-2-travelers-ps260pp-dec-6-10-5050552",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/philips-sonicare-7100-hx7423-at-john-lewis-5050883",
   "https://www.hotukdeals.com/deals/3-x-impulse-tease-body-spray-75ml-ps2-ps185-max-ss-5050881",
   "https://www.hotukdeals.com/deals/rise-coffee-advent-calendar-15-off-black-friday-discount-5050880",
-  "https://www.hotukdeals.com/deals/samsung-s85h-55-oled-tv-5-yr-warranty-5050879"
+  "https://www.hotukdeals.com/deals/samsung-s85h-55-oled-tv-5-yr-warranty-5050879",
+  "https://www.mydealz.de/deals/metro-sankt-augustin-red-bull-summer-edition-fur-060eur-brutto-2884824",
+  "https://www.mydealz.de/deals/euronics-xxl-tefal-dt9814-aerosteam-steamer-eucalyptus-2884823",
+  "https://www.preisjaeger.at/deals/lidl-black-deals-zb-fernseher-43-zoll-um-179-euro-oder-ein-10-zoll-tablet-um-7999-euro-und-vieles-mehr-373475",
+  "https://www.preisjaeger.at/gutschein/5eur-freebet-auf-tipp3-373646",
+  "https://www.dealabs.com/bons-plans/seance-de-cinema-offerte-pour-le-film-billie-a-la-croisee-des-mondes-cinema-maison-de-marsannay-marsannay-la-cote-21-3473762",
+  "https://www.dealabs.com/codes-promo/150eur-de-remise-immediate-pour-la-souscription-a-un-forfait-integral-et-integral-3473761",
+  "https://www.dealabs.com/codes-promo/moins-20-sur-les-cartes-cadeau-the-fork-3473760",
+  "https://www.dealabs.com/bons-plans/lg-ultragear-evo-ecran-gaming-va-52-5k2k-240hz-1ms-3473759",
+  "https://www.dealabs.com/bons-plans/pulverisateur-electrique-pro-sprayer-evo-phoenix-35l-3473757",
+  "https://www.chollometro.com/ofertas/gel-de-higiene-intima-chilly-delicate-formula-suave-250-ml-paquete-de-3-2095197",
+  "https://www.hotukdeals.com/deals/lenovo-ps8s-portable-ssd-2tb-usb-c-to-usb-c-speed-up-to-10501000mbs-rw-5050890",
+  "https://www.hotukdeals.com/deals/18-x-carex-cherry-on-top-antibacterial-handwash-250ml-ps999-ps837-ss-5050889",
+  "https://www.hotukdeals.com/deals/goloza-16-large-digital-wall-clock-dual-alarm-10-brightness-dimmer-8-colours-5-volume-5050888",
+  "https://www.hotukdeals.com/deals/guranteed-win-5050882"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795874752.8050475,
-  "ebay": 1795874438.106941
+  "ebay": 1795875496.1913807
  },
  "ebay_seen": {
   "187110721591": 139.1,
