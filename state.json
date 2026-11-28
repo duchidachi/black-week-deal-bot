@@ -59,23 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/10-off-sitewide-no-minimum-spend-required-5050528",
-  "https://www.hotukdeals.com/vouchers/15-off-sitewide-no-minimum-spend-required-5050527",
-  "https://www.hotukdeals.com/deals/sonos-arc-ultra-sub-4-era-300-pair-6-year-warranty-with-code-5050526",
-  "https://www.mydealz.de/deals/tamagotchi-original-virtuelles-haustier-sortiert-at-penny-2884522",
-  "https://www.dealabs.com/bons-plans/aspirateur-traineau-avec-sac-philips-serie-3000-xd311009-900-w-3-l-brosse-triactive-filtre-allergy-h13-3473321",
-  "https://www.dealabs.com/bons-plans/titanic-lego-creator-10294-2-gwp-3473320",
-  "https://www.dealabs.com/bons-plans/samsung-galaxy-z-fold8-256-go-avec-adap-25w-via-odr-300-euros-3473319",
-  "https://nl.pepper.com/aanbiedingen/pelonis-2-kw-energiezuinige-keramische-kachel-430025",
-  "https://nl.pepper.com/aanbiedingen/sony-a7r-v-body-430024",
-  "https://www.hotukdeals.com/vouchers/10-off-sitewide-no-minimum-spend-required-5050530",
-  "https://www.hotukdeals.com/deals/007-first-light-simplified-chinese-english-korean-japanese-traditional-chinese-hong-kong-psn-store-5050529",
-  "https://www.mydealz.de/deals/mammut-stoney-hs-thermo-kapuzenjacke-herren-2884523",
-  "https://www.mydealz.de/deals/jayo-pla-matte-748eurkg-2884474",
-  "https://www.mydealz.de/deals/akai-professional-mpk-mini-mk3-usb-midi-keyboard-in-rot-und-weiss-2884524",
-  "https://www.chollometro.com/ofertas/tcl-85c7l-2094533",
-  "https://www.chollometro.com/ofertas/caja-de-noviembre-por-7-euros-o-por-1-euro-2094480",
-  "https://nl.pepper.com/aanbiedingen/the-bastard-basic-compact-kamado-430027",
   "https://www.hotukdeals.com/deals/giorgio-armani-i-will-eau-de-parfum-100ml-5050533",
   "https://www.hotukdeals.com/deals/teamsterz-kraken-launcher-car-garage-5050532",
   "https://www.hotukdeals.com/vouchers/10-off-sitewide-no-minimum-spend-required-5050531",
@@ -1558,7 +1541,24 @@
   "https://www.hotukdeals.com/deals/smeg-emc02-mini-pro-espresso-machine-and-cgf02-grinder-bundle-direct-from-smeg-uk-free-delivery-5050839",
   "https://www.hotukdeals.com/deals/yankee-candle-mistletoe-5050838",
   "https://www.hotukdeals.com/deals/jelly-blox-creative-kit-includes-20-blocks-toddler-preschool-building-blocks-kids-can-squeeze-stretch-squish-5050837",
-  "https://www.hotukdeals.com/deals/lego-city-f1-pit-stop-pit-crew-with-ferrari-car-60443-5050836"
+  "https://www.hotukdeals.com/deals/lego-city-f1-pit-stop-pit-crew-with-ferrari-car-60443-5050836",
+  "https://www.mydealz.de/deals/sony-alpha-7-iv-mit-batteriegriff-vg-c4em-eff-1429eur-nach-cashback-2884793",
+  "https://www.mydealz.de/deals/wera-schraubendreher-satz-phillips-vollisoliert-2884792",
+  "https://www.mydealz.de/deals/roborock-saros-20-set-2884791",
+  "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-ultra-256go-odr200eur-3473706",
+  "https://www.dealabs.com/bons-plans/soda-7up-free-sans-sucre-zero-calorie-pack-6x15l-3473705",
+  "https://www.dealabs.com/bons-plans/netac-nvme-ssd-m2-1-to-nv3000-3473704",
+  "https://www.dealabs.com/bons-plans/produits-under-armour-jusqua-57-3473703",
+  "https://www.dealabs.com/bons-plans/outil-multifonction-thermique-pbk-4-c4-4-en-1-3473675",
+  "https://www.dealabs.com/bons-plans/enceinte-wi-fi-bluetooth-design-bang-olufsen-beosound-emerge-gold-tone-chene-clair-format-livre-67-cm-airplay-2-multiroom-3473700",
+  "https://www.dealabs.com/bons-plans/lampe-gifi-3473699",
+  "https://www.dealabs.com/bons-plans/fnac-pc-portable-lenovo-yoga-slim-7-14q8x9-145-oled-90-hz-ecran-tactile-copilotpc-snapdragon-x-elite-16go-ddr5-512go-bleu-cosmique-3473698",
+  "https://www.chollometro.com/ofertas/sudaderas-jack-jones-hoodie-logo-hoodie-varios-colores-2095117",
+  "https://www.chollometro.com/ofertas/pantalon-tecnico-izas-artaso-w-de-mujer-elastico-y-repelente-al-agua-2095115",
+  "https://www.chollometro.com/ofertas/guitarra-electrica-ibanez-rg460dx-blh-blue-haze-por-398eur-pvp-448eur-487eur-en-thomann-2095114",
+  "https://www.hotukdeals.com/deals/6pcs-exfoliating-gloves-exfoliating-wash-gloves-white-pink-blue-5050842",
+  "https://www.hotukdeals.com/deals/theraface-mask-glo-ps20610-w-hair-and-grooming-discount-code-5050841",
+  "https://www.hotukdeals.com/deals/geekom-a5-2027-mini-pcamd-ryzen-7-7730u16gb-ramup-to-64gb500gb-ssd-5050840"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795870926.8571677,
-  "ebay": 1795870612.6925883
+  "ebay": 1795871535.9659307
  },
  "ebay_seen": {
   "187110721591": 139.1,
