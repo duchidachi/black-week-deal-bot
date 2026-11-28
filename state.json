@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/irobot-roomba-115-combo-robot-aspirador-y-friegasuelos-2en1-potencia-de-succion-de-15000-pascales-cepillo-lateral-flexible-2094976",
-  "https://www.chollometro.com/ofertas/camiseta-taz-looney-tunes-2094975",
-  "https://www.chollometro.com/ofertas/polo-azul-barca-oficial-fc-barcelona-50-dto-tallas-s-a-xxl-2094974",
-  "https://nl.pepper.com/aanbiedingen/bolcom-lego-sets-2e-halve-prijs-hierdoor-meerdere-sets-laagste-prijs-ooit-pokemon-rayquaza-meer-430087",
-  "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5050751",
-  "https://www.hotukdeals.com/deals/vans-knu-school-trainers-5050750",
-  "https://www.hotukdeals.com/deals/kingrack-folding-4-step-ladder-in-black-non-slip-steps-150kg-load-capacity-5050749",
-  "https://www.hotukdeals.com/deals/vasagle-bed-frame-steel-with-slats-and-headboard-150-x-200-cm-double-5050748",
-  "https://www.hotukdeals.com/deals/champion-mens-beachshorts-swim-trunks-5050746",
   "https://www.mydealz.de/deals/rosle-pureelements-topfset-fur-induktion-und-backofen-dreiteilig-2884730",
   "https://www.mydealz.de/deals/fischer-e-bike-2884724",
   "https://www.mydealz.de/deals/breuninger-20-rabatt-auf-dufte-und-mak-up-2884729",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/botella-de-agua-harry-potter-chibi-atlantic-450-ml-2095597",
   "https://www.chollometro.com/ofertas/blackwood-blu-ray-2095595",
   "https://www.chollometro.com/ofertas/marvel-studios-avengers-doomsday-punos-con-efectos-de-golpeo-de-la-mole-juguetes-de-superheroes-para-disfraces-y-juego-de-rol-2095594",
-  "https://www.chollometro.com/ofertas/dreame-aqua20-pro-ultra-roller-x-complete-robot-aspirador-y-friegasuelos-2095593"
+  "https://www.chollometro.com/ofertas/dreame-aqua20-pro-ultra-roller-x-complete-robot-aspirador-y-friegasuelos-2095593",
+  "https://www.dealabs.com/bons-plans/vasagle-bureau-informatique-avec-multiprise-2-ports-usb-2-tiroirs-en-tissu-et-support-decran-120x60-3473998",
+  "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-og-true-blue-tailles-du-41-au-475-3473996",
+  "https://www.dealabs.com/bons-plans/welax-s9-chaise-de-bureau-ergonomique-3473655",
+  "https://www.chollometro.com/ofertas/kickboxer-4-el-agresor-bd-1994-blu-ray-2095607",
+  "https://www.chollometro.com/ofertas/zipro-banco-de-entrenamiento-plegable-banco-de-press-de-banca-banco-de-fitness-banco-multifuncional-2095606",
+  "https://www.chollometro.com/ofertas/ghost-of-tsushima-directors-cut-tiendas-fisicas-2095604",
+  "https://www.hotukdeals.com/deals/burg-wachter-porta-791-ni-stainless-steel-letter-plate-with-name-plate-silver-5051121",
+  "https://www.hotukdeals.com/deals/series-2-kgn27nleag-freestanding-5050-fridge-freezer-silver-5051120",
+  "https://www.hotukdeals.com/deals/clinique-aromatics-elixir-de-parfum-100ml-5051119"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795892429.6656206,
+  "geizhals": 1795894272.5212905,
   "ebay": 1795893957.4208755
  },
  "ebay_seen": {
@@ -1741,8 +1741,8 @@
   "https://www.mydealz.de/deals/15-tage-karibik-kreuzfahrt-ab-barcelona-bis-la-romana-inkl-vollpension-trinkgelder-ab-423eur-pp-2877031"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1795894187.7509983,
+  "blocks": 2,
+  "pause_until": 1795901472.8241537,
   "blocked_since": 1795890587.7509997
  }
 }
