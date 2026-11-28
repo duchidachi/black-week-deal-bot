@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/der-orf-shop-schliesst-mit-20-dezember-2026-20-auf-fast-alles-373642",
-  "https://www.dealabs.com/bons-plans/60-de-reduction-immediate-sur-le-2eme-produit-achete-sur-toute-la-gamme-panier-de-yoplait-panachage-possible-3473623",
-  "https://www.dealabs.com/bons-plans/maillot-nike-nba-jayson-tatum-boston-celtics-202324-icon-edition-3473627",
-  "https://www.dealabs.com/bons-plans/maillot-de-foot-paris-saint-germain-202526-stadium-domicile-taille-s-uniquement-3473626",
-  "https://www.dealabs.com/bons-plans/camera-nintendo-switch-2-officiel-3473625",
-  "https://www.dealabs.com/bons-plans/momox-black-week-3473619",
-  "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-de-senderismo-terrex-skychaser-ax5-gore-tex-2094979",
-  "https://www.chollometro.com/ofertas/pantalones-joker-2094980",
-  "https://www.chollometro.com/ofertas/gimcat-multi-vitamin-pasta-multivitaminas-saludable-snack-para-gatos-que-activa-las-defensas-y-fortalece-el-sistema-inmunologico-2094978",
-  "https://www.chollometro.com/ofertas/comida-humeda-para-gatos-adultos-sheba-selection-in-sauce-variedad-de-aves-bolsas-individuales-32-x-85-g-cad-15092027-2094977",
   "https://www.chollometro.com/ofertas/irobot-roomba-115-combo-robot-aspirador-y-friegasuelos-2en1-potencia-de-succion-de-15000-pascales-cepillo-lateral-flexible-2094976",
   "https://www.chollometro.com/ofertas/camiseta-taz-looney-tunes-2094975",
   "https://www.chollometro.com/ofertas/polo-azul-barca-oficial-fc-barcelona-50-dto-tallas-s-a-xxl-2094974",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/2-x-sonos-era-100-sl-wireless-smart-speaker-black-or-white-ps23220-discount-applied-at-checkout-5051118",
   "https://www.hotukdeals.com/deals/loccitane-75ml-almond-seblime-hand-cream-5051117",
   "https://www.hotukdeals.com/deals/pokemon-how-to-draw-the-official-guide-to-drawing-pokemon-paperback-5051116",
-  "https://www.hotukdeals.com/deals/skullcandy-aviator-900-anc-wireless-noise-cancelling-headphones-true-black-5051115"
+  "https://www.hotukdeals.com/deals/skullcandy-aviator-900-anc-wireless-noise-cancelling-headphones-true-black-5051115",
+  "https://www.dealabs.com/bons-plans/prada-paradigme-le-parfum-3473995",
+  "https://www.chollometro.com/ofertas/abrigo-pano-con-cinturon-2095603",
+  "https://www.chollometro.com/ofertas/balon-de-futbol-playa-talla-5-material-neopreno-ligero-y-resistente-2095602",
+  "https://www.chollometro.com/ofertas/reloj-inteligente-blackview-4g-para-ninos-con-gps-sos-videollamadas-175-pulgadas-para-ninos-con-podometro-linterna-led-despertador-2095601",
+  "https://www.chollometro.com/ofertas/mattel-juguete-jfg16-2095599",
+  "https://www.chollometro.com/ofertas/corsair-rm750e-2025-fuente-de-alimentacion-atx-2095598",
+  "https://www.chollometro.com/ofertas/botella-de-agua-harry-potter-chibi-atlantic-450-ml-2095597",
+  "https://www.chollometro.com/ofertas/blackwood-blu-ray-2095595",
+  "https://www.chollometro.com/ofertas/marvel-studios-avengers-doomsday-punos-con-efectos-de-golpeo-de-la-mole-juguetes-de-superheroes-para-disfraces-y-juego-de-rol-2095594",
+  "https://www.chollometro.com/ofertas/dreame-aqua20-pro-ultra-roller-x-complete-robot-aspirador-y-friegasuelos-2095593"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795892429.6656206,
-  "ebay": 1795893035.3762677
+  "ebay": 1795893957.4208755
  },
  "ebay_seen": {
   "187110721591": 139.1,
