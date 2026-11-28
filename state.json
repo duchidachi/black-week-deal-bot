@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/nike-air-force-1s-20-off-wcode-07-ess-blackbrown-size-55-65-85-95-105-13-07-low-lv8-blacknavy-ps5279-size-55-7-85-9-10-13-5050644",
-  "https://www.hotukdeals.com/deals/monster-original-energy-drink-9500ml-for-ps8-at-asda-fulwood-preston-5050643",
-  "https://www.hotukdeals.com/deals/presonus-eris-sub-8bt-powered-bluetooth-subwoofer-8-inch-black-5050642",
-  "https://www.mydealz.de/deals/cb-3000-series-philips-airfryer-dual-basket-na35100-2884622",
-  "https://www.mydealz.de/deals/mecarmy-titan-schlusselringe-stuck-fur-alltag-schlusselbund-2884624",
-  "https://www.mydealz.de/deals/switchbot-luftreiniger-mit-hepa-filter-app-steuerung-nachtlicht-cadr-400-m3h-bis-83-m2-w5302300-fur-9999-eur-bei-amazon-2884623",
   "https://www.mydealz.de/deals/anker-solix-solarbank-4-e5000-pro-mit-smart-meter-gen-2-solarspeicher-5024kwh-2884621",
   "https://www.mydealz.de/deals/naturstrom-130eur-startguthaben-uber-futurebens-bei-neuabschluss-2884617",
   "https://www.mydealz.de/deals/cb-adidas-dfb-125-jahre-anniversary-jubilaumstrikot-kinder-2025-kurzarm-2884620",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/fintiso-8-inch-damascus-chef-knife-67-layer-steel-with-full-tang-g10-handle-and-gift-box-5051002",
   "https://www.hotukdeals.com/deals/starrybot-portable-carpet-cleaner-5051001",
   "https://www.hotukdeals.com/deals/samsung-smart-tv-43-inch-5051000",
-  "https://www.hotukdeals.com/deals/breville-barista-slimline-espresso-machine-integrated-milk-frother-5050999"
+  "https://www.hotukdeals.com/deals/breville-barista-slimline-espresso-machine-integrated-milk-frother-5050999",
+  "https://www.mydealz.de/deals/penny-milprima-haltbare-fettarme-milch-15-12-1-liter-071-eurl-2884888",
+  "https://www.dealabs.com/bons-plans/chargeur-secteur-samsung-60w-usb-c-via-odr-20eur-3473872",
+  "https://www.dealabs.com/bons-plans/brosse-a-dents-electrique-oral-b-io-2-avec-1-brossette-de-rechange-rose-3473870",
+  "https://www.hotukdeals.com/deals/guinness-hoodies-ps10-at-primark-5051009",
+  "https://www.hotukdeals.com/deals/nintendo-samsung-microsd-express-card-for-nintendo-switch-2-5051008",
+  "https://www.hotukdeals.com/deals/panasonic-40-s45c-full-hd-led-smart-tv-tivo-freely-streaming-2026-5051007"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795882643.4823956,
-  "ebay": 1795882329.1523657
+  "ebay": 1795883376.062934
  },
  "ebay_seen": {
   "187110721591": 139.1,
