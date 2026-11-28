@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-28T16:18:57+00:00"
+   "checked": "2026-11-28T16:51:18+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-28T16:18:37+00:00"
+   "checked": "2026-11-28T16:52:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-28T16:19:26+00:00"
+   "checked": "2026-11-28T16:51:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,56 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-28T16:19:15+00:00"
+   "checked": "2026-11-28T16:50:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-28T16:18:23+00:00"
+   "checked": "2026-11-28T16:52:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-28T16:17:35+00:00"
+   "checked": "2026-11-28T16:51:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-28T16:17:53+00:00"
+   "checked": "2026-11-28T16:51:34+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/alpro-bebida-vegetal-de-avellana-8x1l-2094786",
-  "https://www.chollometro.com/ofertas/patinete-electrico-xiaomi-6-ultra-2094790",
-  "https://nl.pepper.com/aanbiedingen/mova-aeroglass-af20-pro-glazen-airfryer-4-l-25-l-430062",
-  "https://nl.pepper.com/aanbiedingen/lego-ideas-21369-the-x-files-the-truth-is-out-there-voor-eur15999-all-time-low-at-legocom-430064",
-  "https://nl.pepper.com/aanbiedingen/philips-2000-series-xb214009-zakloos-850w-13-liter-cyclonisch-430063",
-  "https://www.hotukdeals.com/deals/valor-mortis-ps5-xbox-series-x-5050653",
-  "https://www.mydealz.de/deals/glenfiddich-18-jahre-single-malt-scotch-whisky-07l-40-prime-spar-abo-5806eur-bei-5-spar-abos-2884631",
-  "https://www.mydealz.de/deals/philips-sonicare-next-gen-diamondclean-9900-dunkelblau-hx981398-2884630",
-  "https://www.mydealz.de/deals/adidas-dfb-anniversary-trikot-cb-2884628",
-  "https://www.dealabs.com/bons-plans/entree-1-jour-adulte-ou-enfant-au-parc-la-recre-des-3-cures-valable-jusquau-30-juin-2027-milizac-guipronvel-29-3473510",
-  "https://www.dealabs.com/bons-plans/idf-tv-lg-oled55c64la-55-4k-ultra-hd-oled-120-hz-webos-26-3473508",
-  "https://www.dealabs.com/bons-plans/paire-de-jbl-stage1-gen2-52f-harman-en-130-et-165mm-3473507",
-  "https://www.dealabs.com/bons-plans/casque-sans-fil-apple-airpods-max-usb-c-reduction-de-bruit-active-pro-audio-spatial-bluetooth-50-minuit-3473503",
-  "https://www.chollometro.com/ofertas/braun-series-7-afeitadora-electrica-hombre-72-n1200si-negro-2094805",
-  "https://www.chollometro.com/ofertas/hibron-zte-luz-emergencia-baliza-v16-homologada-dgt-con-geolocalizacion-baliza-coche-conectada-dgt-30-datos-incluidos-hasta-102040-2094804",
-  "https://www.chollometro.com/ofertas/springfield-parka-camuflaje-cuello-contraste-2094803",
-  "https://www.chollometro.com/ofertas/trust-bayo-raton-vertical-inalambrico-bluetooth-rf-24ghz-en-blanco-o-en-negro-2094802",
-  "https://www.chollometro.com/ofertas/samsung-tv-27-the-movingstyle-lsm7f-qhd-touch-interaction-con-pantalla-portatil-2025-white-2094801",
-  "https://www.chollometro.com/ofertas/milano-abrigo-acolchado-con-capucha-2094800",
-  "https://www.chollometro.com/ofertas/huevos-de-golosina-vidal-golosinas-rellenolas-795-g-sabor-fresa-y-nata-sin-gluten-aprox-75-unidades-suscribete-y-ahorra-cupon-15-2094798",
-  "https://nl.pepper.com/aanbiedingen/google-pixel-11-512gb-glacierfrost-voor-eur70470-incl-verzending-at-amazones-430066",
-  "https://nl.pepper.com/aanbiedingen/app-comfee-vrijstaande-vaatwasser-met-14-couverts-8-wasprogrammas-430065",
-  "https://www.hotukdeals.com/deals/priorities-fourth-wing-edition-game-english-version-5050657",
-  "https://www.hotukdeals.com/deals/hisense-rq5p470smie-wifi-connected-american-fridge-freezer-cross-door-with-water-dispenser-no-frost-482-liters-stainless-steel-5050656",
-  "https://www.hotukdeals.com/deals/usaopoly-flip-7-the-ultimate-push-your-luck-card-game-brilliant-social-fun-for-family-friends-parties-travel-5050655",
   "https://www.hotukdeals.com/deals/z-man-games-pandemic-the-intense-cooperative-strategy-game-race-against-time-5050654",
   "https://www.mydealz.de/deals/assassins-creed-black-flag-resynced-pc-ubisoft-connect-2884632",
   "https://www.mydealz.de/deals/hornbach-tpg-durch-amazon-einhell-akku-ast-kettensage-ge-ps-1815-li-bl-solo-mit-tiefpreisgar-bei-hornbachda-kein-marketplaceanbieter-2884635",
@@ -1558,7 +1533,32 @@
   "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-sans-fil-logitech-mk250-bluetooth-via-1499eur-sur-la-carte-auchan-3473885",
   "https://www.dealabs.com/bons-plans/manette-sony-playstation-ps5-dualsense-edge-noir-3473880",
   "https://www.dealabs.com/bons-plans/climatiseur-split-mobile-reversible-portasplit-midea-par-optimea-3473867",
-  "https://www.hotukdeals.com/deals/lechuza-cubico-premium-40-self-watering-planter-high-gloss-taupe-18215-5051014"
+  "https://www.hotukdeals.com/deals/lechuza-cubico-premium-40-self-watering-planter-high-gloss-taupe-18215-5051014",
+  "https://www.mydealz.de/deals/blaupunkt-frankfurt-rcm-82-dab-youngtimer-autoradio-90er-jahre-2884896",
+  "https://www.mydealz.de/deals/bauhaus-fein-multimaster-amm-700-max-black-edition-mit-l-boxx-zubehor-ohne-akkulader-199-eur-inkl-versand-2884895",
+  "https://www.dealabs.com/bons-plans/montre-citizen-bi5110-54e-3473893",
+  "https://www.dealabs.com/bons-plans/pc-portable-asus-zenbook-14-ux3480qa-3473892",
+  "https://www.dealabs.com/bons-plans/dreame-robot-tondeuse-a3-awd-pro-3500-3473891",
+  "https://www.dealabs.com/bons-plans/tv-lg-oled77c64la-77-4k-oled-evo-120-hz-dolby-atmos-processeur-a11-ai-3473890",
+  "https://www.dealabs.com/bons-plans/calendrier-de-lavent-harry-potter-chaussettes-calendrier-de-lavent-taille-39-42-3473889",
+  "https://www.dealabs.com/bons-plans/dreame-l50-ultra-ae-robot-aspirateur-laveur-3473888",
+  "https://www.chollometro.com/ofertas/osram-enchufe-smart-wifi-con-matter-compatible-con-alexa-2095436",
+  "https://www.chollometro.com/ofertas/6-x-calvo-atun-claro-al-natural-3-x-80g-2095434",
+  "https://www.chollometro.com/ofertas/songmics-comoda-para-dormitorio-5-cajones-iluminacion-led-ajustable-2095432",
+  "https://www.chollometro.com/ofertas/reebok-glide-ripple-clip-zapatillas-de-runningunisex-ninos-2095430",
+  "https://www.chollometro.com/ofertas/bgs-1745-juego-de-llaves-de-estrella-dobles-abiertas-8-x-9-18-x-19-mm-6-piezas-2095429",
+  "https://www.chollometro.com/ofertas/fossil-scarlette-reloj-para-mujer-34-mm-mecanismo-de-cuarzo-con-tres-manecillas-y-fecha-y-correa-de-acero-inoxidable-2095428",
+  "https://www.chollometro.com/ofertas/coleccion-boxer-dragon-ball-super-2095427",
+  "https://www.chollometro.com/ofertas/songmics-cesto-de-la-ropa-sucia-con-tapa-72-l-cesta-de-lavanderia-de-bambu-plegable-con-bolsa-lavable-extraible-2095426",
+  "https://www.chollometro.com/ofertas/tarjeta-regalo-meta-quest-tambien-disponible-la-de-100-al-precio-de-85eur-2095425",
+  "https://www.chollometro.com/ofertas/la-colina-de-la-hamburguesa-blu-ray-1987-hamburger-hill-2095424",
+  "https://www.chollometro.com/ofertas/voll-damm-cerveza-pack-de-24-2095423",
+  "https://www.chollometro.com/ofertas/unykach-caja-de-ordenador-atx-caviar-8k-pro-gran-capacidad-2095422",
+  "https://www.hotukdeals.com/deals/beldray-spot-lift-pro-carpet-cleaner-5051020",
+  "https://www.hotukdeals.com/deals/kyra-alessy-distortion-a-dark-contemporary-romance-den-of-deception-book-1-kindle-edition-5051019",
+  "https://www.hotukdeals.com/deals/masterclass-900g2lb-non-stick-loaf-tin-5051017",
+  "https://www.hotukdeals.com/deals/ea-sports-fc-25-standard-edition-ps5-videogame-english-5051016",
+  "https://www.hotukdeals.com/deals/foldable-solar-panel-portable-6-fold-solar-panels-charger-usb-5v-dc-full-time-power-solar-panel-choice-with-code-bodhi-store-5051015"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795882643.4823956,
+  "geizhals": 1795884614.8006184,
   "ebay": 1795884300.289891
  },
  "ebay_seen": {
