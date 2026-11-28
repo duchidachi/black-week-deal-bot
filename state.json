@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/monitor-dell-alienware-aw2725d-27-qd-oled-qhd-2560x1440p-280hz-g-sync-freesync-premium-hdr-2094797",
-  "https://www.chollometro.com/ofertas/cafetera-superautomatica-delonghi-dinamica-ecam35035w-por-37990eur-minimo-30-dias-43990eur-en-delonghi-2094796",
-  "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-coosur-5l1745eur-la-garrafa-anadiendo-2-349eurlitro-2094795",
-  "https://www.chollometro.com/ofertas/old-spice-rockstar-desodorante-en-barra-para-hombre-sin-aluminio-6x50ml-2094793",
-  "https://www.chollometro.com/ofertas/stoense-alfombra-pelo-corto-beige-170x240-cm-disponible-mas-colores-2094791",
-  "https://www.chollometro.com/ofertas/leatherman-raptor-rescue-2094789",
-  "https://www.chollometro.com/ofertas/tissot-t-classic-automatic-green-dial-unisex-watch-2094788",
   "https://www.chollometro.com/ofertas/alpro-bebida-vegetal-de-avellana-8x1l-2094786",
   "https://www.chollometro.com/ofertas/patinete-electrico-xiaomi-6-ultra-2094790",
   "https://nl.pepper.com/aanbiedingen/mova-aeroglass-af20-pro-glazen-airfryer-4-l-25-l-430062",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/peugeot-paris-moulin-a-poivre-uselect-bois-laque-noir-57-x-57-x-18-cm-3473878",
   "https://www.hotukdeals.com/deals/jsdsolar-100w-portable-solar-power-station-generator-output-ac-220v-possible-30-tcb-with-code-jsdsolar-official-store-5051013",
   "https://www.hotukdeals.com/deals/bowers-wilkins-px7-s3-white-ps299-5051012",
-  "https://www.hotukdeals.com/deals/panasonic-rp-tcm225dek-usb-c-earbuds-in-ear-earbuds-wired-headphones-with-built-in-microphone-control-powerful-bass-5051011"
+  "https://www.hotukdeals.com/deals/panasonic-rp-tcm225dek-usb-c-earbuds-in-ear-earbuds-wired-headphones-with-built-in-microphone-control-powerful-bass-5051011",
+  "https://www.preisjaeger.at/deals/semmmering-hirschenkogel-50-auf-die-liftkarten-am-1dezember-373675",
+  "https://www.dealabs.com/bons-plans/boite-a-montres-esmara-trois-varietes-disponibles-3473887",
+  "https://www.dealabs.com/bons-plans/lg-oled77c6elb-2026-tv-oled-4k-195cm-evo-3473886",
+  "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-sans-fil-logitech-mk250-bluetooth-via-1499eur-sur-la-carte-auchan-3473885",
+  "https://www.dealabs.com/bons-plans/manette-sony-playstation-ps5-dualsense-edge-noir-3473880",
+  "https://www.dealabs.com/bons-plans/climatiseur-split-mobile-reversible-portasplit-midea-par-optimea-3473867",
+  "https://www.hotukdeals.com/deals/lechuza-cubico-premium-40-self-watering-planter-high-gloss-taupe-18215-5051014"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795882643.4823956,
-  "ebay": 1795883376.062934
+  "ebay": 1795884300.289891
  },
  "ebay_seen": {
   "187110721591": 139.1,
