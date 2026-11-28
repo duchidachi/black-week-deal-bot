@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-28T13:33:24+00:00"
+   "checked": "2026-11-28T14:06:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-28T13:35:05+00:00"
+   "checked": "2026-11-28T14:07:02+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-28T13:34:18+00:00"
+   "checked": "2026-11-28T14:07:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-28T13:34:02+00:00"
+   "checked": "2026-11-28T14:08:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-28T13:34:45+00:00"
+   "checked": "2026-11-28T14:06:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-28T13:34:31+00:00"
+   "checked": "2026-11-28T14:06:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-28T13:33:44+00:00"
+   "checked": "2026-11-28T14:07:47+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mould-king-13112-ferngesteuerter-raupenbagger-mit-app-steuerung-1830-teile-2884540",
-  "https://www.mydealz.de/deals/nintendo-eshop-kao-the-kangaroo-fur-nintendo-switch-zaf-276eur-jpn-291eur-2843822",
-  "https://www.mydealz.de/deals/manor-lords-gog-2843606",
-  "https://www.mydealz.de/deals/gog-chorus-weltraum-shooter-mit-drift-fahigkeiten-action-adventure-deutscher-videospielpreis-2876990",
-  "https://www.mydealz.de/deals/echoes-of-the-end-enhanced-edition-gog-und-auch-steam-2877359",
-  "https://www.mydealz.de/deals/25-fach-payback-at-aliexpress-125-cashback-2884532",
-  "https://www.preisjaeger.at/deals/lidl-isi-einweg-sahnekapseln-10er-packung-373629",
-  "https://www.dealabs.com/bons-plans/ringconn-gen-2-smart-ring-suivi-de-lapnee-du-sommeil-inedit-12-jours-dautonomie-suivi-sommeil-sans-abonnement-iosandroid-3473354",
-  "https://www.dealabs.com/bons-plans/ps-5-3473351",
-  "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-via-paypal-3473350",
-  "https://www.dealabs.com/bons-plans/pochette-de-transport-et-protection-decran-pour-nintendo-switch-oled-edition-splatoon-3-3473349",
   "https://www.dealabs.com/bons-plans/jeu-de-societe-7-wonders-architects-via-12eur-sur-carte-fidelite-3473322",
   "https://www.dealabs.com/bons-plans/panasonic-tv-led-full-hd-40-pouces-s45c-smart-tv-tivo-streaming-2026-ai-colour-engine-hdr-bright-panel-dolby-audio-sound-mode-tivo-3473348",
   "https://www.dealabs.com/bons-plans/classic-m3-watch-face-gratuit-sur-android-dematerialise-3473347",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/sony-wh-1000xm6-con-cancelacion-de-ruido-azul-hi-res-30h-autonomia-2095174",
   "https://www.chollometro.com/ofertas/diorama-console-heroes-street-fighter-2095173",
   "https://www.chollometro.com/ofertas/loreal-paris-revitalift-clasico-serum-reparador-con-pro-retinol-30ml-2095171",
-  "https://www.chollometro.com/ofertas/la-mulana-1-2-nintendo-switch-fisico-2095172"
+  "https://www.chollometro.com/ofertas/la-mulana-1-2-nintendo-switch-fisico-2095172",
+  "https://www.mydealz.de/deals/sigma-15mm-f14-dc-contemporary-sony-e-mount-aps-c-objektiv-2884820",
+  "https://www.mydealz.de/deals/apple-watch-series-12-gps-aluminium-46-mm-46-mm-schwarz-2884819",
+  "https://www.mydealz.de/deals/cb-fur-uns-shop-bosch-kuchenmaschine-serie-4-2884818",
+  "https://www.mydealz.de/deals/30-tagesgeld-fur-4-monate-garantiert-easybank-2884817",
+  "https://www.dealabs.com/bons-plans/valor-mortis-sur-ps5-3473748",
+  "https://www.dealabs.com/bons-plans/selection-de-lego-en-promotion-ex-lego-80119-tableau-vivant-le-galop-des-chevaux-1650-pieces-2-minifigurines-3473731",
+  "https://www.chollometro.com/ofertas/jata-jecg2703-cocina-de-gas-portatil-3-quemadores-2095177",
+  "https://nl.pepper.com/aanbiedingen/tot-60-korting-op-rugzakken-en-tassen-oa-eastpak-back-to-work-fjallraven-kanken-laptop-17-en-eastpak-pinnacle-430102",
+  "https://nl.pepper.com/aanbiedingen/victorinox-swiss-classic-ontbijtmessenset-2-stuks-amazon-430108",
+  "https://www.hotukdeals.com/deals/rainbow-high-my-fashion-style-doll-bella-28cm-pink-fashion-doll-with-statement-outfit-and-stylish-handbag-play-posable-5050878",
+  "https://www.hotukdeals.com/deals/half-price-bath-body-works-hand-soaps-259ml-20-scents-free-next-day-click-collect-5050877"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795872776.0556533,
+  "geizhals": 1795874752.8050475,
   "ebay": 1795874438.106941
  },
  "ebay_seen": {
