@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-28T16:51:18+00:00"
+   "checked": "2026-11-28T17:23:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-28T16:52:22+00:00"
+   "checked": "2026-11-28T17:23:28+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-28T16:51:03+00:00"
+   "checked": "2026-11-28T17:25:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-28T16:50:35+00:00"
+   "checked": "2026-11-28T17:24:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-28T16:52:11+00:00"
+   "checked": "2026-11-28T17:25:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-28T16:51:52+00:00"
+   "checked": "2026-11-28T17:24:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-28T16:51:34+00:00"
+   "checked": "2026-11-28T17:24:54+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/quiksilver-decades-gorro-para-nino-2094842",
-  "https://www.chollometro.com/ofertas/puma-zapatillas-cilia-mode-mujer-silver-mist-haute-tropic-white-tallas-37-38-385-2094840",
-  "https://www.chollometro.com/ofertas/lg-75mrgb88b6a-smart-tv-mrgb-ai-75-4k-sin-reflejos-94-2026-mini-rgb-webos-26-procesador-a8-ai-gen3-vrr-144hz-dolby-vision-y-atmos-2094839",
-  "https://www.chollometro.com/ofertas/levoit-humidificador-23db-sin-bpa-classic-160-blanco-humidificador-bebes-25l-hasta-25h-boquilla-360-apagado-automatico-2094836",
-  "https://www.chollometro.com/ofertas/lexibook-star-wars-grogu-auriculares-bluetooth-hpbt015swlxb-2094835",
-  "https://www.mydealz.de/deals/ortlieb-vario-lite-ql21-in-petrol-wasserdicht-quick-lock-21-mit-rollverschluss-22-liter-volumen-rucksack-gewicht-1185-g-2884652",
-  "https://www.mydealz.de/deals/rosle-gastro-spitz-sieb-25cm-2884651",
-  "https://www.mydealz.de/deals/ryobi-one-akku-high-energy-rb18120t-wieder-verfugbar-2884650",
-  "https://www.mydealz.de/deals/skoda-elroq-85-selection286ps5-jahre100000km-garantie576-km-wltp19raderruckfahrkamerashz-uvmeu-bestellfahrzeug-mit-tz-2862121",
-  "https://www.mydealz.de/deals/yaheetech-schiebetursystem-183cm-komplett-set-laufschiene-aus-karbonstahl-100-kg-tragkraft-prime-2884649",
-  "https://www.mydealz.de/deals/hollister-ultra-low-rise-flare-jeans-mit-schnurung-2884648",
-  "https://www.dealabs.com/bons-plans/masque-tactique-bleu-xshot-de-zuru-blue-mask-3473529",
-  "https://www.dealabs.com/bons-plans/cardigan-a-capuche-tricote-snoozle-passenger-3473541",
-  "https://www.dealabs.com/bons-plans/selection-de-t-shirts-nike-club-dt-en-promotion-ex-noir-tailles-du-s-au-xl-3473540",
   "https://www.dealabs.com/bons-plans/manette-sans-fil-dualsense-edition-speciale-icon-blue-pour-ps5-pc-mac-et-mobile-3473539",
   "https://www.chollometro.com/ofertas/the-rogue-prince-of-persia-immortal-edition-ps5-2094849",
   "https://www.chollometro.com/ofertas/kelloggs-pokemon-cereal-de-trigo-y-maiz-sabor-a-cacao-350g-paquete-de-2-570eur-con-mas-suscripciones-2094847",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/oppo-reno-16-pro-5g-12512gb-estudiantes-incluye-regalos-2095465",
   "https://nl.pepper.com/aanbiedingen/eufy-s330-4g-outdoor-camera-met-zonnepaneel-4k-430122",
   "https://www.hotukdeals.com/deals/vida-designs-denver-2-drawer-bedside-cabinets-with-plug-sockets-and-usb-charging-green-set-of-2-5051039",
-  "https://www.hotukdeals.com/deals/succebuy-4-pack-chafing-dish-buffet-set-chafer-w4-full-size-pan-possible-30-tcb-with-code-succebuy-appliance-overseas-global-store-5051038"
+  "https://www.hotukdeals.com/deals/succebuy-4-pack-chafing-dish-buffet-set-chafer-w4-full-size-pan-possible-30-tcb-with-code-succebuy-appliance-overseas-global-store-5051038",
+  "https://www.preisjaeger.at/deals/lego-disney-princess-adventskalender-2026-43298-spielzeug-ab-5-jahren-madchen-jungen-24-uberraschungen-373655",
+  "https://www.dealabs.com/bons-plans/selection-de-jeans-levis-511-slim-homme-en-promotion-ex-jean-levis-511-slim-throttle-du-w26-au-w40-3473911",
+  "https://www.dealabs.com/bons-plans/seiko-5-snxs80k1-3473910",
+  "https://www.chollometro.com/ofertas/olaplex-no-9-suero-nutritivo-para-el-cabello-protector-del-calor-90ml-2095484",
+  "https://www.chollometro.com/ofertas/reebok-reebok-ultra-flash-zapatillasunisex-adulto-2095483",
+  "https://www.chollometro.com/ofertas/placa-de-induccion-portatil-evvo-v26-trip-2000w-envio-desde-espana-2095482",
+  "https://www.chollometro.com/ofertas/pack-piratas-del-caribe-1-5-blu-ray-2095481",
+  "https://www.chollometro.com/cupones/cupon-5eur-ikea-valido-en-diciembre-2026-reutilizable-compra-minima-60eur-2095480",
+  "https://www.chollometro.com/ofertas/powerxl-freidora-de-aire-57-litros-grill-12-en-1-con-grill-electrico-multicooker-multifuncion-para-freir-asar-hervir-y-hornear-2095478",
+  "https://www.chollometro.com/ofertas/hahaland-juguetes-bano-bebe-1-ano-juego-de-pesca-magnetico-blando-2095477",
+  "https://www.chollometro.com/ofertas/guantes-quiksilver-hottawa-talla-l-tus-manos-calentitas-2095476",
+  "https://www.hotukdeals.com/deals/garmin-forerunner-970-premium-gps-running-and-triathlon-watch-5051042",
+  "https://www.hotukdeals.com/deals/lubluelu-robot-window-washer-8-layer-safety-protection-home-glass-cleaning-robot-possible-30-tcb-with-code-lubluelu-shop-store-5051041",
+  "https://www.hotukdeals.com/deals/old-jamaica-ginger-beer-soft-drinks-330-ml-pack-of-24-made-with-authentic-and-natural-root-ginger-original-and-best-refreshing-5051040"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795884614.8006184,
+  "geizhals": 1795886591.44297,
   "ebay": 1795886276.981925
  },
  "ebay_seen": {
