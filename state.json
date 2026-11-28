@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/blazing-saddles-4k-ultra-hd-blu-ray-5050759",
-  "https://www.hotukdeals.com/deals/lego-architecture-new-york-city-the-big-apple-21066-5050758",
-  "https://www.mydealz.de/deals/parfumdreams-cb-chanel-allure-homme-edition-blanche-edp-150ml-fur-10095eur-100ml-fur-8520eur-bzw-50ml-fur-5995eur-8510-parfumo-top20-2884750",
-  "https://www.mydealz.de/deals/aliexpress-xiaomi-kompakter-heizlufter-eu-stecker-versand-aus-polen-fur-3167-eur-eff-2502-eur-mit-topcashback-2884749",
-  "https://www.mydealz.de/deals/cb-deal-adidas-adizero-adios-9-neutral-laufschuh-2-farben-40-48-2884747",
-  "https://www.mydealz.de/deals/bei-fressnapf-uber-cb-jetzt-18-rabatt-ab-89eur-einkauf-2884746",
-  "https://www.mydealz.de/deals/tcl-43s5l-qled-tv-schwarz-43-zoll-full-hd-hdr10-android-tv-2026-fur-222-eur-2884740",
-  "https://www.mydealz.de/deals/cosori-turbo-tower-pro-ab-15899-eur-im-tiktok-shop-2884744",
-  "https://www.preisjaeger.at/deals/zgonc-einhell-te-ll-360g-kreuzlinienlaser-373662",
-  "https://www.dealabs.com/bons-plans/wolverine-ps5-carrefour-begles-33-3473642",
-  "https://www.dealabs.com/bons-plans/hkc-24-pouces-144hz-ecran-pc-gamer-full-hd-1920x1080-ips-3473641",
   "https://www.dealabs.com/bons-plans/rx-9070-gre-sapphire-3473640",
   "https://www.chollometro.com/ofertas/kawasaki-ninja-7-hybrid-2094986",
   "https://www.chollometro.com/ofertas/boriken-svalvard-anorak-hombre-tallas-s-y-xl-2095005",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/armani-i-will-100ml-2095624",
   "https://www.chollometro.com/ofertas/tissot-seastar-1000-cronografo-negro-acero-455-mm-t1204171105101-2095623",
   "https://www.chollometro.com/ofertas/transformers-heroes-choca-y-combina-2095622",
-  "https://www.hotukdeals.com/deals/lego-technic-ducati-desmo450-mx-factory-motorcycle-42238-collect-voucher-5051129"
+  "https://www.hotukdeals.com/deals/lego-technic-ducati-desmo450-mx-factory-motorcycle-42238-collect-voucher-5051129",
+  "https://www.mydealz.de/deals/steam-deck-the-saboteur-199eur-open-world-action-adventure-ea-gog-185eur-pc-2884984",
+  "https://www.mydealz.de/deals/laptop-hp-omnibook-5-16-zoll-2884979",
+  "https://www.preisjaeger.at/deals/hervis-mariahilfer-strasse-schliesst-mindestens-50-373661",
+  "https://www.dealabs.com/bons-plans/a-plague-tale-innocence-sur-pc-dematerialise-steam-3474016",
+  "https://www.dealabs.com/bons-plans/denon-platine-vinyle-denon-dp-300f-noir-3474015",
+  "https://www.chollometro.com/ofertas/zapatillas-hummel-slimmer-stadil-low-2095633",
+  "https://www.chollometro.com/ofertas/powera-mando-de-nintendo-switch-pikachu-blush-2095632",
+  "https://www.chollometro.com/ofertas/seiko-prospex-save-the-ocean-antarctica-edicion-especial-automatico-azul-acero-432-mm-srph77k1-2095631",
+  "https://www.chollometro.com/ofertas/garmin-fenix-7s-pro-solar-zafiro-smartwatch-multideporte-30-mm-gps-010-02776-11-2095629",
+  "https://www.hotukdeals.com/deals/dyson-v8-advanced-total-clean-cordless-vacuum-cleaner-refurbished-free-delivery-5051132",
+  "https://www.hotukdeals.com/deals/sonos-era-100-sl-black-or-white-pair-ps10-off-and-free-6-year-warranty-by-signing-up-to-rewards-scheme-5051131"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795894272.5212905,
-  "ebay": 1795894879.0402353
+  "ebay": 1795895801.1559787
  },
  "ebay_seen": {
   "187110721591": 139.1,
