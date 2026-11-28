@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/smeg-emc02-mini-pro-espresso-machine-and-cgf02-grinder-bundle-direct-from-smeg-uk-free-delivery-5050839",
-  "https://www.hotukdeals.com/deals/yankee-candle-mistletoe-5050838",
-  "https://www.hotukdeals.com/deals/jelly-blox-creative-kit-includes-20-blocks-toddler-preschool-building-blocks-kids-can-squeeze-stretch-squish-5050837",
-  "https://www.hotukdeals.com/deals/lego-city-f1-pit-stop-pit-crew-with-ferrari-car-60443-5050836",
-  "https://www.mydealz.de/deals/sony-alpha-7-iv-mit-batteriegriff-vg-c4em-eff-1429eur-nach-cashback-2884793",
-  "https://www.mydealz.de/deals/wera-schraubendreher-satz-phillips-vollisoliert-2884792",
-  "https://www.mydealz.de/deals/roborock-saros-20-set-2884791",
-  "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-ultra-256go-odr200eur-3473706",
-  "https://www.dealabs.com/bons-plans/soda-7up-free-sans-sucre-zero-calorie-pack-6x15l-3473705",
-  "https://www.dealabs.com/bons-plans/netac-nvme-ssd-m2-1-to-nv3000-3473704",
-  "https://www.dealabs.com/bons-plans/produits-under-armour-jusqua-57-3473703",
-  "https://www.dealabs.com/bons-plans/outil-multifonction-thermique-pbk-4-c4-4-en-1-3473675",
-  "https://www.dealabs.com/bons-plans/enceinte-wi-fi-bluetooth-design-bang-olufsen-beosound-emerge-gold-tone-chene-clair-format-livre-67-cm-airplay-2-multiroom-3473700",
   "https://www.dealabs.com/bons-plans/lampe-gifi-3473699",
   "https://www.dealabs.com/bons-plans/fnac-pc-portable-lenovo-yoga-slim-7-14q8x9-145-oled-90-hz-ecran-tactile-copilotpc-snapdragon-x-elite-16go-ddr5-512go-bleu-cosmique-3473698",
   "https://www.chollometro.com/ofertas/sudaderas-jack-jones-hoodie-logo-hoodie-varios-colores-2095117",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/nike-gorra-tech-swoosh-2095719",
   "https://www.hotukdeals.com/deals/french-connection-mens-hooded-puffer-jacket-blackkhakinavy-5051196",
   "https://www.hotukdeals.com/deals/immunity-booster-chewable-vitamin-tablets-for-kids-wellkid-5051195",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-z-fold8-5g-256gb-ps1139-ps5037-advantage-card-points-costs-ps108863-5051194"
+  "https://www.hotukdeals.com/deals/samsung-galaxy-z-fold8-5g-256gb-ps1139-ps5037-advantage-card-points-costs-ps108863-5051194",
+  "https://www.mydealz.de/deals/mira-classics-mira-das-fliegende-haus-staffel-1-horspiel-horbuch-fur-kids-von-3-8-adventskalender-mira-songs-links-im-text-2885051",
+  "https://www.mydealz.de/deals/2-paarcomfort-kniestrumpfe-385-baumwolle-top-fur-vielsteher-lange-arbeitstage-2885050",
+  "https://www.mydealz.de/deals/wenger-carry-on-koffer-handgepack-2885049",
+  "https://www.mydealz.de/deals/penny-carrera-go-autorennbahn-2885048",
+  "https://www.preisjaeger.at/deals/cook-pan-kochgeschirr-set-25-teilig-taupe-of-mind-373658",
+  "https://www.dealabs.com/bons-plans/applique-murale-solaire-a-led-livarno-avec-detecteur-de-mouvement-3474087",
+  "https://www.dealabs.com/bons-plans/new-balance-bb80-sneaker-taille-375-3474088",
+  "https://www.chollometro.com/ofertas/juego-de-58-lapices-de-dibujo-y-bocetossuministros-de-arte-con-cuaderno-de-3-coloresgrafitocarbonherramientas-de-mezcla-adultos-artistas-2095730",
+  "https://www.hotukdeals.com/deals/hallmark-star-wars-mandalorian-jet-pack-ornament-christmas-decoration-5051201",
+  "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
+  "https://www.hotukdeals.com/deals/bench-mens-gaudino-hooded-puffer-jacket-blackcharcoal-5051199",
+  "https://www.hotukdeals.com/deals/lego-harry-potter-book-nook-hogwarts-express-76450-deal-on-purchase-of-2-5051198",
+  "https://www.hotukdeals.com/deals/gabbys-dollhouse-203cm-gabby-doll-5051197"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795901647.6454797,
-  "ebay": 1795902266.6695096
+  "ebay": 1795903188.223221
  },
  "ebay_seen": {
   "187110721591": 139.1,
