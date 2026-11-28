@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-28T15:13:15+00:00"
+   "checked": "2026-11-28T15:45:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-28T15:13:46+00:00"
+   "checked": "2026-11-28T15:46:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-28T15:12:42+00:00"
+   "checked": "2026-11-28T15:45:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,54 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-28T15:12:59+00:00"
+   "checked": "2026-11-28T15:46:34+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-28T15:12:23+00:00"
+   "checked": "2026-11-28T15:46:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-28T15:11:53+00:00"
+   "checked": "2026-11-28T15:45:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-28T15:13:32+00:00"
+   "checked": "2026-11-28T15:44:49+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sneakers-jordan-montantes-air-1-mid-se-tailles-375-38-385-3473451",
-  "https://www.dealabs.com/bons-plans/tricycle-evolutif-6en1-kinderkraft-aveo-2-pro-3473449",
-  "https://www.dealabs.com/bons-plans/stabilisateur-smallrig-4121-tout-en-un-pour-video-vendeur-tiers-3473450",
-  "https://www.dealabs.com/bons-plans/superman-5-films-blu-ray-3473428",
-  "https://www.chollometro.com/ofertas/outlander-serie-completa-blu-ray-2094712",
-  "https://www.chollometro.com/ofertas/hawkers-gafas-de-sol-one-polarized-para-hombre-y-mujer-oferta-en-todos-sus-modelos-2094711",
-  "https://www.chollometro.com/ofertas/newskill-kitsune-v2-2094709",
-  "https://www.chollometro.com/ofertas/nike-shox-r4-brazil-2094706",
-  "https://www.chollometro.com/ofertas/pack-blu-ray-el-origen-del-planeta-de-los-simiosel-amanecer-del-planeta-de-los-simiosla-guerra-del-planeta-de-los-simios-2094707",
-  "https://www.chollometro.com/ofertas/sneakers-nike-metcon-10-foam-cushlon-2094705",
-  "https://www.chollometro.com/ofertas/jack-jones-pantalones-chinos-2-pack-2094704",
-  "https://nl.pepper.com/aanbiedingen/bigbank-tijdelijk-335-rente-bij-openen-vrij-opneembare-spaarrekening-430050",
-  "https://www.hotukdeals.com/deals/cataclean-hybrid-catalytic-cleaner-500ml-lowers-emissions-saves-fuel-cat008-5050618",
-  "https://www.hotukdeals.com/deals/lana-pecherczyk-the-longing-of-lone-wolves-a-spicy-fated-mates-romantasy-fae-guardians-book-1-kindle-edition-5050617",
-  "https://www.hotukdeals.com/deals/mag-coreliquid-a13-360-5050616",
-  "https://www.mydealz.de/deals/scheppach-csp560s-benzinkettensage-mit-schutzbrille-und-gehorschutz-2884605",
-  "https://www.mydealz.de/gutscheine/jetzt-sparen-klicken-sie-auf-den-amazon-coupon-auf-der-seite-um-50-eur-rabatt-zu-erhalten-2884600",
-  "https://www.dealabs.com/bons-plans/chococervo-calendrier-de-lavent-denigmes-chococervofr-3473447",
-  "https://www.dealabs.com/bons-plans/facom-006070-detergent-systeme-anti-pollution-diesel-7-en-1-nettoyant-injecteurs-egr-turbo-fap-formule-pro-1l-3473456",
-  "https://www.dealabs.com/bons-plans/vinyle-2lp-the-rolling-stones-voodoo-lounge-30th-anniversary-edition-double-vinyle-couleur-rouge-jaune-tirage-limite-3473461",
-  "https://www.dealabs.com/bons-plans/sneakers-air-jordan1-mid-se-tailles-37538-385-3473460",
-  "https://www.dealabs.com/bons-plans/vinyle-2lp-michel-polnareff-la-tournee-historique-picture-disc-3473458",
-  "https://www.dealabs.com/bons-plans/imprimante-tout-en-un-hp-deskjet-4330-6-mois-instant-ink-gratuits-via-odr-3473457",
   "https://www.dealabs.com/bons-plans/appareil-photo-hybride-sony-alpha-a7-v-kit-28-70mm-ii-3473455",
   "https://www.dealabs.com/bons-plans/filament-pla-creality-8-pour-6-3473453",
   "https://www.chollometro.com/ofertas/calvin-klein-camiseta-de-manga-corta-hombre-nyc-graphic-con-logotipo-blanco-brilliant-white-2094725",
@@ -1558,7 +1535,30 @@
   "https://www.hotukdeals.com/deals/cuisinart-104l-dual-zone-air-fryer-with-2-x-52l-drawers-pfas-free-black-5050960",
   "https://www.hotukdeals.com/deals/5000btu-portable-air-conditioning-unit-pell0059-pre-order-for-april-or-ps13459-if-you-buy-3-or-more-5050959",
   "https://www.hotukdeals.com/deals/apple-iphone-18-pro-256gb-sim-free-mobile-phone-5050958",
-  "https://www.hotukdeals.com/deals/6-bottle-of-bollinger-ps202-5050957"
+  "https://www.hotukdeals.com/deals/6-bottle-of-bollinger-ps202-5050957",
+  "https://www.mydealz.de/deals/cube-agree-c62-pro-ultegra-di2-carbon-rennrad-carbon-lrs-50mm-81-kg-2026-cb-2871311",
+  "https://www.mydealz.de/deals/bplatz-nusuk-fawah-eau-de-parfum-80-ml-2884872",
+  "https://www.mydealz.de/deals/pokemon-pluschfiguren-fur-990eur-bei-aldi-sud-2884873",
+  "https://www.mydealz.de/deals/10-paar-unisex-alltagssocken-aus-77-baumwolle-bequem-formstabil-mit-verstarkter-ferse-2884871",
+  "https://www.dealabs.com/bons-plans/ugears-star-wars-millennium-falcon-faucon-millenium-puzzle-3d-en-bois-maquette-a-monter-1-235-pieces-led-hyperdrive-3473832",
+  "https://www.dealabs.com/bons-plans/rfactor-2-steam-3473830",
+  "https://www.dealabs.com/bons-plans/nettoyeur-de-terrasse-pcl-6-300-mm-10-bar-03-kw-3473829",
+  "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-ultra-3473821",
+  "https://www.chollometro.com/ofertas/pala-de-padel-black-crown-patron-gold-de-carbono-12k-por-8882-eur-2095352",
+  "https://www.chollometro.com/ofertas/sandisk-256gb-gameplay-tarjeta-microsd-para-dispositivos-de-juego-moviles-y-consolas-portatiles-hasta-190-mbs-2095356",
+  "https://www.chollometro.com/ofertas/funda-protectora-dura-gxtrust-para-nintendo-switch-2-azul-estuche-rigido-4-joy-cons-y-12-cartuchos-de-juego-2095355",
+  "https://www.chollometro.com/ofertas/oral-b-vitality-pro-cepillo-de-dientes-electrico-1-cabezal-desde-espana-2095354",
+  "https://www.chollometro.com/ofertas/nuevo-lekue-estuche-de-vapor-cristal-2-personas-por-2546eur-en-culinarium-recogida-en-tienda-gratuita-2095351",
+  "https://www.chollometro.com/ofertas/kodak-step-impresora-de-fotos-instantanea-para-smartphone-mini-portatil-inalambrica-en-color-fotos-adhesivas-zink-2x3-2095350",
+  "https://www.chollometro.com/ofertas/columbia-konos-trs-outdry-zapatillas-de-senderismo-y-trekking-tallas-46-45-445-44-41-y-405-2095348",
+  "https://www.chollometro.com/ofertas/pcsteam-batman-arkham-collection-global-2095347",
+  "https://www.chollometro.com/ofertas/asics-patriot-14-sneakerhombre-2095346",
+  "https://www.hotukdeals.com/deals/under-armour-unisex-50-small-duffle-bag-5050971",
+  "https://www.hotukdeals.com/deals/10000btu-portable-air-conditioning-unit-with-heat-function-white-pell0529-ps24222-pre-order-april-delivery-or-ps22204-if-buy-3-or-more-5050970",
+  "https://www.hotukdeals.com/deals/hychika-screwdriver-set-30-pcs-screw-driver-set-5050969",
+  "https://www.hotukdeals.com/deals/msi-geforce-rtx-5060-ti-8g-gaming-trio-oc-graphics-card-rtx-5060-ti-gpu-sold-by-amazon-resale-used-very-good-condition-5050968",
+  "https://www.hotukdeals.com/deals/air-pro-4-in-1-portable-air-conditioner-9000-btu-smart-wifi-remote-control-5050967",
+  "https://www.hotukdeals.com/deals/7000btu-portable-air-conditioning-unit-pell0060-ps18113-or-16832-if-you-buy-3-or-more-pre-order-april-delivery-5050966"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795878696.9479234,
+  "geizhals": 1795880674.6480045,
   "ebay": 1795880360.188802
  },
  "ebay_seen": {
@@ -1736,7 +1736,8 @@
   "https://www.mydealz.de/deals/manor-lords-gog-2843606",
   "https://www.mydealz.de/deals/primesparabo-pfandfehler-6x-red-bull-energy-drink-250ml-mit-in-game-code-fur-ea-sports-fc-2027-effektiv-069-eur-dose-2881396",
   "https://www.mydealz.de/deals/tcl-75p8k-189-cm-75-qled-tv-2866639",
-  "https://www.mydealz.de/deals/gartenhaus-sale-bei-holzland-becker-versch-gartenhauser-im-abverkauf-zb-gartenhaus-blockbohlenhaus-mit-3m-anbau-1749eur-2846227"
+  "https://www.mydealz.de/deals/gartenhaus-sale-bei-holzland-becker-versch-gartenhauser-im-abverkauf-zb-gartenhaus-blockbohlenhaus-mit-3m-anbau-1749eur-2846227",
+  "https://www.mydealz.de/deals/cube-agree-c62-pro-ultegra-di2-carbon-rennrad-carbon-lrs-50mm-81-kg-2026-cb-2871311"
  ],
  "geizhals": {}
 }
