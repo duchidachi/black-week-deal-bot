@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/2-x-sol-de-janeiro-hydrating-jet-set-5050901",
-  "https://www.hotukdeals.com/deals/homefront-king-size-dual-control-electric-blanket-fitted-heated-mattress-cover-203-x-152cm-5050900",
-  "https://www.mydealz.de/deals/revell-modellbausatz-wiesel-2-flugabwehr-fuhrungsfahrzeug-der-bundeswehr-im-massstab-135-2884835",
-  "https://www.mydealz.de/deals/aidabella-fur-alleinreisende-14-nachte-abbis-la-romana-innenkabine-allein-2420eur-nur-12-aufpreis-2003-03042027-2884834",
-  "https://www.preisjaeger.at/deals/obi-500eur-bonusguthaben-ab-5000eur-aller-einkaufe-innerhalb-von-6-monaten-373671",
-  "https://www.dealabs.com/bons-plans/perceuse-visseuse-a-percussion-makita-hp488daex1-18v-42-nm-2-batteries-chargeur-accessoires-vendeur-tiers-3473776",
-  "https://www.dealabs.com/bons-plans/liquidation-totale-gemo-74100-annemasse-3473772",
-  "https://www.dealabs.com/bons-plans/enceinte-connectee-jbl-partybox-stage-320-240w-rms-ipx4-led-18h-dautonomie-30eur-offerts-en-carte-cadeau-3473778",
   "https://www.dealabs.com/bons-plans/lenovo-legion-24-1r-ecran-gaming-24-pouces-fhd-ips-280hz-05ms-3473777",
   "https://www.chollometro.com/ofertas/pantalon-tecnico-izas-rhune-w-mount-stretch-repelente-al-agua-2095222",
   "https://www.chollometro.com/ofertas/lexibook-despertador-simba-con-luz-nocturna-rl800an-sonidos-y-melodias-pantalla-lcd-retroiluminada-luminosa-funcion-de-repeticion-2095221",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/days-gone-3474170",
   "https://www.chollometro.com/ofertas/givenchy-gentleman-reserve-privee-100ml-eau-de-parfum-para-hombre-mismo-precio-en-druni-2095809",
   "https://www.chollometro.com/ofertas/quid-vajilla-de-ps-poliestireno-sunset-30-piezas-para-6-personas-2095808",
-  "https://nl.pepper.com/aanbiedingen/hugo-boss-boss-bottled-infinite-eau-de-parfum-100ml-heren-430144"
+  "https://nl.pepper.com/aanbiedingen/hugo-boss-boss-bottled-infinite-eau-de-parfum-100ml-heren-430144",
+  "https://www.mydealz.de/deals/logitech-g-pro-x-se-gaming-headset-mit-mikrofon-2885100",
+  "https://www.mydealz.de/deals/nintendo-eshop-moving-out-249eur-nintendo-switch-co-op-zaf-170eur-2885099",
+  "https://www.mydealz.de/deals/asiahorse-nyota-pro-120mm-gehauselufter-2885098",
+  "https://www.chollometro.com/ofertas/emporio-armani-collar-colgante-para-hombre-en-acero-inoxidable-2095815",
+  "https://www.chollometro.com/ofertas/days-gone-2095814",
+  "https://www.chollometro.com/ofertas/funko-bitty-bots-transformers-soundwave-with-rumble-merchandising-oficial-de-actionadventure-2095813",
+  "https://www.chollometro.com/ofertas/philips-hue-play-screen-sync-2095812",
+  "https://www.hotukdeals.com/deals/braun-thermoscan-7-ear-thermometer-5051252"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795909049.2301242,
-  "ebay": 1795908718.2487304
+  "ebay": 1795909656.9457977
  },
  "ebay_seen": {
   "187110721591": 139.1,
