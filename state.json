@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lenovo-700-raton-silencioso-inalambrico-multidispositivo-optico-infrarrojo-receptor-usb-bluetooth-53-dual-ergonomico-ambidiestro-2094810",
-  "https://www.chollometro.com/ofertas/springfield-camiseta-tvboy-grito-2094809",
-  "https://www.chollometro.com/ofertas/corsair-rm1000x-atx-31-pcie-51-fuente-de-alimentacion-1000w-certificacion-80-plus-gold-completamente-modular-modo-zero-rpm-negro-2094808",
-  "https://www.chollometro.com/ofertas/vino-tinto-crianza-doca-rioja-2094807",
-  "https://nl.pepper.com/aanbiedingen/stanley-flip-straw-20-azure-106l-4-dagen-koud-met-ijs-met-levenslange-garantie-amazon-430067",
-  "https://www.hotukdeals.com/deals/star-wars-jedi-survivor-ps5-refurbished-very-good-wcode-sold-by-musicmagpie-shop-5050663",
-  "https://www.hotukdeals.com/deals/stonemaier-games-wingspan-2nd-edition-board-game-relaxing-award-winning-bird-collection-strategy-for-adults-and-families-5050662",
-  "https://www.hotukdeals.com/deals/sony-bravia-5-k55xr55b-55-xr-mini-led-4k-hdr-smart-tv-or-75-ps123210-5-year-warranty-with-dfcblchsdepp-5050661",
-  "https://www.hotukdeals.com/deals/asmodee-dobble-catan-family-quick-card-game-fast-paced-observation-game-5050660",
-  "https://www.hotukdeals.com/deals/sandisk-fifa-world-cup-2026-usbc-flash-drive-128-gb-black-5050659",
-  "https://www.preisjaeger.at/deals/lidl-plus-black-friday-gutschein-popup-373636",
-  "https://www.dealabs.com/bons-plans/boitier-philips-hue-play-hdmi-sync-box-4k-via-remise-au-panier-3473525",
   "https://www.dealabs.com/bons-plans/smartphone-683-redmi-note-17-pro-xiaomi-6256go-15k-120hz-batterie-8340mah-hypercharge-67w-ip68-bleu-ou-noir-via-paypal-3473524",
   "https://www.dealabs.com/bons-plans/nouveaux-clients-jusqua-330eur-offerts-pour-louverture-dun-compte-avec-la-carte-bforzen-80eur-en-virement-et-250eur-en-e-carte-cadeau-3473523",
   "https://www.chollometro.com/ofertas/recopilacion-zapatillas-on-running-todas-al-50-de-descuento-2094818",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/samsung-series-5-ww80cgc04dabeu-ecobubble-with-smartthings-washing-machine-8kg-1400rpm-5051024",
   "https://www.hotukdeals.com/deals/j-rose-and-harrowdean-manor-the-complete-duet-books-12-kindle-edition-5051023",
   "https://www.hotukdeals.com/deals/hape-cook-serve-wooden-cooking-playset-with-pot-pan-and-accessories-ages-3-5051022",
-  "https://www.hotukdeals.com/deals/masterclass-pestle-and-mortar-non-porous-granite-mortar-and-pestle-set-12-x-9-cm-grey-5051021"
+  "https://www.hotukdeals.com/deals/masterclass-pestle-and-mortar-non-porous-granite-mortar-and-pestle-set-12-x-9-cm-grey-5051021",
+  "https://www.mydealz.de/deals/lokal-playstation-5-disk-1-tb-2884902",
+  "https://www.dealabs.com/bons-plans/alimentation-pc-gigabyte-gp-ud1000gm-pg5-v2-1000w-80-plus-gold-atx-31-pcie-51-cybenetics-platinum-3473902",
+  "https://www.dealabs.com/bons-plans/robinet-pour-salle-de-bain-roca-3473901",
+  "https://www.dealabs.com/bons-plans/kaiweets-detecteur-de-metaux-version-2026-3473899",
+  "https://www.chollometro.com/ofertas/wmf-multi-taste-airfryer-freidora-de-aire-sin-aceite-42-l-8-programas-preestablecidos-deshidratador-y-grill-pantalla-tactil-2095449",
+  "https://www.chollometro.com/ofertas/pop-funko-marvel-deadpool-2-deadpool-with-baby-legs-2095448",
+  "https://www.chollometro.com/ofertas/lg-f1p1cy2t-lavadora-inteligente-inverter-direct-drive-1100-rpm-17kg-serie-xxl-turbowash-vapor-true-steam-conectividad-wi-fi-thinq-2095446",
+  "https://www.chollometro.com/ofertas/skin-damascus-prototype-gratis-para-halo-campaign-evolved-xbox-ps5-y-pc-digital-2095444",
+  "https://www.chollometro.com/ofertas/lavadora-carga-frontal-con-4990eur-miembros-mimediamarkt-lg-f4wr7009ags-serie-700-9-kg-1400-rpm-14-programas-turbowash3600-inox-2095443",
+  "https://nl.pepper.com/aanbiedingen/sonos-sub-mini-430121",
+  "https://nl.pepper.com/aanbiedingen/dagdeal-nieuw-model-ninja-flexdrawer-airfryer-104-l-blauw-model-af600eu-430120",
+  "https://www.hotukdeals.com/deals/karcher-cleaner-5051028"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795884614.8006184,
-  "ebay": 1795884300.289891
+  "ebay": 1795885352.821937
  },
  "ebay_seen": {
   "187110721591": 139.1,
