@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/enceinte-jbl-charge-6-3473692",
-  "https://www.chollometro.com/ofertas/tommy-jeans-camisetas-de-manga-corta-hombre-pack-de-2-camisetas-2095125",
   "https://www.chollometro.com/ofertas/rio-bravo-blu-ray-john-wayne-2095124",
   "https://www.chollometro.com/ofertas/reloj-polar-grit-x2-2095122",
   "https://www.chollometro.com/ofertas/adidas-balon-de-club-del-bayern-de-munich-2095121",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/power-slave-exhumed-switch-eshop-5051209",
   "https://www.hotukdeals.com/deals/northern-europe-cruise-7-days-from-southampton-ps299-per-adult-no-fly-15-jan-with-code-5051207",
   "https://www.hotukdeals.com/deals/refurbished-bose-ultra-2nd-gen-most-original-colours-5051206",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-official-anti-reflecting-screen-protector-for-galaxy-z-flip6-transparent-5051205"
+  "https://www.hotukdeals.com/deals/samsung-galaxy-official-anti-reflecting-screen-protector-for-galaxy-z-flip6-transparent-5051205",
+  "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
+  "https://www.hotukdeals.com/deals/sharpie-permanent-markers-fine-point-for-bold-details-black-ink-12-marker-pens-5051212"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795903502.5371792,
-  "ebay": 1795903188.223221
+  "ebay": 1795904109.0772796
  },
  "ebay_seen": {
   "187110721591": 139.1,
