@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ecovacs-winbot-w2s-pro-omni-robot-limpiacristales-con-estacion-multifuncion-2096072",
-  "https://www.chollometro.com/ofertas/ufesa-moldeador-de-cabello-pro-glam-silk-6-en-1-revestimiento-ceramico-accesorios-2096071",
-  "https://www.chollometro.com/cupones/codigo-descuento-amazon-fresh-20eur-en-tus-2-primeros-pedidos-10eur-10eur-minimo-50eur-por-pedido-solo-prime-2096070",
-  "https://www.chollometro.com/ofertas/sudadera-deportiva-fc-barcelona-2324-coach-training-verde-2096069",
   "https://www.chollometro.com/ofertas/american-tourister-soundbox-maleta-trolley-grande-67-cm-2096068",
   "https://www.chollometro.com/ofertas/loreal-paris-panorama-mascara-de-pestanas-voluminizadora-bleu-suede-2096067",
   "https://www.chollometro.com/ofertas/crocs-all-terrain-lined-clog-unisex-tallas-36-a-49-2096066",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/polly-pocket-resort-roll-away-playset-large-compact-travel-toy-with-4-dolls-1-vehicle-25-accessories-5051812",
   "https://www.hotukdeals.com/deals/moccamaster-kbg-select-ps207-with-code-quidcotcb-5051810",
   "https://www.hotukdeals.com/deals/new-thule-go-pack-800202-nylon-60l-travel-roof-box-cargo-duffle-bag-5051807",
-  "https://www.hotukdeals.com/deals/moncler-pour-homme-eau-de-parfum-150ml-ps3299-60ml-ps2999-5051809"
+  "https://www.hotukdeals.com/deals/moncler-pour-homme-eau-de-parfum-150ml-ps3299-60ml-ps2999-5051809",
+  "https://www.mydealz.de/deals/clash-of-clans-black-friday-kostenlose-items-2885536",
+  "https://www.dealabs.com/bons-plans/bleu-de-chanel-eau-de-parfum-150-ml-3474722",
+  "https://www.dealabs.com/bons-plans/samsung-z-fold-8-3474719",
+  "https://www.chollometro.com/ofertas/govee-torchiere-lampara-de-pie-led-rgbwwic-control-3-zonas-matter-53-de-descuento-envio-y-devolucion-gratis-en-amazon-2096646"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795975433.444993,
-  "ebay": 1795975114.2261484
+  "ebay": 1795976181.930798
  },
  "ebay_seen": {
   "187110721591": 139.1,
