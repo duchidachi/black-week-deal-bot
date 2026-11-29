@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T11:30:19+00:00"
+   "checked": "2026-11-29T12:02:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T11:29:44+00:00"
+   "checked": "2026-11-29T12:02:28+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T11:30:01+00:00"
+   "checked": "2026-11-29T12:01:55+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T11:29:26+00:00"
+   "checked": "2026-11-29T12:02:43+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T11:28:58+00:00"
+   "checked": "2026-11-29T12:01:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T11:28:41+00:00"
+   "checked": "2026-11-29T12:03:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T11:30:37+00:00"
+   "checked": "2026-11-29T12:02:55+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/carte-microsdxc-sandisk-256-go-3474100",
-  "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-kit-32go-2x16go-dram-3200-mhz-3474098",
-  "https://www.chollometro.com/ofertas/tissot-veloci-t-cronografo-automatico-negro-acero-42-mm-t0244271105100-2095756",
-  "https://www.chollometro.com/ofertas/star-wars-darth-maul-sable-de-luz-electronico-de-doble-hoja-2095755",
-  "https://www.chollometro.com/ofertas/lego-spidey-spidey-en-su-moto-vs-rino-11206-edad-4-61-piezas-minimo-precio-2095754",
-  "https://www.chollometro.com/ofertas/pistola-de-espuma-electrica-con-100-dardos-fusil-automatico-sniper-7-estilos-mira-2095753",
   "https://www.chollometro.com/ofertas/jean-paul-gaultier-le-beau-eau-de-toilette-125ml-para-hombre-75ml-por-4459eur-2095750",
   "https://www.chollometro.com/ofertas/bicycle-disney-classic-daisy-duck-juego-de-cartas-inspiradas-en-el-pato-2095749",
   "https://www.chollometro.com/ofertas/gillette-venus-3-dragonfruit-maquinillas-de-afeitar-desechables-pack-de-3-2095748",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/pitaka-funda-magnetica-para-samsung-galaxy-s26-ultra-2096280",
   "https://www.hotukdeals.com/deals/technics-eah-az80e-k-wireless-earbuds-with-noise-cancelling-3-device-multipoint-bluetooth-comfortable-in-ear-headset-5051577",
   "https://www.hotukdeals.com/deals/shark-freestyle-max-cordless-upright-vacuum-5051576",
-  "https://www.hotukdeals.com/deals/transformers-the-movie-deluxe-edition-hardcover-comic-adaptation-ps1299-amazon-5051575"
+  "https://www.hotukdeals.com/deals/transformers-the-movie-deluxe-edition-hardcover-comic-adaptation-ps1299-amazon-5051575",
+  "https://www.mydealz.de/deals/direktfluge-nach-sevilla-sudspanien-inkl-ruckflug-von-karlsruhe-koln-nurnberg-weeze-dez-apr-2885351",
+  "https://www.mydealz.de/deals/asus-rog-hyperion-gr701-big-tower-eatx-4140mm-lufter-dual420mm-radiator-2-usbc-front-bis-460mm-gpu-2885349",
+  "https://www.mydealz.de/deals/prime-ultimea-21-soundbar-fur-tv-gerate-mit-integriertem-subwoofer-app-steuerung-132w-soundbar-2885348",
+  "https://www.dealabs.com/bons-plans/maillot-domicile-20252026-ubb-3474458",
+  "https://nl.pepper.com/aanbiedingen/alle-unox-of-conimex-soep-in-zak-12-gratis-430193",
+  "https://www.hotukdeals.com/deals/grand-seiko-mechanical-seasons-spring-395mm-gmt-automatic-mens-watch-extra-discount-5051578"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795951709.5578284,
+  "geizhals": 1795953684.6703563,
   "ebay": 1795953367.2824788
  },
  "ebay_seen": {
