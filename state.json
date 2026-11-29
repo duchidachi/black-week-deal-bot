@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lavavajillas-balay-3vs506bp-12-servicios-5-programas-60-cm-motor-extra-silencio-rackmatic-3-niveles-blanco-2095225",
-  "https://www.chollometro.com/ofertas/180cm-tripode-para-movil-palo-selfie-tripode-movil-2095224",
-  "https://www.chollometro.com/ofertas/los-siete-magnificos-4k-uhdblu-ray-2095223",
-  "https://www.hotukdeals.com/vouchers/prototypist-keyboards-black-friday-discounts-502010-5050914",
-  "https://www.hotukdeals.com/deals/northrock-xcc-carbon-mountain-bike-5050913",
-  "https://www.hotukdeals.com/deals/kilner-3-litre-glass-cereal-dispenser-storage-jar-with-airtight-glass-silicone-lid-easy-pour-spout-for-mess-free-serving-5050912",
-  "https://www.hotukdeals.com/deals/45w-super-fast-usb-c-charger-for-samsung-x2-with-2m-cable-3m-cable-5050911",
-  "https://www.hotukdeals.com/deals/tower-vortx-43l-digital-air-fryer-with-60-minute-timer-black-t17024-5050910",
   "https://www.hotukdeals.com/deals/liverpool-fc-2627-home-third-jersey-all-sizes-wcode-blue-light-code-free-delivery-for-members-5050909",
   "https://www.hotukdeals.com/deals/tommy-hilfiger-polo-blue-all-sizes-5050908",
   "https://www.mydealz.de/deals/132cm-schneeschaufel-im-doppelpack-2884842",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/stanley-1913-flip-straw-sports-water-bottle-07l-azure-10-hours-cold-3-days-iced-bpa-free-leak-resistant-dishwasher-safe-5051257",
   "https://www.hotukdeals.com/deals/fuel-peanut-granola-400g-york-5051256",
   "https://www.hotukdeals.com/deals/la-roche-posay-lipikar-apmax-triple-action-balm-for-ultra-dry-to-atopic-eczema-prone-skin-400ml-ss-for-1579-5051255",
-  "https://www.hotukdeals.com/deals/joseph-joseph-sinktech-refillable-soap-dispensing-dish-brush-with-replacement-head-5051254"
+  "https://www.hotukdeals.com/deals/joseph-joseph-sinktech-refillable-soap-dispensing-dish-brush-with-replacement-head-5051254",
+  "https://www.mydealz.de/deals/nintendo-eshop-golf-with-your-friends-199eur-nintendo-switch-co-op-zaf-140eur-2885106",
+  "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
+  "https://www.mydealz.de/deals/nintendo-eshop-dredge-complete-edition-1599eur-nintendo-switch-2885104",
+  "https://www.dealabs.com/bons-plans/ddr5-patriot-signature-premium-24-go-2-x-12-go-5600-mhz-cas-46-3474188",
+  "https://www.dealabs.com/bons-plans/maillot-liverpool-fc-2526-enfant-3474187",
+  "https://www.chollometro.com/ofertas/nescafe-dolce-gusto-ristretto-bonka-48-capsulas-3x16-ristretto-intensidad-8tueste-naturalseleccion-de-cafe-robustanotas-de-madera-2095824",
+  "https://www.hotukdeals.com/deals/groboe-12v-digital-air-compressor-with-auto-shut-off-150psi-with-pressure-gauge-5051259",
+  "https://www.hotukdeals.com/deals/asda-mint-assortment-200g-york-5051258"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795909049.2301242,
-  "ebay": 1795909656.9457977
+  "ebay": 1795910579.1184607
  },
  "ebay_seen": {
   "187110721591": 139.1,
