@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T15:52:27+00:00"
+   "checked": "2026-11-29T16:25:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T15:51:27+00:00"
+   "checked": "2026-11-29T16:25:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T15:52:02+00:00"
+   "checked": "2026-11-29T16:26:49+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T15:52:58+00:00"
+   "checked": "2026-11-29T16:25:19+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T15:52:13+00:00"
+   "checked": "2026-11-29T16:25:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T15:53:13+00:00"
+   "checked": "2026-11-29T16:24:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T15:51:42+00:00"
+   "checked": "2026-11-29T16:26:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/the-grinch-sda2798ge-mini-waffle-maker-red-5051393",
-  "https://www.hotukdeals.com/deals/msi-mag-a750gl-pcie5-5051394",
-  "https://www.hotukdeals.com/vouchers/ps1-bonus-on-ps10-spend-wcode-excludes-gift-cards-5051392",
-  "https://www.mydealz.de/deals/samsung-gq77s95hftxzg-s95h-vision-ai-smart-tv-2026-oled-tv-77-zoll-195-cm-2885191",
-  "https://www.mydealz.de/deals/sony-wh-1000xm6-flaggschiff-kabellose-noise-cancelling-kopfhorer-alle-varianten-30eur-warenkorb-rabatt-amazon-frankreich-2885190",
-  "https://www.mydealz.de/deals/bestsecret-timex-marlin-automatic-armbanduhr-40mm-2885189",
-  "https://www.mydealz.de/deals/tink-sonos-914-premium-heimkino-set-arc-ultra-2x-era-300-sub-4-schwarz-weiss-2885188",
-  "https://www.dealabs.com/bons-plans/jusqua-14-de-remise-sur-les-cartes-cadeaux-giftcool-de-50eur-100eur-150eur-valables-dans-300-enseignes-3474298",
-  "https://www.dealabs.com/bons-plans/acemagic-f5a-ai-mini-pc-amd-ryzen-ai-9-hx-470-radeon-890m-3474297",
-  "https://www.dealabs.com/bons-plans/filtre-a-eau-sous-evier-waterdrop-10ua-vendeur-tiers-3474288",
-  "https://www.dealabs.com/bons-plans/brosse-a-dents-philips-sonicare-diamondclean-9000-hx991179-edition-speciale-rose-3474296",
-  "https://www.dealabs.com/bons-plans/ccrte-cadeau-giftcool-jusqua-moins-14-3474295",
   "https://www.dealabs.com/bons-plans/sac-a-dos-bench-et-accessoires-scolaires-4-pieces-3474294",
   "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-hd-nouvelle-generation-a-2399-eur-streaming-full-hd-wi-fi-6-et-alexa-3474292",
   "https://www.dealabs.com/bons-plans/rasoir-electrique-panasonic-series-900-es-lv9u-avec-station-de-nettoyage-3474291",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/vouchers/15-off-alcohol-advent-calendars-master-malt-5051751",
   "https://www.hotukdeals.com/vouchers/10-off-christmas-gifts-at-master-of-malt-5051750",
   "https://www.hotukdeals.com/deals/loreal-men-supercharged-set-5051749",
-  "https://www.hotukdeals.com/deals/7-nts-all-inclusive-benidorm-2-adults-port-benidorm-4-ps332pp-42-trip-advisor-8th-dec-manchester-5051748"
+  "https://www.hotukdeals.com/deals/7-nts-all-inclusive-benidorm-2-adults-port-benidorm-4-ps332pp-42-trip-advisor-8th-dec-manchester-5051748",
+  "https://www.mydealz.de/deals/2er-set-continental-mtb-schlauch-275-x-175-bis-25-47-58462-584-sv-sclaverand-presta-ventil-lange-42-mm-prime-2885490",
+  "https://www.mydealz.de/deals/dayn-taxi-25-rabatt-fur-die-ersten-5-fahrte-bei-neukunden-2885488",
+  "https://www.mydealz.de/deals/thuringer-wald-deutschland-2-nachte-im-4-waldhotel-berghof-inkl-halbpension-massage-124eur-pp-4-nachte-zahlen-fur-3-372eur-2885489",
+  "https://www.dealabs.com/bons-plans/lot-de-2-chargeurs-iniu-30w-avec-cable-60w-2-ports-usb-cusb-a-gan-via-remise-panier-vendeur-tiers-3474656",
+  "https://www.dealabs.com/bons-plans/nike-chaussures-de-sport-air-max-90-g-beige-3474655",
+  "https://www.chollometro.com/ofertas/ios-ipados-mac-oasis-sonidos-para-dormir-oasis-infinite-compra-vitalicia-gratis-2096525",
+  "https://nl.pepper.com/aanbiedingen/trust-redoh-xxl-50000-mah-powerbank-voor-noodpakket-430217",
+  "https://www.hotukdeals.com/deals/vichy-neovadiol-meno-5-bi-serum-for-perimenopausal-and-menopausal-skin-30ml-5051756",
+  "https://www.hotukdeals.com/deals/up-to-30-off-end-clothing-5051755",
+  "https://www.hotukdeals.com/deals/clinique-take-the-day-off-cleansing-balm-makeup-remover-200ml-5051754",
+  "https://www.hotukdeals.com/deals/loreal-paris-men-expert-shower-gel-pure-carbon-5-in-1-body-xxxl-1l-pump-5051753",
+  "https://www.hotukdeals.com/deals/acer-predator-orion-3000-po3-665-gaming-pc-intelcore-i5-rtx-5060-at-currys-ebay-5051752"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795967468.8860984,
+  "geizhals": 1795969464.19086,
   "ebay": 1795969142.6941452
  },
  "ebay_seen": {
