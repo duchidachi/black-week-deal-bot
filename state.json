@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aldi-sud-rtl-25eur-guthabenkarte-fur-2125eur-2885028",
-  "https://www.mydealz.de/deals/hp-15-fd0151ng-156-fhd-ips-intel-n250-8gb-ram-512gb-ssd-win-11-home-fur-30299eur-inkl-versand-mit-code-nbb150-bei-notebooksbilliger-2885026",
-  "https://www.dealabs.com/bons-plans/sonos-barre-de-son-arc-ultra-2-x-era-300-sub-gen-4-noir-3474065",
-  "https://www.dealabs.com/bons-plans/carte-microsdxc-sandisk-ultra-128-go-adaptateur-3474063",
-  "https://www.chollometro.com/ofertas/nike-air-max-pulse-de-piel-negro-2095705",
-  "https://www.chollometro.com/ofertas/jbl-tune-680nc-auriculares-supraaurales-inalambricos-con-bluetooth-beige-2095704",
-  "https://www.chollometro.com/ofertas/horquilla-fox-36-performance-float-grip-2026-29-160mm-15x110mm-matte-black-2095703",
-  "https://www.chollometro.com/ofertas/jbl-quantum-100m2-cascos-circumaurales-para-gaming-jbl-quantumsound-signature-cable-de-audio-de-35-mm-2095702",
-  "https://www.chollometro.com/ofertas/construye-tu-propio-santiago-bernabeu-puzle-3d-oficial-del-real-madrid-por-2549-eur-2095701",
-  "https://www.chollometro.com/ofertas/nike-air-max-90-2095700",
   "https://www.chollometro.com/ofertas/fisura-felpudo-entrada-casa-arcoiris-felpudo-de-coco-original-2095697",
   "https://www.chollometro.com/ofertas/jaguar-classic-blue-edt-colonias-para-hombres-2095696",
   "https://www.hotukdeals.com/deals/70s-rock-down-complitation-3-discs-5051172",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/20-off-xiaomi-refurb-redmi-note-14-pro-256gb-redmi-note-13-6gb-128gb-ps11120-8gb-128gb-ps11920-256gb-ps12720-with-code-more-5051535",
   "https://www.hotukdeals.com/deals/tannoy-gold-8-studio-monitor-5051534",
   "https://www.hotukdeals.com/deals/40led-6m-snowflake-battery-powered-christmas-fairy-lightswarm-white-sold-by-ropetam-store-5051533",
-  "https://www.hotukdeals.com/deals/ninja-woodfire-pro-xl-outdoor-electric-bbq-grill-smoker-with-cover-box-damage-with-code-sold-by-currys-clearance-5051532"
+  "https://www.hotukdeals.com/deals/ninja-woodfire-pro-xl-outdoor-electric-bbq-grill-smoker-with-cover-box-damage-with-code-sold-by-currys-clearance-5051532",
+  "https://www.mydealz.de/deals/prime-ugreen-nexode-pro-power-bank-20000mah-165w-mit-65cm-integriertem-kabel-2885318",
+  "https://www.mydealz.de/deals/nintendo-switch-2-eu-stecker-mit-33-eur-rabatt-bei-paypal-zahlung-bei-aliexpress-2885317",
+  "https://www.mydealz.de/deals/aldi-sud-frosta-fertiggerichte-verschiedene-sorten-450500g-2885316",
+  "https://www.dealabs.com/bons-plans/sonos-arc-ultra-barre-de-son-3474445",
+  "https://www.dealabs.com/bons-plans/lego-sonic-the-hedgehog-le-tornado-1-de-tails-77119-3474444",
+  "https://www.dealabs.com/codes-promo/10-supplementaire-sur-tout-le-site-3474420",
+  "https://www.hotukdeals.com/deals/tonic-multivitamin-gummy-for-kids-30-gummies-5051543",
+  "https://www.hotukdeals.com/deals/tesco-cozy-n-safe-hood-i-size-isofix-high-back-booster-100-150cm-onyx-ps4999-free-delivery-5051541",
+  "https://www.hotukdeals.com/deals/apc-easy-ups-700va-bvx700li-ups-battery-backup-surge-protector-backup-battery-with-avr-led-indicators-5051540",
+  "https://www.hotukdeals.com/deals/by-amazon-chicken-gravy-granules-170g-5051539"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795949727.5924103,
-  "ebay": 1795949412.6373873
+  "ebay": 1795950469.6893847
  },
  "ebay_seen": {
   "187110721591": 139.1,
