@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/muwo-shootout-baseballschlager-schwarz-oder-violett-2885251",
-  "https://www.mydealz.de/deals/notebooksbilliger-razer-huntsman-v3-pro-analog-optical-gen-2-rapid-trigger-de-layout-129eur-abholung-sonst-zzgl-599eur-vsk-2885247",
-  "https://www.mydealz.de/deals/hsn-milchproteinisolat-geschmackneutral-90-proteingehalt-3x2kg-1kg1386-euro-ashwagandha-gratis-2885250",
-  "https://www.dealabs.com/bons-plans/bouteille-de-75cl-de-vin-rouge-aop-chateauneuf-du-pape-xavier-vignon-cuvee-anonyme-2022-15-3474376",
   "https://www.dealabs.com/bons-plans/boule-de-noel-playmobil-boulanger-3474375",
   "https://www.chollometro.com/ofertas/ea7-emporio-armani-plumifero-ligero-9010-tallas-xs-l-2096118",
   "https://www.chollometro.com/ofertas/caja-para-pc-fv150-mini-rgb-micro-atx-cougar-2096116",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/patinete-infantil-globber-go-up-pistacho-rebaja-2096667",
   "https://nl.pepper.com/aanbiedingen/flipper-zero-multitool-voor-rfid-nfc-en-infrarood-at-amazon-426121",
   "https://nl.pepper.com/aanbiedingen/stabilo-point-88-fineliners-10-standaardkleuren-423734",
-  "https://www.hotukdeals.com/deals/aigle-lolly-pop-fur-2-kids-faux-fur-lined-rain-boots-red-uk-5-5051826"
+  "https://www.hotukdeals.com/deals/aigle-lolly-pop-fur-2-kids-faux-fur-lined-rain-boots-red-uk-5-5051826",
+  "https://www.mydealz.de/deals/nike-vomero-plus-herren-hv8150-off-whiteobsidiangrey-fog-fur-9990-eur-mit-member-vgp-13195-eur-intersport-club-versandkostenfrei-2885560",
+  "https://www.mydealz.de/deals/nzb360-black-friday-sale-media-server-manager-2885559",
+  "https://nl.pepper.com/aanbiedingen/lego-icons-11383-burgemeestershuis-griezelig-landhuis-adviesprijs-eur10999-en-de-laagste-prijs-ooit-at-bol-424082",
+  "https://www.hotukdeals.com/deals/kitkat-christmas-salted-caramel-chocolate-sharing-bar-99g-discount-at-checkout-5051828"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795977429.9861412,
-  "ebay": 1795977110.664897
+  "ebay": 1795978172.6328852
  },
  "ebay_seen": {
   "187110721591": 139.1,
