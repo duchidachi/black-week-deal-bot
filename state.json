@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/capri-sun-10-x-02-l-fur-277-eur-statt-429-eur-bei-kaufland-35-2885199",
-  "https://www.preisjaeger.at/deals/mysterious-house-pc-gratis-bei-indiegala-holen-und-behalten-drm-frei-354587",
-  "https://www.dealabs.com/bons-plans/rhum-du-nicaragua-flor-de-cana-12-ans-40-70-cl-via-10eur-en-ba-3474304",
-  "https://www.dealabs.com/bons-plans/tefal-ingenio-jordi-cruz-set-de-poeles-3-pieces-avec-poignee-amovible-22-et-26-cm-3474315",
-  "https://www.dealabs.com/bons-plans/montre-automatique-tissot-gentleman-powermatic-80-saphir-10-atm-38mm-3474319",
-  "https://www.dealabs.com/bons-plans/baskets-nike-quest-7-running-tailles-du-385-au-485-3474317",
   "https://www.dealabs.com/bons-plans/baskets-nike-air-force-1-07-edge-tailles-40-a-46-3474313",
   "https://www.dealabs.com/bons-plans/puma-tazon-6-fracture-fm-mens-sneaker-t44-3474316",
   "https://www.dealabs.com/bons-plans/coffret-4k-blu-ray-productions-spielberg-poltergeist-gremlins-les-goonies-3474311",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/lavazza-espresso-maestro-ristretto-30-capsulas-cafe-compatibles-nespresso-2096553",
   "https://www.chollometro.com/ofertas/grupo-erik-bloc-de-notas-adhesivas-snoopy-2096552",
   "https://www.chollometro.com/ofertas/absolum-nintendo-switch-2096551",
-  "https://www.hotukdeals.com/deals/good-nite-double-sided-flannel-and-sherpa-fleece-throw-blanket-130-x-150cm-sage-green-5051768"
+  "https://www.hotukdeals.com/deals/good-nite-double-sided-flannel-and-sherpa-fleece-throw-blanket-130-x-150cm-sage-green-5051768",
+  "https://www.mydealz.de/deals/lego-icons-spongebob-bikini-bottom-11386-12745-euro-bei-muller-durch-corporate-benefits-moglich-amazonmuller-2885506",
+  "https://www.mydealz.de/deals/liebeskind-berlin-umhangetasche-clarice-m-i-schultertasche-leder-damen-2885503",
+  "https://www.mydealz.de/deals/hyperx-cloud-ii-rot-u-schwarz-klassiker-gaming-headset-hp-2885504",
+  "https://www.dealabs.com/bons-plans/sonde-de-calibration-calibrite-display-pro-hl-via-coupon-3474671",
+  "https://www.dealabs.com/bons-plans/dji-osmo-pocket-4p-vlog-combo-3474668",
+  "https://www.hotukdeals.com/deals/gtr-gaming-desktop-pc-amd-ryzen-7-7800x3d-rtx-5060-ti-8gb-32gb-ddr5-5600mhz-1tb-nvme-ssd-600w-80-bronze-psu-argb-case-5051769"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795969464.19086,
-  "ebay": 1795970218.8028212
+  "ebay": 1795971145.0556142
  },
  "ebay_seen": {
   "187110721591": 139.1,
