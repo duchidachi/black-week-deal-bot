@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/death-stranding-2-on-the-beach-3474531",
-  "https://www.dealabs.com/bons-plans/s26-ultra-3474529",
-  "https://www.chollometro.com/ofertas/soporte-tv-vogels-ma2040c1-2-19-43-200-x-200-mm-2-brazos-inclinable-negro-2096353",
-  "https://nl.pepper.com/aanbiedingen/ninja-airfryer-max-pro-62-l-af180eu-met-code-at-sharkninja-430200",
-  "https://www.mydealz.de/deals/nintendo-switch-2-2885389",
-  "https://www.mydealz.de/deals/led-stehleuchte-flexispot-fl1-furs-buro-9500-lm-direktes-indirektes-licht-flimmerfrei-bewegungssensor-3-jahre-garantie-2885388",
-  "https://www.mydealz.de/deals/logitech-mx-keys-s-kabellos-tastatur-ita-qwerty-2885386",
-  "https://www.mydealz.de/deals/bluebrixx-grosses-futuristisches-mutterschiff-kampfstern-galactica-2884146",
-  "https://www.mydealz.de/deals/playstation-dualsense-wireless-controller-2885385",
-  "https://www.preisjaeger.at/deals/lagler-onlineshop-20-auf-das-gesamte-sortiment-inkl-glutenfreies-tk-geback-teegeback-kletzenbrot-versandkostenfrei-ab-50-eur-373714",
-  "https://www.dealabs.com/bons-plans/acer-predator-gm9-m2-nvme-ssd-1to-pcie-50-jusqua-14500-mos-3474537",
-  "https://www.dealabs.com/bons-plans/musee-de-la-chasse-et-de-la-nature-paris-entree-gratuite-exceptionnelle-le-4-decembre-2026-3474536",
   "https://www.dealabs.com/bons-plans/jeu-dechecs-prinworks-miror-3474535",
   "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-hojiblanca-2096358",
   "https://www.chollometro.com/ofertas/sudadera-new-era-nba-miami-heat-talla-m-xl-y-xxl-2096355",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/wmf-lumero-cafetera-espresso-manual-15-bares-con-espumador-de-leche-2096929",
   "https://nl.pepper.com/aanbiedingen/nike-air-force-1-07-wit-zalando-430248",
   "https://nl.pepper.com/aanbiedingen/nike-sportswear-air-max-90-en-met-cadeaukaart-van-15-kom-je-op-eur6524-430247",
-  "https://www.hotukdeals.com/deals/elf-halo-how-liquid-filter-5051974"
+  "https://www.hotukdeals.com/deals/elf-halo-how-liquid-filter-5051974",
+  "https://www.mydealz.de/deals/topcashback-purevpn-130-cashback-2885715",
+  "https://www.mydealz.de/deals/paypal-x-ebay-3-cashback-bei-bezahlung-via-paypal-rewards-punkte-bargeldtauschbezahlen-damit-moglich-ggf-personalisiert-2885714",
+  "https://www.mydealz.de/deals/death-stranding-2-on-the-beach-disc-playstation-5-ps5-physisch-ottoup-2885713",
+  "https://www.mydealz.de/deals/apple-payback-5fach-auf-den-online-einkauf-uber-payback-2885712",
+  "https://www.mydealz.de/deals/fashioncheque-payback-effektiv-20-40fach-punkte-auf-universalgutschein-ua-zalando-und-galeria-2885710",
+  "https://www.mydealz.de/deals/shoop-x-octopus-energy-neukunden-180eur-cashback-auf-abschlusse-von-strom-und-gas-oder-je-75eur-strom-oder-gas-100eur-gutscheinrabatt-2868209",
+  "https://www.dealabs.com/bons-plans/jeu-ps5-the-karate-kid-3474888",
+  "https://www.dealabs.com/bons-plans/pack-marteau-perforateur-sans-fil-brushless-parkside-performance-12v-pbha-12-b1-11j-sds-plus-batterie-25ah-chargeur-6a-3474886",
+  "https://www.chollometro.com/ofertas/lampara-de-mesa-inalambrica-incl-cable-de-carga-usb-c-2096942",
+  "https://www.chollometro.com/ofertas/atornillador-recto-recargable-de-4-v-pars-4-a1-sin-fuente-de-alimentacion-parkside-2096939",
+  "https://www.chollometro.com/ofertas/taladro-destornillador-de-bateria-de-12-v-juego-de-inicio-con-bateria-y-cargador-parkside-2096937",
+  "https://nl.pepper.com/aanbiedingen/beesha-green-friday-20-korting-op-het-hele-assortiment-en-35-op-de-mystery-box-430216"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795993249.620492,
-  "ebay": 1795993978.5329444
+  "ebay": 1795994900.7631457
  },
  "ebay_seen": {
   "187110721591": 139.1,
