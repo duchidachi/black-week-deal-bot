@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/logitech-g-pro-x-se-gaming-headset-mit-mikrofon-2885100",
-  "https://www.mydealz.de/deals/nintendo-eshop-moving-out-249eur-nintendo-switch-co-op-zaf-170eur-2885099",
-  "https://www.mydealz.de/deals/asiahorse-nyota-pro-120mm-gehauselufter-2885098",
-  "https://www.chollometro.com/ofertas/emporio-armani-collar-colgante-para-hombre-en-acero-inoxidable-2095815",
-  "https://www.chollometro.com/ofertas/days-gone-2095814",
-  "https://www.chollometro.com/ofertas/funko-bitty-bots-transformers-soundwave-with-rumble-merchandising-oficial-de-actionadventure-2095813",
   "https://www.chollometro.com/ofertas/philips-hue-play-screen-sync-2095812",
   "https://www.hotukdeals.com/deals/braun-thermoscan-7-ear-thermometer-5051252",
   "https://www.mydealz.de/deals/adidas-terrex-skychaser-ax5-gtx-wanderschuh-wasserdicht-bis-gr-49-13-fur-65eur-amazon-gr-38-23-und-40-60eur-2885102",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/shark-stratos-anti-hair-wrap-plus-with-pet-tool-iz411ukt-cordless-vacuum-cleaner-deep-navy-5051641",
   "https://www.hotukdeals.com/deals/die-hard-quadrilogy-4-films-dvd-used-5051640",
   "https://www.hotukdeals.com/deals/a-ghost-story-for-christmas-the-collection-blu-ray-with-voucher-5051639",
-  "https://www.hotukdeals.com/deals/marbella-spain-3-nights-in-4-hard-rock-hotel-marbella-incl-flights-breakfast-2-travelers-ps189pp-rooftop-pool-feb-9-12-5051638"
+  "https://www.hotukdeals.com/deals/marbella-spain-3-nights-in-4-hard-rock-hotel-marbella-incl-flights-breakfast-2-travelers-ps189pp-rooftop-pool-feb-9-12-5051638",
+  "https://www.mydealz.de/deals/lego-speed-champions-77243-oracle-red-bull-racing-rb20-f1-rennauto-2885384",
+  "https://www.dealabs.com/bons-plans/videoprojecteur-hisense-m2-pro-3474532",
+  "https://www.dealabs.com/bons-plans/death-stranding-2-on-the-beach-3474531",
+  "https://www.dealabs.com/bons-plans/s26-ultra-3474529",
+  "https://www.chollometro.com/ofertas/soporte-tv-vogels-ma2040c1-2-19-43-200-x-200-mm-2-brazos-inclinable-negro-2096353",
+  "https://nl.pepper.com/aanbiedingen/ninja-airfryer-max-pro-62-l-af180eu-met-code-at-sharkninja-430200"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795957624.1254346,
-  "ebay": 1795957308.277921
+  "ebay": 1795958363.9005506
  },
  "ebay_seen": {
   "187110721591": 139.1,
