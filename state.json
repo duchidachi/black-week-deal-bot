@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/las-aventuras-de-jeremiah-johnson-blu-ray-robert-redford-2095869",
-  "https://www.chollometro.com/ofertas/golf-with-your-friends-nintendo-switch-2095868",
-  "https://www.chollometro.com/ofertas/us-polo-assn-zapatillas-bak-blanco-y-azul-2095867",
-  "https://www.chollometro.com/ofertas/zapatillas-hombre-reebok-verse-tallas-40-a-455-2095866",
-  "https://www.chollometro.com/ofertas/figura-de-vinilo-funko-pop-animation-solo-leveling-yoo-jinho-2095865",
-  "https://www.chollometro.com/ofertas/funko-pop-vinyl-australian-animals-koala-2095864",
-  "https://www.chollometro.com/ofertas/armani-exchange-reloj-hombre-movimiento-cronografo-de-cuarzo-y-caja-de-44mm-colgante-y-cadena-2095863",
-  "https://www.chollometro.com/ofertas/tommy-hilfiger-women-cartera-con-cremallera-2095862",
-  "https://www.chollometro.com/ofertas/zapatillas-hombre-fila-pretend-tallas-40-a-44-2095861",
-  "https://www.chollometro.com/ofertas/zapatillas-mujer-puma-smash-30-tallas-36-a-41-2095860",
-  "https://www.chollometro.com/ofertas/riiffs-momento-100ml-extracto-de-perfume-2095859",
-  "https://www.chollometro.com/ofertas/cyber-monday-10-extra-2095858",
-  "https://www.hotukdeals.com/deals/witt-piccolo-rotante-gas-powered-13-pizza-oven-5-piece-bundle-in-black-5051366",
   "https://www.hotukdeals.com/deals/converse-run-star-hike-hi-trainers-asos-5051365",
   "https://www.mydealz.de/deals/gunstig-tanken-in-luxemburg-eleclerc-foetz-senkt-spritpreise-um-bis-zu-182-cent-liter-super-95-fur-1379-euro-diesel-fur-1689-euro-2885130",
   "https://www.mydealz.de/deals/shokz-openfit-2-2885168",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/f1-la-pelicula-blu-ray-con-brad-pitt-actor-2096458",
   "https://nl.pepper.com/aanbiedingen/inventum-warmtedeken-430205",
   "https://www.hotukdeals.com/deals/lego-speed-champions-the-fast-and-the-furious-toyota-supra-mk4-77260-5051710",
-  "https://www.hotukdeals.com/deals/peugeot-paris-12cm-beechwood-pepper-mill-chocolate-5051709"
+  "https://www.hotukdeals.com/deals/peugeot-paris-12cm-beechwood-pepper-mill-chocolate-5051709",
+  "https://www.mydealz.de/deals/geld-zuruck-von-der-kfz-versicherung-durch-km-angabe-auto-motorrad-wohnmobil-auch-bei-versicherungswechsel-geld-sparen-2885456",
+  "https://www.mydealz.de/deals/amazon-philips-homerun-5000-saug-wischroboter-mit-absaugstation-xu510020-10000-pa-lidar-fur-27599eur-inkl-versand-2885455",
+  "https://www.mydealz.de/deals/amazon-breville-primalatte-ii-kaffee-espressomaschine-vcf108x-19-bar-autom-milchaufschaumer-fur-10993eur-inkl-versand-2885453",
+  "https://www.mydealz.de/deals/creative-aurvana-ace-mimi-true-wireless-in-ears-xmems-ldac-le-audio-mimi-personalisierung-fur-5199-eur-inkl-versand-pvg-10045-eur-2885452",
+  "https://www.preisjaeger.at/deals/eis-deluxe-adventkalender-2-gratis-tagestips-6-gratis-klassiker-373349",
+  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-8-pieces-arthur-martin-3474621",
+  "https://www.dealabs.com/bons-plans/tcl-c1-video-projector-3474620",
+  "https://www.chollometro.com/ofertas/asics-gt-2000-15-tallas-37-a-405-2096465",
+  "https://www.chollometro.com/ofertas/dickie-toys-helicoptero-de-rescate-con-luz-y-sonido-30-cm-2096464",
+  "https://www.chollometro.com/ofertas/slayers-blu-ray-edicion-coleccionista-2096463",
+  "https://www.hotukdeals.com/deals/resident-evil-4-gold-edition-pc-steam-steam-deck-sold-by-keyverse-w-code-5051713",
+  "https://www.hotukdeals.com/deals/sim-free-samsung-galaxy-s26-fe-5g-128gb-ai-mobile-phone-graphite9786167-5051712",
+  "https://www.hotukdeals.com/deals/acer-ek271g-27-inch-120hz-ips-gaming-monitor-full-hd-1ms-amd-freesync-hdmi-vga-vesa-5051711"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795963537.4481447,
-  "ebay": 1795964259.452442
+  "ebay": 1795965181.155166
  },
  "ebay_seen": {
   "187110721591": 139.1,
