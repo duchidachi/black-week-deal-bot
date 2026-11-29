@@ -13,7 +13,7 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-28T17:57:03+00:00"
+   "checked": "2026-11-29T00:39:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
-  "https://www.dealabs.com/bons-plans/carte-pass-45e-offerts-et-cotisation-remboursee-1ere-annee-3473794",
-  "https://www.chollometro.com/ofertas/philips-ladyshave-afeitadora-femenina-color-rosa-2095281",
-  "https://www.chollometro.com/ofertas/hp-sprocket-2x3-impresora-de-fotos-instantanea-para-smartphone-portatil-inalambrica-en-color-fotos-zink-adhesivas-ios-y-android-2095279",
   "https://www.chollometro.com/ofertas/tv-65-sony-bravia-6-65a65-oled-4k-hdr-dolby-visionatmos-google-tvcast-game-menu-ideal-ps5-120-hz-2095278",
   "https://www.chollometro.com/ofertas/adidas-hombre-terrex-anylander-zapatos-de-senderismo-2095277",
   "https://www.chollometro.com/ofertas/botella-owala-077l-2095276",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/pack-ps5-wolverine-spiderman-2-dualsense-casque-rig-r5-3474200",
   "https://www.dealabs.com/bons-plans/moving-out-sur-nintendo-switch-dematerialise-3474199",
   "https://www.hotukdeals.com/deals/mercia-wooden-overlap-apex-garden-shed-8-x-6ft7058615-5051281",
-  "https://www.hotukdeals.com/deals/lego-batman-legacy-of-the-dark-knight-ps5-used-very-good-xbox-one-ps3027-xbox-one-deluxe-ps3220-wcode-sold-by-musicmagpie-shop-5051280"
+  "https://www.hotukdeals.com/deals/lego-batman-legacy-of-the-dark-knight-ps5-used-very-good-xbox-one-ps3027-xbox-one-deluxe-ps3220-wcode-sold-by-musicmagpie-shop-5051280",
+  "https://www.preisjaeger.at/deals/paladone-spiderman-led-neonlicht-bei-amazon-373669",
+  "https://www.hotukdeals.com/deals/christopher-nolans-oddesey-2026-per-ticket-plus-drink-8th10th-december-5051284",
+  "https://www.hotukdeals.com/deals/assassins-creed-mirage-xbox-series-x-ps5-ps1120-used-wcode-sold-by-musicmagpie-shop-5051283",
+  "https://www.hotukdeals.com/deals/worx-wg252e9-20v-cordless-pole-hedge-trimmer-45cm-tool-only-20v-cordless-pole-hedge-trimmer-no-battery-and-charger-5051282"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795910894.0611804,
+  "geizhals": 1795912733.2143097,
   "ebay": 1795912419.2693968
  },
  "ebay_seen": {
@@ -1744,8 +1744,8 @@
   "https://www.mydealz.de/deals/topcashback-aliexpress-20-cashback-max-40eur-bis-zu-80eur-rabatt-nur-heute-2867683"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1795912545.4622571,
-  "blocked_since": 1795901660.949963
+  "blocks": 1,
+  "pause_until": 1795916345.4452941,
+  "blocked_since": 1795912745.4452956
  }
 }
