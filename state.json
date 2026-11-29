@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/jvc-lt-32cr250-roku-tv-5050992",
-  "https://www.hotukdeals.com/vouchers/ninja-air-fryer-max-pro-62l-af180uk-5050991",
-  "https://www.hotukdeals.com/deals/morrisons-tropical-sorbet-swirl-900ml-tubs-5050990",
-  "https://www.mydealz.de/deals/toshiba-3-in-1-mikrowelle-mit-grill-20-l-1000-w-5-leistungsstufen-8-automatikprogramme-schwarzsilber-amazon-2884883",
-  "https://www.mydealz.de/deals/privatleasing-skoda-fabia-selection-inkl-wartung-500eur-tankgutschein-24m10tkmprivloy-109eurpriv-139eur-als-monte-carlo-fur-146eur-186eur-2884882",
-  "https://www.dealabs.com/bons-plans/canon-r6-mark-ii-1-batterie-canon-3473861",
-  "https://www.dealabs.com/bons-plans/chargeur-induction-belkin-15w-boost-charge-pro-qi2-adaptateur-secteur-40w-via-19eur-odr-3473860",
-  "https://www.dealabs.com/bons-plans/tv-oled-lg-55-c6-3473859",
-  "https://www.dealabs.com/bons-plans/lego-technic-42228-mclaren-mcl39-f1-1675-pieces-3473858",
-  "https://www.dealabs.com/bons-plans/patch-induction-samsung-trio-usb-c-chargeur-secteur-via-20eur-odr-selection-de-magasin-3473855",
   "https://www.dealabs.com/bons-plans/pack-de-3-paires-chaussettes-adidas-3473852",
   "https://www.dealabs.com/bons-plans/kit-de-tournevis-de-poche-a-cliquet-magnetique-42-en-1-avec-poignee-en-t-et-embouts-multiples-pour-bricolage-3473833",
   "https://www.chollometro.com/ofertas/sony-linkbuds-clip-auriculares-open-ear-bluetooth-auriculares-abiertos-con-clip-llamadas-claras-con-ia-2095399",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/smallrig-np-w126s-usb-c-camera-batterij-voor-fujifilm-5088-430163",
   "https://www.hotukdeals.com/deals/valentino-born-in-roma-uomo-intense-eau-de-parfum-100ml-with-code-5051370",
   "https://www.hotukdeals.com/deals/k-4-power-control-gofurther-5051369",
-  "https://www.hotukdeals.com/deals/steam-cleaner-sc-3-deluxe-home-5051368"
+  "https://www.hotukdeals.com/deals/steam-cleaner-sc-3-deluxe-home-5051368",
+  "https://www.mydealz.de/deals/edp-elie-saab-girl-of-now-lovely-amazon-spar-abo-fur-2172-2885171",
+  "https://www.dealabs.com/bons-plans/dragon-ball-sparking-zero-ps5-3474267",
+  "https://www.dealabs.com/bons-plans/montre-lotus-15757g-vert-bracelet-d-caoutchouc-homme-3474266",
+  "https://www.dealabs.com/bons-plans/lego-disney-43296-stitch-et-scrump-713-pieces-3474258",
+  "https://www.chollometro.com/ofertas/ichibansho-figure-jojos-bizarre-adventure-estatua-coleccionable-de-jonathan-joestar-the-gathering-of-stars-masterlise-2095918",
+  "https://nl.pepper.com/aanbiedingen/tot-40-korting-op-truien-vesten-en-hoodies-voor-dames-heren-en-kids-at-bol-430165",
+  "https://nl.pepper.com/aanbiedingen/deals-op-mondverfrissing-smint-fishermans-friend-en-mentos-gum-at-bol-430164",
+  "https://www.hotukdeals.com/deals/marvels-wolverine-used-excellent-amazon-resale-5051373",
+  "https://www.hotukdeals.com/deals/great-cleaning-tool-5051372",
+  "https://www.hotukdeals.com/deals/morrisons-british-market-street-extra-large-whole-chicken-215kg-5051371"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795936754.6647367,
-  "ebay": 1795936438.4186027
+  "ebay": 1795937364.781246
  },
  "ebay_seen": {
   "187110721591": 139.1,
