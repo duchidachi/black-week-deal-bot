@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/owala-freesip-07l-24oz-water-bottle-5050940",
-  "https://www.hotukdeals.com/deals/9000-btu-3-in-1-portable-air-conditioner-with-dehumidification-function-smart-wifi-app-ps59999-pre-season-price-5050938",
-  "https://www.hotukdeals.com/deals/samsung-m8-ls32fm801uuxxu-32-4k-ultra-hd-hdr10-smart-white-monitor-with-speakers-3840x2160-usb-c-hdmi-wifi-bluetooth-smart-hub-5050939",
   "https://www.hotukdeals.com/deals/lego-architecture-london-21034-wvoucher-5050937",
   "https://www.mydealz.de/deals/samsung-65-zoll-oled-4k-s90h-mit-samsung-hw-q995-soundbar-2884858",
   "https://www.mydealz.de/deals/bplatz-french-avenue-x-aromatix-platine-blanc-carnal-desire-forbidden-fruit-extrait-de-parfum-100ml-je-2887eur-2884857",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/crofton-magic-mug-5051312",
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885119",
   "https://www.hotukdeals.com/deals/visage-hair-clipperbeard-trimmer-5051314",
-  "https://www.mydealz.de/deals/magic-the-gathering-universes-beyond-der-hobbit-playbooster-display-deutsch-2885120"
+  "https://www.mydealz.de/deals/magic-the-gathering-universes-beyond-der-hobbit-playbooster-display-deutsch-2885120",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885121",
+  "https://www.hotukdeals.com/deals/golf-with-your-friends-nintendo-switch-5051316",
+  "https://www.hotukdeals.com/deals/talk-mobile-revised-deals-low-use-mid-range-and-high-end-bang-per-buck-5051315"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795918274.3957138,
-  "ebay": 1795917960.813354
+  "ebay": 1795918879.617104
  },
  "ebay_seen": {
   "187110721591": 139.1,
