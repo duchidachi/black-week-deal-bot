@@ -48,7 +48,7 @@
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-28T17:56:29+00:00"
+   "checked": "2026-11-29T06:48:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/dymatize-creatine-monohydrate-unflavoured-powder-500g-100-creapure-creatine-aminoacidos-creatina-suscribite-y-ahorra-2095342",
-  "https://www.chollometro.com/ofertas/freidora-de-aire-braun-multifry-3-de-43-litros-por-6143-eur-con-envio-gratis-2095341",
-  "https://www.chollometro.com/ofertas/xbotgo-chameleon-kit-elite-de-camposistema-de-camara-deportivat4paraguas-2095340",
-  "https://www.chollometro.com/ofertas/almendrola-bebida-vegetal-de-almendras-sin-azucares-pack-6x1l-097eurl-2095339",
-  "https://www.chollometro.com/ofertas/sama-q70-360mm-refrig-liquida-lcd-28-intelamd-type-c-negro-2095338",
-  "https://www.chollometro.com/ofertas/zapatilla-adizero-evo-sl-2095334",
   "https://nl.pepper.com/aanbiedingen/nintendo-switch-sandisk-microsd-kaart-128gb-nlbe-430110",
   "https://www.hotukdeals.com/deals/sonic-racing-crossworlds-year-one-edition-playstation-5-5050964",
   "https://www.hotukdeals.com/deals/on-running-clothing-trainers-sale-up-to-62-off-eg-performance-long-sleeve-top-womens-cloud-5-running-shoes-ps4699-5050963",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/moniteur-samsung-ips-led-27-4k-uhd-ecran-plat-format-169-luminosite-300-cdm2-contraste-10001-3474253",
   "https://www.dealabs.com/bons-plans/lego-speed-champions-77245-f1-aston-martin-aramco-amr24-3474252",
   "https://www.dealabs.com/bons-plans/20-en-tickets-leclerc-sur-tout-le-magasin-leclerc-jouet-puericulture-de-marly-hors-livres-3474251",
-  "https://www.hotukdeals.com/deals/lego-icons-road-bike-11380-5051356"
+  "https://www.hotukdeals.com/deals/lego-icons-road-bike-11380-5051356",
+  "https://www.mydealz.de/deals/star-trek-voyager-elite-force-teil-1-2-armada-teil-1-2-je-749eur-at-gog-pc-2885154",
+  "https://www.preisjaeger.at/deals/oral-b-io-8-fur-12499-eur-bei-bipa-373688",
+  "https://www.dealabs.com/bons-plans/lego-city-60451-lambulance-de-secours-3474255",
+  "https://www.dealabs.com/bons-plans/kukirin-g2-trottinette-electrique-version-2026-moteur-800w-batterie-48v-156ah-pneus-10-autonomie-55km-frein-disque-3474183",
+  "https://www.dealabs.com/codes-promo/50-sur-le-2eme-jeu-ou-jouet-achete-sur-une-selection-hasbro-hasbro-gaming-nerf-et-play-doh-3474254",
+  "https://www.hotukdeals.com/deals/a-son-never-forgets-exposing-the-infected-blood-scandal-by-jason-evans-5051357"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795933041.1894262,
+  "geizhals": 1795934891.9859724,
   "ebay": 1795934575.1852658
  },
  "ebay_seen": {
@@ -1745,8 +1745,8 @@
   "https://www.mydealz.de/deals/kaufland-xtra-50-treuepunkte-geschenkt-via-kaufland-xtra-app-nur-heute-2885084"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1795934690.8540578,
-  "blocked_since": 1795923810.6433122
+  "blocks": 1,
+  "pause_until": 1795938506.9893208,
+  "blocked_since": 1795934906.9893227
  }
 }
