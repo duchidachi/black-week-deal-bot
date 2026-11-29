@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T18:38:54+00:00"
+   "checked": "2026-11-29T19:12:04+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T18:39:08+00:00"
+   "checked": "2026-11-29T19:10:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T18:38:16+00:00"
+   "checked": "2026-11-29T19:11:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T18:39:25+00:00"
+   "checked": "2026-11-29T19:10:34+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T18:37:26+00:00"
+   "checked": "2026-11-29T19:11:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T18:37:45+00:00"
+   "checked": "2026-11-29T19:11:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T18:37:56+00:00"
+   "checked": "2026-11-29T19:11:26+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/msi-mag-a1000gls-pcie5-1000w-80-plus-gold-netzteil-2885258",
-  "https://www.mydealz.de/deals/bose-ultra-open-earbuds-kabellose-open-ear-bluetooth-kopfhorer-clip-on-design-immersive-audio-multipoint-ipx4-ab-149-eur-amazon-2885257",
-  "https://www.mydealz.de/deals/bravia-9-ii-75-zoll-2885255",
-  "https://www.mydealz.de/deals/ori-the-collection-switch-prime-2885254",
-  "https://www.dealabs.com/bons-plans/amazon-seconde-main-3474380",
   "https://www.dealabs.com/bons-plans/nike-air-force-1-femme-plusieurs-coloris-du-355-au-44-3474383",
   "https://www.dealabs.com/bons-plans/four-electrique-pour-pizza-cecotec-fun-pizzaco-1800w-grill-o-31cm-minuterie-jusqua-30mins-3474382",
   "https://www.dealabs.com/bons-plans/ventirad-sama-a60l-double-tour-argb-265w-tdp-argente-3474381",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/lavavajillas-integrable-bosch-smv2itx09e-13-servicios-5-programas-60-cm-home-connect-funcion-extra-secado-sin-panelar-2096694",
   "https://www.chollometro.com/ofertas/toputure-bicicleta-estatica-magnetica-plegable-5-en-1-2096693",
   "https://nl.pepper.com/aanbiedingen/jack-jones-organic-basic-tee-heren-in-5-kleuren-xs-tm-xxl-430231",
-  "https://www.hotukdeals.com/deals/laser-measure-device-50m-mileseey-laser-distance-meter-2mm-accuracy2-inch-lcd-backlight-5051832"
+  "https://www.hotukdeals.com/deals/laser-measure-device-50m-mileseey-laser-distance-meter-2mm-accuracy2-inch-lcd-backlight-5051832",
+  "https://www.chollometro.com/ofertas/juegos-perversos-blu-ray-2018-2096702",
+  "https://www.chollometro.com/ofertas/boyhood-bd-blu-ray-2096700",
+  "https://www.chollometro.com/ofertas/tullamore-dew-whiskey-irlandes-triple-mezcla-1l-2096698",
+  "https://www.hotukdeals.com/deals/fitflop-mens-rally-ii-tumbled-leather-trainers-urban-white-uk-7-5051834",
+  "https://www.hotukdeals.com/deals/womens-adidas-3-stripes-c-back-swimsuit-pink-or-cyan-5051833"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795977429.9861412,
+  "geizhals": 1795979419.2622726,
   "ebay": 1795979100.7312422
  },
  "ebay_seen": {
