@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/tefal-optigrill-xl-kontaktgrill-gc722d16-9-grillprogramme-800-cm2-grillflache-2000-watt-edelstahl-2884843",
-  "https://www.mydealz.de/deals/payback-app-punkte-fest-adventskalender-2026-mit-24x-extrapunkte-coupons-fur-amazon-dm-netto-fressnapf-ua-2884837",
-  "https://www.dealabs.com/bons-plans/poubelle-cuisine-rossignol-fabriquee-en-france-45l-noir-et-moka-vendeur-tiers-3473792",
-  "https://www.dealabs.com/bons-plans/msi-mag-coreliquid-a13-360-argb-watercooling-kit-for-intel-amd-cpu-3473790",
-  "https://www.chollometro.com/ofertas/sabana-bajera-para-cuna-120-x-150-cm-100-algodon-2095261",
-  "https://www.chollometro.com/ofertas/xbox-auriculares-inalambricos-forza-horizon-6-edicion-limitada-2095259",
-  "https://www.chollometro.com/ofertas/logitech-g-pro-x-superlight-2095257",
-  "https://www.chollometro.com/ofertas/iami-caja-regalo-de-chocolates-y-bombones-con-osito-de-peluche-blanco-2095255",
   "https://www.chollometro.com/ofertas/crocs-crocband-zueco-ninos-2095254",
   "https://www.chollometro.com/ofertas/calvin-klein-funda-para-portatil-con-correa-2095253",
   "https://www.chollometro.com/ofertas/sudadera-street-fighter-2095250",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/lego-f1-display-truck-with-audi-f1-race-car-5044843",
   "https://www.hotukdeals.com/deals/formula-1-model-car-assortment-5044842",
   "https://www.hotukdeals.com/deals/philips-0730010-12342-pr-h4-premium-6055w-bulb-sold-and-ship-by-amazon-eu-delay-dispatch-5051272",
-  "https://www.hotukdeals.com/deals/nintendo-switch-moving-out-pegi-3-5051270"
+  "https://www.hotukdeals.com/deals/nintendo-switch-moving-out-pegi-3-5051270",
+  "https://www.preisjaeger.at/gutschein/sammeldeal-lidl-plus-adventkalender-2026-10-cashback-auf-abon-aircash-red-bull-087stk-373687",
+  "https://www.dealabs.com/bons-plans/sandisk-ultra-cle-usb-a-64-go-lecture-jusqua-130-mos-lot-de-3-3474196",
+  "https://www.dealabs.com/bons-plans/logitech-c270-webcam-streaming-hd-3474194",
+  "https://www.dealabs.com/bons-plans/msi-mag-a750gls-pcie5-alimentation-modulaire-atx-31-80-plus-gold-3474195",
+  "https://www.dealabs.com/bons-plans/tp-link-carte-wifi-pcie-10-gigabit-rj45-tx401-3474192",
+  "https://www.dealabs.com/bons-plans/brostrend-carte-reseau-25g-pcie-rj45-lan-adaptateur-avec-extras-profil-bas-3474191",
+  "https://www.hotukdeals.com/deals/silent-hill-f-xbox-series-xspc-uk-key-5051276",
+  "https://www.hotukdeals.com/deals/samyang-stir-fried-hot-chicken-ramen-noodles-5-pack-spicy-buldak-mix-iconic-original-korean-spicy-fire-instant-noodles-5051275"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795910894.0611804,
-  "ebay": 1795910579.1184607
+  "ebay": 1795911499.7233472
  },
  "ebay_seen": {
   "187110721591": 139.1,
