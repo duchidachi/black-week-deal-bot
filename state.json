@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/adidas-adios-pro-4-laufschuhe-2885356",
-  "https://www.mydealz.de/deals/astro-bot-ps5-bei-expert-bei-kauf-von-3-fullartikel-10-eur-ab-100-eur-mit-wero-2878186",
-  "https://www.mydealz.de/deals/kingbolen-k7-obd2-diagnosegerat-mit-codierung-und-lifetime-updates-ggf-nur-manche-nutzer-ebay-plus-2885354",
-  "https://www.mydealz.de/deals/telekom-netz-nothing-phone-3-256gb-klarmobil-allnetsms-flat-40gb-5g-fur-2999eurmonat-1eur-200eur-wechselbonus-2885353",
-  "https://www.mydealz.de/deals/nordmanntanne-bis-170-m-14-eur-lokal-2885352",
-  "https://www.preisjaeger.at/deals/10-auf-bereits-reduzierte-crocs-und-gratis-versand-ab-35eur-zur-cyberweek-373696",
-  "https://www.dealabs.com/bons-plans/lot-de-2-etageres-robustes-150-x-75-x-30-cm-noir-sans-boulons-3474483",
   "https://www.dealabs.com/bons-plans/multimetre-numerique-a-pince-aneng-gn705-testeur-de-composants-electroniques-smd-6000-points-3474482",
   "https://www.dealabs.com/bons-plans/kit-emetteur-et-recepteur-hdmi-sans-fil-syong-full-hd-1080p-decodage-4k-double-bande-245-ghz-lot-de-5-3474478",
   "https://www.dealabs.com/codes-promo/75-de-reduction-sur-les-frais-dinscription-sur-citiz-hauts-de-france-3474460",
@@ -1558,7 +1551,14 @@
   "https://nl.pepper.com/aanbiedingen/gillettelabs-body-8-navulmesjes-430240",
   "https://www.hotukdeals.com/deals/calvin-klein-mens-chinos-comfort-cotton-slim-fit-beige-vintage-khaki-31w34l-5051932",
   "https://www.hotukdeals.com/deals/the-north-face-mens-nuketo-wind-jacket-black-sizes-s-xxl-wcode-5051931",
-  "https://www.hotukdeals.com/deals/buy-2-packs-of-12-250ml-bottles-of-desperados-and-get-an-extra-ps6-off-plus-up-to-15-ss-at-amazon-5051930"
+  "https://www.hotukdeals.com/deals/buy-2-packs-of-12-250ml-bottles-of-desperados-and-get-an-extra-ps6-off-plus-up-to-15-ss-at-amazon-5051930",
+  "https://www.mydealz.de/deals/rewe-bonus-nutella-plant-based-350-g-oder-nutella-450-g-2885674",
+  "https://www.mydealz.de/deals/android-fractal-bits-2885673",
+  "https://www.mydealz.de/deals/ecover-feinwaschmittel-schwarz-dunkel-refill-limette-lotus-5l-2885672",
+  "https://www.mydealz.de/deals/adidas-unisex-adilette-aqua-slides-rutschen-verschiedene-grossen-2885668",
+  "https://www.dealabs.com/bons-plans/coffret-dragon-ball-n1-blu-ray-episodes-1-a-68-3474851",
+  "https://www.hotukdeals.com/deals/no7-the-ultimate-collection-star-gift-only-ps39-worth-ps14981-5051934",
+  "https://www.hotukdeals.com/deals/calvin-klein-mens-chinos-comfort-cotton-slim-fit-blue-ink-42w29l-5051933"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795989313.2102008,
-  "ebay": 1795988998.4805322
+  "ebay": 1795990035.6821182
  },
  "ebay_seen": {
   "187110721591": 139.1,
