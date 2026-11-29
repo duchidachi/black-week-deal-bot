@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/set-de-taladro-2-baterias-40-accesoriosparkside-2096041",
-  "https://nl.pepper.com/aanbiedingen/humsienk-nova-2500w-768-kwh-voor-eur-1073-eur-140-kwh-430179",
-  "https://nl.pepper.com/aanbiedingen/g-star-mosa-overshirt-heren-lichtblauw-s-tm-xxl-met-code-429954",
-  "https://www.hotukdeals.com/deals/jean-paul-gaultier-gaultier-divine-le-parfum-intense-30ml-50mlps56-5051438",
-  "https://www.hotukdeals.com/deals/philips-shaver-5051437",
-  "https://www.hotukdeals.com/deals/steel-series-headphones-5051436",
   "https://www.hotukdeals.com/deals/amazon-basics-4-sided-cheese-grater-stainless-steel-dishwasher-safe-5051435",
   "https://www.hotukdeals.com/deals/saw-1-4-4k-uhd-blu-ray-limited-edition-5051432",
   "https://www.mydealz.de/deals/skoda-epiq-40-essence-135ps-38kwh-327km-rw-auch-55-essence-mit-211ps51kwh-fur-27490-eur-forderfahige-neufahrzeuge-2885229",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/2-x-lego-ninjago-zilvar-and-grimtak-the-dragon-beast-71863-discount-at-checkout-5051801",
   "https://www.hotukdeals.com/deals/havana-club-seleccion-de-maestros-cuban-rum-45-abv-70cl-5051800",
   "https://www.hotukdeals.com/deals/25w-usb-c-mains-charger-and-usb-c-cable-black-free-cc-5051799",
-  "https://www.hotukdeals.com/deals/calvin-klein-jeans-womens-essential-nylon-bomber-jacket-black-size-l-5051797"
+  "https://www.hotukdeals.com/deals/calvin-klein-jeans-womens-essential-nylon-bomber-jacket-black-size-l-5051797",
+  "https://www.dealabs.com/bons-plans/parkside-performance-clef-a-chocs-1-356-nm-batterie-chargeur-rapide-3474712",
+  "https://www.dealabs.com/bons-plans/100-laine-merinos-tour-de-cou-merino-lightweight-echarpe-multifonctionnelle-randonnee-outdoor-durable-legere-3474711",
+  "https://www.dealabs.com/bons-plans/bundle-yuri-in-luck-waifus-for-laifus-jusqua-11-jeux-pc-dematerialises-steam-des-515-eur-dont-seabed-fatal-twelve-3474710",
+  "https://www.chollometro.com/ofertas/tostadora-russell-hobbs-colours-plus-1600-w-2-ranuras-extra-largas-6-niveles-de-tostado-red-2096626",
+  "https://nl.pepper.com/aanbiedingen/tommy-hilfiger-portemonnees-en-pasjeshouder-tot-51-korting-at-amazon-oa-eton-en-johnson-430224",
+  "https://www.hotukdeals.com/deals/pop-daft-punk-alive-2-pack-funko-web-exclusive-5051802"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795973443.2705514,
-  "ebay": 1795974188.529959
+  "ebay": 1795975114.2261484
  },
  "ebay_seen": {
   "187110721591": 139.1,
