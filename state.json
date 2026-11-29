@@ -34,7 +34,7 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-28T18:29:47+00:00"
+   "checked": "2026-11-29T03:43:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/milan-maleta-de-viaje-rigida-55-x-40-x-23cm-coleccion-sunset-rosa-2095307",
-  "https://www.chollometro.com/ofertas/164pcs-soldados-de-juguete-de-plastico-militar-conjunto-del-ejercito-2095306",
-  "https://www.chollometro.com/ofertas/pearl-harbor-2001-michael-bay-blu-ray-2095305",
   "https://www.chollometro.com/ofertas/speedo-adventure-conjunto-de-buceo-para-adulto-2095304",
   "https://www.chollometro.com/ofertas/crocs-zuecos-unisex-ninos-blanco-navy-2095303",
   "https://www.chollometro.com/ofertas/star-wars-la-coleccion-vintage-ig-11-nevarro-marshal-the-mandalorian-figura-premium-2095302",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/httpswwwexpresstrainerscomcotswold-marshfield-junior-girls-sandals-50044-0-pphpcw376004-5051326",
   "https://www.mydealz.de/deals/amazon-gerate-aktuell-reduziert-von-alexa-bis-security-cams-2885126",
   "https://www.dealabs.com/bons-plans/table-plaque-de-cuisson-a-induction-gudsunal-4-feux-chauffe-continu-a-basse-puissance-59cm-7200w-3474226",
-  "https://www.mydealz.de/deals/gravel-bike-wilier-jaroon-alloygrx-2026-s-bis-xl-2885127"
+  "https://www.mydealz.de/deals/gravel-bike-wilier-jaroon-alloygrx-2026-s-bis-xl-2885127",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885128",
+  "https://www.hotukdeals.com/deals/braun-series-5-body-shaver-free-prime-shipping-5051328",
+  "https://www.hotukdeals.com/deals/warhammer-40000-darktide-pcsteam-5051327"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795921954.6084943,
+  "geizhals": 1795923792.6889656,
   "ebay": 1795923476.98673
  },
  "ebay_seen": {
@@ -1744,8 +1744,8 @@
   "https://www.mydealz.de/deals/topcashback-aliexpress-20-cashback-max-40eur-bis-zu-80eur-rabatt-nur-heute-2867683"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1795923632.6321561,
-  "blocked_since": 1795912745.4452956
+  "blocks": 1,
+  "pause_until": 1795927410.6433103,
+  "blocked_since": 1795923810.6433122
  }
 }
