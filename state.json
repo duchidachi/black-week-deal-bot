@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/bloons-td-6-dematerialise-steam-3474032",
-  "https://www.dealabs.com/bons-plans/google-pixel-11-256-g-12-g-ram-3474031",
-  "https://www.dealabs.com/bons-plans/konix-camera-pour-console-nintendo-switch-2-resolution-1-080-px-champ-de-vision-120-inclinaison-ajustable-noir-3474029",
-  "https://www.dealabs.com/bons-plans/appareil-photo-instantane-fuji-instax-mini-liplay-beige-3474030",
-  "https://www.chollometro.com/ofertas/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2095663",
-  "https://www.chollometro.com/ofertas/pack-de-5-camisetas-hombre-jack-jones-720eur-x-camiseta-2095662",
-  "https://www.chollometro.com/ofertas/rabanne-1-million-black-perfume-para-hombre-100ml-2095661",
-  "https://www.chollometro.com/ofertas/tv-mini-led-65-philips-65mled90112-uhd-4k-ambilight-tv-smart-tv-dolby-vision-y-dolby-atmos-titan-os-negro-2095658",
-  "https://www.chollometro.com/ofertas/winning-moves-top-trumps-disney-vilains-juegos-de-cartas-juego-de-mesa-version-francesa-2095659",
-  "https://www.hotukdeals.com/deals/rammstein-live-in-mexico-city-vinyl-12-album-coloured-vinyl-4-discs-2026-5051151",
-  "https://www.mydealz.de/deals/parfumdreamscb-yves-saint-laurent-la-nuit-de-lhomme-eau-de-toilette-100ml-60ml-4143-ohne-cb-59954468parfumo-herren-topliste-nr-10-2885003",
-  "https://www.mydealz.de/deals/mc-donalds-adventskalender-24-tage-24-geschenke-2885002",
-  "https://www.dealabs.com/bons-plans/enceinte-bose-soundlink-flex-2e-gen-son-haute-fidelite-12-h-dautonomie-enceinte-resistante-etanche-a-leau-bleu-crepuscule-3474034",
-  "https://www.chollometro.com/ofertas/mango-50-black-friday-10-extra-2095666",
-  "https://www.chollometro.com/ofertas/funda-rigida-gaming-trust-gxt1251-xl-azul-para-nintendo-switch-2-2095665",
   "https://www.chollometro.com/ofertas/revlon-professional-orofluido-champu-hidratante-con-aceite-de-argan-para-todo-tipo-de-cabello-hidrata-suaviza-y-da-brillo-2095664",
   "https://www.hotukdeals.com/deals/vocation-brewery-hop-skip-juice-hazy-pale-ale-4-x-330ml-5051154",
   "https://www.hotukdeals.com/deals/sonos-sub-4-premium-wireless-subwoofer-5051153",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/sony-soundbar-home-cinema-system-51ch-ht-s20r-refurb-1yr-sony-warranty-5051512",
   "https://www.hotukdeals.com/deals/google-pixel-11-pro-xl-512gb-pixel-case-id-10gb-data-ps99-upfront-wcode-ps2999pm24m-25gb-ps885-500gb-ps905-ps24-tcb-5051511",
   "https://www.hotukdeals.com/deals/denon-d-m41dab-hifi-system-cd-player-with-speakers-black-or-silver-version-5051510",
-  "https://www.hotukdeals.com/deals/stags-breath-whisky-honey-liqueur-70cl-198-5051509"
+  "https://www.hotukdeals.com/deals/stags-breath-whisky-honey-liqueur-70cl-198-5051509",
+  "https://www.mydealz.de/gutscheine/nur-noch-heute-original-birkenstock-und-leguano-von-seriosen-shop-der-auch-ein-ladengeschaft-hat-2885287",
+  "https://www.mydealz.de/deals/lego-sonnenblumen-bei-amazon-und-thalia-2885291",
+  "https://www.mydealz.de/deals/amazon-fire-tv-stick-4k-plus-ring-intercom-video-bundle-4k-uhd-dolby-vision-wi-fi-6-smarte-gegensprechanlage-2885290",
+  "https://www.mydealz.de/deals/camelbak-apex-pro-laufweste-12l-running-2885289",
+  "https://www.mydealz.de/deals/cb-nike-alphafly-3-2885288",
+  "https://www.chollometro.com/ofertas/tado-termostato-inteligente-x-termostato-ambiental-con-cable-control-mediante-aplicacion-y-altavoz-inteligente-2096207",
+  "https://www.chollometro.com/ofertas/tado-termostato-inteligente-cableado-x-2a-gen-complemento-para-suelo-radiante-de-agua-o-caldera-de-gas-2096206",
+  "https://www.chollometro.com/ofertas/tado-termostato-de-radiador-inteligente-x-pack-trio-aplicacion-y-altavoz-inteligente-2096205",
+  "https://www.hotukdeals.com/deals/dining-out-and-miller-carter-giftcards-20-off-5051519",
+  "https://www.hotukdeals.com/deals/liz-earle-the-12-days-of-liz-earle-advent-calendar-with-code-5051518",
+  "https://www.hotukdeals.com/deals/rac-nextbase-622gw-4k-dash-cam-ps21900-5051517",
+  "https://www.hotukdeals.com/deals/motion-sensor-solar-lights-outdoor-garden3-pack6000k-cool-white-5051516",
+  "https://www.hotukdeals.com/deals/sony-alpha-6400-aps-c-mirrorless-camera-with-16-50mm-lens-242mp-real-time-eye-autofocus-4k-video-002s-fast-af-tiltable-screen-5051515",
+  "https://www.hotukdeals.com/deals/780g-30-servings-myprotein-milk-protein-isolate-5051514",
+  "https://www.hotukdeals.com/deals/fuelbox-adblue-10l-5051513"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795947871.7043853,
-  "ebay": 1795947557.087515
+  "ebay": 1795948480.1138482
  },
  "ebay_seen": {
   "187110721591": 139.1,
