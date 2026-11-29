@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T13:07:32+00:00"
+   "checked": "2026-11-29T13:40:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T13:08:09+00:00"
+   "checked": "2026-11-29T13:41:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T13:09:00+00:00"
+   "checked": "2026-11-29T13:41:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T13:07:51+00:00"
+   "checked": "2026-11-29T13:41:43+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T13:07:19+00:00"
+   "checked": "2026-11-29T13:41:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T13:09:16+00:00"
+   "checked": "2026-11-29T13:41:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T13:08:23+00:00"
+   "checked": "2026-11-29T13:40:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lego-classic-white-baseplate-11026-wvoucher-5051269",
-  "https://www.hotukdeals.com/deals/lego-city-road-plates-60304-wvoucher-5051268",
-  "https://www.hotukdeals.com/deals/anker-solix-c300x-dc-portable-power-station-288wh-300w-refurbished90-new-5051267",
-  "https://www.hotukdeals.com/deals/ps5-bonus-on-ps25-spend-at-boots-5051266",
-  "https://www.hotukdeals.com/deals/collapsible-trunk-organizer-3-compartments-oxford-cloth-128-x-197-inches-colour-name-black-w-code-amazon-haul-5051265",
-  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps50-spend-at-groupon-first-2000-opt-ins-5051264",
-  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps50-spend-at-groupon-5051263",
-  "https://www.hotukdeals.com/deals/lego-sweetheart-tweety-bird-40824-wvoucher-5051262",
-  "https://www.hotukdeals.com/deals/ps5-bonus-on-ps25-spend-at-boots-first-3000-opt-ins-5051261",
-  "https://www.hotukdeals.com/deals/lego-star-wars-grogu-with-hover-pram-75403-wvoucher-5051260",
-  "https://www.dealabs.com/bons-plans/pc-gamer-rtx-5060-ryzen-5-5500-16go-ddr4-3200mhz-500mo-ssd-nvme-alim-500w-6-ventilateurs-rgb-3474193",
-  "https://www.hotukdeals.com/deals/tesco-british-or-new-zealand-lamb-whole-leg-joint-1-3kg-tesco-lamb-half-leg-joint-ps710-per-kg-clubcard-price-5051274",
-  "https://www.hotukdeals.com/deals/lego-botanicals-magnolia-branches-11510-wvoucher-5051273",
   "https://www.hotukdeals.com/deals/lego-classic-grey-baseplate-11024-48-x-48-stud-wvoucher-5051271",
   "https://www.hotukdeals.com/deals/loyd-grossman-pesto-alla-genovese-190g-and-homepride-plain-or-self-raising-flour-15kg-in-store-at-farmfoods-5050860",
   "https://www.hotukdeals.com/deals/925g-kelloggs-frosties-ps299-in-farmfoods-5050807",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/die-hard-quadrilogy-dvd-used-very-good-sold-by-musicmagpie-shop-w-code-5051649",
   "https://www.hotukdeals.com/deals/sonos-arc-ultra-914-channel-dolby-atmos-premium-smart-soundbar-6-year-warranty-use-code-on-page-5051648",
   "https://www.hotukdeals.com/deals/pack-of-2-iphone-apple-charger-20w-usb-c-to-lightning-cable-2m-sold-by-lcogpdoy-5051647",
-  "https://www.hotukdeals.com/deals/nesquik-chocolate-milkshake-powder-1kg-tub-black-friday-deal-at-amazon-ps505-with-ss-5051646"
+  "https://www.hotukdeals.com/deals/nesquik-chocolate-milkshake-powder-1kg-tub-black-friday-deal-at-amazon-ps505-with-ss-5051646",
+  "https://www.mydealz.de/deals/coffeeb-kaffeemaschine-globe-weiss-oder-weiss-effektiv-0eur-durch-20eur-app-gutschein-2885393",
+  "https://www.mydealz.de/deals/bosch-professional-gratis-akku-aktion-2885392",
+  "https://www.dealabs.com/bons-plans/50-de-reduction-sur-une-selection-de-produits-tefal-ex-batterie-8-pieces-revetement-anti-adhesif-ingenio-emotion-via-50-fidelite-3474547",
+  "https://www.dealabs.com/bons-plans/barre-de-son-bose-soundbar-series-2-3474548",
+  "https://www.chollometro.com/ofertas/los-inmortales-highlander-4k-uhd-bluray-2096371",
+  "https://www.chollometro.com/ofertas/sony-ecm-w5-sistema-de-microfono-inalambrico-2096372",
+  "https://www.chollometro.com/ofertas/hisense-altavoz-p160-160w-rms-2096370",
+  "https://www.chollometro.com/ofertas/peluche-interactivo-little-live-pets-sleepy-puppy-famosa-4-anos-6-modos-35-sonidos-y-movimientos-con-biberon-2096369",
+  "https://www.chollometro.com/ofertas/carioca-baby-marker-caja-12-rotuladores-superlavables-para-bebes-2-2096368",
+  "https://www.hotukdeals.com/deals/serious-gainz-protein-powder-6-different-flavours-2-x-5kg-tubs-5051653",
+  "https://www.hotukdeals.com/deals/get-another-10-off-using-code-first10-5051652",
+  "https://www.hotukdeals.com/deals/60cm-gold-360-degree-rotatable-linear-led-wall-light-cool-white-5051651",
+  "https://www.hotukdeals.com/deals/jaffa-cakes-20-pack-ayr-store-5051650"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795957624.1254346,
+  "geizhals": 1795959603.1828575,
   "ebay": 1795959287.577682
  },
  "ebay_seen": {
