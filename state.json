@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-parkside-phd-135-h7-3473804",
-  "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-r5-8go-256go-sans-chargeur-3473803",
-  "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16-go-gddr7-3473802",
-  "https://www.dealabs.com/bons-plans/corsair-vengeance-black-rgb-led-pro-ddr4-3200mhz-2x16-go-cmw32gx4m2e3200c16-3473801",
-  "https://www.chollometro.com/ofertas/sudaderas-joma-chaqueta-sin-capucha-championship-vi-varios-colores-2095256",
-  "https://www.hotukdeals.com/deals/memories-blu-ray-w-code-5050936",
-  "https://www.hotukdeals.com/deals/tower-cavaletto-4-slice-toaster-retro-1800w-cord-storage-black-and-rose-gold-t20051rg-3-year-warranty-5050935",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-wireless-bluetooth-noise-cancelling-earbuds-white-black-blue-lilac-pink-certified-refurb-5050934",
   "https://www.hotukdeals.com/deals/delonghi-magnifica-s-5050922",
   "https://www.mydealz.de/deals/travelite-skymate-l-75-cm-schwarz-hartschalenkoffer-trolley-92-l-tsa-schloss-2884854",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/asda-blueberries-150g-500g-blueberries-for-ps410-5051297",
   "https://www.dealabs.com/bons-plans/sony-sel11f18-11-mm-f18-grand-angle-aps-c-3474207",
   "https://www.hotukdeals.com/deals/the-will-of-the-many-volume-1-hierarchy-by-james-islington-paperback-5051303",
-  "https://www.hotukdeals.com/deals/asda-radishes-240g-5051302"
+  "https://www.hotukdeals.com/deals/asda-radishes-240g-5051302",
+  "https://www.mydealz.de/deals/berlin-06122026-netto-markendiscount-10-wg-sonntagsoffnung-2885114",
+  "https://www.dealabs.com/bons-plans/videoprojecteur-etoe-e3-pro-full-hd-1080p-natif-600-ansi-lumens-android-tv-netflix-reconditionne-via-code-promo-3474210",
+  "https://www.dealabs.com/bons-plans/sennheiser-profile-wireless-systeme-de-microphones-a-main-3474209",
+  "https://www.dealabs.com/bons-plans/sennheiser-profile-wireless-systeme-de-microphone-a-main-et-a-pince-3474208",
+  "https://www.hotukdeals.com/deals/mission-wheat-white-original-mini-tortilla-wraps-6-pack-5051306",
+  "https://www.hotukdeals.com/deals/yooka-re-playlee-nintendo-switch-2-5051305",
+  "https://www.hotukdeals.com/deals/cairn-steam-deck-verified-pcsteam-5051304"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795914587.302068,
-  "ebay": 1795914272.0830145
+  "ebay": 1795915193.076444
  },
  "ebay_seen": {
   "187110721591": 139.1,
