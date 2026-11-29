@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/pompe-a-chaleur-air-eau-monobloc-hisense-hi-therma-12-kw-ahz-120hcds1-r-32-3473827",
-  "https://www.dealabs.com/bons-plans/vinyl-the-cranberries-dreams-the-collection-via-remise-au-panier-3473823",
-  "https://www.dealabs.com/bons-plans/piscine-intex-graphite-478-x-124m-3473826",
-  "https://www.chollometro.com/ofertas/parker-jotter-originals-coleccion-de-boligrafos-acabado-clasico-magenta-punta-mediana-tinta-azul-una-unidad-2095345",
-  "https://www.chollometro.com/ofertas/pack-logitech-raton-g502-x-auriculares-g432-71-2095344",
-  "https://www.chollometro.com/ofertas/bosch-fregona-aspiradora-electrica-2-en-1-bhf41ws-sin-cable-blanco-2095343",
   "https://www.chollometro.com/ofertas/dymatize-creatine-monohydrate-unflavoured-powder-500g-100-creapure-creatine-aminoacidos-creatina-suscribite-y-ahorra-2095342",
   "https://www.chollometro.com/ofertas/freidora-de-aire-braun-multifry-3-de-43-litros-por-6143-eur-con-envio-gratis-2095341",
   "https://www.chollometro.com/ofertas/xbotgo-chameleon-kit-elite-de-camposistema-de-camara-deportivat4paraguas-2095340",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/keter-darwin-apex-green-4-x-4-garden-storage-shed-15-year-warranty-wcode-5051354",
   "https://www.mydealz.de/deals/stargate-1994-hd-digital-imdb-70-roland-emmerich-at-amazon-vod-2885150",
   "https://www.mydealz.de/deals/lapierre-crosshill-cf-70-gravelbike-gravel-carbon-shimano-grx825-di2-2x12-ml-xl-2885149",
-  "https://www.dealabs.com/bons-plans/moulin-electrique-150w-blackdecker-lames-en-acier-inoxydable-3474237"
+  "https://www.dealabs.com/bons-plans/moulin-electrique-150w-blackdecker-lames-en-acier-inoxydable-3474237",
+  "https://www.mydealz.de/deals/dumm-und-dummer-1994-hd-digital-imdb-73-at-amazon-vod-apple-tv-itunes-2885153",
+  "https://www.mydealz.de/deals/shaun-of-the-dead-2004-hd-digital-imdb-78-simon-pegg-at-amazon-video-2885151",
+  "https://www.dealabs.com/bons-plans/moniteur-samsung-ips-led-27-4k-uhd-ecran-plat-format-169-luminosite-300-cdm2-contraste-10001-3474253",
+  "https://www.dealabs.com/bons-plans/lego-speed-champions-77245-f1-aston-martin-aramco-amr24-3474252",
+  "https://www.dealabs.com/bons-plans/20-en-tickets-leclerc-sur-tout-le-magasin-leclerc-jouet-puericulture-de-marly-hors-livres-3474251",
+  "https://www.hotukdeals.com/deals/lego-icons-road-bike-11380-5051356"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795933041.1894262,
-  "ebay": 1795933650.454681
+  "ebay": 1795934575.1852658
  },
  "ebay_seen": {
   "187110721591": 139.1,
