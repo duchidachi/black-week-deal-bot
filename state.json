@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/paladone-spiderman-led-neonlicht-bei-amazon-373669",
-  "https://www.preisjaeger.at/deals/dreame-ecceluxe-master-kaffeevollautomat-bei-amazon-reduziert-373649",
-  "https://www.dealabs.com/bons-plans/nike-shox-nz-3473797",
-  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-dreame-d10-plus-gen-2-avec-station-de-vidage-auto-90-jours-6000-pa-lidar-multi-etages-3473796",
   "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
   "https://www.dealabs.com/bons-plans/carte-pass-45e-offerts-et-cotisation-remboursee-1ere-annee-3473794",
   "https://www.chollometro.com/ofertas/philips-ladyshave-afeitadora-femenina-color-rosa-2095281",
@@ -1558,7 +1554,11 @@
   "https://nl.pepper.com/aanbiedingen/airpods-5-anc-laagste-prijst-ooit-draadloze-case-voor-eur137-amazon-it-430145",
   "https://www.hotukdeals.com/deals/sonos-beam-ultra-712-channel-dolby-atmos-soundbar-black-5051279",
   "https://www.hotukdeals.com/deals/british-general-fortress-16-module-8-way-populated-high-integrity-dual-rcd-consumer-unit-with-spd-5051278",
-  "https://www.hotukdeals.com/deals/pepsi-max-no-sugarcherry-cans-8x330ml-5051277"
+  "https://www.hotukdeals.com/deals/pepsi-max-no-sugarcherry-cans-8x330ml-5051277",
+  "https://www.dealabs.com/bons-plans/pack-ps5-wolverine-spiderman-2-dualsense-casque-rig-r5-3474200",
+  "https://www.dealabs.com/bons-plans/moving-out-sur-nintendo-switch-dematerialise-3474199",
+  "https://www.hotukdeals.com/deals/mercia-wooden-overlap-apex-garden-shed-8-x-6ft7058615-5051281",
+  "https://www.hotukdeals.com/deals/lego-batman-legacy-of-the-dark-knight-ps5-used-very-good-xbox-one-ps3027-xbox-one-deluxe-ps3220-wcode-sold-by-musicmagpie-shop-5051280"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795910894.0611804,
-  "ebay": 1795911499.7233472
+  "ebay": 1795912419.2693968
  },
  "ebay_seen": {
   "187110721591": 139.1,
