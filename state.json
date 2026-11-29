@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/cb-family-hub-rf9000-french-door-mit-ai-vision-rf65dg9h0eb1ef-2885366",
-  "https://www.mydealz.de/deals/5x-2kg-hsn-soy-protein-isolate-sojaprotein-729eur-pro-kilo-2882115",
-  "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-ps5-dualsense-cosmic-red-ou-midnight-black-3474515",
-  "https://www.dealabs.com/bons-plans/sweat-a-capuche-under-armour-entierement-zippe-pour-homme-3474514",
-  "https://www.dealabs.com/bons-plans/chaufferette-main-rechargeable-2-en-1-base-de-charge-noir-ou-blanc-3474513",
-  "https://www.dealabs.com/bons-plans/nike-pegasus-plus-2-chaussures-de-running-gris-du-355-au-445-3474512",
-  "https://www.dealabs.com/bons-plans/suivre-le-tutoriel-forfait-80go-pour-6euros-3474511",
   "https://www.chollometro.com/ofertas/maxi-cosi-mica-360-s-comfort-silla-coche-isofix-40-105cm-authentic-black-2096319",
   "https://www.chollometro.com/ofertas/schleich-harry-potter-lord-voldemort-nagini-bellatrix-lestrang-figura-detallada-de-harry-potter-para-coleccion-y-decoracion-2096318",
   "https://www.chollometro.com/ofertas/vicios-prohibidos-blu-ray-2096317",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/lavadora-secadora-teka-10-kg-1500-rpm-wdk-81050-wh-blanco-2096895",
   "https://www.chollometro.com/ofertas/oferta-flash-25-calendario-de-adviento-premium-rituals-2026-diseno-tren-por-11242eur-pvp-14990eur-valorado-en-22490eur-envio-gratis-2096897",
   "https://www.hotukdeals.com/deals/eufy-security-video-doorbell-e340-dual-cameras-delivery-guard-2k-hd-wireless-no-monthly-fees-refurbished-5051958",
-  "https://www.hotukdeals.com/deals/sonoff-minir4-wi-fi-smart-switch-10a-works-with-alexa-and-google-home-2-pack-5051956"
+  "https://www.hotukdeals.com/deals/sonoff-minir4-wi-fi-smart-switch-10a-works-with-alexa-and-google-home-2-pack-5051956",
+  "https://www.mydealz.de/deals/xiaomi-tragbarer-fotodrucker-2885685",
+  "https://www.dealabs.com/codes-promo/5-supplementaires-sur-snipes-3474864",
+  "https://www.dealabs.com/bons-plans/montre-automatique-mido-multifort-tv-chronographe-calibre-60-42-mm-verre-saphir-nivachron-60-h-10-bar-3474863",
+  "https://www.chollometro.com/ofertas/frigorifico-combi-3-puertas-haier-3d-70-series-7-htw7720dngw-483l-200x70-cm-total-no-frost-wifi-cristal-blanco-2096910",
+  "https://www.chollometro.com/ofertas/frigorifico-americano-candy-total-no-frost-side-by-side-cnsq2t918ex-inox-2096909",
+  "https://www.chollometro.com/ofertas/frigorifico-americano-haier-total-no-frost-cube-90-series-5-sh5creh209mp-2096906",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-buds4-pro-wireless-earbuds-with-anc-black-5051959"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795991275.4344144,
-  "ebay": 1795990958.7265291
+  "ebay": 1795992013.0734472
  },
  "ebay_seen": {
   "187110721591": 139.1,
