@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/karcher-cleaner-5051028",
-  "https://www.mydealz.de/deals/google-pixel-buds-2a-rosa-2884905",
-  "https://www.mydealz.de/deals/dfb-heimtrikot-26-kids-cb-2884904",
-  "https://www.mydealz.de/deals/cb-ecovacs-saug-wischroboter-bestpreise-durch-10-auf-black-friday-deals-zb-x12s-omnicyclone-fur-71999eur-2884901",
-  "https://www.dealabs.com/codes-promo/abonnement-passe-montagne-1-euro-3473907",
-  "https://www.dealabs.com/bons-plans/velo-gravel-lapierre-crosshill-cf-50-3473906",
-  "https://www.dealabs.com/bons-plans/lansay-sky-dancers-purplelicious-poupee-fee-volante-3473903",
-  "https://www.chollometro.com/ofertas/x2-facundo-chaskis-de-maiz-snack-crujiente-y-delicioso-anillos-de-maiz-clasicos-sabor-natural-100g-2095445",
-  "https://www.chollometro.com/ofertas/ps4-ps5-6-avatares-gratis-de-satos-para-tu-perfil-de-playstation-codigo-europa-2095456",
-  "https://www.chollometro.com/ofertas/lavavajillas-haier-i-pro-shine-series-3-xf-5c4m1w-15-servicios-10-programas-60-cm-motor-inverter-wi-fi-blanco-2095461",
-  "https://www.chollometro.com/ofertas/juego-educativo-de-memoria-de-madera-janod-mariquitas-2-anos-2095460",
-  "https://www.chollometro.com/ofertas/pic-solution-vedofamily-termometro-digital-2095459",
-  "https://www.chollometro.com/ofertas/recopilacion-de-codigos-shift-gratis-para-borderlands-4-4-skins-de-arma-llaves-doradas-cosmeticos-en-ps5-xbox-series-xs-y-pc-2095458",
-  "https://www.chollometro.com/ofertas/reebok-reebok-classics-classic-az-trainers-zapatillas-mujer-zapatos-casuales-tallas-35-41-42-2095457",
-  "https://www.chollometro.com/ofertas/erborian-water-serum-serum-hidratacion-intensa-piel-rellena-y-luminosa-30ml-cosmetica-coreana-2095455",
   "https://www.chollometro.com/ofertas/monitor-gaming-z-edge-hug32p-32-full-hd-1-ms-240-hz-negro-2095454",
   "https://www.chollometro.com/ofertas/stanley-caja-herramientas-rodante-essential-pestillos-metal-stst1-80151-2095453",
   "https://www.chollometro.com/ofertas/logitech-g-g502-x-plus-raton-inalambrico-gaming-negro-sensor-de-44k-13-controles-lightspeed-rgb-130-h-de-bateria-usb-c-2095452",
@@ -1558,7 +1543,22 @@
   "https://nl.pepper.com/aanbiedingen/3-8-december-lego-botanicals-mini-kerststerren-promo-40903-gratis-bij-aankoop-van-150-430170",
   "https://www.hotukdeals.com/deals/nike-nike-sb-force-58-premium-leather-mens-shoes-jordan-trunner-flow-mens-shoes-nike-flex-train-mens-shoes-via-app-wdfc-code-5051398",
   "https://www.hotukdeals.com/deals/givenchy-gentleman-reserve-privee-eau-de-parfum-60ml-givenchy-gentleman-society-extreme-eau-de-parfum-60ml-ps3825-5051397",
-  "https://www.hotukdeals.com/deals/jurassic-world-rebirth-4k-blu-ray-5051396"
+  "https://www.hotukdeals.com/deals/jurassic-world-rebirth-4k-blu-ray-5051396",
+  "https://www.mydealz.de/deals/dyson-v12-detect-slim-spezialreinigungsset-2885193",
+  "https://www.mydealz.de/deals/pierre-cardin-herren-zip-troyer-2885192",
+  "https://www.dealabs.com/bons-plans/14-de-remise-sur-carte-cadeau-gift-cool-3474303",
+  "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-1-high-og-tailles-du-445-au-47-3474300",
+  "https://www.dealabs.com/bons-plans/volcom-veste-volcom-vermano-3474299",
+  "https://www.chollometro.com/ofertas/lowepro-flipside-500-aw-ii-mochila-para-camara-dslr-y-mirrorless-negra-2095990",
+  "https://www.chollometro.com/ofertas/nici-peluche-abejorro-beelinda-25cm-amarillo-2095989",
+  "https://www.chollometro.com/ofertas/trousselier-joyero-musical-bailarina-que-brilla-en-la-oscuridad-rosa-2095988",
+  "https://www.chollometro.com/ofertas/pantalones-g-star-rovic-3d-relaxed-hombre-2095987",
+  "https://www.chollometro.com/ofertas/zapatillas-new-balance-freshfoa-more-v6-2095986",
+  "https://nl.pepper.com/aanbiedingen/le-creuset-colourful-friday-tot-40-korting-oa-aardewerk-in-marseille-blauw-430172",
+  "https://nl.pepper.com/aanbiedingen/overnachting-bastion-hotel-40-euro-pp-per-nacht-incl-ontbijt-430171",
+  "https://www.hotukdeals.com/deals/lego-fortnite-supply-llama-77071-5051401",
+  "https://www.hotukdeals.com/deals/scoville-expert-5-piece-pan-set-with-voucher-via-asda-rewards-app-5051400",
+  "https://www.hotukdeals.com/deals/vileda-turbo-smart-with-coupon-via-asda-rewards-app-5051399"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795938604.3216262,
+  "geizhals": 1795940454.8364117,
   "ebay": 1795940139.0762553
  },
  "ebay_seen": {
