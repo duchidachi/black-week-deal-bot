@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T22:28:32+00:00"
+   "checked": "2026-11-29T23:01:31+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T22:29:06+00:00"
+   "checked": "2026-11-29T23:01:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T22:29:24+00:00"
+   "checked": "2026-11-29T23:01:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T22:29:44+00:00"
+   "checked": "2026-11-29T23:02:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T22:28:17+00:00"
+   "checked": "2026-11-29T23:01:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T22:28:56+00:00"
+   "checked": "2026-11-29T23:02:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T22:30:05+00:00"
+   "checked": "2026-11-29T23:02:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-little-robins-chocolate-bag-77-g-amazon-fresh-selected-locations-5051605",
-  "https://www.mydealz.de/deals/pocketbook-e-reader-auch-refurbished-zb-pocketbook-verse-refurbished-inkl-cover-fur-9657eur-onleihe-benutzbar-2885368",
-  "https://www.mydealz.de/deals/a-blochl-jacke-hooded-insulated-level-4-mit-primaloft-versch-farben-2885369",
-  "https://www.preisjaeger.at/deals/dji-power-1000-mini-powerstation-373710",
-  "https://www.preisjaeger.at/gutschein/nur-noch-heute-jufa-hotels-15-auf-wertgutscheine-max-eur-1000-373709",
   "https://www.dealabs.com/bons-plans/chaussure-de-running-nike-performance-vomero-18-du-385-au-495-3474518",
   "https://www.dealabs.com/bons-plans/sonoff-snzb-02b-capteur-zigbee-de-temperature-et-dhumidite-3474516",
   "https://www.chollometro.com/ofertas/invasion-usa-nuevo-master-blu-ray-2096321",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-2885689",
   "https://www.dealabs.com/bons-plans/apple-iphone-18-pro-3474866",
   "https://nl.pepper.com/aanbiedingen/walther-design-fotoalbum-wit-200-fotos-10-x-15-cm-memoboek-imitatieleer-met-relief-at-amazonnl-430241",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-pack-of-2-5051957"
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-pack-of-2-5051957",
+  "https://www.chollometro.com/ofertas/frigorifico-americano-haier-total-no-frost-cube-90-series-5-sh5creh209mp-2096917",
+  "https://www.chollometro.com/ofertas/mizuno-neo-vista-3-de-180-eur-por-unos-9555-eur-con-cupon-47-2096916",
+  "https://nl.pepper.com/aanbiedingen/chips-430242",
+  "https://www.hotukdeals.com/deals/woburn-safari-park-save-up-to-ps50-on-annual-passes-adult-ps79-child-ps50-ps15-off-animal-adoptions-ps3999-ps5-off-gift-tickets-5051964",
+  "https://www.hotukdeals.com/deals/elf-concealer-ps195-max-ss-5051963"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795991275.4344144,
+  "geizhals": 1795993249.620492,
   "ebay": 1795992935.0037549
  },
  "ebay_seen": {
