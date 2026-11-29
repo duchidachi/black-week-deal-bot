@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/novilla-topper-viscoelastico-gel-135x190-cm-75-cm-de-espesor-2095736",
-  "https://www.chollometro.com/ofertas/mewaii-peluche-grandes-perezoso-peluche-con-peso-18-kg-52-cm-animales-de-peluche-suave-y-acogedor-ideal-para-relajarse-dormir-2095734",
-  "https://www.chollometro.com/ofertas/1a-camiseta-deportivo-alaves-2627-2095733",
-  "https://www.chollometro.com/ofertas/real-techniques-brocha-para-maquillaje-facial-320-g-2095732",
-  "https://www.hotukdeals.com/deals/under-armour-mens-eu-te-h-tee-5051215",
-  "https://www.hotukdeals.com/deals/electriq-27-ips-1440p-180hz-1ms-gaming-monitor-5051214",
-  "https://www.hotukdeals.com/deals/garmin-forerunner-165-5051213",
-  "https://www.mydealz.de/deals/amazon-essentials-herren-bootcut-jeans-mit-gerader-passform-auslauffarben-verschiedene-grossen-2885063",
-  "https://www.preisjaeger.at/deals/motorola-razr-70-plus-smartphonefoldable-50-mp-kamera-12-512-gb-dunkelgrun-bei-amazon-373666",
   "https://www.dealabs.com/bons-plans/carte-microsdxc-sandisk-256-go-3474100",
   "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-kit-32go-2x16go-dram-3200-mhz-3474098",
   "https://www.chollometro.com/ofertas/tissot-veloci-t-cronografo-automatico-negro-acero-42-mm-t0244271105100-2095756",
@@ -1558,7 +1549,16 @@
   "https://www.mydealz.de/deals/adidas-evo-sl-2885340",
   "https://www.chollometro.com/ofertas/tcl-s65k-barra-de-sonido-51ch-dolby-atmos-subwoofer-y-altavoces-traseros-posible-descuento-de-30eur-2096279",
   "https://nl.pepper.com/aanbiedingen/een-kop-soep-nu-26-cent-at-aldi-430191",
-  "https://www.hotukdeals.com/deals/stanley-1913-iceflow-20-jug-19litre-black-5051573"
+  "https://www.hotukdeals.com/deals/stanley-1913-iceflow-20-jug-19litre-black-5051573",
+  "https://www.mydealz.de/deals/refoss-em01p-wlan-stromzahler-lesekopf-smart-meter-ir-lesegerat-open-api-2856962",
+  "https://www.mydealz.de/deals/corsair-2800x-rs-r-rgb-panorama-mini-tower-mit-ruckwartsluftern-atx-3-120-mm-argb-gpu-bis-410-mm-bis-360-mm-radiator-usb-c-20-gbs-2885346",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-via-150eur-en-bons-dachats-colmar-68-3474459",
+  "https://www.dealabs.com/bons-plans/carte-de-developpement-lilygo-t-panel-s3-double-microcontroleur-esp32-s3-et-esp32-h2-3474476",
+  "https://www.dealabs.com/bons-plans/tv-55-lg-oled55c6-2026-oled-evo-4k-165hz-hdr10-dolby-vision-freesync-premium-g-sync-vrr-allm-3474475",
+  "https://www.chollometro.com/ofertas/pitaka-funda-magnetica-para-samsung-galaxy-s26-ultra-2096280",
+  "https://www.hotukdeals.com/deals/technics-eah-az80e-k-wireless-earbuds-with-noise-cancelling-3-device-multipoint-bluetooth-comfortable-in-ear-headset-5051577",
+  "https://www.hotukdeals.com/deals/shark-freestyle-max-cordless-upright-vacuum-5051576",
+  "https://www.hotukdeals.com/deals/transformers-the-movie-deluxe-edition-hardcover-comic-adaptation-ps1299-amazon-5051575"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795951709.5578284,
-  "ebay": 1795952443.623799
+  "ebay": 1795953367.2824788
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1745,7 +1745,8 @@
   "https://www.mydealz.de/deals/kaufland-xtra-50-treuepunkte-geschenkt-via-kaufland-xtra-app-nur-heute-2885084",
   "https://www.mydealz.de/deals/ios-interview-sprache-zu-text-lebenslang-gratis-statt-2299-eur-transkription-ohne-cloud-2885053",
   "https://www.mydealz.de/deals/lidl-ab-2611-parkside-performance-20-v-akku-werkzeug-kombiset-mit-2-akkus-mit-ladegerat-7-tlg-fur-9999eur-2871254",
-  "https://www.mydealz.de/deals/gog-return-to-monkey-island-2022-pc-mac-2850982"
+  "https://www.mydealz.de/deals/gog-return-to-monkey-island-2022-pc-mac-2850982",
+  "https://www.mydealz.de/deals/refoss-em01p-wlan-stromzahler-lesekopf-smart-meter-ir-lesegerat-open-api-2856962"
  ],
  "geizhals": {}
 }
