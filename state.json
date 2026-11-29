@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sony-wh-1000xm6-auriculares-de-lujo-inalambricos-con-cancelacion-de-ruido-2095265",
-  "https://www.chollometro.com/ofertas/smartbox-2-noches-en-hoteles-de-5-estrellas-para-2-personas-con-desayunos-2095264",
-  "https://www.chollometro.com/ofertas/munchkin-sacaleches-manual-120ml-capacidad-2095263",
-  "https://www.chollometro.com/ofertas/kerastase-8h-magic-night-serum-90-ml-2095260",
   "https://www.hotukdeals.com/deals/parasite-blu-ray-w-voucher-5050933",
   "https://www.hotukdeals.com/deals/nike-mens-club-cotton-short-sleeve-t-shirt-5050932",
   "https://www.hotukdeals.com/deals/buldak-ramen-noodles-habanero-lime-xl-cup-5050931",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/firebat-naruto-u6b-16-ryzen-7-8745hs-256gb512gb-16gb-windows-11-2560-x-1600-refurb-a-5051289",
   "https://www.hotukdeals.com/deals/rogue-espresso-martini-flavour-irish-cream-liqueur-70cl-5051293",
   "https://www.hotukdeals.com/deals/hive-v4-smart-thermostat-receiver-and-nano-3-wifi-hub-5051292",
-  "https://www.hotukdeals.com/deals/stanley-fatmax-automatic-wire-stripper-cutter-fmht0-96230-02-6mm2-crimping-tool-21cm-5051291"
+  "https://www.hotukdeals.com/deals/stanley-fatmax-automatic-wire-stripper-cutter-fmht0-96230-02-6mm2-crimping-tool-21cm-5051291",
+  "https://www.dealabs.com/bons-plans/selection-de-funko-pop-entre-2-et-4eur-3474204",
+  "https://www.hotukdeals.com/deals/imp-mini-arcade-retro-cabinet-for-switch-oled-switch-2-free-click-collect-5051296",
+  "https://www.hotukdeals.com/deals/scottish-fine-soaps-sea-kelp-marine-spa-hand-wash-300ml-5051295",
+  "https://www.hotukdeals.com/deals/asda-sweetclems-600g-5051294"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795912733.2143097,
-  "ebay": 1795913351.0442142
+  "ebay": 1795914272.0830145
  },
  "ebay_seen": {
   "187110721591": 139.1,
