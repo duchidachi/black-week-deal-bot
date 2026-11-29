@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-gorra-tipo-dad-cap-camo-2096013",
-  "https://nl.pepper.com/aanbiedingen/lenovo-black-friday-thinkpad-x1-carbon-gen-13-en-p16s-gen-5-tot-37-korting-430174",
-  "https://www.hotukdeals.com/deals/sony-bravia-8-k65xr80pu-oled-google-tv-5-year-warranty-free-sony-ht-s2000-soundbar-wcode-sonyhts2000-free-delivery-wcode-deliverytv-5051420",
-  "https://www.hotukdeals.com/deals/garmin-fenix-8-47mm-sapphire-carbon-grey-black-5051417",
-  "https://www.hotukdeals.com/deals/magnusson-magnusson-compartment-organiser-case-3-piece-set-free-cc-5051419",
-  "https://www.hotukdeals.com/deals/hoka-black-friday-up-to-40-off-extra-10-wcode-eg-clifton-10-arahi-8-running-trainers-including-wide-fit-free-returns-5051418",
-  "https://www.hotukdeals.com/deals/amazon-basics-highlighter-pens-multipack-set-of-8-chisel-tip-2-5-mm-assorted-colours-5051416",
-  "https://www.mydealz.de/deals/flaconi-chanel-allure-homme-sport-150ml-eau-de-toilette-100ml-84eur-50ml-6430eur-parfumo-platz-63-in-parfums-fur-herren-2871654",
-  "https://www.mydealz.de/deals/skoda-epiq-essencemj-27116ps4-jahre-garantie80000km315km-wltpauch-135-ps-oder-211ps55-kwheu-bestellmit-tzclimatronicsmartlink-2885209",
-  "https://www.mydealz.de/deals/stiftung-warentedt-jahresflat-digital-2885184",
-  "https://www.mydealz.de/deals/saarvv-gratis-zum-weihnachtsshopping-kostenloser-opnv-an-adventssamstagen-at-saarland-2885213",
   "https://www.preisjaeger.at/deals/tonies-pumuckl-das-weihnachtsgeschenk-der-erste-schnee-373677",
   "https://www.preisjaeger.at/gutschein/mobelix-mwst-auf-viele-artikel-geschenkt-372466",
   "https://www.dealabs.com/bons-plans/sneakers-puma-mostro-og-prime-unisexe-plusieurs-coloris-du-355-au-48-3474337",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/ana-maria-lajusticia-magnesio-total-5-pro-90-capsulas-2096580",
   "https://www.hotukdeals.com/deals/leapfrog-count-swirl-ice-cream-maker-ps1249-amazon-free-postage-with-5051783",
   "https://www.hotukdeals.com/deals/under-armour-leather-sneakers-size-9-most-sizes-available-5051782",
-  "https://www.hotukdeals.com/deals/levis-womens-501-crop-jeans-wow-me-over-light-wash-w28-l30-5051781"
+  "https://www.hotukdeals.com/deals/levis-womens-501-crop-jeans-wow-me-over-light-wash-w28-l30-5051781",
+  "https://www.mydealz.de/deals/adidas-adicolor-trefoil-t-shirt-cb-2872034",
+  "https://www.mydealz.de/deals/prime-lisen-usb-c-kabel-4er-pack-05m-1m-1m-2m-60w-pdqc-480-mbits-baumwoll-geflecht-schwarz-2885513",
+  "https://www.preisjaeger.at/deals/admiral-7-euro-freebet-373720",
+  "https://www.dealabs.com/bons-plans/sweat-nike-academy-winter-warrior-tailles-xs-a-xxl-3474693",
+  "https://www.dealabs.com/bons-plans/sweat-a-capuche-et-zip-nike-nike-sportswear-tailles-xs-a-xxl-3474691",
+  "https://www.dealabs.com/bons-plans/figurine-funko-pop-classic-sonic-3474694",
+  "https://www.dealabs.com/bons-plans/hollow-knight-silksong-sur-ps5-xbox-series-x-3474687",
+  "https://www.dealabs.com/codes-promo/30-eur-des-300-eur-dachat-3474690",
+  "https://www.hotukdeals.com/deals/lego-argos-make-and-take-southampton-west-quay-5th-dec-10am-5051787",
+  "https://www.hotukdeals.com/deals/christmas-yarn-box-5051786",
+  "https://www.hotukdeals.com/deals/time-after-time-blu-ray-david-warner-malcolm-mcdowell-5051785"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795971463.916581,
-  "ebay": 1795972195.3181224
+  "ebay": 1795973125.6668234
  },
  "ebay_seen": {
   "187110721591": 139.1,
