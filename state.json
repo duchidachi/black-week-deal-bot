@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-28T21:34:20+00:00"
+   "checked": "2026-11-29T10:57:41+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T00:39:05+00:00"
+   "checked": "2026-11-29T10:57:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-28T17:58:31+00:00"
+   "checked": "2026-11-29T10:56:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T03:43:30+00:00"
+   "checked": "2026-11-29T10:55:47+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-28T17:57:19+00:00"
+   "checked": "2026-11-29T10:56:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T06:48:26+00:00"
+   "checked": "2026-11-29T10:57:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-28T17:56:44+00:00"
+   "checked": "2026-11-29T10:56:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bissell-powerclean-furguard-aspiradora-sin-cable-280w-4091n-2095678",
-  "https://www.chollometro.com/ofertas/calvin-klein-premium-terry-ck-micro-logo-jogg-lv04lh217g-pantalones-deportivos-hombre-2095677",
-  "https://www.chollometro.com/ofertas/disney-store-oficial-set-de-juego-con-minimuneca-de-vaiana-2095676",
-  "https://www.mydealz.de/deals/flaconiparfumdreamscb-prada-lhomme-leau-eau-de-toilette-100ml-o-50ml-46404387eur-parfumo-herrendufte-topliste-platz-132-2885017",
-  "https://www.mydealz.de/deals/tcl-85x11l-sqd-mini-led-85-zoll-fernseher-4k-smart-tv-google-tv-hdr10-tiefstpreis-2885014",
-  "https://www.mydealz.de/deals/solo-stove-sammeldeal-bis-zu-82-rabatt-auf-die-uvp-2885016",
-  "https://www.preisjaeger.at/deals/oo-turmol-super95-fur-129eurliter-an-3-tankstellen-in-wels-ried-gmunden-bis-montag-1200-373665",
-  "https://www.hotukdeals.com/deals/samsung-hw-q990hxu-1114ch-q-series-soundbar-with-subwoofer-rear-speaker-titan-black-5051164",
-  "https://www.dealabs.com/bons-plans/enceinte-portable-bluetooth-bose-soundlink-flex-ii-noir-3474054",
-  "https://www.dealabs.com/bons-plans/lego-creator-31147-lappareil-photo-retro-via-318eur-sur-la-carte-de-fidelite-3474053",
-  "https://www.chollometro.com/ofertas/turtle-beach-stealth-600-2095686",
-  "https://www.chollometro.com/ofertas/obidos-vila-natal-navidad-relax-de-lujo-y-medieval-en-portugal-hotel-5-con-desayuno-y-spa-diarioentradas-obidos-dic-2095688",
-  "https://www.chollometro.com/ofertas/joma-pantalon-corto-deportivo-hombre-cintura-elastica-y-ajuste-de-cordon-bermuda-transpirable-y-secado-rapido-2095687",
   "https://www.chollometro.com/ofertas/disfruta-de-huesca-con-visita-al-castillo-templario-de-monzon-estancia-hotel-masmonzon-desayuno-y-spa-incluido-novdic-pxp-2-personas-min-2095685",
   "https://www.chollometro.com/ofertas/sonic-velocidad-estrategia-y-diversion-a-cada-paso-whot-sonic-2095684",
   "https://www.chollometro.com/ofertas/skechers-mujer-uno-shimmer-away-trainers-2095682",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/calentadores-de-manos-recargables-2-en-1-magneticos-6000mah-3-niveles-de-calor-455055c-usb-c-2096218",
   "https://www.chollometro.com/ofertas/nike-zapatillas-de-deporte-structure-plus-reactx-running-negro-2096217",
   "https://www.hotukdeals.com/deals/sonos-five-premium-speaker-black-or-white-version-with-code-5051526",
-  "https://www.hotukdeals.com/deals/argos-graco-junior-maxi-r44-booster-car-seat-black-ps2400-5051525"
+  "https://www.hotukdeals.com/deals/argos-graco-junior-maxi-r44-booster-car-seat-black-ps2400-5051525",
+  "https://www.mydealz.de/deals/lidl-plus-milka-schokolade-fur-75-cent-2885308",
+  "https://www.mydealz.de/deals/fischer-duopower-6x30-universaldubel-100-stuck-fur-387-eur-prime-spar-abo-2885307",
+  "https://www.mydealz.de/deals/rossmann-online-adventskalender-jeden-tag-ein-neues-turchen-mit-uberraschungen-2885306",
+  "https://www.dealabs.com/bons-plans/refrigerateur-combine-344l-d-rl34c601dsa-3474435",
+  "https://www.dealabs.com/bons-plans/poupee-vaiana-2-3474434",
+  "https://www.dealabs.com/bons-plans/montre-zenith-chronomaster-original-automatique-el-primero-38mm-3474433",
+  "https://www.chollometro.com/ofertas/nutribullet-portable-batidora-portatil-de-475-ml-color-negro-2096228",
+  "https://www.chollometro.com/ofertas/funko-bitty-pop-towns-harry-potter-garrick-ollivander-y-su-tienda-de-varitas-83627-2096227",
+  "https://www.hotukdeals.com/deals/lg-xboom-360-xo2-portable-bluetooth-multi-directional-speaker-15h-battery-life-ip55-waterproof-biege-5051531",
+  "https://www.hotukdeals.com/deals/beelink-ser5-max-amd-ryzen7-6800u-mini-pc-24gb-ram-500gb-nvme-ssd-windows-11-4k-hd-desktop-gaming-computer-w-code-paypal-5051530",
+  "https://www.hotukdeals.com/deals/six-bottles-of-mcguigan-black-pinot-grigio-free-delivery-with-prime-5051529",
+  "https://www.hotukdeals.com/deals/twister-4k-5051528",
+  "https://www.hotukdeals.com/deals/new-look-white-faux-leather-turn-lock-top-handle-crossbody-bag-ps1299-free-cc-5051527"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795947871.7043853,
+  "geizhals": 1795949727.5924103,
   "ebay": 1795949412.6373873
  },
  "ebay_seen": {
@@ -1747,9 +1747,5 @@
   "https://www.mydealz.de/deals/lidl-ab-2611-parkside-performance-20-v-akku-werkzeug-kombiset-mit-2-akkus-mit-ladegerat-7-tlg-fur-9999eur-2871254",
   "https://www.mydealz.de/deals/gog-return-to-monkey-island-2022-pc-mac-2850982"
  ],
- "geizhals": {
-  "blocks": 1,
-  "pause_until": 1795949620.9788516,
-  "blocked_since": 1795946020.9788535
- }
+ "geizhals": {}
 }
