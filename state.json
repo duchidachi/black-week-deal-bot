@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/tamiya-14133-112-yamaha-yzf-r1m-kit-de-construccion-de-modelos-de-plastico-2095335",
-  "https://www.chollometro.com/ofertas/oral-b-io-2-cepillo-de-dientes-electrico-con-1-cabezal-negro-noche-2095333",
-  "https://www.chollometro.com/ofertas/activision-llamada-de-derecho-negro-ops-guerra-fria-incluye-version-series-x-y-xbox-one-fisico-version-francesa-audio-castellano-xx-2094782",
-  "https://www.chollometro.com/ofertas/buffalo-kids-blu-ray-2095331",
   "https://www.chollometro.com/ofertas/champu-aussie-brillo-intenso-1l-cr-primera-entrega-1332-euros-2095330",
   "https://www.chollometro.com/ofertas/7-dias-en-entebbe-bd-blu-ray-2095329",
   "https://www.chollometro.com/ofertas/eglo-connect-led-lampara-de-techo-fueva-30x30cm-2095328",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/ponceuse-bosche-gex-18v-125-3474242",
   "https://www.dealabs.com/bons-plans/rokr-maquette-3d-en-bois-navette-spatiale-446-pieces-20x25x27-cm-via-coupon-vendeur-tiers-3474243",
   "https://nl.pepper.com/aanbiedingen/spax-universele-schroef-4-x-45-mm-500-stuks-deeldraad-verzonken-kop-t-star-plus-t20-4cut-wirox-0191010400455-430155",
-  "https://www.hotukdeals.com/deals/ck-shirt-xxl-5051346"
+  "https://www.hotukdeals.com/deals/ck-shirt-xxl-5051346",
+  "https://www.mydealz.de/deals/havaianas-3-fur-39-2885140",
+  "https://www.dealabs.com/bons-plans/lhomme-lacoste-eau-de-toilette-50-ml-3474246",
+  "https://www.hotukdeals.com/deals/lego-40865-buddy-the-elf-5051348",
+  "https://www.hotukdeals.com/deals/jean-paul-gaultier-la-belle-flower-edition-eau-de-parfum-100ml-app-with-code-5051347"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795931192.3007572,
+  "geizhals": 1795933041.1894262,
   "ebay": 1795932725.6591458
  },
  "ebay_seen": {
