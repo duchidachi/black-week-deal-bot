@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T15:20:02+00:00"
+   "checked": "2026-11-29T15:52:27+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T15:18:44+00:00"
+   "checked": "2026-11-29T15:51:27+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T15:19:45+00:00"
+   "checked": "2026-11-29T15:52:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T15:20:22+00:00"
+   "checked": "2026-11-29T15:52:58+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T15:18:30+00:00"
+   "checked": "2026-11-29T15:52:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T15:19:32+00:00"
+   "checked": "2026-11-29T15:53:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T15:19:18+00:00"
+   "checked": "2026-11-29T15:51:42+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/smartshake-bohtal-taza-de-cafe-aislada-de-12-onzas-taza-de-cafe-de-acero-inoxidable-de-doble-pared-aislada-al-vacio-con-tapa-verde-15eur-2095945",
-  "https://www.chollometro.com/ofertas/zapatillas-running-kelme-valencia-2095930",
-  "https://www.chollometro.com/ofertas/lavavajillas-balay-de-13-servicios-con-tercera-bandeja-desde-29610-eur-10-extra-con-mimediamarkt-2095944",
-  "https://www.chollometro.com/ofertas/nike-ava-x-zapatillas-beige-2095943",
-  "https://www.chollometro.com/ofertas/lego-star-wars-droide-astromecanico-chopper-2095941",
-  "https://www.chollometro.com/ofertas/bosch-professional-bolsa-para-herramientas-de-mano-tamano-l-todoterreno-y-resistente-bolsa-de-herramientas-espaciosa-de-tamano-grande-2095940",
-  "https://www.chollometro.com/ofertas/calvin-klein-eternity-parfum-100ml-mujer-2095937",
-  "https://nl.pepper.com/aanbiedingen/msi-geforce-rtx-3050-lp-e-6g-oc-low-profile-430167",
-  "https://www.hotukdeals.com/deals/nike-winflo-12-mens-road-running-shoes-sizes-55-14-with-dfcblc-via-app-free-delivery-for-members-5051384",
-  "https://www.hotukdeals.com/deals/assassins-creed-the-ezio-collection-switch-eu-uk-key-5051383",
-  "https://www.hotukdeals.com/deals/elemis-pro-collagen-marine-cream-rose-and-factor-30-50mls-5051381",
   "https://www.hotukdeals.com/deals/assassins-creed-2-pc-key-5051380",
   "https://www.dealabs.com/bons-plans/surmatelas-160x200-cm-mousse-memoire-de-forme-inre-3474283",
   "https://www.dealabs.com/bons-plans/rouleau-de-film-negatif-kodak-ultramax-400-couleur-135-36-poses-3474282",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/funko-pop-animation-figura-coleccionable-de-vinilo-invader-zim-1881-2096500",
   "https://www.chollometro.com/ofertas/paleta-gran-reserva-seleccion-47-52kg-2096499",
   "https://www.hotukdeals.com/deals/bosch-series-2-kgn34nweag-freestanding-5050-fridge-freezer-white-free-delivery-and-recycling-5051733",
-  "https://www.hotukdeals.com/deals/master-of-malt-black-friday-spirits-sale-scotch-whisky-bourbon-rum-gin-brandy-vodka-liqueur-5051732"
+  "https://www.hotukdeals.com/deals/master-of-malt-black-friday-spirits-sale-scotch-whisky-bourbon-rum-gin-brandy-vodka-liqueur-5051732",
+  "https://www.mydealz.de/deals/mixa-cica-repair-hand-balsam-intensiv-reparierende-handcreme-50-ml-227eur-nivea-intensive-care-handcreme-75-ml-189eur-spar-abo-prime-2885479",
+  "https://www.mydealz.de/deals/vikings-die-komplette-serie-27-dvds-fur-5353-eur-bei-amazon-2885475",
+  "https://www.mydealz.de/deals/apple-airpods-3-mactrade-black-week-angebot-2885477",
+  "https://www.mydealz.de/deals/asics-ub13-s-gel-sd-lyte-kiko-kostadinov-curation-1203a972-301-gr-415-465-70eur-kombi-5460eur-otto-958-timberland-2885474",
+  "https://www.preisjaeger.at/deals/ikea-10-auf-alles-ab-eur200-nur-heute-373694",
+  "https://www.dealabs.com/bons-plans/schott-nyc-blouson-col-fourrure-schott-airlines-differentes-tailles-3474641",
+  "https://www.chollometro.com/ofertas/zapatillas-nike-sb-air-force-1-low-tallas-36-a-495-2096507",
+  "https://www.chollometro.com/ofertas/funko-pop-premium-charizard-2096504",
+  "https://www.hotukdeals.com/deals/julius-k9-idc-powerharness-no-pull-dog-harness-size-xs-leaf-2-5051736",
+  "https://www.hotukdeals.com/deals/celebrations-milk-chocolates-500g-tub-5051735",
+  "https://www.hotukdeals.com/deals/the-killers-pressure-machine-slipcase-vinyl-checkout-price-code-5051734"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795965497.1452224,
+  "geizhals": 1795967468.8860984,
   "ebay": 1795967152.3408816
  },
  "ebay_seen": {
