@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/barbie-horse-trails-xbox-5050941",
   "https://www.hotukdeals.com/deals/owala-freesip-07l-24oz-water-bottle-5050940",
   "https://www.hotukdeals.com/deals/9000-btu-3-in-1-portable-air-conditioner-with-dehumidification-function-smart-wifi-app-ps59999-pre-season-price-5050938",
   "https://www.hotukdeals.com/deals/samsung-m8-ls32fm801uuxxu-32-4k-ultra-hd-hdr10-smart-white-monitor-with-speakers-3840x2160-usb-c-hdmi-wifi-bluetooth-smart-hub-5050939",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/ambiano-foldable-5-in-1-hairstyler-5051313",
   "https://www.hotukdeals.com/deals/crofton-magic-mug-5051312",
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885119",
-  "https://www.hotukdeals.com/deals/visage-hair-clipperbeard-trimmer-5051314"
+  "https://www.hotukdeals.com/deals/visage-hair-clipperbeard-trimmer-5051314",
+  "https://www.mydealz.de/deals/magic-the-gathering-universes-beyond-der-hobbit-playbooster-display-deutsch-2885120"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795916432.148122,
+  "geizhals": 1795918274.3957138,
   "ebay": 1795917960.813354
  },
  "ebay_seen": {
