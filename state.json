@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/eurowings-lufthansa-nonstop-nach-finnisch-lappland-ivalo-inkl-ruckflug-zur-polarlichter-saison-von-munchen-dusseldorf-i-dez-feb-2885338",
-  "https://www.mydealz.de/deals/msi-mag-forge-321r-airflow-mesh-midi-tower-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-gpu-bis-390-mm-bis-360-mm-radiator-2885337",
-  "https://www.mydealz.de/deals/weinberger-blutdruckmessgerat-kaufland-2885336",
-  "https://www.dealabs.com/bons-plans/tramway-bus-telepherique-gratuits-les-12-13-19-et-20-decembre-a-brest-3474473",
-  "https://www.dealabs.com/bons-plans/tablier-pour-nmax-3474471",
-  "https://www.dealabs.com/bons-plans/airfryer-moulinex-easy-fry-megae-75l-3474312",
-  "https://www.dealabs.com/bons-plans/gourde-isotherme-stanley-1913-quencher-h20-flowstate-trinkbecher-118l-3474465",
-  "https://www.dealabs.com/bons-plans/coffret-4k-blu-ray-star-wars-le-reveil-de-la-force-3474462",
-  "https://www.dealabs.com/bons-plans/tablette-lenovo-idea-tab-plus-121-25k-90-hz-dimensity-6400-8-go-ram-256-go-stylet-et-coque-folio-3474470",
-  "https://www.chollometro.com/ofertas/oura-ring-5-silver-talla-8-averigua-tu-talla-antes-de-comprar-anillo-inteligente-2096277",
-  "https://www.chollometro.com/ofertas/termostato-wi-fi-a-pilas-para-caldera-2-hilos-blanco-3a-2096275",
   "https://www.chollometro.com/ofertas/puma-zapatillas-caven-20-unisex-zapatos-casuales-tallas-41-44-46-oferta-en-mas-colores-y-tallas-2096273",
   "https://www.chollometro.com/ofertas/horno-vertical-compacto-15l-con-puerta-de-vidrio-transparente-control-de-temperatura-ajustable-2096272",
   "https://www.hotukdeals.com/deals/elf-skin-bright-icon-vitamin-c-e-ferulic-serum-brightening-soothing-face-serum-helps-even-skin-tone-vegan-cruelty-free-5051572",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/6-issues-for-ps1999-then-ps2250-every-3-months-by-recurring-payment-plus-receive-a-clara-anti-frizz-ionic-slim-hot-brush-5051923",
   "https://www.hotukdeals.com/deals/calvin-klein-mens-t-shirt-short-sleeve-graphic-with-round-neckline-black-black-s-5051922",
   "https://www.hotukdeals.com/deals/azzaro-the-most-wanted-intense-eau-de-parfum-100ml-5051921",
-  "https://www.hotukdeals.com/deals/lumie-bodyclock-glow-150-wake-up-light-alarm-clock-with-10-sounds-and-sleep-sunset-white-5051920"
+  "https://www.hotukdeals.com/deals/lumie-bodyclock-glow-150-wake-up-light-alarm-clock-with-10-sounds-and-sleep-sunset-white-5051920",
+  "https://www.mydealz.de/deals/hot-wheels-premium-fast-und-furious-5er-set-metallautos-jmn13-2885664",
+  "https://www.mydealz.de/deals/sony-alpha-7r-v-sony-24-70-mm-128-gm-ii-2885663",
+  "https://www.chollometro.com/ofertas/xiaomi-mix-flip-5g-12gb512gb-negro-686-pulgadas-amoled-120hz-50mp-4780mah-67w-nfc-2096848",
+  "https://www.chollometro.com/ofertas/puff-almacenaje-baul-de-almacenaje-plegable-110-x-38-x-38-cm-2096847",
+  "https://www.chollometro.com/ofertas/gafas-de-sol-carolina-herrera-2096846",
+  "https://www.chollometro.com/ofertas/e-x-i-n-speed-juego-de-mesa-cartas-3-15-jugadores-30-45-min-partida-baraja-de-339-cartas-2096845",
+  "https://www.chollometro.com/ofertas/pijama-de-franela-para-hombre-disponible-en-cuadros-rojos-y-cuadros-verdes-2096844",
+  "https://www.chollometro.com/ofertas/cafetera-superautomatica-philips-ep222010-molinillo-integrado-espumador-de-leche-compatible-con-aquaclean-1500w-15-bar-2-tazas-2096843",
+  "https://www.chollometro.com/ofertas/grupo-erik-one-piece-manga-lapicero-2096842",
+  "https://www.hotukdeals.com/deals/benfei-usb-c-to-usb-c-monitor-cable8k-at-60hz4k-at-240hz-240w-pd-fast-charge-5051926",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-slim-fit-short-sleeved-100-cotton-printed-shirt-navy-white-anchor-print-xs-5051924"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795987330.8489091,
-  "ebay": 1795988062.7482345
+  "ebay": 1795988998.4805322
  },
  "ebay_seen": {
   "187110721591": 139.1,
