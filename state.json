@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T16:58:40+00:00"
+   "checked": "2026-11-29T17:32:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T16:58:54+00:00"
+   "checked": "2026-11-29T17:31:15+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T16:59:47+00:00"
+   "checked": "2026-11-29T17:31:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T16:58:26+00:00"
+   "checked": "2026-11-29T17:30:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T16:59:13+00:00"
+   "checked": "2026-11-29T17:32:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T16:59:30+00:00"
+   "checked": "2026-11-29T17:31:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T16:57:59+00:00"
+   "checked": "2026-11-29T17:32:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/tonies-pumuckl-das-weihnachtsgeschenk-der-erste-schnee-373677",
-  "https://www.preisjaeger.at/gutschein/mobelix-mwst-auf-viele-artikel-geschenkt-372466",
-  "https://www.dealabs.com/bons-plans/sneakers-puma-mostro-og-prime-unisexe-plusieurs-coloris-du-355-au-48-3474337",
-  "https://www.dealabs.com/bons-plans/barre-de-son-sonos-ray-noire-compacte-avec-entree-optique-wi-fi-et-airplay-2-3474334",
-  "https://www.dealabs.com/bons-plans/alvityl-magnesium-marin-300mg-vitamine-b6-60-comprimes-3474332",
-  "https://www.dealabs.com/bons-plans/30-sur-tout-le-site-ex-sac-anti-vol-bobby-hero-regular-xd-designcom-3474333",
-  "https://www.chollometro.com/ofertas/le-coq-sportif-camiseta-de-hombre-sportstyle-2096025",
-  "https://www.chollometro.com/ofertas/staedtler-noris-185-cd36-lapices-ecologicos-caja-con-36-lapices-de-colores-variados-multicolor-2096024",
-  "https://www.chollometro.com/ofertas/zapatillas-de-running-de-hombre-ua-u-infinite-pro-2-storm-under-armour-2096022",
-  "https://www.chollometro.com/ofertas/oral-b-io-2-cepillo-de-dientes-electrico-en-varios-colores-verde-y-negro-incluye-1-cabezal-1-2096021",
-  "https://nl.pepper.com/aanbiedingen/black-friday-ribeye-wagyu-a5-japans-50-korting-430176",
-  "https://www.hotukdeals.com/deals/hallmark-captain-america-ornament-marvel-avengers-5051422",
-  "https://www.hotukdeals.com/deals/vaunt-4-in-1-workbench-creeper-platform-and-saw-stand-5051421",
-  "https://www.mydealz.de/deals/nike-manoa-herren-leder-winterstiefel-in-braun-oder-schwarz-gr-40-47-2881217",
-  "https://www.mydealz.de/deals/lidl-10-extra-rabatt-im-lidl-onlinshop-nur-heute-am-cyber-sunday-2885216",
-  "https://www.mydealz.de/deals/schmidt-spiele-42188-die-sendung-mit-der-maus-pluschtier-25-cm-orange-braun-die-sendung-mit-der-maus-prime-2885215",
   "https://www.dealabs.com/bons-plans/call-of-duty-black-ops-6-ps5-3474341",
   "https://www.dealabs.com/bons-plans/nike-chaussures-sport-p-6000-running-noir-p6000-du-36-au-475-3474340",
   "https://www.dealabs.com/bons-plans/nettoyeur-detacheur-bissell-spotclean-pro-1558n-detache-nettoie-et-aspire-efficace-sur-tous-types-de-taches-3474339",
@@ -1558,7 +1542,23 @@
   "https://www.dealabs.com/codes-promo/30-eur-des-300-eur-dachat-3474690",
   "https://www.hotukdeals.com/deals/lego-argos-make-and-take-southampton-west-quay-5th-dec-10am-5051787",
   "https://www.hotukdeals.com/deals/christmas-yarn-box-5051786",
-  "https://www.hotukdeals.com/deals/time-after-time-blu-ray-david-warner-malcolm-mcdowell-5051785"
+  "https://www.hotukdeals.com/deals/time-after-time-blu-ray-david-warner-malcolm-mcdowell-5051785",
+  "https://www.mydealz.de/deals/arcade1up-pac-man-deluxe-arcade-machine-prime-2885517",
+  "https://www.mydealz.de/deals/solax-wechselrichter-x1-06-s-d-600w-ohne-wifi-kein-preisfehler-2885514",
+  "https://www.dealabs.com/bons-plans/lot-de-6-axe-deodorant-cherry-fizz-3474697",
+  "https://www.chollometro.com/ofertas/reloj-cronografo-solar-lorus-sport-2096605",
+  "https://www.chollometro.com/ofertas/alvarez-gomez-fruit-tea-collection-perfume-de-mora-edt-100ml-2096604",
+  "https://www.chollometro.com/ofertas/lego-11373-icons-el-senor-de-los-anillos-casco-de-sauron-kit-de-construccion-y-decoracion-coleccionable-con-base-de-exposicion-2096603",
+  "https://www.chollometro.com/ofertas/new-balance-rebel-trail-running-suela-vibram-megagrip-tallas-40-42-43-44-445-45-455-y-465-2096602",
+  "https://www.chollometro.com/ofertas/new-balance-327-de-mujer-tallas-de-la-36-a-la-42-2096600",
+  "https://www.chollometro.com/ofertas/3-en-1-tabla-de-cortar-y-protector-de-vidrio-templado-wenko-multi-losa-herb-kitchen-medidas-56-x-50-cm-2096598",
+  "https://www.chollometro.com/ofertas/guantes-de-invierno-calidos-tactiles-hombre-mujer-para-bicicleta-2096597",
+  "https://www.chollometro.com/ofertas/loreal-paris-elvive-aceite-extraordinario-acondicionador-nutritivo-300ml-2096596",
+  "https://www.chollometro.com/ofertas/broca-corona-diamante-180x400-adaptador-sds-max-2096595",
+  "https://www.chollometro.com/ofertas/corsair-scimitar-elite-wireless-se-mmo-raton-para-juegos-gunmetal-2096593",
+  "https://www.chollometro.com/ofertas/amazon-fire-tv-stick-4k-select-2096592",
+  "https://nl.pepper.com/aanbiedingen/instant-gaming-black-fridays-sale-430220",
+  "https://www.hotukdeals.com/deals/isotoner-womens-satin-ballerina-slippers-with-bow-periwinkle-uk-45-55-5051788"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795971463.916581,
+  "geizhals": 1795973443.2705514,
   "ebay": 1795973125.6668234
  },
  "ebay_seen": {
