@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/assassins-creed-the-rebel-collection-ac-black-friday-ac-rogue-nintendo-switch-5051557",
-  "https://www.mydealz.de/deals/balkonkraftwerk-760watt-tsun-wechselrichter-inkl-lieferung-2885334",
-  "https://www.mydealz.de/deals/bergamont-grandurance-30-black-2026-gravelbike-2885333",
-  "https://www.mydealz.de/deals/msi-mpg-gungnir-110r-argb-midi-tower-mit-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-bis-360-mm-radiator-gpu-bis-340-mm-2885332",
-  "https://www.mydealz.de/deals/netto-md-rabattcodes-kw49-3011-0512-bundesweit-einsetzbar-nicht-an-sb-kassen-2885331",
-  "https://www.mydealz.de/deals/blundstone-chelsea-boots-400-braun-div-herrengrossen-2885330",
-  "https://www.dealabs.com/bons-plans/entre-20-et-30-de-reduction-sur-site-peli-3474464",
-  "https://www.dealabs.com/bons-plans/wallbox-anker-chargeur-solix-v1-74kw-3474463",
-  "https://www.dealabs.com/bons-plans/table-basse-avec-plateau-relevable-et-rangement-110-x-555-x-40-cm-panneau-particule-imitation-noyer-vendeur-tiers-3474461",
-  "https://www.dealabs.com/bons-plans/chargeur-secteur-samsung-60w-usb-c-ep-t6010-via-odr-20eur-3474388",
   "https://www.chollometro.com/ofertas/2x-sonoff-airguard-th-snzb-02dr2-sensor-zigbee-temperatura-y-humedad-pantalla-lcd-de-36-pulgadas-2096263",
   "https://www.chollometro.com/ofertas/ecovacs-winbot-w3-omni-robot-limpiacristales-como-nuevo-embalaje-danado-2096262",
   "https://nl.pepper.com/aanbiedingen/eufy-binnencamera-e30-430190",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/gratis-hollow-knight-silksong-sea-of-sorrow-1e-grote-uitbreiding-eur0-vanaf-11-december-voor-alle-spelers-430239",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-classic-fit-wrinkle-resistant-flat-front-chino-trouser-stone-30w-32l-5051911",
   "https://www.hotukdeals.com/vouchers/extra-12-off-selected-watches-over-ps50-wcode-5051910",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-long-sleeve-casual-poplin-shirt-blue-orange-buffalo-xs-5051909"
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-long-sleeve-casual-poplin-shirt-blue-orange-buffalo-xs-5051909",
+  "https://www.mydealz.de/deals/amazon-primerockstar-energy-drink-mocktail-zero-sugar-12-x-330-ml-00-berry-spritz-mojito-pina-colada-2885656",
+  "https://www.mydealz.de/deals/millo-fair-isle-wintersocken-mit-merinowolle-kuschelig-warm-im-norweger-look-2885655",
+  "https://www.mydealz.de/deals/cards-rpg-the-misty-battlefield-total-warfare-edition-nintendo-switch-amazon-prime-physisch-2885653",
+  "https://www.dealabs.com/bons-plans/rainett-baby-lessive-bebe-pack-de-5-3474840",
+  "https://www.dealabs.com/bons-plans/aspirateur-balai-sans-fil-80-mins-700w65kpa-via-coupon-3474839",
+  "https://www.chollometro.com/ofertas/planet-of-lana-nintendo-switch-2096836",
+  "https://www.hotukdeals.com/deals/catherine-lansfield-kashmir-paisley-floral-reversible-duvet-cover-set-with-pillowcases-natural-king-size-5051915",
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-sherpa-lined-fleece-full-zip-hooded-jacket-5051914",
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-sherpa-lined-fleece-full-zip-hooded-jacket-grey-charcoal-heather-m-5051913",
+  "https://www.hotukdeals.com/deals/super-robot-wars-t-import-with-english-nintendo-switch-5051912"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795987330.8489091,
-  "ebay": 1795987011.3309221
+  "ebay": 1795988062.7482345
  },
  "ebay_seen": {
   "187110721591": 139.1,
