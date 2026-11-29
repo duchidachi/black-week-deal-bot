@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aeg-serie-8000-tr8t870ex-warmepumpentrockner-8-kg-energieeffizienzklasse-a-absolutecare-mixdry-2884851",
   "https://www.mydealz.de/deals/nike-metcon-10-damen-trainingsschuh-hq2620-102-fur-7499-eur-inkl-versand-nike-2884850",
   "https://www.preisjaeger.at/deals/tommy-hilfiger-ubergangsjacke-hooded-jacket-373672",
   "https://www.preisjaeger.at/deals/hofer-50-auf-adventkalender-adventskranze-373243",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/terramaster-f2-425-plus-32-bay-hybrid-nas-intel-n150-8-gb-ddr5-3-m2-nvme-dual-5gbe-alu-gehause-terramaster-black-friday-2885117",
   "https://www.mydealz.de/deals/carrera-first-mario-kart-mario-vs-luigi-rennbahn-2499eur-statt-35eur-2885116",
   "https://www.mydealz.de/deals/meta-quest-3s-256gb-speicher-gerade-reduziert-2885115",
-  "https://www.dealabs.com/bons-plans/bundle-dji-osmo-action-4-moto-et-vtt-camera-daction-3474212"
+  "https://www.dealabs.com/bons-plans/bundle-dji-osmo-action-4-moto-et-vtt-camera-daction-3474212",
+  "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-32-ktc-h32s17f-full-hd-240-hz-dalle-hva-freesync-hdr10-reconditionne-via-code-promo-3474215"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795914587.302068,
+  "geizhals": 1795916432.148122,
   "ebay": 1795916117.2350252
  },
  "ebay_seen": {
@@ -1744,8 +1744,8 @@
   "https://www.mydealz.de/deals/topcashback-aliexpress-20-cashback-max-40eur-bis-zu-80eur-rabatt-nur-heute-2867683"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1795916345.4452941,
+  "blocks": 2,
+  "pause_until": 1795923632.6321561,
   "blocked_since": 1795912745.4452956
  }
 }
