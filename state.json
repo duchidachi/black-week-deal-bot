@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/45w-usb-c-fast-charger-with-2x-usb-c-to-lightning-cables-1-year-warranty-5051610",
-  "https://www.hotukdeals.com/deals/the-mysterious-cities-of-gold-series-1-dvd-used-5051609",
-  "https://www.hotukdeals.com/deals/oreo-vanilla-flavour-spooky-halloween-biscuits-pumpkin-designed-cookies-154-g-amazon-fresh-selected-locations-5051608",
-  "https://www.hotukdeals.com/deals/willets-pot-still-kentucky-straight-bourbon-whisky-70-cl-5051606",
   "https://www.hotukdeals.com/deals/cadbury-dairy-milk-little-robins-chocolate-bag-77-g-amazon-fresh-selected-locations-5051605",
   "https://www.mydealz.de/deals/pocketbook-e-reader-auch-refurbished-zb-pocketbook-verse-refurbished-inkl-cover-fur-9657eur-onleihe-benutzbar-2885368",
   "https://www.mydealz.de/deals/a-blochl-jacke-hooded-insulated-level-4-mit-primaloft-versch-farben-2885369",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/horno-multifuncion-haier-wifi-limpieza-pirolitica-e-hidrolitica-id-series-2-h6-id2p5b3ytx-negro-2096912",
   "https://www.chollometro.com/ofertas/lenovo-ideapad-slim-3-15q8x10-snapdragon-x-x1-26-100-8-gb-512-gb-ssd-153-w11-2096908",
   "https://www.hotukdeals.com/deals/casio-g-shock-mtg-b-3000-series-stainless-steel-bracelet-5051962",
-  "https://www.hotukdeals.com/deals/catherine-lansfield-meadowsweet-floral-reversible-king-duvet-cover-set-with-pillowcases-white-5051961"
+  "https://www.hotukdeals.com/deals/catherine-lansfield-meadowsweet-floral-reversible-king-duvet-cover-set-with-pillowcases-white-5051961",
+  "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-2885689",
+  "https://www.dealabs.com/bons-plans/apple-iphone-18-pro-3474866",
+  "https://nl.pepper.com/aanbiedingen/walther-design-fotoalbum-wit-200-fotos-10-x-15-cm-memoboek-imitatieleer-met-relief-at-amazonnl-430241",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-pack-of-2-5051957"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795991275.4344144,
-  "ebay": 1795992013.0734472
+  "ebay": 1795992935.0037549
  },
  "ebay_seen": {
   "187110721591": 139.1,
