@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/the-outer-worlds-2-premium-upgrade-xbox-xs-or-pc-battlenet-5051217",
-  "https://www.mydealz.de/deals/urban-classics-herren-90s-jeans-verschiedene-grossen-prime-2885076",
-  "https://www.mydealz.de/deals/6-rollen-tesapack-4713-papierklebeband-50-m-x-50-mm-braun-prime-sparabo-2885075",
-  "https://www.mydealz.de/deals/nike-wmns-p-6000-verschiedene-farben-und-grossen-2885074",
-  "https://www.mydealz.de/deals/lenovo-performance-fhd-webcam-2885073",
-  "https://www.preisjaeger.at/deals/segway-ninebot-f2-pro-d-ii-e-scooter-mit-strassenzulassung-bei-amazon-373668",
-  "https://www.dealabs.com/bons-plans/pc-ez-peasy-2-rtx-5070-ryzen-7-8700f-32go-ddr5-3474115",
-  "https://www.dealabs.com/bons-plans/killing-floor-red-orchestra-2-heroes-of-stalingrad-3474109",
-  "https://www.dealabs.com/bons-plans/soutien-gorge-push-up-3474114",
-  "https://www.dealabs.com/bons-plans/east-top-harmonica-chromatique-professionnel-10-trous-40-tons-en-do-3474113",
-  "https://www.dealabs.com/bons-plans/serviette-de-sport-100x50cm-100-coton-noir-3474094",
-  "https://www.chollometro.com/ofertas/nutrichef-freidora-aire-83l-doble-canasta-con-9-modos-tamano-familiar-capacidad-de-41l-2095769",
-  "https://www.chollometro.com/ofertas/days-gone-dlc-carretera-rota-2095768",
   "https://www.chollometro.com/ofertas/tissot-prs-200-cronografo-plateado-acero-42-mm-t0674171103101-2095767",
   "https://www.chollometro.com/ofertas/juego-de-herramientas-infantil-mejorado-3-en-1-herramientas-de-jardineria-electricas-para-ninos-pequenos-con-sonidos-y-luces-2095766",
   "https://www.chollometro.com/ofertas/ninja-max-freidora-de-aire-con-2-cajones-independientes-6-funciones-95l-2095765",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/dyson-airwrap-co-anda-2x-multi-styler-and-dryer-straightwavy-jasper-plum-5051585",
   "https://www.hotukdeals.com/deals/jabra-evolve2-buds-true-wireless-in-ear-bluetooth-earbuds-active-noise-cancellation-anc-and-4-mic-multisensor-voice-technology-5051583",
   "https://www.hotukdeals.com/deals/acer-nitro-v-16-anv16-i31-57ez-16-5051582",
-  "https://www.hotukdeals.com/deals/playstation-ps5-dualsense-wireless-controller-white-starlight-blue-5051581"
+  "https://www.hotukdeals.com/deals/playstation-ps5-dualsense-wireless-controller-white-starlight-blue-5051581",
+  "https://www.preisjaeger.at/deals/sportspar-black-week-deals-zb-ofb-sporthose-um-399-exkl-versand-373708",
+  "https://www.preisjaeger.at/deals/turtle-beach-stealth-500-kabelloses-gaming-headset-373707",
+  "https://www.dealabs.com/bons-plans/forfait-80go-pour-6euros-3474489",
+  "https://www.dealabs.com/bons-plans/veste-dickies-mi-saison-noir-enfant-3474488",
+  "https://www.dealabs.com/bons-plans/forfait-250go-pour-8-euros-3474485",
+  "https://www.dealabs.com/bons-plans/blouson-cuir-schott-femme-bombardier-lcw1257-3474484",
+  "https://www.chollometro.com/ofertas/yaheetech-sofa-de-tela-de-terciopelo-de-dos-plazas-con-dos-cojines-gris-sofa-de-dos-plazas-tela-terciopelo-capacidad-de-272-kg-cojines-2096294",
+  "https://www.chollometro.com/ofertas/lego-technic-batmobile-tumbler-42239-coche-teledirigido-de-batman-719-piezas-2096293",
+  "https://www.chollometro.com/ofertas/elden-ring-shadow-of-the-erdtree-edicion-coleccionista-xbox-2096292",
+  "https://www.hotukdeals.com/deals/farmfoods-5-day-special-5051590",
+  "https://www.hotukdeals.com/deals/travelisimo-heated-lunch-box-100w-electric-lunch-box-food-heater-15l-12v24v230v-sb-fullnow-llc-fba-5051589",
+  "https://www.hotukdeals.com/deals/lego-speed-champions-time-machine-from-back-to-the-future-77256-used-like-new-sold-by-amazon-resale-fba-5051588",
+  "https://www.hotukdeals.com/deals/the-cure-songs-of-a-lost-world-vinyl-album-5051587"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795953684.6703563,
-  "ebay": 1795953367.2824788
+  "ebay": 1795954414.672712
  },
  "ebay_seen": {
   "187110721591": 139.1,
