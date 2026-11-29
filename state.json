@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/tommy-hilfiger-ubergangsjacke-hooded-jacket-373672",
-  "https://www.preisjaeger.at/deals/hofer-50-auf-adventkalender-adventskranze-373243",
-  "https://www.dealabs.com/bons-plans/gta-6-ps5-leclerc-andrezieux-42-3473811",
-  "https://www.dealabs.com/bons-plans/elgato-4k-pro-60fps-3473798",
-  "https://www.dealabs.com/bons-plans/adidas-sneakers-blanc-3473809",
-  "https://www.dealabs.com/bons-plans/x-pert-760-aspirateur-balai-sans-fil-140w-45min-leger-3473806",
   "https://nl.pepper.com/aanbiedingen/aanbieding-hp-15-fd1656nd-156-1920-x-1080-pixels-intel-core-5-16gb-512gb-ssd-windows-11-toch-weer-een-laptop-met-16-gb-onder-de-eur500-430109",
   "https://www.hotukdeals.com/deals/arsenal-fc-2627-third-jersey-all-sizes-wcode-blue-light-code-free-delivery-for-members-5050946",
   "https://www.hotukdeals.com/deals/wireless-carplay-adapter-uk-2-in-1-wireless-carplay-android-auto-converter-mini-usb-ausb-c-plug-play-dongle-5050945",
@@ -1558,7 +1552,13 @@
   "https://www.mydealz.de/deals/meta-quest-3s-256gb-speicher-gerade-reduziert-2885115",
   "https://www.dealabs.com/bons-plans/bundle-dji-osmo-action-4-moto-et-vtt-camera-daction-3474212",
   "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-32-ktc-h32s17f-full-hd-240-hz-dalle-hva-freesync-hdr10-reconditionne-via-code-promo-3474215",
-  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885118"
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885118",
+  "https://www.dealabs.com/codes-promo/10-des-15-euros-dachat-3474216",
+  "https://www.hotukdeals.com/deals/playstation5-digital-edition-console-825gb-grand-theft-auto-vi-additional-dualsense-wireless-controller-5051311",
+  "https://www.hotukdeals.com/deals/ambiano-rechargeable-hand-warmer-5051310",
+  "https://www.hotukdeals.com/deals/ambiano-electric-hot-water-bottle-5051309",
+  "https://www.hotukdeals.com/deals/avenue-adults-hooded-blanket-5051308",
+  "https://www.hotukdeals.com/deals/hell-is-us-ps5-5051307"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795916432.148122,
-  "ebay": 1795916117.2350252
+  "ebay": 1795917038.0108569
  },
  "ebay_seen": {
   "187110721591": 139.1,
