@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T12:02:15+00:00"
+   "checked": "2026-11-29T12:35:40+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T12:02:28+00:00"
+   "checked": "2026-11-29T12:34:55+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T12:01:55+00:00"
+   "checked": "2026-11-29T12:35:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T12:02:43+00:00"
+   "checked": "2026-11-29T12:34:40+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T12:01:39+00:00"
+   "checked": "2026-11-29T12:35:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T12:03:26+00:00"
+   "checked": "2026-11-29T12:35:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T12:02:55+00:00"
+   "checked": "2026-11-29T12:34:26+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/womens-hunter-tartan-tall-wellington-boots-5051232",
-  "https://www.hotukdeals.com/deals/dyson-airwrap-origin-hair-styler-dryer-curls-waves-prussian-blue-5051231",
-  "https://www.hotukdeals.com/deals/lego-horizon-adventures-nintendo-switch-wcode-5051230",
-  "https://www.hotukdeals.com/deals/rab-mens-axion-pro-jacket-5051229",
-  "https://www.hotukdeals.com/deals/bluey-tumbling-tower-game-54-wooden-blocks-stacking-family-game-age-3-5051228",
-  "https://www.mydealz.de/deals/aliexpress-nubia-z80-ultra-5g-16-ram-512-gb-speicher-snapdragon-8-elite-gen-5-685-amoled-144-hz-7200-mah-90-w-2885082",
-  "https://www.mydealz.de/deals/razer-kraken-x-lite-kabelgebundenes-ultraleichtes-pc-gaming-headset-surround-nierenmikrofon-230g-35-klinke-ps-xbox-switchprime-2885081",
-  "https://www.mydealz.de/deals/lidl-plus-10-rabatt-auf-deinen-einkauf-im-online-shop-2885080",
-  "https://www.mydealz.de/deals/adidas-handball-spezial-aluminium-core-black-i-if6562-2885079",
-  "https://www.dealabs.com/bons-plans/dead-island-definitive-edition-pc-3474131",
-  "https://www.dealabs.com/bons-plans/mario-kart-world-30eur-en-bon-dachat-3474132",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-the-blues-brothers-3474129",
   "https://www.dealabs.com/bons-plans/bburago-bmw-serie-3-1988-echelle-124-replique-en-fonte-avec-portes-ouvrantes-assortiment-aleatoire-licence-officielle-bmw-3474130",
   "https://www.dealabs.com/bons-plans/days-gone-dlc-broken-road-3474127",
   "https://www.dealabs.com/bons-plans/borderlands-4-super-deluxe-edition-cle-steam-3474128",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/rotuladores-de-conejito-2096302",
   "https://www.chollometro.com/ofertas/columbia-gorro-whirlibird-watch-cap-2096301",
   "https://www.hotukdeals.com/deals/pokemon-wheres-sprigatito-a-search-find-book-paperback-5051598",
-  "https://www.hotukdeals.com/deals/wax-lyrical-reed-diffuser-refill-aromatic-sandalwood-200ml-5051597"
+  "https://www.hotukdeals.com/deals/wax-lyrical-reed-diffuser-refill-aromatic-sandalwood-200ml-5051597",
+  "https://www.mydealz.de/deals/kw-49-lokal-scheck-inmarktkauf-scheck-playstation-5-slim-disc-laufwerk-1tb-1-controller-fur-59999-eur-2885364",
+  "https://www.dealabs.com/bons-plans/veste-under-armour-unstoppable-fleece-3474509",
+  "https://www.dealabs.com/bons-plans/cheval-a-bascule-3474508",
+  "https://www.dealabs.com/bons-plans/pack-de-6-x-1l-de-briques-de-lait-uht-demi-ecreme-u-origine-france-via-119eur-sur-la-carte-de-fidelite-soit-079eurl-3474507",
+  "https://www.dealabs.com/bons-plans/veste-polo-ultralegere-caesar-bleu-marine-3474506",
+  "https://nl.pepper.com/aanbiedingen/refurbished-philips-avent-babyphone-scd50326r1-430196",
+  "https://www.hotukdeals.com/deals/tiger-shed-8x6-shiplap-pent-roof-wayfair-price-5051604",
+  "https://www.hotukdeals.com/deals/gamesir-g7-pro-wired-controller-for-xbox-series-5051603",
+  "https://www.hotukdeals.com/deals/salomon-mens-aero-blaze-4-trail-running-trainers-green-5051602",
+  "https://www.hotukdeals.com/deals/wireless-gaming-headset-with-bluetooth-5051601",
+  "https://www.hotukdeals.com/deals/google-pixel-11-pro-512gb-case-id-10gb-data-eu-roaming-ps19-upfront-wcode-ps2999pm24m-ps24-topcashback-500gb-ps795-5051600",
+  "https://www.hotukdeals.com/deals/kitkat-2-finger-gingerbread-chocolate-biscuit-bars-8-x-207g-amazon-fresh-selected-locations-5051599"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795953684.6703563,
+  "geizhals": 1795955654.3755038,
   "ebay": 1795955337.5819192
  },
  "ebay_seen": {
@@ -1747,7 +1747,8 @@
   "https://www.mydealz.de/deals/lidl-ab-2611-parkside-performance-20-v-akku-werkzeug-kombiset-mit-2-akkus-mit-ladegerat-7-tlg-fur-9999eur-2871254",
   "https://www.mydealz.de/deals/gog-return-to-monkey-island-2022-pc-mac-2850982",
   "https://www.mydealz.de/deals/refoss-em01p-wlan-stromzahler-lesekopf-smart-meter-ir-lesegerat-open-api-2856962",
-  "https://www.mydealz.de/deals/astro-bot-ps5-bei-expert-bei-kauf-von-3-fullartikel-10-eur-ab-100-eur-mit-wero-2878186"
+  "https://www.mydealz.de/deals/astro-bot-ps5-bei-expert-bei-kauf-von-3-fullartikel-10-eur-ab-100-eur-mit-wero-2878186",
+  "https://www.mydealz.de/deals/5x-2kg-hsn-soy-protein-isolate-sojaprotein-729eur-pro-kilo-2882115"
  ],
  "geizhals": {}
 }
