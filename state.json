@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-29T20:18:03+00:00"
+   "checked": "2026-11-29T20:50:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-29T20:18:18+00:00"
+   "checked": "2026-11-29T20:50:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-29T20:17:29+00:00"
+   "checked": "2026-11-29T20:50:34+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-29T20:16:29+00:00"
+   "checked": "2026-11-29T20:51:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-29T20:17:14+00:00"
+   "checked": "2026-11-29T20:51:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-29T20:17:01+00:00"
+   "checked": "2026-11-29T20:49:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-29T20:17:47+00:00"
+   "checked": "2026-11-29T20:49:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/refrigerateur-combine-344l-d-rl34c601dsa-3474435",
-  "https://www.dealabs.com/bons-plans/poupee-vaiana-2-3474434",
-  "https://www.dealabs.com/bons-plans/montre-zenith-chronomaster-original-automatique-el-primero-38mm-3474433",
-  "https://www.chollometro.com/ofertas/nutribullet-portable-batidora-portatil-de-475-ml-color-negro-2096228",
-  "https://www.chollometro.com/ofertas/funko-bitty-pop-towns-harry-potter-garrick-ollivander-y-su-tienda-de-varitas-83627-2096227",
-  "https://www.hotukdeals.com/deals/lg-xboom-360-xo2-portable-bluetooth-multi-directional-speaker-15h-battery-life-ip55-waterproof-biege-5051531",
-  "https://www.hotukdeals.com/deals/beelink-ser5-max-amd-ryzen7-6800u-mini-pc-24gb-ram-500gb-nvme-ssd-windows-11-4k-hd-desktop-gaming-computer-w-code-paypal-5051530",
-  "https://www.hotukdeals.com/deals/six-bottles-of-mcguigan-black-pinot-grigio-free-delivery-with-prime-5051529",
-  "https://www.hotukdeals.com/deals/twister-4k-5051528",
   "https://www.hotukdeals.com/deals/new-look-white-faux-leather-turn-lock-top-handle-crossbody-bag-ps1299-free-cc-5051527",
   "https://www.mydealz.de/deals/shimano-rc903-rennradschuhe-schwarz-gr-38-48-2885315",
   "https://www.mydealz.de/deals/vodafone-netz-motorola-siganture-512gb-otelo-allnetsms-flat-250gb-5g-100mbits-fur-2249eurmonat-269eur-50eur-wechselbonus-2885314",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/lavavajillas-integrable-samsung-dw70h72wci0u1-13-servicios-8-programas-598-cm-sistema-de-secado-autorelease-wifi-inox-sin-panelar-2096782",
   "https://www.chollometro.com/ofertas/bestron-calefactor-termoventilador-con-2-niveles-de-potencia-para-habitaciones-de-hasta-20-m2-2000-vatios-2096779",
   "https://www.hotukdeals.com/deals/ineos-60-wipes-bergamot-cedarwood-5051885",
-  "https://www.hotukdeals.com/deals/lego-marvel-doctor-doom-bust-76345-5051873"
+  "https://www.hotukdeals.com/deals/lego-marvel-doctor-doom-bust-76345-5051873",
+  "https://www.mydealz.de/deals/ruf-schoko-tropfen-vollmilch-backfeste-schokoladen-drops-100-g-fur-109-eur-amazon-2885635",
+  "https://www.mydealz.de/deals/500-gratis-schlussel-fur-hayday-2885628",
+  "https://www.mydealz.de/deals/otterbox-clear-case-mit-magsafe-fur-iphone-14-plus-tiara-prime-2885633",
+  "https://www.preisjaeger.at/gutschein/30-bei-starbucks-fur-rewards-member-373541",
+  "https://www.dealabs.com/bons-plans/voile-dombrage-rectangulaire-rumsfel-3-3-m-oxford-420d-impermeable-grise-vendeur-tiers-3474810",
+  "https://www.dealabs.com/bons-plans/bravia-9-ii-true-rgb-led-rvb-smart-tv-4k-hdr-xr-processor-avec-ia-remise-au-panier-3474805",
+  "https://www.hotukdeals.com/deals/nike-dunk-low-retro-trainer-in-black-and-white-aka-panda-size-9-14-wcode-5051888",
+  "https://www.hotukdeals.com/deals/console-resort-bundle-with-zelda-ocarina-of-time-hot-wheels-lego-batman-hogwarts-legacy-5051887",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-s25-plus-clear-case-and-screen-protector-5051886"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1795983372.5089858,
+  "geizhals": 1795985354.0320077,
   "ebay": 1795985035.169558
  },
  "ebay_seen": {
