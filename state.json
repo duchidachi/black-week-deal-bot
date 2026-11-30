@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/babyliss-st484e-stijltang-at-mediamarkt-430359",
-  "https://www.hotukdeals.com/deals/codnida-5mp-security-wifi-outdoor-camera-with-245ghz-360-pantilt-cctv-house-security-camera-with-auto-tracking-pir-human-detection-5052605",
-  "https://www.hotukdeals.com/deals/numatic-nrv240-11-henry-commercial-plug-dry-cylinder-vacuum-cleaner-110v-9l-red-5052603",
-  "https://www.mydealz.de/deals/cb-philips-hue-festavia-lichterkette-8m-hue-dimmschalter-weiss-v2-fur-7279-eur-inkl-versand-pvg-10444-eur-2886192",
-  "https://www.dealabs.com/bons-plans/catan-energie-3475433",
   "https://www.dealabs.com/bons-plans/chorus-3475432",
   "https://www.chollometro.com/ofertas/asus-zenwifi-bt8-pack-de-2-unidades-sistema-mesh-wifi-7-por-29399eur-2097869",
   "https://www.chollometro.com/ofertas/zapatillas-casual-de-hombre-nike-dunk-low-gtx-nike-2097868",
@@ -1558,7 +1553,12 @@
   "https://www.dealabs.com/bons-plans/orico-enceinte-bluetooth-portable-avec-radio-fm-5-modes-de-lecture-speaker-3475733",
   "https://www.dealabs.com/bons-plans/skechers-mens-glide-step-v-runners-3475732",
   "https://www.hotukdeals.com/deals/genuine-harley-davidson-santa-christmas-ball-ornament-5053037",
-  "https://www.hotukdeals.com/deals/return-flights-from-london-gatwick-lgw-to-hong-kong-hkg-from-ps326-may-dates-checked-bag-hand-luggage-incl-5053036"
+  "https://www.hotukdeals.com/deals/return-flights-from-london-gatwick-lgw-to-hong-kong-hkg-from-ps326-may-dates-checked-bag-hand-luggage-incl-5053036",
+  "https://www.chollometro.com/ofertas/the-north-face-antora-pertex-explore-chaqueta-azul-marino-tallas-xs-a-xxl-2098473",
+  "https://www.chollometro.com/ofertas/nike-zapatillas-deportivas-zoomx-vaporfly-next-4-running-tallas-365-375-385-2098472",
+  "https://www.hotukdeals.com/deals/sainsburys-blended-scotch-whisky-70cl-5053040",
+  "https://www.hotukdeals.com/deals/apple-macbook-pro-apple-m5-pro-chip-18-core-cpu-20-core-gpu-48gb-ram-1tb-ssd-14-inch-in-silver-5053039",
+  "https://www.hotukdeals.com/deals/disclosure-steelbook-4k-uhd-5053038"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796077657.786122,
+  "geizhals": 1796079500.9564624,
   "ebay": 1796079185.7708774
  },
  "ebay_seen": {
