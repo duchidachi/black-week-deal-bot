@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T08:21:11+00:00"
+   "checked": "2026-11-30T08:53:20+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T08:19:29+00:00"
+   "checked": "2026-11-30T08:52:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T08:21:25+00:00"
+   "checked": "2026-11-30T08:52:27+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T08:19:56+00:00"
+   "checked": "2026-11-30T08:54:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T08:20:11+00:00"
+   "checked": "2026-11-30T08:53:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T08:20:51+00:00"
+   "checked": "2026-11-30T08:53:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T08:20:31+00:00"
+   "checked": "2026-11-30T08:52:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/tip-kunststof-ramen-en-deuren-strakker-dicht-zetten-tegen-tocht-kost-niks-430233",
-  "https://www.hotukdeals.com/deals/huawei-watch-fit-5-smartwatch-silver-5051854",
-  "https://www.hotukdeals.com/deals/paladone-super-mario-super-mushroom-icon-alarm-clock-with-night-light-digital-alarm-clock-tap-to-snooze-16cm-tall-official-nintendo-5051853",
-  "https://www.hotukdeals.com/deals/walkers-prawn-cocktail-multipack-crisps-6-x-25g-0-delayed-dispatch-5051852",
-  "https://www.hotukdeals.com/deals/affinity-suite-for-ipad-free-photo-designer-publisher-sketching-app-5051851",
-  "https://www.hotukdeals.com/deals/paladone-minecraft-creeper-icon-alarm-clock-glow-mode-battery-operated-alarm-clock-for-kids-5051850",
-  "https://www.hotukdeals.com/deals/citizen-sport-43mm-chronograph-eco-drive-mens-watch-5051849",
-  "https://www.mydealz.de/deals/asus-proart-pa278qv-27-zoll-wqhd-ips-panel-169-75-hz-monitor-2885618",
-  "https://www.mydealz.de/deals/ninja-kaltpresse-entsafter-gemuse-und-obst-mit-700-ml-becher-11-l-fruchtfleischbehalter-grau-jc151eu-2885616",
-  "https://www.mydealz.de/deals/azzaro-wanted-by-night-edp-100-ml-sparabo-3899eur-2885617",
-  "https://www.dealabs.com/bons-plans/jbl-partybox-stage-320-3474784",
-  "https://www.dealabs.com/bons-plans/leroy-merlin-15-de-remise-sur-larticle-le-plus-cher-du-panier-offre-fidelite-black-friday-3474782",
-  "https://nl.pepper.com/aanbiedingen/timberland-lederen-laarzen-36-tm-39-430234",
-  "https://www.hotukdeals.com/deals/eurohike-genus-air-shelter-side-wall-members-price-5051857",
-  "https://www.hotukdeals.com/deals/stitch-sleep-training-alarm-clock-officially-licensed-kids-projection-bedroom-night-light-5051856",
   "https://www.hotukdeals.com/deals/49-49-out-of-5-stars-50-alarm-clock-lcd-digital-alarm-clock-bedside-with-light-temperature-date-day-snooze-1224h-backlight-5051855",
   "https://www.mydealz.de/deals/xplora-x6-play-2generation-connect-sim-smartwatch-bei-expert-klein-2885619",
   "https://www.dealabs.com/bons-plans/enotria-the-last-song-deluxe-edition-sur-ps5-vendu-et-expedie-par-amazon-3474790",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/brembo-high-performance-brake-disc-pair-for-various-model-of-volvo-free-cc-5052243",
   "https://www.hotukdeals.com/vouchers/ps25-off-ps60-at-boots-deliveroo-stacks-with-sale-tom-ford-ombre-leather-parfum-100ml-ps9856-tom-ford-black-orchid-100ml-ps7714-5052242",
   "https://www.hotukdeals.com/deals/bowers-wilkins-px8-noise-cancelling-wireless-over-ear-headphones-2yr-warranty-5052241",
-  "https://www.hotukdeals.com/deals/now-up-to-50-off-the-body-shop-cyber-monday-sale-1-day-only-5052240"
+  "https://www.hotukdeals.com/deals/now-up-to-50-off-the-body-shop-cyber-monday-sale-1-day-only-5052240",
+  "https://www.mydealz.de/deals/prime-arena-spider-schwimmbrille-in-gelb-fur-kinder-2867933",
+  "https://www.mydealz.de/deals/nur-heute-bosch-serie-4-unterbau-geschirrspuler-60-cm-smp4ecc72s-fur-64920-eur-mit-gutschein-kombi-von-q-trust-2885879",
+  "https://www.mydealz.de/deals/rossmann-dalli-waschmittel-100er-in-pulver-oder-gel-mit-10-coupon-fur-719eur-100er-geschirr-reiniger-tabs-647eur-2885878",
+  "https://www.mydealz.de/gutscheine/tchibo-16-rabatt-auch-auf-bereits-reduzierte-artikel-2885877",
+  "https://www.mydealz.de/deals/prime-sika-multiseal-bt-selbstklebendes-butyl-dichtungsband-fur-abdichtungen-reparaturen-uv-bestandig-grau-3-m-x-100-mm-2885876",
+  "https://www.mydealz.de/deals/retroaudio-schallplatten-spieler-mit-zwei-stereo-lautsprechern-braun-2864758",
+  "https://www.dealabs.com/bons-plans/selection-de-13-jeux-en-promotion-sur-pc-a-moins-de-5eur-ex-middle-earth-shadow-of-war-battlefield-1-dematerialise-steam-3475097",
+  "https://www.dealabs.com/bons-plans/pc-portable-14-hp-omnibook-wuxga-oled-tactile-1920-x-1200-core-ultra-7-256v-16go-ram-512go-ssd-59-wh-win-11-60eur-offerts-en-cc-3475096",
+  "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480qa-u1090w-oled-fhd-chassis-alu-snapdragon-x-16go-ram-256go-ssd-60eur-offerts-en-carte-cadeau-3475095",
+  "https://www.dealabs.com/bons-plans/tv-55-lg-oled55g6-2026-oled-evo-ai-4k-uhd-139cm-120-hz-120-euros-en-carte-cadeau-3475087",
+  "https://www.dealabs.com/bons-plans/adopt-cyber-monday-moins-15-sur-une-selection-d-articles-par-ex-coffretmes-10-facettes-rouge-3475045",
+  "https://www.dealabs.com/bons-plans/govee-christmas-sparkle-string-lights-20m-rgbwic-de-avec-250-leds-classe-energetique-g-3475094",
+  "https://www.hotukdeals.com/deals/amazon-basics-magnetic-whiteboard-with-aluminium-frame-60-x-45-cm-white-5052248",
+  "https://www.hotukdeals.com/deals/salomon-black-friday-deals-eg-mens-exvantage-waterproof-shoes-65-135-temper-gore-tex-65-135-ps65-free-delivery-for-members-5052247",
+  "https://www.hotukdeals.com/deals/ps25-off-ps60-at-boots-deliveroo-stacks-with-sale-tom-ford-ombre-leather-parfum-100ml-ps9856-tom-ford-black-orchid-100ml-ps7714-5052242"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796026755.8975327,
+  "geizhals": 1796028727.891909,
   "ebay": 1796028412.5572526
  },
  "ebay_seen": {
@@ -1759,7 +1759,8 @@
   "https://www.mydealz.de/deals/assassins-creed-mirage-disc-playstation-5-ps5-amazon-prime-2855471",
   "https://www.mydealz.de/deals/thinkpad-e14-gen-7-laptop-14-wuxga-ips-100-srgb-amd-ryzen-7-249-amd-780m-16256gb-usb-c-tastatur-bel-alu-fur-85595eur-lenovo-2875772",
   "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
-  "https://www.mydealz.de/deals/ps5-controller-3999eur-inkl-usb-kabel-2885842"
+  "https://www.mydealz.de/deals/ps5-controller-3999eur-inkl-usb-kabel-2885842",
+  "https://www.mydealz.de/deals/red-dead-redemption-2-ultimate-edition-1999eur-action-adventure-metacritic-97-playstation-4-ps4-psn-store-2864443"
  ],
  "geizhals": {}
 }
