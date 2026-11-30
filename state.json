@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/tefal-snack-collection-gaufrier-3-en-1-2-jeux-de-plaques-3475358",
-  "https://www.dealabs.com/bons-plans/cave-de-service-connectee-la-sommeliere-smart36-36-bouteilles-compatible-app-vinotagclayettes-bois-porte-anti-uvfiltre-charbons-actifs-3475357",
-  "https://www.dealabs.com/bons-plans/sonoff-snzb-06p-detecteur-de-mouvement-zigbee-3475355",
-  "https://www.dealabs.com/bons-plans/tv-55-philips-55oled770-oled-4k-120hz-ambilight-3-cotes-dolby-vision-4x-hdmi-21-3475349",
-  "https://www.chollometro.com/ofertas/nike-hombre-air-monarch-iv-405-42-425-43-45-y-46-envio-sin-prisas-2097685",
-  "https://www.chollometro.com/ofertas/lavadora-frontal-samsung-ww70fg3m05twec-7kg-1400-rpm-2097681",
-  "https://www.hotukdeals.com/deals/logitech-mx-keys-s-plus-wireless-keyboard-with-palm-rest-5052498",
-  "https://www.hotukdeals.com/deals/manfrotto-mvh502ah-video-head-with-flat-base-and-fixed-lever-5052497",
-  "https://www.hotukdeals.com/deals/nike-womens-air-jordan-1-retro-hi-og-black-trainers-size-4-6-wcode-5052494",
-  "https://www.hotukdeals.com/deals/knight-rider-the-complete-series-5052495",
-  "https://www.hotukdeals.com/deals/bbq-rub-advent-calendar-5052493",
-  "https://www.hotukdeals.com/deals/lego-creator-3in1-iconic-pirate-ship-31387-transforms-into-a-castle-or-2-twin-boats-31387-with-voucher-5052492",
-  "https://www.hotukdeals.com/deals/now-up-to-50-off-vans-cyber-monday-sale-extra-20-off-with-code-over-1200-lines-5052491",
-  "https://www.hotukdeals.com/deals/golf-advent-calendar-5052490",
   "https://www.hotukdeals.com/deals/instore-only-shokz-open-run-se-bone-conduction-headphones-in-comet-grey-5052480",
   "https://www.mydealz.de/deals/joybuy-bissell-spotclean-cordless-3681n-kabelloser-teppich-polsterreiniger-18v-li-ion-09l-08l-tanks-35-min-laufzeit-2886094",
   "https://www.mydealz.de/deals/ugreen-95521-hdmi-21-switch-3-in-1-out-mit-fernbedienung-8k-at-60hz-4k-at-240hz120hz-hdr10-cec-hdcp-23-amazon-prime-2867202",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/the-times-1-year-subscription-eur10-ps835-5052896",
   "https://www.hotukdeals.com/deals/grand-theft-auto-v-ps4-free-ps5-upgrade-like-new-wcode-sold-by-mobstars-5052895",
   "https://www.hotukdeals.com/deals/popsockets-phone-grip-for-magsafe-magnetic-holder-aura-5052894",
-  "https://www.hotukdeals.com/vouchers/cyber-monday-sale-20-off-everything-with-code-5052879"
+  "https://www.hotukdeals.com/vouchers/cyber-monday-sale-20-off-everything-with-code-5052879",
+  "https://www.mydealz.de/deals/tcl-55q7d-pro-sqd-mini-led-55-zoll-fernseher-4k-smart-tv-google-tv-2886412",
+  "https://www.mydealz.de/deals/parfum-zentrum-ajmal-evoke-gold-edition-for-him-eau-de-parfum-90ml-fur-3089-eur-inkl-versand-2886411",
+  "https://www.dealabs.com/bons-plans/apple-ipad-pro-13-pouces-2024-m4-wi-fi-5g-2-to-noir-3475647",
+  "https://www.chollometro.com/ofertas/mini-pc-ryzen-7-h-255-16gb-ddr5-512gb-ssd-2098299",
+  "https://www.chollometro.com/ofertas/haribo-nubes-de-chocolate-bolsa-175-gr-2098297",
+  "https://www.chollometro.com/ofertas/rokid-ai-glasses-style-gafas-alternativa-a-rayban-meta-chatgptgemini-bateria-2098296",
+  "https://www.chollometro.com/ofertas/peluche-mickey-mouse-grande-2098294",
+  "https://nl.pepper.com/aanbiedingen/victoria-secret-en-dat-geheim-geef-ik-jullie-prijs-laagste-prijs-ooit-430401",
+  "https://www.hotukdeals.com/deals/tocol-for-iphone-16e-privacy-screen-protector-25anti-spy-5052909",
+  "https://www.hotukdeals.com/deals/new-year-eurotrip-from-london-2-4-cities-by-plane-from-ps8773-barcelona-budapest-paris-rome-amsterdam-more-5052908",
+  "https://www.hotukdeals.com/deals/playstation5-console-1tb-two-dualsense-wireless-controllers-bundle-19th-december-20th-january-deliver-5052907",
+  "https://www.hotukdeals.com/deals/apple-baubles-box-of-4-gold-5052906",
+  "https://www.hotukdeals.com/deals/bosch-series-2-smv2htx02g-fully-integrated-dishwasher-60cm-cyber-monday-deal-free-unpack-install-deinstall-haul-away-5052904",
+  "https://www.hotukdeals.com/deals/15-off-mot-and-also-off-servicing-5052897"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796066311.3772058,
-  "ebay": 1796067041.4930959
+  "ebay": 1796067969.3601973
  },
  "ebay_seen": {
   "187110721591": 139.1,
