@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/electric-flow-marshmallow-fila-navy-2096440",
-  "https://www.chollometro.com/ofertas/rocktol-multitool-gen-r-lite-navaja-de-bolsillo-edc-vg10-hoja-vg10-herramienta-compacta-15-en-para-prime-2096439",
   "https://www.chollometro.com/ofertas/celeste-towerfall-darksiders-absolum-captain-tsubasa-dragon-ball-one-piece-valkyria-chronicles-super-meat-bo-bridge-constructor-2096437",
   "https://www.chollometro.com/ofertas/kipling-class-room-mochila-mediana-bridal-rose-rosa-2096436",
   "https://nl.pepper.com/aanbiedingen/microsoft-365-family-1-jaar-abonnement-430210",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/yankee-candle-24-days-of-fragrance-advent-calendar-5052082",
   "https://www.dealabs.com/bons-plans/a-lost-man-sur-pc-devient-free-to-play-dematerialise-steam-3474942",
   "https://www.hotukdeals.com/deals/cetaphil-moisturising-lotion-1l-5052085",
-  "https://www.hotukdeals.com/deals/the-emergent-mind-how-intelligence-arises-in-people-and-machines-kindle-edition-5052084"
+  "https://www.hotukdeals.com/deals/the-emergent-mind-how-intelligence-arises-in-people-and-machines-kindle-edition-5052084",
+  "https://www.hotukdeals.com/deals/samsung-ue50u8000-50-4k-hdr-led-smart-tv-65-ps379-5-year-warranty-5052088",
+  "https://www.hotukdeals.com/deals/cyber-monday-ebay-15-cashback-5052087"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796007021.3144891,
-  "ebay": 1796007759.747035
+  "ebay": 1796008679.414788
  },
  "ebay_seen": {
   "187110721591": 139.1,
