@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/coolshop-star-wars-dark-forces-remaster-ps5-physisch-fur-1890-eur-inkl-versand-deutsche-sprachausgabe-2886185",
-  "https://www.mydealz.de/deals/jack-wolfskin-teen-new-kinder-isolationsjacke-gr-128-176-fur-3799-eur-inkl-versand-vgp-6254-eur-bestsecret-2886184",
-  "https://www.mydealz.de/deals/kandahar-blu-ray-fur-509eur-kandahar-4k-uhd-blu-ray-fur-1507eur-prime-2886183",
-  "https://www.mydealz.de/deals/bauknecht-extraspace-crisp-mw-427-sl-inkl-crispplatte-dampfbehalter-25-l-kein-drehteller-mikrowelle-800-w-grill-1000-w-autoclean-2886182",
   "https://www.dealabs.com/bons-plans/saber-fight-vr-devient-gratuit-free-to-play-sur-pc-dematerialise-steam-3475427",
   "https://www.dealabs.com/bons-plans/15-de-reduction-supplementaire-sur-une-selection-darticles-en-promotion-ex-sac-bandouliere-the-one-vert-21-x-16-x-55-cm-3475426",
   "https://www.dealabs.com/bons-plans/montre-herbelin-newport-quartz-date-12288a15bl-ronda-715-405-mm-verre-saphir-bracelet-textile-10-atm-3475425",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/skechers-mujer-uno-shimmer-away-trainers-tallas-37-a-42-2098454",
   "https://www.chollometro.com/ofertas/funko-pop-disney-winnie-the-pooh-tigger-with-balloon-2098453",
   "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
-  "https://www.hotukdeals.com/deals/forgefix-multi-purpose-single-thread-screws-50-x-40mm-zinc-box-200-5053029"
+  "https://www.hotukdeals.com/deals/forgefix-multi-purpose-single-thread-screws-50-x-40mm-zinc-box-200-5053029",
+  "https://www.chollometro.com/cupones/descuento-del-90-en-la-entrada-de-iniesta-experience-de-18eur-a-18eur-2098470",
+  "https://www.chollometro.com/ofertas/the-north-face-energy-bomber-jacket-windwall-tallas-s-m-l-2098469",
+  "https://www.chollometro.com/ofertas/crocs-crush-zueco-unisex-2098468",
+  "https://www.hotukdeals.com/deals/the-g7-pro-zenless-zone-zero-edition-wireless-xbox-series-xs-xbox-one-pc-android-tmr-joysticks-ps9699-with-ps40-off-voucher-5053030"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796077657.786122,
-  "ebay": 1796077343.7396128
+  "ebay": 1796078263.4395216
  },
  "ebay_seen": {
   "187110721591": 139.1,
