@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/oral-b-io-8-fur-12499-eur-bei-bipa-373688",
   "https://www.dealabs.com/bons-plans/ugreen-finetrack-slim-g-smart-tag-traceur-fonctionne-android-uniquement-3474607",
   "https://www.dealabs.com/bons-plans/ugreen-switch-hdmi-8k-60hz-4k-240hz-2-entrees-1-sortie-commutateur-hdmi-3474605",
   "https://www.dealabs.com/bons-plans/elan-set-de-peinture-acrylique-en-tube-24-tubes-de-60ml-3474603",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/android-hidden-numbers-pro-2885754",
   "https://www.hotukdeals.com/deals/fragrance-lovers-advent-calendar-5052079",
   "https://www.hotukdeals.com/deals/samsung-galaxy-book6-pro-14-laptop-intel-core-ultra-7-16gb-1tb-grey-5052078",
-  "https://www.hotukdeals.com/deals/lg-nano-4k-uhd-ai-nu80-43-2026-4k-smart-tv-5052077"
+  "https://www.hotukdeals.com/deals/lg-nano-4k-uhd-ai-nu80-43-2026-4k-smart-tv-5052077",
+  "https://www.preisjaeger.at/deals/benma-dnz210-2-in-1-usb-c-lotkolben-smd-lotpinzette-mit-digitaldisplay-80-450-c-373723"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796005063.263495,
-  "ebay": 1796005786.985146
+  "ebay": 1796006707.2756078
  },
  "ebay_seen": {
   "187110721591": 139.1,
