@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T05:02:54+00:00"
+   "checked": "2026-11-30T05:34:55+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T05:03:24+00:00"
+   "checked": "2026-11-30T05:35:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T05:02:05+00:00"
+   "checked": "2026-11-30T05:35:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T05:03:37+00:00"
+   "checked": "2026-11-30T05:36:08+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T05:02:20+00:00"
+   "checked": "2026-11-30T05:35:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T05:03:07+00:00"
+   "checked": "2026-11-30T05:36:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T05:03:49+00:00"
+   "checked": "2026-11-30T05:36:49+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/eis-deluxe-adventkalender-2-gratis-tagestips-6-gratis-klassiker-373349",
-  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-8-pieces-arthur-martin-3474621",
   "https://www.dealabs.com/bons-plans/tcl-c1-video-projector-3474620",
   "https://www.chollometro.com/ofertas/asics-gt-2000-15-tallas-37-a-405-2096465",
   "https://www.chollometro.com/ofertas/dickie-toys-helicoptero-de-rescate-con-luz-y-sonido-30-cm-2096464",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/kitkat-christmas-friends-box-of-100-5052108",
   "https://www.mydealz.de/deals/android-soul-huntress-rpg-premium-2885756",
   "https://www.dealabs.com/bons-plans/bateau-gonflable-4-personnes-480kg-intex-seahawk-4-vendeur-tiers-66334np-3474957",
-  "https://www.mydealz.de/deals/hitschler-fruchtgummi-schnure-4-farben-125g-prime-2885771"
+  "https://www.mydealz.de/deals/hitschler-fruchtgummi-schnure-4-farben-125g-prime-2885771",
+  "https://www.mydealz.de/deals/paphos-zypern-7-nachte-im-3-hotel-sunny-hill-inkl-direktflug-289eur-pp-2-reisende-familien-626eur-8-gehmin-zum-strand-dezember-2839788",
+  "https://www.dealabs.com/bons-plans/poele-lagostina-tempra-mineral-2-pieces-diametre-24-et-28-3474959"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796014913.0055745,
+  "geizhals": 1796016875.2359982,
   "ebay": 1796016559.0042188
  },
  "ebay_seen": {
@@ -1751,7 +1751,8 @@
   "https://www.mydealz.de/deals/5x-2kg-hsn-soy-protein-isolate-sojaprotein-729eur-pro-kilo-2882115",
   "https://www.mydealz.de/deals/meross-matter-rauchmelder-mit-msh450-hub-wlan-feuermelder-6-stuck-2840559",
   "https://www.mydealz.de/deals/juskys-lamellendach-tahiti-3x3-m-stahl-pergola-terrassenuberdachung-stabil-anthrazit-2862126",
-  "https://www.mydealz.de/deals/cb-deal-adidas-deutschland-2026-ausweichtrikot-s-xl-3xl-eff-5904eur-mit-10fach-payback-2876236"
+  "https://www.mydealz.de/deals/cb-deal-adidas-deutschland-2026-ausweichtrikot-s-xl-3xl-eff-5904eur-mit-10fach-payback-2876236",
+  "https://www.mydealz.de/deals/paphos-zypern-7-nachte-im-3-hotel-sunny-hill-inkl-direktflug-289eur-pp-2-reisende-familien-626eur-8-gehmin-zum-strand-dezember-2839788"
  ],
  "geizhals": {}
 }
