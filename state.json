@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T10:32:08+00:00"
+   "checked": "2026-11-30T11:05:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T10:31:38+00:00"
+   "checked": "2026-11-30T11:04:24+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T10:32:24+00:00"
+   "checked": "2026-11-30T11:03:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,52 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T10:31:25+00:00"
+   "checked": "2026-11-30T11:04:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T10:32:49+00:00"
+   "checked": "2026-11-30T11:05:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T10:32:36+00:00"
+   "checked": "2026-11-30T11:04:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T10:31:11+00:00"
+   "checked": "2026-11-30T11:04:59+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/solar-lights-x8-good-for-steps-and-can-stick-them-5052020",
-  "https://www.hotukdeals.com/deals/apple-macbook-air-apple-m5-chip-24gb-ram-1tb-ssd-13-inch-in-sky-blue-mdhk4ba-5052019",
-  "https://www.hotukdeals.com/deals/kef-blade-two-meta-floorstanding-speakers-3-colours-5052018",
-  "https://www.hotukdeals.com/deals/hisense-75u8qtuk-75-inch-mini-led-hd-smart-tv-5052017",
-  "https://www.hotukdeals.com/deals/journey-ps4-5052016",
-  "https://www.hotukdeals.com/deals/samsung-qe100qn80huxxu-100-inch-neo-qled-4k-ultra-hd-smart-tv-5052015",
-  "https://www.hotukdeals.com/deals/devil-may-cry-5-devil-hunter-edition-nintendo-switch-2-5052014",
-  "https://www.hotukdeals.com/deals/dead-island-2-dead-island-series-bundle-inc-di-2-ultimate-di-riptide-definitive-di-defintive-ps4-ps5-5052013",
-  "https://www.mydealz.de/deals/final-fantasy-vii-rebirth-899eur-ps5-playstation-5-psn-store-2885741",
-  "https://www.mydealz.de/deals/hogwarts-legacy-digital-deluxe-edition-849eur-ps4-ps5-ps5-pro-optimiert-playstation-5-psn-store-2885740",
-  "https://www.mydealz.de/deals/tomb-raider-definitive-survivor-trilogy-499eur-3-spiele-alle-dlcs-ps4-playstation-4-psn-store-2885739",
-  "https://www.hotukdeals.com/deals/cyber-monday-sale-extra-20-off-ps50-spend-free-delivery-for-members-5052026",
-  "https://www.hotukdeals.com/deals/blink-outdoor-4-camera-with-free-blink-wired-doorbell-2k-newest-gen-sync-module-core-included-5052025",
-  "https://www.hotukdeals.com/deals/tesco-brown-onions-1kg-clubcard-5052024",
-  "https://www.hotukdeals.com/deals/dying-light-2-stay-human-digital-extras-edition-ps5-5052023",
-  "https://www.dealabs.com/bons-plans/machine-a-cafe-en-grains-assoluta-par-lavazza-3474922",
-  "https://www.dealabs.com/bons-plans/jusqua-50-et-20-en-plus-des-60eur-3474921",
-  "https://www.dealabs.com/bons-plans/blouson-cuir-casual-schott-3474920",
-  "https://www.dealabs.com/bons-plans/chaussure-de-running-adidas-adizero-evo-sl-du-3913-au-5113-3474919",
-  "https://www.hotukdeals.com/deals/tesco-cauliflower-each-clubcard-price-5052028",
-  "https://www.hotukdeals.com/deals/tesco-leeks-500g-clubcard-price-5052027",
   "https://www.dealabs.com/bons-plans/sac-a-dos-adventurer-medium-singapour-10-supplementaires-3474923",
   "https://www.hotukdeals.com/deals/apple-tv-many-criterions-at-ps399-including-lynch-godzilla-and-wong-kar-wei-5052033",
   "https://www.hotukdeals.com/deals/call-of-duty-modern-warfare-2-campaign-remastered-ps4-5052032",
@@ -1558,7 +1537,28 @@
   "https://www.hotukdeals.com/deals/tommy-jeans-dobby-shirt-in-blue-check-sizes-xs-xl-5052409",
   "https://www.hotukdeals.com/deals/free-surplus-food-every-evening-via-olio-app-at-1000-lidl-stores-from-today-5052407",
   "https://www.hotukdeals.com/deals/ugreen-15w-qi2-wireless-charger-for-magsafe-2-in-1-magnetic-charger-blue-white-prime-only-at-ugreen-fba-5052406",
-  "https://www.hotukdeals.com/deals/sony-wh-1000xm5sa-special-edition-noise-cancelling-headphones-black-soft-case-ps17001-at-amazon-5052405"
+  "https://www.hotukdeals.com/deals/sony-wh-1000xm5sa-special-edition-noise-cancelling-headphones-black-soft-case-ps17001-at-amazon-5052405",
+  "https://www.mydealz.de/deals/xenoblade-chronicles-3-nintendo-switch-fur-23eur-otto-up-plus-2883745",
+  "https://www.mydealz.de/deals/carrrera-go-bmw-m4-gt3-valentino-rossi-oder-mercedes-amg-gt-63-light-blue-2886008",
+  "https://www.mydealz.de/deals/asus-rog-strix-x870e-h-gaming-wifi7-mainboard-sockel-am5-2886007",
+  "https://www.mydealz.de/deals/visko-kopfkissen-bei-norma-lokal-2886006",
+  "https://www.mydealz.de/deals/gigabyte-b860m-e-gen5-mainboard-fur-intel-core-ultra-cpus-fur-8046eur-amazon-2886005",
+  "https://www.dealabs.com/bons-plans/console-sony-ps5-slim-standard-1-to-disponible-sur-invitation-3475275",
+  "https://www.dealabs.com/bons-plans/monster-hunter-stories-3-twisted-reflection-sur-xbox-series-x-3475274",
+  "https://www.dealabs.com/bons-plans/tv-oled-samsung-55s95h-s95h-2026-55-4k-modele-haut-de-gamme-avec-traitement-antireflet-glare-free-3475273",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-wingspan-extension-ameriques-3475272",
+  "https://www.dealabs.com/bons-plans/tom-clancys-ghost-recon-breakpoint-deluxe-edition-3475271",
+  "https://www.dealabs.com/bons-plans/reservoir-a-granules-acier-noir-palmea-51-l-avec-tamis-et-pelle-3475270",
+  "https://www.dealabs.com/bons-plans/gel-moussant-purifiant-la-roche-posay-effaclar-formule-sans-savon-ph-physiologique-pour-peaux-grasses-a-tendance-acneique-400ml-3475269",
+  "https://www.dealabs.com/bons-plans/google-pixel-watch-5-41-mm-montre-connectee-noirbracelet-noir-wi-fi-3475262",
+  "https://www.chollometro.com/ofertas/controlador-y-sistema-presoterapia-homedics-sr-cmxc10hbnd-gris-2097549",
+  "https://www.chollometro.com/ofertas/panasonic-es-wr51-recortadora-corporal-compacta-depiladora-y-feitadora-para-mujeres-en-seco-funciona-pilas-1-aaa-2097547",
+  "https://www.hotukdeals.com/deals/rotary-apex100-sapphire-42mm-mens-watch-with-code-5052416",
+  "https://www.hotukdeals.com/deals/mens-christmas-cardigans-with-code-8-styles-available-5052415",
+  "https://www.hotukdeals.com/deals/boss-mens-connio-belt-pack-of-1-5052414",
+  "https://www.hotukdeals.com/deals/sonos-arc-ultra-ps71910-at-checkout-at-richer-sounds-with-6-year-guarantee-5052413",
+  "https://www.hotukdeals.com/deals/cyber-monday-deal-20-off-site-wide-no-code-needed-novi-outdoor-sauna-with-changing-room-free-ice-bath-5052412",
+  "https://www.hotukdeals.com/deals/3-for-ps50-on-selected-shirts-5052408"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796034655.5579782,
+  "geizhals": 1796036617.4937143,
   "ebay": 1796036300.4771771
  },
  "ebay_seen": {
@@ -1764,7 +1764,8 @@
   "https://www.mydealz.de/deals/corny-protein-erdnuss-suss-salzig-banane-vanille-oder-schoko-eiweissriegel-o-zuckerzusatz-4x25g-ab-179eur-prime-spar-abo-2871046",
   "https://www.mydealz.de/deals/ugreen-kabellose-bluetooth-maus-bt-54-24-ghz-dual-mode-4000-dpi-leise-tasten-40-db-500-mah-akku-usb-c-ergonomisch-schwarz-2845964",
   "https://www.mydealz.de/deals/concept2-rudergerat-d-pm5-mit-standardbeinen-2884098",
-  "https://www.mydealz.de/deals/prime-philips-hue-devote-slim-deckenleuchte-s-291-mm-rund-weiss-2872596"
+  "https://www.mydealz.de/deals/prime-philips-hue-devote-slim-deckenleuchte-s-291-mm-rund-weiss-2872596",
+  "https://www.mydealz.de/deals/xenoblade-chronicles-3-nintendo-switch-fur-23eur-otto-up-plus-2883745"
  ],
  "geizhals": {}
 }
