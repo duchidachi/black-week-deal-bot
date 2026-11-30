@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/the-elder-scrolls-online-3475405",
-  "https://www.dealabs.com/bons-plans/fearwoods-3475403",
-  "https://www.dealabs.com/bons-plans/luminette-3-lunettes-de-luminotherapie-lampe-de-luminotherapie-portable-pour-les-troubles-du-sommeil-et-le-blues-hivernal-3475398",
-  "https://www.chollometro.com/ofertas/frigorifico-combi-candy-tecnologia-estatica-55-cm-cch1s518ex-inox-2097819",
-  "https://www.chollometro.com/ofertas/zapatillas-new-balance-fuelcell-venym-hombre-tallas-de-la-40-a-la-445-2097813",
-  "https://www.hotukdeals.com/deals/baseball-caps-eg-puma-unisex-essentials-ps398-levis-mens-classic-ps7-adidas-unisex-bball-cap-ps504-wcode-at-amazon-haul-5052581",
-  "https://www.hotukdeals.com/deals/power-hungry-pets-card-games-5052580",
-  "https://www.hotukdeals.com/deals/nike-air-max-90iii-20-blackdenim-5052579",
   "https://www.mydealz.de/deals/phase6-vokabeltrainer-diamant-abo-2886165",
   "https://www.mydealz.de/deals/sharkoon-skiller-sgk20-gaming-tastatur-huano-red-amazon-prime-nbb-zzgl-599eur-vsk-2886164",
   "https://www.dealabs.com/bons-plans/rice-cooker-russell-hobbs-3475409",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/fiskars-hand-saw-for-fresh-wood-coarse-teeth-blade-length-16cm-retractable-5052998",
   "https://www.hotukdeals.com/deals/marvel-marvels-wolverine-5052997",
   "https://www.hotukdeals.com/deals/rockstar-games-grand-theft-auto-vi-ps5-5052996",
-  "https://www.hotukdeals.com/deals/jack-jones-mens-jjerush-blocking-hood-bomber-noos-m-l-xl-5052995"
+  "https://www.hotukdeals.com/deals/jack-jones-mens-jjerush-blocking-hood-bomber-noos-m-l-xl-5052995",
+  "https://www.dealabs.com/bons-plans/dead-space-edition-digitale-deluxe-sur-ps5-dematerialise-3475713",
+  "https://www.chollometro.com/ofertas/212-vip-rosa-elixir-eau-de-parfum-30ml-2098422",
+  "https://www.chollometro.com/ofertas/alurin-flex-advance-intel-core-i5-1235u-16gb-500gb-ssd-156-2098416",
+  "https://www.chollometro.com/ofertas/festina-reloj-hombre-analogico-de-acero-inoxidable-y-caucho-negro-movimiento-de-cuarzo-cronografo-calendario-cristal-zafiro-2098413",
+  "https://nl.pepper.com/aanbiedingen/humble-bundle-astragon-cyber-monday-simfest-bundle-5101418-games-voor-eur459eur918eur1377eur2203-voor-de-simulator-fans-430410",
+  "https://www.hotukdeals.com/deals/loreal-elvive-400ml-shampoo-and-conditioner-5053003",
+  "https://www.hotukdeals.com/deals/battlefield-6-ps5-5053002",
+  "https://www.hotukdeals.com/deals/company-shop-4pk-lion-brownie-chocolate-bars-instore-leicester-5053001"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796073970.8620164,
-  "ebay": 1796074577.3610046
+  "ebay": 1796075497.7610145
  },
  "ebay_seen": {
   "187110721591": 139.1,
