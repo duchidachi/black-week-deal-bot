@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/offline-muller-2x-lenor-wascheparfum-fur-1298eur-2886099",
-  "https://www.mydealz.de/deals/prime-3er-pack-unterhosen-aus-bambus-viscose-166eur-stk-2886091",
-  "https://www.preisjaeger.at/deals/blinkist-pro-fur-21eur-nicht-premium-sondern-pro-373760",
-  "https://www.dealabs.com/bons-plans/blink-arc-nouvelle-generation-vision-panoramique-couverture-a-180-solution-de-securite-a-deux-cameras-pour-mini-2k-2-cameras-3475368",
-  "https://www.dealabs.com/bons-plans/delonghi-eletta-explore-remise-immediate-odr-3475361",
-  "https://www.chollometro.com/ofertas/lacoste-pulsera-de-cadena-para-hombre-coleccion-lacoste-baseline-disponible-en-version-negra-o-plateada-2097720",
-  "https://www.chollometro.com/ofertas/zapatillas-new-balance-fresh-foam-680-v8-de-hombre-y-de-mujer-2097718",
-  "https://www.chollometro.com/ofertas/metal-gear-solid-master-collection-volume-2-day-one-edition-ps5-2097716",
-  "https://www.chollometro.com/ofertas/motorola-moto-buds-loop-verdes-con-sonido-bose-por-7696-eur-habitual-13295-eur-2097713",
   "https://www.chollometro.com/ofertas/reebok-nfx-trainer-zapatillas-mujer-35-hasta-425-2097714",
   "https://nl.pepper.com/aanbiedingen/laatste-dag-redken-all-soft-shampoo-1-liter-voor-eur3460-ipv-eur6120-43-korting-at-kappersakademie-430335",
   "https://nl.pepper.com/aanbiedingen/postcodeloterij-opop-ontvang-de-gouden-gevels-430337",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/milkyway-215g-at-heron-foods-5052929",
   "https://www.hotukdeals.com/deals/fortnum-and-mason-childrens-pop-up-milk-chocolate-christmas-advent-calendar-195g-5052925",
   "https://www.hotukdeals.com/deals/aca-neogeo-sale-7-games-for-ps314-each-incl-fatal-fury-kof-95-king-of-the-monsters-2-sengoku-2-shock-troopers-2nd-squadron-etc-5052924",
-  "https://www.hotukdeals.com/deals/london-to-beijing-18th-march-to-4th-april-with-checked-baggage-5052921"
+  "https://www.hotukdeals.com/deals/london-to-beijing-18th-march-to-4th-april-with-checked-baggage-5052921",
+  "https://www.mydealz.de/deals/anker-solix-c1000-powerstation-2-gen-2886422",
+  "https://www.mydealz.de/deals/dreame-bodenreiniger-universell-original-zubehor-awh6-1000ml-2886421",
+  "https://www.dealabs.com/bons-plans/eplucheur-professionnel-avec-lame-dentelee-en-inox-zyliss-3475663",
+  "https://www.chollometro.com/ofertas/jack-jones-chaleco-acolchado-masculino-tallas-2xl-3xl-2098325",
+  "https://www.chollometro.com/ofertas/werthers-original-caramelos-toffee-sin-azucar-1-kg-2098323",
+  "https://www.hotukdeals.com/deals/calvin-klein-ck-be-unisex-eau-de-toilette-for-all-200ml-5052934",
+  "https://www.hotukdeals.com/deals/elijah-craig-bourbon-small-batch-87-proof-5052933",
+  "https://www.hotukdeals.com/deals/pantene-liftnvolume-thickening-shampoo-with-biotin-silicone-free-1l-5052932",
+  "https://www.hotukdeals.com/deals/moet-chandon-imperial-brut-champagne-75cl-5052931"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796068288.2538533,
-  "ebay": 1796069034.407472
+  "ebay": 1796069955.0261638
  },
  "ebay_seen": {
   "187110721591": 139.1,
