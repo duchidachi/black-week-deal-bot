@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/zapatillas-running-valencia-2096415",
-  "https://www.chollometro.com/ofertas/eliminador-de-nitratos-acuario-473-ml-aqua-balance-agua-estable-2096414",
-  "https://www.hotukdeals.com/deals/clarks-mens-porlock-lace-suede-shoes-2-colours-sizes-7-11-shipssold-by-clarks-5051687",
-  "https://www.hotukdeals.com/deals/3-pack-netgear-orbi-370-series-wifi-7-mesh-system-5051688",
-  "https://www.mydealz.de/deals/champion-herren-rebound-low-sneakers-schwarz-und-weiss-ab-2490eur-prime-2847551",
   "https://www.mydealz.de/deals/dmde-loreal-paris-kosmetiktasche-wert-995eur-gratis-ab-2-make-up-produkten-zb-ab-1590eur-abholpreis-sonst-495eur-vsk-2885433",
   "https://www.mydealz.de/deals/lidl-plus-parkside-performance-benzin-sense-ppbs-3-b2-mit-elektrostart-akku-und-ladegerat-fur-13105-eur-inkl-versand-2885432",
   "https://www.mydealz.de/deals/4-v-akku-prazisionsschraubendreher-set-ppeps-3-a1-mit-lade-und-aufbewahrungsbox-lcd-display-2885429",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/cyber-monday-uo-to-70-off-sale-3000-items-men-women-children-free-click-collect-5052040",
   "https://www.hotukdeals.com/deals/dead-space-digital-deluxe-edition-ps5-5052039",
   "https://www.hotukdeals.com/deals/8bitdo-arcade-stick-for-switchswitch-2-windows-pc-5052043",
-  "https://www.hotukdeals.com/deals/any-2-for-ps3-eg-jaffa-easy-peelers-600g-tesco-braeburn-apples-jaffa-oranges-and-more-with-clubcard-5052042"
+  "https://www.hotukdeals.com/deals/any-2-for-ps3-eg-jaffa-easy-peelers-600g-tesco-braeburn-apples-jaffa-oranges-and-more-with-clubcard-5052042",
+  "https://www.mydealz.de/deals/prime-cat-7-netzwerkstecker-rj45-lan-stecker-werkzeuglos-lsa-10-gbits-awg-23-26-fur-starre-verlegekabel-ethernet-lan-dsl-patchkabel-2885745",
+  "https://www.hotukdeals.com/deals/gigabyte-32-inch-4k-ultra-hd-165hz-oled-gaming-monitor-mo32u-5052047",
+  "https://www.hotukdeals.com/deals/physically-version-so-get-stuck-in-to-this-little-gem-5052046",
+  "https://www.hotukdeals.com/deals/ooni-koda-2-pro-gas-fuel-outdoor-pizza-oven-with-smart-ooni-connect-black-5052045",
+  "https://www.hotukdeals.com/deals/billyoh-pent-shed-8x6-with-code-5052044"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796001126.656804,
-  "ebay": 1796000811.6635437
+  "ebay": 1796001856.3117476
  },
  "ebay_seen": {
   "187110721591": 139.1,
