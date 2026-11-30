@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/kaspersky-premium-total-security-1-year-plan-5-devices-ps10-amazon-gift-card-total-ps699-unlimited-vpn-antivirus-anti-hacking-5052563",
-  "https://www.mydealz.de/deals/tesla-model-3-149-finanzierung-fur-standard-premium-rwd-oder-premium-awd-max-60-monate-forderung-bis-6k-2886152",
-  "https://www.mydealz.de/deals/prime-jack-jones-2er-pack-nur-1250eur-pro-hose-herren-male-chino-hose-verschiedene-grossen-chinohosen-2885367",
-  "https://www.mydealz.de/deals/xiaomi-tv-s-mini-led-55-2026-effektiv-340eur-2886147",
   "https://www.mydealz.de/deals/razer-huntsman-v3-pro-mini-gaming-tastatur-60-format-mit-analog-optical-switches-snap-tap-rapid-trigger-pbt-keycaps-2886150",
   "https://www.mydealz.de/deals/nivona-caferomatica-nicr-690-kaffeevollautomat-schwarzchrom-15-bar-22l-tank-2886148",
   "https://www.dealabs.com/bons-plans/samsung-55-s95h-3475392",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/humble-choice-mafia-the-old-country-yakuza-6-the-outer-worlds-2-crisol-theater-of-idols-shinobi-y-mas-2098385",
   "https://www.chollometro.com/ofertas/iveoppe-funda-teclado-para-ipad-air-11-pulgadas-m4-2026m3-2025m2-2024-2098383",
   "https://www.hotukdeals.com/deals/sika-wonder-wipes-multi-use-cleaning-wipes-for-the-building-trade-specially-formulated-to-clean-hands-100-wipes-pack-of-2-5052982",
-  "https://www.hotukdeals.com/deals/acctim-wickford-kids-teaching-wall-clock-quartz-rainbow-dial-quarter-markers-20cm-blue-or-pink-5052981"
+  "https://www.hotukdeals.com/deals/acctim-wickford-kids-teaching-wall-clock-quartz-rainbow-dial-quarter-markers-20cm-blue-or-pink-5052981",
+  "https://www.mydealz.de/deals/lego-ideas-baumhaus-21318-fur-17270-euro-eol-seit-122024-ebay-2886460",
+  "https://www.mydealz.de/deals/schweizer-autobahn-vignette-2027-halbiert-am-112-2122026-statt-40-chf-nur-ladenkasse-2886459",
+  "https://www.mydealz.de/deals/nordwolle-15-rabatt-auf-alle-bettdecken-und-bett-waren900-einlosung-2886458",
+  "https://www.dealabs.com/bons-plans/dead-island-2-ps4ps5-ou-extensions-en-promotion-dematerialise-3475700"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796072127.098647,
+  "geizhals": 1796073970.8620164,
   "ebay": 1796073655.9553843
  },
  "ebay_seen": {
@@ -1781,8 +1781,8 @@
   "https://www.mydealz.de/deals/amazon-prime-4x-shelly-plug-m-gen3-smarte-steckdose-schwarz-3000w-wlan-bluetooth-matter-smart-home-2834273"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796073884.0595207,
+  "blocks": 2,
+  "pause_until": 1796081171.46996,
   "blocked_since": 1796070284.0595226
  }
 }
