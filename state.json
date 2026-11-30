@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/lidl-afwasmiddel-430350",
-  "https://www.hotukdeals.com/deals/jordan-air-3-laser-5052575",
-  "https://www.hotukdeals.com/deals/new-testers-paco-rabanne-black-xs-mens-edt-100ml-pure-xs-womens-eau-de-parfum-80ml-ps2721-lady-million-eau-de-parfum-80ml-ps3999-wcode-5052573",
-  "https://www.hotukdeals.com/deals/turtle-wax-53284-max-power-car-wash-shampoo-car-care-removes-car-wax-4l-5052572",
-  "https://www.hotukdeals.com/deals/jordan-air-4-comic-5052571",
-  "https://www.hotukdeals.com/deals/samsung-u8000f-70-crystal-uhd-4k-hdr-smart-tv-2025-ue70u8000f-ps519-with-trade-in-paying-by-paypal-5052570",
-  "https://www.hotukdeals.com/deals/jordan-air-4-retro-toro-bravo-5052569",
-  "https://www.mydealz.de/deals/inateck-kb01105-kabellose-tablet-tastatur-mit-touchpad-qwertz-bluetooth-3-gerate-5-mm-fur-ipadtabletwindowslaptoppc-prime-2886156",
-  "https://www.mydealz.de/deals/the-revenant-der-ruckkehrer-uhd-blu-ray-2881426",
-  "https://www.mydealz.de/deals/logitech-combo-touch-fur-ipad-10-gen-tastatur-case-mit-trackpad-hintergrundbeleuchtung-graphite-abnehmbar-schutz-bis-12-m-mms-2886153",
-  "https://www.dealabs.com/bons-plans/lot-de-5-boxer-en-coton-respirant-sans-etiquette-amazon-essentials-homme-l-xl-xxl-3475402",
-  "https://www.dealabs.com/bons-plans/fossil-collier-pour-femme-en-argent-sterling-3475401",
   "https://www.dealabs.com/bons-plans/cecotec-friteuse-sans-huile-55-l-cecofry-full-inoxblack-pro-5500-1600-w-technologie-perfectcook-3475400",
   "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-nothing-ear-a-3475399",
   "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/nike-vomero-18-en-negro-2098397",
   "https://www.hotukdeals.com/deals/amazonbasics-braided-hdmi-cable-09m-5052985",
   "https://www.hotukdeals.com/deals/dr-beckmann-glowhite-in-wash-sachets-brighter-white-laundry-5-x-40g-ss-82p-5052984",
-  "https://www.hotukdeals.com/deals/wl-weller-antique-107-5052983"
+  "https://www.hotukdeals.com/deals/wl-weller-antique-107-5052983",
+  "https://www.dealabs.com/bons-plans/lot-de-4-poubelles-de-recyclage-tatay-easy-waste-20-l-3475706",
+  "https://www.dealabs.com/bons-plans/dematerialise-bellascar-emeraude-3475705",
+  "https://www.dealabs.com/bons-plans/mova-x4-plus-aspirateur-laveur-20-kpa-autonettoyage-100-c-3475703",
+  "https://www.chollometro.com/ofertas/reloj-inteligente-samsung-galaxy-watch8-con-reloj-deportivo-galaxy-ai-2098409",
+  "https://www.chollometro.com/ofertas/avatar-ed-remasterizada-2022-blu-ray-blu-ray-extras-2098405",
+  "https://www.chollometro.com/ofertas/funda-teclado-para-samsung-galaxy-tab-s10-fe-pluss10-fe-131-pulgadas-2098408",
+  "https://www.chollometro.com/ofertas/contacto-sangriento-blu-ray-1988-2098404",
+  "https://www.chollometro.com/ofertas/kipling-firefly-up-mochila-pequena-inviting-grey-2098403",
+  "https://www.chollometro.com/ofertas/spyder-chaqueta-polar-bevel-tallas-s-a-xl-2098401",
+  "https://www.hotukdeals.com/deals/avenue-adults-memory-foam-slippers-grey-4-8-or-brown-sizes-8-12-5052988",
+  "https://www.hotukdeals.com/deals/adidas-tensaur-hook-and-loop-shoes-5052987",
+  "https://www.hotukdeals.com/deals/colour-your-own-cardboard-house-5052986"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796073970.8620164,
-  "ebay": 1796073655.9553843
+  "ebay": 1796074577.3610046
  },
  "ebay_seen": {
   "187110721591": 139.1,
