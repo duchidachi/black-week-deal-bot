@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T13:15:04+00:00"
+   "checked": "2026-11-30T13:48:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T13:16:21+00:00"
+   "checked": "2026-11-30T13:49:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T13:15:25+00:00"
+   "checked": "2026-11-30T13:48:20+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T13:16:09+00:00"
+   "checked": "2026-11-30T13:48:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T13:15:49+00:00"
+   "checked": "2026-11-30T13:49:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T13:15:37+00:00"
+   "checked": "2026-11-30T13:49:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T13:16:41+00:00"
+   "checked": "2026-11-30T13:48:01+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-bonus-de-precommande-sur-xbox-series-xs-dematerialise-3475033",
-  "https://www.chollometro.com/ofertas/cross-sandalias-nino-tallas-1920-23242425-y-2526-2097311",
-  "https://nl.pepper.com/aanbiedingen/crossover-mac-of-linux-430265",
-  "https://www.hotukdeals.com/deals/calvin-klein-euphoria-men-after-shave-100ml-splash-wcode-5052200",
-  "https://www.hotukdeals.com/deals/stellar-7000-profile-26cm-uncoated-frying-pan-5052207",
-  "https://www.hotukdeals.com/deals/now-up-to-50-off-cyber-monday-sale-extra-20-off-with-code-including-nike-new-balance-adidas-asics-free-delivery-over-ps80-5052206",
-  "https://www.hotukdeals.com/deals/sekonda-active-pro-mens-smartwatch-watch-47mm-dial-black-5052205",
-  "https://www.hotukdeals.com/deals/lawrence-of-arabia-suitable-for-12-years-and-over-5052204",
-  "https://www.hotukdeals.com/deals/free-first-class-delivery-with-code-firstclass-5052203",
-  "https://www.dealabs.com/bons-plans/anno-117-pax-romana-sur-ps5-3475059",
-  "https://www.dealabs.com/bons-plans/5x-savon-dalep-authentique-25-laurier-3475058",
-  "https://www.dealabs.com/bons-plans/precommande-rayman-legends-retold-sur-ps5-standard-edition-3475046",
-  "https://www.dealabs.com/bons-plans/arcos-prochef-ciseaux-de-cuisine-professionnels-en-acier-inoxydable-235mm-3475056",
   "https://www.dealabs.com/bons-plans/marsupilami-le-secret-du-sarcophage-sur-switch-3475057",
   "https://www.dealabs.com/bons-plans/25-de-reduction-sur-les-huiles-moteur-castrol-ex-gtx-5w-30-rn17-5l-3475055",
   "https://www.chollometro.com/ofertas/reloj-timex-excpedition-capstone-chronometer-caja-41mm-2097318",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/ninja-newopen-box-10-off-plus-extra-20-off-eg-ninja-crispi-pro-xl-ps13679-ninja-slushi-ps12311-2x-ninja-max-blast-ps5039-with-code-5052590",
   "https://www.hotukdeals.com/deals/festive-5ft-150cm-sovereign-fir-artificial-christmas-tree-ps1600-was-ps3999-save-60-fast-same-day-next-day-delivery-5052589",
   "https://www.hotukdeals.com/deals/certina-ds-action-diver-titanium-38mm-automatic-diver-5052588",
-  "https://www.hotukdeals.com/deals/the-pasty-ale-treat-hamper-or-the-pasty-cider-treat-hamper-free-next-day-delivery-wcode-5052587"
+  "https://www.hotukdeals.com/deals/the-pasty-ale-treat-hamper-or-the-pasty-cider-treat-hamper-free-next-day-delivery-wcode-5052587",
+  "https://www.mydealz.de/deals/lokal-globus-maintal-puky-lr-ride-12-zoll-laufrad-mit-hinterradfederung-fur-5999-eur-2886171",
+  "https://www.mydealz.de/deals/akku-schneefrase-fx-e2sfset-sl-incl-zwei-4ah-akkus-und-ein-doppelladegerat-2886170",
+  "https://www.mydealz.de/deals/panasonic-kx-tgj323gb-familien-telefon-mit-anrufbeantworter-3-schnurlose-mobilteile-strahlungsarm-anrufschutz-sprechende-anruferkennung-2886169",
+  "https://www.mydealz.de/deals/brennenstuhl-premium-line-steckdosenleiste-6-fach-5-m-kabel-schalter-45-anordnung-prime-2886168",
+  "https://www.preisjaeger.at/deals/philips-hue-flux-gradient-lightstrip-4m-373765",
+  "https://www.dealabs.com/bons-plans/i-missed-the-apocalypse-gratuit-sur-pc-dematerialise-3475414",
+  "https://www.chollometro.com/ofertas/bolsa-de-deporte-grande-ua-undeniable-50-envio-gratis-en-punto-de-recogida-2097838",
+  "https://www.chollometro.com/ofertas/lego-icons-jaguar-e-type-11381-precio-al-comprar-3-unidades-2097836",
+  "https://www.chollometro.com/ofertas/ps5-horizon-forbidden-west-2097832",
+  "https://www.chollometro.com/ofertas/philips-65pqs850112-tv-qled-65-4k-ambilight-3-lados-hdr10-dolby-atmosdtsx-hdmi-21-vrrallm-titan-os-6-meses-disney-2097830",
+  "https://nl.pepper.com/aanbiedingen/xiaomi-massage-gun-2-massagepistool-430354",
+  "https://www.hotukdeals.com/deals/paco-rabanne-invictus-elixir-parfum-spray-100ml-using-code-5052594",
+  "https://www.hotukdeals.com/deals/elf-sheer-for-it-blush-tint-multi-use-long-lasting-lip-cheek-makeup-creates-a-natural-flush-finish-vegan-cruelty-free-wvoucher-5052592"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796044484.4103394,
+  "geizhals": 1796046462.515194,
   "ebay": 1796046145.5579946
  },
  "ebay_seen": {
