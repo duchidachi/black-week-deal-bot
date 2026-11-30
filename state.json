@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T01:45:22+00:00"
+   "checked": "2026-11-30T02:18:14+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T01:46:43+00:00"
+   "checked": "2026-11-30T02:18:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T01:46:26+00:00"
+   "checked": "2026-11-30T02:19:40+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T01:46:58+00:00"
+   "checked": "2026-11-30T02:18:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T01:45:56+00:00"
+   "checked": "2026-11-30T02:17:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T01:45:38+00:00"
+   "checked": "2026-11-30T02:18:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T01:46:14+00:00"
+   "checked": "2026-11-30T02:19:10+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sega-ages-sonic-puyo-puyo-alex-kidd-phantasy-star-wonder-boy-y-mas-2096431",
-  "https://nl.pepper.com/aanbiedingen/25-korting-joe-and-the-juice-430208",
-  "https://nl.pepper.com/aanbiedingen/center-parcs-black-friday-2-nachten-all-in-incl-aqua-mundo-toeslagen-va-eur105-2p-eur128-4p-eur159-6p-430207",
-  "https://nl.pepper.com/aanbiedingen/pindakaas-430206",
-  "https://www.hotukdeals.com/deals/euhomy-ice-maker-machine-self-cleaning-ice-cube-maker-produces-9-cubes-in-6-minutes-2-ice-cube-sizes-12-kgday-5051697",
   "https://www.hotukdeals.com/deals/sainsburys-british-pork-cumberland-sausages-taste-the-difference-x6-400g-nectar-price-5051696",
   "https://www.hotukdeals.com/deals/paladone-nintendo-super-star-icon-alarm-clock-and-night-light-officially-licensed-5051695",
   "https://www.hotukdeals.com/deals/clarks-mens-clarks-motion-trek-pt-leather-shoes-brown-standard-wde-fit-sizes-6-10-sold-by-clarks-5051691",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/amazon-gh-nike-vomero-18-strassenlaufschuh-3-farben-39-495-zalando-2885749",
   "https://www.hotukdeals.com/deals/the-shadow-warrior-trilogy-ps4ps5-5052073",
   "https://www.hotukdeals.com/deals/dark-souls-remastered-xbox-one-xbox-series-xs-5052072",
-  "https://www.hotukdeals.com/deals/frostpunk-2-pc-steam-5052071"
+  "https://www.hotukdeals.com/deals/frostpunk-2-pc-steam-5052071",
+  "https://www.dealabs.com/bons-plans/tomb-raider-definitive-survivor-trilogy-tomb-raider-de-rise-20-year-celebration-shadow-de-sur-ps4-dematerialise-3474935",
+  "https://www.dealabs.com/bons-plans/lot-de-3-paires-de-chaussettes-mi-mollet-adidas-sportswear-rembourrees-blanc-kr7118-3474933",
+  "https://www.dealabs.com/bons-plans/final-fantasy-vii-rebirth-sur-ps5-dematerialise-3474932",
+  "https://www.hotukdeals.com/deals/trine-ultimate-collection-5052075",
+  "https://www.hotukdeals.com/deals/pepper-grinder-ps4ps5-5052074"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796003094.1824608,
+  "geizhals": 1796005063.263495,
   "ebay": 1796004748.0952017
  },
  "ebay_seen": {
