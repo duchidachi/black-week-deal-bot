@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lego-ideas-disney-pixar-luxo-jr-with-code-free-cc-5052199",
-  "https://www.hotukdeals.com/deals/the-brutalist-4k-digital-movie-to-buy-5052194",
-  "https://www.hotukdeals.com/deals/swizzels-sweet-shop-favourites-tub-650g-5052198",
-  "https://www.mydealz.de/deals/prime-cardhu-12-jahre-single-malt-scotch-whisky-07-l-40-speyside-2885861",
-  "https://www.mydealz.de/deals/corporate-benefits-samsung-dw70-vollintegrierbarer-geschirrspuler-60-cm-eek-c-2885860",
-  "https://www.mydealz.de/deals/heco-topix-plus-sortimentskoffer-3005-2885859",
-  "https://www.preisjaeger.at/deals/cherry-xtrfy-m64-wireless-ultraleichte-kabellose-gaming-maus-blau-373418",
-  "https://www.preisjaeger.at/deals/mcdondals-eis-mission-2026-keine-tauschborse-373434",
-  "https://www.dealabs.com/bons-plans/machine-a-cafe-compacte-semi-automatique-ninja-luxe-cafe-mini-plus-argent-3475053",
-  "https://www.dealabs.com/bons-plans/billet-vernon-ou-gisors-vers-paris-saint-lazare-a-555eur-des-le-3-decembre-3475052",
-  "https://www.dealabs.com/bons-plans/precommande-rayman-legends-retold-sur-switch-2-3475050",
-  "https://www.dealabs.com/bons-plans/bosch-perceuse-visseuse-sans-fil-universaldrill-18v-60-3475051",
   "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-bonus-de-precommande-sur-xbox-series-xs-dematerialise-3475033",
   "https://www.chollometro.com/ofertas/cross-sandalias-nino-tallas-1920-23242425-y-2526-2097311",
   "https://nl.pepper.com/aanbiedingen/crossover-mac-of-linux-430265",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/emporio-armani-stronger-with-you-powerfully-eau-de-parfum-spray-100ml-tester-5052586",
   "https://www.hotukdeals.com/deals/sensodyne-pronamel-daily-protection-enamel-care-toothpaste-75ml-pack-of-5-ss-ps854ps764-5052585",
   "https://www.hotukdeals.com/deals/sony-50mm-e-mount-f18-lens-5052584",
-  "https://www.hotukdeals.com/deals/longines-hydroconquest-frosted-blue-39mm-automatic-watch-5052582"
+  "https://www.hotukdeals.com/deals/longines-hydroconquest-frosted-blue-39mm-automatic-watch-5052582",
+  "https://www.mydealz.de/deals/bosch-professional-gbh-2-28-f-bohrhammer-880-w-32-j-sds-plus-wechselfutter-bis-28-mm-bohr-o-in-l-boxx-2886167",
+  "https://www.mydealz.de/deals/gigaset-comfort-520a-schnurloses-dect-telefon-mit-anrufbeantworter-freisprechfunktion-komfort-anrufschutz-adressbuch-fur-200-kontakte-2886166",
+  "https://www.dealabs.com/bons-plans/sony-wh-1000xm4c-casque-bluetooth-sans-fil-a-reduction-de-bruit-3475412",
+  "https://www.dealabs.com/bons-plans/adidas-sandale-purechill-3475411",
+  "https://www.chollometro.com/ofertas/piruletas-corazon-tipitin-sabor-cereza-bolsa-de-111-unidades-2097831",
+  "https://www.chollometro.com/ofertas/only-onlharriet-life-loose-pants-wvn-pantalones-modernos-con-ajuste-regular-y-cintura-elastica-mujer-2097827",
+  "https://www.chollometro.com/ofertas/ariel-detergente-liquido-extra-poder-quitamanchas-2a-unidad-80-3eur-2097825",
+  "https://www.hotukdeals.com/deals/rimmel-lasting-finish-8hr-lip-liner-90s-nude-wvoucher-5052591",
+  "https://www.hotukdeals.com/deals/ninja-newopen-box-10-off-plus-extra-20-off-eg-ninja-crispi-pro-xl-ps13679-ninja-slushi-ps12311-2x-ninja-max-blast-ps5039-with-code-5052590",
+  "https://www.hotukdeals.com/deals/festive-5ft-150cm-sovereign-fir-artificial-christmas-tree-ps1600-was-ps3999-save-60-fast-same-day-next-day-delivery-5052589",
+  "https://www.hotukdeals.com/deals/certina-ds-action-diver-titanium-38mm-automatic-diver-5052588",
+  "https://www.hotukdeals.com/deals/the-pasty-ale-treat-hamper-or-the-pasty-cider-treat-hamper-free-next-day-delivery-wcode-5052587"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796044484.4103394,
-  "ebay": 1796045221.6394703
+  "ebay": 1796046145.5579946
  },
  "ebay_seen": {
   "187110721591": 139.1,
