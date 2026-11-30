@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/the-adventures-of-elliot-the-millennium-tales-ps5-2096434",
-  "https://www.chollometro.com/ofertas/chubasquero-kelme-4-colores-disponibles-2096433",
-  "https://www.chollometro.com/ofertas/cronos-the-new-dawn-ps5-2096432",
-  "https://www.chollometro.com/ofertas/collar-doble-gold-2096430",
   "https://www.chollometro.com/ofertas/sega-ages-sonic-puyo-puyo-alex-kidd-phantasy-star-wonder-boy-y-mas-2096431",
   "https://nl.pepper.com/aanbiedingen/25-korting-joe-and-the-juice-430208",
   "https://nl.pepper.com/aanbiedingen/center-parcs-black-friday-2-nachten-all-in-incl-aqua-mundo-toeslagen-va-eur105-2p-eur128-4p-eur159-6p-430207",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/4x-fully-fitted-bridgestone-turanza-t005-tyres-22545-r17-91w-wcode-5052066",
   "https://www.preisjaeger.at/deals/hasbro-das-spiel-des-lebens-brettspiel-fur-die-ganze-familie-fur-2-4-spieler-fur-kinder-ab-8-jahren-373716",
   "https://www.hotukdeals.com/deals/godzilla-1954-4k-digital-5052070",
-  "https://www.hotukdeals.com/deals/arc-raiders-standard-edition-xbox-series-xspc-uk-key-5052069"
+  "https://www.hotukdeals.com/deals/arc-raiders-standard-edition-xbox-series-xspc-uk-key-5052069",
+  "https://www.mydealz.de/deals/amazon-gh-nike-vomero-18-strassenlaufschuh-3-farben-39-495-zalando-2885749",
+  "https://www.hotukdeals.com/deals/the-shadow-warrior-trilogy-ps4ps5-5052073",
+  "https://www.hotukdeals.com/deals/dark-souls-remastered-xbox-one-xbox-series-xs-5052072",
+  "https://www.hotukdeals.com/deals/frostpunk-2-pc-steam-5052071"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796003094.1824608,
-  "ebay": 1796003825.3581
+  "ebay": 1796004748.0952017
  },
  "ebay_seen": {
   "187110721591": 139.1,
