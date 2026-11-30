@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/iometer-smarter-stromzahler-2885412",
-  "https://www.mydealz.de/deals/kolln-haferflocken-netto-bundesweit-2885411",
-  "https://www.mydealz.de/deals/sky-team-brettspiel-at-prime-2885410",
-  "https://www.mydealz.de/deals/schmidt-spiele-dog-deluxe-familienspiel-mit-holzspielbrett-2-6-spieler-ab-8-jahren-30-45-minuten-taktisches-kartenspiel-amazon-prime-2885409",
-  "https://www.dealabs.com/bons-plans/poco-x8-pro-512go12go-ram-3474579",
   "https://www.dealabs.com/bons-plans/outil-multifonction-sans-fil-20v-parkside-pkga-20-li-d2-batterie-chargeur-accessoires-3474570",
   "https://www.dealabs.com/bons-plans/captain-tsubasa-rise-of-new-champions-sur-switch-1i2-dematerialise-3474567",
   "https://www.dealabs.com/bons-plans/celeste-sur-nintendo-switch-1i2-compatible-dematerialise-3474564",
@@ -1558,7 +1553,12 @@
   "https://www.dealabs.com/bons-plans/amd-ryzen-7-9700x-3474914",
   "https://www.hotukdeals.com/deals/estrella-galicia-premium-spanish-lager-10x440ml-cans-abv-47-2-for-ps19-5052010",
   "https://www.hotukdeals.com/deals/guinness-00-alcohol-free-draught-stout-10-x-440ml-cans-clubcard-price-5052009",
-  "https://www.hotukdeals.com/deals/batman-arkham-knight-premium-edition-pc-steam-key-5052008"
+  "https://www.hotukdeals.com/deals/batman-arkham-knight-premium-edition-pc-steam-key-5052008",
+  "https://www.mydealz.de/gutscheine/smart-home-20-rabatt-bei-energieleser-auch-bereits-rabattierte-artikel-2885737",
+  "https://www.dealabs.com/bons-plans/decathlon-10eur-offert-des-100eur-dachat-3474916",
+  "https://nl.pepper.com/aanbiedingen/kruidvat-always-daily-fresh-normal-0-parfum-inlegkruisjes-90-stuks-protect-extra-long-inlegkruisjes-66-stuks-5-voor-eur10-430252",
+  "https://www.hotukdeals.com/deals/contigo-ashland-lite-20-water-bottle-720ml-in-blue-berry-pansy-sake-black-blue-poppy-with-clubcard-5052012",
+  "https://www.hotukdeals.com/deals/nike-mens-air-max-alpha-6gymnastics-shoe-9uk-5052011"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795997175.5546029,
-  "ebay": 1795997918.934778
+  "ebay": 1795998840.7867174
  },
  "ebay_seen": {
   "187110721591": 139.1,
