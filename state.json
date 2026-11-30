@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T18:12:19+00:00"
+   "checked": "2026-11-30T18:46:09+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T18:13:45+00:00"
+   "checked": "2026-11-30T18:46:26+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T18:14:04+00:00"
+   "checked": "2026-11-30T18:46:56+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T18:13:08+00:00"
+   "checked": "2026-11-30T18:47:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T18:14:23+00:00"
+   "checked": "2026-11-30T18:45:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T18:12:56+00:00"
+   "checked": "2026-11-30T18:47:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T18:12:38+00:00"
+   "checked": "2026-11-30T18:45:42+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/baskets-nikeair-force-1-01-light-armyblack-sail-du-40-au-495-3475320",
-  "https://www.dealabs.com/bons-plans/pc-portable-16-gigabyte-aorus-master-16-6zjm6fre64sp-oled-wqxga-240-hzryzen-9-9955hx3d-rtx-5090-32-go-ram-1-to-ssd-120eur-carte-cadeau-3475319",
-  "https://www.dealabs.com/bons-plans/prime-ecouteurs-sans-fil-soundcore-p30i-reduction-de-bruit-42db-autonomie-45h-boitier-support-vendeur-tiers-3475318",
-  "https://www.chollometro.com/ofertas/hollister-cyber-monday-30-en-todo-15-extra-al-comprar-3-articulos-o-mas-2097615",
-  "https://www.chollometro.com/ofertas/nike-pegasus-41-hombre-2097613",
-  "https://www.chollometro.com/ofertas/alcachofa-de-ducha-con-filtro-130-mm-alta-presion-con-6-modos-de-chorro-cabezal-de-ducha-grande-antical-y-ahorro-de-agua-blanco-y-cromado-2097618",
-  "https://www.chollometro.com/ofertas/invigo-color-brilliance-acondicionador-1l-wella-professionals-2097611",
-  "https://www.chollometro.com/ofertas/chaqueta-corta-acolchada-boys-2097616",
-  "https://www.chollometro.com/ofertas/tommy-hilfiger-bt-1985-regular-ls-polo-b-mw0mw42042-polo-ls-hombre-2097607",
-  "https://www.chollometro.com/ofertas/hollister-chaqueta-acolchada-sherpa-feel-good-mujer-2097605",
-  "https://www.chollometro.com/ofertas/robot-aspirador-y-friegasuelos-dreame-l20-ultra-blanco-7000-pa-260-min-autonomia-03-l-mopa-extensible-base-auto-2097601",
-  "https://www.chollometro.com/ofertas/calvin-klein-tote-bag-mujer-webbing-strap-canvas-pequeno-beige-khaki-canvas-talla-unica-24-x-34-x-10-cm-2097614",
-  "https://www.chollometro.com/ofertas/aspirador-escoba-fregador-sin-cable-dreame-hhr30b-2-en-1-300-w-hasta-35-min-autonomia-seco-y-humedo-autolimpieza-2097610",
-  "https://www.chollometro.com/ofertas/reloj-deportivo-gps-garmin-forerunner-965-negrogris-pantalla-amoled-14-bisel-titanio-mapas-23-dias-2097608",
-  "https://www.chollometro.com/ofertas/tommy-impact-100-ml-parfum-para-hombre-tommy-hilfiger-2097604",
   "https://nl.pepper.com/aanbiedingen/bissell-18-v-spotclean-mini-draadloze-vlekkenreiniger-40651-zwart-at-ibood-430327",
   "https://www.hotukdeals.com/deals/philips-led-premium-classic-a60-frosted-light-bulb-2-pack-e27-edison-screw-7w-60w-equivalent-energy-class-e-5052458",
   "https://www.hotukdeals.com/deals/walnut-whips-6-pack-ps2-bm-belle-vale-5052457",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/douglas-laine-spirit-sale-upto-40-off-whisky-rum-gin-vodka-cask-strength-whisky-from-ps3499-5052842",
   "https://www.hotukdeals.com/deals/bosch-wr7dc-spark-plugs-nickel-1-piece-replaces-415-6775-7131-copper-core-nickel-electrode-for-reliable-ignition-5052840",
   "https://www.hotukdeals.com/deals/mylee-nail-varnish-so-many-colours-5052841",
-  "https://www.hotukdeals.com/deals/logitech-casa-pop-up-desk-wireless-keyboard-touchpad-laptop-stand-all-3-colours-ps6999-delivered-at-logitech-5052839"
+  "https://www.hotukdeals.com/deals/logitech-casa-pop-up-desk-wireless-keyboard-touchpad-laptop-stand-all-3-colours-ps6999-delivered-at-logitech-5052839",
+  "https://www.mydealz.de/deals/sony-ps-lx3bt-kabelloser-bluetooth-plattenspieler-2886373",
+  "https://www.preisjaeger.at/deals/black-friday-bei-tommy-hilfiger-bis-zu-50-373167",
+  "https://www.dealabs.com/bons-plans/fc27-sur-switch2-3475617",
+  "https://www.dealabs.com/bons-plans/ulysorange-bleue-tv-55-lg-oled55c64la-oled-c6-165hz-2026-3475616",
+  "https://www.dealabs.com/bons-plans/xbox-manette-sans-fil-noir-carbone-series-xs-one-pc-televiseurs-mobiles-et-plus-amazonfr-jeux-video-3475614",
+  "https://www.chollometro.com/ofertas/jack-wills-conjunto-de-abrigo-impermeable-y-resistente-al-viento-para-mujer-2098241",
+  "https://www.chollometro.com/ofertas/fellowes-alfombrilla-antideslizante-29700-azul-large-2098239",
+  "https://www.chollometro.com/ofertas/disney-stitch-cuadro-brillante-creativo-desde-7-anos-manual-base-robusta-alfileres-y-compartimento-modelo-guiado-motricidad-fina-2098237",
+  "https://www.hotukdeals.com/deals/mrs-crimbles-double-chocolate-macaroons-6-pack-at-heron-foods-guisborough-5052850",
+  "https://www.hotukdeals.com/deals/acer-connect-enduro-m3-5g-portable-wi-fi-6-router-mifi-hotspot-6500mah-nano-sim-ps9998-delivered-at-scan-5052849",
+  "https://www.hotukdeals.com/deals/clinique-3-step-hydration-skincare-gift-set-for-dry-combination-skin-code-extra10-5052848",
+  "https://www.hotukdeals.com/deals/isinwheel-h7pro-comfort-electric-scooter-with-seat-5052847",
+  "https://www.hotukdeals.com/deals/cadbury-biscoff-advent-calendar-5052846",
+  "https://www.hotukdeals.com/deals/2-x-fashionista-barbies-for-ps1050-free-delivery-ps525-each-5052845",
+  "https://www.hotukdeals.com/deals/laughing-cow-spreadable-whipped-cream-cheese-at-heron-foods-guisborough-5052844"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796062321.7069817,
+  "geizhals": 1796064322.684523,
   "ebay": 1796063999.158279
  },
  "ebay_seen": {
