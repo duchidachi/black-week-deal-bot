@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/casquette-lacoste-x-new-era-bleu-ou-blanc-3474586",
-  "https://www.dealabs.com/bons-plans/bonnet-en-polaire-flexfit-pour-lhiver-gxcror-3474585",
-  "https://www.dealabs.com/bons-plans/deal-decouverte-gmktec-neo-x1-pro-gaming-pc-ryzen-9-9955hx3d-rtx-5070-32gb-ddr5-2tb-ssd-3474584",
-  "https://www.dealabs.com/bons-plans/console-portable-retro-mad-monkey-300-jeux-rechargeable-batterie-incluse-3474580",
-  "https://www.dealabs.com/bons-plans/multiprise-tronic-6-prises-a-interrupteurs-individuels-general-3680-w-3474583",
   "https://www.chollometro.com/ofertas/bosch-4x-set-de-brocas-expert-hex-9-multi-construction-2096422",
   "https://www.chollometro.com/ofertas/xiaomi-redmi-note-17-pro-max-5g-por-35353eur-en-aliexpress-31353eur-con-paypal-40eur-2096421",
   "https://www.chollometro.com/ofertas/pack-raton-ergonomico-inalambrico-logitech-mx-vertical-alfombrilla-studio-series-2096419",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/call-of-duty-modern-warfare-2-campaign-remastered-ps4-5052032",
   "https://www.hotukdeals.com/deals/tesco-baby-plum-tomatoes-300g-clubcard-price-5052031",
   "https://www.hotukdeals.com/deals/no-thing-ps4-5052030",
-  "https://www.hotukdeals.com/deals/tesco-finest-baby-potatoes-750g-clubcard-price-5052029"
+  "https://www.hotukdeals.com/deals/tesco-finest-baby-potatoes-750g-clubcard-price-5052029",
+  "https://www.dealabs.com/bons-plans/calendrier-de-lavent-survival-24-outils-outdoor-edc-3474924",
+  "https://www.hotukdeals.com/deals/the-only-cure-freud-and-the-neuroscience-of-mental-healing-kindle-edition-5052038",
+  "https://www.hotukdeals.com/deals/redout-lightspeed-edition-xbox-one-xbox-series-xs-5052036",
+  "https://www.hotukdeals.com/deals/tesco-honeydew-melon-clubcard-price-5052035",
+  "https://www.hotukdeals.com/deals/zombi-ps4-5052034"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795999155.6101065,
-  "ebay": 1795999888.1052873
+  "ebay": 1796000811.6635437
  },
  "ebay_seen": {
   "187110721591": 139.1,
