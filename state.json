@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/funkwetterstation-2885423",
-  "https://www.mydealz.de/deals/ravensburger-weltreise-familienspiel-fur-2-6-spieler-ab-8-jahren-30-45-minuten-173-stadtekarten-wurfellaufspiel-mit-taktik-wissen-2885421",
-  "https://www.mydealz.de/deals/dmde-sanostol-21-gratis-omega-3-barchen-60-st-gratis-ab-2-produkten-zb-3-dosen-ab-1190eur-abholpreis-sonst-495eur-vsk-2885422",
-  "https://www.mydealz.de/deals/sheepworld-zaubersocken-adventskalender-fur-sie-oder-ihn-2089eur-fullartikel-newsletter-2885420",
-  "https://www.mydealz.de/deals/nintendo-eshop-darksiders-warmastered-edition-599eur-nintendo-switch-zaf-518eur-2885419",
-  "https://www.mydealz.de/deals/edeka-kids-gutscheingold-25eur-zusatzl-20fach-payback-punkte-2885418",
-  "https://www.mydealz.de/deals/7-wonders-strategisches-kennerspiel-fur-3-7-spieler-ab-10-jahren-ca-30-minuten-deutsch-kennerspiel-des-jahres-2011-amazon-prime-2885417",
   "https://www.mydealz.de/deals/sega-ages-out-run-virtua-racing-g-loc-sonic-2-columns-ii-fantasy-zone-uvm-je209eur-nintendo-switch-nintendo-eshop-2885416",
   "https://www.dealabs.com/bons-plans/volant-logitech-g923-shifter-cadea-3474582",
   "https://www.dealabs.com/bons-plans/gxtrust-forta-casque-ps5-licence-officielle-pour-playstation-5-noir-pilotes-de-50-mm-arceau-reglable-cable-de-12-m-3474581",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/journey-ps4-5052016",
   "https://www.hotukdeals.com/deals/samsung-qe100qn80huxxu-100-inch-neo-qled-4k-ultra-hd-smart-tv-5052015",
   "https://www.hotukdeals.com/deals/devil-may-cry-5-devil-hunter-edition-nintendo-switch-2-5052014",
-  "https://www.hotukdeals.com/deals/dead-island-2-dead-island-series-bundle-inc-di-2-ultimate-di-riptide-definitive-di-defintive-ps4-ps5-5052013"
+  "https://www.hotukdeals.com/deals/dead-island-2-dead-island-series-bundle-inc-di-2-ultimate-di-riptide-definitive-di-defintive-ps4-ps5-5052013",
+  "https://www.mydealz.de/deals/final-fantasy-vii-rebirth-899eur-ps5-playstation-5-psn-store-2885741",
+  "https://www.mydealz.de/deals/hogwarts-legacy-digital-deluxe-edition-849eur-ps4-ps5-ps5-pro-optimiert-playstation-5-psn-store-2885740",
+  "https://www.mydealz.de/deals/tomb-raider-definitive-survivor-trilogy-499eur-3-spiele-alle-dlcs-ps4-playstation-4-psn-store-2885739",
+  "https://www.hotukdeals.com/deals/cyber-monday-sale-extra-20-off-ps50-spend-free-delivery-for-members-5052026",
+  "https://www.hotukdeals.com/deals/blink-outdoor-4-camera-with-free-blink-wired-doorbell-2k-newest-gen-sync-module-core-included-5052025",
+  "https://www.hotukdeals.com/deals/tesco-brown-onions-1kg-clubcard-5052024",
+  "https://www.hotukdeals.com/deals/dying-light-2-stay-human-digital-extras-edition-ps5-5052023"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1795999155.6101065,
-  "ebay": 1795998840.7867174
+  "ebay": 1795999888.1052873
  },
  "ebay_seen": {
   "187110721591": 139.1,
