@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/logitech-slim-solar-business-tastatur-qwertz-layout-graphit-373689",
-  "https://www.dealabs.com/bons-plans/nakd-protein-cacao-noisette-raw-barres-16-x-45g-via-prevoyez-et-economisez-3474606",
   "https://www.dealabs.com/bons-plans/montre-automatique-seiko-presage-cocktail-blue-moon-srpb41j1-40mm-3474612",
   "https://www.dealabs.com/bons-plans/trotinette-electrique-segway-ninebot-max-g3-e-3474611",
   "https://www.dealabs.com/bons-plans/liseuse-vivlio-inkpad-4-noire-grise-3474609",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/resident-evil-village-gold-edition-vr-for-playstation-5-psvr2-physical-media-5052090",
   "https://www.hotukdeals.com/deals/k-pop-fashion-doll-mina-with-accessories-5052091",
   "https://www.mydealz.de/deals/regional-gunstig-tanken-2885758",
-  "https://www.hotukdeals.com/deals/panda-hybrid-memory-foam-bamboo-pillow-5052092"
+  "https://www.hotukdeals.com/deals/panda-hybrid-memory-foam-bamboo-pillow-5052092",
+  "https://www.hotukdeals.com/deals/honor-watch-x5i-smart-watch-197-amoled-display-bluetooth-calling-21-day-battery-life-heart-rate-spo2-monitoring-black-or-white-5052096",
+  "https://www.hotukdeals.com/deals/yi-yi-2000-4k-to-buy-5052094"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796010965.4717877,
-  "ebay": 1796011706.5121293
+  "ebay": 1796012628.4991195
  },
  "ebay_seen": {
   "187110721591": 139.1,
