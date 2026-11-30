@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T06:08:49+00:00"
+   "checked": "2026-11-30T06:42:10+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T06:09:04+00:00"
+   "checked": "2026-11-30T06:41:04+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T06:09:22+00:00"
+   "checked": "2026-11-30T06:41:50+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T06:08:30+00:00"
+   "checked": "2026-11-30T06:42:44+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T06:08:13+00:00"
+   "checked": "2026-11-30T06:42:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T06:09:42+00:00"
+   "checked": "2026-11-30T06:41:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T06:07:54+00:00"
+   "checked": "2026-11-30T06:41:22+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/inglesina-day-bag-bolsa-unisex-adulto-dumbo-caramel-2096540",
-  "https://www.mydealz.de/deals/attack-shark-x3-49g-ultralight-mouse-2885502",
-  "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-le-jeu-nintendo-switch-sports-resort-via-14106eur-en-bons-dachats-leclerc-niort-mendes-79-3474669",
-  "https://www.chollometro.com/ofertas/tefal-ingenio-jordi-cruz-juego-de-sartenes-de-3-piezas-con-mango-extraible-22-y-26-cm-2096554",
-  "https://www.chollometro.com/ofertas/lavazza-espresso-maestro-ristretto-30-capsulas-cafe-compatibles-nespresso-2096553",
-  "https://www.chollometro.com/ofertas/grupo-erik-bloc-de-notas-adhesivas-snoopy-2096552",
-  "https://www.chollometro.com/ofertas/absolum-nintendo-switch-2096551",
-  "https://www.hotukdeals.com/deals/good-nite-double-sided-flannel-and-sherpa-fleece-throw-blanket-130-x-150cm-sage-green-5051768",
-  "https://www.mydealz.de/deals/lego-icons-spongebob-bikini-bottom-11386-12745-euro-bei-muller-durch-corporate-benefits-moglich-amazonmuller-2885506",
-  "https://www.mydealz.de/deals/liebeskind-berlin-umhangetasche-clarice-m-i-schultertasche-leder-damen-2885503",
-  "https://www.mydealz.de/deals/hyperx-cloud-ii-rot-u-schwarz-klassiker-gaming-headset-hp-2885504",
-  "https://www.dealabs.com/bons-plans/sonde-de-calibration-calibrite-display-pro-hl-via-coupon-3474671",
-  "https://www.dealabs.com/bons-plans/dji-osmo-pocket-4p-vlog-combo-3474668",
   "https://www.hotukdeals.com/deals/gtr-gaming-desktop-pc-amd-ryzen-7-7800x3d-rtx-5060-ti-8gb-32gb-ddr5-5600mhz-1tb-nvme-ssd-600w-80-bronze-psu-argb-case-5051769",
   "https://www.mydealz.de/deals/office-partner-playox-remington-s8648-coconut-therapy-glatteisen-mit-hitzesensor-fur-2589-eur-inkl-versand-mit-bw16-2885508",
   "https://www.mydealz.de/deals/poc-auric-cut-multi-impact-ski-und-snowboardhelm-mit-multi-impact-epp-2885505",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/postquam-professional-secreto-antiedad-rejuvenecedor-facial-sin-especificar-2097184",
   "https://www.chollometro.com/ofertas/jean-paul-gaultier-la-favorite-eau-de-parfum-para-mujer-100-ml-2097182",
   "https://www.chollometro.com/ofertas/gigabyte-ud1000gm-pg5-v2-fuente-de-alimentacion-1000w-atx-31-pcie-51-80-gold-full-modular-2097180",
-  "https://www.hotukdeals.com/deals/belkin-boostcharge-pro-50w-2-port-usb-c-plug-dual-port-gan-charger-with-code-via-amazon-haul-5052137"
+  "https://www.hotukdeals.com/deals/belkin-boostcharge-pro-50w-2-port-usb-c-plug-dual-port-gan-charger-with-code-via-amazon-haul-5052137",
+  "https://www.preisjaeger.at/deals/5-bei-amazon-mit-10x-payback-punkten-373733",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-version-physique-via-50eur-sur-carte-fidelite-3474965",
+  "https://www.dealabs.com/bons-plans/persona-3-portable-sur-nintendo-switch-1-et-2-dematerialise-3474979",
+  "https://www.dealabs.com/bons-plans/valise-moyenne-a-roulettes-78l-67-x-355-x-30-cm-eastpak-tranverz-m-3474963",
+  "https://www.dealabs.com/bons-plans/nettoyeur-pour-moquettes-et-tapis-bissell-spotclean-auto-pro-select-3730n-3474961",
+  "https://www.dealabs.com/bons-plans/nike-mercurial-superfly-10-elite-ag-pro-a-13999-eur-50-3474958",
+  "https://www.dealabs.com/bons-plans/ultimate-ears-wonderboom-play-enceinte-bluetooth-portable-et-etanche-3474978",
+  "https://www.chollometro.com/ofertas/ugreen-finetrack-2-smart-finder-diseno-futbol-soporte-ios-negro-2097197",
+  "https://www.chollometro.com/ofertas/secador-profesional-taurus-digital-force-protect-1600-w-2-velocidades-ionico-2495-en-lugar-de-8400-puntos-2097195",
+  "https://www.chollometro.com/ofertas/taurus-robot-750-easy-inox-2097194",
+  "https://www.chollometro.com/ofertas/asus-chromebook-cm1505-156-laptop-full-hd-mediatek-kompanio-540-4gb-ram-raton-y-funda-3-meses-google-ai-pro-youtube-premium-lite-y-5tb-2097193",
+  "https://www.chollometro.com/ofertas/casio-g-shock-reloj-analogico-digital-2097191",
+  "https://nl.pepper.com/aanbiedingen/redbull-11-ah-online-430261"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796018854.4700167,
+  "geizhals": 1796020836.1923518,
   "ebay": 1796020521.8832328
  },
  "ebay_seen": {
