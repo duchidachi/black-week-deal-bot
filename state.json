@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/suances-hotel-con-desayuno-por-27eur-noche-por-persona-diciembre-marzo-2097630",
-  "https://www.chollometro.com/ofertas/ventilador-nzxt-f120-rgb-rf-r12sf-w1-iluminacion-rgb-y-refrigeracion-silenciosa-individual-2097629",
-  "https://www.chollometro.com/ofertas/creatina-excell-100-creapure-en-polvo-2097627",
-  "https://www.hotukdeals.com/deals/subway-frost-and-found-advent-treats-5052459",
-  "https://www.hotukdeals.com/deals/cyber-monday-2-for-1-voucher-simply-spa-overnight-stay-2-for-1-now-just-ps24900per-couple-5052454",
-  "https://www.mydealz.de/deals/gigabyte-x870e-aorus-pro-x3d-mainboard-mit-ddr5-und-usb4-2886066",
-  "https://www.mydealz.de/deals/cbox-futurama-planet-express-gebaude-inkl-raumschiff-bwr108-mit-originalverpackung-2574-klemmbausteine-aliexpress-2862950",
-  "https://www.mydealz.de/deals/sammeldeal-mediamarkt-angebote-furs-fahrrad-zb-sigma-blaze-rucklicht-fur-17eur-oder-fischer-18l-gepacktasche-fur-10eur-2886061",
-  "https://www.mydealz.de/deals/mediamarkt-saturn-avm-fritzbox-5690-pro-wi-fi-7-dsl-glasfaser-fur-329-eur-2886016",
-  "https://www.mydealz.de/deals/control-resonant-steam-key-pc-bei-eneba-uber-paypal-pay-later-fur-2886065",
-  "https://www.mydealz.de/deals/inpresan-hygienespuler-15-liter-frei-von-farb-und-duftstoffen-waschdesinfektion-fur-hygienisch-reine-wasche-spar-abo-prime-2886064",
-  "https://www.mydealz.de/deals/schmidt-spiele-paletti-spaghetti-aktions-gesellschaftsspiel-fur-kinder-und-erwachsene-ab-4-jahren-2-4-spieler-ca-10-minuten-spielzeit-2886063",
-  "https://www.mydealz.de/deals/emino-w12-umkehrosmose-wasserspender-mit-heisswasserfunktion-fur-139-eur-inkl-versand-89-eur-mit-filterabo-2886062",
   "https://www.mydealz.de/deals/10-auf-wunschgutschein-bei-rewe-und-tankstellen-in-kolnmunchen-2886060",
   "https://www.dealabs.com/bons-plans/michelin-chandelles-a-cremaillere-2t-lot-de-2-3475332",
   "https://www.dealabs.com/bons-plans/pc-portable-lenovo-82xq01x5fr-156-full-hd-amd-ryzen-5-40-8-go-ram-512-go-ssd-3475334",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/lego-botanicals-woodland-mushrooms-11505-5052854",
   "https://www.hotukdeals.com/deals/jbl-quantum-910-wireless-910p-gaming-headset-anc-spatial-audio-with-head-tracking-ps9999-delivered-at-jbl-5052853",
   "https://www.hotukdeals.com/deals/surya-cut-okra-300g-clubcard-5052852",
-  "https://www.hotukdeals.com/deals/levis-mens-polo-shirt-black-only-5052851"
+  "https://www.hotukdeals.com/deals/levis-mens-polo-shirt-black-only-5052851",
+  "https://www.mydealz.de/deals/earfun-clip-open-ear-bluetooth-kopfhorerclip-on-earbuds-40-std-laufzeit-mit-case-silbergrau-weiss-2886382",
+  "https://www.mydealz.de/deals/lego-star-wars-kampfdroide-mit-stap-75428-fur-9099-euro-teilexklusives-set-eol-122026-lego-2886380",
+  "https://www.mydealz.de/deals/beurer-po-30-pulsoximeter-2886379",
+  "https://www.dealabs.com/bons-plans/dji-lito-x1-drone-4k-pour-debutants-capteur-113-detection-dobstacles-3475619",
+  "https://www.chollometro.com/ofertas/two-point-campus-enrolment-edition-ps5-2098253",
+  "https://www.chollometro.com/ofertas/freidora-de-aire-cecotec-cecofry-advance-9000-window-9-l-bombilla-inteligente-2098251",
+  "https://www.chollometro.com/ofertas/robot-aspirador-y-fregasuelos-irobot-roomba-415-combo-base-autowash-navegacion-lidar-20000pa-pack-de-3-bolsas-2098249",
+  "https://www.chollometro.com/ofertas/recopilacion-calendarios-adviento-2026-one-piece-harry-potter-milka-marvel-cervezas-disney-maquillaje-herramientas-hasta-61-2098248",
+  "https://www.chollometro.com/ofertas/robot-aspirador-y-fregasuelos-conga-m10-navegacion-giroscopica-2000-pa-app-y-bajo-perfil-2098246",
+  "https://www.hotukdeals.com/deals/kids-3-pairs-nike-socks-5052860",
+  "https://www.hotukdeals.com/deals/gucci-intense-oud-edp-90ml-5052859",
+  "https://www.hotukdeals.com/deals/ghost-fragrances-goody-bag-gift-set-5-x-10ml-mini-perfume-collection-ss-ps1899-5052858",
+  "https://www.hotukdeals.com/deals/fire-emblem-fortunes-weave-nintendo-switch-2-game-sold-by-thegamecollection-ps3870-wsign-up-paypal-ps43-wsign-up-only-5052855"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796064322.684523,
-  "ebay": 1796063999.158279
+  "ebay": 1796065062.9194615
  },
  "ebay_seen": {
   "187110721591": 139.1,
