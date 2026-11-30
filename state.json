@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pgytech-createmate-mini-lector-tarjetas-sdmicro-sd-usb-31-rapido-blanco-2097539",
-  "https://www.chollometro.com/ofertas/estadio-turbo-champs-laliga-versus-2097542",
-  "https://www.chollometro.com/ofertas/puma-sudadera-con-capucha-essentials-no-1-logo-mujer-2097537",
-  "https://www.chollometro.com/ofertas/2-packs-1906-reserva-especial-cerveza-lager-extra-frigopack-10-latas-x-33-cl-maltas-tostadas-lupulo-perle-hallertau-2097535",
-  "https://www.chollometro.com/ofertas/apple-airpods-5-con-estuche-de-carga-inalambrica-2097540",
-  "https://www.chollometro.com/ofertas/blink-outdoor-4-camara-con-blink-videotimbre-2k-2097538",
-  "https://nl.pepper.com/aanbiedingen/hisense-rgb-miniled-75ur9s-2026-gratis-s6s-roamview-twv-eur-1199-430317",
-  "https://nl.pepper.com/aanbiedingen/trekpleister-lokaal-alle-sint-snoep-chocolade-11-gratis-430316",
   "https://nl.pepper.com/aanbiedingen/fastrider-hybride-dubbele-fietstas-26-l-430315",
   "https://www.hotukdeals.com/deals/robocop-rogue-city-xbox-series-xs-sold-by-x-games-store-w-code-5052404",
   "https://www.hotukdeals.com/deals/asics-gel-sonoma-8-mens-trail-running-shoes-foggy-tealocean-haze-sizes-6-13-wcode-5052403",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/36-bottles-carex-cherry-on-top-antibacterial-handwash-ps1998-or-ps1591-subscribe-and-save-no-ruch-delivery-5052784",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-earbuds-2nd-gen-refurbished-3-colours-5052783",
   "https://www.hotukdeals.com/deals/barton-1792-bottled-in-bond-50-abv-70cl-ps3650-full-proof-625-70cl-cask-strength-bourbon-5052781",
-  "https://www.hotukdeals.com/deals/elemis-glow-priming-moisturiser-5052780"
+  "https://www.hotukdeals.com/deals/elemis-glow-priming-moisturiser-5052780",
+  "https://www.mydealz.de/deals/apple-iphone-air-5g-256gb-himmelblau-2886331",
+  "https://www.preisjaeger.at/gutschein/peekcloppenburg-20-auf-herbstwinter-styles-ab-129eur-kostenloser-versand-371983",
+  "https://www.dealabs.com/bons-plans/adidas-adizero-3475562",
+  "https://www.dealabs.com/bons-plans/imprimante-multifonctions-epson-ecotank-et-2922-noir-avec-odr-epson-3475558",
+  "https://www.dealabs.com/bons-plans/paire-denceintes-bibliotheque-focal-aria-evo-x-n1-toutes-finitions-3475557",
+  "https://www.hotukdeals.com/deals/candy-kittens-loves-choriza-may-gourmet-vegan-gummy-sweets-140g-bags-instore-grimsby-5052789",
+  "https://www.hotukdeals.com/deals/lego-f1-aston-martin-77245-5052788",
+  "https://www.hotukdeals.com/deals/kleenex-balsam-facial-tissues-multipack-12-tissue-boxes-balm-tissues-protect-and-soothe-your-nose-when-youve-got-a-cold-balmcare-5052787"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796058365.8591955,
-  "ebay": 1796058046.6247342
+  "ebay": 1796059104.2917447
  },
  "ebay_seen": {
   "187110721591": 139.1,
