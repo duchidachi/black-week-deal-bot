@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/salero-farm-house-dcasa-con-tapa-de-aspecto-madera-y-diseno-rustico-2096571",
-  "https://www.chollometro.com/ofertas/skechers-mujer-bobs-squad-chaos-current-muse-sin-cordones-2096570",
-  "https://www.chollometro.com/ofertas/mr-wonderful-libreta-a5-de-peluche-con-bolsillo-lazy-osito-160-paginas-fsc-con-extras-2096569",
-  "https://www.chollometro.com/ofertas/calvin-klein-ss-standard-logo-30s-crewnk-tee-lv04ld230g-camisetas-hombre-pack-de-1-2096568",
   "https://www.chollometro.com/ofertas/juego-de-2-tazas-mug-coleccion-dcasa-si-yo-fuera-tu-350-ml-con-caja-regalo-2096567",
   "https://www.chollometro.com/ofertas/mr-wonderful-boli-con-luz-erizo-2096566",
   "https://www.chollometro.com/ofertas/smartfil-pla-basic-varios-colores-2096562",
@@ -1558,7 +1554,11 @@
   "https://nl.pepper.com/aanbiedingen/black-friday-sale-70-bijv-vitamine-d-veel-meer-at-holland-barret-427582",
   "https://www.hotukdeals.com/deals/wilson-padel-rush-100-paddle-3-balls-5052140",
   "https://www.hotukdeals.com/deals/adidas-hoop-classic-cheapest-price-all-year-65-off-5052139",
-  "https://www.hotukdeals.com/deals/eufy-c220-2k-pan-tilt-smart-indoor-camera-5052138"
+  "https://www.hotukdeals.com/deals/eufy-c220-2k-pan-tilt-smart-indoor-camera-5052138",
+  "https://www.mydealz.de/deals/cybermonday-crossover-linux-und-macos-reduziert-crossover-1850eur-crossover-lifetime-33880-eur-2885803",
+  "https://www.mydealz.de/deals/pepsi-cola-regular-oder-zero-125-liter-fur-69-cent-norma-ggf-lokal-2885802",
+  "https://nl.pepper.com/aanbiedingen/bose-soundlink-flex-2e-generatie-bluetooth-53-ip67-12-uur-accuduur-zandsteen-425914",
+  "https://www.hotukdeals.com/deals/amazon-blue-disposable-nitrile-gloves-powder-free-latex-free-size-s-m-l-pack-of-100-buy-4-for-ps301-ss-no-rush-del-5052141"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796020836.1923518,
-  "ebay": 1796020521.8832328
+  "ebay": 1796021571.526025
  },
  "ebay_seen": {
   "187110721591": 139.1,
