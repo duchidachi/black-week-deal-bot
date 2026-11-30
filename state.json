@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/tinykin-3475429",
-  "https://www.dealabs.com/bons-plans/xenoblade-chronicles-3-nintendo-switch-2-edition-3475428",
-  "https://www.chollometro.com/ofertas/robot-de-cocina-kenwood-titanium-chef-baker-kvc85-por-34190eur-2097872",
-  "https://nl.pepper.com/aanbiedingen/iron-maiden-west-ham-united-voetbalshirt-imfc-430362",
-  "https://nl.pepper.com/aanbiedingen/jack-jones-jjeorganic-heren-t-shirt-3-pack-430361",
-  "https://nl.pepper.com/aanbiedingen/seepje-shampoo-hydrate-and-nourish-8-x-300-ml-430360",
   "https://nl.pepper.com/aanbiedingen/babyliss-st484e-stijltang-at-mediamarkt-430359",
   "https://www.hotukdeals.com/deals/codnida-5mp-security-wifi-outdoor-camera-with-245ghz-360-pantilt-cctv-house-security-camera-with-auto-tracking-pir-human-detection-5052605",
   "https://www.hotukdeals.com/deals/numatic-nrv240-11-henry-commercial-plug-dry-cylinder-vacuum-cleaner-110v-9l-red-5052603",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/aripods-5-3475731",
   "https://www.hotukdeals.com/deals/wangmazi-stainless-steel-kitchen-knife-with-rust-resistant-sharp-hammered-black-blade-5053035",
   "https://www.hotukdeals.com/deals/amazonbasics-microfibre-cleaning-cloths-pack-of-24-5053034",
-  "https://www.hotukdeals.com/deals/milroys-of-soho-20-off-everything-black-friday-edradour-10-year-old-2016-sauternes-ps4692-ardnamurchan-10-year-old-ps4928-5053031"
+  "https://www.hotukdeals.com/deals/milroys-of-soho-20-off-everything-black-friday-edradour-10-year-old-2016-sauternes-ps4692-ardnamurchan-10-year-old-ps4928-5053031",
+  "https://www.mydealz.de/deals/verfugbarkeitsdeal-brettspiele-diverse-adventskalender-aktionen-2886481",
+  "https://www.mydealz.de/deals/lidl-dr-oetker-die-ofenfrische-und-tradizionale-pizza-385-415g-fur-169eur-179eur-ohne-app-mit-lidl-plus-0712-1212-2886480",
+  "https://www.dealabs.com/bons-plans/orico-enceinte-bluetooth-portable-avec-radio-fm-5-modes-de-lecture-speaker-3475733",
+  "https://www.dealabs.com/bons-plans/skechers-mens-glide-step-v-runners-3475732",
+  "https://www.hotukdeals.com/deals/genuine-harley-davidson-santa-christmas-ball-ornament-5053037",
+  "https://www.hotukdeals.com/deals/return-flights-from-london-gatwick-lgw-to-hong-kong-hkg-from-ps326-may-dates-checked-bag-hand-luggage-incl-5053036"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796077657.786122,
-  "ebay": 1796078263.4395216
+  "ebay": 1796079185.7708774
  },
  "ebay_seen": {
   "187110721591": 139.1,
