@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/tv-rgb-mini-led-65-lg-65mrgb87b6b-uhd-4k-2097844",
-  "https://www.chollometro.com/ofertas/new-balance-fresh-foam-x-evoz-v4-gore-tex-2097835",
-  "https://nl.pepper.com/aanbiedingen/wago-klemmen-430355",
-  "https://www.hotukdeals.com/deals/another-code-10-off-favorina-automatic-50-chance-to-win-free-sweet-bakery-item-5-chance-of-ps5-coupon-apply-code-on-lidl-plus-app-5052597",
   "https://www.hotukdeals.com/deals/lenovo-loq-15irx9-gaming-laptop-156-fhd-intel-core-i5-13450hx-geforce-rtx-3050-6gb-16gb-ddr5-ram-512gb-pcie-gen4-ssd-windows-11-home-5052595",
   "https://www.mydealz.de/deals/yankee-candle-weihnachtsduftkerzen-adventskalender-2874240",
   "https://www.mydealz.de/deals/bestsecretadidas-woven-firebird-trainingshose-2886180",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/clutch-hydraulic-regulator-hyundai-i30-kia-ceed-5053024",
   "https://www.hotukdeals.com/deals/k-bromberg-sweet-regret-a-second-chance-single-mom-rockstar-romance-backstage-pass-book-1-kindle-edition-5053023",
   "https://www.hotukdeals.com/deals/the-north-face-jester-crossbody-23ltr-ps2219-wvoucher-5053022",
-  "https://www.hotukdeals.com/deals/spirits-cyber-monday-sale-elijah-craig-ps2190-glenrothes-10-year-old-ps2990-bourbon-rum-5053020"
+  "https://www.hotukdeals.com/deals/spirits-cyber-monday-sale-elijah-craig-ps2190-glenrothes-10-year-old-ps2990-bourbon-rum-5053020",
+  "https://www.mydealz.de/deals/joybuy-ajmal-amber-wood-noir-eau-de-parfum-100ml-grosser-flakon-fur-5099-eur-inkl-express-versand-2886473",
+  "https://www.dealabs.com/bons-plans/designer-flavour-powder-chocolat-blanc-3475726",
+  "https://www.dealabs.com/bons-plans/offre-speciale-black-friday-panneaux-acoustiques-3d-en-chene-gris-lot-de-4-30x60-cm-panneaux-muraux-insonorisants-3475724",
+  "https://www.dealabs.com/bons-plans/billets-bon-plan-dates-adulte-1-parc-sur-une-selection-de-date-ex-les-mardi-jeudi-et-dimanche-pendant-les-vacances-dhiver-3475723"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796075812.9789166,
-  "ebay": 1796076419.7431328
+  "ebay": 1796077343.7396128
  },
  "ebay_seen": {
   "187110721591": 139.1,
