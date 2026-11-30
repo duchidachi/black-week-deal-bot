@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/wmf-wmf-ultimate-black-messer-set-3-teilig-3201112336-made-in-germany-diamond-cut-fur-299eur-inkl-versand-2885457",
-  "https://www.dealabs.com/bons-plans/fury-beast-16go-2x8go-ddr5-5200mhz-3474624",
-  "https://www.dealabs.com/bons-plans/huile-moteur-10w40-5l-3474622",
-  "https://www.chollometro.com/ofertas/cadena-perpetua-4k-uhd-blu-ray-con-frank-darabont-director-tim-robbins-actor-morgan-freeman-actor-2096476",
-  "https://www.chollometro.com/ofertas/nomad-megalobox-2a-temporadablu-ray-2096475",
-  "https://www.chollometro.com/ofertas/arenero-infantil-con-porche-madera-uv50-con-ruedas-2096474",
-  "https://www.chollometro.com/ofertas/jack-jones-jjkendrick-sweat-hood-jjkendrick-sudadera-con-capucha-hombre-2096473",
   "https://www.chollometro.com/ofertas/arenero-de-madera-cuadrado-119cm-2096470",
   "https://www.chollometro.com/ofertas/cuando-el-rio-crece-blu-ray-mel-gibson-2096469",
   "https://www.chollometro.com/ofertas/samsung-galaxy-z-flip8-5g-12-gb-256-gb-grafito-plegable-con-exynos-2600-y-pantalla-exterior-de-41-2096468",
@@ -1558,7 +1551,14 @@
   "https://www.preisjaeger.at/deals/eis-deluxe-adventkalender-2-gratis-tagestips-6-gratis-klassiker-373349",
   "https://www.dealabs.com/bons-plans/machine-expresso-broyeur-delonghi-magnifica-s-ecam22140b-4-recettes-noir-3474962",
   "https://www.dealabs.com/bons-plans/sac-a-dos-cabine-american-tourister-take2cabin-40-x-20-x-25-cm-special-ryanair-sous-siege-en-gris-fonce-3474960",
-  "https://www.hotukdeals.com/deals/tcl-cp1210wa0-10kg6kg-1200-spin-freestanding-washer-dryer-white-ae-energy-rated-smart-dd-motor-2-year-warranty-with-coupon-5052110"
+  "https://www.hotukdeals.com/deals/tcl-cp1210wa0-10kg6kg-1200-spin-freestanding-washer-dryer-white-ae-energy-rated-smart-dd-motor-2-year-warranty-with-coupon-5052110",
+  "https://www.mydealz.de/deals/macos-windows-mole-cleaner-2885776",
+  "https://www.mydealz.de/deals/philips-i9000-prestige-ultra-xp940511-nass-trockenrasierer-skiniq-pro-liftcut-reiseset-fur-20499-eur-inkl-versand-proshop-2885777",
+  "https://www.mydealz.de/deals/tommy-hilfiger-sammeldeal-tommy-jeans-straight-jeans-tommy-jeans-terry-hoody-tommy-hilfiger-quarter-zip-sweatshirt-2851173",
+  "https://www.mydealz.de/deals/geeetech-pla-3d-druck-filament-10-kg-ab-612-eurkg-matte-pla-silk-pla-und-weitere-varianten-fur-die-meisten-fdm-drucker-geeignet-2885775",
+  "https://www.mydealz.de/deals/wellensteyn-black-x-wasserdichter-winterparka-l-bis-3xl-2885774",
+  "https://www.mydealz.de/deals/bedsure-kuscheldecke-flauschige-kunstfelldecke-130x150-2885773",
+  "https://www.hotukdeals.com/deals/adidas-mens-supernova-ease-2-gore-tex-waterproof-running-shoes-size-6-135-ps4758-wgift-card-checkout-price-5052111"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796016875.2359982,
-  "ebay": 1796016559.0042188
+  "ebay": 1796017616.77824
  },
  "ebay_seen": {
   "187110721591": 139.1,
