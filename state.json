@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T07:15:36+00:00"
+   "checked": "2026-11-30T07:48:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T07:14:08+00:00"
+   "checked": "2026-11-30T07:47:14+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T07:13:42+00:00"
+   "checked": "2026-11-30T07:47:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T07:15:18+00:00"
+   "checked": "2026-11-30T07:46:55+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T07:13:56+00:00"
+   "checked": "2026-11-30T07:47:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T07:15:03+00:00"
+   "checked": "2026-11-30T07:47:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T07:14:44+00:00"
+   "checked": "2026-11-30T07:46:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/corrector-2096645",
-  "https://www.chollometro.com/ofertas/tomtoc-360-funda-bandoleras-para-nuevo-16-pulgadas-macbook-pro-m5-promax-a3428-a3429-2026-m4m3m2m1-promax-2024-2096643",
-  "https://www.chollometro.com/ofertas/educa-superpack-princesas-disney-4-en-1-2096642",
-  "https://www.chollometro.com/ofertas/batidora-de-mano-ardes-neo-1000-w-acero-inoxidable-cuatro-cuchillas-de-acero-inoxidable-20-velocidades-y-turbo-hasta-17400-rpm-2096641",
-  "https://www.chollometro.com/ofertas/tv-lg-qned-evo-miniled-ai-65qned86b6b-de-65-4k-144hz-smart-tv-por-666eur-2096640",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-lightweight-water-resistant-packable-hooded-puffer-jacket-dark-olive-size-m-5051815",
-  "https://www.hotukdeals.com/deals/westcott-easy-grip-scissors-3-pieces-turquoise-set-of-3-universal-scissors-with-comfort-grip-5051814",
-  "https://www.hotukdeals.com/deals/yves-saint-laurent-black-opium-eau-de-parfum-refill-100ml-wcode-5051813",
-  "https://www.hotukdeals.com/deals/polly-pocket-resort-roll-away-playset-large-compact-travel-toy-with-4-dolls-1-vehicle-25-accessories-5051812",
-  "https://www.hotukdeals.com/deals/moccamaster-kbg-select-ps207-with-code-quidcotcb-5051810",
-  "https://www.hotukdeals.com/deals/new-thule-go-pack-800202-nylon-60l-travel-roof-box-cargo-duffle-bag-5051807",
-  "https://www.hotukdeals.com/deals/moncler-pour-homme-eau-de-parfum-150ml-ps3299-60ml-ps2999-5051809",
-  "https://www.mydealz.de/deals/clash-of-clans-black-friday-kostenlose-items-2885536",
-  "https://www.dealabs.com/bons-plans/bleu-de-chanel-eau-de-parfum-150-ml-3474722",
-  "https://www.dealabs.com/bons-plans/samsung-z-fold-8-3474719",
   "https://www.chollometro.com/ofertas/govee-torchiere-lampara-de-pie-led-rgbwwic-control-3-zonas-matter-53-de-descuento-envio-y-devolucion-gratis-en-amazon-2096646",
   "https://www.mydealz.de/deals/clash-royale-black-friday-free-items-2885538",
   "https://www.mydealz.de/deals/lego-city-gelber-baggerlader-60480-fur-1850-euro-lieferung-an-dhl-paketshop-alza-2885537",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/coca-cola-51l-stainless-steel-ice-chest-with-bottle-opener-85-can-5052178",
   "https://www.hotukdeals.com/deals/honor-watch-xr5i-smart-watch-sold-by-hontech-with-code-5052177",
   "https://www.hotukdeals.com/deals/mens-franco-lace-navy-trainers-crafted-with-soft-suede-and-breathable-textiles-for-an-authentic-sports-inspired-look-5052151",
-  "https://www.hotukdeals.com/deals/ohfamo-portable-tyre-inflator-air-compressor-150-psi-dual-power-cordless-12v-digital-lcd-display-wcode-by-guoping-y-fba-5052176"
+  "https://www.hotukdeals.com/deals/ohfamo-portable-tyre-inflator-air-compressor-150-psi-dual-power-cordless-12v-digital-lcd-display-wcode-by-guoping-y-fba-5052176",
+  "https://www.mydealz.de/deals/amazon-sennheiser-accentum-plus-wireless-noise-cancelling-headphones-quick-charge-funktion-50-std-akkulaufzeit-2872284",
+  "https://www.preisjaeger.at/deals/final-fantasy-vii-rebirth-899eur-ps5-demo-verfugbar-373736",
+  "https://www.preisjaeger.at/deals/wow-filme-serien-sport-um-28eur-monatlich-373735",
+  "https://www.dealabs.com/bons-plans/grand-theft-auto-v-ps5-gta-v-3475023",
+  "https://www.dealabs.com/bons-plans/lego-city-60470-le-train-express-des-explorateurs-en-arctique-1517-pieces-6-minifigurines-3475021",
+  "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs1030-1tb-m2-nvme-pcie-gen3-3475019",
+  "https://www.dealabs.com/bons-plans/appareil-a-fondue-electrique-8-personnes-severin-avec-caquelon-inox-amovible-protection-antiprojections-et-8-fourchettes-noirinox-3475017",
+  "https://www.chollometro.com/ofertas/chivas-regal-12-anos-whisky-escoces-de-mezcla-con-vaso-de-regalo-700-ml-2097279",
+  "https://www.chollometro.com/cupones/cyber-monday-bicimarket-5-extra-sobre-precios-ya-rebajados-con-el-cupon-5black-solo-hoy-2097278",
+  "https://www.chollometro.com/ofertas/dualsense-wireless-controller-2097276",
+  "https://www.chollometro.com/ofertas/adidas-essentials-lite-down-jacket-tallas-xs-a-2xl-disponible-en-3-colores-2097275",
+  "https://www.hotukdeals.com/deals/turtle-wax-original-liquid-car-wax-hard-shell-shine-500ml-5052184",
+  "https://www.hotukdeals.com/deals/amd-ryzen-9-9950x-pay-with-paypal-ps31672-5052183",
+  "https://www.hotukdeals.com/deals/maldon-sea-salt-flakes-250g-ss-ps206ps195-5052182",
+  "https://www.hotukdeals.com/deals/elf-lash-n-roll-mascara-now-only-ps336-with-voucher-5052181"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796022810.9137347,
+  "geizhals": 1796024780.7258382,
   "ebay": 1796024466.0466008
  },
  "ebay_seen": {
