@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/tamdhu-20-jahre-2006-sansibar-sherry-3102-523-single-malt-scotch-whisky-whiskybase-8645-2885445",
   "https://www.mydealz.de/deals/lidl-tronic-steckdosenleiste-4-fach-mit-usb-a-und-usb-c-anschluss-2885444",
   "https://www.mydealz.de/deals/kosmos-cities-grosse-stadte-grosse-plane-stadtebauspiel-fur-2-4-spieler-ab-10-jahren-ca-45-min-spiel-des-jahres-2025-muller-abholung-2885443",
   "https://www.mydealz.de/deals/cb-fiat-500-laprima-elektro-42kwh-batterie-geschlossen-oder-als-cabrio-2885438",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2885757",
   "https://www.dealabs.com/bons-plans/panasonic-nn-ct57rmepg-combine-4-en-1-27-l-avec-mode-airfryer-inverter-1000-w-gril-1300-w-chaleur-tournante-19-prog-auto-airfryer-3474943",
   "https://www.dealabs.com/bons-plans/ray-ban-meta-gen-2-wayfarer-lunettes-connectees-ia-noir-mat-l-3474945",
-  "https://www.hotukdeals.com/deals/polly-pocket-monster-high-set-5052089"
+  "https://www.hotukdeals.com/deals/polly-pocket-monster-high-set-5052089",
+  "https://www.hotukdeals.com/deals/resident-evil-village-gold-edition-vr-for-playstation-5-psvr2-physical-media-5052090"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796009003.8541138,
-  "ebay": 1796009730.0022843
+  "ebay": 1796010650.3007395
  },
  "ebay_seen": {
   "187110721591": 139.1,
