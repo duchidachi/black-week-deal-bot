@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T19:19:43+00:00"
+   "checked": "2026-11-30T19:52:27+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-11-30T19:20:01+00:00"
+   "checked": "2026-11-30T19:52:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-11-30T19:20:33+00:00"
+   "checked": "2026-11-30T19:53:04+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 319.0,
-   "checked": "2026-11-30T19:18:48+00:00"
+   "checked": "2026-11-30T19:51:40+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-11-30T19:19:29+00:00"
+   "checked": "2026-11-30T19:53:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-11-30T19:19:18+00:00"
+   "checked": "2026-11-30T19:53:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-11-30T19:19:02+00:00"
+   "checked": "2026-11-30T19:51:53+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/instore-only-shokz-open-run-se-bone-conduction-headphones-in-comet-grey-5052480",
-  "https://www.mydealz.de/deals/joybuy-bissell-spotclean-cordless-3681n-kabelloser-teppich-polsterreiniger-18v-li-ion-09l-08l-tanks-35-min-laufzeit-2886094",
-  "https://www.mydealz.de/deals/ugreen-95521-hdmi-21-switch-3-in-1-out-mit-fernbedienung-8k-at-60hz-4k-at-240hz120hz-hdr10-cec-hdcp-23-amazon-prime-2867202",
-  "https://www.mydealz.de/deals/western-digital-black-sn850-1-tb-ssd-pci-express-40-m2-interne-ssd-2886093",
-  "https://www.mydealz.de/deals/amazon-maya-mate-mit-coupon-2886092",
-  "https://www.mydealz.de/deals/lego-star-wars-75075-at-at-2886087",
-  "https://www.mydealz.de/deals/ravensburger-schnappt-hubi-kinderspiel-des-jahres-kooperatives-brettspiel-mit-elektronik-2-4-spieler-ab-5-jahren-amazon-prime-2886090",
   "https://www.mydealz.de/deals/haferdrink-barista-edition-bei-aldi-sud-2886089",
   "https://www.preisjaeger.at/gutschein/decathlon-10-auf-alle-vollpreisartikel-in-der-app-373759",
   "https://www.dealabs.com/bons-plans/montre-connectee-coros-pace-4-3475365",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/playstation5-console-1tb-two-dualsense-wireless-controllers-bundle-19th-december-20th-january-deliver-5052907",
   "https://www.hotukdeals.com/deals/apple-baubles-box-of-4-gold-5052906",
   "https://www.hotukdeals.com/deals/bosch-series-2-smv2htx02g-fully-integrated-dishwasher-60cm-cyber-monday-deal-free-unpack-install-deinstall-haul-away-5052904",
-  "https://www.hotukdeals.com/deals/15-off-mot-and-also-off-servicing-5052897"
+  "https://www.hotukdeals.com/deals/15-off-mot-and-also-off-servicing-5052897",
+  "https://www.mydealz.de/deals/lokal-stuttgart-cmt-2027-fruhbucher-tickets-inkl-vvs-2-eur-zusatzrabatt-mit-adac-code-2886413",
+  "https://www.dealabs.com/bons-plans/selection-de-cadeaux-offerts-sur-elite-dangerous-dematerialise-3475648",
+  "https://www.chollometro.com/ofertas/suidek-sata-m2-adaptadorusb-30-adaptador-de-disco-duro-con-interruptor-de-potencia-para-2535-pulgadas-sata-hdd-ssd-m-key-2098302",
+  "https://www.chollometro.com/ofertas/lavazza-qualita-oro-30-capsulas-compatibles-nespresso-original-con-notas-aromaticas-florales-y-afrutadas-100-arabica-intensidad-8-2098300",
+  "https://nl.pepper.com/kortingscode/ing-new-balance-31-extra-op-sale-430402",
+  "https://www.hotukdeals.com/deals/cenhufo-compatible-with-iphone-16-pro-case-fits-for-magsafe-built-in-glass-screen-protector-with-camera-lens-protector-5052911",
+  "https://www.hotukdeals.com/deals/otterbox-clear-magsafe-case-for-iphone-16-pro-mallard-5052910"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796066311.3772058,
+  "geizhals": 1796068288.2538533,
   "ebay": 1796067969.3601973
  },
  "ebay_seen": {
