@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/5-de-remise-sur-des-jeux-de-societe-doccasion-3476277",
-  "https://www.chollometro.com/ofertas/solgar-vitamina-b12-100-comprimidos-2099279",
-  "https://www.chollometro.com/ofertas/meta-quest-3-3s-juego-vr-forbidden-silenvil-gratis-antes-699-eur-2099278",
-  "https://www.chollometro.com/ofertas/recopilacion-mejores-ofertas-de-ratones-por-cyber-monday-2099277",
-  "https://www.chollometro.com/ofertas/grupo-erik-archivador-4-anillas-spiderman-a4-carpeta-anillas-a4-con-separadores-tapa-dura-banda-elastica-carpetas-archivadoras-2099276",
-  "https://www.hotukdeals.com/deals/lg-75ur78006lk-75-smart-4k-ultra-hd-hdr-led-tv-wcode-sold-by-currys-clearance-5053709",
-  "https://www.hotukdeals.com/deals/ktc-1440p-gaming-monitor-300hz320hz-oc-qhd-27-1ms-fast-ips-144-srgb-hdr400-2xhdmi-21-1xdp-14-sold-by-ktcmonitor-official-fba-5053708",
-  "https://www.mydealz.de/deals/edeka-2-x-jacobs-kronung-rostkaffee-ganze-bohnen-je-449eur-mit-app-und-549eur-ohne-app-500-eur-cashback-beim-kauf-von-2-packungen-2887007",
-  "https://www.mydealz.de/deals/teil-gzg-parodontax-sensodyne-proschmelz-doppelpack-halfte-zuruck-1-gratis-testen-deutschland-osterreich-2887006",
-  "https://www.mydealz.de/deals/znap-slim-wallet-8-karten-munzfach-89-x-15-x-63-cm-bxhxt-rfid-schutz-genarbt-beige-2887005",
-  "https://www.mydealz.de/deals/prime-franzis-synthesizer-bausatz-ohne-loten-ab-14-jahren-67196-2887000",
   "https://www.preisjaeger.at/deals/2x-makita-b-36192-bit-bohrer-set-48-teilig-373828",
   "https://www.dealabs.com/bons-plans/mortal-kombat-1-definitive-edition-sur-ps5-dematerialise-3476286",
   "https://www.dealabs.com/bons-plans/uber-eats-10-chez-bred-banque-populaire-3476282",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/steelseries-arctis-nova-3-usb-c-gaming-headset-for-pc-ps4-ps5-switch-5054060",
   "https://www.hotukdeals.com/deals/16lday-compressor-dehumidifier-for-home-24h-timer-white-5054059",
   "https://www.hotukdeals.com/deals/beats-solo-4-on-ear-headphones-amazon-exclusive-sandstone-5054058",
-  "https://www.hotukdeals.com/deals/nivea-men-time-to-refresh-skincare-gift-set-3-piece-collection-5054057"
+  "https://www.hotukdeals.com/deals/nivea-men-time-to-refresh-skincare-gift-set-3-piece-collection-5054057",
+  "https://www.mydealz.de/deals/sonos-era-100-sl-schwarz-2887330",
+  "https://www.mydealz.de/deals/notebooksbilliger-acer-swift-lite-16-16-wuxga-ips-1610-intel-core-3-n355-8-gb-ram-256-gb-ssd-14-kg-fur-30799-eur-inkl-versand-2887329",
+  "https://www.preisjaeger.at/deals/aeg-7000-akku-staubsauger-ap72ub21am-373827",
+  "https://www.dealabs.com/codes-promo/reduction-de-5eur-joybuy-des-30eur-dachat-3476666",
+  "https://www.dealabs.com/bons-plans/phytoxil-toux-dispositif-medical-soulage-la-toux-seche-et-grasse-a-partir-de-2-ans-sirop-100ml-via-prevoyez-et-economisez-3476665",
+  "https://www.dealabs.com/bons-plans/cric-hydraulique-michelin-rouleur-18t-levage-105-350-mm-3476664",
+  "https://www.chollometro.com/ofertas/72x-red-bull-bebida-energetica-albaricoque-y-fresa-lata-a-052eur-2099864",
+  "https://www.chollometro.com/ofertas/philips-tah8000ebk00-auriculares-inalambricos-over-ear-bluetooth-cancelacion-ruido-70h-reproduccion-compatible-asistentes-voz-2099863",
+  "https://www.hotukdeals.com/deals/mens-raincoat-5054064",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-book4-edge-156-inch-256gb-16gb-sapphire-blue-laptop-5054063",
+  "https://www.hotukdeals.com/deals/acer-aopen-24kg3ys1-238-fhd-165hz-180hz-oc-gaming-monitor-ps69-at-argos-5054062"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796162151.4625883,
-  "ebay": 1796161834.5903907
+  "ebay": 1796162880.2644827
  },
  "ebay_seen": {
   "187110721591": 139.1,
