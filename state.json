@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/einhell-tc-ms-2112-1600w-compound-mitre-saw-ps5899-at-amazon-5052714",
-  "https://www.hotukdeals.com/deals/gigabyte-mo32u24-32-oled-4k-uhd-gaming-monitor-5052713",
-  "https://www.mydealz.de/deals/ravensburger-wort-fur-wort-lernspiel-zum-lesen-schreiben-ab-6-jahren-1-4-spieler-3-schwierigkeitsstufen-ca-15-30-minuten-prime-2886284",
-  "https://www.mydealz.de/deals/voelkner-einhell-tc-sm-21312-dual-zug-kapp-gehrungssage-210-mm-laser-310-mm-schnittbreite-2886283",
-  "https://www.mydealz.de/deals/telestar-top-300-dabinternetradio-mit-cd-player-stereo-2-15-w-wlan-bluetooth-streamingdienste-usb-recording-holz-2886282",
-  "https://www.preisjaeger.at/deals/lenovo-loq-17i-i7-24gb-512gb-rtx-5070-rucksack-373750",
-  "https://www.preisjaeger.at/deals/philips-hue-white-ambiance-400-gu10-42w-3-stuck-373749",
-  "https://www.dealabs.com/bons-plans/carte-m-80-cagnottes-sur-les-yaourts-des-marques-citees-des-10eur-dachats-dans-la-limite-de-32eur-cagnottes-3475516",
   "https://www.dealabs.com/bons-plans/vinyle-rouge-songs-from-snow-white-and-the-seven-dwarfs-3475514",
   "https://www.dealabs.com/bons-plans/samsung-tv-65s85h-oled-4k-65-pouces-163-cm-smart-tv-120-hz-2026-3475515",
   "https://www.chollometro.com/ofertas/topper-marca-pikolin-2098030",
@@ -1558,7 +1550,15 @@
   "https://www.mydealz.de/deals/decathlon-15-auf-krafttraining-ausrustung-ab-100eur-2886599",
   "https://www.mydealz.de/deals/saigon-baigur-dry-gin-070l-2886598",
   "https://www.dealabs.com/bons-plans/menu-kfc-x-avengers-doomsday-3475828",
-  "https://www.hotukdeals.com/deals/ibergrif-shower-head-high-pressure-filter-shower-head-anti-limescale-5053139"
+  "https://www.hotukdeals.com/deals/ibergrif-shower-head-high-pressure-filter-shower-head-anti-limescale-5053139",
+  "https://www.mydealz.de/deals/blade-runner-enhanced-edition-pc-gog-2862846",
+  "https://www.mydealz.de/deals/doom-3-ps4-playstation-digital-usk-18-bethesda-at-ps-store-2860290",
+  "https://www.mydealz.de/deals/turok-2-seeds-of-evil-ps4ps5-playstation-digital-usk-16-atari-inc-at-ps-store-2860320",
+  "https://www.mydealz.de/deals/helden-der-natur-4-in-1-bundle-melobotschlumpfedolphin-spiritmarsupilami-ps4ps5-digital-microids-usk-6-at-ps-store-2860347",
+  "https://www.mydealz.de/deals/doom-doom-ii-2-bundle-fur-ps4ps5-playstation-digital-bethesda-usk-16-at-ps-store-2860424",
+  "https://www.mydealz.de/deals/absolute-deduction-bundle-3x-sherlock-holmes-sinking-city-remastered-ps4ps5-playstation-digital-usk-16-frogwares-at-ps-store-2861440",
+  "https://www.hotukdeals.com/deals/old-spice-super-mario-galaxy-shower-gel-shampoo-1000ml-5053141",
+  "https://www.hotukdeals.com/deals/lynx-fine-fragrance-bodyspray-bodywash-collection-with-speaker-gift-set-5053140"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796101661.2936418,
-  "ebay": 1796102266.9870722
+  "ebay": 1796103187.9166446
  },
  "ebay_seen": {
   "187110721591": 139.1,
