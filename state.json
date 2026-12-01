@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bruder-roadmax-gelenkradlader-xl-5000-massstab-116-kunststoff-knicklenkung-ab-2-jahren-muller-abholung-2886314",
-  "https://www.mydealz.de/deals/einhell-professional-akku-winkelschleifer-axxio-18115-q-li-solo-2886313",
-  "https://www.mydealz.de/deals/netgear-gs305p-poe-switch-5-port-gigabit-unmanaged-4x-poe-at-55w-lufterlos-desktopwandmontage-2886312",
-  "https://www.mydealz.de/deals/henglein-frischer-pizzateig-xxl-fur-099-eur-bei-kaufland-2886311",
-  "https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-gt-5-pro-46-mm-ecouteurs-freebuds-se-2-offerts-3475548",
-  "https://www.dealabs.com/bons-plans/lego-marvel-76341-groot-en-tenue-de-ravageur-3475547",
-  "https://www.dealabs.com/bons-plans/sigma-reco-81-link-radar-avec-eclairage-arriere-3475546",
-  "https://www.dealabs.com/bons-plans/casque-gaming-filaire-turtle-beach-airlite-fit-pour-nintendo-switch-2-3475545",
-  "https://www.dealabs.com/bons-plans/lot-de-192-tablettes-lave-vaisselle-fairy-platinum-plus-3475544",
-  "https://www.dealabs.com/bons-plans/vtech-kidizoom-duo-fx-appareil-photo-pour-enfants-avec-ecran-couleur-3475543",
   "https://www.chollometro.com/ofertas/figura-izuku-midoriya-my-hero-academia-7th-on-top-of-happiness-2098083",
   "https://www.chollometro.com/ofertas/mr-wonderful-sacapuntas-electrico-lazy-cerdito-2098082",
   "https://www.chollometro.com/ofertas/vans-mujer-vero-ls-zapatillas-tallas-363738-2098081",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/dead-cells-medley-of-pain-bundle-3475858",
   "https://www.chollometro.com/ofertas/zapatillas-nike-air-max-moto-2k-tallas-40-a-495-2098643",
   "https://nl.pepper.com/aanbiedingen/makita-dpo600z-excentrische-accu-polijstmachine-150-mm-430434",
-  "https://www.hotukdeals.com/deals/makita-drill-screwdriver-bit-accessory-set-100-piece-5053158"
+  "https://www.hotukdeals.com/deals/makita-drill-screwdriver-bit-accessory-set-100-piece-5053158",
+  "https://www.mydealz.de/deals/corsair-voxara-rgb-usb-gaming-kondensatormikrofon-schwarz-o-weiss-gratis-elgato-stream-deck-mini-32-bit-192-khz-audio-plug-and-play-2886630",
+  "https://www.mydealz.de/deals/flying-goose-sriracha-chilisauce-das-original-scharf-grune-kappe-scharfe-wurzsauce-aus-thailand-1-x-200-ml-prime-sparabo-2886629",
+  "https://www.mydealz.de/deals/trade-republic-tagesgeld-mit-5-zinsen-p-a-fur-neukunden-fur-2-monate-und-fur-bestandskunden-je-werber-2886628",
+  "https://www.mydealz.de/deals/samsung-galaxy-s26-512gb-in-violett-oder-weiss-2886627",
+  "https://www.dealabs.com/bons-plans/pull-100-cachemire-uniqlo-taille-xs-a-3xl-3475809",
+  "https://www.dealabs.com/bons-plans/console-portable-lenovo-legion-go-s-version-z1-extreme-16-go-ram-512-go-stockage-steamos-3475808",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-dualsense-blanche-pour-ps5-pc-mac-et-mobile-3475807",
+  "https://www.hotukdeals.com/deals/regatta-mens-clumber-hybrid-jacket-sizes-3xl-warmloft-insulation-wind-resistant-water-repellent-wcode-free-delivery-for-members-5053162",
+  "https://www.hotukdeals.com/deals/3-x-doritos-cool-original-180g-ps255-ps232-ss-5053161",
+  "https://www.hotukdeals.com/deals/3-x-doritos-tortilla-chips-sharing-crisps-180g-tangy-cheese-chilli-heatwave-cool-original-get-3-for-2-5053159"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796105365.5932703,
+  "geizhals": 1796107207.5616877,
   "ebay": 1796106892.6982808
  },
  "ebay_seen": {
@@ -1785,8 +1785,8 @@
   "https://www.mydealz.de/deals/turok-2-seeds-of-evil-ps4ps5-playstation-digital-usk-16-atari-inc-at-ps-store-2860320"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796107123.9476125,
+  "blocks": 2,
+  "pause_until": 1796114408.0149338,
   "blocked_since": 1796103523.9476142
  }
 }
