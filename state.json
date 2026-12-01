@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-11-30T19:52:27+00:00"
+   "checked": "2026-12-01T05:38:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/vinyle-rouge-songs-from-snow-white-and-the-seven-dwarfs-3475514",
-  "https://www.dealabs.com/bons-plans/samsung-tv-65s85h-oled-4k-65-pouces-163-cm-smart-tv-120-hz-2026-3475515",
-  "https://www.chollometro.com/ofertas/topper-marca-pikolin-2098030",
   "https://www.chollometro.com/ofertas/bolsa-de-deporte-undeniable-50-duffle-sm-under-armour-2098029",
   "https://www.chollometro.com/ofertas/camiseta-deportiva-joma-mujer-2098028",
   "https://www.chollometro.com/ofertas/senora-doubtfire-papa-de-por-vida-mrs-doubtfire-1993-chris-columbus-blu-ray-2098027",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/doom-doom-ii-2-bundle-fur-ps4ps5-playstation-digital-bethesda-usk-16-at-ps-store-2860424",
   "https://www.mydealz.de/deals/absolute-deduction-bundle-3x-sherlock-holmes-sinking-city-remastered-ps4ps5-playstation-digital-usk-16-frogwares-at-ps-store-2861440",
   "https://www.hotukdeals.com/deals/old-spice-super-mario-galaxy-shower-gel-shampoo-1000ml-5053141",
-  "https://www.hotukdeals.com/deals/lynx-fine-fragrance-bodyspray-bodywash-collection-with-speaker-gift-set-5053140"
+  "https://www.hotukdeals.com/deals/lynx-fine-fragrance-bodyspray-bodywash-collection-with-speaker-gift-set-5053140",
+  "https://www.mydealz.de/deals/outback-watch-face-amoledwatchfaces-google-playstore-2886603",
+  "https://www.hotukdeals.com/deals/rotary-seamatic-300m-automatic-42mm-gmt-5053143",
+  "https://www.hotukdeals.com/deals/lego-12-days-of-festive-treats-advent-calendar-lego-insider-app-5053142"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796101661.2936418,
+  "geizhals": 1796103505.0502558,
   "ebay": 1796103187.9166446
  },
  "ebay_seen": {
@@ -1783,8 +1783,8 @@
   "https://www.mydealz.de/deals/amd-ryzen-7-5800x3d-10th-anniversary-edition-2886488"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796103338.6581798,
-  "blocked_since": 1796092442.314102
+  "blocks": 1,
+  "pause_until": 1796107123.9476125,
+  "blocked_since": 1796103523.9476142
  }
 }
