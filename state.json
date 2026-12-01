@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sabaton-coat-of-arms-vinyl-lp-schallplatte-power-metal-amazon-prime-2886786",
-  "https://www.preisjaeger.at/deals/amazon-der-sportliche-preisjager-apple-beats-powerbeats-fit-verschiedene-farben-zum-sprinterpreis-372581",
-  "https://www.dealabs.com/bons-plans/pixel-11-pro-xl-5g-256-go-via-odr-et-bonus-de-reprise-3476046",
-  "https://www.dealabs.com/bons-plans/enceinte-bluetooth-jbl-boombox-4-ip68-34-h-dautonomie-auracast-batterie-externe-noir-3476032",
-  "https://www.dealabs.com/bons-plans/jean-levis-511-slim-homme-coloris-throttle-plusieurs-tailles-du-w32-au-w36-3476045",
-  "https://www.chollometro.com/ofertas/spontex-12-estropajos-de-fibra-con-esponja-3-estropajos-paquete-de-4-2098877",
-  "https://www.chollometro.com/ofertas/budapest-entre-aguas-termales-2-noches-vueloshotel-3-con-desayunoentradas-a-las-termas-szecheny-hungria-feb-2098875",
-  "https://www.chollometro.com/ofertas/cargador-movil-xiaomi-120w-hypercharge-combo-usb-tipo-a-a-usb-c-blanco-2098873",
-  "https://www.chollometro.com/ofertas/smart-tv-mini-led-75-samsung-tu75m73h-2026-4k-uhd-60hz-motion-xcelerator-hdr10-vision-ai-tizen-2098871",
-  "https://nl.pepper.com/aanbiedingen/timberland-cyber-days-tot-50-korting-op-schoenen-boots-kleding-dames-heren-430472",
   "https://www.hotukdeals.com/deals/lego-sale-super-mario-72051-donkey-kong-arcade-42232-koenigsegg-sadairs-spear-megacar-ps280-75402-arc-170-starfighter-ps35-more-free-cc-5053366",
   "https://www.hotukdeals.com/deals/2-x-8-x-330ml-cans-dr-pepper-cream-soda-ss-ps555ps466-further-5-off-if-you-buy-4-5053365",
   "https://www.hotukdeals.com/deals/2x-medisure-steam-inhaler-cup-5053364",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/portable-lithium-electric-power-warm-air-blower-fan-heater-hotcold-wind-dual-mode-for-makita-for-bosch-for-dewalt-for-milwaukee-5053828",
   "https://www.hotukdeals.com/deals/ticket-to-ride-europe-board-game-5053827",
   "https://www.hotukdeals.com/deals/lenovo-legion-t5-gaming-pc-intel-core-ultra-7-rtx-5060-ti-1-tb-ssd-with-code-5053826",
-  "https://www.hotukdeals.com/deals/llaphroaig-10-year-old-islay-single-malt-whisky-70cl-5053825"
+  "https://www.hotukdeals.com/deals/llaphroaig-10-year-old-islay-single-malt-whisky-70cl-5053825",
+  "https://www.mydealz.de/deals/deliver-us-the-moon-nintendo-switch-metacritic-73-nintendo-eshop-2846890",
+  "https://www.mydealz.de/deals/uptrip-auch-in-dezember-wochentlich-eine-karte-2887072",
+  "https://www.dealabs.com/bons-plans/double-vinyle-joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-3476380",
+  "https://www.dealabs.com/bons-plans/ecran-aoc-gaming-cu34g4-ecran-incurve-34-ultrawide-uwqhd-3440-1440-180-hz-fast-va-1-ms-hdr10-freesync-premium-3476378",
+  "https://www.chollometro.com/ofertas/mando-movil-8bitdo-flippad-usb-c-g-classic-edition-plegable-retro-iphone-y-android-315g-sin-bateria-2099439",
+  "https://www.chollometro.com/ofertas/manta-suave-de-tacto-sedoso-152x127cm-juego-de-tronos-2099438",
+  "https://www.chollometro.com/ofertas/sarten-24cm-induccion-aluminio-forjado-ibon-2099436",
+  "https://www.chollometro.com/ofertas/cargador-movil-subblim-gan-20w-usb-c-power-delivery-pps-blanco-ultraligero-2099435",
+  "https://www.hotukdeals.com/deals/realme-16-pro-plus-68-smartphone-12gb512gb-ps29952-paypal-200mp-35x-ois-7000-mah-at-samseuro-a-store-uk-stock-5053831",
+  "https://www.hotukdeals.com/deals/salcar-outdoor-christmas-string-lights-with-star-206-leds-cool-white-2m-5053830"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796142355.4069307,
-  "ebay": 1796142033.5493734
+  "ebay": 1796143090.368422
  },
  "ebay_seen": {
   "187110721591": 139.1,
