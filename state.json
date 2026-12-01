@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-01T12:36:21+00:00"
+   "checked": "2026-12-01T13:09:05+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-01T12:36:48+00:00"
+   "checked": "2026-12-01T13:10:13+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-01T12:35:15+00:00"
+   "checked": "2026-12-01T13:08:29+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 339.0,
-   "checked": "2026-12-01T12:35:00+00:00"
+   "checked": "2026-12-01T13:09:33+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 490.9,
-   "checked": "2026-12-01T12:35:32+00:00"
+   "checked": "2026-12-01T13:09:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-01T12:35:47+00:00"
+   "checked": "2026-12-01T13:09:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-01T12:36:04+00:00"
+   "checked": "2026-12-01T13:08:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lexware-office-xl-365-tage-lizenz-esd-ehemals-lexoffice-fur-24999-eur-inkl-mwst-bei-mediamarkt-2886646",
-  "https://www.mydealz.de/deals/trade-republic-tagesgeld-500-zinsen-p-a-bis-20000-eur-befristet-bis-01022027-auch-fur-bestandskunden-per-kwk-2886645",
-  "https://www.mydealz.de/deals/telekom-bestandskunden-mit-smart-connect-smartwatch-tarif-kostenloses-upgrade-auf-allnetsms-flat-10gb-5g-2886643",
-  "https://www.mydealz.de/deals/3-ausgaben-stiftung-warentest-oder-stiftung-warentest-finanzen-jahrbuch-2027-wert-1490-eur-stiwa-flatrate-zugang-fur-zusammen-1490-eur-2885986",
-  "https://www.mydealz.de/deals/govee-kegel-baum-lichter-mit-370-rgbic-leds-228-m-ip67-matter-2886642",
   "https://www.mydealz.de/deals/skoda-octavia-rs-combi5-jahre-garantie265pspanorama-schiebedachmatrix-ledwinterpaketruckfahrkameraprivacy-uvmeu-tz-2852380",
   "https://www.preisjaeger.at/deals/meross-em01p-ir-lesekopf-stromzahler-wlan-mit-home-assistant-mqtt-373755",
   "https://www.dealabs.com/bons-plans/overcooked-all-you-can-eat-sur-nintendo-switch-dematerialise-3475894",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/habitat-matte-glaze-12-piece-stoneware-dinner-set-mustard-free-cc-only-limited-availability-5053631",
   "https://www.hotukdeals.com/deals/wrangler-mens-classic-denim-jacket-size-l-5053630",
   "https://www.hotukdeals.com/deals/unleaded-petrol-ps1395-diesel-ps1775-riccarton-kilmarnock-5053629",
-  "https://www.hotukdeals.com/deals/cream-toffee-liquer-ballycastle-5053628"
+  "https://www.hotukdeals.com/deals/cream-toffee-liquer-ballycastle-5053628",
+  "https://www.dealabs.com/bons-plans/nogent-3-etoiles-01210b-eplucheur-acier-inoxydable-classic-bois-merisier-3476209",
+  "https://www.chollometro.com/ofertas/vileda-flex-catch-recambio-para-plumero-24-uds-2099178",
+  "https://www.chollometro.com/ofertas/auriculares-open-ear-huawei-freeclip-2-azules-hasta-38h-autonomia-ip57-bluetooth-60-multipunto-51g-iosandroid-2099176",
+  "https://www.hotukdeals.com/deals/hush-puppies-male-tucker-lace-shoe-size-7-5053637",
+  "https://www.hotukdeals.com/deals/loreal-paris-defined-radiance-giftset-5053636"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796128483.3708768,
+  "geizhals": 1796130474.822673,
   "ebay": 1796130158.9421215
  },
  "ebay_seen": {
