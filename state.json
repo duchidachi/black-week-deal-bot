@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-01T21:57:22+00:00"
+   "checked": "2026-12-01T22:29:10+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-01T21:57:52+00:00"
+   "checked": "2026-12-01T22:30:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-01T21:56:51+00:00"
+   "checked": "2026-12-01T22:30:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 339.0,
-   "checked": "2026-12-01T21:57:39+00:00"
+   "checked": "2026-12-01T22:30:29+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-01T21:56:38+00:00"
+   "checked": "2026-12-01T22:28:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-01T21:56:05+00:00"
+   "checked": "2026-12-01T22:29:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-01T21:57:06+00:00"
+   "checked": "2026-12-01T22:29:47+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ooni-halo-core-amasadora-espiral-48-l-2099289",
-  "https://www.hotukdeals.com/deals/playstayion-5-5053721",
-  "https://www.hotukdeals.com/deals/vesela-tabakova-soup-cookbook-incredibly-delicious-soup-recipes-from-the-mediterranean-diet-mediterranean-cookbook-kindle-edition-5053720",
-  "https://www.hotukdeals.com/deals/werner-7-tread-high-handrail-step-ladder-5053719",
-  "https://www.hotukdeals.com/deals/under-armour-mens-jet-25-trainers-size-65-uk-5053718",
-  "https://www.hotukdeals.com/deals/andromedas-edge-board-game-5053717",
-  "https://www.hotukdeals.com/deals/ugreen-200w-8-port-usb-c-gan-charging-station-fast-laptop-desktop-charger-5053715",
-  "https://www.hotukdeals.com/deals/nayden-kostov-443-disturbing-facts-about-our-world-shocking-ironic-or-simply-sad-pieces-of-trivia-trivia-and-quizzes-kindle-edition-5053713",
-  "https://www.hotukdeals.com/deals/battlefield-2042-elite-edition-xbox-one-xbox-series-xs-europe-uk-key-5053714",
-  "https://www.mydealz.de/gutscheine/motel-one-20-rabatt-auf-ubernachtungen-in-dublin-2887010",
-  "https://www.preisjaeger.at/deals/spare-jetzt-beim-kauf-von-lego-speed-champions-einzelfahrzeugen-373829",
-  "https://www.dealabs.com/bons-plans/set-lego-40888-logo-et-empreinte-de-godzilla-offert-pour-lachat-du-set-lego-ideas-godzilla-21375-3476293",
-  "https://www.dealabs.com/bons-plans/belkin-boostcharge-chargeur-secteur-usb-c-rapide-45-w-3476292",
   "https://nl.pepper.com/aanbiedingen/tefal-easy-fry-pizza-fw4018-4l-heteluchtfriteuse-met-kijkvenster-430536",
   "https://nl.pepper.com/aanbiedingen/new-balance-sport-core-brushed-hoodie-heren-50-korting-30-extra-met-code-zwart-of-grijs-xs-tm-2xl-430480",
   "https://www.hotukdeals.com/deals/glentauchers-2008-10-yr-old-single-malt-whisky-70cl-43-5053723",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/au-vodka-3-bottle-bundle-5054075",
   "https://www.hotukdeals.com/deals/lechnical-bone-conduction-speaker-2-pack-bt-speaker-mini-silver-5054071",
   "https://www.hotukdeals.com/deals/7-nts-2-adults-s-c-superior-apartment-17-20-dec-lanzarote-ps3446pppn-incl-taxes-tui-manchester-flights-10kg-cabin-bag-backpack-5054070",
-  "https://www.hotukdeals.com/deals/under-armour-mens-performance-tech-6-solid-boxer-briefs-pack-of-3-5054069"
+  "https://www.hotukdeals.com/deals/under-armour-mens-performance-tech-6-solid-boxer-briefs-pack-of-3-5054069",
+  "https://www.preisjaeger.at/deals/magenta-moments-dienstags-glucksrad-372180",
+  "https://www.dealabs.com/codes-promo/picard-nous-20-sur-tout-laperitif-3476672",
+  "https://www.dealabs.com/bons-plans/patinoire-sur-le-rooftop-du-printemps-haussmann-a-paris-avec-vue-sur-la-tour-eiffel-sur-reservation-3476671",
+  "https://www.dealabs.com/bons-plans/gxtrust-rynox-manette-pour-telephone-portable-bluetooth-etui-rigide-androidiphoneiosps5xboxmobile-joystick-effet-hall-12h-dautonomie-3476670",
+  "https://www.chollometro.com/ofertas/festina-cronografo-timeless-chronograph-2099882",
+  "https://www.chollometro.com/ofertas/peluche-coleccionable-star-wars-stormtrooper-25-cm-simba-en-caja-bordados-mezcla-de-tejidos-licencia-oficial-2099881",
+  "https://www.chollometro.com/ofertas/vivohome-carpa-plegable-de-3x3m-con-4-laterales-de-malla-altura-ajustable-cenador-proteccion-uv50-2099880",
+  "https://www.chollometro.com/ofertas/philips-sonicare-serie-2100-cepillo-dental-sonico-con-2-niveles-de-intensidad-funcion-easystart-smartimer-autonomia-de-14-dias-2099879",
+  "https://www.chollometro.com/ofertas/sudadera-con-capucha-nike-park-20-fleece-hombre-cw6894-657-tallas-s-y-m-rojo-envio-y-devolucion-gratis-con-amazon-prime-2099877",
+  "https://www.chollometro.com/ofertas/citizen-reloj-de-pulsera-analogico-eco-drive-para-hombre-con-banda-de-goma-promaster-marine-2099876",
+  "https://www.chollometro.com/ofertas/tefal-ice-force-cuchillo-rebanador-20-cm-acero-inoxidable-2099875",
+  "https://www.hotukdeals.com/deals/lego-technic-oracle-red-bull-racing-rb20-f1-car-42206-5054079",
+  "https://www.hotukdeals.com/deals/alvantor-pop-up-mosquito-net-gazebo-12ft-x-12ft-36-x-36m-beige-ps5452-at-amazon-5054078"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796162151.4625883,
+  "geizhals": 1796164122.7998807,
   "ebay": 1796163806.021826
  },
  "ebay_seen": {
