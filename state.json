@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/travel-backpack-5052703",
-  "https://www.hotukdeals.com/deals/runfalcon-5-tr-running-shoes-mens-5052702",
-  "https://www.hotukdeals.com/deals/nb-410v9-trail-running-shoes-womens-5052701",
   "https://www.mydealz.de/deals/technisat-digitradio-425-stereo-internetradio-mit-dab-ukw-cd-player-und-spotify-connect-40-w-rms-bluetooth-wlan-farbdisplay-2886272",
   "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271",
   "https://www.mydealz.de/deals/xiaomi-tv-f-pro-55-zoll-2025-4k-qled-fire-tv-hdr10-120hz-game-boost-triple-tuner-alexa-l55mb-fpeu-2886269",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/lidl-winter-car-accessories-heated-seat-cover-ps999-dehumidifier-pads-1kg-ps399-cordless-compressor-ps1799-more-from-3rd-december-5053106",
   "https://www.dealabs.com/bons-plans/clash-royal-50000-pieces-dor-emote-roi-megaphone-offert-dematerialise-3475795",
   "https://www.hotukdeals.com/deals/ghost-and-toast-slice-to-meet-you-5053107",
-  "https://www.hotukdeals.com/deals/ps10-tuesday-soap-glory-sanctuary-eucerin-nipfab-lumene-nivealoreal-no7-oral-b-ps150-cc-5053108"
+  "https://www.hotukdeals.com/deals/ps10-tuesday-soap-glory-sanctuary-eucerin-nipfab-lumene-nivealoreal-no7-oral-b-ps150-cc-5053108",
+  "https://www.dealabs.com/bons-plans/mighty-jaxx-coffret-3-figurines-one-piece-luffy-zoro-sanji-3475797",
+  "https://www.dealabs.com/bons-plans/clavier-mecanique-sans-fil-logitech-g915-x-lightspeed-ultra-plat-azerty-fonctions-tactiles-noir-via-odr-de-20eur-3475796",
+  "https://www.hotukdeals.com/deals/free-personalised-santa-letter-including-free-1st-class-postage-w-code-5053109"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796088723.4017248,
-  "ebay": 1796089345.9823787
+  "ebay": 1796090266.0793114
  },
  "ebay_seen": {
   "187110721591": 139.1,
