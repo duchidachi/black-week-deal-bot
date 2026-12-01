@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/wilfa-probaker-v2-standard-black-373771",
-  "https://www.preisjaeger.at/deals/narwal-freo-z10-ultra-saug-wischroboter-grau-inkl-absaug-reinigungsstation-373770",
-  "https://www.preisjaeger.at/deals/hasbro-gaming-doktor-bibber-373762",
   "https://www.chollometro.com/ofertas/annmors-abalorios-charms-colgantes-de-garras-y-huesos-de-perro-2097982",
   "https://www.chollometro.com/ofertas/xiaomi-tv-f-pro-75-2026-4k-qled-2097981",
   "https://www.chollometro.com/ofertas/lego-duplo-vehiculos-de-construccion-3-en-1-10475-juguetes-para-ninos-de-2-anos-juego-montessori-camiones-y-excavadora-22-piezas-2097980",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/ps5-hell-is-us-deluxe-edition-ps1299-and-ps-price-ps974-5053101",
   "https://www.mydealz.de/deals/rewe-barilla-classic-pasta-versch-sorten-500g-138eurkg-fur-069eur-ohne-app-2886564",
   "https://www.dealabs.com/bons-plans/appareil-a-gaufre-multifonction-3-plaques-amovibles-grill-sw614831-tefal-3475792",
-  "https://www.hotukdeals.com/deals/kqpz-hand-warmers-2-pack-magnetic-electric-handwarmer-6000mah-usb-hand-warmers-rechargeable-4-heat-settings-led-digital-display-5053103"
+  "https://www.hotukdeals.com/deals/kqpz-hand-warmers-2-pack-magnetic-electric-handwarmer-6000mah-usb-hand-warmers-rechargeable-4-heat-settings-led-digital-display-5053103",
+  "https://www.preisjaeger.at/deals/stronghold-collection-pc-direkt-bei-steam-obacht-sire-die-rabatte-373773",
+  "https://www.dealabs.com/bons-plans/ecouteurs-apple-airpods-pro-3-ecouteurs-sans-fil-bluetooth-avec-reduction-active-du-bruit-3475793",
+  "https://www.hotukdeals.com/deals/funko-pocket-pop-advent-calendar-the-nightmare-before-christmas-tnbc-5053104"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796086881.9143956,
-  "ebay": 1796087487.8065991
+  "ebay": 1796088408.78615
  },
  "ebay_seen": {
   "187110721591": 139.1,
