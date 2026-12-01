@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/elizabeth-arden-white-tea-eau-fraiche-eau-de-toilette-fragancia-fresca-y-citrica-para-mujer-estimula-el-bienestar-2098007",
-  "https://www.chollometro.com/ofertas/televisor-smart-tv-s90-series-h65s900ux-120-hz-nativos-2097988",
-  "https://nl.pepper.com/aanbiedingen/happybed-premium-verzwaringsdeken-7kg-430380",
   "https://www.mydealz.de/deals/amazon-viofo-a119-mini-2-dashcam-27k-60fps-hdr-sony-starvis-2-imx675-gps-5ghz-wlan-fur-11399eur-inkl-versand-2886280",
   "https://www.mydealz.de/deals/hama-dir400-kuchen-internetradio-in-weiss-dab-fm-30-w-bluetooth-wlan-spotify-wecker-alza-lieferung-paketshop-2886279",
   "https://www.mydealz.de/deals/prime-bosch-hr7dcx-n13-nickel-zundkerzen-im-4er-set-fur-verschiedene-fahrzeugmodelle-2886278",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/ryzen-6800h-2tb-16gb-mini-pc-5053134",
   "https://www.mydealz.de/deals/tink-6x-bosch-smart-home-heizkorper-thermostat-ii-m-mit-matter-fur-25995eur-inkl-versand-4333eurstuck-2886585",
   "https://www.hotukdeals.com/deals/patti-smith-kids-kindle-5053135",
-  "https://www.hotukdeals.com/deals/living-and-home-30-cm-dia-black-round-wooden-roman-numeral-wall-clock-with-silver-needle-5053136"
+  "https://www.hotukdeals.com/deals/living-and-home-30-cm-dia-black-round-wooden-roman-numeral-wall-clock-with-silver-needle-5053136",
+  "https://www.mydealz.de/deals/cb-deal-new-balance-sport-core-brushed-hoodie-3-farben-xs-2xl-2886588",
+  "https://www.mydealz.de/deals/eine-schone-bescherung-1989-4k-dolby-vision-digitaler-kauffilm-chevy-chase-imdb-75-at-apple-tv-2886587",
+  "https://www.mydealz.de/deals/huawei-watch-fit-5-pro-alle-farben-2886586"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796099821.3185875,
-  "ebay": 1796100426.142432
+  "ebay": 1796101346.5530238
  },
  "ebay_seen": {
   "187110721591": 139.1,
