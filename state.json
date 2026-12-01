@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/acemagic-pc-portable-16-fhd-amd-r7-7735hs-16go-ddr5-512go-ssd-3476322",
-  "https://www.chollometro.com/ofertas/recopilacion-de-productos-para-mascotas-zooplus-2099338",
-  "https://nl.pepper.com/aanbiedingen/ios-gratis-stark-kettlebell-video-workouts-add-free-ipados-macos-apple-visionos-430542",
-  "https://www.hotukdeals.com/deals/fillipo-berio-1-litre-olive-oil-5053749",
-  "https://www.hotukdeals.com/deals/country-life-salted-butter-200g-5053748",
   "https://www.mydealz.de/deals/argon-audio-studie-3-hifi-klubben-2887032",
   "https://www.mydealz.de/deals/iphone-17-pro-max-cosmic-orange-256-gb-esim-zustand-premium-12-monate-garantie-2871924",
   "https://www.mydealz.de/deals/alanya-turkei-7-tage-im-4-hotel-acar-inkl-flug-ab-berlin-all-inclusive-297eur-pp-strand-250-m-marz-august-2027-2887034",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/columbia-powderbug-alpine-waterproof-botas-de-nieve-para-junior-unisex-2099920",
   "https://www.chollometro.com/ofertas/under-armour-camiseta-varios-colores-y-tallas-2099919",
   "https://www.chollometro.com/ofertas/cereales-nestle-fitness-barritas-chocolate-con-leche-9-x-6-paquetes-de-225-g-2099918",
-  "https://www.chollometro.com/ofertas/oura-ring-4-ceramic-midnight-talla-6-2099916"
+  "https://www.chollometro.com/ofertas/oura-ring-4-ceramic-midnight-talla-6-2099916",
+  "https://www.mydealz.de/deals/ironmaxx-maxxers-proteinriegel-kollagenfrei-2887364",
+  "https://www.preisjaeger.at/deals/instant-pot-duo-7-in-1-multikocher-57-l-373831",
+  "https://www.dealabs.com/bons-plans/resonance-a-plague-tale-legacy-sur-ps5xbox-series-x-3476689",
+  "https://www.dealabs.com/bons-plans/pixel-watch-5-lte-4g-41mm-via-odr-3476688",
+  "https://www.hotukdeals.com/deals/hersonissos-crete-greece-7-nights-in-4-city-green-hotel-incl-flights-all-inclusive-2-travelers-ps279pp-adults-only-apr-7-14-5054103"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796166095.2154245,
-  "ebay": 1796166832.1057727
+  "ebay": 1796167755.6153505
  },
  "ebay_seen": {
   "187110721591": 139.1,
