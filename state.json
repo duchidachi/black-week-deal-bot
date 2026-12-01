@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/amazon-viofo-a119-mini-2-dashcam-27k-60fps-hdr-sony-starvis-2-imx675-gps-5ghz-wlan-fur-11399eur-inkl-versand-2886280",
-  "https://www.mydealz.de/deals/hama-dir400-kuchen-internetradio-in-weiss-dab-fm-30-w-bluetooth-wlan-spotify-wecker-alza-lieferung-paketshop-2886279",
-  "https://www.mydealz.de/deals/prime-bosch-hr7dcx-n13-nickel-zundkerzen-im-4er-set-fur-verschiedene-fahrzeugmodelle-2886278",
   "https://www.dealabs.com/bons-plans/samsung-tv-55s85h-oled-4k-55-pouces-138-cm-smart-tv-120-hz-2026-3475513",
   "https://www.dealabs.com/bons-plans/coffret-vinyle-4-lp-bob-marley-the-wailers-catch-a-fire-3475507",
   "https://www.dealabs.com/bons-plans/balancelle-de-jardin-terrabetta-3475512",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/living-and-home-30-cm-dia-black-round-wooden-roman-numeral-wall-clock-with-silver-needle-5053136",
   "https://www.mydealz.de/deals/cb-deal-new-balance-sport-core-brushed-hoodie-3-farben-xs-2xl-2886588",
   "https://www.mydealz.de/deals/eine-schone-bescherung-1989-4k-dolby-vision-digitaler-kauffilm-chevy-chase-imdb-75-at-apple-tv-2886587",
-  "https://www.mydealz.de/deals/huawei-watch-fit-5-pro-alle-farben-2886586"
+  "https://www.mydealz.de/deals/huawei-watch-fit-5-pro-alle-farben-2886586",
+  "https://www.mydealz.de/deals/titel-salcar-26-m-360-led-weihnachtsbaumbeleuchtung-warmweiss-mit-fernbedienung-1799-eur-28-2886591",
+  "https://www.mydealz.de/deals/lokal-munchen-umgebung-hausler-automobil-christbaumverkauf-am-05122026-nordmann-tanne-bis-230-m-fur-2590-eur-2886590",
+  "https://www.mydealz.de/deals/hachiko-wahre-freundschaft-wahrt-ewig-1987-hd-digital-imdb-79-at-apple-tv-2886589"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796099821.3185875,
+  "geizhals": 1796101661.2936418,
   "ebay": 1796101346.5530238
  },
  "ebay_seen": {
