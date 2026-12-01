@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sammeldeal-sebamed-duschcreme-200-ml-3eur-sport-dusche-3-in-1-400-ml-376eur-every-day-shampoo-200-ml-3eur-anti-schuppen-shampoo-376eur-2886253",
-  "https://www.mydealz.de/deals/panasonic-kx-tg6851gb-schnurlostelefon-ohne-ab-1000-rufnummern-sperren-voll-duplex-freisprechen-grosse-schrift-lauter-horer-prime-2886251",
-  "https://www.mydealz.de/deals/bluetti-premium-100-v2-powerstation-pv200-200-w-faltbares-solarpanel-bundle-1024-wh-1800-w-ac-lifepo4-fur-camping-wohnmobile-2886250",
   "https://www.mydealz.de/deals/amazon-prime-beurer-em-56-reizstromgerat-massage-schmerzlinderung-muskelstarkung-nur-noch-heute-50-reduziert-2886249",
   "https://www.dealabs.com/bons-plans/ecran-pc-samsung-u32j590-813-cm-32-3840-x-2160-pixels-4k-ultra-hd-led-noir-3475491",
   "https://www.chollometro.com/ofertas/sneakers-de-corte-alto-star-player-negro-converse-2097967",
@@ -1558,7 +1555,10 @@
   "https://nl.pepper.com/aanbiedingen/ah-voordeelshop-10-korting-op-fashioncheques-cadeaukaart-vanaf-eur450-twv-eur5-430419",
   "https://www.hotukdeals.com/deals/shinobi-art-of-vengeance-pc-steam-steam-deck-sold-by-bf-supply-w-code-5053085",
   "https://www.hotukdeals.com/deals/the-adventures-of-elliot-the-millennium-tales-playstation-5-5053084",
-  "https://www.hotukdeals.com/deals/ps5-waffles-at-kaspas-via-three-rewards-5053083"
+  "https://www.hotukdeals.com/deals/ps5-waffles-at-kaspas-via-three-rewards-5053083",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886555",
+  "https://www.dealabs.com/bons-plans/lego-star-wars-letoile-de-la-mort-75419-3475785",
+  "https://www.dealabs.com/bons-plans/ghost-of-tsushima-directors-cut-ps4-3475779"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796085041.0946596,
-  "ebay": 1796084727.1598623
+  "ebay": 1796085647.773081
  },
  "ebay_seen": {
   "187110721591": 139.1,
