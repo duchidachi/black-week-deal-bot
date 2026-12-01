@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/technisat-digitradio-425-stereo-internetradio-mit-dab-ukw-cd-player-und-spotify-connect-40-w-rms-bluetooth-wlan-farbdisplay-2886272",
-  "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271",
   "https://www.mydealz.de/deals/xiaomi-tv-f-pro-55-zoll-2025-4k-qled-fire-tv-hdr10-120hz-game-boost-triple-tuner-alexa-l55mb-fpeu-2886269",
   "https://www.mydealz.de/deals/lego-speed-champions-ford-mustang-dark-horse-sportwagen-auto-spielzeug-mit-minifigur-76920-2886270",
   "https://www.mydealz.de/deals/amazon-dell-s3423dwc-34-curved-usb-c-monitor-uwqhd-100-hz-65w-pd-usb-hub-lautsprecher-fur-39999eur-inkl-versand-2886268",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/ps10-tuesday-soap-glory-sanctuary-eucerin-nipfab-lumene-nivealoreal-no7-oral-b-ps150-cc-5053108",
   "https://www.dealabs.com/bons-plans/mighty-jaxx-coffret-3-figurines-one-piece-luffy-zoro-sanji-3475797",
   "https://www.dealabs.com/bons-plans/clavier-mecanique-sans-fil-logitech-g915-x-lightspeed-ultra-plat-azerty-fonctions-tactiles-noir-via-odr-de-20eur-3475796",
-  "https://www.hotukdeals.com/deals/free-personalised-santa-letter-including-free-1st-class-postage-w-code-5053109"
+  "https://www.hotukdeals.com/deals/free-personalised-santa-letter-including-free-1st-class-postage-w-code-5053109",
+  "https://www.mydealz.de/deals/the-devils-iron-butt-vinyl-bonus-cd-2886567",
+  "https://www.hotukdeals.com/deals/ugreen-ipad-stand-tablet-discount-at-checkout-ugreen-group-limited-uk-fba-5053110"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796088723.4017248,
+  "geizhals": 1796090579.9766781,
   "ebay": 1796090266.0793114
  },
  "ebay_seen": {
