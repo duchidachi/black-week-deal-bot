@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/gskill-trident-z5-neo-rgb-32-go-ddr5-6000-2x-16-go-memoire-vive-3475599",
-  "https://www.chollometro.com/ofertas/nk-gafas-de-sol-inteligentes-con-audio-bluetooth-uv400-altavoces-en-las-patillas-manos-libres-control-tactil-montura-tr90-ligera-ipx4-2098210",
-  "https://www.chollometro.com/ofertas/joma-polo-manga-corta-hombre-6xs-3xl-ligero-y-transpirable-muchas-tallas-y-colores-2098208",
-  "https://www.chollometro.com/ofertas/cargador-oficial-apple-dual-usb-c-35-w-blanco-2-puertos-usb-c-carga-simultanea-iphoneipadwatchmacbook-mw2k3aaa-2098204",
-  "https://www.chollometro.com/ofertas/reebok-r125-blue-zapatillas-para-caminar-dark-indigo-trophy-gold-rust-2098206",
-  "https://www.hotukdeals.com/deals/national-lampoons-christmas-vacation-4k-uhd-with-code-sold-by-hmv-official-store-5052827",
-  "https://www.hotukdeals.com/deals/2kg-critical-whey-protein-ps4827-free-shipping-with-code-5052826",
-  "https://www.hotukdeals.com/vouchers/roamless-esim-roaming-data-discount-5052825",
-  "https://www.hotukdeals.com/deals/amazon-basics-wooden-chopping-boards-3-piece-set-acacia-wood-pre-oiled-5052824",
-  "https://www.mydealz.de/deals/sika-bodenbeschichtung-sikafloor-2140-w-kieselgrau-5l-2886365",
-  "https://www.mydealz.de/deals/wera-weihnachtskalender-2026-bei-toom-2886366",
-  "https://www.mydealz.de/deals/sonos-era100-mit-sprachsteuerung-2886362",
   "https://www.mydealz.de/deals/lubbe-audio-dicke-luft-in-der-weihnachtsbackerei-horbuch-25-h-5-j-link-im-text-2886364",
   "https://www.dealabs.com/bons-plans/shadow-man-remastered-sur-xbox-one-series-xs-dematerialise-3475602",
   "https://www.dealabs.com/bons-plans/humble-bundle-holiday-encore-2026-shantae-heroic-heroines-jusqua-9-jeux-pc-dematerialises-steam-des-433-eur-3475601",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/metro-professional-plancha-panini-grill-gpg1201b-43x36x20-cm-acero-inoxidable-recogegrasas-negro-2098720",
   "https://www.chollometro.com/ofertas/chaqueta-joma-mujer-challenge-naranja-2098719",
   "https://www.hotukdeals.com/deals/alaplus-hiking-socks-for-men-women-5053230",
-  "https://www.hotukdeals.com/deals/lego-star-wars-brick-built-star-wars-logo-set-75407-free-click-and-collect-5053229"
+  "https://www.hotukdeals.com/deals/lego-star-wars-brick-built-star-wars-logo-set-75407-free-click-and-collect-5053229",
+  "https://www.mydealz.de/deals/ydolo-probierbox-fur-hunde-getreidefrei-75-frisches-fleisch-fur-4-eur-inkl-versand-2886683",
+  "https://www.preisjaeger.at/deals/switchmas-2026-bis-zu-11-kostenlose-spiele-fur-nintendo-switch-12-vom-7-bis-17-dezember-373128",
+  "https://www.dealabs.com/bons-plans/armoire-a-bijoux-julie-157-cm-3475942",
+  "https://www.dealabs.com/bons-plans/jeu-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-via-1545eur-en-bon-dachats-eleclerc-ruffec-16-3475920",
+  "https://www.dealabs.com/bons-plans/lot-de-2-leggings-thermiques-pour-enfant-avec-interieur-gratte-doux-marron-creme-ou-bordeaux-rose-du-2-au-8-ans-selon-les-coloris-3475941",
+  "https://www.dealabs.com/bons-plans/lego-creator-31171-animaux-sauvages-le-rhinoceros-majestueux-et-les-oiseaux-780-pieces-3475940",
+  "https://www.dealabs.com/bons-plans/eau-de-toilette-jean-paul-gaultier-le-beau-75ml-3475937",
+  "https://www.chollometro.com/ofertas/gift-pack-ayame-lise-2098728",
+  "https://nl.pepper.com/aanbiedingen/silvercrest-rvs-melkopschuimer-voor-eur1999-at-lidl-430412",
+  "https://www.hotukdeals.com/deals/lindt-gold-reindeer-milk-100g-amazon-fresh-selected-locations-5053234",
+  "https://www.hotukdeals.com/deals/outdoor-christmas-cone-tree-lights-5053233",
+  "https://www.hotukdeals.com/deals/razer-deathadder-v3-pro-lightweight-wireless-ergonomic-esports-mouse-63g-lightweight-design-focus-pro-30k-5053232"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796110911.7365632,
-  "ebay": 1796111521.1084652
+  "ebay": 1796112447.04496
  },
  "ebay_seen": {
   "187110721591": 139.1,
