@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bowers-wilkins-px7-s3-over-ear-bluetooth-headphonesnoise-cancellinghi-resaptx30h-playback8-microphonesquick-charge-anthracite-black-2887017",
-  "https://www.mydealz.de/deals/h-rewards-app-adventskalender-taglich-300-punkte-sammeln-2887019",
-  "https://www.dealabs.com/bons-plans/my-sephora-calendrier-de-lavent-premium-sephora-collection-24-surprises-dans-un-vanity-a-sequins-autres-calendriers-a-30-3476314",
-  "https://www.dealabs.com/bons-plans/montre-automatique-orient-bambino-coeur-ouvert-ra-ag0026e-405-mm-bracelet-acier-3-atm-3476313",
-  "https://www.dealabs.com/bons-plans/my-sephora-calendrier-de-lavent-fenty-beauty-x-fenty-skin-12-dayz-12-produits-teint-levres-yeux-autres-calendriers-a-30-3476312",
-  "https://www.dealabs.com/bons-plans/tarif-unique-de-555eur-entre-les-hauts-de-france-et-lile-de-france-via-les-trains-transilien-et-rer-3476307",
-  "https://www.dealabs.com/bons-plans/degustation-gratuite-de-produits-du-terroir-briantes-36-3476308",
-  "https://www.chollometro.com/ofertas/plus-plus-triceratops-juego-de-construccion-de-tubos-2099321",
   "https://www.chollometro.com/ofertas/lindt-calendario-adviento-312-gr-2099320",
   "https://www.chollometro.com/ofertas/smilla-essentials-bolsitas-para-gato-bocaditos-en-salsa-48-x-85-g-2099319",
   "https://www.chollometro.com/ofertas/40-en-toysrus-para-proximas-compras-en-juguetes-17000-referencias-incluidos-funko-y-lego-para-family-club-2099318",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/cajetin-llaves-con-codigo-4-digitos-caja-seguridad-llave-de-exterior-guarda-llave-resistente-e-impermeable-2099893",
   "https://www.chollometro.com/ofertas/samsung-monitor-odyssey-g5-g55h-32-qhd-con-180hz-display-hdr-y-amd-freesync-2099892",
   "https://www.chollometro.com/ofertas/samsung-monitor-odyssey-g5-g55h-32-qhd-con-180hz-display-hdr-y-amd-freesync-2099891",
-  "https://www.hotukdeals.com/deals/seiko-prospex-speedtimer-go-large-solar-chronograph-415mm-mens-watch-blue-ssc913p1-5054089"
+  "https://www.hotukdeals.com/deals/seiko-prospex-speedtimer-go-large-solar-chronograph-415mm-mens-watch-blue-ssc913p1-5054089",
+  "https://www.mydealz.de/deals/rewe-offline-sowie-online-20-rabatt-auf-wellcard-2887352",
+  "https://www.dealabs.com/bons-plans/app-gratuite-gestion-dentreprise-devis-facturation-3476678",
+  "https://www.hotukdeals.com/deals/hot-star-honey-caribbean-bbq-sauce-sweet-smoky-honey-sauce-315g-5054094",
+  "https://www.hotukdeals.com/deals/outsunny-2-x-3m-lean-to-pergola-with-retractable-roof-dark-grey-ps141-at-amazon-5054093",
+  "https://www.hotukdeals.com/deals/tag-heuermonaco-calibre-heuer-02-39mm-mens-watch-cbl2113ba0644-5054092",
+  "https://www.hotukdeals.com/deals/styx-blades-of-greed-ps5-5054091",
+  "https://www.hotukdeals.com/deals/seiko-5-sports-flieger-green-39mm-mens-watch-srph29k1-5054090",
+  "https://www.hotukdeals.com/deals/wild-deodorant-3-for-2-harry-potter-themed-all-housesvariants-5054083"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796164122.7998807,
-  "ebay": 1796164853.8809905
+  "ebay": 1796165778.4589527
  },
  "ebay_seen": {
   "187110721591": 139.1,
