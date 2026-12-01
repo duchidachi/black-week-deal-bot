@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/technisat-digitradio-3-voice-dabukwcd-stereoradio-mit-sprachsteuerung-210-w-stereo-made-in-germany-2886266",
   "https://www.mydealz.de/deals/sonos-roam-2-bluetoothwlan-speaker-weiss-ip67-10-std-akku-fur-129-eur-amazon-2886265",
   "https://www.mydealz.de/deals/sony-wh-1000xm6-flaggschiff-noise-cancelling-kopfhorer-farbe-olive-gray-neu-25166eurinkl-versand-nach-de-2886264",
   "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-preisfehler-2886261",
@@ -1558,7 +1557,8 @@
   "https://www.chollometro.com/ofertas/gr-guitar-nf-g112-tr-8-ohm-2098561",
   "https://www.chollometro.com/ofertas/star-wars-zero-company-standard-edition-playstation-5-disco-videojuegos-idioma-multilingue-2098560",
   "https://www.chollometro.com/ofertas/100gb-gratis-por-navidad-2098559",
-  "https://www.hotukdeals.com/deals/project-hail-mary-blu-ray-with-voucher-5053100"
+  "https://www.hotukdeals.com/deals/project-hail-mary-blu-ray-with-voucher-5053100",
+  "https://www.mydealz.de/deals/magic-the-gathering-universes-beyond-der-hobbit-playbooster-display-deutsch-2886562"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796086881.9143956,
-  "ebay": 1796086568.4694176
+  "ebay": 1796087487.8065991
  },
  "ebay_seen": {
   "187110721591": 139.1,
