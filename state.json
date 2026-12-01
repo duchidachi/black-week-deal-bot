@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/aspall-crisp-apple-premium-cyder-24-x-330-ml-cans-ps2256-with-no-rush-delivery-wvoucher-5052710",
-  "https://www.hotukdeals.com/deals/official-hasbro-games-jenga-game-with-digital-die-5052709",
   "https://www.hotukdeals.com/deals/microsoft-surface-laptop-138-inches-snapdragon-x2-elite-16-gb-ram-5052708",
   "https://www.hotukdeals.com/deals/sonic-boys-sunglasses-and-cap-set-blue-5052707",
   "https://www.mydealz.de/deals/silca-ultimate-chain-wax-system-kettenwachs-warmer-furs-fahrrad-fur-7998-eur-inkl-versand-20-2886276",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/crayola-coloured-white-chalk-12-pcs-5053129",
   "https://www.mydealz.de/deals/sonos-five-wlan-lautsprecher-schwarz-fur-349-eur-vsk-oder-kostenlose-abholung-2886578",
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886577",
-  "https://www.hotukdeals.com/deals/elijah-craig-small-batch-bourbon-whiskey-70cl-47-abv-ps2800-ps2660-max-only-ss-5053130"
+  "https://www.hotukdeals.com/deals/elijah-craig-small-batch-bourbon-whiskey-70cl-47-abv-ps2800-ps2660-max-only-ss-5053130",
+  "https://www.mydealz.de/deals/tina-turner-foreign-affair-deluxe-edition-2lp-vinyl-2886579",
+  "https://www.hotukdeals.com/deals/ring-wired-video-doorbell-5053131"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796094284.5153425,
-  "ebay": 1796093968.2637866
+  "ebay": 1796094890.1486247
  },
  "ebay_seen": {
   "187110721591": 139.1,
