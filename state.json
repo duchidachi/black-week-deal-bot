@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/asterix-obelix-xxl3-le-menhir-de-cristal-ps5-dematerialise-3475536",
-  "https://www.dealabs.com/bons-plans/sony-alpha-zv-e10-3475535",
-  "https://www.dealabs.com/bons-plans/double-vinyles-blancs-the-black-eyed-peas-behind-the-front-3475533",
-  "https://www.dealabs.com/bons-plans/fatal-fury-city-of-the-wolves-dematerialise-ps5-revenge-edition-3475534",
-  "https://www.dealabs.com/bons-plans/stabilisateur-hohem-isteady-v3-ultra-3475530",
-  "https://www.chollometro.com/ofertas/telescopio-apertura-de-70mm-y-montura-az-de-400mm-portatil-con-tripode-2098057",
-  "https://www.chollometro.com/ofertas/zapatillas-new-balance-dynasoft-nitrel-v6-hombre-tallas-40-405-y-415-de-mujer-de-la-36-a-la-405-2098056",
-  "https://www.chollometro.com/ofertas/mr-wonderful-libreta-para-guardar-tickets-hay-ideas-que-pasan-factura-libreta-personalizada-libreta-con-bolsillos-interiores-2098055",
-  "https://www.chollometro.com/ofertas/zapatillas-joma-cr111s250-2098054",
-  "https://www.chollometro.com/ofertas/mr-wonderful-bolsa-movil-para-telefono-siempre-listo-para-divertirse-2098053",
-  "https://www.chollometro.com/ofertas/bulova-aerojet-automatic-open-heart-38-mm-con-esfera-azul-y-movimiento-automatico-2098051",
   "https://www.chollometro.com/ofertas/x-2-paquetes-de-lindor-bombones-chocolate-con-leche-y-pistacho-x-2-paquetes-de-200g-formato-granel-corazon-cremoso-cornet-2098050",
   "https://www.hotukdeals.com/deals/dji-neo-drone-mini-drobe-with-4k-uhd-camera-135g-self-flying-with-code-free-cc-5052747",
   "https://www.hotukdeals.com/deals/samsung-odyssey-g55c-27-qhd-curved-gaming-monitor-165hz-1ms-1000r-hdr10-freesync-up-to-20-off-via-closed-groups-5052746",
@@ -1558,7 +1547,18 @@
   "https://www.mydealz.de/gutscheine/medimops-versandkostenfrei-ab-10-eur-nur-heute-2886616",
   "https://www.dealabs.com/bons-plans/huile-moteur-totalenergies-quartz-ineo-long-life-5w-30-3475846",
   "https://www.hotukdeals.com/deals/lego-botanicals-plum-blossom-10369-5053153",
-  "https://www.hotukdeals.com/deals/milton-lloyd-essentials-4-pack-x-50ml-no11141618-edp-for-women-ss-ps1048ps938-dupes-of-kenzo-flower-alien-million-and-idole-5053152"
+  "https://www.hotukdeals.com/deals/milton-lloyd-essentials-4-pack-x-50ml-no11141618-edp-for-women-ss-ps1048ps938-dupes-of-kenzo-flower-alien-million-and-idole-5053152",
+  "https://www.mydealz.de/deals/mcdonalds-wichtelwochen-mcchicken-fur-250-eur-2886621",
+  "https://www.mydealz.de/deals/atu-abholung-norauto-dachbox-bermude-400-anthrazit-421-liter-beidseitiges-offnen-master-fit-befestigungssystem-2886620",
+  "https://www.mydealz.de/deals/computer-bild-ashampoo-winoptimizer-28-kostenlose-vollversion-windows-pc-aufraumen-optimieren-und-beschleunigen-2886619",
+  "https://www.mydealz.de/deals/nordsee-backfisch-fur-1eur-2886618",
+  "https://www.preisjaeger.at/deals/hofer-sodastream-crystal-mit-1-glaskaraffe-und-quick-connect-zylinder-373794",
+  "https://www.dealabs.com/bons-plans/boursobank-scpi-sofidynamic-2-du-montant-souscrit-offerts-jusquau-31122026-3475849",
+  "https://www.dealabs.com/bons-plans/galaxy-s26-fe-128go-possibilite-70eur-de-bonus-reprise-avec-un-forfait-red-3475848",
+  "https://www.dealabs.com/bons-plans/apple-11-ipad-air-m4-liquid-retina-display-128-gb-3475847",
+  "https://www.hotukdeals.com/deals/the-cauldron-the-making-of-the-modern-middle-east-by-simon-sebag-montefiore-5053098",
+  "https://www.hotukdeals.com/deals/long-leg-spacer-2mm-pack-250-5053155",
+  "https://www.hotukdeals.com/deals/lu-le-petit-chocolat-chocolate-biscuits-100g-salted-butter-biscuits-167g-cinnamon-biscuits-200g-cookie-184g-clubcard-5053154"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796105365.5932703,
-  "ebay": 1796105049.9971514
+  "ebay": 1796105972.0233393
  },
  "ebay_seen": {
   "187110721591": 139.1,
