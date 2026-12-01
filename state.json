@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cinturon-profesional-para-herramientas-2097994",
   "https://www.chollometro.com/ofertas/stor-botella-infantil-stitch-430ml-antigoteo-2097993",
   "https://www.chollometro.com/ofertas/goodyear-rotativo-led-ambar-12-24v-luz-advertencia-emergencia-coche-camion-magnetico-2097992",
   "https://www.chollometro.com/ofertas/kerastase-genesis-acondicionador-anticaida-pelo-fuerza-suave-200ml-2097991",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/ps-trine-ultimate-collection-trine-enchanted-edition-trine-2-trine-3-trine-4-sur-ps4-ps5-dematerialise-3475801",
   "https://www.hotukdeals.com/deals/ad-medical-ua-611-blood-pressure-monitor-gp-recommended-as-tested-for-accuracy-with-clinical-validation-5-year-warranty-5053123",
   "https://www.hotukdeals.com/deals/5-x-aquafresh-toothpaste-triple-protection-fresh-minty-3-in-1-protection-pack-of-75ml-ps382-ps427-wss-5053122",
-  "https://www.hotukdeals.com/deals/4x-fully-fitted-bridgestone-potenza-sport-evo-22540-r18-92y-xl-tryes-with-code-5053121"
+  "https://www.hotukdeals.com/deals/4x-fully-fitted-bridgestone-potenza-sport-evo-22540-r18-92y-xl-tryes-with-code-5053121",
+  "https://www.mydealz.de/deals/novalis-vielleicht-bist-du-ein-clown-limited-edition-vinyl-2886572"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796092420.8604972,
-  "ebay": 1796092106.077599
+  "ebay": 1796093048.0849183
  },
  "ebay_seen": {
   "187110721591": 139.1,
