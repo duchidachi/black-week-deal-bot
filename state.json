@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/iphone-17-pro-max-256gb-kosmisches-orange-2886328",
-  "https://www.dealabs.com/bons-plans/10-stylos-a-bille-bic-cristal-soft-3475561",
-  "https://www.dealabs.com/bons-plans/selection-de-sneakers-moea-40-3475559",
-  "https://www.chollometro.com/ofertas/cecotec-conga-999-map-genesis-robot-aspirador-5-en-1-2000-pa-navegacion-giroscopica-y-control-por-app-2098125",
-  "https://www.chollometro.com/ofertas/powerbank-cellularline-essential-10000-mah-12-w-hasta-72h-de-carga-usb-c-usb-a-negro-2098126",
-  "https://www.chollometro.com/ofertas/2-taburetes-plegable-portatil-con-diseno-de-antilope-tibetan-180kg-ultraligero-con-bolsillo-lateral-tela-oxford-duradera-4-colores-2098124",
-  "https://www.chollometro.com/ofertas/calvin-klein-women-backpacks-bold-ck-flap-mini-2098120",
-  "https://nl.pepper.com/aanbiedingen/engwe-mapfour-ray-pro-elektrische-stadsfiets-250w-middenmotor-80nm-koppel-en-carbon-frame-shimano-cues-10-speed-430390",
-  "https://www.hotukdeals.com/deals/adizero-boston-13-m-shoes-ps6160-5052786",
-  "https://www.hotukdeals.com/deals/filippo-berio-extra-virgin-olive-oil-glass-bottle-750ml-ps569-ps509-ss-5052785",
   "https://www.hotukdeals.com/deals/36-bottles-carex-cherry-on-top-antibacterial-handwash-ps1998-or-ps1591-subscribe-and-save-no-ruch-delivery-5052784",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-earbuds-2nd-gen-refurbished-3-colours-5052783",
   "https://www.hotukdeals.com/deals/barton-1792-bottled-in-bond-50-abv-70cl-ps3650-full-proof-625-70cl-cask-strength-bourbon-5052781",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/tefal-comfort-max-stainless-steel-frying-pan-30-cm-thermo-spot-5053176",
   "https://www.hotukdeals.com/deals/ypoo-walking-pad-5053175",
   "https://www.hotukdeals.com/deals/saving-private-ryan-4k-ultra-hd-blu-ray-5053174",
-  "https://www.hotukdeals.com/deals/centrum-advance-50-multivitamin-mineral-tablets-23-nutrients-100-count-5053173"
+  "https://www.hotukdeals.com/deals/centrum-advance-50-multivitamin-mineral-tablets-23-nutrients-100-count-5053173",
+  "https://www.mydealz.de/deals/vodafone-aktion-google-home-speaker-neu-112eur-kostenlos-bei-kauf-von-google-pixel-10a-2886649",
+  "https://www.dealabs.com/bons-plans/disque-dur-pour-pc-de-bureau-expansion-20-to-3475890",
+  "https://www.dealabs.com/bons-plans/set-de-10-surligneurs-stabilo-boss-original-coloris-fluo-et-pastel-assortis-3475895",
+  "https://www.chollometro.com/ofertas/meta-glasses-gafas-con-ia-fury-sandstone-lentes-en-ambar-oscuro-2098669",
+  "https://www.chollometro.com/ofertas/sudadera-new-balance-sport-core-brushed-hoodie-en-gris-negro-o-verde-2098664",
+  "https://www.chollometro.com/ofertas/chocolate-dubai-lindt-x7-tabletas-2098663",
+  "https://www.hotukdeals.com/deals/lego-icons-project-hail-mary-11389-set-for-adults-miniature-spaceship-model-kit-5053183",
+  "https://www.hotukdeals.com/deals/centrum-women-multivitamin-mineral-tablets-23-nutrients-60-count-5053182",
+  "https://www.hotukdeals.com/deals/elysium-spa-calming-eucalyptus-epsom-salts-100-natural-mineral-salts-for-relaxing-muscle-aches-smoothing-and-softening-skin-1kg-5053181",
+  "https://www.hotukdeals.com/deals/wellman-max-multivitamin-tablets-for-men-formula-mix-5053180"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796107207.5616877,
+  "geizhals": 1796109063.3636992,
   "ebay": 1796108735.8231623
  },
  "ebay_seen": {
