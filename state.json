@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-calcetines-tobilleros-540eur-largos-6eur-2097925",
-  "https://www.chollometro.com/ofertas/kit-de-guitarra-acustica-donner-dag-1c-de-41-pulgadas-44-en-acabado-natural-cuerpo-dreadnought-cutaway-2097923",
-  "https://nl.pepper.com/aanbiedingen/eastpak-padded-pakr-rugzak-24-l-430368",
-  "https://www.hotukdeals.com/deals/refurb-numatic-het160-11-hetty-bagged-cylinder-vacuum-cleaner-hoover-6l-pink-henry-hvr160-11-red-vacuum-cleaner-ps7999-at-direct-vacuums-5052650",
-  "https://www.hotukdeals.com/deals/kiko-milano-3d-hydra-lip-stylo-shade-17-wicked-5052648",
-  "https://www.hotukdeals.com/deals/transformers-void-rivals-autobot-jetfire-zertonian-solila-and-agorrian-darak-5052647",
-  "https://www.hotukdeals.com/deals/jimmy-choo-i-want-choo-midnight-eau-de-parfum-60ml10ml-gift-set-wcode-5052646",
-  "https://www.mydealz.de/deals/lego-speed-champions-ferrari-499p-77261-2886224",
   "https://www.mydealz.de/deals/wahoo-element-bold-v3-fahrradcomputer-2886223",
   "https://www.mydealz.de/deals/amazon-prime-sparabo-sebamed-for-men-after-shave-balsam-100ml-hydro-komplex-reizlinderung-dermatologisch-bestatigt-2863866",
   "https://www.mydealz.de/deals/jayo-silk-pla-3d-druck-filament-44-kg-4-11-kg-silber-fur-819-eurkg-175-mm-fur-fast-alle-fdm-drucker-geeignet-amazon-2886222",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/boots-12-days-of-christmas-offers-5053060",
   "https://www.hotukdeals.com/deals/heron-christmas-lunch-deal-5053059",
   "https://www.hotukdeals.com/deals/pukka-herbs-organic-tea-advent-calendar-2026-black-herbal-24-bags-5053058",
-  "https://www.hotukdeals.com/deals/lenovo-ideapad-slim-3-i5-5053057"
+  "https://www.hotukdeals.com/deals/lenovo-ideapad-slim-3-i5-5053057",
+  "https://www.preisjaeger.at/gutschein/we-are-travel-bis-zu-20-rabatt-auf-reisegutscheine-gratis-stornoversicherung-weteres-sparpotential-mit-easyflex-373123",
+  "https://www.dealabs.com/bons-plans/abonnement-vpn-antivirus-surfshark-one-27-mois-appareils-illimites-249eurmois-soit-6183eur-ttc-pour-2-ans-3-mois-offerts-88-3475767",
+  "https://www.dealabs.com/bons-plans/lidl-20-de-remise-supplementaire-sur-une-selection-de-produits-de-sport-dhiver-3475766",
+  "https://www.dealabs.com/bons-plans/gskill-aegis-32-go-kit-ddr4-3200-cl16-3475764",
+  "https://www.hotukdeals.com/deals/1302-refreshed-12-days-ago-amd-ryzen-7-7800x3d-cpu-processor-retail-with-3-year-warranty-8c-socket-am5-3d-vcache-5053071",
+  "https://www.hotukdeals.com/deals/toffifee-limited-edition-white-chocolatemilk-15-pieces-125g-5053070",
+  "https://www.hotukdeals.com/deals/king-c-gillette-mens-double-edge-safety-razor-blades-100-pack-ps847-max-ss-5053069",
+  "https://www.hotukdeals.com/deals/ps200-bonus-on-ps2500-spend-at-marella-cruises-ambassador-cruise-line-celebrity-cruises-first-1000-opt-ins-5053068"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796083200.0054693,
-  "ebay": 1796082885.5914316
+  "ebay": 1796083805.9686053
  },
  "ebay_seen": {
   "187110721591": 139.1,
