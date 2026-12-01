@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/shimano-steps-bt-en805-e-bike-akku-504-wh-fur-11399-eur-inkl-versand-51-2886274",
   "https://www.mydealz.de/deals/coolshop-siemens-eq500-classic-kaffeevollautomat-tp515r02-weiss-coffeeselect-display-19-l-fur-495eur-inkl-versand-2886273",
   "https://www.dealabs.com/bons-plans/precommande-hela-harmony-edition-sur-nintendo-switch-2-3475508",
   "https://www.dealabs.com/bons-plans/smartphone-63-google-pixel-11-ram-12-go-512-go-via-150eur-bonus-reprise-3475499",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886580",
   "https://www.hotukdeals.com/deals/marvels-wolverine-ps5-5053132",
   "https://www.preisjaeger.at/deals/apple-iphone-17-256gb-weiss-373790",
-  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886583"
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886583",
+  "https://nl.pepper.com/aanbiedingen/valk-exclusief-tot-30-korting-cyber-week-deals-bij-van-der-valk-430427"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796094284.5153425,
+  "geizhals": 1796096138.3598006,
   "ebay": 1796095821.4002087
  },
  "ebay_seen": {
@@ -1782,8 +1782,8 @@
   "https://www.mydealz.de/deals/topcashback-aliexpress-25-cashback-max-40eur-nur-heute-2875181"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796096042.3141,
+  "blocks": 2,
+  "pause_until": 1796103338.6581798,
   "blocked_since": 1796092442.314102
  }
 }
