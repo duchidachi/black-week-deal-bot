@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lian-li-o11-vision-m-black-dual-chamber-matx-tower-tempered-glass-pc-case-5053446",
-  "https://www.mydealz.de/deals/nilfisk-classic-150-bar-hochdruckreiniger-2200-w-fordermenge-qmaxqiec-lh-510-372-grobe-duse-sanfte-duse-500-ml-schaumspruher-2886855",
-  "https://www.mydealz.de/deals/lego-speed-champions-ferrari-sf90-xx-stradale-sportwagen-77254-2886854",
-  "https://www.mydealz.de/deals/songmics-toilettendeckel-mit-absenkautomatik-oval-weiss-urea-duroplast-schnell-abnehmbar-hygiene-griff-bis-300-kg-mit-schablone-2886806",
-  "https://www.mydealz.de/deals/big-bobby-car-das-spiel-von-noris-spiele-wurfelspiel-fur-2-4-spieler-ab-3-jahren-mit-4-originalen-bobby-car-figuren-muller-abholung-2886853",
-  "https://www.mydealz.de/deals/otto-up-adventskalender-challenge-200-bonus-punkte-fur-12-besuche-im-mein-up-bereich-bis-24122026-2886851",
-  "https://www.dealabs.com/bons-plans/1-achete-1-offert-chez-subway-3476097",
-  "https://www.dealabs.com/bons-plans/blouson-cotele-uniqlo-2-coloris-tailles-xs-a-3xl-3476095",
-  "https://www.dealabs.com/bons-plans/vinyle-2lp-the-do-a-mouthfull-3476096",
-  "https://www.dealabs.com/bons-plans/reseau-de-bus-synchro-gratuit-tous-les-samedis-et-dimanches-jusquau-20-decembre-chambery-73-3476094",
-  "https://www.chollometro.com/ofertas/close-up-pasta-de-dientes-red-hot-90g-gel-blanqueador-con-fluor-2098992",
   "https://www.chollometro.com/ofertas/pabobo-aeur-indicador-de-despertador-kidsleep-essential-2098989",
   "https://www.chollometro.com/ofertas/botas-futbol-multitacos-adulto-puma-future-9-play-turf-amarilloazul-suela-turf-2gdura-lengueta-elastica-toque-relieve-2098985",
   "https://www.chollometro.com/ofertas/camiseta-unisex-decathlon-yestalgia-blanca-edicion-limitada-corte-holgado-algodon-30-reciclado-estampado-dalkhafine-2098979",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
   "https://www.hotukdeals.com/deals/sanctuary-spa-lily-rose-bodycare-duo-5053887",
   "https://www.hotukdeals.com/deals/unleaded-petrol-ps1389-super-unleaded-petrol-ps1499-diesel-ps1769-costco-haydock-5053886",
-  "https://www.hotukdeals.com/deals/the-last-of-us-part-ii-remastered-pc-key-5053885"
+  "https://www.hotukdeals.com/deals/the-last-of-us-part-ii-remastered-pc-key-5053885",
+  "https://www.mydealz.de/deals/outcast-11-175eur-outcast-2-second-contact-149eur-at-gog-2887144",
+  "https://www.mydealz.de/deals/gog-tropico-reloaded-fur-135eur-tropico-3-gold-edition-fur-409eur-tropico-4-fur-599eur-pc-2851299",
+  "https://www.mydealz.de/deals/action-werckmann-werkzeugkoffer-95-teilig-inkl-wasserwaage-hammer-zangen-schraubenschlussel-innensechskant-ab-0912-2887143",
+  "https://www.mydealz.de/deals/the-devil-wears-prada-2-music-from-the-motion-picture-noir-black-vinyl-prime-2887142",
+  "https://www.mydealz.de/deals/shoop-x-asambeauty-bis-zu-12-cashback-20-auf-alles-ab-69eur-2887141",
+  "https://www.mydealz.de/deals/parfumdreamscb-emporio-armani-stronger-with-you-spices-eau-de-parfum-100ml-exclusive-limited-edition-2887140",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-limit-3476432",
+  "https://www.dealabs.com/bons-plans/pack-gta-6-ssd-lexar-1to-2280-pour-ps5-gta-6-gratuit-3476431",
+  "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-strix-g16-g614pr-drv160w-16-full-hd-165-hz-amd-ryzen-9-16-go-ram-1-to-ssd-nvidia-geforce-rtx-5070-ti-gris-eclipse-3476429",
+  "https://www.dealabs.com/bons-plans/albanie-1-semaine-vol-hotel-3476428",
+  "https://www.dealabs.com/bons-plans/asmodee-left-right-dilemma-jeu-de-cartes-pour-adultes-3-a-6-joueurs-3476427"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796146322.1531036,
-  "ebay": 1796147049.7395627
+  "ebay": 1796147976.8001692
  },
  "ebay_seen": {
   "187110721591": 139.1,
