@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/asus-vivobook-16-zoll-16-gb-512-gb-intel-core-ultra-5-225h-2886350",
-  "https://www.mydealz.de/deals/amazon-knipex-prazisions-elektronik-seitenschneider-79-32-125-2886348",
-  "https://www.dealabs.com/bons-plans/watercooling-icue-link-titan-360-rx-lcd-3475588",
-  "https://www.dealabs.com/bons-plans/veste-reversible-polo-club-gilbert-2-coloris-noirvert-militaire-ou-bleu-marinechocolat-fonce-tailles-s-a-xxl-3475587",
-  "https://www.dealabs.com/bons-plans/jouet-de-noel-monte-escalier-avec-2-figurines-3475584",
-  "https://www.chollometro.com/ofertas/auriculares-gaming-jbl-quantum-100m2-negro-2098186",
-  "https://www.chollometro.com/ofertas/buff-braga-de-cuello-original-ecostretch-bufanda-tubular-multifuncion-cuello-y-cabeza-correr-caminar-senderismo-sostenible-2098182",
-  "https://www.chollometro.com/ofertas/buff-merino-lightweight-neckwear-braga-de-cuello-merino-lightweight-unisex-adulto-2098178",
-  "https://www.chollometro.com/ofertas/metroid-dread-nintendo-switch-2-2098180",
-  "https://www.chollometro.com/ofertas/berkley-whiplash8-filler-fishing-line-rebaja-2098183",
-  "https://www.chollometro.com/ofertas/barra-de-sonido-gaming-inalambrica-creative-sound-blaster-gs3-negro-2098181",
-  "https://www.chollometro.com/ofertas/new-era-unisex-nfl-the-league-9forty-varios-modelos-2098177",
   "https://www.chollometro.com/ofertas/vans-old-scool-estuche-2098171",
   "https://www.hotukdeals.com/deals/dremax-commuter-ebike-720wh-samsung-battery-93miles-range-5052820",
   "https://www.hotukdeals.com/deals/filippo-berio-olive-oil-500mls-5052819",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/prestone-extreme-screenwash-concentrate-5ltr-works-down-to-18c-less-with-sub-save-5053212",
   "https://www.hotukdeals.com/deals/aigle-unisex-lolly-pop-fur-2rain-boot-warm-lining-100-waterproof-non-slip-sole-thermal-comfort-5053211",
   "https://www.hotukdeals.com/deals/olevs-mens-quartz-watch-chronograph-30m-waterproof-5053210",
-  "https://www.hotukdeals.com/deals/lego-speed-champions-jaguar-f-type-project-7-land-rover-defender-77264-free-cc-5053209"
+  "https://www.hotukdeals.com/deals/lego-speed-champions-jaguar-f-type-project-7-land-rover-defender-77264-free-cc-5053209",
+  "https://www.mydealz.de/deals/amazon-prime-vaude-silkroad-m-gepacktragertasche-inkl-regenhulle-2886673",
+  "https://www.dealabs.com/bons-plans/10eur-de-reduction-des-49eur-dachat-49eur-des-199eur-sur-une-selection-de-produits-3475923",
+  "https://www.chollometro.com/ofertas/tulipan-negro-body-mist-fresa-y-nata-bruma-corporal-aroma-dulce-250-ml-fragancia-dulce-y-cremosa-a-fresa-y-nata-suave-y-delicada-2098715",
+  "https://www.chollometro.com/ofertas/gorra-joma-santa-monica-ii-varios-colores-2098714",
+  "https://www.chollometro.com/ofertas/figuras-funko-bitty-pop-disney-princesas-2098712",
+  "https://www.hotukdeals.com/deals/mattel-brick-shop-hot-wheels-24-aston-martin-vantage-gt3-building-set-5053222",
+  "https://www.hotukdeals.com/deals/cetaphil-gentle-skin-cleanser-face-and-body-wash-236ml-discount-at-checkout-5053221",
+  "https://www.hotukdeals.com/deals/discounted-gift-card-sainsburys-5053220",
+  "https://www.hotukdeals.com/deals/victors-workshop-9pcs-6cm-christmas-baubles-5053219",
+  "https://www.hotukdeals.com/deals/titanic-4k-uhd-blu-ray-blu-ray-extras-5053218",
+  "https://www.hotukdeals.com/deals/1000x-handheld-digital-microscope-for-kids-portable-miniscope-with-20-ips-screen-stem-toys-for-age-4-12-educational-science-gadget-5053217",
+  "https://www.hotukdeals.com/deals/bluesky-gel-nail-polish-base-and-top-coat-set-2-x-10ml-clear-5053216"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796110911.7365632,
-  "ebay": 1796110597.723335
+  "ebay": 1796111521.1084652
  },
  "ebay_seen": {
   "187110721591": 139.1,
