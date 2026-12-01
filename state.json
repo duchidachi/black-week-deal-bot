@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/plus-plus-go-hero-car-juego-de-bloques-de-construccion-2098002",
-  "https://www.chollometro.com/ofertas/10-de-descuento-en-ikea-jerez-2098001",
   "https://www.chollometro.com/ofertas/auriculares-gaming-con-cable-lenovo-h210-jack-35-mm-drivers-50-mm-almohadillas-tela-lavables-microfono-abatible-2098000",
   "https://www.chollometro.com/ofertas/yale-mirilla-electronica-digital-2097999",
   "https://www.chollometro.com/ofertas/netac-ram-32-gb-2-x-16-gb-ddr4-3200-mhz-2097998",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/12-price-advent-calendars-eg-yankee-candle-advent-wreath-gift-set-17-advent-calendar-ps1625-a-little-something-24-days-of-treats-ps15-5053119",
   "https://www.hotukdeals.com/deals/ugreen-finetrack-duo2-air-tracker-tag-for-apple-find-my-google-find-hub-4-pack-bluetooth-tracker-110db-alarm-ugreen-groupfba-5053118",
   "https://www.hotukdeals.com/deals/spider-man-1-3-4k-uhd-6-discs-uhd-bd-blu-ray-5053117",
-  "https://www.hotukdeals.com/deals/ugreen-25-inch-hard-drive-enclosure-hddssd-caddy-usb-30-sata-5gbps-ugreen-group-fba-5053116"
+  "https://www.hotukdeals.com/deals/ugreen-25-inch-hard-drive-enclosure-hddssd-caddy-usb-30-sata-5gbps-ugreen-group-fba-5053116",
+  "https://www.mydealz.de/deals/baratza-encore-esp-weiss-elektrische-kaffeemuhle-mit-kegelmahlwerk-fur-espresso-und-filterkaffee-2886570",
+  "https://www.dealabs.com/bons-plans/jean-homme-levis-511-slim-coloris-call-it-off-bleu-clair-3475799"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796090579.9766781,
-  "ebay": 1796091185.3358214
+  "ebay": 1796092106.077599
  },
  "ebay_seen": {
   "187110721591": 139.1,
