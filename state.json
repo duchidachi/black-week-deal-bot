@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/senora-doubtfire-papa-de-por-vida-mrs-doubtfire-1993-chris-columbus-blu-ray-2098027",
-  "https://www.chollometro.com/ofertas/olay-regenerist-serum-de-dia-ultrarreafirmante-niacinamida-vitamina-b3-y-peptidos-hidratacion-durante-24h-50ml-paquete-de-2-2098026",
-  "https://www.chollometro.com/ofertas/carrera-gafas-de-sol-unisex-2098025",
-  "https://nl.pepper.com/aanbiedingen/linksys-lgs352c-eu-48-poorts-gigabit-managed-netwerkswitch-met-4-x-10g-uplink-sfp-slots-at-ibood-430383",
-  "https://nl.pepper.com/aanbiedingen/de-beste-amazon-deals-gereedschap-430381",
-  "https://www.hotukdeals.com/deals/grand-court-30-shoes-infants-5052724",
   "https://www.hotukdeals.com/deals/bose-soundlink-plus-portable-speaker-refurbished-5052723",
   "https://www.hotukdeals.com/deals/grand-court-30-girls-shoes-infant-5052722",
   "https://www.mydealz.de/deals/hasbro-tabu-xxl-party-brettspiel-mit-4-spielvarianten-inkl-knoten-knut-pluschfigur-ab-12-jahren-ab-4-spielern-prime-muller-abholung-2863552",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/rotary-seamatic-300m-automatic-42mm-gmt-5053143",
   "https://www.hotukdeals.com/deals/lego-12-days-of-festive-treats-advent-calendar-lego-insider-app-5053142",
   "https://www.dealabs.com/bons-plans/jeu-de-societe-exploding-kittens-3475831",
-  "https://www.dealabs.com/bons-plans/ecran-pour-videoprojecteur-lumene-plazza-240-3475830"
+  "https://www.dealabs.com/bons-plans/ecran-pour-videoprojecteur-lumene-plazza-240-3475830",
+  "https://www.preisjaeger.at/deals/drivermax-18-jahreslizenz-kostenlos-373793",
+  "https://www.preisjaeger.at/deals/hofer-50-auf-spielwaren-373792",
+  "https://www.preisjaeger.at/deals/hofer-50-auf-nikolaus-produkte-373791",
+  "https://www.dealabs.com/bons-plans/atari-rayman-30th-anniversary-edition-ps5-3475834",
+  "https://www.dealabs.com/bons-plans/jeu-de-12-limes-a-aiguilles-ks-tools-1403050-l145-mm-3475833",
+  "https://nl.pepper.com/aanbiedingen/nintendo-switch-2-pokemon-z-a-legends-430430"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796103505.0502558,
-  "ebay": 1796103187.9166446
+  "ebay": 1796104129.4998043
  },
  "ebay_seen": {
   "187110721591": 139.1,
