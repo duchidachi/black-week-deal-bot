@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/alpro-bebida-vegetal-de-coco-barista-pack-de-8-x-1l-precio-con-suscribete-y-ahorra-2098848",
-  "https://www.chollometro.com/ofertas/braun-series-9-pro-afeitadora-electrica-hombre-9610si-negro-2098851",
-  "https://www.chollometro.com/ofertas/google-pixel-11-por-620-eur-con-cupon-en-aliexpress-2080923",
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-sports-resort-por-40320-eur-con-cupon-2082949",
-  "https://nl.pepper.com/aanbiedingen/podofo-1026-smart-carplay-android-auto-autoscherm-at-aliexpress-430464",
-  "https://www.hotukdeals.com/deals/monopoly-barbie-edition-board-game-property-trading-game-with-barbie-tokens-cards-locations-2-6-players-ages-8-quick-to-learn-5053337",
-  "https://www.hotukdeals.com/deals/elf-camo-colour-corrector-hydrating-long-lasting-colour-corrector-in-peach-orange-green-yellow-links-in-description-5053336",
-  "https://www.hotukdeals.com/deals/xbox-series-x-1tb-certified-refurbished-5053334",
-  "https://www.hotukdeals.com/deals/outdoor-garden-solar-security-lights-238-led-solar-motion-sensor-light-5053333",
-  "https://www.hotukdeals.com/deals/enventor-oscillating-multi-tools-300w-15000-22000-opm-6-variable-speeds-sold-by-enventor-sg-eu-fbq-5053332",
   "https://www.hotukdeals.com/deals/karl-lagerfeld-grey-eau-de-toilette-spray-100ml-5053331",
   "https://www.mydealz.de/deals/linda-apotheken-im-dezember-fur-kinder-kostenlose-lindani-buntstifte-in-der-linda-apotheke-abholen-2886768",
   "https://www.mydealz.de/deals/lokal-bis-zu-45-sparen-hofis-erlebnispark-6-tagestickets-fur-99-eur-1650-eurticket-oder-4-tickets-fur-79-eur-2886767",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/msc-jan-northern-europe-7-night-cruise-inside-cabin-solo-5053804",
   "https://www.hotukdeals.com/deals/eco-style-olive-oil-hair-gel-maximum-hold-alcohol-free-vegan-236-ml-5053803",
   "https://www.hotukdeals.com/deals/steelseries-apex-3-gaming-keyboard-silent-with-10-zone-rgb-illumination-ip32-premium-magnetic-wrist-rest-english-qwerty-layoutblack-5053802",
-  "https://www.hotukdeals.com/deals/msi-forge-k210-wireless-combo-qwerty-uk-layout-keyboard-mouse-bundle-scissor-switches-24ghz-120-hour-usb-20-mouse-1600-dpi-5053801"
+  "https://www.hotukdeals.com/deals/msi-forge-k210-wireless-combo-qwerty-uk-layout-keyboard-mouse-bundle-scissor-switches-24ghz-120-hour-usb-20-mouse-1600-dpi-5053801",
+  "https://www.mydealz.de/deals/zdf-mediathek-25-james-bond-007-filme-kostenlos-in-hd-streamen-von-dr-no-bis-spectre-auch-im-englischen-originalton-2887055",
+  "https://www.mydealz.de/deals/bundle-corsair-clipper-pro-mini-60-gaming-tastatur-mit-hall-effect-flashtop-socd-keyboard-protector-case-de-qwertz-kabelgebunden-2887054",
+  "https://www.mydealz.de/deals/vst-plugin-fracture-sounds-string-chords-kostenlos-virtuelles-instrument-sampler-kontakt-8-player-notwendig-kostenlos-2887053",
+  "https://www.preisjaeger.at/deals/cineplexx-avdentkalender-373838",
+  "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-8-go-gddr7-3476350",
+  "https://www.chollometro.com/ofertas/xiaomi-monitor-gaming-curvo-g34wqi-2026-34-wqhd-180hz-2099395",
+  "https://www.chollometro.com/ofertas/2-gorros-de-seda-para-dormir-2099394",
+  "https://www.chollometro.com/ofertas/essence-base-de-maquillaje-en-barra-2099393",
+  "https://www.hotukdeals.com/deals/lego-creator-expert-10294-titanic-5053806",
+  "https://www.hotukdeals.com/deals/free-electricity-xmas-day-up-to-ps10-via-uswitch-5053805"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796140385.3423634,
-  "ebay": 1796140067.3879526
+  "ebay": 1796141106.0403113
  },
  "ebay_seen": {
   "187110721591": 139.1,
