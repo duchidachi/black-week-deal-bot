@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/36939eur-eff-insta360-x5-standard-bundle-actioncam-wlan-touchscreen-6-cashback-2887014",
-  "https://www.mydealz.de/deals/edeka-hela-gewurzketchup-verschiedenen-sorten-800ml-flasche-1l-235eur-2887013",
-  "https://www.preisjaeger.at/gutschein/honor-magicpad-4-wifi-12gb256gb-white-fur-58491-eur-statt-64990-eur-10-373830",
   "https://www.dealabs.com/bons-plans/distribution-gratuite-de-paniers-alimentaires-gennevilliers-92-3476310",
   "https://www.dealabs.com/bons-plans/gonfleur-pneus-sans-fil-150-psicompresseur-air-portatif-led-usb-c-3476309",
   "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-naples-nap-avec-transavia-ex-du-20-au-23-fevrier-2027-petit-bagage-a-main-inclus-3476306",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/grand-seikomechanical-seasons-spring-watch-sbgj251g-5054082",
   "https://www.hotukdeals.com/deals/day-trip-return-flights-from-london-ps34-manchester-ps55-to-milan-bergamomalpensa-january-underseat-bag-incl-no-hotel-needed-5054081",
   "https://www.hotukdeals.com/deals/grand-seiko-yuki-momiji-395mm-watch-sbgj273g-5054080",
-  "https://www.hotukdeals.com/deals/xiaomi-oscillating-toothbrush-pro-5054077"
+  "https://www.hotukdeals.com/deals/xiaomi-oscillating-toothbrush-pro-5054077",
+  "https://www.preisjaeger.at/deals/christbaum-bei-ikea-bratislava-fur-effektiv-12-euro-373847",
+  "https://nl.pepper.com/aanbiedingen/jingle-jam-2026-steam-game-bundle-19-games-extras-voor-ps35-voor-het-goede-doel-430586",
+  "https://www.hotukdeals.com/deals/fungi-two-player-card-game-pegasus-spiele-age-10-ps799-at-amazon-5054084"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796164122.7998807,
-  "ebay": 1796163806.021826
+  "ebay": 1796164853.8809905
  },
  "ebay_seen": {
   "187110721591": 139.1,
