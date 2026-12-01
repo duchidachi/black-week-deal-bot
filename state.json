@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lego-technic-coche-porsche-911-gt3-r-rexy-ao-racing-42224-2098012",
   "https://www.chollometro.com/ofertas/zapatillas-barefoot-marca-blanca-2098011",
   "https://www.chollometro.com/ofertas/smart-tv-55-samsung-hg55au800eexen-4k-ultra-hd-led-hdr10-samsung-tv-plus-wi-fi-bluetooth-ethernet-vesa-200x200-2098010",
   "https://www.chollometro.com/ofertas/mochila-de-bebe-con-cambiador-y-panales-2098009",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/thehunter-call-of-the-wild-sur-pc-dematerialise-steam-3475818",
   "https://www.dealabs.com/bons-plans/crysis-sur-pc-dematerialise-gog-drm-free-3475822",
   "https://www.dealabs.com/bons-plans/new-balance-9060-femme-chaussures-3475821",
-  "https://nl.pepper.com/aanbiedingen/lidl-verstuur-een-gratis-kaartje-incl-postzegel-twv-eur525-430429"
+  "https://nl.pepper.com/aanbiedingen/lidl-verstuur-een-gratis-kaartje-incl-postzegel-twv-eur525-430429",
+  "https://www.dealabs.com/bons-plans/nintendo-switch-2-joy-con-controller-paire-bluelight-yellow-3475823"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796097979.6526034,
-  "ebay": 1796098585.3772101
+  "ebay": 1796099505.7582617
  },
  "ebay_seen": {
   "187110721591": 139.1,
