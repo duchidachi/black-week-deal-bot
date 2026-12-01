@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/pluschtier-drache-ohnezahn-mit-griff-und-gleitfunktion-30-cm-lang-marketplace-prime-2886267",
-  "https://www.mydealz.de/deals/aliexpress-zendure-solarflow-2400-ac-ab3000l-speicher-set-384-kwh-de-lager-fur-91546-eur-via-paypal-2886260",
   "https://www.dealabs.com/bons-plans/disque-dur-externe-portable-25-toshiba-canvio-basics-2-to-usb-32-gen-1-3475495",
   "https://www.dealabs.com/bons-plans/black-myth-wukong-pc-steam-cle-global-3475500",
   "https://www.dealabs.com/bons-plans/manette-sans-fil-turtle-beach-rematch-donkey-kong-sous-licence-officielle-de-nintendo-switch-switch-2-3475501",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/ugreen-ipad-stand-tablet-discount-at-checkout-ugreen-group-limited-uk-fba-5053110",
   "https://www.hotukdeals.com/deals/ugreen-bluetooth-60-aux-receiver-for-car-hands-free-call-15h-playtime-ugreen-group-fba-5053113",
   "https://www.hotukdeals.com/deals/omron-m1-basic-upper-arm-blood-pressure-bp-monitor-clinically-validated-for-home-use-cuff-22-32-cm-one-touch-measurement-5053112",
-  "https://www.hotukdeals.com/deals/ugreen-nexode-pro-160w-usb-c-charger-5-port-fast-charger-with-smart-display-ugreen-groupfba-5053111"
+  "https://www.hotukdeals.com/deals/ugreen-nexode-pro-160w-usb-c-charger-5-port-fast-charger-with-smart-display-ugreen-groupfba-5053111",
+  "https://www.dealabs.com/bons-plans/figurine-articulee-star-wars-dark-vador-hauteur-de-24-cm-3475798",
+  "https://www.hotukdeals.com/deals/ugreen-hdmi-21-cable-certified-10k-8k-4k-at-240144120hz-earc-dolby-atmos1m-ugreen-group-fba-5053114"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796090579.9766781,
-  "ebay": 1796090266.0793114
+  "ebay": 1796091185.3358214
  },
  "ebay_seen": {
   "187110721591": 139.1,
