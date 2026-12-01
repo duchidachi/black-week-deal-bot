@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/auriculares-bluetooth-xiaomi-clip-auriculares-xiaomi-mi-in-ear-headphones-con-mi-points-114eur-2099346",
-  "https://www.chollometro.com/ofertas/rayman-30th-anniversary-edition-switch-2099344",
-  "https://www.chollometro.com/ofertas/the-north-face-mountain-athletics-20-pantalon-de-forro-polar-stone-slab-tallas-s-a-xl-2099343",
-  "https://www.chollometro.com/ofertas/pack-12-viales-drasanvi-energy-shot-sabor-limon-60-ml-157mg-cafeina-taurina-guarana-magnesio-sin-azucar-2099342",
-  "https://www.chollometro.com/ofertas/columbia-zapatillas-de-senderismo-impermeables-hombre-redmond-vi-marron-2099341",
-  "https://www.chollometro.com/ofertas/the-disney-afternoon-collection-switch-2-en-amazon-2099339",
-  "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-78-korting-op-sneakers-voor-dames-heren-en-kids-oa-reebok-vans-nike-en-puma-430543",
-  "https://www.hotukdeals.com/deals/cadbury-heroes-or-roses-tub-475g-clubcard-price-5053769",
-  "https://www.hotukdeals.com/deals/playstation-dualsense-wireless-controller-starlight-blue-5053768",
-  "https://www.hotukdeals.com/deals/daz-60-washing-pods-fresh-jasmine-at-farmfoods-instore-5053766",
-  "https://www.hotukdeals.com/deals/aoc-q27b35e-27-inch-wqhd-monitor-75hz-ips-panel-4ms-gtg-hdr10-2560x1440-hdmi-1x-14-dp-1x-14-black-5053765",
-  "https://www.hotukdeals.com/deals/garnier-face-eye-sheet-mask-trio-gift-set-3pc-5053764",
-  "https://www.hotukdeals.com/deals/gamrombo-wireless-smartadapt-controller-for-ps5pc-full-featured-black-5053763",
-  "https://www.hotukdeals.com/deals/grupo-erik-naruto-shippuden-large-mouse-mat-gaming-mouse-pad-xxl-merch-5053762",
   "https://www.hotukdeals.com/deals/gamrombo-wireless-controller-for-ps5-pc-steam-deck-mac-ios-android-5053761",
   "https://www.hotukdeals.com/deals/insta360-x5-360-degree-action-camera-standard-bundle-8k30-360-or-4k60-dual-1128-42mp-cameras-wcode-5053760",
   "https://www.hotukdeals.com/deals/playstation-ps5-dualsense-wireless-controller-flare-orange-5053759",
@@ -1558,7 +1544,21 @@
   "https://www.mydealz.de/deals/penny-tiktok-geschenkkarten-mit-15-cashback-als-coupon-ab-35eur-einkaufswert-mit-app-2887366",
   "https://www.preisjaeger.at/deals/philips-sonicare-3100-elektrische-zahnburste-zweierpack-modell-hx367513-373833",
   "https://www.preisjaeger.at/deals/nordmanntanne-140-180-cm-373832",
-  "https://www.dealabs.com/bons-plans/lego-pokemon-pikachu-et-poke-ball-72152-2050-pieces-3476691"
+  "https://www.dealabs.com/bons-plans/lego-pokemon-pikachu-et-poke-ball-72152-2050-pieces-3476691",
+  "https://www.mydealz.de/deals/parkside-tischbohrmaschine-ptbmod-710-d4-mit-elektronischer-drehzahlregelung-2843233",
+  "https://www.mydealz.de/deals/nike-schuhe-im-sale-nike-charge-air-max-90-mercurial-dunk-high-air-max-ivo-air-zoom-pegaus-41-sp-nike-sb-ps8-2887368",
+  "https://www.dealabs.com/bons-plans/cd-iam-lecole-du-micro-dargent-3476690",
+  "https://www.chollometro.com/ofertas/cajatorre-be-quiet-pure-base-600-plata-2099933",
+  "https://www.chollometro.com/ofertas/autorradio-podofo-8-core-android-ford-transit-2015-carplayandroid-auto-gps-4g-lte-wifi-2g64g-cy2-2099932",
+  "https://www.chollometro.com/ofertas/skechers-hombre-summits-high-range-slip-in-entrenador-2099931",
+  "https://www.chollometro.com/ofertas/placa-gas-natural-cata-lci6021bk-3-fuegos-60cm-2099930",
+  "https://www.chollometro.com/cupones/21-descuento-en-relojes-seiko-2099929",
+  "https://www.chollometro.com/ofertas/john-carter-2012-andrew-stanton-blu-ray-2099928",
+  "https://www.chollometro.com/ofertas/wnaderstop-ps5-2099927",
+  "https://www.chollometro.com/ofertas/milka-choco-brownie-bizcocho-chocolate-con-leche-pack-24-x-50g-2099925",
+  "https://nl.pepper.com/aanbiedingen/mediamarkt-11-gratis-dagdeal-fresh-n-rebel-code-junior-hoofdtelefoon-eur28-430590",
+  "https://nl.pepper.com/aanbiedingen/led-kerstboom-spiraal-120-cm-364-leds-action-430589",
+  "https://www.hotukdeals.com/deals/25-days-of-deals-at-sports-direct-5054104"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796168071.7489395,
-  "ebay": 1796167755.6153505
+  "ebay": 1796168819.0131397
  },
  "ebay_seen": {
   "187110721591": 139.1,
