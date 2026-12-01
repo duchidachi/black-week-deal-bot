@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/technisat-viola-3-tragbares-dab-radio-dab-ukw-akku-led-taschenlampe-kompakt-amazon-prime-2886275",
   "https://www.mydealz.de/deals/shimano-steps-bt-en805-e-bike-akku-504-wh-fur-11399-eur-inkl-versand-51-2886274",
   "https://www.mydealz.de/deals/coolshop-siemens-eq500-classic-kaffeevollautomat-tp515r02-weiss-coffeeselect-display-19-l-fur-495eur-inkl-versand-2886273",
   "https://www.dealabs.com/bons-plans/precommande-hela-harmony-edition-sur-nintendo-switch-2-3475508",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/ring-wired-video-doorbell-5053131",
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886580",
   "https://www.hotukdeals.com/deals/marvels-wolverine-ps5-5053132",
-  "https://www.preisjaeger.at/deals/apple-iphone-17-256gb-weiss-373790"
+  "https://www.preisjaeger.at/deals/apple-iphone-17-256gb-weiss-373790",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886583"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796094284.5153425,
-  "ebay": 1796094890.1486247
+  "ebay": 1796095821.4002087
  },
  "ebay_seen": {
   "187110721591": 139.1,
