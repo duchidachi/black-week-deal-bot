@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/milka-oreo-tableta-de-chocolate-leche-y-oreo-pack-3-tabletas-x-100g-2097971",
-  "https://www.chollometro.com/ofertas/smart-tv-oled-55-lg-oled55c66lb-evo-ai-c6-2026-4k-uhd-165hz-vrr-a11-ai-gen3-dolby-vision-4x-hdmi-21-2097970",
-  "https://www.chollometro.com/ofertas/wild-west-legacy-ultimate-edition-ps5-2097969",
-  "https://www.chollometro.com/ofertas/educa-puzzle-marvel-avengers-2x100-piezas-puzzle-6-anos-2097974",
   "https://nl.pepper.com/aanbiedingen/ikea-kerstartikelen-tot-70-korting-430376",
   "https://www.hotukdeals.com/deals/aero-blaze-3-trail-running-shoes-womens-5052699",
   "https://www.hotukdeals.com/deals/manchester-united-away-football-shirt-2025-2026-juniors-5052698",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/arc-raiders-standard-edition-pc-xbox-series-xs-sold-by-caps-xbox-store-w-code-5053095",
   "https://www.hotukdeals.com/deals/shark-detect-xl-corded-upright-vacuum-cleaner-duoclean-detect-5053094",
   "https://www.hotukdeals.com/deals/ugreen-hard-drive-enclosure-sata-to-usb-30-caddy-2535-inch-hdd-ssd-supports-to-32tb-hard-drives-hard-drive-reader-docking-station-5053093",
-  "https://www.hotukdeals.com/deals/sid-meiers-civilization-vii-nintendo-switch-2-sold-by-digital-imperium-w-code-5053092"
+  "https://www.hotukdeals.com/deals/sid-meiers-civilization-vii-nintendo-switch-2-sold-by-digital-imperium-w-code-5053092",
+  "https://www.mydealz.de/deals/wiim-amp-pro-2886559",
+  "https://www.dealabs.com/bons-plans/mathland-maths-pour-enfants-gratuit-sur-ios-dematerialise-app-store-3475788",
+  "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-8-boutons-bluetooth-24-ghz-recepteur-usb-graphite-ou-gris-pale-2-mois-adobe-via-odr-de-20eur-3475787",
+  "https://www.hotukdeals.com/deals/lego-star-wars-millennium-falcon-75375-5053096"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796085041.0946596,
-  "ebay": 1796085647.773081
+  "ebay": 1796086568.4694176
  },
  "ebay_seen": {
   "187110721591": 139.1,
