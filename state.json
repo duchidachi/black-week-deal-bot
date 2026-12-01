@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/het-noodfonds-energie-opent-op-4-januari-430541",
-  "https://www.hotukdeals.com/deals/mackies-ice-cream-1l-strawberry-honeycomb-raspberry-ripple-scottish-tablet-salted-caramel-traditional-5053745",
-  "https://www.hotukdeals.com/deals/vasagle-c-shaped-side-table-steel-frame-modern-basic-rustic-brownblack-voucher-price-5053744",
-  "https://www.hotukdeals.com/deals/blueendless-st108-10-in-1-usb-laptop-docking-station-usb-hdmi-4k60-sd-card-reader-pd-100w-at-shenzhen-blueendless-co-ltd-5053743",
-  "https://www.hotukdeals.com/deals/ribena-pineapple-and-passion-fruit-juice-drink-no-added-sugar-multipack-12-x-500ml-delayed-dispatch-5053742",
-  "https://www.hotukdeals.com/deals/belkin-usb-c-hub-5-port-hub-w-4k-hdmi-display-at-60hz-100w-power-delivery-5gbps-usb-c-multiport-adapter-upgraded-hdmi-20-grey-5053741",
   "https://www.mydealz.de/deals/expert-shark-speedstyle-pro-5-in-1-haartrockner-hd752eu-fur-99eur-39-bestpreis-2887029",
   "https://www.mydealz.de/deals/songmics-reise-schmuckkastchen-in-pastellrosa-16-x-11-x-53-cm-5-zonen-fur-48-ohrringe-ketten-ringe-samtfutter-prime-2886817",
   "https://www.mydealz.de/deals/energydrink-effect-bei-aldi-nord-2887028",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/gildan-adult-heavy-cotton-t-shirt-style-g5000-10-pack-royal-blue-size-l-only-5054100",
   "https://www.hotukdeals.com/deals/raymond-weilfreelancer-42mm-mens-watch-2775-st1-20051-5054099",
   "https://www.hotukdeals.com/deals/seiko-5-sports-blue-395mm-mens-watch-mpn-srpg29k1-5054098",
-  "https://www.hotukdeals.com/deals/gxtrust-rynox-bluetooth-mobile-gaming-controller-handheld-android-ios-5054097"
+  "https://www.hotukdeals.com/deals/gxtrust-rynox-bluetooth-mobile-gaming-controller-handheld-android-ios-5054097",
+  "https://www.mydealz.de/deals/tefal-ingenio-unlimited-on-l39593-13-tlg-topf-pfannenset-titanium-6x-induktion-2-abnehmbare-griffe-2887358",
+  "https://www.chollometro.com/ofertas/action-arbol-de-navidad-de-210cm-2096862",
+  "https://www.chollometro.com/ofertas/regleta-pro-max-6-tomas-3680w-interruptor-disponible-en-tienda-02-de-diciembre-2096658",
+  "https://www.chollometro.com/ofertas/disney-sudadera-polar-junior-grinch-stitch-o-spiderman-2094471",
+  "https://www.chollometro.com/ofertas/funko-tostadora-sudaderas-chaqueta-polar-tienda-de-madera-juguetes-rpa-factori-lidl-2087958",
+  "https://www.chollometro.com/ofertas/schmidt-puzzle-1000-piezas-varios-modelos-2040434"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796166095.2154245,
-  "ebay": 1796165778.4589527
+  "ebay": 1796166832.1057727
  },
  "ebay_seen": {
   "187110721591": 139.1,
