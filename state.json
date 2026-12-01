@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-star-wars-letoile-de-la-mort-75419-3475785",
-  "https://www.dealabs.com/bons-plans/ghost-of-tsushima-directors-cut-ps4-3475779",
-  "https://www.mydealz.de/deals/glenkinchie-distillers-edition-12-whisky-20062018-07l-43-2886556",
-  "https://www.mydealz.de/deals/computer-bild-download-adventskalender-jeden-tag-eine-neue-kostenlose-vollversion-herunterladen-2886557",
-  "https://www.dealabs.com/bons-plans/smartphone-google-pixel-11-pro-xl-5g-256-go-via-bonus-reprise-250eur-et-odr-200eur-3475786",
-  "https://www.chollometro.com/ofertas/calendario-de-adviento-dia-1-tomodachi-life-una-vida-de-ensueno-nintendo-switch-2098558",
-  "https://www.chollometro.com/ofertas/robot-aspirador-y-friegasuelos-mova-z70-ultra-roller-complete-negro-36000-pa-rodillo-27-cm-dtof-ia-base-100-c-2098557",
-  "https://www.chollometro.com/ofertas/apple-cable-usb-c-trenzado-240w-2-m-2098556",
-  "https://www.chollometro.com/ofertas/plancha-de-vapor-rowenta-dw8207-2800-w-sistema-antigoteo45-gm-suela-microsteam-400-hd-laser-2098555",
-  "https://www.chollometro.com/ofertas/cargador-de-bateria-de-20-v-24a-2098554",
-  "https://www.chollometro.com/ofertas/nanocable-cable-usb-c-10014302-comb-2-m-2098553",
-  "https://www.chollometro.com/ofertas/atornillador-de-impacto-550-w-2098552",
-  "https://www.chollometro.com/ofertas/fresadora-pof-1200-e4-1200-w-2098551",
   "https://www.chollometro.com/ofertas/laser-de-lineas-en-cruz-con-bateria-de-4-v-pkllp-360-b3-con-laser-de-rotacion-de-360-2098550",
   "https://www.chollometro.com/ofertas/set-de-inicio-de-pintor-de-7-o-10-piezas-rodillo-de-pintura-con-barra-telescopica-de-aluminio-de-3-piezas-2098549",
   "https://www.chollometro.com/ofertas/juego-de-puntas-con-carraca-81-piezas-2098548",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/coche-metalico-de-juguete-escala-132-pull-back-con-luces-sonidos-y-puertas-de-tijera-marca-dghsca-2099028",
   "https://nl.pepper.com/aanbiedingen/wolfbox-mf200-oplaadbare-accu-222-wh-74-v-430496",
   "https://www.hotukdeals.com/deals/catherine-lansfield-kids-digger-dreams-cosy-fleece-130x170cm-blanket-throw-blue-5053511",
-  "https://www.hotukdeals.com/deals/elden-ring-for-playstation-5-sold-by-bt-games-ltd-fba-5053510"
+  "https://www.hotukdeals.com/deals/elden-ring-for-playstation-5-sold-by-bt-games-ltd-fba-5053510",
+  "https://www.mydealz.de/deals/lego-art-love-31214-deko-bausatz-fur-erwachsene-791-teile-pop-art-skulptur-nach-robert-indiana-2886889",
+  "https://www.mydealz.de/deals/lidl-silvercrest-doppelzonen-heissluftfritteuse-95l-shfdd-2600-d1-4999eur-2886890",
+  "https://www.mydealz.de/deals/waipu-perfect-plus-netflix-alle-stufen-50-gmx-kunden-2886884",
+  "https://www.dealabs.com/bons-plans/tefal-cocotte-en-fonte-daluminium-air-soft-light-antiadhesif-24cm-3476115",
+  "https://www.dealabs.com/bons-plans/ezviz-4k-8mp-judas-de-porte-camera-surveillance-ep4-argent-3476121",
+  "https://www.dealabs.com/bons-plans/samsung-galaxy-buds4-pro-chargeur-odr-samsung-3476120",
+  "https://www.dealabs.com/bons-plans/alimentation-pc-atx-modulaire-corsair-rm750e-2025-compatible-atx-31-et-pcie-51-3476119",
+  "https://www.chollometro.com/ofertas/new-balance-ellipse-zapatillas-zapatillas-running-2099041",
+  "https://nl.pepper.com/aanbiedingen/jack-jones-gebreide-pullover-trui-twee-kleuren-430497",
+  "https://www.hotukdeals.com/deals/xiaomi-poco-m8-smartphone-8512gb-black-677-120hz-fiow-amoled-display-with-student-code-5053516",
+  "https://www.hotukdeals.com/deals/orks-armoured-blitzmob-battleforce-warhammer-40k-5053515",
+  "https://www.hotukdeals.com/deals/playstation-dualsense-wireless-controller-white-5053514",
+  "https://www.hotukdeals.com/deals/space-wolves-battleforce-champions-of-fenris-5053513"
  ],
  "errors": {
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": 1
@@ -1573,7 +1573,7 @@
  ],
  "last_run": {
   "geizhals": 1796124529.0727386,
-  "ebay": 1796124214.3850558
+  "ebay": 1796125265.6859493
  },
  "ebay_seen": {
   "187110721591": 139.1,
