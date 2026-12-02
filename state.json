@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sindelfingen-schauwerk-museumseintritt-gratis-statt-8-eur-100-am-6-13-2012-2887726",
-  "https://www.mydealz.de/deals/pbb-direkt-festgeld-10-jahre-40-pa-5-jahre-39-pa-3-jahre-38-pa-2-jahre-37-1-jahr-34-de-steuereinfach-2887725",
-  "https://www.mydealz.de/deals/aachen-brand-nikolausschwimmen-gratis-eintritt-fur-kinder-und-jugendliche-am-612-2887724",
-  "https://www.dealabs.com/bons-plans/silent-hill-2-silent-hill-f-standard-dual-pack-3477043",
-  "https://www.dealabs.com/bons-plans/braun-tondeuse-electrique-tout-en-un-series-3-aio3540-3-en-1-grise-batterie-rechargeable-sabots-et-tetes-lavables-lame-ultra-affutee-3477044",
-  "https://www.dealabs.com/bons-plans/legends-pinball-hdp-atgames-flipper-teenage-mutant-ninja-turtles-3477042",
-  "https://www.dealabs.com/bons-plans/alimentation-pc-seasonic-prime-tx-1600-1600-w-80-titanium-atx-30-pcie-50-entierement-modulaire-3477041",
-  "https://www.chollometro.com/ofertas/xiaomi-18-pro-max-12512gb-amoled-ltpo-de-69-29-amoled-snapdragon-8-elite-extreme-gen-6-triple-camara-200mp-ois-7050mah-100w-2100494",
   "https://www.chollometro.com/ofertas/yakuza-6-the-song-of-life-pc-2100493",
   "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-27-descuentos-del-38-al-50-como-nuevo-y-muy-bueno-2100492",
   "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-27-descuentos-del-38-al-50-como-nuevo-y-muy-bueno-2100491",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/sambucol-original-natural-black-elderberry-5054966",
   "https://www.hotukdeals.com/deals/morphy-richards-kettle-15l-jug-matte-midnight-blue-3kwsignature-100703-5054965",
   "https://www.hotukdeals.com/deals/costa-brava-serrano-ham-bone-in-leg-65-kg-including-stand-carving-knife-instore-5054964",
-  "https://www.hotukdeals.com/deals/valor-mortis-playstation-5-5054963"
+  "https://www.hotukdeals.com/deals/valor-mortis-playstation-5-5054963",
+  "https://www.mydealz.de/deals/joybuy-3-x-maxi-packs-cottonelle-feuchtes-toilettenpapier-kamille-aloe-vera-18-84-tucher-fur-2274-eur-als-joybuy-app-neukunde-2888030",
+  "https://www.mydealz.de/deals/watergarden-2-probepackchen-gratis-versand-durch-newsletteranmeldung-2888029",
+  "https://www.mydealz.de/deals/flaconiparfumdreamscb-jean-paul-gaultier-classique-eau-de-toilette-100ml-o-50100ml-41965573eur-mit-cb-parfumo-damen-topliste-nr-76-2888028",
+  "https://www.dealabs.com/bons-plans/montre-orient-contemporary-open-heart-ra-ar0008e-mecanique-f6s22-408-mm-verre-saphir-5-atm-3477393",
+  "https://www.dealabs.com/bons-plans/mini-pc-soyo-m4-power-amd-ryzen-3-3250c-8gb-ddr4-256gb-m2-ssd-windows-11-pro-3477391",
+  "https://www.dealabs.com/bons-plans/aspirateur-laveur-dreame-h15-pro-heat-3477392",
+  "https://www.hotukdeals.com/deals/baseus-100w-usb-c-charger-plug-3-port-2-usb-c-1-usb-a-compact-pps-wall-charger-sold-by-baseus-brand-store-fba-5054970",
+  "https://www.hotukdeals.com/deals/kirby-and-the-world-beyond-5054969"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796247189.0354438,
-  "ebay": 1796247931.8620365
+  "ebay": 1796248872.2116022
  },
  "ebay_seen": {
   "187110721591": 139.1,
