@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/acer-nitro-xv270u-p6-quad-hd-27-tft-lcd-gaming-monitor-black-5053753",
-  "https://www.hotukdeals.com/deals/gp-aa-batteries-40-pack-15v-alkaline-double-a-10-yr-long-shelf-life-5053752",
-  "https://www.hotukdeals.com/deals/ariana-grande-mod-vanilla-body-mist-236ml-ps650-amazon-5053751",
-  "https://www.hotukdeals.com/deals/14-pack-penguin-originalgold-5053750",
   "https://www.mydealz.de/deals/apple-iphone-air-wolkenweiss-lichtgold-1000-gb-esim-zustand-premium-12-monate-garantie-2866429",
   "https://www.mydealz.de/gutscheine/jetzt-doppelte-kwk-pramie-bei-horizoom-5eur-2887040",
   "https://www.mydealz.de/deals/3-krimispiele-nach-wahl-fur-65-eur-inkl-versand-im-bundle-bei-magnificum-2887039",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/amazon-milk-honey-hand-soap-8-x-500ml-bottles-or-4-x-1000ml-refill-pouches-5054105",
   "https://www.mydealz.de/deals/taiwan-2-fur-1-10-tage-fur-89950-eur-pp-bei-2-fluge-20-kg-gepack-7-hotelnachte-schnellzug-framuc-2887369",
   "https://www.mydealz.de/deals/alpino-128-dreikant-buntstifte-unica-bunt-prime-2887370",
-  "https://nl.pepper.com/aanbiedingen/sony-dualsense-ps5-controller-vanaf-eur4999-via-ing-rentepunten-bij-mediamarkt-430592"
+  "https://nl.pepper.com/aanbiedingen/sony-dualsense-ps5-controller-vanaf-eur4999-via-ing-rentepunten-bij-mediamarkt-430592",
+  "https://www.chollometro.com/ofertas/monix-noir-m640012-12-tazas-negro-cafetera-italiana-2099937",
+  "https://www.chollometro.com/ofertas/radio-coche-podofo-8-nucleos-android-hyundai-i20-2015-17-izq-carplay-android-auto-gps-4g-8g128g-v8-2099936",
+  "https://www.chollometro.com/ofertas/radio-podofo-android-ford-transit-2015-carplay-inalambrico-android-auto-gps-4g-lte-wifi-ca4-64g-2099934",
+  "https://www.hotukdeals.com/deals/duracell-aa-rechargeable-batteries-2500-mah-4-pack-ps850-ss-5054108"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796168071.7489395,
-  "ebay": 1796168819.0131397
+  "ebay": 1796169746.9810362
  },
  "ebay_seen": {
   "187110721591": 139.1,
