@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T22:39:35+00:00"
+   "checked": "2026-12-02T23:13:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T22:40:20+00:00"
+   "checked": "2026-12-02T23:14:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T22:40:07+00:00"
+   "checked": "2026-12-02T23:13:10+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-02T22:40:32+00:00"
+   "checked": "2026-12-02T23:12:20+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-02T22:39:51+00:00"
+   "checked": "2026-12-02T23:12:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T22:41:00+00:00"
+   "checked": "2026-12-02T23:13:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T22:40:48+00:00"
+   "checked": "2026-12-02T23:14:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/russell-hobbs-george-foreman-grill-electrico-1630w-2100520",
-  "https://www.chollometro.com/ofertas/iscooter-i8-patinete-electrico-2100519",
-  "https://www.chollometro.com/ofertas/oral-b-io-6-cepillo-de-dientes-electrico-con-3-cabezales-gris-2100518",
-  "https://www.chollometro.com/ofertas/mayonesa-chovi-gratis-reembolso-de-hasta-199-eur-la-ensaladilla-de-tu-suegra-esta-navidad-la-paga-chovi-2100517",
-  "https://nl.pepper.com/aanbiedingen/11-gratis-sodastream-mixbox-72-liter-frisdrank-voor-21-euro-430673",
-  "https://www.hotukdeals.com/deals/lego-creator-3in1-sea-animals-beautiful-dolphins-31385-price-at-checkout-ps2429-no-rush-5054607",
-  "https://www.hotukdeals.com/deals/lemieux-disney-hobby-horse-and-accessories-set-all-characters-5054606",
   "https://www.hotukdeals.com/deals/citizen-eco-drive-titanium-watch-sapphire-crystal-model-bm8560-11xc-amazon-eu-5054605",
   "https://www.hotukdeals.com/deals/bamkey-usb-c-to-usb-c-charger-cable-2-pack-1m-2m-60w-nylon-braided-sold-by-farplus-eu-fba-5054603",
   "https://www.hotukdeals.com/deals/jan-o2-priority-offers-free-tonys-chocolonely-sample-delivered-free-ps2-ms-gift-card-health-shot-in-store-or-at-an-ms-cafe-5054602",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/camara-infantil-instantanea-2101162",
   "https://www.chollometro.com/ofertas/faber-castell-estuche-6-rotuladores-pitt-artist-pen-manga-shonen-2101161",
   "https://nl.pepper.com/aanbiedingen/100-dagen-gratis-readly-at-kpn-430716",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-s26-ultra-smartphone-256gb-blackcobalt-violet-free-buds4-wcode-claim-ps200-cashback-ps779-wcb-5055005"
+  "https://www.hotukdeals.com/deals/samsung-galaxy-s26-ultra-smartphone-256gb-blackcobalt-violet-free-buds4-wcode-claim-ps200-cashback-ps779-wcb-5055005",
+  "https://www.mydealz.de/deals/offline-lidl-20-auf-alle-parkside-artikel-im-der-filiale-mit-lidl-plus-2888042",
+  "https://www.dealabs.com/bons-plans/montre-casio-mtp-1302pl-1avef-bracelet-cuir-noir-3477421",
+  "https://www.dealabs.com/bons-plans/sweat-pullbear-zippe-a-brandebourg-3477420",
+  "https://www.chollometro.com/ofertas/irrigador-dental-portatil-2101172",
+  "https://www.chollometro.com/ofertas/roedora-550-w-parkside-2101171",
+  "https://www.chollometro.com/ofertas/aspiradora-sin-cable-aspirador-escoba-sin-cable-600w55kpa70min-con-3-niveles-2101169",
+  "https://www.hotukdeals.com/deals/world-of-warcraft-12-month-membership-celebration-pass-5055007"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796251163.9858782,
+  "geizhals": 1796253123.3425636,
   "ebay": 1796252808.2828822
  },
  "ebay_seen": {
