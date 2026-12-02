@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/double-vinyle-john-coltrane-blue-train-the-complete-masters-3476346",
-  "https://www.chollometro.com/ofertas/pegatinas-terror-infantiles-adultos-20-sets-escenas-3d-casa-en-miniatura-diy-scene-sticker-libro-pegatinas-reutilizables-2099387",
-  "https://www.chollometro.com/ofertas/monitor-gaming-27-2k-qhd-fast-ips-210hz-hdr400-y-g-sync-2099390",
-  "https://www.chollometro.com/ofertas/sierra-de-sable-recargable-tiendas-en-la-descripcion-2099389",
   "https://www.chollometro.com/ofertas/simba-peluche-angel-de-lilo-y-stitch-disney-peluche-25cm-licencia-oficial-2099385",
   "https://nl.pepper.com/aanbiedingen/kerst-advent-parfumerienl-430551",
   "https://www.hotukdeals.com/deals/msc-jan-northern-europe-7-night-cruise-inside-cabin-solo-5053804",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/masques-de-ski-oakley-flight-deck-m-l-hi-pink-sapphir-argon-torch-gold-3476724",
   "https://www.dealabs.com/bons-plans/gel-douche-bulldog-500ml-citron-et-bergamote-3476723",
   "https://www.hotukdeals.com/deals/kendo-20oz-fiberglass-axe-5054152",
-  "https://www.hotukdeals.com/deals/google-pixel-11-pro-256gb-claim-galaxy-watch5-ps10-topup-all-colours-5054151"
+  "https://www.hotukdeals.com/deals/google-pixel-11-pro-256gb-claim-galaxy-watch5-ps10-topup-all-colours-5054151",
+  "https://www.mydealz.de/deals/tokyo-tokyo-remastered-limited-reissue-600-copies-vinyl-2887410",
+  "https://www.mydealz.de/deals/in-the-grey-499eur-hd-digital-apple-tv-2887409",
+  "https://www.preisjaeger.at/deals/20-auf-christbaume-mit-der-heyobi-app-373837",
+  "https://www.preisjaeger.at/deals/samsung-rb34c600esaef-kuhl-gefrierkombination-space-max-344l-373836"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796176016.4753656,
-  "ebay": 1796176758.2812667
+  "ebay": 1796177686.6121442
  },
  "ebay_seen": {
   "187110721591": 139.1,
