@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/corsair-skiff-100-quiet-rgb-wired-gaming-keyboard-uk-qwerty-black-5053797",
   "https://www.hotukdeals.com/deals/forbidden-silenvil-free-to-keep-meta-quest-3-3s-vr-game-5053796",
   "https://www.mydealz.de/deals/prime-radiohead-pablo-honey-lp-2887052",
   "https://www.mydealz.de/deals/bike24-continental-cross-king-protection-29x220-faltreifen-tubeless-ready-blackchili-blackamber-fur-2599-eur-499-eur-versand-2887051",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/serious-black-rise-of-akhenaton-limited-yelloworange-marbled-vinyl-2887408",
   "https://www.dealabs.com/bons-plans/dpower-r02-rechauffeur-de-main-double-portable-10000mah-3476719",
   "https://www.hotukdeals.com/deals/lego-speed-champions-bmw-m3-e30-driver-minifigure-77263-5054148",
-  "https://www.hotukdeals.com/deals/tnmoo-45-45-out-of-5-stars-478-hand-warmers-rechargeable-2-pack-electric-hand-warmer-2-in-1-hand-warmers-double-sided-heating-5054147"
+  "https://www.hotukdeals.com/deals/tnmoo-45-45-out-of-5-stars-478-hand-warmers-rechargeable-2-pack-electric-hand-warmer-2-in-1-hand-warmers-double-sided-heating-5054147",
+  "https://www.preisjaeger.at/gutschein/interspar-nur-am-812-bis-20-auf-alle-spielwaren-online-und-in-den-filialen-373852"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796176016.4753656,
-  "ebay": 1796175698.5436442
+  "ebay": 1796176758.2812667
  },
  "ebay_seen": {
   "187110721591": 139.1,
