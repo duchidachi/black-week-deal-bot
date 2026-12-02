@@ -60,14 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/zoom-podtrak-p4next-podcast-recorder-for-usb-microphones-new-sold-by-rockcliffuk-5054301",
-  "https://www.hotukdeals.com/deals/absolum-nintendo-switch-2-5054306",
-  "https://www.hotukdeals.com/deals/box-open-never-used-panasonic-portable-karaoke-party-speaker-bluetooth-150w-sc-bmax10e-k-with-code-sold-by-panasonic-5054305",
-  "https://www.hotukdeals.com/deals/spear-jackson-csp4-carpenters-no4-smoothing-plane-5054304",
-  "https://www.hotukdeals.com/deals/beldray-electric-lint-remover-cordless-rechargeable-fabric-shaver-xl-head-5054303",
-  "https://www.hotukdeals.com/deals/solid-super-heavyweight-8mm-cuban-chain-white-gold-5054302",
-  "https://www.hotukdeals.com/deals/14-pack-penguin-originalgold-5053750",
-  "https://www.preisjaeger.at/gutschein/hofer-reisen-bis-zu-150eur-fruhbucher-gutschein-373842",
   "https://www.dealabs.com/bons-plans/bons-dachat-steak-haches-surgeles-charal-happy-family-x-20-3476893",
   "https://www.dealabs.com/bons-plans/vol-allerretour-paris-orly-porto-portugal-du-25-fevrier-au-03-mars-bagage-a-main-inclus-3476883",
   "https://www.dealabs.com/bons-plans/voyages-tenerife-canaries-aller-retour-depuis-montpellier-3476892",
@@ -1559,7 +1551,15 @@
   "https://www.chollometro.com/ofertas/cacerola-de-hierro-fundido-tefal-lov-terracota-con-induccion-25-cm-2100801",
   "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-77-korting-op-sneakers-van-salomon-sportstyle-saucony-originals-asics-sportstyle-430697",
   "https://www.hotukdeals.com/deals/boss-bottled-night-eau-de-toilette-for-him-200ml-5054763",
-  "https://www.hotukdeals.com/deals/rabanne-invictus-eau-de-toilette-spray-5054761"
+  "https://www.hotukdeals.com/deals/rabanne-invictus-eau-de-toilette-spray-5054761",
+  "https://www.dealabs.com/bons-plans/eau-de-toilette-mugler-amen-pour-homme-flacon-rechargeable-100-ml-via-coupon-3476509",
+  "https://www.dealabs.com/bons-plans/fairytrees-ft01-sapin-de-noel-artificiel-180-cm-epicea-naturel-avec-forme-reguliere-vert-3477233",
+  "https://www.chollometro.com/ofertas/revlon-super-lustrous-lipstick-637-blushing-nude-2100814",
+  "https://www.chollometro.com/ofertas/6-x-ekolo-tomate-triturado-ecologico-660-g-en-total-396-kg-841eur-con-mas-suscripciones-activas-2100788",
+  "https://www.chollometro.com/ofertas/citizen-super-titanium-eco-drive-aw1641-81e-ligero-solar-con-caja-y-brazalete-de-titanio-2100813",
+  "https://www.chollometro.com/ofertas/cecotec-frigorifico-4-puertas-506l-bolero-coolmarket-fd-510-wd-inox-total-e-clase-de-eficiencia-energetica-e-2100809",
+  "https://nl.pepper.com/aanbiedingen/lego-40904-festive-gingerbread-lantern-promo-vanaf-75-aan-lego-2x-insiders-punten-op-alles-430698",
+  "https://www.hotukdeals.com/deals/lego-technic-42173-koenigsegg-jesko-absolut-at-sainsburys-instore-possibly-national-5054764"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796229317.4987314,
-  "ebay": 1796230058.2994826
+  "ebay": 1796230987.5328124
  },
  "ebay_seen": {
   "187110721591": 139.1,
