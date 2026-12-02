@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/gutscheine/rvf-freiburg-25-auf-die-tageskarte-an-adventssamstagen-2887058",
-  "https://www.mydealz.de/deals/borderlands-4-2887057",
   "https://www.preisjaeger.at/deals/3-kostenlose-assets-fur-unreal-engine-und-unity-im-fab-store-fruher-unreal-engine-marketplace-373839",
   "https://www.preisjaeger.at/deals/james-bond-007-24-filme-im-zdf-mediathekviewweb-373813",
   "https://www.preisjaeger.at/deals/sony-bravia-theatre-quad-360-spatial-sound-mapping-klangfeldoptimierung-3-wege-lautsprecher-dolby-atmosdtsx-373812",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/hot-wheels-164-scale-5-pack-formula-1-die-cast-toy-cars-set-of-5-officially-licensed-collectible-f1-race-cars-for-play-or-display-5054170",
   "https://www.hotukdeals.com/deals/llyods-bank-12-days-of-rewards-5054171",
   "https://www.dealabs.com/bons-plans/videoprojecteur-3476735",
-  "https://www.dealabs.com/bons-plans/ninja-creami-deluxe-ninja-nc502eu-machine-a-glace-et-boissons-glacees-3476734"
+  "https://www.dealabs.com/bons-plans/ninja-creami-deluxe-ninja-nc502eu-machine-a-glace-et-boissons-glacees-3476734",
+  "https://www.hotukdeals.com/deals/sainsburys-ripe-mangoes-x2-nectar-5054173",
+  "https://www.hotukdeals.com/deals/sainsburys-600g-easy-peelers-taste-the-difference-nectar-5054172"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796185903.5382318,
-  "ebay": 1796185585.2073188
+  "ebay": 1796186635.4072645
  },
  "ebay_seen": {
   "187110721591": 139.1,
