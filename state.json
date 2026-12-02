@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T03:59:24+00:00"
+   "checked": "2026-12-02T04:32:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T04:00:05+00:00"
+   "checked": "2026-12-02T04:33:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T03:59:37+00:00"
+   "checked": "2026-12-02T04:32:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 344.85,
-   "checked": "2026-12-02T04:00:49+00:00"
+   "checked": "2026-12-02T04:32:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T04:00:36+00:00"
+   "checked": "2026-12-02T04:33:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T03:59:12+00:00"
+   "checked": "2026-12-02T04:32:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T04:00:18+00:00"
+   "checked": "2026-12-02T04:33:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/stadtetrip-im-designhotel-ab-1-un-penck-hotel-dresden-inkl-fruhstuck-ab-73eur-fur-2-personen-2887035",
-  "https://www.mydealz.de/deals/2mal-telekom-magenta-hauptkartepluskarte-allnetsms-flat-unlimited-5g-300mbits-schweiz-roaming-fur-eff-1537eurmonat-pro-sim-karte-2846057",
   "https://www.mydealz.de/gutscheine/rvf-freiburg-25-auf-die-tageskarte-an-adventssamstagen-2887058",
   "https://www.mydealz.de/deals/borderlands-4-2887057",
   "https://www.preisjaeger.at/deals/3-kostenlose-assets-fur-unreal-engine-und-unity-im-fab-store-fruher-unreal-engine-marketplace-373839",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/hansaplast-classic-pflaster-2-m-x-6-cm-zuschneidbare-wundpflaster-starker-klebkraft-bacteria-shield-206eur-elastic-pflaster-20-strips-2887424",
   "https://www.mydealz.de/deals/payback-globus-markthalle-10fach-punkte-auf-den-einkauf-gultig-bis-311226-2887423",
   "https://www.hotukdeals.com/deals/hot-wheels-164-scale-5-pack-formula-1-die-cast-toy-cars-set-of-5-officially-licensed-collectible-f1-race-cars-for-play-or-display-5054170",
-  "https://www.hotukdeals.com/deals/llyods-bank-12-days-of-rewards-5054171"
+  "https://www.hotukdeals.com/deals/llyods-bank-12-days-of-rewards-5054171",
+  "https://www.dealabs.com/bons-plans/videoprojecteur-3476735",
+  "https://www.dealabs.com/bons-plans/ninja-creami-deluxe-ninja-nc502eu-machine-a-glace-et-boissons-glacees-3476734"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796183933.7732673,
+  "geizhals": 1796185903.5382318,
   "ebay": 1796185585.2073188
  },
  "ebay_seen": {
