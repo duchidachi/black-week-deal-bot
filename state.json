@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T15:29:49+00:00"
+   "checked": "2026-12-02T16:03:52+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T15:31:29+00:00"
+   "checked": "2026-12-02T16:03:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T15:30:35+00:00"
+   "checked": "2026-12-02T16:03:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 345.42,
-   "checked": "2026-12-02T15:30:50+00:00"
+   "checked": "2026-12-02T16:02:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T15:31:12+00:00"
+   "checked": "2026-12-02T16:04:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T15:30:04+00:00"
+   "checked": "2026-12-02T16:03:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 499.0,
-   "checked": "2026-12-02T15:31:01+00:00",
+   "checked": "2026-12-02T16:02:42+00:00",
    "alerted_at": 499.0
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bruder-mannesmann-schlosserhammer-300-g-din-1041-stahlstiel-m76503-500g-462eur-prime-2870685",
-  "https://www.mydealz.de/deals/mg-mg4-ev-urban-comfort-2027-43-kwh-auch-54-kwh-160-ps-21765eur-oder-als-premium-fur-25265eur-7-jahre-garantie-dt-nw-forderfahig-2887544",
-  "https://www.mydealz.de/deals/amiibo-meta-knight-schatten-stern-kirby-air-riders-nintendo-switch-2-otto-up-plus-2845279",
-  "https://www.mydealz.de/deals/sunlu-engineering-3d-druck-filament-2-kg-bundles-ab-2050-eurkg-easy-pa-pa6-gf-pa6-cf-pa12-cf-15-rabatt-10-coupon-fdm-drucker-2887543",
-  "https://www.mydealz.de/deals/prag-4-hotel-elite-prag-inkl-fruhstuck-ab-42-eur-pro-person-2887541",
-  "https://www.preisjaeger.at/deals/gigabyte-curved-oled-monitor-mo34wqc2-868-cm34-3440-x-1440-px-wqhd-003-reaktionszeit-240-hz-373864",
-  "https://www.dealabs.com/bons-plans/furreal-gabby-le-tigre-qui-grandit-et-rugit-3476854",
-  "https://www.dealabs.com/bons-plans/montre-mido-baroncelli-iii-heritage-lady-m0272073601000-ocarat-3476852",
-  "https://www.dealabs.com/bons-plans/chaussures-de-randonnee-lowa-zephyr-military-grade-gore-tex-professional-marron-ou-noir-du-42-au-485-3476851",
-  "https://www.dealabs.com/bons-plans/breitling-superocean-heritage-automatique-vert-46-mm-ab2020121l1a1-sku-63581-3476850",
-  "https://www.dealabs.com/bons-plans/guirlande-rideau-connectee-philips-hue-festavia-135-x-2-m-250-led-white-and-color-ambiance-ip54-3476849",
   "https://www.dealabs.com/bons-plans/appareil-photo-pour-enfants-avec-double-appareil-photo-48mp-3476840",
   "https://www.dealabs.com/bons-plans/msi-g2422c-24-full-hd-180hz-3476848",
   "https://www.dealabs.com/bons-plans/spontex-microfibre-collection-chiffons-de-nettoyage-multi-usages-lavables-a-40-c-via-prevoyez-et-economisez-3476838",
@@ -1559,7 +1548,18 @@
   "https://www.hotukdeals.com/deals/akka-arrh-special-edition-nintendo-switch-new-wcode-sold-by-musicmagpie-shop-5054731",
   "https://www.hotukdeals.com/deals/nintendo-switch-2-joy-con-controller-pair-kirby-edition-5054730",
   "https://www.hotukdeals.com/deals/joyfurnos-computer-desk-80-x-50-x-76-cm-black-5054729",
-  "https://www.hotukdeals.com/deals/triplast-9-x-12-inch-plastic-mailing-postal-bag-grey-pack-of-100-5054728"
+  "https://www.hotukdeals.com/deals/triplast-9-x-12-inch-plastic-mailing-postal-bag-grey-pack-of-100-5054728",
+  "https://www.mydealz.de/deals/schweinskopf-al-dente-leberkasjunkie-je-479eur-blu-ray-eberhofer-krimi-at-prime-2887844",
+  "https://www.mydealz.de/deals/makita-rt001gz17-einhandfrase-2887843",
+  "https://www.mydealz.de/deals/elden-ring-shadow-of-the-erdtree-edition-ps5-4485-eur-inkl-porto-bei-netgamesde-2887842",
+  "https://www.mydealz.de/deals/aliens-fireteam-elite-fur-xbox-series-x-2887841",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-batterie-remplacable-via-200eur-de-bon-dachat-leclerc-wintzenheim-3477200",
+  "https://www.dealabs.com/codes-promo/bon-dachat-de-13eur-offert-utilisable-sur-les-coques-3477199",
+  "https://www.chollometro.com/ofertas/cadiz-2027-hotel-4-con-media-pension-1er-nino-gratis-y-2o-hasta-gratis-desde-246eurpersona-verano-conil-de-la-frontera-2100713",
+  "https://www.chollometro.com/ofertas/panel-solar-portatil-plegable-smaraad-60w-con-cargador-usb-6-paneles-y-diseno-camuflaje-envio-gratis-cuentas-nuevas-2100645",
+  "https://www.hotukdeals.com/deals/mcvities-club-salted-caramel-biscuit-bar-7-pack-all-varieties-7-pack-5054735",
+  "https://www.hotukdeals.com/deals/foxs-biscuits-viennese-milk-chocolate-5054733",
+  "https://www.hotukdeals.com/deals/iron-bru-zero-ice-cream-5-cans-330ml-each-in-store-bushbury-5054734"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796225377.3300796,
+  "geizhals": 1796227336.8550904,
   "ebay": 1796227020.3993368
  },
  "ebay_seen": {
