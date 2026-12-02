@@ -60,14 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/radisson-rewards-advent-calendar-up-to-2000-points-a-day-5054257",
-  "https://www.hotukdeals.com/deals/samsung-odyssey-oled-g7-g73sh-32-4k-165hz-fhd-330hz-with-code-via-gocertify-epp-5054256",
-  "https://www.hotukdeals.com/deals/slopehill-ionic-hair-dryer-professional-1800w-fast-drying-low-radiation-sold-by-stellartech-fba-5054255",
-  "https://www.hotukdeals.com/deals/sainsburys-whole-scottish-salmon-nectar-price-up-to-3-kg-ps750-per-kg-5054254",
-  "https://www.mydealz.de/deals/roborock-qrevo-s-pro-saugroboterwischroboter-effektiv-29766eur-uber-topcashback-moglich-2887532",
-  "https://www.mydealz.de/deals/code-vein-ii-playstation-5-fur-2999eur-amazon-prime-media-markt-abholung-2875610",
-  "https://www.mydealz.de/deals/videoproc-adventskalender-converter-ai-v78-24-vollversionen-gratis-heute-winoptimizer-28-2887531",
-  "https://www.mydealz.de/deals/lidl-lidl-connect-starter-paket-kostenlos-ab-10eur-einkaufswert-ggf-personalisiert-2887530",
   "https://www.mydealz.de/deals/dont-starve-pocket-edition-beliebter-survival-hit-google-play-store-android-2887529",
   "https://www.mydealz.de/deals/wilma-wunder-bis-zu-50-rabatt-auf-ein-hauptgericht-2887527",
   "https://www.dealabs.com/bons-plans/bonus-reprise-de-4000eur-pour-lachat-dune-model-y-propulsion-sous-conditions-3476831",
@@ -1559,7 +1551,15 @@
   "https://nl.pepper.com/aanbiedingen/095-cent-toe-bij-scoupyshopbuddies-sanex-derma-deo-bij-ah-430696",
   "https://www.hotukdeals.com/deals/moss-adams-handwash-500ml-at-farmfoods-instore-5054722",
   "https://www.hotukdeals.com/deals/signal-booster-slx-tv-amplifier-two-output-27822bmr-improve-picture-quality-and-channel-reception-5054721",
-  "https://www.hotukdeals.com/deals/safaa-arabian-room-freshners-300ml-at-farmfoods-instore-5054720"
+  "https://www.hotukdeals.com/deals/safaa-arabian-room-freshners-300ml-at-farmfoods-instore-5054720",
+  "https://www.mydealz.de/deals/documenta-16-2027-in-kassel-tickets-im-vorverkauf-perfektes-weihnachtsgeschenk-2887833",
+  "https://www.mydealz.de/deals/ostalbkreis-limes-thermen-aalen-4-std-gratis-statt-2550-eur-100-auch-gratis-kino-512-mit-ehrenamtskarte-2887831",
+  "https://www.dealabs.com/bons-plans/brosse-a-dents-electrique-rechargeable-oral-b-io-3-xmas-pack-noire-technologie-3477184",
+  "https://www.dealabs.com/bons-plans/montre-casio-g-shock-gw-m5610u-1er-solaire-radiopilotee-etanche-a-200-m-avec-le-code-black5-3477182",
+  "https://www.dealabs.com/bons-plans/location-1-mois-velo-electrique-sankeo-perpignan-66-3477180",
+  "https://www.chollometro.com/ofertas/zapatillas-running-asics-gel-pulse-16-pack-de-3-calcetines-asics-pillando-2-pares-de-zapatillas-36eur-el-par-tallas-de-la-44-a-la-48-2100679",
+  "https://www.chollometro.com/ofertas/dewalt-atornillador-de-impacto-compacto-brushless-18v-xr-dcf850n-xj-2100676",
+  "https://www.chollometro.com/ofertas/amazon-basics-torre-de-actividades-de-escalada-de-varios-niveles-para-gatos-y-gatitos-de-interior-con-rascadores-casa-para-gatos-y-hamaca-2100675"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796225377.3300796,
-  "ebay": 1796225061.7797878
+  "ebay": 1796226096.9197526
  },
  "ebay_seen": {
   "187110721591": 139.1,
