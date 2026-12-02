@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/vichy-purete-thermale-toner-for-normal-to-combination-sensitive-skin-200ml-5054561",
-  "https://www.hotukdeals.com/deals/sony-ps-lx3bt-wireless-bluetooth-turntable-with-full-auto-playback-hi-res-audio-wireless-belt-drive-built-in-phono-preamp-5054560",
-  "https://www.hotukdeals.com/deals/hp-chromebook-14-intel-n100-processor-4gb-ram-128gb-ufs-intel-uhd-graphics-5054559",
-  "https://www.mydealz.de/deals/corporate-benefits-20-rabatt-auf-efteling-tickets-aktueller-tagespreis-und-20-auf-ubernachtungen-bis-ende-2026-2887733",
   "https://www.mydealz.de/deals/metabo-werkzeug-adventskalender-2026-2887732",
   "https://www.preisjaeger.at/gutschein/interspar-nur-am-812-bis-20-auf-alle-spielwaren-online-und-in-den-filialen-373852",
   "https://www.dealabs.com/bons-plans/rill-electrique-et-plancha-interieur-xl-ninja-sizzle-gx101eu-1-790w-couvercle-amovible-3477050",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/boursin-garlic-herb-3-x-150g-instore-5054977",
   "https://www.hotukdeals.com/deals/breville-edge-17l-3kw-electric-kettle-with-still-hot-illumination-brushed-stainless-steel-5054976",
   "https://www.hotukdeals.com/deals/erhard-patisserrie-raspberry-log-800g-instore-5054974",
-  "https://www.hotukdeals.com/deals/wrangler-mens-relaxed-fit-boot-cut-jeans-dirt-road-5054968"
+  "https://www.hotukdeals.com/deals/wrangler-mens-relaxed-fit-boot-cut-jeans-dirt-road-5054968",
+  "https://www.dealabs.com/bons-plans/boitier-xigmatek-cloud-m-dgt-3af-arctic-micro-atx-ecran-lcd-3-ventilateurs-rgb-inclus-3477398",
+  "https://www.hotukdeals.com/deals/cheez-it-cheese-bacon-thin-crispy-baked-snacks-150g-5054981",
+  "https://www.hotukdeals.com/deals/amazon-basics-electricians-tool-bag-50-pockets-large-18-457cm-black-grey-5054980",
+  "https://www.hotukdeals.com/deals/vaseline-lip-therapy-rosy-lip-tin-lip-balm-20g-5054979"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796249188.2353804,
-  "ebay": 1796248872.2116022
+  "ebay": 1796249921.6370533
  },
  "ebay_seen": {
   "187110721591": 139.1,
