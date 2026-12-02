@@ -60,16 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/russell-hobbs-iron-5054234",
-  "https://www.mydealz.de/deals/einhell-e-case-gratis-zu-einhell-power-x-change-aktionsprodukt-2887509",
-  "https://www.mydealz.de/gutscheine/hotelbuchungen-uber-tripcom-10-rabatt-in-der-app-als-neukunde-2887508",
-  "https://www.mydealz.de/deals/tonies-tonie-horfigur-2-fur-28eur-mediamarkt-abholung-2887507",
-  "https://www.dealabs.com/bons-plans/splatoon-3-sur-nintendo-switch-via-2249eur-sur-la-carte-fidelite-3476817",
-  "https://www.chollometro.com/ofertas/shadow-labyrinth-ps5-2100139",
-  "https://www.chollometro.com/ofertas/bullet-hell-collection-volume-1-nintendo-switch-2100138",
-  "https://www.chollometro.com/ofertas/vans-wheeling-sunglasses-gafas-unisex-adulto-pack-de-1-oferta-mas-colores-2100137",
-  "https://www.chollometro.com/ofertas/songmics-armario-de-almacenamiento-de-metalen-varios-colores-2036387",
-  "https://www.chollometro.com/ofertas/espejo-de-madera-de-alamo-en-color-marron-de-60-cm-2100135",
   "https://www.hotukdeals.com/deals/hugo-boss-bottled-bold-citrus-eau-de-parfum-100ml-5054241",
   "https://www.hotukdeals.com/deals/sainsburys-golden-yolk-free-range-british-eggs-taste-the-difference-x6-328g-12-eggs-for-ps4-nectar-card-5054240",
   "https://www.hotukdeals.com/deals/after-eight-dark-mint-chocolate-box-300g-with-discount-at-checkout-ps205-235-with-ss-5054239",
@@ -1559,7 +1549,17 @@
   "https://www.chollometro.com/ofertas/los-vengadores-puzzle-4d-guante-thanos-2100622",
   "https://www.chollometro.com/ofertas/2-x-buchanans-deluxe-whisky-escoces-blendedn-12-anos-1000-ml-cada-unidad-sale-a-1801eur-2100621",
   "https://www.hotukdeals.com/deals/neutrogena-tgel-scalp-relief-250ml-ss-ps497-5054709",
-  "https://www.hotukdeals.com/deals/sigma-christmas-cashback-on-several-lenses-eg-18-50mm-f28-dc-dn-16-300mm-f35-67-dc-os-70-200mm-f28-dg-dn-os-16mm-f14-dc-dn-5054705"
+  "https://www.hotukdeals.com/deals/sigma-christmas-cashback-on-several-lenses-eg-18-50mm-f28-dc-dn-16-300mm-f35-67-dc-os-70-200mm-f28-dg-dn-os-16mm-f14-dc-dn-5054705",
+  "https://www.mydealz.de/deals/marklin-start-up-44734-baustein-flachwagen-prime-h0-2887815",
+  "https://www.mydealz.de/deals/hayday-nur-50x-einlosbar-2-sterne-erweiterungskisten-2887814",
+  "https://www.mydealz.de/deals/groupon-fitness-first-red-black-mitgliedschaft-3-24m-selbstkundigend-0eur-startgebuhr-ab-19303eur-2887813",
+  "https://www.mydealz.de/deals/kaufland-bulls-eye-barbeque-sausen-fur-199eur-2887812",
+  "https://www.dealabs.com/bons-plans/ecran-pc-alurin-corevision-27-ultra-hd-4k-60hz-ips-freesync-3477163",
+  "https://www.dealabs.com/bons-plans/logiciel-magix-music-maker-premium-2025-licence-a-vie-3477141",
+  "https://www.chollometro.com/ofertas/nike-sneakers-altas-court-vision-mid-next-nature-tallas-47-475-485-495-2100631",
+  "https://www.chollometro.com/ofertas/doggerel-pixies-cd-2100630",
+  "https://www.chollometro.com/ofertas/bescost-guirnaldas-luces-exterior-100m-led-luces-exterior-con-8-modos-impermeables-luces-led-exterior-decoracion-para-navidad-fiesta-2100629",
+  "https://www.hotukdeals.com/deals/lego-pokemon-rayquaza-72168-5054710"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796223408.5875366,
-  "ebay": 1796223089.7989397
+  "ebay": 1796224138.8033247
  },
  "ebay_seen": {
   "187110721591": 139.1,
