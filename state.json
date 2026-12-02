@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/httpswwwamazoncoukbattlefield-standard-xbox-5054580",
-  "https://www.hotukdeals.com/deals/hoka-project-clifton-white-trainers-using-code-sizes-35-to-125-5054579",
-  "https://www.mydealz.de/deals/corporate-benefits-weihnachten-mit-bibi-tina-musical-in-hamburg-oder-berlin-bis-zu-33-rabatt-2887741",
-  "https://www.mydealz.de/deals/nintendo-switch-joy-con-controller-set-2887740",
-  "https://www.preisjaeger.at/deals/payback-osterreich-5-rabatt-im-payback-pramienshop-auf-alle-gutscheine-bis-03012027-373853",
   "https://nl.pepper.com/aanbiedingen/columbia-powder-lite-ii-jas-voor-heren-430671",
   "https://www.hotukdeals.com/deals/daily-selfridges-freebies-offers-via-app-free-to-join-eg-free-hot-chocolate-free-lolas-cupcake-london-manchester-birmingham-5054593",
   "https://www.hotukdeals.com/deals/disney-soft-toys-x2-morecard-on-line-morrisons-5054592",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/cecotec-robot-aspirador-y-friegasuelos-con-base-de-autovaciado-conga-y50-x-treme-2101145",
   "https://www.hotukdeals.com/deals/samsung-galaxy-buds4-true-wireless-earbuds-with-galaxy-ai-active-noise-cancellation-white-claim-ps30-cashback-ps89-after-cashback-5055000",
   "https://www.hotukdeals.com/deals/ghost-girl-eau-de-toilette-spray-30-ml-5054999",
-  "https://www.hotukdeals.com/deals/rotary-sport-chronograph-steel-white-41mm-mens-watch-mpn-rgb1010101-5054998"
+  "https://www.hotukdeals.com/deals/rotary-sport-chronograph-steel-white-41mm-mens-watch-mpn-rgb1010101-5054998",
+  "https://www.dealabs.com/bons-plans/t-shirt-homme-carhartt-en-coton-a-logo-gris-chine-tailles-s-et-xl-3477401",
+  "https://www.dealabs.com/bons-plans/playstation-ps5-cyberpunk-2077-ultimate-edition-3477410",
+  "https://www.chollometro.com/ofertas/construcciones-piezas-magneticas-63-piezas-2101149",
+  "https://www.chollometro.com/ofertas/reloj-inteligente-huawei-gt6-de-46-mm-con-gps-y-pantalla-tactil-amoled-de-147-2101148",
+  "https://www.chollometro.com/ofertas/ouila-plafon-led-techo-24w-2000lm-6500k-2101147"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796251163.9858782,
-  "ebay": 1796250848.685052
+  "ebay": 1796251884.7775328
  },
  "ebay_seen": {
   "187110721591": 139.1,
