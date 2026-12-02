@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T03:26:47+00:00"
+   "checked": "2026-12-02T03:59:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T03:26:17+00:00"
+   "checked": "2026-12-02T04:00:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T03:27:18+00:00"
+   "checked": "2026-12-02T03:59:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 344.85,
-   "checked": "2026-12-02T03:28:01+00:00"
+   "checked": "2026-12-02T04:00:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T03:27:34+00:00"
+   "checked": "2026-12-02T04:00:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T03:26:35+00:00"
+   "checked": "2026-12-02T03:59:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T03:27:02+00:00"
+   "checked": "2026-12-02T04:00:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/hela-of-mice-magic-sur-switch-2-3476358",
   "https://www.dealabs.com/bons-plans/nuit-en-demi-pension-a-lhotel-4-marmotel-spa-au-pied-des-pistes-de-pra-loup-des-53eurpers-veepee-3476355",
   "https://www.dealabs.com/bons-plans/batterie-zendure-solarflow-ab2000l-3476356",
   "https://www.chollometro.com/ofertas/grifo-alto-de-lavabo-desague-kraus-indy-2099408",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/playstation-the-last-of-us-part-ii-remastered-ps5-3476732",
   "https://www.dealabs.com/bons-plans/maillot-exterieur-reedition-adidas-originals-liverpool-1995-96-3476731",
   "https://www.hotukdeals.com/deals/crocs-advent-calendars-up-to-60-off-plus-an-additional-10-off-including-hello-kitty-disney-callendars-5054160",
-  "https://www.hotukdeals.com/deals/skydrift-infinity-xbox-one-xbox-series-xs-5054159"
+  "https://www.hotukdeals.com/deals/skydrift-infinity-xbox-one-xbox-series-xs-5054159",
+  "https://www.hotukdeals.com/deals/dolly-parton-the-very-best-of-dolly-parton-180-grams-vinyl-double-lp-5054161"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796181958.5213823,
+  "geizhals": 1796183933.7732673,
   "ebay": 1796183616.1358829
  },
  "ebay_seen": {
