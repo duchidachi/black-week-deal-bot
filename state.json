@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/aoc-cu34g4-gaming-monitor-34-pulgadas-180hz-ultrawide-2099412",
-  "https://nl.pepper.com/aanbiedingen/bol-tot-55-korting-op-wc-papier-keukenrollen-oa-edet-ultra-soft-nalys-xtra-power-artex-430555",
-  "https://www.hotukdeals.com/deals/ugreen-usb-if-certified-type-c-cable-pd31-240w-soft-usb-c-fast-charging-newreturning-buyers-at-ugreen-official-store-trader-5053821",
-  "https://www.hotukdeals.com/vouchers/pizza-hut-delivery-sites-50-off-pizzas-sides-w-spend-of-ps25-or-more-wcode-blue-light-card-5053819",
-  "https://www.mydealz.de/deals/geocaching-premium-30-tage-kostenlos-testen-kundigung-notwendig-neukundenruckkehrer-buchung-uber-app-iosandroid-2887066",
-  "https://www.mydealz.de/deals/lokal-exit-adventskalender-2026-2887064",
-  "https://www.preisjaeger.at/deals/hofer-kiwi-gold-ab-2-st-je-044eur-373815",
   "https://www.dealabs.com/bons-plans/sejour-7-jours-en-albanie-vlore-vols-ar-directs-hebergement-bord-de-mer-arlinds-apartaments-des-72eur-pers-3476372",
   "https://www.dealabs.com/bons-plans/vol-ar-paris-beauvais-venise-trevise-du-12-au-14-dec-a-38-eur-ryanair-3476370",
   "https://www.chollometro.com/ofertas/maqueta-gtk-boxer-2099426",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/chad-valley-woodland-shape-stack-ps4-woodland-wooden-pull-along-hedgehog-ps3-woodland-multifunction-pull-along-toy-ps5-5054179",
   "https://www.mydealz.de/deals/wall-street-1987-4k-dolby-vision-wall-street-geld-schlaft-nicht-2010-hd-jeweils-499eur-michael-douglas-at-apple-tv-2887438",
   "https://www.mydealz.de/deals/telekom-magentamobil-20eur-cashback-fur-das-deutschlandticket-mit-bezahlen-per-handyrechnung-2887437",
-  "https://www.dealabs.com/bons-plans/playstation-sony-manette-dualsense-cobalt-blue-3476738"
+  "https://www.dealabs.com/bons-plans/playstation-sony-manette-dualsense-cobalt-blue-3476738",
+  "https://www.mydealz.de/deals/40-pre-winter-sale-ernstings-family-online-2887444",
+  "https://www.mydealz.de/deals/arcade-paradise-2022-nintendo-switch-metacritic-82-usk-12-eshop-2887443",
+  "https://www.mydealz.de/deals/spotify-horbucher-add-on-15-stdmonat-3-monate-kostenlos-testen-2887442",
+  "https://www.mydealz.de/deals/haven-nintendo-switch-metacritic-78-73-at-nintendo-eshop-2887440",
+  "https://www.mydealz.de/deals/amazon-prime-9er-kaffee-geschenk-set-aus-9-berliner-rostereien-9-kaffeespezialitaten-probierbox-fur-4190-eur-2887439",
+  "https://www.dealabs.com/bons-plans/cult-of-the-lamb-definitive-edition-sur-ps5-3476740",
+  "https://www.dealabs.com/bons-plans/peluche-mickey-minnie-casse-noisette-3476739"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796187881.433911,
-  "ebay": 1796188629.5247834
+  "ebay": 1796189553.4659338
  },
  "ebay_seen": {
   "187110721591": 139.1,
