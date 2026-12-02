@@ -60,13 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/baliza-de-emergencia-geolocalizable-v16-onexus-ceo-homologada-y-conectada-con-la-dgt-2100333",
-  "https://www.chollometro.com/ofertas/grupo-erik-libreta-a5-lilo-y-stitch-2100332",
-  "https://www.chollometro.com/ofertas/sd-toys-llavero-hermione-6-cm-2100331",
-  "https://www.chollometro.com/ofertas/drasanvi-citrato-de-magnesio-en-polvo-sabor-neutro-200g-2100330",
-  "https://www.chollometro.com/ofertas/el-padre-corazon-1-3peliculas-completas-en-4k-uhd-bddisco-blu-ray-compatible-con-ps5-xsxdolby-vision-inglesmandarinalta-definicion-bd-2100328",
-  "https://www.chollometro.com/ofertas/kitsure-escurridor-de-platos-2-niveles-estante-superior-desmontable-2100327",
-  "https://www.chollometro.com/ofertas/reloj-timex-heritage-chronograph-de-39-mm-2100326",
   "https://www.chollometro.com/ofertas/apple-adaptador-de-usb-c-a-conector-lightning-2100324",
   "https://www.chollometro.com/ofertas/prueba-plus-gratis-durante-1-mes-chatgpt-plus-2100323",
   "https://www.chollometro.com/ofertas/mochila-the-north-face-base-camp-fuse-box-mini-medidas-393x279x129cm-acabado-dwr-bolsillo-interior-laptop-13-2100322",
@@ -1559,7 +1552,14 @@
   "https://www.dealabs.com/bons-plans/doudoune-quicksilver-homme-weinnek-hood-ls-black-tailles-s-au-xxl-3477270",
   "https://www.hotukdeals.com/deals/4-x-lithuim-aa-batteries-charger-5054828",
   "https://www.hotukdeals.com/deals/blake-pierce-left-to-die-an-adele-sharp-mystery-book-one-kindle-edition-5054827",
-  "https://www.hotukdeals.com/deals/haroer-lin-grannys-got-a-gun-secret-agent-granny-book-1-kindle-edition-5054826"
+  "https://www.hotukdeals.com/deals/haroer-lin-grannys-got-a-gun-secret-agent-granny-book-1-kindle-edition-5054826",
+  "https://www.mydealz.de/deals/lokal-lego-duplo-brotdosen-3er-set-2887922",
+  "https://www.mydealz.de/deals/gratis-live-konzerte-mit-nico-santos-samu-haber-lea-the-bosshoss-kamrad-u-v-m-04-06122026-2887920",
+  "https://www.dealabs.com/bons-plans/pc-gamer-premonte-amd-ryzen-5-5500-rtx-5060-8-go-16-go-ram-ddr4-ssd-nvme-480-go-3477276",
+  "https://www.dealabs.com/bons-plans/whisky-benromach-10-ans-single-malt-scotch-whisky-43-70-cl-avec-etui-3477273",
+  "https://www.dealabs.com/bons-plans/membre-new-balance-997-enfant-e-coloris-du-355-au-40-3477272",
+  "https://www.hotukdeals.com/deals/mai-thai-aaa-jasmine-fragrant-rice-5kg-5054830",
+  "https://www.hotukdeals.com/deals/bj-bourg-london-carter-boxed-set-books-1-3-kindle-edition-5054829"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796235286.779961,
-  "ebay": 1796236018.2635093
+  "ebay": 1796236948.142241
  },
  "ebay_seen": {
   "187110721591": 139.1,
