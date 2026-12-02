@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/stick-mans-christmas-slide-and-spin-join-stick-man-on-a-festive-adventure-in-this-interactive-board-book-5053812",
-  "https://www.mydealz.de/deals/killing-zoe-original-motion-picture-soundtrack-tomandandy-limited-numbered-flaming-vinyl-2887063",
-  "https://www.mydealz.de/deals/strauss-lunchbag-trinkflasche-tritan-15l-mikrowellen-lunchbox-midi-und-besteck-im-set-2887062",
-  "https://www.mydealz.de/deals/vodafone-netz-klarmobil-5g-100gb-999eur-200gb-1499eur-400gb-1999eur-mtl-inkl-waiputv-comfort-gratis-100-mbits-2887059",
   "https://www.preisjaeger.at/deals/revell-23812-rc-quadrocopter-bubblecopter-rc-spielzeugquadrocopter-373814",
   "https://www.preisjaeger.at/gutschein/versandkostenfrei-ab-10eur-bei-muller-371742",
   "https://www.dealabs.com/bons-plans/baskets-basses-homme-timberland-maple-grove-en-nubuck-blanc-tailles-40-a-44-prive-by-zalando-3476365",
@@ -1558,7 +1554,11 @@
   "https://www.mydealz.de/deals/mallorca-1-woche-im-renovierten-3-hotel-inkl-flug-transfer-fruhstuck-ab-592eur-pp-halbpension-nur-76-eur-pp-apr-2887428",
   "https://www.dealabs.com/bons-plans/xgimi-elfin-flip-laser-videoprojecteur-portable-1600-iso-lumens-3476737",
   "https://nl.pepper.com/aanbiedingen/ola-viennetta-eur089-aldi-430598",
-  "https://www.hotukdeals.com/deals/sainsburys-jersey-milk-taste-the-difference-1l-nectar-5054178"
+  "https://www.hotukdeals.com/deals/sainsburys-jersey-milk-taste-the-difference-1l-nectar-5054178",
+  "https://www.mydealz.de/deals/heise-adventskalender-magix-music-maker-2025-premium-1-jahreslizenz-5000-stuck-kostenlos-2887380",
+  "https://www.mydealz.de/deals/lokal-netto-ginsheim-gustavsburg-scheppach-geholzeschneider-bc-150x-set-s-2887434",
+  "https://www.mydealz.de/deals/rewe-gustavo-gusto-pizza-amore-napoli-299-eur-ab-07122026-2887433",
+  "https://nl.pepper.com/aanbiedingen/prijzenfeest-eneglse-drop-nu-in-prijs-verlaagd-430599"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796187881.433911,
-  "ebay": 1796187562.5561235
+  "ebay": 1796188629.5247834
  },
  "ebay_seen": {
   "187110721591": 139.1,
