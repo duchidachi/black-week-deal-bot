@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T14:25:30+00:00"
+   "checked": "2026-12-02T14:58:23+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T14:25:13+00:00"
+   "checked": "2026-12-02T14:58:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T14:24:42+00:00"
+   "checked": "2026-12-02T14:57:52+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 345.42,
-   "checked": "2026-12-02T14:24:23+00:00"
+   "checked": "2026-12-02T14:57:03+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T14:25:43+00:00"
+   "checked": "2026-12-02T14:57:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T14:24:05+00:00"
+   "checked": "2026-12-02T14:58:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 499.0,
-   "checked": "2026-12-02T14:24:55+00:00",
+   "checked": "2026-12-02T14:58:07+00:00",
    "alerted_at": 499.0
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/vasagle-lampara-de-pie-led-rgb-inteligente-con-control-por-aplicacion-2016224",
-  "https://www.chollometro.com/ofertas/paladone-marvel-hulk-icon-light-11cm-desk-or-bedside-lamp-aaa-battery-powered-officially-licensed-2100129",
-  "https://www.chollometro.com/ofertas/cecotec-campana-extractora-60cm-de-ancho-bolero-flux-cm-602200-black-b-potencia-succion-220m3h-motor-70w-bajo-consumo-2100127",
-  "https://www.chollometro.com/ofertas/fisura-servilletero-original-con-diseno-de-bote-de-pintura-servilletero-de-mesa-blanco-metal-porta-servilletas-de-cocina-de-15x4x13-cm-2100126",
-  "https://www.chollometro.com/ofertas/wella-professionals-fusion-acondicionador-reparacion-intensa-proteccion-contra-la-rotura-cabellos-secos-y-danados-1l-2100125",
-  "https://www.chollometro.com/ofertas/farol-solar-de-hogwarts-de-harry-potter-licencia-oficial-luz-exterior-solar-sensor-de-anochecer-a-amanecer-resplandor-calido-2100124",
-  "https://nl.pepper.com/aanbiedingen/bosch-serie-6-wgn254a9nl-wasmachine-10-kg-energieklasse-a-1400-toeren-430609",
-  "https://nl.pepper.com/aanbiedingen/aeg-al61c4db-zakloze-stofzuiger-700w-hepa-12-12m-actieradius-16l-blauw-430608",
   "https://www.hotukdeals.com/deals/the-oddboxx-includes-abes-oddysee-abes-exoddus-munchs-oddysee-strangers-wrath-pcsteam-5054233",
   "https://www.hotukdeals.com/deals/bedsure-supportmax-orthopedic-dog-bed-106x76cm-ash-gray-extra-thick-washable-save-35-at-checkout-sold-by-bedsure-comfy-pet-fba-5054232",
   "https://www.hotukdeals.com/deals/barbarella-4k-ultra-hd-blu-ray-5054231",
@@ -1559,7 +1551,15 @@
   "https://nl.pepper.com/aanbiedingen/steam-the-escapist-2-nieuwe-all-time-low-90-430693",
   "https://www.hotukdeals.com/deals/pokemon-30th-anniversary-celebration-m6a-japanese-booster-box-5054701",
   "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5054700",
-  "https://www.hotukdeals.com/deals/dell-24-monitor-se2426h-full-hd-1920x1080-144hz-ips-1ms-mprt-5054699"
+  "https://www.hotukdeals.com/deals/dell-24-monitor-se2426h-full-hd-1920x1080-144hz-ips-1ms-mprt-5054699",
+  "https://www.dealabs.com/bons-plans/enceinte-bluetooth-loewe-we-hear-pro-100-w-bluetooth-53-autonomie-24-h-ipx6-multipairing-14-enceintes-batterie-externe-3477154",
+  "https://www.dealabs.com/bons-plans/alimentation-seasonic-1600w-80-titane-3477153",
+  "https://www.dealabs.com/bons-plans/croisiere-de-17-jours-en-pension-complete-entre-fort-de-france-marseille-exemple-depart-le-4-mars-3477152",
+  "https://www.dealabs.com/bons-plans/selection-de-montres-seiko-en-promotion-3477151",
+  "https://www.dealabs.com/bons-plans/dragon-quest-vii-reimagined-sur-nintendo-switch-2-3477149",
+  "https://www.hotukdeals.com/deals/oludeniz-dalaman-turkey-7-nights-in-5-orka-sunlife-resort-aquapark-incl-flights-all-inclusive-2-travelers-ps440pp-apr-22-29-5054707",
+  "https://www.hotukdeals.com/deals/cadbury-milk-tray-assorted-chocolates-gift-box-445-g-pack-of-1-ss-ps508-max-ss-ps454-3-discount-for-no-rush-delivery-5054703",
+  "https://www.hotukdeals.com/deals/the-man-who-would-be-king-hd-prime-video-to-buy-5054702"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796221431.4341447,
+  "geizhals": 1796223408.5875366,
   "ebay": 1796223089.7989397
  },
  "ebay_seen": {
