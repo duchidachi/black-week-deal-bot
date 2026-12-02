@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T00:42:40+00:00"
+   "checked": "2026-12-02T01:15:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T00:42:24+00:00"
+   "checked": "2026-12-02T01:16:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T00:41:43+00:00"
+   "checked": "2026-12-02T01:15:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 339.0,
-   "checked": "2026-12-02T00:42:13+00:00"
+   "checked": "2026-12-02T01:14:16+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T00:42:02+00:00"
+   "checked": "2026-12-02T01:15:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T00:42:58+00:00"
+   "checked": "2026-12-02T01:15:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T00:41:12+00:00"
+   "checked": "2026-12-02T01:14:34+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/the-cure-songs-of-a-lost-world-songs-of-a-live-world-troxy-london-mmxxiv-deluxe-clear-black-vinyl-edition-2-lp-2887048",
-  "https://www.mydealz.de/deals/google-fitbit-charge-6-aktivitatstracker-schwarz-3-cashback-6828eur-effektiv-2859781",
   "https://www.preisjaeger.at/deals/schmidt-spiele-classic-line-mensch-argere-dich-nicht-mit-extra-grossen-spielfiguren-mit-versand-ohne-eile-1257eur-373835",
   "https://www.dealabs.com/bons-plans/mortal-kombat-legacy-kollection-sur-nintendo-switch-2-dematerialise-3476345",
   "https://www.dealabs.com/bons-plans/msi-mpg-321urx-qd-oled-3476344",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/gera-leuchten-30-auf-das-regulare-sortiment-2887392",
   "https://www.hotukdeals.com/deals/goplana-grzeski-36g-chocolate-wafer-hazelnut-wafer-clubcard-price-5054139",
   "https://www.mydealz.de/deals/beurer-hk-78-heizkissen-farbe-creme-gunstiger-uber-payback-2887393",
-  "https://www.hotukdeals.com/deals/ipad-11-a16-2025-latest-model-good-as-new-back-in-stock-at-ee-5054140"
+  "https://www.hotukdeals.com/deals/ipad-11-a16-2025-latest-model-good-as-new-back-in-stock-at-ee-5054140",
+  "https://www.hotukdeals.com/deals/govee-table-lamp-2-pro-x-sound-by-jbl-5054142",
+  "https://www.hotukdeals.com/deals/7-night-bargain-no-fly-northern-europe-cruise-from-southampton-msc-preziosa-2-adults-ps305pp-inside-cabin-15-jan-2027-wcode-5054141"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796172060.156374,
+  "geizhals": 1796174034.567954,
   "ebay": 1796173716.680823
  },
  "ebay_seen": {
