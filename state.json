@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T19:54:32+00:00"
+   "checked": "2026-12-02T20:29:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T19:55:46+00:00"
+   "checked": "2026-12-02T20:27:27+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T19:55:35+00:00"
+   "checked": "2026-12-02T20:28:41+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-02T19:54:19+00:00"
+   "checked": "2026-12-02T20:27:55+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-02T19:55:03+00:00"
+   "checked": "2026-12-02T20:27:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T19:55:21+00:00"
+   "checked": "2026-12-02T20:28:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T19:56:01+00:00"
+   "checked": "2026-12-02T20:27:38+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/chollazo-elegoo-pla-cf-5kg-por-solo-5720eur-1144eurkg-2100408",
-  "https://www.chollometro.com/ofertas/excavadora-rc-3-en-1-radiocontrol-con-cuchara-metalica-garra-y-taladro-24ghz-14-canales-rotacion-680-luces-led-y-2-baterias-2100407",
-  "https://www.chollometro.com/ofertas/nortembio-pimienta-cayena-en-polvo-100-natural-100g-2100406",
-  "https://nl.pepper.com/aanbiedingen/lenovo-select-targus-16-sport-rugzak-at-lenovo-store-430656",
-  "https://www.hotukdeals.com/deals/vivo-technologies-3-tier-extendable-clothes-airer-5054480",
-  "https://www.hotukdeals.com/deals/marshall-monitor-iii-anc-active-noise-cancelling-bluetooth-wireless-headphones-70-hours-playtime-black-5054479",
-  "https://www.hotukdeals.com/deals/pasta-sauce-arrabbiata-420g-x-4-jars-ss-ps238-max-ss-ps210-5054478",
-  "https://www.hotukdeals.com/deals/lego-speed-champions-mclaren-w1-77257-5054476",
-  "https://www.hotukdeals.com/deals/pixel-11-bonus-trade-in-ps300-when-buying-pro-fold-ps250-when-buying-pro-ps150-when-buying-pixel-11-5054475",
-  "https://www.hotukdeals.com/deals/motorola-moto-watch-143-oled-dual-frequency-gps-up-to-13-days-of-battery-life-volcanic-ash-colour-sold-by-amazon-eu-5054474",
-  "https://www.mydealz.de/deals/4er-set-sonoff-snzb-04pr2-senseguard-zigbee-tur-fenstersensor-gen2-alarmfunktion-sabotagealarm-2871155",
-  "https://www.mydealz.de/deals/philips-luftbefeuchter-2000-serie-hu271610-nanocloud-200-mlh-2-l-tank-bis-32-m2-33-db-2887666",
-  "https://www.mydealz.de/deals/sammel-deal-funko-pop-figuren-fur-je-5eur-zb-naruto-hiruzen-sarutobi-fur-5eur-2887665",
-  "https://www.mydealz.de/deals/govee-weihnachts-lichterkette-mit-glitzereffekt-30m-2887664",
   "https://www.mydealz.de/deals/joybuy-marstek-venus-e-30-512-kwh-2887662",
   "https://www.mydealz.de/deals/lego-speed-champions-1974-porsche-911-turbo-30-75895-2887661",
   "https://www.mydealz.de/deals/30eur-rabatt-auf-die-google-pixel-watch-5-im-google-store-2887638",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/tarjetero-llavero-de-piel-ambassador-2101007",
   "https://www.chollometro.com/ofertas/gorra-unisex-adidas-terrex-multi-baseball-cap-negra-estilo-beisbol-bordado-terrex-ajuste-trasero-senderismo-y-diario-2101005",
   "https://nl.pepper.com/aanbiedingen/lebara-40gb-voor-eur550-pm-rituals-cadeaubon-a-eur100-430711",
-  "https://www.hotukdeals.com/deals/4-xxl-lamb-leg-chops-640g-5054888"
+  "https://www.hotukdeals.com/deals/4-xxl-lamb-leg-chops-640g-5054888",
+  "https://www.mydealz.de/deals/haribo-fruchtgummi-oder-lakritze-versch-sorten-150-175g-fur-65-cent-kaufland-xtra-2887980",
+  "https://www.dealabs.com/bons-plans/calendrier-de-lavent-computerbuild-jour-1-ashampoo-winoptimizer-28-version-complete-gratuite-3477342",
+  "https://www.dealabs.com/bons-plans/eau-de-toilette-jean-paul-gaultier-ultra-male-125ml-3477341",
+  "https://www.dealabs.com/bons-plans/concert-de-noel-gratuit-vendredi-18-decembre-2026-de-19h00-a-21h00-vienne-38-3477340",
+  "https://www.dealabs.com/bons-plans/leclerc-libourne-carburant-a-prix-coutant-3477337",
+  "https://www.chollometro.com/ofertas/cajonera-vera-de-dormitorio-3-cajones-para-ropa-y-accesorios-2101013",
+  "https://www.chollometro.com/ofertas/casco-de-moto-ls2-stream-ii-road-ece2206-visor-solar-2-graficas-en-xl-en-ambos-2101012",
+  "https://www.chollometro.com/ofertas/casco-de-moto-ls2-stream-ii-absolute-fibra-ece2206-visor-solar-talla-xl-2101011",
+  "https://www.chollometro.com/ofertas/casio-retro-2101010",
+  "https://www.hotukdeals.com/deals/aldi-10-pack-variety-party-cocktails-5054893",
+  "https://www.hotukdeals.com/deals/grand-seiko-elegance-hi-beat-yuki-gesho-limited-edition-bracelet-watch-5054892",
+  "https://www.hotukdeals.com/deals/parkside-small-parts-assortment-5054891",
+  "https://www.hotukdeals.com/deals/tcl-75p8l-uk-75-inch-mini-led-tv-5054890",
+  "https://www.hotukdeals.com/deals/gucci-dive-40mm-automatic-stainless-steel-watch-with-a-black-dial-ceramic-bezel-5054889"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796241247.6520896,
+  "geizhals": 1796243214.5896344,
   "ebay": 1796242897.11645
  },
  "ebay_seen": {
