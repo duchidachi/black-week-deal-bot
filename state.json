@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T02:54:17+00:00"
+   "checked": "2026-12-02T03:26:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T02:53:49+00:00"
+   "checked": "2026-12-02T03:26:17+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T02:54:33+00:00"
+   "checked": "2026-12-02T03:27:18+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -33,34 +33,32 @@
    "baseline": 348.56,
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
-   "last": 339.0,
-   "checked": "2026-12-02T02:53:32+00:00"
+   "last": 344.85,
+   "checked": "2026-12-02T03:28:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T02:53:19+00:00"
+   "checked": "2026-12-02T03:27:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T02:54:04+00:00"
+   "checked": "2026-12-02T03:26:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T02:54:52+00:00"
+   "checked": "2026-12-02T03:27:02+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/vst-plugin-fracture-sounds-string-chords-kostenlos-virtuelles-instrument-sampler-kontakt-8-player-notwendig-kostenlos-2887053",
-  "https://www.preisjaeger.at/deals/cineplexx-avdentkalender-373838",
   "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-8-go-gddr7-3476350",
   "https://www.chollometro.com/ofertas/xiaomi-monitor-gaming-curvo-g34wqi-2026-34-wqhd-180hz-2099395",
   "https://www.chollometro.com/ofertas/2-gorros-de-seda-para-dormir-2099394",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/stadtetrip-3-tage-lissabon-im-januar-inkl-hin-ruckflug-ab-koln-2-nachte-im-zentralen-hola-lisbon-suites-fur-96eur-pp-2887415",
   "https://www.hotukdeals.com/deals/blast-brigade-vs-the-evil-legion-of-dr-cread-xbox-one-xbox-series-xs-5054155",
   "https://www.mydealz.de/deals/app-store-carryonfit-ar-handgepack-scanner-pro-lifetime-kostenlos-70-airlines-statt-999eur-2887416",
-  "https://www.dealabs.com/bons-plans/uncharted-legacy-of-thieves-collection-sur-ps5-3476728"
+  "https://www.dealabs.com/bons-plans/uncharted-legacy-of-thieves-collection-sur-ps5-3476728",
+  "https://www.hotukdeals.com/deals/stark-kettlebell-51-exercises-presented-in-sharp-hd-video-android-app-5054158",
+  "https://www.hotukdeals.com/deals/pentiment-xbox-one-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5054157"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796179986.8258827,
+  "geizhals": 1796181958.5213823,
   "ebay": 1796181642.7798135
  },
  "ebay_seen": {
