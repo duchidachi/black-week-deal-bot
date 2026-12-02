@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/gigabyte-m27q3-27-qhd-gaming-monitor-2560-x-1440-320hz-1ms-400-cdm2-freesync-premium-display-hdr400-hdmi-20-displayport-14-5053788",
-  "https://www.hotukdeals.com/deals/bulleit-bourbon-10-year-old-5053787",
   "https://www.mydealz.de/deals/the-cure-songs-of-a-lost-world-songs-of-a-live-world-troxy-london-mmxxiv-deluxe-clear-black-vinyl-edition-2-lp-2887048",
   "https://www.mydealz.de/deals/google-fitbit-charge-6-aktivitatstracker-schwarz-3-cashback-6828eur-effektiv-2859781",
   "https://www.preisjaeger.at/deals/schmidt-spiele-classic-line-mensch-argere-dich-nicht-mit-extra-grossen-spielfiguren-mit-versand-ohne-eile-1257eur-373835",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/mira-atom-ev-rear-fed-exposed-chrome-thermostatic-mixer-shower-ps7979-mira-atom-erd-ps15959-w-code-rewards-members-free-cc-5054137",
   "https://www.hotukdeals.com/deals/the-gap-xbox-one-xbox-series-xs-pc-handheld-5054136",
   "https://www.mydealz.de/deals/gera-leuchten-30-auf-das-regulare-sortiment-2887392",
-  "https://www.hotukdeals.com/deals/goplana-grzeski-36g-chocolate-wafer-hazelnut-wafer-clubcard-price-5054139"
+  "https://www.hotukdeals.com/deals/goplana-grzeski-36g-chocolate-wafer-hazelnut-wafer-clubcard-price-5054139",
+  "https://www.mydealz.de/deals/beurer-hk-78-heizkissen-farbe-creme-gunstiger-uber-payback-2887393",
+  "https://www.hotukdeals.com/deals/ipad-11-a16-2025-latest-model-good-as-new-back-in-stock-at-ee-5054140"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796172060.156374,
-  "ebay": 1796172788.810181
+  "ebay": 1796173716.680823
  },
  "ebay_seen": {
   "187110721591": 139.1,
