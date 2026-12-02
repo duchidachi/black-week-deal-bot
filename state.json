@@ -60,19 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/ssd-2to-m2-nvme-gen4-tlc-dram-adata-xpg-gammix-s70-blade-3476894",
-  "https://www.dealabs.com/bons-plans/spontex-gratte-eponge-tres-verte-lot-de-32-16-x-2-via-prevoyez-et-economisez-3476889",
-  "https://www.chollometro.com/ofertas/mono-de-moto-revit-beta-2-2pz-clase-aaa-nivel-2-cuero-perforado-tallas-46-54-56-y-58-2100269",
-  "https://nl.pepper.com/aanbiedingen/jack-jones-heren-boxershorts-7-pack-430629",
-  "https://nl.pepper.com/aanbiedingen/yakult-drink-plus-8-pack-perziksmaak-70-minder-suiker-en-33-minder-calorieen-dan-yakult-original-430627",
-  "https://www.hotukdeals.com/deals/jvc-lt-32cr250-roku-tv-32-smart-hd-ready-hdr-led-tv-5054317",
-  "https://www.hotukdeals.com/deals/old-spice-ski-fanatic-gift-set-cold-spice-antiperspirant-shower-gel-5054316",
-  "https://www.hotukdeals.com/deals/lynx-black-duo-gift-set-5054315",
-  "https://www.hotukdeals.com/deals/lego-technic-bugatti-chiron-pur-sport-hypercar-42222-5054314",
-  "https://www.hotukdeals.com/deals/lego-dreamzzz-71495-2in1-mateo-vs-cyber-brain-mech-toy-free-cc-5054313",
-  "https://www.mydealz.de/deals/paw-patrol-helfer-auf-vier-pfoten-dinowelt-nintendo-switch-kinderspiel-fur-2708-eur-inkl-versand-amazonfr-2887574",
-  "https://www.mydealz.de/deals/sharkoon-tk4-rgb-midi-tower-atx-glasfront-seite-4x-argb-lufter-vorinstalliert-fur-2999-eur-mit-code-2870394",
-  "https://www.mydealz.de/deals/hasbro-games-junior-collection-nintendo-switch-2-monopolycluedospiel-des-lebens-junior-fur-2707-eur-inkl-versand-amazonfr-2887573",
   "https://www.dealabs.com/bons-plans/coffret-blu-ray-dr-slump-megabox-1-3447477",
   "https://www.dealabs.com/bons-plans/xteink-x3-e-reader-en-poche-de-37-pouces-ultra-leger-58-g-16-go-e-ink-hd-259-ppi-wifi-bluetooth-50-compatible-epubtxt-3476900",
   "https://www.dealabs.com/bons-plans/sweat-de-noel-pour-enfant-en-molleton-avec-broderie-bonhomme-pain-depices-blanc-du-6-mois-au-4-ans-3476899",
@@ -1559,7 +1546,20 @@
   "https://www.chollometro.com/ofertas/wynns-limpiador-de-filtro-de-particulas-diesel-2100823",
   "https://www.hotukdeals.com/deals/fallout-new-vegas-free-to-keep-pc-steam-via-lenovo-game-key-drops-5020868",
   "https://www.hotukdeals.com/deals/various-nordic-fair-isle-knitted-jumpers-ps1499-each-with-code-25-styles-available-5054771",
-  "https://www.hotukdeals.com/deals/christmas-nutcracker-tree-reversible-duvet-set-free-cc-single-ps750-king-ps1050-5054770"
+  "https://www.hotukdeals.com/deals/christmas-nutcracker-tree-reversible-duvet-set-free-cc-single-ps750-king-ps1050-5054770",
+  "https://www.mydealz.de/deals/philips-senseo-maestro-kaffeepadmaschine-rot-csa26090-2887886",
+  "https://www.mydealz.de/deals/bunte-epaper-1jahr-8-eur-selbstkundigend-2887885",
+  "https://www.preisjaeger.at/deals/geeetech-petg-filament-10kg-in-schwarz-oder-weiss-580kg-373866",
+  "https://www.dealabs.com/bons-plans/tapis-de-marche-flexispot-motionx-3477242",
+  "https://www.dealabs.com/bons-plans/soldats-inconnus-memoires-de-la-grande-guerre-ps4-dematerialise-3477225",
+  "https://www.chollometro.com/ofertas/minicanasta-de-baloncesto-nba-los-angeles-lakers-balon-2100829",
+  "https://www.chollometro.com/ofertas/hacha-camping-acero-carbono-forjado-42-cm-2100827",
+  "https://www.hotukdeals.com/deals/ted-baker-purse-5054778",
+  "https://www.hotukdeals.com/deals/remington-nano-series-nose-and-ear-hair-trimmer-5054777",
+  "https://www.hotukdeals.com/deals/gillette-fusion5-ultra-sensitive-shaving-200ml-5054776",
+  "https://www.hotukdeals.com/deals/the-mound-omen-of-cthulhu-deluxe-edition-ps5-5054775",
+  "https://www.hotukdeals.com/deals/twinings-organic-camomile-tea-20-tea-bags-ps118-ps111-ss-5054774",
+  "https://www.hotukdeals.com/deals/nightmare-box-vol-3-playstation-5-5054773"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796231309.9795232,
-  "ebay": 1796230987.5328124
+  "ebay": 1796232054.1971903
  },
  "ebay_seen": {
   "187110721591": 139.1,
