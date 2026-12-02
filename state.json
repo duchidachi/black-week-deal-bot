@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/simba-peluche-angel-de-lilo-y-stitch-disney-peluche-25cm-licencia-oficial-2099385",
   "https://nl.pepper.com/aanbiedingen/kerst-advent-parfumerienl-430551",
   "https://www.hotukdeals.com/deals/msc-jan-northern-europe-7-night-cruise-inside-cabin-solo-5053804",
   "https://www.hotukdeals.com/deals/eco-style-olive-oil-hair-gel-maximum-hold-alcohol-free-vegan-236-ml-5053803",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/tokyo-tokyo-remastered-limited-reissue-600-copies-vinyl-2887410",
   "https://www.mydealz.de/deals/in-the-grey-499eur-hd-digital-apple-tv-2887409",
   "https://www.preisjaeger.at/deals/20-auf-christbaume-mit-der-heyobi-app-373837",
-  "https://www.preisjaeger.at/deals/samsung-rb34c600esaef-kuhl-gefrierkombination-space-max-344l-373836"
+  "https://www.preisjaeger.at/deals/samsung-rb34c600esaef-kuhl-gefrierkombination-space-max-344l-373836",
+  "https://www.mydealz.de/deals/digimon-story-time-stranger-3499eur-playstation-5-ps5-amazon-prime-mediamarkt-saturn-abholung-2887411"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796178005.8776486,
-  "ebay": 1796177686.6121442
+  "ebay": 1796178740.5961943
  },
  "ebay_seen": {
   "187110721591": 139.1,
