@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T05:39:25+00:00"
+   "checked": "2026-12-02T06:11:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T05:39:00+00:00"
+   "checked": "2026-12-02T06:10:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T05:38:50+00:00"
+   "checked": "2026-12-02T06:12:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 344.85,
-   "checked": "2026-12-02T05:38:32+00:00"
+   "checked": "2026-12-02T06:12:08+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T05:39:40+00:00"
+   "checked": "2026-12-02T06:11:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T05:38:00+00:00"
+   "checked": "2026-12-02T06:12:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T05:39:13+00:00"
+   "checked": "2026-12-02T06:11:34+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/nouveaux-clients-ouverture-de-compte-loterie-de-noel-trade-republic-jusqua-500-eur-offert-en-action-ou-etf-3476392",
   "https://www.dealabs.com/bons-plans/ecran-pc-gamer-incurve-315-odyssey-g5-samsung-qhd-3476391",
   "https://www.dealabs.com/bons-plans/kingdom-two-crowns-pharaoh-lands-3476390",
   "https://www.chollometro.com/ofertas/douceur-dinterieur-heltie-juego-de-cama-de-3-piezas-260-x-240-cm-2099483",
@@ -1558,7 +1557,8 @@
   "https://www.chollometro.com/ofertas/cecotec-microondas-proclean-3010-700-w-20-l-de-capacidad-revestimiento-ready2clean-tecnologia-3dwave-modo-descongelacion-2100006",
   "https://www.chollometro.com/ofertas/cafetera-expresso-cecotec-power-espresso-20-professionale-2100005",
   "https://www.chollometro.com/ofertas/botas-emmeline-de-piel-smooth-2100004",
-  "https://www.hotukdeals.com/deals/a-free-letter-from-santa-with-code-with-moonpig-5054174"
+  "https://www.hotukdeals.com/deals/a-free-letter-from-santa-with-code-with-moonpig-5054174",
+  "https://www.mydealz.de/deals/omen-16-ap1471ng-16-zoll-laptop-amd-ryzen-7-8745hx-nvidia-geforce-rtx-5060-16-gb-ram-512-gb-ssd-kein-betriebssystem-schwarz-2887457"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796189869.0384219,
+  "geizhals": 1796191828.43767,
   "ebay": 1796191509.896898
  },
  "ebay_seen": {
