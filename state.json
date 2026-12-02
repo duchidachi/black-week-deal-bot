@@ -60,18 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lost-soul-aside-ps5-3476770",
-  "https://www.chollometro.com/ofertas/mochila-adidas-unisex-adulto-apwr-2100058",
-  "https://www.hotukdeals.com/deals/harrods-ultimate-christmas-pudding-907g-5054206",
-  "https://www.hotukdeals.com/deals/the-jelly-bean-factory-jelly-beans-900g-gift-jar-gluten-free-5054205",
-  "https://www.hotukdeals.com/deals/ergon-sms-mens-bike-saddle-ergonomic-bicycle-seat-for-mtb-trail-all-mountain-riding-5054204",
-  "https://www.mydealz.de/deals/edifier-es850nb-kabellose-over-ear-kopfhorer-versch-farben-45-db-anc-hi-res-audio-wireless-ldac-92h-spielzeit-multipoint-2887473",
-  "https://www.mydealz.de/deals/samwatch-digital-e-2025-samtee-watchface-google-playstore-2887472",
-  "https://www.dealabs.com/bons-plans/robot-cadeau-de-noel-3476778",
-  "https://www.dealabs.com/bons-plans/rouleau-de-bande-scratch-auto-agrippante-breelhus-38-cm-x-5-m-15-boucles-metal-a-1019eur-15-sur-1199eur-3476726",
-  "https://www.dealabs.com/bons-plans/set-de-prises-sans-fil-smartwares-4-pieces-avec-telecommande-3476777",
-  "https://www.chollometro.com/ofertas/mahou-clasica-cerveza-lager-dorada-pack-12-botellas-x-25cl-2100063",
-  "https://www.chollometro.com/ofertas/honeywell-granit-1991ixr-lector-de-codigos-de-barras-portatil-negro-rojo-2100062",
   "https://www.chollometro.com/ofertas/cepillo-de-dientes-electrico-sonico-philips-sonicare-for-kids-2100059",
   "https://www.chollometro.com/ofertas/gafas-de-esqui-red-bull-spect-blast-color-amarillo-2100060",
   "https://www.hotukdeals.com/deals/the-iron-giant-signature-edition-hd-prime-video-to-buy-5054207",
@@ -1559,7 +1547,19 @@
   "https://www.hotukdeals.com/deals/phomax-rechargeable-batteries-aa-3400mwh-aaa-666mwh-lithium-ion-battery-15v-aaaaa-for-ps538-5054640",
   "https://www.hotukdeals.com/deals/for-ryanair-cabin-bags-40x30x20-underseat-school-backpack-travel-carry-on-20-off-at-checkout-sb-redbell-direct-fba-5054639",
   "https://www.hotukdeals.com/deals/morphy-richards-mixstar-compact-stand-mixer-5054638",
-  "https://www.hotukdeals.com/deals/glinet-gl-mt3000-beryl-ax-wi-fi-6-wireless-travel-gigabit-router-at-gl-inet-overseas-storeuk-stock-5054637"
+  "https://www.hotukdeals.com/deals/glinet-gl-mt3000-beryl-ax-wi-fi-6-wireless-travel-gigabit-router-at-gl-inet-overseas-storeuk-stock-5054637",
+  "https://www.mydealz.de/deals/prime-moose-toys-flipslide-elektronisches-reaktions-puzzlespiel-4-spielmodi-ab-8-jahren-1-spieler-deutsch-2887779",
+  "https://www.mydealz.de/deals/abo-bazaar-gratis-endet-automatisch-2887773",
+  "https://www.preisjaeger.at/deals/overclocked-a-history-of-violence-pc-kostenlos-bei-gog-holen-und-behalten-373879",
+  "https://www.dealabs.com/bons-plans/vol-allerretour-paris-cdg-new-york-etats-unis-du-12-fevrier-au-27-fevrier-bagage-a-main-inclus-3477111",
+  "https://www.dealabs.com/bons-plans/habitants-distribution-gratuite-dun-sac-de-sel-de-deneigement-10-kg-sevres-92-3477109",
+  "https://www.dealabs.com/bons-plans/coffret-single-malt-whisky-ardbeg-the-ultimate-10-ans-avec-2-verres-3477100",
+  "https://www.chollometro.com/ofertas/cuna-bebe3-en-1-cuna-colecho-moises-para-bebe-portatile-6-2100580",
+  "https://www.chollometro.com/ofertas/cecotec-campana-extractora-piramidal-de-60cm-bolero-flux-pm-603500-inox-b-motor-65w-acabado-inox-mismo-precio-en-cecotec-2100579",
+  "https://www.chollometro.com/ofertas/campana-decorativa-teka-dbb-94140-de-3-velocidades-y-90-cm-en-color-negro-2100578",
+  "https://www.chollometro.com/ofertas/overclocked-a-history-of-violence-2100575",
+  "https://nl.pepper.com/aanbiedingen/gratis-op-pc-overclocked-a-history-of-violence-at-gogcom-430681",
+  "https://www.hotukdeals.com/deals/rst-x-kevlar-straight-leg-2-ce-mens-textile-jeans-black-5054649"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796219456.7230864,
-  "ebay": 1796219141.5370238
+  "ebay": 1796220192.431788
  },
  "ebay_seen": {
   "187110721591": 139.1,
