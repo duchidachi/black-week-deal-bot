@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/vengadores-endgame-blu-ray-2099406",
-  "https://www.chollometro.com/ofertas/la-sagra-pack-4-cervezas-de-330-ml-de-la-sagra-lager-vaso-12-pinta-total-1320-ml-2099404",
   "https://www.chollometro.com/ofertas/clementoni-camion-de-bomberos-mecanico-2099407",
   "https://www.chollometro.com/ofertas/tamashii-nations-dragon-ball-daima-panzy-shfiguarts-2099403",
   "https://www.chollometro.com/ofertas/nyx-professional-makeup-bare-with-me-blur-base-de-maquillaje-varios-tonos-2099402",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/dolly-parton-the-very-best-of-dolly-parton-180-grams-vinyl-double-lp-5054161",
   "https://www.mydealz.de/deals/ppreisfehler-ironmaxx-proteinriegl-box-versch-sorten-wie-lava-bar-18x40g-2887420",
   "https://www.hotukdeals.com/deals/sainsburys-british-or-new-zealand-whole-leg-of-lamb-approx-23kg-nectar-ps650-per-kg-5054163",
-  "https://www.hotukdeals.com/deals/cruzcampo-sevilla-lager-beer-44-abv-cans-18x440ml-england-only-5054162"
+  "https://www.hotukdeals.com/deals/cruzcampo-sevilla-lager-beer-44-abv-cans-18x440ml-england-only-5054162",
+  "https://nl.pepper.com/aanbiedingen/parkside-tapijtreiniger-1600w-at-lidl-430597",
+  "https://www.hotukdeals.com/deals/cadbury-chocolate-chunks-festive-selection-tin-600g-save-ps450-at-checkout-5054164"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796183933.7732673,
-  "ebay": 1796183616.1358829
+  "ebay": 1796184657.633364
  },
  "ebay_seen": {
   "187110721591": 139.1,
