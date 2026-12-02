@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lot-de-4-prises-intelligentes-zigbee-sonoff-s60zbtpf-3477093",
-  "https://www.dealabs.com/bons-plans/panneau-de-controle-intelligent-pour-maison-connectee-sonoff-nspanel-pro-gen2-relais-double-canal-type-86-apple-home-via-matter-3477092",
   "https://www.dealabs.com/bons-plans/jouet-lego-star-wars-75436-le-speeder-bike-du-mandalorien-et-grogu-3477090",
   "https://www.dealabs.com/bons-plans/montre-seiko-5-sports-gmt-ssk033k1-seiko-3477089",
   "https://nl.pepper.com/aanbiedingen/metabo-fietsgereedschap-adventskalender-voor-eur3049-bij-amazonnl-gratis-verzending-430679",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/blukar-ultra-slim-taschenlampe-penlight-mit-clip-800-mah-akku-prime-mp-2888049",
   "https://www.dealabs.com/bons-plans/station-de-charge-baseus-120w-cumules-65w-max-sur-un-port-4-usb-c-et-2-usb-a-noir-3477436",
   "https://www.dealabs.com/bons-plans/gilet-trail-running-competition-kiprun-900-race-noir-5l-porte-flasques-mixte-3477435",
-  "https://www.hotukdeals.com/deals/russell-hobbs-rhmm713mg-n-manual-microwave-with-wood-effect-handle-and-dials-green-17-litre-5055019"
+  "https://www.hotukdeals.com/deals/russell-hobbs-rhmm713mg-n-manual-microwave-with-wood-effect-handle-and-dials-green-17-litre-5055019",
+  "https://www.mydealz.de/deals/ps-premium-kostenlos-fur-restliche-abo-zeit-personalisiert-2888050",
+  "https://www.dealabs.com/bons-plans/chaussures-converse-chuck-taylor-all-star-lift-hi-semelle-plateau-en-gomme-3477437"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796255113.9147103,
-  "ebay": 1796254798.4375026
+  "ebay": 1796255842.097655
  },
  "ebay_seen": {
   "187110721591": 139.1,
