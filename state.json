@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T16:03:52+00:00"
+   "checked": "2026-12-02T16:36:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T16:03:40+00:00"
+   "checked": "2026-12-02T16:36:23+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T16:03:16+00:00"
+   "checked": "2026-12-02T16:35:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 345.42,
-   "checked": "2026-12-02T16:02:28+00:00"
+   "checked": "2026-12-02T16:37:29+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T16:04:12+00:00"
+   "checked": "2026-12-02T16:36:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T16:03:29+00:00"
+   "checked": "2026-12-02T16:36:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 499.0,
-   "checked": "2026-12-02T16:02:42+00:00",
+   "checked": "2026-12-02T16:35:30+00:00",
    "alerted_at": 499.0
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/zoom-podtrak-p2-mobile-podcast-recorder-w-2x-usb-microphone-connection-podcasting-mixer-interface-5054289",
-  "https://www.hotukdeals.com/deals/lego-icons-star-trek-uss-enterprise-ncc-1701-d-2-shuttle-pods-separation-function-9-minifigures-10356-5054291",
-  "https://www.hotukdeals.com/deals/zuru-xshot-insanity-blitz-hammer-dart-blaster-free-click-and-collect-5054288",
-  "https://www.hotukdeals.com/deals/swizzels-squashies-cherry-cola-sweets-120g-bag-4-bags-ps308-ps292-ss-ps260-max-ss-5054287",
-  "https://www.hotukdeals.com/deals/samsung-odyssey-g3-g30h-ls24hg302euxxu-full-hd-24-ips-lcd-gaming-monitor-200hz-black-27-inch-ps9810-via-gocertify-epp-5054286",
-  "https://www.mydealz.de/deals/jbl-partybox-essential-2-cb-2887559",
-  "https://www.mydealz.de/deals/shunyata-villas-bali-adults-only-luxury-resort-2887558",
-  "https://www.mydealz.de/deals/ps5-ea-sports-fc-27-lokal-lieferando-mediamarkt-fc27-fifa27-playstation-2853698",
-  "https://www.mydealz.de/deals/gutschein-fur-die-bali-therme-in-bad-oeynhausen-inkl-hotelubernachtung-2887557",
-  "https://www.preisjaeger.at/deals/penny-aperol-07l-11-gratis-373840",
-  "https://www.dealabs.com/bons-plans/funko-pop-nba-legends-michael-jordan-white-all-stars-1988-3476867",
-  "https://www.dealabs.com/bons-plans/air-force-1-07-lv8-tech-3476878",
-  "https://www.dealabs.com/bons-plans/sejour-4j3n-tout-compris-en-algarve-muthu-oura-praia-vol-ar-depuis-paris-beauvais-fevrier-2027-3476875",
-  "https://www.dealabs.com/bons-plans/golds-gym-sweat-jacket-navy-taille-du-s-au-xxl-3476874",
-  "https://www.chollometro.com/ofertas/the-guild-3-aristocratic-edition-pc-pc-software-2100228",
   "https://nl.pepper.com/aanbiedingen/netlix-gedeeld-account-4k-1-profiel-deze-site-heeft-automatische-verificatie-code-aanvraag-zodat-je-weer-in-de-household-komt-430621",
   "https://www.hotukdeals.com/deals/creed-aventus-eau-de-parfum-spray-100ml-5054297",
   "https://www.hotukdeals.com/deals/all-butter-fudge-125g-x-4-500g-5054296",
@@ -1559,7 +1544,22 @@
   "https://www.chollometro.com/ofertas/transformers-09-optimus-prime-con-luces-2100759",
   "https://www.chollometro.com/ofertas/lampara-blanda-astro-bot-con-licencia-oficial-astro-bot-paladone-2100756",
   "https://www.hotukdeals.com/deals/500ml-bottles-of-tango-sours-tropicalwatermelon-sugar-free-drink-grimsby-5054744",
-  "https://www.hotukdeals.com/deals/palicomp-fac6-gaming-pc-nvidia-rtx5070-ryzen-5-9600x-16gb-ddr5-1tb-5054742"
+  "https://www.hotukdeals.com/deals/palicomp-fac6-gaming-pc-nvidia-rtx5070-ryzen-5-9600x-16gb-ddr5-1tb-5054742",
+  "https://www.mydealz.de/deals/aldi-reisen-zeit-fur-zwei-2-nachte-inklusive-fruhstuck-in-uber-80-hotels-2887859",
+  "https://www.mydealz.de/deals/deluxe-host-web-hosting-adventskalender-nach-login-2887858",
+  "https://www.mydealz.de/deals/ikea-liljebagge-smart-thermostat-lokal-verfugbar-2887857",
+  "https://www.mydealz.de/deals/vodafone-24-rabatt-bei-nordsee-fur-vodafone-happy-kunden-code-in-vodafone-app-fur-coupon-in-nordsee-app-coupon-gultig-bis-311227-2887856",
+  "https://www.dealabs.com/bons-plans/sejour-parc-asterix-billets-pour-4-pour-un-jour-de-parc-une-nuit-a-lhotel-les-trois-hiboux-petit-dej-parking-mai-6988eurpers-3477227",
+  "https://www.chollometro.com/ofertas/bosch-pro-aspirador-a-bateria-gas18v-6ls-2100776",
+  "https://www.chollometro.com/ofertas/disney-princesas-muneca-vaiana-80cm-totalmente-articulada-2100777",
+  "https://www.chollometro.com/ofertas/cudy-ax3000-doble-banda-wi-fi-6-repetidor-amplificador-mesh-re3000-2100771",
+  "https://www.chollometro.com/ofertas/revit-airwave-3-chaqueta-textil-para-motocicletas-grisnegroamarillo-2100770",
+  "https://www.chollometro.com/ofertas/quechua-chaqueta-invierno-de-senderismo-5-c-hombre-nh100-tallas-de-la-s-a-la-4xl-recogida-en-tienda-2100767",
+  "https://www.chollometro.com/ofertas/3g-resins-silla-apilable-verde-sintra-2100766",
+  "https://www.chollometro.com/ofertas/vevor-cubo-de-basura-extraible-para-armarios-cocina-201010-l-2100765",
+  "https://www.hotukdeals.com/deals/avotto-initial-heart-bracelet-926-silver-meets-durability-standards-for-daily-wear-5054747",
+  "https://www.hotukdeals.com/deals/rasasi-hawas-london-eau-de-parfum-100ml-rasasi-hawas-eau-de-parfum-100ml-ps1799-5054746",
+  "https://www.hotukdeals.com/deals/free-coca-cola-christmas-truck-tour-2026-5054745"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796227336.8550904,
+  "geizhals": 1796229317.4987314,
   "ebay": 1796228997.0660481
  },
  "ebay_seen": {
