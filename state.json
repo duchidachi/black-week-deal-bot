@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/coffret-vinyle-blu-ray-guns-n-roses-use-your-illusion-i-ii-edition-super-deluxe-12-vinyles-1-blu-ray-3476362",
-  "https://www.dealabs.com/bons-plans/switch-hdmi-bidirectionnel-ugreen-4k-60-hz-2-entrees-1-sortie-ou-1-entree-2-sorties-hdr-dolby-atmos-3476361",
   "https://www.dealabs.com/bons-plans/vente-flash-transavia-vols-ar-directs-des-70eur-ex-paris-catane-70eur-nantes-djerba-92eur-voyages-de-janvier-a-mars-2027-3476351",
   "https://www.chollometro.com/ofertas/bebeconfort-azur-cochecito-para-bebes-0-3-anos-15-kg-2099411",
   "https://www.chollometro.com/ofertas/kit-de-2-camaras-wifi-de-exterior-ptz-de-doble-objetivo-8x-2099410",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/thrustmaster-formula-wheel-add-on-ferrari-sf1000-ps5-xbox-pc-3476736",
   "https://www.hotukdeals.com/vouchers/a-free-letter-from-santa-with-code-with-moonpig-5054174",
   "https://www.preisjaeger.at/deals/payback-osterreich-5-rabatt-im-payback-pramienshop-auf-alle-gutscheine-bis-03012027-373853",
-  "https://www.preisjaeger.at/deals/3-kostenlose-assets-fur-unreal-engine-und-unity-im-fab-store-fruher-unreal-engine-marketplace-373839"
+  "https://www.preisjaeger.at/deals/3-kostenlose-assets-fur-unreal-engine-und-unity-im-fab-store-fruher-unreal-engine-marketplace-373839",
+  "https://www.mydealz.de/deals/nittaya-grune-currypaste-aus-thailand-50-g-hochkonzentrierte-thai-curry-paste-spar-abo-94-bzw-84-cent-primejoybuy-2887426",
+  "https://www.hotukdeals.com/deals/google-pixel-10-128gb-obsidian-argos-app-with-free-case-5054176"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796185903.5382318,
-  "ebay": 1796186635.4072645
+  "ebay": 1796187562.5561235
  },
  "ebay_seen": {
   "187110721591": 139.1,
