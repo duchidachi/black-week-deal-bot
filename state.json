@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/neutrogena-norwegian-formula-deep-moisture-body-lotion-1x-400ml-5053912",
-  "https://www.hotukdeals.com/deals/new-balance-ellipse-v1-mens-running-shoes-2-colours-size-65-to-135-standard-wide-wcode-free-delivery-for-members-20-tcb-5053911",
-  "https://www.hotukdeals.com/deals/hasbro-star-wars-avengers-marvel-action-figure-5053910",
-  "https://www.hotukdeals.com/deals/pop-funko-movies-masters-of-the-universe-skeletor-5053909",
-  "https://www.hotukdeals.com/deals/ring-battery-video-doorbell-newest-gen-retinal-2k-matte-mocha-free-cc-5053908",
-  "https://www.hotukdeals.com/deals/nothing-headphone-a-2026-new-adaptive-active-noise-cancelling-headphones-wireless-over-ear-bluetooth-54-anc-headset-ldac-hi-res-yellow-5053907",
-  "https://www.mydealz.de/deals/apple-iphone-17-pro-256-gb-kosmisch-orange-2887180",
-  "https://www.mydealz.de/deals/argon-audio-solo-netzwerk-streamer-2887178",
-  "https://www.mydealz.de/deals/einhell-werkstattwagen-inkl-werkzeug-6-schubladen-interlock-system-kugelgelagerte-fuhrungsschienenbelastbar-bis-135kg-feststellrollen-2887177",
-  "https://www.mydealz.de/deals/kickers-offenbach-kostenloser-eintritt-zum-spiel-vs-ulm-fur-kinder-bis-einschl-13-jahre-ausserdem-3-fur-2-ticket-aktion-im-heimbereich-2887176",
-  "https://www.mydealz.de/deals/7-nachte-turkei-im-4-ananea-kleopatra-beach-alanya-all-inclusive-inkl-flug-ab-411eur-pp-effektiv-797eur-fur-2-pers-2887175",
-  "https://www.mydealz.de/deals/campingkette-sandaya-black-friday-bis-zu-30-2887174",
-  "https://www.mydealz.de/deals/dolby-truehd-atmos-endlich-auf-dem-apple-tv-mit-plex-native-player-pro-lifetime-fur-2999-eur-2887173",
-  "https://www.dealabs.com/bons-plans/amd-ryzen-9-9955hx-16-go-ssd-1-to-16-led-qhd-300-hz-nvidia-geforce-rtx-5070-ti-12-go-dlss-4-wi-fi-6ebluetooth-webcam-windows-11-famille-3476480",
   "https://www.dealabs.com/bons-plans/perceuse-visseuse-a-percussion-brushless-bosch-professional-gsb-18v-52-machine-seule-3476479",
   "https://www.dealabs.com/bons-plans/vinyle-system-of-a-down-3476478",
   "https://www.dealabs.com/bons-plans/msc-sinfonia-croisiere-mediterranee-de-marseille-escale-a-genes-livourne-civitavecchia-valence-barcelone-du-14-au-21-decembre-3476476",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/salomon-sportstyle-rx-moc-30-unisex-zapatillas-negra-o-blancas-2100170",
   "https://nl.pepper.com/aanbiedingen/minnie-mouse-of-mickey-mouse-the-nutcracker-knuffel-43-cm-430612",
   "https://www.hotukdeals.com/deals/get-ps10-to-redeem-off-your-next-ps50-purchase-in-store-or-online-when-you-buy-selected-products-5054263",
-  "https://www.hotukdeals.com/deals/chad-valley-wooden-geometric-puzzle-free-cc-5054262"
+  "https://www.hotukdeals.com/deals/chad-valley-wooden-geometric-puzzle-free-cc-5054262",
+  "https://www.preisjaeger.at/deals/dragon-quest-vii-reimagined-fur-switch-2-373862",
+  "https://www.dealabs.com/bons-plans/alpes-du-nord-la-toussuire-residence-lecrin-des-sybelles-4-3476837",
+  "https://www.dealabs.com/bons-plans/50-sur-les-billets-ter-vers-lyon-pour-la-fete-des-lumieres-aller-etou-retour-auvergne-rhone-alpes-macon-et-geneve-3476836",
+  "https://www.dealabs.com/bons-plans/lot-de-5-savons-dalep-premium-aux-7-huiles-vrac-5x-125g-3476835",
+  "https://www.dealabs.com/bons-plans/selection-de-boots-chukkas-et-baskets-timberland-en-promotion-3476821",
+  "https://www.chollometro.com/ofertas/offigo-escritorio-elevable-mesa-elevable-escritorio-160-x-60-cm-blanco-2100187",
+  "https://www.chollometro.com/ofertas/bombilla-led-r7s-10w-luz-neutra-garza-2100184",
+  "https://www.chollometro.com/ofertas/adidas-mujer-handball-spezial-bold-bliss-pinknight-indigogum-2100182",
+  "https://www.chollometro.com/ofertas/monitor-lg-27ba75qb-t-27-2100181",
+  "https://www.chollometro.com/ofertas/cargador-rapido-sitecom-65w-usb-c-usb-a-pd-30-y-pps-por-688-eur-en-action-desde-el-2-de-diciembre-2088459",
+  "https://www.hotukdeals.com/deals/ps199-breakfast-mcdonalds-hack-glitch-maybe-5054264",
+  "https://www.hotukdeals.com/deals/piper-heidsieck-brut-champagne-5054267",
+  "https://www.hotukdeals.com/deals/philips-lighting-vapora-outdoor-solar-path-light-15w-2700k-black-ip44-weatherproof-5054266",
+  "https://www.hotukdeals.com/deals/giles-posner-sorbet-mini-waffle-maker-matte-blue-ps10-gift-card-free-cc-5054265"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796197752.9926581,
-  "ebay": 1796198486.237888
+  "ebay": 1796199410.9182587
  },
  "ebay_seen": {
   "187110721591": 139.1,
