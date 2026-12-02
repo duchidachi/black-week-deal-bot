@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T18:49:44+00:00"
+   "checked": "2026-12-02T19:22:08+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T18:48:53+00:00"
+   "checked": "2026-12-02T19:21:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T18:49:57+00:00"
+   "checked": "2026-12-02T19:22:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,48 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-02T18:48:09+00:00"
+   "checked": "2026-12-02T19:22:53+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-02T18:49:27+00:00"
+   "checked": "2026-12-02T19:21:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T18:48:24+00:00"
+   "checked": "2026-12-02T19:22:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T18:49:07+00:00"
+   "checked": "2026-12-02T19:23:13+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-duplo-zahlenzug-zahlen-lernen-10954-mit-babywunschliste-1019eur-2887619",
-  "https://www.mydealz.de/deals/xpeng-p7-plus-lr-mit-749kwh-rwd-313-ps-dt-neuwagenforderfahig-2887618",
-  "https://www.mydealz.de/deals/radisson-hotel-suites-amsterdam-south-modernes-hotel-standard-studio-suite-ab-41-euro-pro-personnacht-2887617",
-  "https://www.dealabs.com/bons-plans/apple-tv-4k-64go-2022-3e-generation-3476948",
-  "https://www.chollometro.com/ofertas/estabilizador-de-gimbal-para-telefono-inteligente-dji-osmo-mobile-7-gimbal-de-3-ejes-2100365",
-  "https://www.chollometro.com/ofertas/bolso-bandolera-denim-de-coronel-tapiocca-2100363",
-  "https://www.hotukdeals.com/deals/kasa-ke100-smart-radiator-thermostat-trv-smart-valve-hub-required-5054427",
-  "https://www.hotukdeals.com/vouchers/ps25-off-ps200-ps60-off-ps400-ps125-off-ps600-ps250-off-ps1000-spend-on-selected-indoor-furniture-wcode-5054426",
-  "https://www.hotukdeals.com/deals/irish-whiskey-5-cl-mug-honey-drizzler-jameson-gifts-for-men-tiptree-honey-28-g-whisky-miniature-winter-warmer-christmas-5054425",
-  "https://www.hotukdeals.com/deals/san-pellegrino-italian-sparkling-drinks-grapefruit-soft-drink-12x330ml-ps720-ss-5054424",
-  "https://www.hotukdeals.com/deals/ray-ban-meta-gen-2-wayfarer-ai-glasses-for-men-women-matte-black-5054423",
-  "https://www.mydealz.de/deals/bruder-man-tga-feuerwehr-m-drehleiter-wasserpumpe-light-sound-modul-02771-2887624",
-  "https://www.mydealz.de/deals/28-tage-auszeit-am-schonsten-strand-auf-mallorca-fur-18-eur-pro-person-urlaub-in-port-dalcudia-in-der-nahe-von-alcudia-und-platja-de-muro-2887623",
-  "https://www.mydealz.de/deals/lokal-action-leifheit-dampfreiniger-cleantenso-power-1300-w-6-power-steam-dusen-bis-zu-50-min-nutzung-mikrofaser-wischpad-2887622",
-  "https://www.mydealz.de/deals/lisen-240w-usb-c-ladekabel-set-4-stuck-2x-1m-2x-15m-pd-31-e-marker-30-chip-48-fach-geflochten-macbook-iphone-etc-prime-2887621",
-  "https://www.dealabs.com/bons-plans/vols-transavia-a-35eur-3476951",
-  "https://www.dealabs.com/bons-plans/offre-tenerife-3476950",
   "https://www.dealabs.com/bons-plans/vol-marseille-vers-banjul-gambie-3476921",
   "https://nl.pepper.com/aanbiedingen/samsung-galaxy-watch8-44mm-graphite-430643",
   "https://www.hotukdeals.com/deals/duppy-share-aged-caribbean-rum-70cl-38-abv-5054436",
@@ -1558,7 +1541,24 @@
   "https://www.mydealz.de/deals/einhell-te-ci-181-li-solo-varrito-ce-cc-18-li-solo-ce-ap-18-li-solo-te-uc-186-li-solo-gc-ol-181500-li-solo-tc-cl-181800-li-2887939",
   "https://www.mydealz.de/deals/braun-x-ticketmaster-bis-zu-100-eur-ticketmaster-gutschein-beim-kauf-ausgewahlter-braun-produkte-kauf-0112-31012027-2887938",
   "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
-  "https://www.hotukdeals.com/deals/mens-grinch-pyjama-5054848"
+  "https://www.hotukdeals.com/deals/mens-grinch-pyjama-5054848",
+  "https://www.mydealz.de/deals/steelseries-arctis-nova-7x-generaluberholt-gaming-headset-weiss-fur-7789eur-2887949",
+  "https://www.mydealz.de/deals/macbook-neo-13-silber-lokal-marktkauf-rhein-ruhr-mit-10-app-rabatt-am-04122026-2887948",
+  "https://www.mydealz.de/deals/parkside-aschesauger-pas-20-a1-2887947",
+  "https://www.mydealz.de/deals/1-kg-lavazza-caffe-crema-gustoso-kaffeebohnen-sparabo-5-rabattcoupon-personalisiert-prime-ohne-eile-nur-1116-eur-2887945",
+  "https://www.mydealz.de/deals/luneburg-gratis-adventsshuttle-ab-bahnhof-innenstadt-kostenlos-parken-5-12-1912-2887944",
+  "https://www.mydealz.de/deals/berlin-gratis-open-air-kino-die-feuerzangenbowle-im-nikolaiviertel-bis-2712-2887943",
+  "https://www.mydealz.de/deals/2-nordmann-tannen-zum-preis-von-1-2887942",
+  "https://www.dealabs.com/bons-plans/tv-samsung-mini-led-tu55m70hauxxc-55-4k-ultrahd-120hz-smart-tv-tizen-hdr10-3477296",
+  "https://www.dealabs.com/bons-plans/30-sur-tous-le-site-3477295",
+  "https://www.chollometro.com/ofertas/lvazza-qualita-oro-en-grano-500gr-2100947",
+  "https://www.chollometro.com/ofertas/lorus-reloj-de-hombre-sport-man-de-acero-color-platamodelo-rh311bx9s-2100946",
+  "https://www.chollometro.com/ofertas/zapatillas-adidas-eclyptix-control-varios-colores-tallas-de-39-a-48-2100945",
+  "https://www.chollometro.com/ofertas/monitor-gaming-msi-mag-275qf-e20-27-wqhd-200-hz-05-ms-ips-hdr-ready-amd-freesync-2100943",
+  "https://www.chollometro.com/ofertas/tekken-8-ps5-standard-edition-2100944",
+  "https://www.hotukdeals.com/deals/hugo-boss-boss-bottled-beyond-eau-de-parfum-150ml-5054851",
+  "https://www.hotukdeals.com/deals/viktorrolf-bonbon-eau-de-parfum-spray-30ml-2-for-ps4360-5054850",
+  "https://www.hotukdeals.com/deals/mens-ashbourne-full-zip-fleece-jacket-hoodie-seasons-mens-water-resistant-padded-insulated-jacket-ps1999-wcode-free-cc-5054849"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796237267.8180735,
+  "geizhals": 1796239262.5400348,
   "ebay": 1796238942.1722531
  },
  "ebay_seen": {
