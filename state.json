@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T04:32:16+00:00"
+   "checked": "2026-12-02T05:05:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T04:33:11+00:00"
+   "checked": "2026-12-02T05:06:06+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T04:32:45+00:00"
+   "checked": "2026-12-02T05:06:50+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 344.85,
-   "checked": "2026-12-02T04:32:01+00:00"
+   "checked": "2026-12-02T05:05:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T04:33:48+00:00"
+   "checked": "2026-12-02T05:05:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T04:32:57+00:00"
+   "checked": "2026-12-02T05:06:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T04:33:29+00:00"
+   "checked": "2026-12-02T05:06:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/vente-flash-transavia-vols-ar-directs-des-70eur-ex-paris-catane-70eur-nantes-djerba-92eur-voyages-de-janvier-a-mars-2027-3476351",
-  "https://www.chollometro.com/ofertas/bebeconfort-azur-cochecito-para-bebes-0-3-anos-15-kg-2099411",
   "https://www.chollometro.com/ofertas/kit-de-2-camaras-wifi-de-exterior-ptz-de-doble-objetivo-8x-2099410",
   "https://www.chollometro.com/ofertas/osram-smart-wifi-detector-fugas-de-agua-2099409",
   "https://nl.pepper.com/aanbiedingen/gratis-hallmark-kerstkaart-twv-eur349-430554",
@@ -1558,7 +1556,9 @@
   "https://www.preisjaeger.at/deals/payback-osterreich-5-rabatt-im-payback-pramienshop-auf-alle-gutscheine-bis-03012027-373853",
   "https://www.preisjaeger.at/deals/3-kostenlose-assets-fur-unreal-engine-und-unity-im-fab-store-fruher-unreal-engine-marketplace-373839",
   "https://www.mydealz.de/deals/nittaya-grune-currypaste-aus-thailand-50-g-hochkonzentrierte-thai-curry-paste-spar-abo-94-bzw-84-cent-primejoybuy-2887426",
-  "https://www.hotukdeals.com/deals/google-pixel-10-128gb-obsidian-argos-app-with-free-case-5054176"
+  "https://www.hotukdeals.com/deals/google-pixel-10-128gb-obsidian-argos-app-with-free-case-5054176",
+  "https://www.mydealz.de/deals/cb-deal-adidas-duramo-speed-2-herrenlaufschuh-aqua-adilette-kids-terrex-agravic-3-trailrunningschuh-2887427",
+  "https://www.hotukdeals.com/deals/ingersoll-1892-the-rigger-automatic-mens-watch-with-black-dial-and-blue-pu-strap-5054177"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796185903.5382318,
+  "geizhals": 1796187881.433911,
   "ebay": 1796187562.5561235
  },
  "ebay_seen": {
