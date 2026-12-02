@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/homefire-supapak-kindling-for-open-fires-and-multi-fuel-stoves-pack-of-3-5053982",
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-advent-calendar-90g-ps1-biscoff-chocolate-advent-calendar-236g-ps250-clubcard-price-5053981",
-  "https://www.mydealz.de/deals/shop4men-3x-savage-muk-styling-mud-95g-285g-haarpaste-mit-extrastarkem-halt-und-seidenmattem-finish-je-1950-eur-versandkostenfrei-2887261",
-  "https://www.mydealz.de/deals/1-fc-nurnberg-3-fur-2-tickets-sudkurve-55-eur-statt-93-eur-2bundesliga-heimspiel-gegen-vfl-bochum-2887260",
-  "https://www.mydealz.de/deals/on-running-cloudsurfer-trail-2-verschiedene-farben-und-grossen-2887258",
-  "https://www.mydealz.de/deals/globus-chio-chips-verschiedene-sorten-2887257",
-  "https://www.mydealz.de/deals/my-hero-academia-alls-justice-ps5-playstation-5-anime-fighting-fur-3404-eur-inkl-versand-amazonit-2887256",
-  "https://www.mydealz.de/deals/14-rabatt-auch-fur-gta-vi-2887255",
   "https://www.dealabs.com/bons-plans/jouet-lego-technic-42202-la-moto-ducati-panigale-v4-s-1603-pieces-via-2855-eur-sur-la-carte-de-fidelite-3476574",
   "https://www.dealabs.com/bons-plans/ghost-of-a-tale-sur-pc-dematerialise-gog-drm-free-3476572",
   "https://www.dealabs.com/bons-plans/une-nuit-au-domaines-des-hautes-fagnes-belgique-petit-dejeuner-wellness-massage-20-min-3476565",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/10-pairs-reusable-bamboo-chopsticks-natural-wood-dishwasher-safe-non-slip-chinese-japanese-style-black-95-inches-5054335",
   "https://www.hotukdeals.com/deals/bluetti-premium-200-v2-portable-power-station-2700w-20736wh-joyplus-price-5054334",
   "https://www.hotukdeals.com/deals/hp-15-fc1501sax-156-laptop-amd-ryzen-5-512-gb-ssd-silver-5054333",
-  "https://www.hotukdeals.com/deals/frostpunk-2-pc-steam-5054332"
+  "https://www.hotukdeals.com/deals/frostpunk-2-pc-steam-5054332",
+  "https://www.mydealz.de/deals/rituals-adventskalender-gratis-rituals-mini-candle-2-gratis-duftproben-fur-5393-eur-durch-gs-kauf-filialabholung-galeria-2886449",
+  "https://www.dealabs.com/bons-plans/jeu-nintendo-switch-3476907",
+  "https://www.chollometro.com/ofertas/by-amazon-granola-5-frutas-750g-2100315",
+  "https://www.chollometro.com/ofertas/frigorifico-dos-puertas-koenic-kfk-531-e-nf-in-no-frost-1696-cm-alto-325-l-descongelacion-automatica-multi-air-flow-fresh-box-2100314",
+  "https://nl.pepper.com/aanbiedingen/lidl-w5-vaatwastabletten-xxl-60-6-gratis-eur254-430632",
+  "https://www.hotukdeals.com/deals/logik-l712wm26-7-kg-1200-spin-washing-machine-white-5054347",
+  "https://www.hotukdeals.com/deals/msc-skipjack-tuna-chunks-in-spring-water-16x145g-delayed-dispatch-5054346",
+  "https://www.hotukdeals.com/deals/razer-barracuda-x-wireless-multi-platform-gaming-and-mobile-headset-smartswitch-dual-wireless-ergonomic-design-triforce-40-mm-5054345"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796203656.454956,
-  "ebay": 1796203338.8261478
+  "ebay": 1796204391.494176
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1797,7 +1797,9 @@
   "https://www.mydealz.de/deals/pixi-buch-sonderauflage-paul-und-das-ehrenamt-kostenlos-bestellbar-freebie-2679308",
   "https://www.mydealz.de/deals/life-is-strange-2-komplette-season-ps4-playstation-digital-square-enix-usk-12-at-ps-store-2860288",
   "https://www.mydealz.de/deals/ps5-ea-sports-fc-27-lokal-lieferando-mediamarkt-fc27-fifa27-playstation-2853698",
-  "https://www.mydealz.de/deals/knipex-radiozange-flachrundzange-mit-schneide-prime-25-02-160-2886386"
+  "https://www.mydealz.de/deals/knipex-radiozange-flachrundzange-mit-schneide-prime-25-02-160-2886386",
+  "https://www.mydealz.de/deals/rituals-adventskalender-gratis-rituals-mini-candle-2-gratis-duftproben-fur-5393-eur-durch-gs-kauf-filialabholung-galeria-2886449",
+  "https://www.mydealz.de/deals/kostenloser-weihnachtsbaum-mein-magenta-obi-2887576"
  ],
  "geizhals": {}
 }
