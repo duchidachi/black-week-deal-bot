@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T07:17:14+00:00"
+   "checked": "2026-12-02T07:51:02+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T07:16:43+00:00"
+   "checked": "2026-12-02T07:49:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T07:17:50+00:00"
+   "checked": "2026-12-02T07:49:31+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 344.85,
-   "checked": "2026-12-02T07:18:03+00:00"
+   "checked": "2026-12-02T07:50:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T07:18:26+00:00"
+   "checked": "2026-12-02T07:50:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T07:18:14+00:00"
+   "checked": "2026-12-02T07:50:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T07:17:04+00:00"
+   "checked": "2026-12-02T07:49:43+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/tv-55-samsung-mini-led-m70h-4k-2026-via-odr-de-50eur-3476439",
-  "https://www.dealabs.com/bons-plans/sejour-en-laponie-7-nuits-avec-rencontre-du-pere-noel-motoneige-huskys-rennes-pension-complete-vols-3476408",
-  "https://www.chollometro.com/ofertas/casio-g-shock-gm-2100lxb-1aer-nuevo-luxe-black-bisel-metalico-negro-y-esfera-mate-2099593",
-  "https://www.chollometro.com/ofertas/bascula-de-cocina-digital-10-kg-bascula-electronica-de-acero-inoxidable-2099594",
-  "https://www.chollometro.com/ofertas/depredador-predator-1987-4k-uhd-blu-ray-2099591",
-  "https://www.chollometro.com/ofertas/deconovo-cortinas-opacas-termicas-para-dormitorio-y-salon-2-piezas-117x138-cm-gris-oscuro-2099592",
-  "https://www.chollometro.com/ofertas/packs-de-vinos-en-oferta-para-esta-navidad-2099589",
-  "https://www.chollometro.com/ofertas/folleto-carrefour-precio-imbatible-navidad-2099590",
-  "https://www.chollometro.com/ofertas/cuenco-antideslizante-4l-con-tapa-y-3-ralladores-intercambiables-bol-de-acero-inoxidable-24-cm-ensaladera-para-rallar-laminar-y-mezclar-2099587",
-  "https://www.hotukdeals.com/deals/godox-ad200pro-ii-200ws-portable-battery-powered-pocket-flash-5053896",
-  "https://www.hotukdeals.com/deals/soldierpolice-costume-sets-x3-morrisons-walsall-5053895",
   "https://www.mydealz.de/deals/prime-nong-shim-instant-nudeln-shin-ramyun-120g-4x-spar-abo-a-064eur-moglich-2887160",
   "https://www.mydealz.de/deals/nordsee-wellness-7-nachte-ab-723-eur-36150-eur-pp-neue-100-m2-apartment-mit-privater-sauna-direkt-am-deich-30-rabatt-2887159",
   "https://www.mydealz.de/deals/bestsecret-wellensteyn-sheffield-steppjacke-schwarz-neukunden-20-2887156",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/coca-cola-christmas-party-pack-24-x-200ml-mini-cans-coke-zero-fanta-dr-pepper-sprite-ps7-clubcard-price-at-tesco-5054244",
   "https://www.hotukdeals.com/deals/aquafresh-complete-care-whitening-fluoride-toothpaste-5054243",
   "https://www.hotukdeals.com/deals/twin-pack-reusable-dehumidifier-bag-suitable-for-cars-5054242",
-  "https://www.hotukdeals.com/deals/lu-le-petit-cookie-crunchy-chocolate-chunk-biscuits-184g-discount-at-checkout-5054236"
+  "https://www.hotukdeals.com/deals/lu-le-petit-cookie-crunchy-chocolate-chunk-biscuits-184g-discount-at-checkout-5054236",
+  "https://www.mydealz.de/deals/geeetech-petg-3d-druck-filament-10-kg-schwarz-oder-weiss-fur-ca-476-eurkg-fur-viele-3d-drucker-geeignet-2887518",
+  "https://www.mydealz.de/gutscheine/voelknerde-einhell-e-case-gratis-idealo-2499-eur-bei-kauf-min-eines-einhell-solo-akkugerates-ab-33-eur-2887516",
+  "https://www.mydealz.de/deals/lokal-solingen-lg-55-c6-oled-tv-c69lb-8fach-payback-95908eur-effektiv-2887515",
+  "https://www.mydealz.de/deals/lokal-dusseldorf-kostenloser-weihnachtsbaum-bei-obi-fur-schulen-kitas-und-soziale-einrichtungen-2887514",
+  "https://www.mydealz.de/deals/google-play-3-spiele-kostenlos-0-werbungiap-zombie-war-horror-hospital-drag-racing-statt-1647eur-2887500",
+  "https://www.dealabs.com/bons-plans/coffret-course-turbo-hot-wheels-3476822",
+  "https://www.dealabs.com/bons-plans/la-maison-de-lilo-funko-bitty-boxes-disney-avec-lilo-scrump-et-stitch-3476800",
+  "https://www.hotukdeals.com/deals/sainsburys-barbers-extra-or-mature-cruncher-or-red-cruncher-cheese-taste-the-difference-350g-equivalent-to-ps843-per-kg-nectar-price-5054248",
+  "https://www.hotukdeals.com/deals/pirelli-cinturato-gravel-rc-tyre-40mm-5054247",
+  "https://www.hotukdeals.com/deals/strongbow-original-cider-18-x-440ml-ps11-clubcard-price-at-tesco-also-ps11-nectar-at-sainsburys-5054246",
+  "https://www.hotukdeals.com/deals/simple-soap-2-x-100g-ps1-90p-with-ss-5054245"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796195790.003557,
+  "geizhals": 1796197752.9926581,
   "ebay": 1796197436.8288596
  },
  "ebay_seen": {
