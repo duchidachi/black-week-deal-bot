@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/sennheiser-accentum-plus-wireless-bluetooth-headphones-noise-cancelling-quick-charge-50hr-playtime-adaptive-hybrid-anc-black-5054418",
-  "https://www.hotukdeals.com/deals/samsung-tab-s12-series-15-off-via-epp-claim-up-to-ps350-cashback-additional-ps100-off-for-tradein-free-book-cover-keyboard-tab12-5054417",
-  "https://www.hotukdeals.com/deals/travelodge-london-wembley-25th-dec-5054416",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-watch-ultra2-47mm-lte-connectivity-smart-watch-with-codes-ps28390-with-trade-of-any-cracked-smasung-phone-5054414",
-  "https://www.hotukdeals.com/deals/a-christmas-story-1983-amazon-prime-video-4k-uhd-5054413",
-  "https://www.hotukdeals.com/deals/christmas-santa-claus-draught-excluder-free-click-and-collect-5054412",
   "https://www.mydealz.de/deals/lego-duplo-zahlenzug-zahlen-lernen-10954-mit-babywunschliste-1019eur-2887619",
   "https://www.mydealz.de/deals/xpeng-p7-plus-lr-mit-749kwh-rwd-313-ps-dt-neuwagenforderfahig-2887618",
   "https://www.mydealz.de/deals/radisson-hotel-suites-amsterdam-south-modernes-hotel-standard-studio-suite-ab-41-euro-pro-personnacht-2887617",
@@ -1558,7 +1552,13 @@
   "https://nl.pepper.com/aanbiedingen/knipex-twingrip-grijptang-200-mm-82-01-200-eur1895-bij-amazonnl-430705",
   "https://nl.pepper.com/aanbiedingen/gratis-thuisgestuurd-2-samples-purina-pro-430702",
   "https://www.hotukdeals.com/deals/carrs-rosemary-crackers-rich-savoury-herb-biscuits-for-cheese-141-g-discount-at-checkout-5054847",
-  "https://www.hotukdeals.com/deals/jacobs-creek-sparkling-shiraz-red-wine-75cl-5054846"
+  "https://www.hotukdeals.com/deals/jacobs-creek-sparkling-shiraz-red-wine-75cl-5054846",
+  "https://www.mydealz.de/deals/costa-club-bronze-inkl-msc-voyagers-club-silber-status-costa-kreuzfahrten-cclub-800-punkte-gratis-mit-wenig-aufwand-2887941",
+  "https://www.mydealz.de/deals/kia-stonic-gt-line-10-t-gdi-7-dct-101-ps-123-navi-pdc-vh-lenkradheizung-fur-24595-eur-eu-neuwagen-2887940",
+  "https://www.mydealz.de/deals/einhell-te-ci-181-li-solo-varrito-ce-cc-18-li-solo-ce-ap-18-li-solo-te-uc-186-li-solo-gc-ol-181500-li-solo-tc-cl-181800-li-2887939",
+  "https://www.mydealz.de/deals/braun-x-ticketmaster-bis-zu-100-eur-ticketmaster-gutschein-beim-kauf-ausgewahlter-braun-produkte-kauf-0112-31012027-2887938",
+  "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
+  "https://www.hotukdeals.com/deals/mens-grinch-pyjama-5054848"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796237267.8180735,
-  "ebay": 1796238009.51886
+  "ebay": 1796238942.1722531
  },
  "ebay_seen": {
   "187110721591": 139.1,
