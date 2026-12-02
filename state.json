@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ultimate-wizarding-bundle-hogwarts-legacy-deluxe-ed-quidditch-champions-harry-potter-ps4ps5-digital-warner-bros-at-ps-store-2887094",
-  "https://www.preisjaeger.at/gutschein/shopping-20eur-rabatt-ab-149eur-einkauf-oder-10eur-rabatt-ab-99eur-einkauf-373818",
-  "https://www.dealabs.com/bons-plans/navimow-access-4g-module-3476397",
-  "https://www.dealabs.com/bons-plans/croisiere-mediterranee-occidentale-8-jours-7-nuits-depart-marseille-a-365-eur-pers-au-lieu-de-459-eur-3476386",
-  "https://www.dealabs.com/bons-plans/pc-portable-asus-vivobook-16-s1652da-mb048w-16-60-hz-amd-ryzen-5-16-go-3476396",
-  "https://www.dealabs.com/bons-plans/jeu-de-5-tournevis-isoles-facom-protwist-atdj5ve-1000-v-fente-et-pozidriv-3476394",
-  "https://www.dealabs.com/bons-plans/lampe-minecraft-epee-en-diamant-3476393",
-  "https://www.chollometro.com/ofertas/juego-ropa-de-cama-algodon-matrimonio-2099492",
-  "https://www.chollometro.com/ofertas/puma-teamgoal-teambag-m-ce-bolsas-de-deporte-2099487",
-  "https://www.chollometro.com/ofertas/lol-surprise-loves-bob-esponja-tots-coleccionables-6-estilos-2099486",
-  "https://www.chollometro.com/ofertas/boligrafos-me-wonderful-2099488",
-  "https://www.hotukdeals.com/deals/belkin-sheerforce-iphone-16-pro-case-magsafe-compatible-phone-case-with-slim-design-anti-scratch-treated-coating-magnetic-transparent-5053851",
-  "https://www.hotukdeals.com/deals/receive-a-ps20-voucher-when-you-buy-a-real-christmas-tree-for-ps29-selected-stores-5053850",
   "https://www.mydealz.de/deals/fjallraven-bergtagen-touring-30-ml-skitouren-rucksack-2887105",
   "https://www.mydealz.de/deals/somat-all-in-1-extra-spulmaschinentabs-92-tabs-geschirrspulmittel-amazon-sparabo-2887104",
   "https://www.mydealz.de/deals/amazon-philips-65pus706112-65-zoll-smart-tv-ultra-hd-titan-os-dolby-atmos-sound-hdr10-inkl-lieferung-bis-ins-wunschzimmer-2887103",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/3-for-2-on-select-lego-minifigures-710539-shrek-mystery-toy-technic-42233-mighty-machines-40811-altar-of-the-dead-more-free-cc-5054196",
   "https://www.hotukdeals.com/deals/salcar-outdoor-christmas-string-lights-with-star-206-leds-warm-white-2m-5054195",
   "https://www.hotukdeals.com/deals/o2-sim-20gb-data-for-7-pm-40gb-27-non-eu-roaming-with-volt-unlimited-minstext-eu-roaming-12-mths-5054194",
-  "https://www.hotukdeals.com/deals/estee-lauder-exclusive-night-skincare-heroes-gift-set-free-estee-lauder-full-size-double-wear-zero-smudge-lengthening-mascara-wcode-5054193"
+  "https://www.hotukdeals.com/deals/estee-lauder-exclusive-night-skincare-heroes-gift-set-free-estee-lauder-full-size-double-wear-zero-smudge-lengthening-mascara-wcode-5054193",
+  "https://www.mydealz.de/deals/der-verrat-der-schottin-gratis-ebook-amazon-kindle-apple-books-43-800-bewertungen-2887464",
+  "https://www.mydealz.de/deals/last-minute-karibik-14-nachte-costa-fascinosa-von-barcelona-bis-dominikanische-republik-inkl-vollpension-ab-423eur-pp-3021eurnacht-2887468",
+  "https://www.mydealz.de/deals/snapfrog-adventskalender-9-franzis-e-books-zur-reisefotografie-als-pdf-2088-seiten-2887459",
+  "https://www.mydealz.de/deals/nike-sportswear-air-max-97-sneaker-low-weiss-grossen-siehe-beschreibung-2833003",
+  "https://www.mydealz.de/deals/insta360-flow-2-plus-ki-tracker-bundle-weiss-smartphone-gimbal-mit-ki-tracking-und-3-achsen-stabilisierung-2887466",
+  "https://www.mydealz.de/deals/tonies-milas-weihnachtsreise-fur-1499-eur-adventskalender-tonie-2026-hugendubel-2887465",
+  "https://www.dealabs.com/bons-plans/sejour-de-8j7-nuits-dansnun-club-3-en-corde-du-1er-au-8-mai-3037-3476764",
+  "https://www.chollometro.com/ofertas/selecta-vision-steinsgate-0-episodios-1-a-23-ova-blu-ray-sin-especificar-talla-blu-ray-2100048",
+  "https://www.chollometro.com/ofertas/vans-ashwood-hi-vansguard-zapatillas-altas-tallas-385-39-40-405-2100047",
+  "https://www.chollometro.com/ofertas/braun-recortadora-de-barba-hombre-series-7-bt7545-gris-2100045",
+  "https://nl.pepper.com/aanbiedingen/acer-predator-robuuste-rugzak-18-430603",
+  "https://www.hotukdeals.com/deals/super-mario-galaxy-movie-yoshi-13cm-figure-5054200",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-watch9-bt-graphite-refurb-b-5054150"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796191828.43767,
-  "ebay": 1796191509.896898
+  "ebay": 1796192567.8266594
  },
  "ebay_seen": {
   "187110721591": 139.1,
