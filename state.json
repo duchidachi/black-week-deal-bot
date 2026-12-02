@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aliexpress-8bitdo-ultimate-3-40-rare-edition-wireless-xbox-controller-versand-aus-eu-2871295",
-  "https://www.mydealz.de/deals/telekom-netz-nintendo-switch-2-akku-austauschbar-24-monate-waiputv-geratis-2887670",
-  "https://www.mydealz.de/deals/philips-sonicare-8000-diamond-clean-schallzahnburste-schwarz-inkl-reiseetui-mit-25-dm-app-coupon-7fach-payback-2887669",
-  "https://www.dealabs.com/bons-plans/oral-b-brosse-a-dents-electrique-io-6-3-brossettes-de-rechange-grise-3476992",
-  "https://www.chollometro.com/ofertas/barbie-mysteries-beach-detectives-muneca-malibu-y-accesorios-2100426",
-  "https://www.chollometro.com/ofertas/primera-equipacion-madrid-basketball-25-26-2100425",
   "https://www.chollometro.com/ofertas/turron-suchard-clasixo-3x2-en-alcampo-3eur-la-unidad-2100424",
   "https://www.chollometro.com/ofertas/melissa-plancha-de-vapor-xxl-steam-boost-2200w-2100422",
   "https://www.chollometro.com/ofertas/samsung-secadora-bespoke-ai-16kg-clase-c-blanca-dv16dg8600bwu3-2100421",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/guinness-nitrosurge-558ml-x-8-5054898",
   "https://www.hotukdeals.com/deals/caramel-biscuit-and-chocolate-brownie-country-creme-lidl-5054897",
   "https://www.hotukdeals.com/deals/e45-bath-oil-emollient-to-moisturise-hydrate-dry-skin-500ml-5054896",
-  "https://www.hotukdeals.com/deals/nutella-chocolate-and-hazelnut-spread-350g-lidlplus-price-5054895"
+  "https://www.hotukdeals.com/deals/nutella-chocolate-and-hazelnut-spread-350g-lidlplus-price-5054895",
+  "https://www.preisjaeger.at/deals/grand-theft-auto-vi-xbox-series-xs-cd-key-373870",
+  "https://www.dealabs.com/codes-promo/15eur-de-remise-des-89eur-dachat-sur-une-selection-philips-3477350",
+  "https://www.chollometro.com/ofertas/reloj-de-pulsera-citizen-citizen-eco-drive-ca4625-02h-correa-color-negro-dial-negro-hombre-2101020",
+  "https://www.chollometro.com/ofertas/adidas-mens-camiseta-manga-larga-2101018",
+  "https://www.chollometro.com/ofertas/trust-taro-pack-teclado-y-raton-inalambrico-qwerty-2101017",
+  "https://www.chollometro.com/ofertas/stefanplast-2075921-elegancia-papelera-paloma-gris-de-plastico-de-21-x-21-x-28-cm-2101016"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796243214.5896344,
-  "ebay": 1796242897.11645
+  "ebay": 1796243951.3442178
  },
  "ebay_seen": {
   "187110721591": 139.1,
