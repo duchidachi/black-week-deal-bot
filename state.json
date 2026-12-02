@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/philips-hue-white-and-color-ambiance-starter-kit-e27-2-lampen-bridge-430548",
-  "https://www.hotukdeals.com/deals/cooler-master-eliteliquid-240-argb-5053794",
-  "https://www.hotukdeals.com/deals/hot-sauce-advent-calendar-5053793",
   "https://www.mydealz.de/deals/osch-serie-8-hbg7241b2-einbau-backofen-71l-14-heizarten-air-fry-tft-touch-digitaler-bedienring-home-connect-a-2887049",
   "https://www.mydealz.de/deals/dreame-aqua-20-pro-ultra-roller-x-complete-white-2887043",
   "https://www.dealabs.com/bons-plans/budapest-hongrie-5-jours-4-nuits-en-hotel-4-avec-petits-dejeuners-vols-ar-directs-des-213-eur-pers-fev-mars-2027-3476347",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/andromeda-andromeda-high-quality-reissue-vinyl-2887395",
   "https://www.dealabs.com/bons-plans/the-crew-motorfest-sur-ps5-via-10eur-sur-la-carte-fidelite-3476711",
   "https://www.dealabs.com/bons-plans/air-fryer-ninja-foodi-flex-af600eu-104-l-smart-cook-avec-thermosonde-3476710",
-  "https://www.dealabs.com/bons-plans/disney-dreamlight-valley-cozy-edition-sur-ps5-3476709"
+  "https://www.dealabs.com/bons-plans/disney-dreamlight-valley-cozy-edition-sur-ps5-3476709",
+  "https://www.preisjaeger.at/deals/schmidt-spiele-classic-line-mensch-argere-dich-nicht-mit-extra-grossen-spielfiguren-mit-versand-ohne-eile-1257eur-373835",
+  "https://nl.pepper.com/aanbiedingen/ps5-dualsense-controllers-meerdere-kleuren-playstation-store-430596",
+  "https://www.hotukdeals.com/deals/just-dance-decades-of-hits-nintendo-switch-2-5054143"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796174034.567954,
-  "ebay": 1796173716.680823
+  "ebay": 1796174770.3947904
  },
  "ebay_seen": {
   "187110721591": 139.1,
