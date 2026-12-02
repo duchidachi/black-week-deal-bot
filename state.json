@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T10:33:57+00:00"
+   "checked": "2026-12-02T11:07:35+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T10:34:53+00:00"
+   "checked": "2026-12-02T11:07:23+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T10:35:42+00:00"
+   "checked": "2026-12-02T11:08:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -33,49 +33,32 @@
    "baseline": 348.56,
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
-   "last": 344.85,
-   "checked": "2026-12-02T10:35:09+00:00"
+   "last": 345.42,
+   "checked": "2026-12-02T11:08:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 491.9,
-   "checked": "2026-12-02T10:33:43+00:00"
+   "checked": "2026-12-02T11:07:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T10:34:37+00:00"
+   "checked": "2026-12-02T11:06:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T10:35:24+00:00"
+   "checked": "2026-12-02T11:08:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/citizen-herren-uhren-analog-quarz-2099860",
-  "https://www.chollometro.com/ofertas/ariel-detergente-liquido-original-pack-4x40-lavados-160-lavados-020-eurlavado-envio-gratis-con-amazon-prime-2099858",
-  "https://www.chollometro.com/ofertas/orbegozo-sfb-8020-sarten-de-aluminio-forjado-superficie-antiadherente-distribucion-del-calor-uniforme-libre-de-pfoa-1-litro-2099856",
-  "https://www.chollometro.com/ofertas/mishansha-botas-mujer-invierno-con-peluche-forro-zapatos-nieve-tallas-37-al-41-2099857",
-  "https://www.chollometro.com/ofertas/dead-island-2-ultimate-edition-ps5-2099853",
-  "https://www.chollometro.com/ofertas/mini-proyector-wowlink-w210-2026-wifi-6-bt-54-720p-nativo4k-apps-integradas-air-remote-envio-gratis-en-amazon-2099854",
-  "https://www.chollometro.com/ofertas/succionador-de-clitoris-hugbox-14-programas-3-funciones-silicona-quirurgica-resistente-al-agua-pccomponentes-envio-gratis-2099851",
-  "https://www.chollometro.com/ofertas/little-monsters-blu-ray-2099850",
-  "https://www.hotukdeals.com/deals/sportvibe-knit-cuffed-beanie-for-men-and-women-black-5054061",
-  "https://www.hotukdeals.com/deals/steelseries-arctis-nova-3-usb-c-gaming-headset-for-pc-ps4-ps5-switch-5054060",
-  "https://www.hotukdeals.com/deals/16lday-compressor-dehumidifier-for-home-24h-timer-white-5054059",
-  "https://www.hotukdeals.com/deals/beats-solo-4-on-ear-headphones-amazon-exclusive-sandstone-5054058",
-  "https://www.hotukdeals.com/deals/nivea-men-time-to-refresh-skincare-gift-set-3-piece-collection-5054057",
-  "https://www.mydealz.de/deals/sonos-era-100-sl-schwarz-2887330",
-  "https://www.mydealz.de/deals/notebooksbilliger-acer-swift-lite-16-16-wuxga-ips-1610-intel-core-3-n355-8-gb-ram-256-gb-ssd-14-kg-fur-30799-eur-inkl-versand-2887329",
-  "https://www.preisjaeger.at/deals/aeg-7000-akku-staubsauger-ap72ub21am-373827",
-  "https://www.dealabs.com/codes-promo/reduction-de-5eur-joybuy-des-30eur-dachat-3476666",
   "https://www.dealabs.com/bons-plans/phytoxil-toux-dispositif-medical-soulage-la-toux-seche-et-grasse-a-partir-de-2-ans-sirop-100ml-via-prevoyez-et-economisez-3476665",
   "https://www.dealabs.com/bons-plans/cric-hydraulique-michelin-rouleur-18t-levage-105-350-mm-3476664",
   "https://www.chollometro.com/ofertas/72x-red-bull-bebida-energetica-albaricoque-y-fresa-lata-a-052eur-2099864",
@@ -1558,7 +1541,24 @@
   "https://www.hotukdeals.com/deals/tower-20l-digital-microwave-800w-black-5054468",
   "https://www.hotukdeals.com/deals/gtr-gaming-ultium-intel-ultra-pc-nvidia-geforce-rtx5070-intel-core-ultra-225f-16gb-ddr5-1tb-corsair-4000d-240mm-aio-wcode-5054467",
   "https://www.hotukdeals.com/deals/simiya-5-pairs-merino-wool-socks-mens-thick-thermal-socks-size-7-11-sold-by-zhanxu-fba-5054466",
-  "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5054465"
+  "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5054465",
+  "https://www.mydealz.de/deals/mullercb-20-11-auf-schallplatten-vinyl-beispiele-sbeschreibung-onlineoffline-at-muller-corporate-benefits-2887654",
+  "https://www.mydealz.de/deals/prime-bruder-mannesmann-olfilterschlussel-m-178-verstellbar-lang-pvc-band-2887653",
+  "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-512-gb-ssd-bestpreis-2887652",
+  "https://www.mydealz.de/deals/obb-nightjet-hamburg-hannover-wien-ab-3490-eur-je-strecke-liegewagen-mini-cabin-5490-eur-schlafwagen-12490-eur-v-a-januar-2027-2887651",
+  "https://www.mydealz.de/deals/timex-pac-man-t80-tw2r79100-34-mm-retro-digitaluhr-fur-4802-eur-5144-eur-inkl-versand-aus-spanien-statt-7038-eur-amazones-2887649",
+  "https://www.dealabs.com/bons-plans/lego-editions-43020-trophee-officiel-de-la-coupe-du-monde-de-la-fifa-via-26eur-sur-la-carte-fidelite-3476980",
+  "https://www.dealabs.com/bons-plans/gost-of-yotei-ps5-3476979",
+  "https://www.dealabs.com/bons-plans/super-prix-pour-2-personnes-en-5-3476978",
+  "https://www.dealabs.com/bons-plans/grand-voyageur-le-club-jeu-100-gagnant-quotidien-ex-100-point-prime-3476977",
+  "https://www.chollometro.com/ofertas/barbie-fashionistas-muneca-con-pelo-rojo-2100404",
+  "https://www.chollometro.com/ofertas/batidora-de-mano-power-pulsar-2300max-2300w-potencia-maxima-cuchillas-de-4-hojas-de-acero-inox-pie-xl-campana-antisalpicaduras-2100403",
+  "https://www.chollometro.com/ofertas/ibili-taper-rectangular-keepklin-1600-ml-acero-inoxidable-apto-para-microondas-tapa-hermetica-2100402",
+  "https://www.chollometro.com/ofertas/pack-dusk-till-down-vulcan-feu-y-liquid-brun-100ml-100ml-2100395",
+  "https://www.hotukdeals.com/deals/basmati-rice-pouch-250g-x-4-pouches-ss-ps187-max-ss-ps165-5054473",
+  "https://www.hotukdeals.com/deals/einhell-cordless-multicutter-44mm-mini-saw-cutter-18v-pxc-te-uc-186-body-only-2-year-warranty-extendable-to-3-5054472",
+  "https://www.hotukdeals.com/deals/old-spice-night-panther-shower-gel-shampoo-675ml-5054471",
+  "https://www.hotukdeals.com/deals/breville-edge-deep-chassis-2-slice-toaster-toasts-all-the-way-to-the-top-brushed-stainless-steel-vtt981-5054470"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796207608.2482495,
+  "geizhals": 1796209598.9792478,
   "ebay": 1796209282.1323001
  },
  "ebay_seen": {
