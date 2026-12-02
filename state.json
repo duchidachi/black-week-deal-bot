@@ -60,12 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/agatha-christie-hercule-poirot-the-london-case-ps5-2100248",
-  "https://www.chollometro.com/ofertas/chaqueta-de-moto-revit-undulate-h2o-clase-aa-impermeable-forro-tercmio-extraible-tallas-de-s-a-2xl-2100246",
-  "https://www.chollometro.com/ofertas/guantes-de-moto-racing-revit-control-cuero-canguro-verano-nivel-1kp-tallas-s-y-2xl-2100241",
-  "https://www.chollometro.com/ofertas/botas-chelsea-2976-para-ninos-de-piel-softy-t-2100238",
-  "https://www.chollometro.com/ofertas/disco-melendi-cd-2100237",
-  "https://www.chollometro.com/ofertas/vaqueros-de-moto-revit-ortes-hombre-clase-aa-nivel-1-caderarodilla-tallas-2832-3034-3036-3132-3134-3234-3334-y-mas-2100236",
   "https://www.chollometro.com/ofertas/sanmeiho-set-cuchillos-de-cocina-acero-en-polvo-3-piezas-cuchillos-de-chef-2100235",
   "https://www.chollometro.com/ofertas/loreal-paris-cofre-men-expert-hydra-energetic-accion-antifatiga-2100234",
   "https://www.chollometro.com/ofertas/terrifier-the-artcade-game-edicion-coleccionista-nintendo-switch-collectors-edition-2100233",
@@ -1559,7 +1553,13 @@
   "https://www.hotukdeals.com/deals/coop-irresistible-05kg-panettone-ps2-plus-possible-coupon-to-reduce-to-ps1-5054752",
   "https://www.hotukdeals.com/deals/geox-mens-shoes-size-10-5054751",
   "https://www.hotukdeals.com/deals/jammie-dodgers-giant-raspberry-biscuit-grimsby-5054750",
-  "https://www.hotukdeals.com/deals/lidls-christmas-freeway-truck-free-gifts-from-the-middle-of-lidl-food-tasting-and-more-5054749"
+  "https://www.hotukdeals.com/deals/lidls-christmas-freeway-truck-free-gifts-from-the-middle-of-lidl-food-tasting-and-more-5054749",
+  "https://www.mydealz.de/deals/24-james-bond-filme-in-der-zdf-mediathek-2887867",
+  "https://www.mydealz.de/deals/telekom-apple-airpods-pro-3-fur-1eur-magentamobil-s-90gb-5g-fur-3995eur-mtl-240eur-cb-300eur-rnm-verkauf-eff-1195eur-mtl-2887866",
+  "https://www.mydealz.de/deals/2-ninja-dessert-behalter-kompatibel-mit-nc501eu-amazon-prime-2887865",
+  "https://www.hotukdeals.com/deals/solo-7-night-med-cruise-09-16-jan-27-inside-cabin-full-board-costa-toscana-5054758",
+  "https://www.hotukdeals.com/deals/home-alone-4k-ultra-hd-blu-ray-2020-region-free-5054757",
+  "https://www.hotukdeals.com/deals/casio-fx-991cw-advanced-scientific-calculator-aas-level-maths-540-funcs-sold-by-pluto-uk-mart-5054756"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796229317.4987314,
-  "ebay": 1796228997.0660481
+  "ebay": 1796230058.2994826
  },
  "ebay_seen": {
   "187110721591": 139.1,
