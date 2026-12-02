@@ -60,18 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lumibricks-weingut-mit-20-christmas-rabatt-2887545",
-  "https://www.dealabs.com/bons-plans/vol-allerretour-paris-cdg-male-maldives-du-29-mars-au-12-avril-bagage-a-main-inclus-3476862",
-  "https://www.dealabs.com/bons-plans/lego-40822-la-camionnette-de-la-citrouille-dhalloween-lego-seasonal-177-pcs-3476860",
-  "https://www.dealabs.com/bons-plans/casque-blanc-homme-cairn-android-visor-3476858",
-  "https://www.dealabs.com/bons-plans/lego-30717-le-squelette-dhalloween-lego-creator-71-pcs-3476857",
-  "https://www.chollometro.com/ofertas/springfield-kids-jersey-oso-nina-2100215",
-  "https://www.chollometro.com/ofertas/pokemon-peluche-torchic-20-cm-2100212",
-  "https://www.chollometro.com/ofertas/w5-cajas-5-l-con-tapa-set-de-6-2100209",
-  "https://www.hotukdeals.com/deals/xshot-insanity-motorized-clip-blaster-72-darts-air-pocket-technology-5054274",
-  "https://www.hotukdeals.com/deals/advent-day-2-free-liz-earle-eye-bright-and-ps10-off-liz-earle-5054269",
-  "https://www.mydealz.de/deals/uwant-b200-se-quiet-clean-teppich-fleckenreiniger-12000pa-69-db-2-in-1-tank-35-kg-14-cm-burste-60c-wassertemperatur-2839186",
-  "https://www.mydealz.de/deals/einhell-akku-laubblaser-gp-lb-18200-li-e-solo-brushless-200-kmh-670-m3h-ohne-akku-ladegerat-2887546",
   "https://www.dealabs.com/bons-plans/compte-a-rebours-de-noel-2026-gratuit-sur-ios-3476864",
   "https://www.dealabs.com/bons-plans/5-nuits-2-personnes-cap-vert-ile-de-sal-oclub-experience-voi-vila-do-farol-resort-4-sup-3476863",
   "https://www.dealabs.com/bons-plans/lunettes-camera-intelligente-hd-1080p-stabilisation-eis-connexion-wifi-traduction-autonomie-de-4h-3476855",
@@ -1559,7 +1547,19 @@
   "https://www.chollometro.com/ofertas/juego-ropa-de-cama-utopia-bedding-264x228cm-2100715",
   "https://www.chollometro.com/ofertas/jata-jecg2703linternapowerbanktransistor-pack-camping-2100714",
   "https://www.hotukdeals.com/deals/princes-pear-halves-with-juice-410g-in-store-bushbury-5054737",
-  "https://www.hotukdeals.com/deals/jacobs-baked-cheddars-cheese-crackers-also-other-varieties-5054736"
+  "https://www.hotukdeals.com/deals/jacobs-baked-cheddars-cheese-crackers-also-other-varieties-5054736",
+  "https://www.mydealz.de/deals/deezer-premium-und-family-3-monate-kostenfrei-neukunde-2887848",
+  "https://www.mydealz.de/deals/doppel-deal-eigenbeleg-express-099-eur-statt-999-eur-und-die-wc-gebuhr-von-der-dienstreise-endlich-abrechnen-ios-macos-android-2887847",
+  "https://www.dealabs.com/bons-plans/mario-luigi-lepopee-fraternelle-sur-nintendo-switch-via-2249eur-sur-la-carte-fidelite-3477214",
+  "https://www.dealabs.com/bons-plans/legacy-of-kain-soul-reaver-1-2-remastered-switch-3477213",
+  "https://www.dealabs.com/bons-plans/prime-chauffe-main-2pcs-chauffe-mains-rechargeable-en-forme-de-coeur-5200mah-3477211",
+  "https://www.dealabs.com/bons-plans/mega-bento-bundle-5-jeux-pc-parmi-une-selection-dont-galgun-frogun-until-then-dematerialise-steam-3477210",
+  "https://www.dealabs.com/bons-plans/tomb-raider-1-3-remastered-starring-lara-croft-switch-3477208",
+  "https://www.dealabs.com/codes-promo/obtenez-15-de-reduction-sur-votre-premiere-commande-avec-inscription-a-la-newsletter-3477209",
+  "https://www.dealabs.com/codes-promo/go-city-economiser-10-sur-certaines-durees-du-pass-tout-inclus-et-certaines-declinaisons-du-pass-explorer-sous-conditions-3477207",
+  "https://www.chollometro.com/ofertas/monitor-gaming-lenovo-loq-24-10-238-full-hd-200-hz-05-ms-ips-2x-hdmi-21-1x-dp-14-gris-2100731",
+  "https://www.chollometro.com/ofertas/boligrafo-multicolor-3d-disney-stitch-grupo-erik-10-colores-retractil-figura-pvc-topper-3d-165-cm-licencia-oficial-2100728",
+  "https://www.hotukdeals.com/deals/jacobs-tuc-original-snack-crackers-5054738"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1796227336.8550904,
-  "ebay": 1796227020.3993368
+  "ebay": 1796228061.1997592
  },
  "ebay_seen": {
   "187110721591": 139.1,
