@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/gxtrust-rhox-barra-de-sonido-con-iluminacion-rgb-12w-6w-rms-gris-2099380",
-  "https://www.chollometro.com/ofertas/mr-wonderful-album-de-fotos-todo-lo-wonderful-que-nos-ha-pasado-2099379",
-  "https://www.chollometro.com/ofertas/xiaomi-tv-fx-mini-led-43-qd-mini-led-2099378",
   "https://www.chollometro.com/ofertas/alarma-de-enuresis-para-ninos-y-ninas-recargable-por-usb-con-opcion-de-musica-2099377",
   "https://www.chollometro.com/ofertas/sony-wh-1000xm5-auriculares-inalambricos-2099376",
   "https://nl.pepper.com/aanbiedingen/hidden-numbers-pro-430550",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/barre-de-son-tcl-s55he-dolby-atmos-21-via-odr-3476713",
   "https://www.dealabs.com/bons-plans/gagnez-20-de-cashback-sur-aliexpress-3476712",
   "https://www.hotukdeals.com/deals/used-official-sony-playstation-4-vr-aim-controller-grade-c-grade-b-for-ps8-with-5-year-warranty-free-cc-5054144",
-  "https://www.mydealz.de/deals/3centliter-bei-shell-sparen-uber-lidl-plus-2887405"
+  "https://www.mydealz.de/deals/3centliter-bei-shell-sparen-uber-lidl-plus-2887405",
+  "https://www.mydealz.de/deals/mixed-emotions-we-belong-together-limited-numbered-140g-vinyl-prime-2887407",
+  "https://www.mydealz.de/deals/corendon-airlines-cyber-flyweek-bis-zu-40-rabatt-auf-fluge-z-b-dusseldorf-antalya-ab-103-eur-hin-ruck-nonstop-jan-sep-2027-2887406",
+  "https://www.hotukdeals.com/deals/smokehead-unfiltered-islay-single-malt-whisky-70cl-46-abv-5054145"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796174034.567954,
-  "ebay": 1796174770.3947904
+  "ebay": 1796175698.5436442
  },
  "ebay_seen": {
   "187110721591": 139.1,
