@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/casio-fx-991cw-advanced-scientific-calculator-aas-level-maths-540-funcs-sold-by-pluto-uk-mart-5054756",
-  "https://www.mydealz.de/deals/hamorrhoiden-behandlungsgerat-mit-rotlicht-2887869",
-  "https://www.dealabs.com/bons-plans/transport-et-stationnement-gratuit-brest-3477231",
-  "https://www.dealabs.com/bons-plans/tv-samsung-55s95h-3477230",
-  "https://www.dealabs.com/bons-plans/lot-de-8-brossettes-oral-b-sensitive-clean-blanc-3477229",
-  "https://www.chollometro.com/ofertas/sudaderas-joma-chaqueta-montreal-tallas-xs-y-s-2100800",
-  "https://www.chollometro.com/ofertas/chandal-adidas-w-linear-ts-mujer-2100799",
-  "https://www.chollometro.com/ofertas/paladone-luz-de-neon-led-barbie-producto-oficial-luz-rosa-independiente-o-montada-en-la-pared-accesorios-y-decoracion-para-habitacion-2100798",
-  "https://www.chollometro.com/ofertas/life360-tile-essentials-localizadores-para-llaves-carteras-mandos-y-mas-compatible-con-ios-y-android-paquete-de-4-tileslimsticker-2100796",
-  "https://www.chollometro.com/ofertas/just-play-stitch-mini-figures-5-pack-2100795",
   "https://www.chollometro.com/ofertas/chandal-puma-poly-suit-straight-leg-op-2100794",
   "https://www.chollometro.com/ofertas/chandal-puma-ess-poly-suit-2100791",
   "https://www.chollometro.com/ofertas/maletin-transporte-armas-largas-con-visor-solognac-500-negro-espuma-eva-y-pu-2100789",
@@ -1558,7 +1548,17 @@
   "https://www.preisjaeger.at/deals/20-auf-spiele-bei-thalia-online-und-vorort-373899",
   "https://www.dealabs.com/bons-plans/chaussures-adidas-vl-court-30-ftwr-white-core-black-grey-one-tailles-36-36-23-39-13-ou-40-3477537",
   "https://www.chollometro.com/ofertas/skechers-summits-zapatillas-rojo-2101458",
-  "https://www.chollometro.com/ofertas/quiksilver-apparelouter-layer-hombre-2101340"
+  "https://www.chollometro.com/ofertas/quiksilver-apparelouter-layer-hombre-2101340",
+  "https://www.mydealz.de/deals/all-inclusive-light-8-tage-bayerischer-wald-landhotel-das-karoli-in-waldkirchen-ab-209eur-pp-2888155",
+  "https://www.mydealz.de/deals/bank11-411-pa-tagesgeld-neukunden-2888154",
+  "https://www.dealabs.com/bons-plans/it-takes-two-nintendo-switch-2-cartouche-3477542",
+  "https://www.dealabs.com/bons-plans/sandisk-256-go-ultra-slider-cle-usb-type-c-usb-32-gen-1-avec-connecteur-retractable-jusqua-400-mbs-noire-3477496",
+  "https://www.chollometro.com/ofertas/helly-hansen-hombre-chaqueta-banff-shell-2101465",
+  "https://www.chollometro.com/ofertas/berghaus-bramblfell-gtx-ia-gore-tex-chaqueta-impermeable-tallas-s-a-xl-2101463",
+  "https://www.chollometro.com/ofertas/steelseries-arctis-nova-7p-white-2101462",
+  "https://www.chollometro.com/ofertas/dron-gps-con-camara-4k-hd-para-adultos-nafyre-n11-pro-90-min-de-vuelo-seguimiento-automatico-retorno-autonomo-motor-sin-escobillas-2101460",
+  "https://www.chollometro.com/ofertas/3-x-principe-original-galletas-rellenas-crema-de-chocolate-pack-3-x-300g-317eur-cada-pack-2101459",
+  "https://www.hotukdeals.com/deals/cadbury-heroes-chocolate-share-tub-for-gifting-475-g-amazon-fresh-selected-locations-5055138"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796280883.0107172,
-  "ebay": 1796281625.1541154
+  "ebay": 1796282549.3599453
  },
  "ebay_seen": {
   "187110721591": 139.1,
