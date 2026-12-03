@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/reebok-reebok-viva-speed-zapatillas-hombre-2101891",
-  "https://www.chollometro.com/ofertas/mini-pc-blackview-mp100pro-amd-ryzen-3-7330u16gb512gb-ssd-windows-11-pro-2101890",
-  "https://www.chollometro.com/ofertas/fisher-price-rie-y-aprende-andador-perrito-primeros-pasos-smart-stages-hhx15-emb-det-2101889",
-  "https://www.chollometro.com/ofertas/reebok-reebok-world-70-zapatillas-unisex-adulto-2101888",
   "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-28-descuentos-del-51-al-52-como-nuevo-y-muy-bueno-2101887",
   "https://www.chollometro.com/ofertas/set-construccion-lego-ideas-cohete-lunar-de-tintin-18-anos-21367-solo-online-1283-piezas-49cm-altura-6-personajes-2101886",
   "https://www.chollometro.com/ofertas/funko-bitty-pop-bundle-pokemon-pikachu-charmander-bulbasaur-2101884",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/shania-twain-up-2-cd-s-2102465",
   "https://nl.pepper.com/aanbiedingen/dji-osmo-360-ii-adventure-combo-430879",
   "https://www.hotukdeals.com/deals/erbauer-eri1092com-eri1093ipd-18v-2-x-40ah-li-ion-ext-brushless-cordless-combi-drill-impact-driver-twin-pack-688ym-5055775",
-  "https://www.hotukdeals.com/deals/meacodry-arete-two-dehumidifier-air-purifier-25l-in-charcoal-price-valid-from-03122026-to-04122026-while-stock-lasts-5055772"
+  "https://www.hotukdeals.com/deals/meacodry-arete-two-dehumidifier-air-purifier-25l-in-charcoal-price-valid-from-03122026-to-04122026-while-stock-lasts-5055772",
+  "https://www.mydealz.de/deals/gewerbekunden-snackautomatverkaufsautomat-va-6k-mit-kuhlung-tecmaschin-2888687",
+  "https://www.mydealz.de/deals/lokal-kaufland-fol-epi-franzosischer-schnittkase-139-eur-statt-269-eur-48-rabatt-2888686",
+  "https://www.hotukdeals.com/deals/office-tape-l66m-w25mm-pack-of-1-5055777",
+  "https://www.hotukdeals.com/deals/ps5-digital-5055776"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796328897.1895628,
-  "ebay": 1796329642.1330247
+  "ebay": 1796330567.6859965
  },
  "ebay_seen": {
   "187110721591": 139.1,
