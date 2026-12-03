@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-02T23:47:11+00:00"
+   "checked": "2026-12-03T00:19:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-02T23:45:53+00:00"
+   "checked": "2026-12-03T00:20:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-02T23:45:40+00:00"
+   "checked": "2026-12-03T00:19:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-02T23:46:54+00:00"
+   "checked": "2026-12-03T00:20:19+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-02T23:46:10+00:00"
+   "checked": "2026-12-03T00:18:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-02T23:45:28+00:00"
+   "checked": "2026-12-03T00:18:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-02T23:46:25+00:00"
+   "checked": "2026-12-03T00:19:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/4x-adidas-t-shirt-de-sport-noirs-ou-blancs-i-col-en-v-ou-rond-3477106",
-  "https://www.dealabs.com/bons-plans/maillot-exterieur-nike-equipe-de-france-junior-2024-3477105",
-  "https://www.dealabs.com/bons-plans/combo-guitare-vox-pathfinder-10-limited-cream-ou-red-3477104",
-  "https://www.dealabs.com/bons-plans/overclocked-a-history-of-violence-gratuit-sur-pc-3477103",
-  "https://www.chollometro.com/ofertas/vans-left-chest-ss-tee-camiseta-ninos-pack-de-1-en-blanca-tmb-hata-15-16-2100573",
-  "https://www.hotukdeals.com/deals/european-sleeper-train-sale-brussels-to-milan-paris-to-berlin-brussels-to-prague-classic-shared-ps34pp-classic-private-5-people-ps128-5054648",
-  "https://www.hotukdeals.com/deals/unyfunn-adjustable-height-telescopic-stand-for-portable-computer-monitor-smartphone-tablet-upto-173-2447cm-at-unyfunn-official-store-5054647",
   "https://www.hotukdeals.com/deals/top-pulley-system-for-kayak-canoe-bike-or-ladder-125-lb-capacity-5054646",
   "https://www.hotukdeals.com/deals/pc-overclocked-a-history-of-violence-free-to-keep-5054645",
   "https://www.hotukdeals.com/deals/free-pg-tips-for-keyworkers-5054644",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/ambiano-mini-food-chopper-5047409",
   "https://www.hotukdeals.com/deals/ultimate-speed-full-car-cover-5047392",
   "https://www.hotukdeals.com/deals/courgettes-ps139-per-kg-spring-onions-49p-kiwi-ps279-tomatoes-ps109-raspberries-ps159-pears-ps119-tender-stem-broccoli-ps119-leeks-ps109-5047331",
-  "https://www.hotukdeals.com/deals/chillfactor-slushy-maker-5053928"
+  "https://www.hotukdeals.com/deals/chillfactor-slushy-maker-5053928",
+  "https://www.mydealz.de/deals/ni-no-kuni-der-fluch-der-weissen-konigin-remastered-685eur-xbox-one-xbox-series-xs-pc-xbox-store-is-play-anywhere-de-999eur-2888054",
+  "https://www.mydealz.de/deals/overath-magische-weihnachten-zaubershow-mitmachtheater-essen-getranke-gratis-612-2888053",
+  "https://www.mydealz.de/deals/nrw-apple-iphone-17-256-gb-vodafone-unlimited-5g-fur-3499-eurmonat-89eur-eff-3870-eur-mtl-mit-kombi-2999-eurmonat-eff-3370-eur-mtl-2888052",
+  "https://www.chollometro.com/ofertas/paquete-de-12-bolsas-purificadoras-de-aire-de-bambu-bolsas-de-carbon-activado-absorbente-de-olores-absorbente-de-humedad-2101244",
+  "https://www.chollometro.com/ofertas/bolso-de-hombro-mediano-tous-puffy-2101243",
+  "https://www.chollometro.com/ofertas/galletero-harry-potter-caldero-chorreante-grupo-erik-2101242",
+  "https://www.hotukdeals.com/deals/the-man-who-would-be-king-alfie-zulu-the-italian-job-michael-caine-films-to-buy-5055036"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796255113.9147103,
+  "geizhals": 1796257083.4644516,
   "ebay": 1796256769.176955
  },
  "ebay_seen": {
