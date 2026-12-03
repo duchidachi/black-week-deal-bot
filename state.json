@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/batman-the-dark-knight-trilogy-3-filme-als-set-4k-dolby-vision-at-apple-tv-2888100",
-  "https://www.dealabs.com/bons-plans/veste-coupe-vent-chaude-et-legere-doublee-polaire-decathlon-500-gris-fonce-ou-bleu-cosmos-taille-s-au-3xl-3477480",
-  "https://www.hotukdeals.com/deals/9-packs-pampers-99-water-baby-wipes-540-count-99-water-1-ph-balancing-lotion-ps855-ss-5055100",
-  "https://www.mydealz.de/deals/gigabyte-b860m-e-gen5-mainboard-fur-intel-core-ultra-cpus-fur-8046eur-amazon-2886005",
-  "https://www.mydealz.de/deals/panzer-dragoon-remake-nintendo-switch-digitaler-download-usk-12-originalversion-sega-saturn-at-eshop-249eur-2888107",
-  "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106",
-  "https://www.mydealz.de/deals/hogwarts-legacy-599-switch-1799-switch-2-deutscher-download-us-nintendo-eshop-2888105",
-  "https://www.mydealz.de/deals/lego-city-foodtrucks-pommes-truck-60488-burger-truck-60404-ab-1225-eur-prime-2888108",
-  "https://www.dealabs.com/bons-plans/lidl-noix-seches-categorie-1-origine-france-le-kg-3477484",
-  "https://www.dealabs.com/bons-plans/lidl-jeu-de-tournevis-et-burins-parkside-performance-15-pieces-via-coupon-3477483",
-  "https://www.hotukdeals.com/deals/forgefix-multi-purpose-single-thread-screws-35-x-40mm-zinc-yellow-passivated-box-200-pack-of-2-5055101",
-  "https://www.mydealz.de/deals/brigandine-abyss-deluxe-edition-nintendo-switch-2-gkc-fur-3826eur-amazones-2888110",
   "https://www.mydealz.de/deals/schnellladen-fur-49-ct-kwh-ohne-vertrag-oder-grundgebuhr-2887887",
   "https://www.mydealz.de/deals/wera-kraftform-kompakt-100-set-52-teilig-kostenloser-versand-2888109",
   "https://www.preisjaeger.at/gutschein/pagrolibro-15-auf-einen-einkauf-jo-373897",
@@ -1558,7 +1546,19 @@
   "https://nl.pepper.com/aanbiedingen/only-sons-onsceres-sweatshirt-maten-s-tm-xxl-430800",
   "https://nl.pepper.com/aanbiedingen/onoff-swv-zigbee-30-slimme-waterklep-ip55-2-stuks-430817",
   "https://www.hotukdeals.com/deals/villeroy-boch-christmas-toys-memory-advent-calendar-set-26-pieces-24-porcelain-figures-porcelain-christmas-tree-3d-and-wooden-calendar-5055449",
-  "https://www.hotukdeals.com/deals/gmktec-m6-ultra-mini-pc-amd-ryzen5-7640hs-16gb-ddr5-ram-512gb-gen-3-m2-5055432"
+  "https://www.hotukdeals.com/deals/gmktec-m6-ultra-mini-pc-amd-ryzen5-7640hs-16gb-ddr5-ram-512gb-gen-3-m2-5055432",
+  "https://www.mydealz.de/deals/samsung-carbon-magnet-case-ef-kf971-fur-galaxy-z-fold8-violet-prime-2888404",
+  "https://www.mydealz.de/deals/bad-homburg-an-heiligabend-gratis-eislaufen-statt-650-eur-100-eiswinter-am-2412-10-15-uhr-2888403",
+  "https://www.mydealz.de/deals/metabo-zyklonabscheider-2888402",
+  "https://www.mydealz.de/deals/trust-liro-soundbar-pc-lautsprecher-12w-stereo-computer-boxen-schwarz-prime-2888401",
+  "https://www.mydealz.de/deals/golfplatz-castrop-rauxel-jahresmitgliedschaft-2027-fur-beginner-2888400",
+  "https://www.mydealz.de/deals/nzxt-f120-rgb-core-120mm-hub-montierter-rgb-pc-lufter-schwarz-prime-2888399",
+  "https://www.mydealz.de/deals/wmf-topfset-astoria-5-tlg-2872303",
+  "https://www.preisjaeger.at/deals/emos-gosmart-flexible-neon-rgbic-lightstrip-dimmbar-wi-fi-3-m-373918",
+  "https://www.dealabs.com/bons-plans/vols-pour-heraklion-grece-pour-environ-60eur-3477788",
+  "https://nl.pepper.com/aanbiedingen/adidas-basketball-t-shirt-uniseks-430818",
+  "https://www.hotukdeals.com/deals/barista-coffee-co-caramel-iced-coffee-can-drink-250-ml-pack-of-12-5055451",
+  "https://www.hotukdeals.com/deals/tanqueray-london-dry-gin-1l-43-abv-ps1816-w-no-rush-delivery-5055450"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796301799.1887088,
-  "ebay": 1796301483.304135
+  "ebay": 1796302408.2374558
  },
  "ebay_seen": {
   "187110721591": 139.1,
