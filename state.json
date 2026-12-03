@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T01:57:44+00:00"
+   "checked": "2026-12-03T02:32:08+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T01:58:56+00:00"
+   "checked": "2026-12-03T02:30:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T01:58:38+00:00"
+   "checked": "2026-12-03T02:31:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-03T01:58:18+00:00"
+   "checked": "2026-12-03T02:31:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T01:59:11+00:00"
+   "checked": "2026-12-03T02:30:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 609.0,
-   "checked": "2026-12-03T01:58:03+00:00"
+   "checked": "2026-12-03T02:30:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T01:57:27+00:00"
+   "checked": "2026-12-03T02:31:07+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/bosch-universalinspect-inspectiecamera-eur20-cashback-via-bosch-430686",
-  "https://www.hotukdeals.com/deals/casio-fx-991cw-advanced-scientific-calculator-aas-level-maths-540-funcs-sold-by-ooyes-glasses-5054679",
-  "https://www.hotukdeals.com/deals/wd-my-passport-portable-hard-drive-6-tb-blue-5054678",
   "https://www.hotukdeals.com/deals/bisto-gravy-granules-450g-ps400-using-50p-off-voucher-at-checkout-5054676",
   "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-white-chocolate-fingers-biscuits-114g-clubcard-price-5054675",
   "https://www.hotukdeals.com/deals/armani-tester-he-eau-de-toilette-100ml-ps1856-diamonds-mens-75ml-she-eau-de-parfum-100ml-ps1930-diamonds-womens-edp-75ml-ps2651-wcode-5054674",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/12-price-on-100s-of-vitamins-supplements-another-10-off-with-students-discount-ps150-cc-5055084",
   "https://www.dealabs.com/bons-plans/battlefield-1-revolution-sur-xbox-one-series-xs-dematerialise-3477465",
   "https://www.dealabs.com/bons-plans/the-last-of-us-ps5-3477464",
-  "https://www.hotukdeals.com/deals/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-5055085"
+  "https://www.hotukdeals.com/deals/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-5055085",
+  "https://nl.pepper.com/aanbiedingen/8bitdo-ultimate-2c-wireless-controller-met-8bitdo-stick-at-amazon-nl-430688",
+  "https://nl.pepper.com/aanbiedingen/retourvlucht-dusseldorf-curacao-direct-nieuwe-corendon-route-at-vakantiepiraten-430687",
+  "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5055086"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796263017.8055367,
+  "geizhals": 1796265003.0542135,
   "ebay": 1796264687.8779712
  },
  "ebay_seen": {
