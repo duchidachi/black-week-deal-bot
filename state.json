@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/by-amazon-dried-cranberries-200g-1-pack-ss-ps220ps197-buy-4-ps835-5055198",
-  "https://www.hotukdeals.com/deals/calvin-klein-mens-3-pack-low-rise-trunks-xl-5055196",
-  "https://www.mydealz.de/deals/elitewheels-edge-disc-30-carbon-laufradsatz-2888208",
-  "https://www.mydealz.de/deals/prime-tecknet-schreibtischunterlage-80-x-40-cm-aus-pu-leder-wasserdicht-abwischbar-kratzfest-hellgrau-2888209",
-  "https://www.mydealz.de/deals/insta360-luna-ultra-ausdauer-bundle-8k-vlogging-kamera-leica-objektive-2888207",
-  "https://www.mydealz.de/deals/lokal-20-v-akku-werkzeug-kombiset-mit-2-akkus-mit-ladegerat-7-tlg-2888206",
-  "https://www.dealabs.com/bons-plans/jeu-concour-millet-3477595",
-  "https://www.dealabs.com/bons-plans/philips-sonicare-for-kids-3477594",
-  "https://www.dealabs.com/bons-plans/apple-macbook-pro-avec-ecran-proled-xdr-de-142-pouces-puce-m5-pro-3477583",
-  "https://www.dealabs.com/bons-plans/jeu-de-societe-galactic-renaissance-matagot-vf-3477592",
-  "https://www.dealabs.com/bons-plans/lot-de-2-cables-iniu-240w-usb-c-vers-usb-c-2-x-2-m-tresses-avec-indicateur-led-noir-3477582",
-  "https://www.chollometro.com/ofertas/ryobi-aspiradora-agua-y-polvo-18v-one-deposito-de-acero-inoxidable-18l-114kpa-14m3min-entragada-con-manguera-18m-2101552",
   "https://www.chollometro.com/ofertas/adidas-supernova-ease-2-gore-tex-tallas-36-a-45-2101551",
   "https://www.hotukdeals.com/deals/amazon-basics-100-pack-aa-alkaline-high-performance-batteries-15-volt-10-year-shelf-life-5055202",
   "https://www.hotukdeals.com/deals/kids-nike-nursery-p-6000-trainer-colour-metallic-silver-gym-red-and-silver-free-cc-5055201",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/whiskas-80x85g-pouches-fish-favouritespoultry-feasts-mega-tub-dreamies-350g-cheesetasty-chicken-at-farmfoods-instore-5055561",
   "https://www.hotukdeals.com/deals/steamworld-dig-2-steam-pc-game-5055560",
   "https://www.hotukdeals.com/deals/25-off-favorina-christmas-range-with-lidlplus-eg-spiced-biscuits-ps187-5055559",
-  "https://www.hotukdeals.com/deals/steamworld-dig-steam-pc-game-5055558"
+  "https://www.hotukdeals.com/deals/steamworld-dig-steam-pc-game-5055558",
+  "https://www.mydealz.de/deals/emporia-smart8-senioren-smartphone-2888540",
+  "https://www.preisjaeger.at/deals/wunschgutschein-rabattcode-373929",
+  "https://www.dealabs.com/bons-plans/crypt-of-the-necrodancer-sur-pc-dematerialise-3477926",
+  "https://www.dealabs.com/bons-plans/21-offert-vin-blanc-bio-le-muscaris-3-bouteilles-pour-13-eur-433-eurbouteille-3477925",
+  "https://nl.pepper.com/aanbiedingen/bosch-professional-gbh-2-26-boorhamer-830-watt-27-j-met-opbergkoffer-430848",
+  "https://www.hotukdeals.com/deals/hidden-around-the-world-android-free-to-keep-5055570",
+  "https://www.hotukdeals.com/deals/hidden-around-the-world-free-on-android-epic-games-5055569",
+  "https://www.hotukdeals.com/deals/strange-antiquities-free-on-pc-digital-epic-games-5047886",
+  "https://www.hotukdeals.com/deals/roblox-plus-free-days-5055563",
+  "https://www.hotukdeals.com/deals/tower-airfryer-5055568",
+  "https://www.hotukdeals.com/deals/starrett-827a-0375-inch-single-end-edge-finder-5055567",
+  "https://www.hotukdeals.com/deals/steamworld-quest-hand-of-gilgamech-steam-pc-game-5055566"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796313052.0116224,
-  "ebay": 1796312734.9455054
+  "ebay": 1796313794.4285176
  },
  "ebay_seen": {
   "187110721591": 139.1,
