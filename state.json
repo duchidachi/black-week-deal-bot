@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mepal-abverkauf-mit-bis-zu-70-rabatt-2887685",
-  "https://www.dealabs.com/bons-plans/crew-21-piece-doll-stroll-n-play-care-3477130",
-  "https://www.dealabs.com/bons-plans/dont-starve-nintendo-switch-edition-nintendo-switch-dematerialise-3477128",
   "https://nl.pepper.com/aanbiedingen/dune-awakening-day-one-edition-voor-playstation-5-at-coolblue-430685",
   "https://www.hotukdeals.com/deals/winter-thermal-gloves-men-women-wool-knit-fleece-lined-touchscreen-various-sizes-and-colors-5054673",
   "https://www.hotukdeals.com/deals/estee-lauder-daywear-skincare-gift-set-worth-ps103-wcode-5054672",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/splatoon-raiders-nintendo-switch-2-3699-eur-2888065",
   "https://www.mydealz.de/deals/bookingcom-jahresendangebote-mind-15-rabatt-zb-the-social-hub-berlin-alexanderplatz-2-nachte-2-erwachsene-282eur-2888064",
   "https://www.mydealz.de/deals/avm-fritzbox-7530-router-2888063",
-  "https://www.hotukdeals.com/deals/soundcore-nebula-cosmos-se-home-entertainment-projector-5055076"
+  "https://www.hotukdeals.com/deals/soundcore-nebula-cosmos-se-home-entertainment-projector-5055076",
+  "https://www.hotukdeals.com/deals/professor-puzzle-key-chain-mini-game-5055079",
+  "https://www.hotukdeals.com/deals/bauhn-premium-over-ear-headphone-5055078",
+  "https://www.hotukdeals.com/deals/bauhn-mobile-phone-accessory-5055077"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796261041.7649136,
-  "ebay": 1796260725.3430657
+  "ebay": 1796261778.3875318
  },
  "ebay_seen": {
   "187110721591": 139.1,
