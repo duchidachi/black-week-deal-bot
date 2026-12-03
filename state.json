@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T04:10:52+00:00"
+   "checked": "2026-12-03T04:44:20+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T04:11:04+00:00"
+   "checked": "2026-12-03T04:44:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T04:10:19+00:00"
+   "checked": "2026-12-03T04:43:52+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-03T04:11:15+00:00"
+   "checked": "2026-12-03T04:42:48+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T04:10:01+00:00"
+   "checked": "2026-12-03T04:43:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 609.0,
-   "checked": "2026-12-03T04:11:45+00:00"
+   "checked": "2026-12-03T04:43:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T04:11:32+00:00"
+   "checked": "2026-12-03T04:43:06+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/clarks-derbies-de-piel-howard-walk-tallas-40-415-46-2100607",
-  "https://nl.pepper.com/aanbiedingen/ot-sien-6-halen-3-betalen-actie-is-weer-begonnen-gratis-cadeau-vanaf-eur49-430692",
   "https://www.hotukdeals.com/deals/ninja-thirsti-530ml-water-bottle-with-leak-proof-lid-mint-dw1801euukmt-5054694",
   "https://www.hotukdeals.com/deals/playstation5-digital-edition-825gb-two-dualsense-wireless-controllers-bundle-january-11th-2027-5054693",
   "https://www.hotukdeals.com/deals/great-for-xmas-lights-masterplug-13a-weatherproof-4-socket-extension-lead-box-kit-5054692",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/notebooksbilliger-paypal-hp-omnibook-5-flip-14-convertible-wuxga-touch-intel-core-3-100u-8gb-ram-512gb-ssd-win-11-inkl-stift-2888086",
   "https://www.mydealz.de/deals/appletv-adventskalender-anaconda-2025-4k-komodie-jack-black-und-paul-rudd-2888085",
   "https://www.mydealz.de/deals/madonna-confessions-ii-premium-mediabook-cd-16-tracks-premium-cd-edition-2888084",
-  "https://www.mydealz.de/deals/ing-5eur-pramie-ab-2x-50eur-bargeldabhebung-im-supermarkt-2888087"
+  "https://www.mydealz.de/deals/ing-5eur-pramie-ab-2x-50eur-bargeldabhebung-im-supermarkt-2888087",
+  "https://www.dealabs.com/bons-plans/smartphone-63-google-pixel-11-pro-ram-12-go-256-go-via-odr-de-150eur-et-bonus-reprise-150eur-3477471",
+  "https://www.hotukdeals.com/deals/alfie-1966-hd-to-buy-5055093"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796270982.4167573,
+  "geizhals": 1796272954.4888206,
   "ebay": 1796272638.862342
  },
  "ebay_seen": {
