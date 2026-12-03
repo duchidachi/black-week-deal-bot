@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/brettspiel-nova-roma-queen-games-de-fur-2999-eur-bei-amazon-bis-zu-32-gratisversand-bei-qualifizierter-erstbestellung-2887882",
-  "https://www.dealabs.com/bons-plans/precommande-lego-71887-oni-demon-mech-3477241",
-  "https://www.dealabs.com/bons-plans/sejour-8-jours-7-nuits-maroc-marrakech-oclub-experience-targa-aqualis-club-resort-4-all-inclusiv-du-16-janvier-au-23-janvier-2027-3477183",
-  "https://www.dealabs.com/bons-plans/lot-de-trois-pulls-pour-homme-pollo-club-3477240",
-  "https://www.dealabs.com/bons-plans/tineco-floor-one-stretch-s6-3477239",
-  "https://www.chollometro.com/ofertas/the-north-face-hydrenalite-down-jacket-chaqueta-de-plumon-600-cuins-dwr-repelente-al-agua-mujer-tallas-xs-a-xl-2100825",
-  "https://www.chollometro.com/ofertas/wynns-limpiador-de-filtro-de-particulas-diesel-2100823",
-  "https://www.hotukdeals.com/deals/fallout-new-vegas-free-to-keep-pc-steam-via-lenovo-game-key-drops-5020868",
-  "https://www.hotukdeals.com/deals/various-nordic-fair-isle-knitted-jumpers-ps1499-each-with-code-25-styles-available-5054771",
-  "https://www.hotukdeals.com/deals/christmas-nutcracker-tree-reversible-duvet-set-free-cc-single-ps750-king-ps1050-5054770",
-  "https://www.mydealz.de/deals/philips-senseo-maestro-kaffeepadmaschine-rot-csa26090-2887886",
-  "https://www.mydealz.de/deals/bunte-epaper-1jahr-8-eur-selbstkundigend-2887885",
-  "https://www.preisjaeger.at/deals/geeetech-petg-filament-10kg-in-schwarz-oder-weiss-580kg-373866",
   "https://www.dealabs.com/bons-plans/tapis-de-marche-flexispot-motionx-3477242",
   "https://www.dealabs.com/bons-plans/soldats-inconnus-memoires-de-la-grande-guerre-ps4-dematerialise-3477225",
   "https://www.chollometro.com/ofertas/minicanasta-de-baloncesto-nba-los-angeles-lakers-balon-2100829",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/sharwoods-sweet-chilli-sauce-5055148",
   "https://www.hotukdeals.com/deals/hi-lads-got-a-great-deal-54-off-on-north-face-jacket-5055147",
   "https://www.hotukdeals.com/deals/lupilu-mini-tabletop-game-air-hockey-table-game-billiards-table-game-foosball-table-game-5055146",
-  "https://www.hotukdeals.com/deals/bosch-professional-three-part-pliers-set-combination-pliers-needle-nose-pliers-and-side-cutters-with-l-boxx-inlay-5055145"
+  "https://www.hotukdeals.com/deals/bosch-professional-three-part-pliers-set-combination-pliers-needle-nose-pliers-and-side-cutters-with-l-boxx-inlay-5055145",
+  "https://www.mydealz.de/deals/nike-phantom-6-low-elite-fg-fussballschuh-weiss-turkis-2888167",
+  "https://www.mydealz.de/deals/konstantins-erbe-sein-erster-unfreiwilliger-fall-2888163",
+  "https://www.mydealz.de/deals/nike-phantom-6-low-elite-erling-haaland-fg-fussballschuh-blau-hellblau-2888165",
+  "https://www.mydealz.de/deals/rewe-haribo-fruchtgummi-oder-lakritze-versch-sorten-160-g-175-g-1kg-377eur-413eur-2888164",
+  "https://www.dealabs.com/codes-promo/samsung-galaxy-watch-9-remise-de-120eur-appliquee-au-lieu-de-60eur-avec-paypal-3477554",
+  "https://www.dealabs.com/bons-plans/enceinte-jbl-flip-essentiel-2-3477553",
+  "https://www.dealabs.com/bons-plans/lot-de-3-rouleaux-scotch-ruban-demballage-secure-seal-marron-50-mm-x-66-m-3477521",
+  "https://www.chollometro.com/ofertas/diset-yo-aprendo-a-dibujar-juego-educativo-de-3-anos-con-pupitre-maletin-luminoso-20-laminas-1-rotulador-y-1-esponja-para-borrar-2101481",
+  "https://www.chollometro.com/ofertas/sneakers-new-balance-1080v15-breathe-2101480",
+  "https://nl.pepper.com/aanbiedingen/calve-100-naturel-pindakaas-8-350-g-voor-eur1602-eur200-per-pot-bij-bol-430738",
+  "https://nl.pepper.com/aanbiedingen/doom-the-dark-ages-voor-xbox-series-x-at-bol-427658",
+  "https://www.hotukdeals.com/deals/manhattan-london-bluetooth-speaker-clearance-pricing-5055159",
+  "https://www.hotukdeals.com/deals/8-x-oral-b-pro-precision-clean-toothbrush-heads-ps1278-ss-price-at-checkout-5055158"
  ],
  "errors": {
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": 1,
@@ -1580,7 +1580,7 @@
  ],
  "last_run": {
   "geizhals": 1796282865.4187188,
-  "ebay": 1796282549.3599453
+  "ebay": 1796283581.5356438
  },
  "ebay_seen": {
   "187110721591": 139.1,
