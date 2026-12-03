@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/kaufland-bulls-eye-barbeque-sausen-fur-199eur-2887812",
-  "https://www.dealabs.com/bons-plans/ecran-pc-alurin-corevision-27-ultra-hd-4k-60hz-ips-freesync-3477163",
-  "https://www.dealabs.com/bons-plans/logiciel-magix-music-maker-premium-2025-licence-a-vie-3477141",
-  "https://www.chollometro.com/ofertas/nike-sneakers-altas-court-vision-mid-next-nature-tallas-47-475-485-495-2100631",
-  "https://www.chollometro.com/ofertas/doggerel-pixies-cd-2100630",
-  "https://www.chollometro.com/ofertas/bescost-guirnaldas-luces-exterior-100m-led-luces-exterior-con-8-modos-impermeables-luces-led-exterior-decoracion-para-navidad-fiesta-2100629",
   "https://www.hotukdeals.com/deals/lego-pokemon-rayquaza-72168-5054710",
   "https://www.mydealz.de/deals/makita-impact-premier-bit-set-e-26179-38-tlg-torsions-bits-mit-bithalter-und-steckschlusseln-2887819",
   "https://www.mydealz.de/deals/verfugbarkeitsdeal-steam-machine-512-gb-direkt-verfugbar-ohne-warteschlange-2878219",
@@ -1558,7 +1552,13 @@
   "https://www.mydealz.de/deals/lego-city-foodtrucks-pommes-truck-60488-burger-truck-60404-ab-1225-eur-prime-2888108",
   "https://www.dealabs.com/bons-plans/lidl-noix-seches-categorie-1-origine-france-le-kg-3477484",
   "https://www.dealabs.com/bons-plans/lidl-jeu-de-tournevis-et-burins-parkside-performance-15-pieces-via-coupon-3477483",
-  "https://www.hotukdeals.com/deals/forgefix-multi-purpose-single-thread-screws-35-x-40mm-zinc-yellow-passivated-box-200-pack-of-2-5055101"
+  "https://www.hotukdeals.com/deals/forgefix-multi-purpose-single-thread-screws-35-x-40mm-zinc-yellow-passivated-box-200-pack-of-2-5055101",
+  "https://www.mydealz.de/deals/brigandine-abyss-deluxe-edition-nintendo-switch-2-gkc-fur-3826eur-amazones-2888110",
+  "https://www.mydealz.de/deals/schnellladen-fur-49-ct-kwh-ohne-vertrag-oder-grundgebuhr-2887887",
+  "https://www.mydealz.de/deals/wera-kraftform-kompakt-100-set-52-teilig-kostenloser-versand-2888109",
+  "https://www.preisjaeger.at/gutschein/pagrolibro-15-auf-einen-einkauf-jo-373897",
+  "https://www.dealabs.com/bons-plans/rotissoire-kitchencook-k-bab-noir-21l-2000w-rotation-360-3477485",
+  "https://www.hotukdeals.com/deals/rabanne-invictus-elixir-parfum-elixir-50ml-ps4938100ml-ps6783200ml-ps9223-wcode-5055102"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796274930.3246999,
-  "ebay": 1796275666.4255877
+  "ebay": 1796276594.357458
  },
  "ebay_seen": {
   "187110721591": 139.1,
