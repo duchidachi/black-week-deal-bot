@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T19:10:58+00:00"
+   "checked": "2026-12-03T19:43:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T19:10:22+00:00"
+   "checked": "2026-12-03T19:42:21+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T19:10:46+00:00"
+   "checked": "2026-12-03T19:42:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-03T19:09:46+00:00"
+   "checked": "2026-12-03T19:42:08+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T19:10:09+00:00"
+   "checked": "2026-12-03T19:42:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-03T19:09:27+00:00"
+   "checked": "2026-12-03T19:42:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T19:09:57+00:00"
+   "checked": "2026-12-03T19:43:16+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/amazon-prime-calvin-klein-ck-one-eau-de-toilette-frisch-zitrischer-duft-200ml-grosser-flakon-fur-2790-eur-2888330",
-  "https://www.mydealz.de/deals/ebay-fur-10eur-verkaufen-50eur-gutschein-erhalten-2888329",
-  "https://www.mydealz.de/deals/ios-cultist-simulator-im-sale-2888328",
-  "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-lpddr4-16gb-ram-512gb-rom-m2-ssd-wifi5-windows-11-pro-2888327",
-  "https://www.chollometro.com/ofertas/garvee-caja-de-arena-autolimpiable-xxl-76l-silenciosa-35db-app-wifi-2101847",
-  "https://www.chollometro.com/ofertas/poster-fanattik-alien-de-35-x-27-cm-2101846",
-  "https://www.chollometro.com/ofertas/arc-raiders-ahora-disponible-en-xbox-game-pass-premium-ultimate-y-pc-game-pass-2101843",
-  "https://nl.pepper.com/aanbiedingen/amazon-uk-playstation-5-slim-en-2-controllere-430794",
-  "https://www.hotukdeals.com/deals/regatta-mens-dover-fleece-lined-waterproof-insulated-bomber-jacket-w-concealed-hood-size-xs-4xl-wcode-free-delivery-for-members-5055351",
-  "https://www.hotukdeals.com/deals/reusable-car-interior-dehumidifier-bag-moisture-damp-absorber-for-windscreens-interior-200g-sold-by-yuecimaoyiukshop-fba-5055350",
-  "https://www.hotukdeals.com/deals/motorola-g06-64gb-ai-sim-free-mobile-phone-like-new-ps49-ps10-top-up-hmd-105-ps9-ps10-top-up-5055349",
   "https://www.hotukdeals.com/deals/christmas-paper-bags24-pcs-small-gift-bags-paper-advent-bags-for-sweets-23x18x13cm-sb-miutmefba-5055348",
   "https://www.hotukdeals.com/deals/apple-ipad-mini-a17-chip-wi-fi-256gb-purple-2024-5055347",
   "https://www.mydealz.de/deals/ective-multiload-s-batterieladegerat-1224-v-24-a-blei-gel-agm-lifepo4-9-stufen-ladeprogramm-bms-weckfunktion-2888335",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/greggs-quest-buy-anything-by-31-dec-and-earn-a-freebie-to-claim-from-1-january-5055735",
   "https://www.hotukdeals.com/deals/mountain-warehouse-snowdon-ii-mens-full-zip-hoodie-size-s-4xl-wcode-free-cc-5055734",
   "https://www.hotukdeals.com/deals/bg-electrical-22w-double-switched-wall-plug-socket-with-fast-charge-type-a-c-usb-charging-ports-nexus-metal-brushed-steel-5055733",
-  "https://www.hotukdeals.com/vouchers/15-off-with-ps30-spend-wcode-5055732"
+  "https://www.hotukdeals.com/vouchers/15-off-with-ps30-spend-wcode-5055732",
+  "https://www.mydealz.de/deals/lokal-ffm-jeder-burger-1eur-jedes-menu-599eur-bei-burger-vision-osan-yaran-2888660",
+  "https://www.mydealz.de/deals/premier-inn-hamburg-city-berliner-tor-ab-2950-eur-pro-person-und-nacht-viele-termine-moglich-2888659",
+  "https://www.dealabs.com/bons-plans/le-coq-sportif-bonnet-unisexe-essentiels-noir-adulte-3478070",
+  "https://www.dealabs.com/bons-plans/lego-pokemon-arcanin-72160-1190-pieces-via-20eur-en-bon-dachat-3478066",
+  "https://www.chollometro.com/ofertas/bosch-horno-multifuncion-60-cm-asistente-de-limpieza-acero-hba514es3-2102424",
+  "https://nl.pepper.com/aanbiedingen/eur25-kortingscode-bij-aankoop-van-een-eur25-cadeaukaart-min-eur100-bestelling-430871",
+  "https://www.hotukdeals.com/deals/crazy-tuesday-kfc-2-tenders-regular-signature-fries-dip-tuesday-8th-december-5055737",
+  "https://www.hotukdeals.com/deals/scrub-daddy-damp-duster-multipurpose-dusters-5055740",
+  "https://www.hotukdeals.com/deals/bird-blend-matcha-advent-calendar-5055739",
+  "https://www.hotukdeals.com/deals/jammie-dodgers-minions-sour-lemon-flavour-biscuits-140g-in-store-bushbury-5055738",
+  "https://www.hotukdeals.com/deals/armo-multifunctional-garden-shovel-with-handle-adjustable-stainless-steel-garden-weed-remover-moss-edging-spade-125cm-5055736"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796324947.0038238,
+  "geizhals": 1796326912.8185096,
   "ebay": 1796326593.9638548
  },
  "ebay_seen": {
