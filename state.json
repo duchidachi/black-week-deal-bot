@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sunlu-s4-boite-de-sechage-de-filament-compatible-avec-pla-petgabstpupa-4-rouleaux-1kg-1752853mm-3477125",
-  "https://www.dealabs.com/bons-plans/tosima-robot-wa9c-pro-nettoyeur-vitre-automatique-avec-4-buses-de-pulverisation-6-modes-avec-planification-aspiration-extra-forte-3477124",
-  "https://www.dealabs.com/bons-plans/detecteur-de-presence-meross-matter-over-thread-3-zones-ip67-compatible-avec-apple-homekitalexa-via-remise-au-panier-vendeur-tiers-3477121",
   "https://www.chollometro.com/ofertas/alfombra-lavable-120-x-170-cm-diseno-geometrico-pelo-corto-2100588",
   "https://www.chollometro.com/ofertas/the-legend-of-zelda-ocarina-of-time-premium-carry-case-hyper-sentine-2100587",
   "https://nl.pepper.com/aanbiedingen/smeg-dcf02sbmeu-filterkoffiezetapparaat-storm-blue-jaren-50-design-14-l-at-art-craft-dagdeal-laagste-prijs-ooit-430684",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-trousers-for-casual-wear-w34-l32-5055059",
   "https://www.hotukdeals.com/deals/mens-regular-fit-short-sleeve-linen-shirt-m-5055058",
   "https://www.hotukdeals.com/deals/lego-lego-formula-1-racing-car-assortment-5055057",
-  "https://www.hotukdeals.com/deals/anime-on-line-12-days-of-christmas-sale-blu-rays-mystery-boxes-5055056"
+  "https://www.hotukdeals.com/deals/anime-on-line-12-days-of-christmas-sale-blu-rays-mystery-boxes-5055056",
+  "https://www.hotukdeals.com/deals/lupilu-toy-tool-assortment-5055065",
+  "https://www.hotukdeals.com/deals/high-on-life-xbox-one-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5055063",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-trousers-for-casual-wear-w34-l32-5055062"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796259070.517648,
-  "ebay": 1796258754.778584
+  "ebay": 1796259801.1648464
  },
  "ebay_seen": {
   "187110721591": 139.1,
