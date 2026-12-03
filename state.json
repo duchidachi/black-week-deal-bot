@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/logitel-xiaomi-17t-pro-512-gb-otelo-250-gb-5g-allnet-flat-2249eurm-139eur-eff-189eurm-2887800",
-  "https://www.mydealz.de/deals/amazon-fire-hd-10-kids-tablet-lila-2887799",
-  "https://www.mydealz.de/deals/mini-sammeldeal-rucksacke-von-deuter-bis-45-zum-preisvergleich-2887798",
   "https://www.mydealz.de/deals/aldi-sud-langnese-magnum-eis-600ml-6x-100ml-432-eurl-versch-sorten-2887797",
   "https://www.mydealz.de/deals/burda-5-2-ausgaben-focus-money-print-inkl-focus-zugang-fur-5-eur-inkl-versand-ab-071-eurausgabe-bei-bankeinzug-2887795",
   "https://www.preisjaeger.at/deals/lego-harry-potter-buchstutze-hogwarts-express-373355",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5055086",
   "https://www.dealabs.com/bons-plans/sac-de-voyage-american-tourister-take2cabin-3-en-1-40-cm-25l-bleu-3477466",
   "https://nl.pepper.com/aanbiedingen/bosch-universalinspect-inspectiecamera-eur20-cashback-via-bosch-430686",
-  "https://www.mydealz.de/deals/syncwire-bluetooth-54-fm-transmitter-auto-ladegerat-54w-pdqc30-usb-c-auto-adapter-prime-2888071"
+  "https://www.mydealz.de/deals/syncwire-bluetooth-54-fm-transmitter-auto-ladegerat-54w-pdqc30-usb-c-auto-adapter-prime-2888071",
+  "https://www.mydealz.de/deals/aral-payback-15fach-punkte-auf-kraftstoff-und-erdgas-oder-die-nachste-ladung-bei-aral-pulse-2888072",
+  "https://www.hotukdeals.com/deals/lidl-northern-ireland-pears-35p-mushrooms-75p-apples-ps129-lemons-69p-tomatoes-ps109-pomelo-99p-cucumber-69p-potatoesavacado-69p-kiwi-99p-5055088",
+  "https://www.hotukdeals.com/deals/7-night-bargain-no-fly-northern-europe-cruise-from-southampton-msc-preziosa-2-adults-ps305pp-inside-cabin-15-jan-2027-wcode-5055087"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796265003.0542135,
-  "ebay": 1796265738.724885
+  "ebay": 1796266660.9483724
  },
  "ebay_seen": {
   "187110721591": 139.1,
