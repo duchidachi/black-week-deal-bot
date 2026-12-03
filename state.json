@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T03:04:29+00:00"
+   "checked": "2026-12-03T03:37:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T03:03:54+00:00"
+   "checked": "2026-12-03T03:37:43+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T03:03:19+00:00"
+   "checked": "2026-12-03T03:37:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -33,35 +33,32 @@
    "baseline": 348.56,
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
-   "last": 346.55,
-   "checked": "2026-12-03T03:05:17+00:00"
+   "last": 348.99,
+   "checked": "2026-12-03T03:38:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T03:04:46+00:00"
+   "checked": "2026-12-03T03:37:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 609.0,
-   "checked": "2026-12-03T03:04:12+00:00"
+   "checked": "2026-12-03T03:36:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T03:04:59+00:00"
+   "checked": "2026-12-03T03:38:52+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/bethesda-bringing-premium-dlc-to-game-pass-starfield-shattered-space-prey-mooncrash-doom-eternal-the-ancient-godspart-1-2-more-5054681",
-  "https://www.mydealz.de/deals/gravitrax-base-adventskalender-slopes-2025-von-ravensburger-fur-1499eur-buecherdethalia-2887802",
-  "https://www.mydealz.de/deals/stier-elektrisch-hohenverstellbarer-schreibtisch-tha-120x80cm-schwarzschwarz-2887801",
   "https://www.mydealz.de/deals/parksids-bohrhammer-3j-2887796",
   "https://www.mydealz.de/deals/easyjet-ab-basel-im-dezember-1-woche-auf-die-kanarischen-inseln-la-palma-ab-21-euro-lanzarote-33-euro-fuerteventura-4-euro-2887790",
   "https://www.dealabs.com/bons-plans/absolum-sur-ps5-ou-nintendo-switch-3477144",
@@ -1558,7 +1555,10 @@
   "https://nl.pepper.com/aanbiedingen/star-wars-battlefront-ii-430691",
   "https://www.mydealz.de/deals/logitech-g-astro-a50-x-lightspeed-gaming-headset-inkl-basisstation-mars-red-fur-27999-eur-weiss-24999-eur-schwarz-25499-eur-2888078",
   "https://nl.pepper.com/aanbiedingen/fujitsu-ricoh-scansnap-ix1300-a4-scanner-430720",
-  "https://nl.pepper.com/aanbiedingen/25-korting-op-wereldwijd-verzenden-dhl-express-430690"
+  "https://nl.pepper.com/aanbiedingen/25-korting-op-wereldwijd-verzenden-dhl-express-430690",
+  "https://www.mydealz.de/deals/valletta-malta-hin-und-ruckflug-von-memmingen-ab-38eur-2888079",
+  "https://nl.pepper.com/aanbiedingen/bose-soundlink-flex-bluetooth-speaker-2e-generatie-430689",
+  "https://www.hotukdeals.com/deals/comme-des-garcons-x-converse-play-chuck-logo-high-top-trainers-black-sizes-89-12-5055089"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796266978.2090647,
+  "geizhals": 1796268987.2822502,
   "ebay": 1796268670.3608396
  },
  "ebay_seen": {
