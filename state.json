@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T18:36:42+00:00"
+   "checked": "2026-12-03T19:10:58+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T18:36:59+00:00"
+   "checked": "2026-12-03T19:10:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T18:38:10+00:00"
+   "checked": "2026-12-03T19:10:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-03T18:37:36+00:00"
+   "checked": "2026-12-03T19:09:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T18:37:54+00:00"
+   "checked": "2026-12-03T19:10:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-03T18:36:10+00:00"
+   "checked": "2026-12-03T19:09:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T18:36:30+00:00"
+   "checked": "2026-12-03T19:09:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/dying-light-the-beast-deluxe-edition-ps5-playstation-usk-18-techland-digital-zombiegame-at-ps-store-2843808",
-  "https://www.mydealz.de/deals/battlefield-4-premium-edition-ps4-playstation-digital-usk-18-ea-basegame-extramaps-etc-at-ps-store-2838553",
-  "https://www.mydealz.de/deals/adidas-italien-26-auswartstrikot-aeroblue-2888307",
-  "https://www.mydealz.de/deals/watch-dogs-complete-edition-ps4-playstation-digital-ubisoft-at-ps-store-2841285",
-  "https://www.dealabs.com/bons-plans/scars-above-sur-xbox-one-series-xs-dematerialise-3477702",
-  "https://www.dealabs.com/bons-plans/figurines-funky-pop-differents-modeles-magasin-aldi-3477701",
-  "https://www.dealabs.com/bons-plans/pumpkin-jack-3477700",
-  "https://www.dealabs.com/bons-plans/samsung-batterie-externe-inductive-10-000-mah-25-w-via-odr-20eur-3477699",
-  "https://www.dealabs.com/bons-plans/converse-montantes-blanche-chuck-70-hi-whitegarnetegret-3537541544546548-3477698",
-  "https://www.dealabs.com/bons-plans/maillot-puma-adulte-olympique-marseille-domicile-2026-2027-3477697",
   "https://www.dealabs.com/bons-plans/nettoyeur-vapeur-leifheit-cleantenso-power-1300-w-3477696",
   "https://www.dealabs.com/bons-plans/table-de-salon-relevable-verin-a-gaz-2-tiroirs-et-3-compartiments-sous-le-plateau-1-compartiment-ouvert-50-x-100-x-491x641-cm-3477695",
   "https://www.chollometro.com/ofertas/hello-kitty-island-adventure-juego-ps5-version-espana-2096513",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/ninja-gaiden-4-para-ps5-2102394",
   "https://www.chollometro.com/ofertas/sudaderas-nike-nba-junior-varios-modelos-2102393",
   "https://www.chollometro.com/ofertas/kipling-new-eldorado-bandolera-pequena-3-colores-2102392",
-  "https://www.hotukdeals.com/deals/davidoff-cool-water-after-shave-75ml-5055718"
+  "https://www.hotukdeals.com/deals/davidoff-cool-water-after-shave-75ml-5055718",
+  "https://www.mydealz.de/deals/familotel-happy-card-3-jahre-gultig-fur-99-eur-5-sofortrabatt-auf-alle-direktbuchungen-lohnt-sich-oft-schon-ab-dem-1-urlaub-2888641",
+  "https://www.mydealz.de/deals/jbl-tour-pro-3-true-wireless-in-ear-kopfhorer-noise-cancelling-grun-prime-2888640",
+  "https://www.dealabs.com/bons-plans/max-payne-2-the-fall-of-max-payne-3478044",
+  "https://www.dealabs.com/bons-plans/watercooling-cooler-master-masterliquid-core-ecran-lcd-de-6-240-mm-argb-blanc-3478041",
+  "https://www.dealabs.com/bons-plans/niveau-laser-vert-4d-conentool-ll02-16-lignes-2-batteries-3600-mah-trepied-et-accessoires-3478045",
+  "https://www.dealabs.com/bons-plans/rst-veste-moto-ete-pilot-evo-air-ce-homme-noir-du-s-au-xl-3478043",
+  "https://www.dealabs.com/bons-plans/ecran-pc-gamer-msi-mag-322up-e16-32-qd-oled-4k-165hz-003ms-hdr-true-black-400-hdmi-21-usb-c-15w-3478039",
+  "https://www.chollometro.com/ofertas/sweetnight-topper-colchon-viscoelastico-grosor-de-10cm-90x190cm-2102396",
+  "https://nl.pepper.com/aanbiedingen/steam-planet-coaster-2-nieuwe-all-time-low-70-430866",
+  "https://nl.pepper.com/aanbiedingen/verschillende-ps5-games-bij-action-430865"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796322954.2771661,
+  "geizhals": 1796324947.0038238,
   "ebay": 1796324628.5493793
  },
  "ebay_seen": {
