@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/palomitero-koenic-kpm-1226-1200-w-2101352",
-  "https://www.chollometro.com/ofertas/pack-merchandising-funko-blancanieves-happy-mug-socks-taza-y-calcetines-ceramica-315-ml-2101351",
-  "https://www.chollometro.com/ofertas/botella-sherwood-mariokart-850-ml-plastico-2101350",
-  "https://www.chollometro.com/ofertas/pack-papeleria-sherwood-premium-fanzone-lilo-stitch-2101349",
-  "https://www.chollometro.com/ofertas/galletero-harry-potter-caldero-bote-galletas-2101348",
-  "https://www.chollometro.com/ofertas/pack-merchandising-sherwood-diseno-plataforma-9-34-1x-cuaderno-4x-lapices-1x-goma-de-borrar-2101347",
-  "https://nl.pepper.com/aanbiedingen/095-cent-toe-bij-scoupyshopbuddies-sanex-derma-deo-bij-ah-430696",
-  "https://www.hotukdeals.com/deals/lidl-app-advent-calendar-3dec-ps5-off-ps30-spend-coupon-5055120",
-  "https://www.hotukdeals.com/deals/puckator-baaag-sheep-reusable-zip-up-cotton-bag-canvas-tote-bag-cotton-tote-bags-eco-gifts-for-women-and-men-cloth-shopping-bag-5055119",
-  "https://www.hotukdeals.com/deals/ugreen-sd-card-reader-usb-30-to-tfsd-170mbs-external-memory-card-adapter-dual-card-slots-sold-by-ugreen-group-ltd-uk-fba-5055118",
-  "https://www.hotukdeals.com/deals/magic-drawing-board-boys-girls-blue-or-pink-5055117",
-  "https://www.hotukdeals.com/deals/amazon-prime-save-5p-per-litre-on-any-shell-fuel-until-28-february-2027-and-from-1st-march-continue-saving-up-to-2p-per-litre-5055116",
-  "https://www.mydealz.de/deals/wurkkos-hd02-mini-4-in-1-taschenlampe-inkl-3-akkus-max-1300lm-bis-204m-reichw-spot-flutlicht-rotes-licht-flugelleuchte-usb-c-2888133",
-  "https://www.mydealz.de/deals/tropical-islands-mit-ubernachtung-und-fruhstuck-direkt-im-resort-2888130",
   "https://www.mydealz.de/deals/mein-schiff-angebote-des-tages-7-nachte-kanaren-madeira-balkonkabine-inkl-flug-ab-1280eur-all-inclusive-2888131",
   "https://www.dealabs.com/bons-plans/montre-multifonction-casio-edifice-noir-o-48-cm-modele-ecb-40pb-1aef-3477514",
   "https://www.dealabs.com/bons-plans/heave-ho-sur-nintendo-switch-dematerialise-3477513",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/elizabeth-arden-retinol-2102000",
   "https://www.chollometro.com/ofertas/navidad-en-vigo-2-noches-sanxenxo-crucero-de-la-navidad-por-la-ria-diciembre-2101968",
   "https://www.hotukdeals.com/deals/legacy-of-kain-soul-reaver-1-2-remastered-ps5-free-click-collect-5055484",
-  "https://www.hotukdeals.com/deals/milenium-chocolate-peanutcaramel-285g-sunderland-5055477"
+  "https://www.hotukdeals.com/deals/milenium-chocolate-peanutcaramel-285g-sunderland-5055477",
+  "https://www.mydealz.de/deals/20er-kiste-20x05l-warsteiner-radler-zitrone-flaschenbier-25-vol-prime-sparabo-ohne-eile-nur-1061-eur-2888439",
+  "https://www.dealabs.com/bons-plans/xfx-rx-9060xt-swift-triple-fan-oc-white-16gb-3477816",
+  "https://www.dealabs.com/bons-plans/3-assets-unreal-engine-5-gratuits-toy-makers-workshop-environment-npc-eyes-sight-system-pro-modular-subway-tunnels-dematerialise-3477815",
+  "https://www.dealabs.com/bons-plans/lego-technic-42172-mclaren-p1-3477814",
+  "https://www.chollometro.com/ofertas/apple-pencil-pro-2102003",
+  "https://www.chollometro.com/ofertas/ketchup-heinz-envase-de-700gramos-a-277eur-unidad-2102002",
+  "https://www.chollometro.com/ofertas/zwilling-forge-poele-en-fer-o28cm-argent-2101999",
+  "https://nl.pepper.com/aanbiedingen/feyree-evse-wandlader-32-a-22kw-426259",
+  "https://nl.pepper.com/aanbiedingen/esun-petg-basic-zwart-3d-filament-8-voor-6-at-joybuy-430832",
+  "https://www.hotukdeals.com/deals/bar-keepers-friend-power-spray-500ml-5055489",
+  "https://www.hotukdeals.com/deals/thehunter-call-of-the-wild-5055488",
+  "https://www.hotukdeals.com/deals/the-first-pixel-5055487",
+  "https://www.hotukdeals.com/deals/kingdom-two-crowns-5055486",
+  "https://www.hotukdeals.com/deals/10pcs-glass-and-tile-drill-bit-6-mm-masonry-drill-bits-set-5055485"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796303648.9909,
-  "ebay": 1796304260.181605
+  "ebay": 1796305189.3257113
  },
  "ebay_seen": {
   "187110721591": 139.1,
