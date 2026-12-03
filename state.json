@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T08:34:04+00:00"
+   "checked": "2026-12-03T15:19:56+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T08:34:35+00:00"
+   "checked": "2026-12-03T15:18:13+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T08:35:04+00:00"
+   "checked": "2026-12-03T15:19:29+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-03T09:06:50+00:00"
+   "checked": "2026-12-03T15:19:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T08:34:47+00:00"
+   "checked": "2026-12-03T15:19:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
-   "last": 609.0,
-   "checked": "2026-12-03T08:35:17+00:00"
+   "last": 599.9,
+   "checked": "2026-12-03T15:19:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T12:12:29+00:00"
+   "checked": "2026-12-03T15:18:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lavadora-infiniton-wm-s72adx-a-7kg-1200rpm-dark-inox-2101512",
-  "https://www.chollometro.com/ofertas/reebok-camiseta-con-logo-de-alta-densidad-2101511",
-  "https://www.chollometro.com/ofertas/luces-navidenas-con-renos-2101510",
-  "https://nl.pepper.com/aanbiedingen/feyree-ev-oplader-type-2-kabel-16-a-11kw-at-joybuy-430741",
-  "https://www.hotukdeals.com/deals/paco-rabanne-invictus-eau-de-toilette-gift-set-100ml-5055167",
-  "https://www.hotukdeals.com/deals/lucozade-energy-cherry-500ml-pack-of-12-auto-discount-at-checkout-ss-ps759ps695-5055166",
-  "https://www.hotukdeals.com/deals/dyson-airwrap-multi-styler-and-dryer-straightwavy-plumcopper-with-advantage-card-offer-5055165",
-  "https://www.mydealz.de/deals/prime-staedtler-buntstifte-noris-colour-12-farbstifte-1-buntstift-im-kartonetui-185-set9-2888180",
-  "https://www.mydealz.de/deals/wowdsgn-led-eisregen-lichterkette-aussen-5m-220led-eiszapfen-2888179",
-  "https://www.mydealz.de/deals/tefal-easygrill-adjust-bg90e514-elektrischer-tischgrill-mit-2300-watt-2888178",
-  "https://www.preisjaeger.at/deals/youplay-lifetime-premium-gratis-373885",
-  "https://www.dealabs.com/bons-plans/prime-cable-usb-c-vers-usb-c-woednx-240w-48v5a-pd-31-connecteur-coude-a-90-nylon-tresse-3m-vendeur-tiers-3477567",
-  "https://www.dealabs.com/bons-plans/robotime-maquette-3d-en-bois-de-harpe-avec-pincement-automatique-des-cordes-3477543",
-  "https://www.dealabs.com/bons-plans/mini-pompe-avec-manometre-crivit-3477565",
   "https://www.chollometro.com/ofertas/lavadora-carga-frontal-origial-prowash-inverter-9-kg-1400-rpm-clase-a-vapor-blanca-2101521",
   "https://www.chollometro.com/ofertas/smartwatch-cmf-by-nothing-watch-pro-gris-oscuro-amoled-196-gps-multisistema-llamadas-bluetooth-ip68-2101520",
   "https://www.chollometro.com/ofertas/saucony-echelon-10-zapatillas-de-running-hombre-tallas-41-a-47-2101516",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/2x-cajetines-con-codigo-para-llaves-2102082",
   "https://www.chollometro.com/ofertas/lee-cooper-bomber-fybomby-2102080",
   "https://www.hotukdeals.com/deals/murder-in-paris-68-a-true-story-of-death-and-glamour-kindle-edition-5055536",
-  "https://www.hotukdeals.com/deals/lego-ninjago-71866-ninja-character-display-15th-anniversary-building-set-5055534"
+  "https://www.hotukdeals.com/deals/lego-ninjago-71866-ninja-character-display-15th-anniversary-building-set-5055534",
+  "https://www.mydealz.de/deals/jbl-boombox-3-bluetooth-box-vergleichspreis-2888520",
+  "https://www.mydealz.de/deals/waschestander-vileda-infinity-flex-2888519",
+  "https://www.mydealz.de/deals/2er-pack-ledvance-sunathome-flex-led-streifen-tunable-white-je-3-m-2888518",
+  "https://www.mydealz.de/deals/aida-verlockung-der-woche-zb-7-nachte-kanaren-madeira-ab-629eur-pp-auch-europas-atlantikkuste-karibik-mittelamerika-uvm-2888517",
+  "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
+  "https://www.dealabs.com/bons-plans/montre-herbelin-safari-12630bt15-quartz-40-mm-cadran-bleu-bracelet-acier-bicolore-3477892",
+  "https://www.dealabs.com/bons-plans/t-shirt-under-armour-bleu-ou-bordeaux-du-xs-au-xxl-3477891",
+  "https://www.dealabs.com/bons-plans/veste-homme-regatta-frankie-impermeable-chaude-et-respirante-disponible-en-4-coloris-3477884",
+  "https://www.chollometro.com/ofertas/hoka-zapatillas-de-deporte-mafate-speed-4-lite-tallas-42-43-13-44-23-2102088",
+  "https://www.chollometro.com/ofertas/pack-taladro-percutor-bosch-psb-750w-maletin-bosch-x-line-70-piezas-de-regalo-por-6999eur-recogida-gratis-2102084",
+  "https://nl.pepper.com/aanbiedingen/coleman-darwin-3-plus-tent-3-persoons-430841",
+  "https://www.hotukdeals.com/deals/primo-4-in-1-home-office-set-ps1499-ps375-handling-this-is-free-on-orders-over-ps2499-5055538",
+  "https://www.hotukdeals.com/deals/samsung-odyssey-g5-ls27fg502s-27-qd-qled-180hz-gaming-monitor-5055537",
+  "https://www.hotukdeals.com/deals/parkside-performance-cordless-impact-driver-set-5055535"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796309222.9335613,
+  "geizhals": 1796311078.898982,
   "ebay": 1796310761.8080547
  },
  "ebay_seen": {
@@ -1823,9 +1823,5 @@
   "https://www.mydealz.de/deals/mittelerde-schatten-des-krieges-definitive-edition-incl-4x-dlc-ps4-playstation-digital-rpg-usk-16-warner-interactive-at-ps-store-2857324",
   "https://www.mydealz.de/deals/wmf-topfset-astoria-5-tlg-2872303"
  ],
- "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796310849.9210596,
-  "blocked_since": 1796299949.9344535
- }
+ "geizhals": {}
 }
