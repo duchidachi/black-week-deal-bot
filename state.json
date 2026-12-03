@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/the-north-face-diablo-softshell-detachable-hood-chaqueta-hombre-tallas-s-m-l-xxl-2101879",
-  "https://www.chollometro.com/ofertas/silla-gaming-nacon-my-throne-gris-y-azul-tapizado-en-tela-cojin-lumbar-reposabrazos-base-de-5-ruedas-escritorio-2101877",
-  "https://www.chollometro.com/ofertas/herramienta-rotativa-mini-taladro-electrico-de-180-w-6-velocidades-ajustables-8000-35000-rpm-con-61-accesorios-2101875",
-  "https://www.chollometro.com/ofertas/auriculares-inalambricos-jbl-tune-beam-2-ghost-edition-anc-48h-bateria-2101873",
-  "https://www.chollometro.com/ofertas/creatina-myprotein-500gr-nuevas-cuentas-2101872",
-  "https://www.chollometro.com/ofertas/avalon-hill-heroquest-paquete-de-busqueda-la-luna-del-terror-expansion-2101871",
-  "https://www.chollometro.com/ofertas/esmara-men-pantalon-de-chandal-navideno-para-hombre-2-modelos-2101870",
-  "https://www.chollometro.com/ofertas/pc-reco-rebajas-sin-drm-beyond-good-evil-149eur-hitman-absolution-199eur-assassins-creed-249eur-crysis-455eur-soul-reaver-12-725eur-2101868",
-  "https://www.chollometro.com/ofertas/1-ano-de-dazn-go-gratis-con-la-suscripcion-a-abc-basico-por-995eur-2101867",
-  "https://nl.pepper.com/aanbiedingen/makro-20-korting-op-alle-diepvries-artikelen-20-korting-op-alle-elektrische-apparaten-430802",
-  "https://www.hotukdeals.com/deals/sun-hee-light-soy-sauce-glass-bottle-150ml-in-store-wrexham-5055387",
   "https://www.hotukdeals.com/deals/butterkist-sweet-salty-popcorn-100g-ps104-93p-ss-5055386",
   "https://www.hotukdeals.com/deals/nintendo-eshop-giftcard-8-off-5055385",
   "https://www.mydealz.de/deals/surfshark-vpn-starter-27-monats-abo-140-eurmonat-uber-brasilien-2888357",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/star-wars-outlaws-gold-edition-playstation-store-5055766",
   "https://www.hotukdeals.com/deals/rez-infinite-pc-vr-supported-steam-deck-verified-5055765",
   "https://www.hotukdeals.com/deals/extra-ps45-off-elemis-calendar-5055764",
-  "https://www.hotukdeals.com/deals/bass-pale-ale-500ml-nectar-price-5055763"
+  "https://www.hotukdeals.com/deals/bass-pale-ale-500ml-nectar-price-5055763",
+  "https://www.mydealz.de/deals/baue-einen-mini-lego-f80-und-nimm-ihn-mit-nach-hause-2888683",
+  "https://www.mydealz.de/deals/gordons-london-dry-oder-00-kaufland-2888682",
+  "https://www.preisjaeger.at/deals/gourmetmaxx-raclette-grill-16543-373914",
+  "https://www.dealabs.com/bons-plans/tapis-de-course-pliable-toputure-6-en-1-inclinaison-automatique-9-niveaux-16-14-kmh-bande-de-42-cm-3478092",
+  "https://www.dealabs.com/bons-plans/smartphone-68-google-pixel-11-pro-xl-256-go-puce-tensor-g6-via-200eur-dodr-3478091",
+  "https://www.dealabs.com/bons-plans/sonic-racing-crossworlds-nintendo-switch-2-3478090",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-encastrable-hotpoint-14-couverts-ha2ifd14bn60s-3478089",
+  "https://www.chollometro.com/ofertas/samsung-smart-monitor-27-m5-m50f-fhd-blanco-plano-white-2102464",
+  "https://www.hotukdeals.com/deals/bisousox-womens-merino-wool-hiking-walking-socks-size-35-7-5055770",
+  "https://www.hotukdeals.com/deals/who-wants-to-be-a-millionaire-nintendo-switch-5055769",
+  "https://www.hotukdeals.com/deals/heinz-tomato-ketchup-460g-5055768"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796328897.1895628,
-  "ebay": 1796328565.418247
+  "ebay": 1796329642.1330247
  },
  "ebay_seen": {
   "187110721591": 139.1,
