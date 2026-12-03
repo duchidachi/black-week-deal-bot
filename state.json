@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/b-ware-bosch-readyyy-serie-2-akku-staubsauger-bchf216b-kabellos-beutellos-schwarz-2887789",
-  "https://www.dealabs.com/bons-plans/daemon-x-machina-titanic-scion-sur-pc-dematerialise-steam-3477120",
   "https://www.dealabs.com/bons-plans/tales-of-vesperia-definitive-edition-sur-nintendo-switch-dematerialise-3477136",
   "https://www.dealabs.com/bons-plans/coupe-vent-3477134",
   "https://www.dealabs.com/bons-plans/leclerc-jouet-3477123",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/metro-exodus-gold-edition-xbox-xs-xbox-one-5055081",
   "https://www.hotukdeals.com/deals/bauhn-karaoke-microphone-5055080",
   "https://www.dealabs.com/bons-plans/dj-mixeur-gratuit-sur-android-dematerialise-play-store-3477452",
-  "https://nl.pepper.com/aanbiedingen/dune-awakening-day-one-edition-voor-playstation-5-at-coolblue-430685"
+  "https://nl.pepper.com/aanbiedingen/dune-awakening-day-one-edition-voor-playstation-5-at-coolblue-430685",
+  "https://www.dealabs.com/bons-plans/phytoxil-pastilles-mal-de-gorge-sans-sucre-dispositif-medical-prevoyez-et-economiser-3477454",
+  "https://www.hotukdeals.com/deals/xbox-dead-island-2-5055082"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796261041.7649136,
-  "ebay": 1796261778.3875318
+  "ebay": 1796262702.8569238
  },
  "ebay_seen": {
   "187110721591": 139.1,
