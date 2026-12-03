@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T06:22:50+00:00"
+   "checked": "2026-12-03T06:56:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T06:23:21+00:00"
+   "checked": "2026-12-03T06:55:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T06:23:49+00:00"
+   "checked": "2026-12-03T06:56:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-03T06:21:59+00:00"
+   "checked": "2026-12-03T06:55:48+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T06:22:33+00:00"
+   "checked": "2026-12-03T06:54:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 609.0,
-   "checked": "2026-12-03T06:23:34+00:00"
+   "checked": "2026-12-03T06:56:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T06:23:04+00:00"
+   "checked": "2026-12-03T06:56:53+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/miraculous-paris-under-siege-rise-of-the-sphinx-switch-cartouche-code-de-telechargement-3477217",
-  "https://www.dealabs.com/bons-plans/pc-gamer-stygian-topachat-3477216",
-  "https://www.dealabs.com/bons-plans/blueys-happy-snaps-d1-deluxe-edition-switch-3477215",
-  "https://www.chollometro.com/ofertas/poco-f7-pro-5g-2100741",
-  "https://www.chollometro.com/ofertas/aier-series-2-haid63db1bb-placa-de-induccion-3-zonas-de-coccion-controles-independientes-potencia-de-72kw-9-niveles-booster-2100740",
-  "https://www.chollometro.com/ofertas/krups-nescafe-dolce-gusto-neo-caffe-cafetera-de-capsulas-gris-2100738",
-  "https://www.chollometro.com/ofertas/excavadora-teledirigida-con-vehiculo-teledirigido-24-ghz-excavadora-rc-con-luz-y-sonido-coches-juguete-radiocontrol-para-ninos-y-ninas-2100737",
-  "https://www.chollometro.com/ofertas/bali-7-noches-en-astera-resort-canggu-con-desayuno-comidas-cocteles-y-masajes-para-2-desde-609eur-sin-vuelos-2100750",
-  "https://www.chollometro.com/ofertas/mr-wonderful-boli-multicolor-boligrafo-con-6-colores-personajes-2100726",
-  "https://www.chollometro.com/ofertas/salomon-daintree-mid-gore-tex-hombre-senderismo-tallas-de-la-41-13-a-la-48-2100736",
-  "https://www.hotukdeals.com/deals/500ml-bottles-of-coca-cola-zero-caffeine-free-grimsby-5054741",
   "https://www.hotukdeals.com/deals/2000-free-secret-santa-christmas-gifts-worth-up-to-ps10-no-purchase-necessary-3rd-12th-december-at-selected-tesco-stores-5054717",
   "https://www.hotukdeals.com/deals/womens-x-ert-regatta-zip-off-trousers-5054740",
   "https://www.hotukdeals.com/deals/pp5-pro-bundle-5054739",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/poster-3d-sherwood-dragon-ball-super-goku-z-fighters-235-x-285-cm-efecto-3d-2101381",
   "https://www.hotukdeals.com/deals/lg-oled83b65la-83-inch-oled-4k-ultra-hd-smart-tv-with-ps400-discount-5-year-warranty-5055128",
   "https://www.hotukdeals.com/deals/sony-playstation-5-digital-edition-model-group-slim-5055127",
-  "https://www.hotukdeals.com/deals/shark-cryoglow-strawberry-matcha-led-face-mask-with-advantage-card-offer-5055126"
+  "https://www.hotukdeals.com/deals/shark-cryoglow-strawberry-matcha-led-face-mask-with-advantage-card-offer-5055126",
+  "https://www.mydealz.de/deals/fanta-orange-limonade-einweg-flasche-12-x-500-ml-preis-gilt-mit-amazion-prime-im-sparabo-2888140",
+  "https://www.dealabs.com/bons-plans/mixeur-plongeant-kenwood-triblade-xl-hbm60007gy-avec-accessoires-2-vitesses-1000w-avec-presse-puree-3477524",
+  "https://www.dealabs.com/bons-plans/10-eur-offerts-des-49-eur-dachats-sur-une-selection-de-jouets-3477523",
+  "https://www.dealabs.com/bons-plans/guitare-basse-orange-o-bass-signature-glenn-hughes-purple-micro-seymour-duncan-gig-bag-inclus-3477522",
+  "https://www.chollometro.com/ofertas/stereo-videomic-pro-de-rode-versatil-microfono-estereo-para-uso-en-camara-con-dos-capsulas-de-pulgada-en-disposicion-fija-xy-2101424",
+  "https://www.chollometro.com/ofertas/mando-gaming-razer-wolverine-v3-tournament-edition-xbox-series-xs-y-pc-hall-effect-6-botones-extra-3m-2101416",
+  "https://www.chollometro.com/ofertas/smart-tv-qned-miniled-85-lg-85qned72b6a-2026-4k-uhd-sin-reflejos-94-a7-ai-gen9-webos-26-hdr10-2101413",
+  "https://nl.pepper.com/aanbiedingen/fashioncheck-cadeaukaart-10-korting-430710",
+  "https://nl.pepper.com/aanbiedingen/lpg-hornbach-makita-accu-multitool-lxt-dtm52zjx2-excl-accu-en-lader-430723",
+  "https://www.hotukdeals.com/deals/audio-technica-lp60xusb-edifier-r1280t-black-usb-turntable-powered-speakers-per-pair-5055130",
+  "https://www.hotukdeals.com/deals/nintendo-switch-2-mario-kart-world-bundle-5055129"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796278898.6567247,
+  "geizhals": 1796280883.0107172,
   "ebay": 1796280566.8237486
  },
  "ebay_seen": {
