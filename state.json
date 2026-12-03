@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T20:16:18+00:00"
+   "checked": "2026-12-03T20:48:55+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T20:16:56+00:00"
+   "checked": "2026-12-03T20:49:34+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T20:17:09+00:00"
+   "checked": "2026-12-03T20:48:40+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-03T20:15:27+00:00"
+   "checked": "2026-12-03T20:49:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T20:16:07+00:00"
+   "checked": "2026-12-03T20:50:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-03T20:15:14+00:00"
+   "checked": "2026-12-03T20:49:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T20:16:35+00:00"
+   "checked": "2026-12-03T20:50:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-28-descuentos-del-51-al-52-como-nuevo-y-muy-bueno-2101887",
-  "https://www.chollometro.com/ofertas/set-construccion-lego-ideas-cohete-lunar-de-tintin-18-anos-21367-solo-online-1283-piezas-49cm-altura-6-personajes-2101886",
   "https://www.chollometro.com/ofertas/funko-bitty-pop-bundle-pokemon-pikachu-charmander-bulbasaur-2101884",
   "https://www.chollometro.com/ofertas/mochila-baloncesto-wilson-2101883",
   "https://www.chollometro.com/ofertas/mega-recopilacion-productos-reacondicionados-amazon-2101881",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/gewerbekunden-snackautomatverkaufsautomat-va-6k-mit-kuhlung-tecmaschin-2888687",
   "https://www.mydealz.de/deals/lokal-kaufland-fol-epi-franzosischer-schnittkase-139-eur-statt-269-eur-48-rabatt-2888686",
   "https://www.hotukdeals.com/deals/office-tape-l66m-w25mm-pack-of-1-5055777",
-  "https://www.hotukdeals.com/deals/ps5-digital-5055776"
+  "https://www.hotukdeals.com/deals/ps5-digital-5055776",
+  "https://www.mydealz.de/deals/pixel-10a-128gb-2888692",
+  "https://www.dealabs.com/bons-plans/lego-star-wars-75398-figurine-de-droide-c-3po-1138-pieces-via-40eur-en-bon-dachat-3478100"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796328897.1895628,
+  "geizhals": 1796330886.7560167,
   "ebay": 1796330567.6859965
  },
  "ebay_seen": {
