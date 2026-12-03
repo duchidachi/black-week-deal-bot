@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/new-balance-ct300-sneaker-gr-40-475-fur-59eur-new-balance-2841117",
-  "https://www.preisjaeger.at/gutschein/pagrolibro-15-auf-einen-einkauf-jo-373897",
-  "https://www.dealabs.com/bons-plans/montre-automatique-tissot-prx-powermatic-80-t1372071109101-35-mm-saphir-10-atm-3477791",
-  "https://nl.pepper.com/aanbiedingen/sunred-sun-and-sound-terrasverwarmer-met-bluetooth-speaker-430821",
-  "https://nl.pepper.com/aanbiedingen/a66-6-chicken-nuggets-430820",
-  "https://www.hotukdeals.com/deals/the-odyssey-4k-uhd-blu-ray-extras-disc-sold-by-chalkys-uk-wcode-5055455",
-  "https://www.hotukdeals.com/deals/amazon-basics-20cm-stainless-steel-frying-pan-non-stick-coating-induction-compatible-comfortable-handle-5055452",
-  "https://www.mydealz.de/deals/tabasco-original-red-pepper-sauce-gallone-378-liter-2888420",
-  "https://www.mydealz.de/deals/the-spectrum-white-edition-retro-computer-2888419",
-  "https://www.mydealz.de/deals/kia-seltos-16-t-gdi-dct-x-line-180ps-automatik-sitzventilation-harman-kardon-hud-360-kamera-7-jahre-garantie-eu-neuwagen-2888417",
   "https://www.mydealz.de/deals/vevor-olivenbaum-kunstlich-60x60x155cm-kunstpflanze-pe-perfect-furs-office-co-prime-2888415",
   "https://www.dealabs.com/bons-plans/doudoune-adidas-light-zippee-sans-capuche-essentials-dispo-du-s-au-l-3477796",
   "https://www.dealabs.com/bons-plans/montre-lip-himalaya-40mm-squelette-silverblue-671554-mouvement-automatique-3477793",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/robocop-rogue-city-xbox-series-xs-sold-by-x-games-store-w-code-5055825",
   "https://www.hotukdeals.com/deals/by-amazon-milk-honey-hand-soap-refill-2-x-1000ml-9-scent-varieties-available-5055823",
   "https://www.hotukdeals.com/deals/vaseline-lip-iconic-tin-collection-gift-set-3x-20-g-5055822",
-  "https://www.hotukdeals.com/deals/big-savings-on-new-amazon-alexa-tablets-kids-tablets-smart-speakers-echo-shows-smart-clocks-account-specific-5055821"
+  "https://www.hotukdeals.com/deals/big-savings-on-new-amazon-alexa-tablets-kids-tablets-smart-speakers-echo-shows-smart-clocks-account-specific-5055821",
+  "https://www.mydealz.de/deals/prime-sparabo-loreal-men-expert-xxxl-duschgel-shampoo-1000-ml-ab-476-eur-hydra-energy-pure-carbon-barber-club-derma-control-2888725",
+  "https://www.mydealz.de/deals/lenovo-loq-17-gaming-laptop-i7-14700hx-rtx-5060-115-w-173-fhd-165-hz-16-gb-ddr5-1-tb-ssd-windows-11-amazon-2888724",
+  "https://www.mydealz.de/deals/eureka-j15-pro-ultra-saugroboter-mit-wischfunktion-selbstreinigung-75c-wasser-schwarz-oder-weiss-joybuy-staubsaugerroboter-valetudo-2888723",
+  "https://www.dealabs.com/bons-plans/lot-de-6-boxers-dim-coton-stretch-confortable-3-3-offerts-taille-3-a-6-via-1243eur-en-carte-de-fidelite-3478153",
+  "https://www.dealabs.com/bons-plans/bontec-support-ecran-pc-2-ecran-13-27-pouces-10-kg-par-bras-3478152",
+  "https://www.dealabs.com/bons-plans/bons-dachat-sur-les-sapins-naturels-carrefour-3478151",
+  "https://www.chollometro.com/ofertas/shuten-order-nintendo-switch-2-2102565",
+  "https://nl.pepper.com/aanbiedingen/roborock-qrevo-2-pro-430890",
+  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-gta-6ps5-sold-by-a-z-game-shop-w-code-5055826",
+  "https://www.hotukdeals.com/deals/airpods-pro-3-open-never-used-wcode-sold-by-oral-base-5055824"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796334857.268549,
-  "ebay": 1796335581.362984
+  "ebay": 1796336509.343579
  },
  "ebay_seen": {
   "187110721591": 139.1,
