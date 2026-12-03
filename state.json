@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/appareil-photo-instantane-polaroid-go-generation-2-blanc-3477147",
-  "https://www.dealabs.com/bons-plans/nyc-hotel-week-25-sur-les-reservations-dhotels-a-new-york-city-pour-un-sejour-entre-le-2-janvier-et-le-11-fevrier-2027-3477146",
-  "https://www.dealabs.com/bons-plans/egypte-des-pyramides-aux-rives-du-nil-5-3477145",
-  "https://www.chollometro.com/ofertas/plugin-vst-sintetizador-sinnah-synth-gratis-o-para-lo-que-puedas-2100619",
-  "https://www.chollometro.com/ofertas/gillette-venus-pro-comfortglide-sensitive-cuchillas-de-afeitar-pack-de-10-2100618",
   "https://www.chollometro.com/ofertas/karcher-36-v-cortabordes-ltr-36-33-velocidad-de-corte-7000-rpm-con-correa-compatible-con-bateria-36-v-2100617",
   "https://www.chollometro.com/ofertas/dreame-mega-pro-de-409-l-refrigerador-con-gran-capacidad-spaceboost-2100615",
   "https://www.chollometro.com/ofertas/dreo-humidificador-6l-hm713s-niebla-fria-y-caliente-wifi-modo-automatico-por-8549eur-en-amazon-2100614",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/bestsecret-adidas-ultraboost-5-flash-aqua-38-23-47-13-5839eur-8560eur-2888091",
   "https://www.mydealz.de/deals/mittelerde-ultimate-collectors-edition-extended-editions-2888090",
   "https://www.dealabs.com/bons-plans/kingdom-come-delivrance-2-xbox-3477473",
-  "https://www.hotukdeals.com/deals/foxs-favourites-biscuit-selection-350g-clubcard-price-5055096"
+  "https://www.hotukdeals.com/deals/foxs-favourites-biscuit-selection-350g-clubcard-price-5055096",
+  "https://www.mydealz.de/deals/cb-minikreuzfahrt-sudschweden-fur-2-2-nachte-2888093",
+  "https://www.preisjaeger.at/deals/x-sense-sd11-rauchmelder-mit-magnethalterung-10-jahres-batterie-5er-pack-373880",
+  "https://www.dealabs.com/bons-plans/guess-seductive-for-women-eau-de-toilette-3477474",
+  "https://nl.pepper.com/aanbiedingen/parkside-performance-bouwstofzuiger-1300w-h-klasse-dubbele-korting-430721",
+  "https://www.hotukdeals.com/deals/zulu-1964-hd-to-buy-5055097"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796272954.4888206,
-  "ebay": 1796273688.8895237
+  "ebay": 1796274615.8990765
  },
  "ebay_seen": {
   "187110721591": 139.1,
