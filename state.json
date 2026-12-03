@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/vol-allerretour-paris-cdg-new-york-etats-unis-du-12-fevrier-au-27-fevrier-bagage-a-main-inclus-3477111",
-  "https://www.dealabs.com/bons-plans/habitants-distribution-gratuite-dun-sac-de-sel-de-deneigement-10-kg-sevres-92-3477109",
-  "https://www.dealabs.com/bons-plans/coffret-single-malt-whisky-ardbeg-the-ultimate-10-ans-avec-2-verres-3477100",
   "https://www.chollometro.com/ofertas/cuna-bebe3-en-1-cuna-colecho-moises-para-bebe-portatile-6-2100580",
   "https://www.chollometro.com/ofertas/cecotec-campana-extractora-piramidal-de-60cm-bolero-flux-pm-603500-inox-b-motor-65w-acabado-inox-mismo-precio-en-cecotec-2100579",
   "https://www.chollometro.com/ofertas/campana-decorativa-teka-dbb-94140-de-3-velocidades-y-90-cm-en-color-negro-2100578",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/ea-sports-fc-27-standard-edition-xbox-windows-10-codigo-de-descarga-2101246",
   "https://www.chollometro.com/ofertas/persona-3-reload-xbox-2101245",
   "https://www.hotukdeals.com/deals/toby-carvery-christmas-app-game-win-menu-items-5055040",
-  "https://www.hotukdeals.com/deals/la-espanola-extra-virgin-olive-oil-squeezy-500ml-5055038"
+  "https://www.hotukdeals.com/deals/la-espanola-extra-virgin-olive-oil-squeezy-500ml-5055038",
+  "https://www.preisjaeger.at/deals/overclocked-a-history-of-violence-pc-kostenlos-bei-gog-holen-und-behalten-373879",
+  "https://www.dealabs.com/bons-plans/sejour-tout-compris-7-nuits-fuerteventura-canaries-club-jumbo-royal-suite-3-vol-depuis-paris-inclus-3477441",
+  "https://www.hotukdeals.com/deals/homcom-50l-round-sensor-bin-with-quiet-soft-close-lid-black-5055041"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796257083.4644516,
-  "ebay": 1796256769.176955
+  "ebay": 1796257828.237459
  },
  "ebay_seen": {
   "187110721591": 139.1,
