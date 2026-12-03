@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T00:19:45+00:00"
+   "checked": "2026-12-03T00:51:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T00:20:00+00:00"
+   "checked": "2026-12-03T00:51:50+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T00:19:16+00:00"
+   "checked": "2026-12-03T00:52:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-03T00:20:19+00:00"
+   "checked": "2026-12-03T00:52:22+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T00:18:56+00:00"
+   "checked": "2026-12-03T00:51:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-03T00:18:24+00:00"
+   "checked": "2026-12-03T00:52:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T00:19:30+00:00"
+   "checked": "2026-12-03T00:53:10+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/adidas-unisex-kids-vs-pace-20-hook-and-loop-shoes-kids-size-125-uk-child-5054664",
-  "https://www.hotukdeals.com/deals/playstation-ps5-dualsense-wireless-controller-white-grade-good-with-code-sold-by-currys-clearance-5054663",
-  "https://www.hotukdeals.com/deals/under-armour-boys-ua-binf-surge-4-ac-running-shoe-size-75-uk-child-5054662",
   "https://www.hotukdeals.com/deals/fairy-platinum-plus-82-dishwasher-capsules-xl-mega-pack-at-bm-5054661",
   "https://www.hotukdeals.com/deals/friday-night-dinner-the-complete-collection-suitable-for-15-years-and-over-5054660",
   "https://www.hotukdeals.com/deals/dont-starve-pocket-edition-android-game-app-5054659",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/xxl-beef-joint-2-3kg-ps545kg-5055051",
   "https://www.hotukdeals.com/deals/cien-nose-ear-hair-trimmer-5055050",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-regular-fit-short-sleeve-cotton-pique-polo-shirt-l-5055049",
-  "https://www.hotukdeals.com/deals/vale-3-in-1-foldable-magnetic-wireless-charger-5055048"
+  "https://www.hotukdeals.com/deals/vale-3-in-1-foldable-magnetic-wireless-charger-5055048",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-regular-fit-short-sleeve-cotton-pique-polo-shirt-xl-5055055",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-regular-fit-short-sleeve-cotton-pique-polo-shirt-s-5055054",
+  "https://www.hotukdeals.com/deals/cien-electric-foil-shaver-5055053"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796257083.4644516,
+  "geizhals": 1796259070.517648,
   "ebay": 1796258754.778584
  },
  "ebay_seen": {
