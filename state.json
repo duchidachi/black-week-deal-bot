@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/persoonlijk-scoupywoolsocks-yakult-vitals-voor-eur0-430825",
-  "https://www.hotukdeals.com/deals/seabrooks-sweetcorn-crisps-5-pack-sunderland-5055470",
-  "https://www.mydealz.de/deals/ecovacs-deebot-x11-pro-omni-weiss-saug-wischroboter-19500-pa-ozmo-roller-20-fur-394eur-neukunden-389eur-joybuy-2888435",
-  "https://www.mydealz.de/deals/brettspiel-aquaria-skelling-games-bgg72-2-4-spieler-45-120min-alter-12-2888434",
-  "https://www.mydealz.de/deals/viofo-a229-plus-2-ch-dashcam-2888433",
-  "https://www.mydealz.de/deals/amazon-essentials-funktions-sport-socken-fur-herren-no-show-socken-aus-baumwolle-gepolstert-6-paar-2888432",
-  "https://www.mydealz.de/deals/prime-bosch-diagonal-seitenschneider-160-mm-prazise-induktionsgehartete-schneiden-60-2-hrc-softgrip-rostbestandig-2888431",
-  "https://www.mydealz.de/deals/roro-alu-kunststoffhaustur-ontario-anthrazit-din-l-100x210cm-fur-699-euro-oder-die-dallas-fur-899-euro-toom-2888430",
-  "https://www.mydealz.de/deals/edeka-app-haribo-150g160g175g-tute-gratis-ab-10eur-einkauf-adventskalender-turchen-3-nur-heute-personalisiert-2888429",
-  "https://www.dealabs.com/bons-plans/membre-baskets-new-balance-u1906r-tailles-37-a-475-3477806",
-  "https://www.dealabs.com/bons-plans/old-world-pc-mac-3477807",
-  "https://www.dealabs.com/bons-plans/basket-new-balance-fresh-foam-trainer-utrnwd-plusieurs-tailles-disponibles-3477810",
-  "https://www.dealabs.com/bons-plans/enceintes-de-studio-edifier-mr3-20-certifiees-audio-haute-resolution-18wx2-rms-3477809",
-  "https://www.chollometro.com/ofertas/auriculares-inalambricos-motorola-moto-buds-2-carbon-tws-anc-55db-doble-driver-lhdc-bluetooth-60-48h-ip54-2101996",
   "https://www.chollometro.com/ofertas/duehome-armario-zapatero-multi-useful-5-baldas-regulables-multiusos-2101994",
   "https://www.chollometro.com/ofertas/alfombrilla-gaming-rigida-steelseries-qck-hard-pad-negra-3202703-mm-baja-friccion-nucleo-polimero-antideslizante-2101993",
   "https://www.chollometro.com/ofertas/starship-troopers-ultimate-bug-war-nintendo-switch-2-2101992",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/teclado-yamaha-psr-f52-2102586",
   "https://www.chollometro.com/ofertas/half-life-alyx-pc-steam-2102585",
   "https://www.hotukdeals.com/deals/asda-boneless-rindless-pork-loin-joint-typically-198kg-at-ps287-kg-5055844",
-  "https://www.hotukdeals.com/deals/shell-5p-off-every-ltr-of-fuel-when-you-connect-prime-acct-to-shell-app-5055843"
+  "https://www.hotukdeals.com/deals/shell-5p-off-every-ltr-of-fuel-when-you-connect-prime-acct-to-shell-app-5055843",
+  "https://www.mydealz.de/deals/ravensburger-super-mario-mini-memory-kinderspiel-fur-3-jahre-memory-spiel-fur-kinder-48-super-mario-karten-2-6-spieler-2888738",
+  "https://www.mydealz.de/deals/lidl-shoop-11-cashback-ohne-gutschein-und-5-mit-gutschein-im-lidl-online-shop-2865024",
+  "https://www.mydealz.de/deals/lidl-shoop-11-cashback-auf-valide-bestellungen-im-lidl-onlineshop-2888737",
+  "https://www.dealabs.com/bons-plans/client-sosh-smartphone-63-google-pixel-11-pro-256-go-via-150eur-dodr-google-150eur-de-bonus-reprise-3478162",
+  "https://www.dealabs.com/bons-plans/smartphone-xiaomi-redmi-note-15-pro-5g-256-go-noir-reserve-clients-sosh-a-249eur-chez-sosh-3478165",
+  "https://www.dealabs.com/bons-plans/phoenix-wright-ace-attorney-trilogy-sur-pc-dematerialise-3478164",
+  "https://www.chollometro.com/ofertas/raton-gaming-glorious-model-d-glossy-pixart-3360-12000dpi-1k-blanco-2102594",
+  "https://www.chollometro.com/ofertas/lijadora-de-banda-y-disco-parkside-2102593",
+  "https://www.chollometro.com/ofertas/bizak-fingerlings-colores-magicos-norah-mascota-interactiva-70-sonidos-y-movimiento-2102591",
+  "https://www.chollometro.com/ofertas/pack-de-2-de-taburetes-altos-paris-107cm-blanco-2102590",
+  "https://www.chollometro.com/ofertas/fossil-riley-reloj-para-mujer-movimiento-cronografo-con-correa-de-acero-o-piel-ton-plateado-y-tono-oro-rosado-2102589",
+  "https://www.chollometro.com/ofertas/apple-ipad-pro-de-11-m5-2102588",
+  "https://www.hotukdeals.com/deals/beldray-anti-bac-toilet-seat-d-shaped-soft-close-quick-release-white-wcode-auto-discount-at-checkout-sold-by-home-of-brands-5055846",
+  "https://www.hotukdeals.com/vouchers/50-off-car-wash-at-imo-carwash-5055845"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1824,7 +1824,8 @@
   "https://www.mydealz.de/deals/wmf-topfset-astoria-5-tlg-2872303",
   "https://www.mydealz.de/deals/microsoft-xbox-wireless-controller-velocity-green-fur-3999eur-joybuy-2882229",
   "https://www.mydealz.de/deals/anker-solix-solarbank-4-e5000-pro-5-kwh-solarmars-2000-wp-balkonkraftwerk-inkl-smart-meter-4-solarmodule-2878495",
-  "https://www.mydealz.de/deals/10-16-tage-japan-rundreise-tokio-kyoto-osaka-ab-1999eur-fur-2-personen-inkl-flug-gepack-hotel-zug-jan-ab-muc-andere-teurer-2872923"
+  "https://www.mydealz.de/deals/10-16-tage-japan-rundreise-tokio-kyoto-osaka-ab-1999eur-fur-2-personen-inkl-flug-gepack-hotel-zug-jan-ab-muc-andere-teurer-2872923",
+  "https://www.mydealz.de/deals/lidl-shoop-11-cashback-ohne-gutschein-und-5-mit-gutschein-im-lidl-online-shop-2865024"
  ],
  "geizhals": {}
 }
