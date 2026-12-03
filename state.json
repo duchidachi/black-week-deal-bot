@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mein-schiff-angebote-des-tages-7-nachte-kanaren-madeira-balkonkabine-inkl-flug-ab-1280eur-all-inclusive-2888131",
-  "https://www.dealabs.com/bons-plans/montre-multifonction-casio-edifice-noir-o-48-cm-modele-ecb-40pb-1aef-3477514",
-  "https://www.dealabs.com/bons-plans/heave-ho-sur-nintendo-switch-dematerialise-3477513",
-  "https://www.dealabs.com/bons-plans/chaussures-nike-dunk-low-panda-cuir-noir-et-blanc-tailles-365-au-39-3477512",
-  "https://www.dealabs.com/bons-plans/achilles-legends-untold-sur-nintendo-switch-dematerialise-3477511",
-  "https://www.dealabs.com/bons-plans/festivites-et-activites-gratuites-de-noel-2026-a-la-ciotat-3477510",
-  "https://nl.pepper.com/aanbiedingen/michael-kors-sale-tot-75-korting-op-tassen-oa-jet-set-en-arden-430659",
-  "https://www.hotukdeals.com/deals/ghost-in-the-shell-1995-4k-uhd-blu-ray-5055121",
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-biscoff-chocolate-bar-350g-5055060",
-  "https://www.mydealz.de/deals/doctolib-erste-hilfe-set-2026-kostenlos-nach-30-sekunden-umfrage-2888132",
   "https://www.hotukdeals.com/deals/amazon-prime-members-can-save-5p-per-litre-at-shell-petrol-stations-5055122",
   "https://www.mydealz.de/deals/kioxia-exceria-plus-g3-2tb-lesetransferrate-5000-mbs-schreibtransferrate-3900-mbs-2888137",
   "https://www.mydealz.de/deals/2x-lisen-kfz-ladegerat-usb-c-usb-a-54w-gesamtleistung-2888136",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/thehunter-call-of-the-wild-5055488",
   "https://www.hotukdeals.com/deals/the-first-pixel-5055487",
   "https://www.hotukdeals.com/deals/kingdom-two-crowns-5055486",
-  "https://www.hotukdeals.com/deals/10pcs-glass-and-tile-drill-bit-6-mm-masonry-drill-bits-set-5055485"
+  "https://www.hotukdeals.com/deals/10pcs-glass-and-tile-drill-bit-6-mm-masonry-drill-bits-set-5055485",
+  "https://www.mydealz.de/deals/joyfurnos-elektrisch-hohenverstellbar-schreibtisch-120-x-60-cm-fur-5999eur-joybuy-2888441",
+  "https://www.mydealz.de/deals/capelight-4k-uhds-ab-1111-eur-4k-mediabooks-fur-1414-eur-lady-vengeance-sakra-the-roundup-no-way-out-limbo-uvm-2888440",
+  "https://www.dealabs.com/bons-plans/destockage-jusqua-80-chaussettes-labonal-3477822",
+  "https://www.dealabs.com/bons-plans/konami-metal-gear-solid-master-collection-volume-2-day-one-edition-ps5-3477824",
+  "https://www.dealabs.com/bons-plans/severin-raclette-gril-4-pers-compacte-plaque-anti-adhesive-21-x-21-cm-inclus-4-poelons-revetement-anti-adhesif-noir-rg-2370-3477821",
+  "https://www.dealabs.com/bons-plans/the-first-pixel-3477820",
+  "https://nl.pepper.com/aanbiedingen/ecovacs-winbot-mini-ramenwasrobot-426669",
+  "https://www.hotukdeals.com/deals/regatta-stamford-10l-backpack-rucksack-school-bag-5055492",
+  "https://www.hotukdeals.com/deals/tefal-jamie-oliver-3-piece-kitchen-knife-set-chef-utility-paring-using-voucher-5055491",
+  "https://www.hotukdeals.com/deals/lg-55nu850b6la-55-inch-4k-ultra-hd-smart-tv-5-year-warranty-discount-at-checkout-5055490"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796303648.9909,
+  "geizhals": 1796305505.8730905,
   "ebay": 1796305189.3257113
  },
  "ebay_seen": {
