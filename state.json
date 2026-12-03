@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/zippo-navy-blue-mechero-2101296",
-  "https://www.chollometro.com/ofertas/leau-dissey-pour-homme-eau-de-toilette-200ml-2101295",
-  "https://www.chollometro.com/ofertas/loreal-paris-rutina-elvive-hidra-hialuronico-champu-mascarilla-y-serum-hidratante-hasta-72h-de-hidratacion-2101294",
-  "https://www.chollometro.com/ofertas/mini-pc-msi-cubi-nuc-ai-3mg-004eu-intel-core-ultra-5-322-16gb-512gb-ssd-windows-11-pro-2101293",
-  "https://www.chollometro.com/ofertas/apple-airpods-5-5a-generacion-2101292",
-  "https://www.chollometro.com/ofertas/mazo-de-cartas-castellano-star-wars-unlimited-leyendas-de-la-fuerza-darth-maul-2101288",
-  "https://www.chollometro.com/ofertas/patrulla-canina-rubble-and-crew-pack-2-figuras-y-accesorios-varios-modelos-2101287",
-  "https://www.chollometro.com/ofertas/calefactor-bajo-consumo-1500w-2101286",
-  "https://www.chollometro.com/ofertas/amd-ryzen-9-9950x3d-2101285",
-  "https://www.chollometro.com/ofertas/amd-ryzen-7-7700-2101284",
-  "https://www.chollometro.com/ofertas/amd-ryzen-9-9950x-2101282",
-  "https://nl.pepper.com/aanbiedingen/ikea-20-korting-op-speakers-430726",
-  "https://www.hotukdeals.com/deals/pc-mafia-hotel-free-to-keep-epic-games-5055114",
   "https://www.hotukdeals.com/deals/autoglym-luxury-bodywork-wheels-collection-6-piece-car-cleaning-kit-ps2850-ps2550-max-ss-5055115",
   "https://www.mydealz.de/deals/artemide-sintesi-schreibtischleuchte-in-rot-2888129",
   "https://www.mydealz.de/deals/zu0x7-dashboard-watch-face-wearos-watchfacegoogle-play-store-2888128",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/the-police-story-trilogy-blu-ray-2023-jackie-chan-cert-15-3-discs-new-with-code-sold-by-musicmagpie-shop-5055474",
   "https://www.hotukdeals.com/deals/asus-tuf-gaming-b760-plus-wifi-atx-motherboard-for-intel-lga1700-cpus-5055473",
   "https://www.hotukdeals.com/deals/tapo-p304m-smart-plug-power-strip-4-outlets-matter-wifi-plug-extension-5055472",
-  "https://www.hotukdeals.com/deals/vivo-65l-wheelbarrow-heavy-duty-galvanised-w-pneumatic-tyre-wcode-sold-by-thinkprice-85l-ps4859-5055471"
+  "https://www.hotukdeals.com/deals/vivo-65l-wheelbarrow-heavy-duty-galvanised-w-pneumatic-tyre-wcode-sold-by-thinkprice-85l-ps4859-5055471",
+  "https://www.mydealz.de/deals/reisenthel-citycruiser-black-40l-hackenporsche-299-kg-hohe-55-cm-breite-34-cm-tiefe-22-cm-25-kg-tragkraft-2888428",
+  "https://www.mydealz.de/deals/gpt-6-astra-claude-opus-55-fur-0-eur-runable-mit-1500-ki-credits-taglich-max-15000monat-2888427",
+  "https://www.dealabs.com/bons-plans/middle-earth-shadow-of-war-definitive-edition-3477805",
+  "https://www.dealabs.com/bons-plans/need-for-speed-3477804",
+  "https://www.dealabs.com/bons-plans/peluche-mickey-casse-noisette-fetes-de-fin-dannee-2026-45-cm-3477801",
+  "https://www.chollometro.com/ofertas/altavoz-inalambrico-jbl-flip-7-35w-potencia-total-bluetooth-16h-autonomia-ip68-sonido-pro-ai-sound-boost-auracast-negro-2101988",
+  "https://www.chollometro.com/ofertas/jbl-flip-7-altavoz-bluetooth-portatil-inalambrico-potente-16h-de-bateria-resistente-al-agua-ip68-muchos-colores-2101985",
+  "https://nl.pepper.com/aanbiedingen/sony-dualsense-draadloze-controller-chroma-indigo-controller-playstation-5-blauw-4-430827",
+  "https://nl.pepper.com/aanbiedingen/jordanjudy-borosilicaatglazen-vershoudbakjes-met-blauwe-klikdeksels-8-delige-set-430826",
+  "https://nl.pepper.com/aanbiedingen/adidas-superstar-adv-clear-granite-eur5524-met-code-sokken-430824",
+  "https://nl.pepper.com/aanbiedingen/nike-sb-zoom-janoski-og-eur3399-met-code-gratis-sokken-430823",
+  "https://nl.pepper.com/aanbiedingen/persoonlijk-scoupywoolsocks-yakult-vitals-voor-eur0-430825",
+  "https://www.hotukdeals.com/deals/seabrooks-sweetcorn-crisps-5-pack-sunderland-5055470"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796303648.9909,
-  "ebay": 1796303332.8938537
+  "ebay": 1796304260.181605
  },
  "ebay_seen": {
   "187110721591": 139.1,
