@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/14-mois-de-badge-telepeage-offerts-ulys-3477127",
-  "https://www.dealabs.com/bons-plans/lego-icons-72306-console-playstation-et-manette-set-collector-gaming-11999eur-pour-les-nouveaux-clients-3477160",
-  "https://www.dealabs.com/bons-plans/lenovo-legion-go-s-portable-amd-ryzen-z2-go-512gb-ssd-steamos-violet-3477159",
-  "https://www.dealabs.com/bons-plans/peluche-mickey-mouse-grande-pour-bebes-3477158",
-  "https://www.dealabs.com/bons-plans/lego-editions-43013-kylian-mbappe-best-of-via-486eur-cagnottes-3477156",
-  "https://www.dealabs.com/bons-plans/montre-seiko-5-sports-ssk003k1-pepsi-3477150",
-  "https://www.chollometro.com/ofertas/patines-en-linea-lite-max-olsson-talla-ajustable-hasta-la-talla-35-2100627",
-  "https://www.chollometro.com/ofertas/patines-en-linea-lite-halley-olsson-talla-ajustable-ninos-2100626",
   "https://www.chollometro.com/ofertas/zapatillas-nike-cortez-mujer-2100623",
   "https://www.chollometro.com/ofertas/los-vengadores-puzzle-4d-guante-thanos-2100622",
   "https://www.chollometro.com/ofertas/2-x-buchanans-deluxe-whisky-escoces-blendedn-12-anos-1000-ml-cada-unidad-sale-a-1801eur-2100621",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/chaussures-de-tennis-multicourt-asics-gel-dedicate-9-blanc-pointure-39-au-47-3477477",
   "https://www.dealabs.com/bons-plans/pack-raquette-badminton-yonex-astrox-10-bleu-cordage-bg65-grip-ac108-3477476",
   "https://nl.pepper.com/aanbiedingen/steam-the-escapist-2-nieuwe-all-time-low-90-430693",
-  "https://www.hotukdeals.com/deals/cadbury-animals-festive-chocolate-covered-mini-biscuits-119g-clubcard-price-5055099"
+  "https://www.hotukdeals.com/deals/cadbury-animals-festive-chocolate-covered-mini-biscuits-119g-clubcard-price-5055099",
+  "https://www.mydealz.de/deals/old-spice-captain-deostick-fur-manner-6x50ml-ohne-aluminiumsalze-prime-2888104",
+  "https://www.mydealz.de/deals/dune-2-film-collection-in-4k-ultra-hd-dolby-vision-auf-itunes-apple-2888103",
+  "https://www.mydealz.de/deals/msc-black-week-bis-30-rabatt-auf-kreuzfahrten-zb-7-nachte-mittelmeer-ab-339eur-pp-alaska-625eur-karibik-340eur-nordeuropa-399eur-uvm-2864216",
+  "https://www.mydealz.de/deals/apple-geschenkkarten-kaufen-bis-zu-15eur-cashback-sichern-2888102",
+  "https://www.mydealz.de/deals/the-matrix-4-film-deja-vu-collection-4k-dolby-vision-digital-keanu-reeves-at-apple-tv-amazon-vod-auch-2888101",
+  "https://www.mydealz.de/deals/batman-the-dark-knight-trilogy-3-filme-als-set-4k-dolby-vision-at-apple-tv-2888100",
+  "https://www.dealabs.com/bons-plans/veste-coupe-vent-chaude-et-legere-doublee-polaire-decathlon-500-gris-fonce-ou-bleu-cosmos-taille-s-au-3xl-3477480",
+  "https://www.hotukdeals.com/deals/9-packs-pampers-99-water-baby-wipes-540-count-99-water-1-ph-balancing-lotion-ps855-ss-5055100"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796274930.3246999,
-  "ebay": 1796274615.8990765
+  "ebay": 1796275666.4255877
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1810,7 +1810,8 @@
   "https://www.mydealz.de/deals/joybuy-willkommensangebot-app-midea-heissluftfritteuse-1800-watt-7-liter-antihaftbeschichtet-heatxpress-technologie-2878657",
   "https://www.mydealz.de/deals/gas-donerroboter-mit-schneidsystem-v-form-14-brenner-max-280-kg-2880975",
   "https://www.mydealz.de/deals/soehnle-kuchenwaage-page-compact-300-haushaltswaage-bis-5-kg-1-g-genau-weiss-2877561",
-  "https://www.mydealz.de/deals/panasonic-eneloop-aa-mignon-ni-mh-akku-4er-pack-2000-mah-fur-1049eur-eneloop-aaa-micro-800-mah-fur-875eur-prime-10-sparabo-2851735"
+  "https://www.mydealz.de/deals/panasonic-eneloop-aa-mignon-ni-mh-akku-4er-pack-2000-mah-fur-1049eur-eneloop-aaa-micro-800-mah-fur-875eur-prime-10-sparabo-2851735",
+  "https://www.mydealz.de/deals/msc-black-week-bis-30-rabatt-auf-kreuzfahrten-zb-7-nachte-mittelmeer-ab-339eur-pp-alaska-625eur-karibik-340eur-nordeuropa-399eur-uvm-2864216"
  ],
  "geizhals": {}
 }
