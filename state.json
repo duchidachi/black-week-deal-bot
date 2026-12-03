@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-03T00:51:37+00:00"
+   "checked": "2026-12-03T01:24:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-03T00:51:50+00:00"
+   "checked": "2026-12-03T01:26:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-03T00:52:51+00:00"
+   "checked": "2026-12-03T01:25:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 346.55,
-   "checked": "2026-12-03T00:52:22+00:00"
+   "checked": "2026-12-03T01:24:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 492.9,
-   "checked": "2026-12-03T00:51:26+00:00"
+   "checked": "2026-12-03T01:25:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-03T00:52:39+00:00"
+   "checked": "2026-12-03T01:24:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-03T00:53:10+00:00"
+   "checked": "2026-12-03T01:25:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/border-dark-chocolate-raspberry-ginger-lemon-drizzle-biscuits-150g-clubcard-price-5054670",
-  "https://www.hotukdeals.com/deals/britney-spears-fantasy-intimate-edition-100-ml-eau-de-parfum-for-women-5054669",
-  "https://www.hotukdeals.com/deals/adidas-barreda-decode-shoes-size-35-uk-5054668",
-  "https://www.hotukdeals.com/deals/minotaur-tilt-fold-workbench-5054667",
-  "https://www.hotukdeals.com/deals/under-armour-mens-charged-rogue-5-runners-size-75-uk-5054666",
-  "https://www.hotukdeals.com/deals/ramypoket-foldable-walking-pad-with-15-incline-3hp-treadmill-1-10-kmph-upto-150kg-wcode-at-radcliffe-wines-ltd1-store-5054665",
-  "https://www.mydealz.de/deals/original-telekom-magenta-mobil-l-young-allnetsms-flat-unlimited-5g-1-multi-sim-fur-1746eurmonat-mit-gutschein-1661eur-2887788",
   "https://www.mydealz.de/deals/eshop-switch-breathedge-survival-weltraum-abenteuer-im-eshop-fur-249-eur-statt-2499-eur-90-2848566",
   "https://www.mydealz.de/deals/saucony-progrid-triumph-4-cordura-in-weisssand-fur-7565-eur-inkl-versand-gr-42-44-445-und-465-2887786",
   "https://www.mydealz.de/deals/nintendo-eshop-pumpkin-jack-fur-nintendo-switch-metacritic-73-69-pol-275eur-2858971",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-trousers-for-casual-wear-w34-l32-5055062",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-slim-fit-quick-dry-stretch-trousers-w32-l32-5055067",
   "https://www.hotukdeals.com/deals/10-pairs-ps060-per-pair-amazon-essentials-mens-comfortable-durable-half-cushioned-cotton-crew-sports-socks-ps510-ss-5055066",
-  "https://www.hotukdeals.com/deals/2-x-coca-cola-zero-sugar-coke-cherry-24-x-330ml-5055069"
+  "https://www.hotukdeals.com/deals/2-x-coca-cola-zero-sugar-coke-cherry-24-x-330ml-5055069",
+  "https://www.mydealz.de/deals/star-fox-nintendo-switch-2-3699eur-2888062",
+  "https://www.hotukdeals.com/deals/helldivers-2-ps5-w-applied-voucher-5055075",
+  "https://www.hotukdeals.com/deals/pokemon-tcg-scarlet-violet-prismatic-evolutions-elite-trainer-box-5055074",
+  "https://www.hotukdeals.com/deals/used-four-lions-dvd-5055073",
+  "https://www.hotukdeals.com/deals/one-piece-the-dominance-of-god-op-18-booster-box-5055072",
+  "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5055071",
+  "https://www.hotukdeals.com/deals/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-5055070"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796259070.517648,
+  "geizhals": 1796261041.7649136,
   "ebay": 1796260725.3430657
  },
  "ebay_seen": {
