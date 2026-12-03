@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/klarmobil-100-gb-allnet-flat-fur-999-eur-mtl-inkl-waiputv-comfort-20-eur-shoop-cashback-2887999",
-  "https://www.mydealz.de/deals/fujitsu-lifebook-e5412-leises-14-business-notebook-i5-1235u-10-kerne-16gb-ram-256gb-ssd-win-11-pro-refurbished-sehr-guter-zustand-2887998",
-  "https://www.dealabs.com/bons-plans/prime-cable-usb-c-vers-usb-c-240w-48v5a-pd-31-connecteur-coude-a-90-nylon-tresse-1m-3m-a-499eur-3477370",
-  "https://www.dealabs.com/bons-plans/bottes-de-moto-impermeables-bogotto-danko-marron-ou-noir-tailles-du-36-au-48-3477369",
-  "https://www.dealabs.com/bons-plans/talkie-walkie-4-pieces-longue-portee-3477368",
-  "https://www.chollometro.com/ofertas/roborock-f25-gt-neo-aspiradora-fregona-aspiradora-en-seco-y-humedo-2101054",
-  "https://nl.pepper.com/aanbiedingen/oral-b-io-elektrische-tandenborstel-simply-clean-430714",
-  "https://www.hotukdeals.com/deals/adidas-juventus-x-nasa-2425-mens-shirt-grey-two-5054925",
   "https://www.hotukdeals.com/deals/bonds-of-london-mint-candy-canes-12-canes-120-g-box-5054924",
   "https://www.hotukdeals.com/deals/skillmatics-water-spotter-around-the-house-activity-book-gift-for-kids-5054923",
   "https://www.hotukdeals.com/deals/skillmatics-found-it-scavenger-hunt-card-game-stocking-stuffer-5054922",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/lindt-hot-chocolate-mug-set-in-2-options-5054883",
   "https://www.hotukdeals.com/deals/freeway-tonic-waters-indian-low-calorie-tonic-waters-1l-3-for-ps1-5049921",
   "https://www.hotukdeals.com/deals/topadre-35w-retractable-usb-c-cable-charger-3-port-charger-for-apple-watch-5055276",
-  "https://www.hotukdeals.com/deals/breville-high-gloss-2-slice-toaster-with-high-lift-wide-slots-grey-stainless-steel-vtt968-5055275"
+  "https://www.hotukdeals.com/deals/breville-high-gloss-2-slice-toaster-with-high-lift-wide-slots-grey-stainless-steel-vtt968-5055275",
+  "https://www.dealabs.com/bons-plans/blender-cecotec-power-black-titanium-2200max-6-lames-en-acier-inoxydable-hache-glace-fonction-turbo-fonction-smoothie-3477657",
+  "https://www.dealabs.com/codes-promo/windows-11-professionnel-3477656",
+  "https://www.chollometro.com/ofertas/grupo-erik-harry-potter-felpudo-entrada-anden-9-34-harry-potter-merchandising-oficial-alfombra-exterior-impermeable-antideslizante-2101743",
+  "https://nl.pepper.com/aanbiedingen/solis-multi-juicer-300-ml-at-ibood-430783",
+  "https://www.hotukdeals.com/deals/3-x-300ml-tresemme-lamellar-gloss-hair-mask-hydra-molecular-moisture-hair-mask-colour-chroma-hair-mask-auto-discount-ss-ps910ps730-5055281",
+  "https://www.hotukdeals.com/deals/hush-puppies-mens-sterling-suede-lace-sterling-suede-lace-size-8-uk-5055280",
+  "https://www.hotukdeals.com/deals/haribo-balla-bites-strawberry-140g-sharebag-chewy-fruit-flavour-candy-sweets-soft-strawberry-bites-5055279",
+  "https://www.hotukdeals.com/deals/xiaomi-electric-scooter-6-ultra-1200w-peak-75km-range-12-all-terrain-tyres-front-rear-suspension-with-discount-5055278"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796290664.656252,
+  "geizhals": 1796292518.6149619,
   "ebay": 1796292202.384212
  },
  "ebay_seen": {
@@ -1818,8 +1818,8 @@
   "https://www.mydealz.de/deals/battlefield-6-phantom-edition-ps5-deutsch-2861424"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796292411.0284886,
+  "blocks": 2,
+  "pause_until": 1796299719.4690506,
   "blocked_since": 1796288811.0284908
  }
 }
