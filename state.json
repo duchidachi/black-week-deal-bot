@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/400x-finish-quantum-all-in-one-spulmaschinentabs-373954",
-  "https://www.preisjaeger.at/deals/silit-kochtopfset-diamant-11-teilig-edelstahl-mit-deckel-373953",
-  "https://www.dealabs.com/bons-plans/pack-stand-up-paddle-gonflable-hana-102-maui-bleu-fonce-32-x-6-300l-charge-140kg-pagaie-alu-pompe-double-action-sac-3478320",
-  "https://www.dealabs.com/bons-plans/montre-lip-churchill-t24-671945-3478326",
-  "https://www.dealabs.com/bons-plans/dallmayr-crema-doro-cafe-en-grains-500-g-3478321",
-  "https://www.dealabs.com/bons-plans/casque-moto-modulaire-scorpion-exo-combat-ii-solid-noir-mat-gris-mat-ou-noir-tailles-du-xs-au-2xl-3478325",
-  "https://www.chollometro.com/ofertas/tommy-hilfiger-th-chic-low-profile-mid-cut-fw0fw09356-parte-superior-media-mujer-2102876",
-  "https://www.chollometro.com/ofertas/milano-camisa-cuadros-manga-larga-2-colores-2102875",
-  "https://www.chollometro.com/ofertas/dekora-bombones-de-chocolate-de-navidad-con-pica-pica-6-uds-90-g-2102873",
-  "https://www.chollometro.com/ofertas/milano-camisa-cuadros-manga-larga-2102872",
-  "https://www.chollometro.com/ofertas/jomiod-juego-de-construccion-de-bloques-de-construccion-de-castillo-neuschwanstein-1969-bloques-de-construccion-para-casa-2102871",
-  "https://www.chollometro.com/ofertas/leadzm-arbol-de-navidad-con-iluminacion-arbol-de-navidad-artificial-con-cambiador-de-color-de-fibra-optica-120-2102870",
-  "https://www.hotukdeals.com/deals/mens-pegasus-42-gore-tex-5056039",
-  "https://www.hotukdeals.com/deals/pacific-wax-co-fresh-cotton-large-jar-candle-gingerbread-house-candle-5056037",
-  "https://www.hotukdeals.com/deals/aldi-specially-selected-luxury-cheese-truckle-tower-1kg-5056036",
   "https://www.hotukdeals.com/deals/mens-new-balance-core-47-clean-up-cap-haypermafrost-black-ps15-free-cc-5056035",
   "https://www.hotukdeals.com/deals/zavetti-canada-womens-gabellia-jacket-5056031",
   "https://www.mydealz.de/deals/motorola-signature-27-buds-2-ultra-watch-charger-tag-mit-telekom-magenta-s-1487eur-mit-o2-unlimited-5g-1437eur-2888883",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/7up-zero-pink-lemonade-330ml-can-8-pack-5056396",
   "https://www.hotukdeals.com/deals/beats-solo-4-on-ear-wireless-headphones-blackpinkblue-5056395",
   "https://www.hotukdeals.com/deals/the-last-of-us-ps4-5056394",
-  "https://www.hotukdeals.com/deals/500ml-bottles-rubicon-peach-punch-still-spring-water-cleethorpes-5056393"
+  "https://www.hotukdeals.com/deals/500ml-bottles-rubicon-peach-punch-still-spring-water-cleethorpes-5056393",
+  "https://www.mydealz.de/deals/lokal-leipzig-fujifilm-x-t5-silber-xf-16-80mm-f4r-ois-wr-kit-2889218",
+  "https://www.mydealz.de/deals/edeka-mh-np-app-frosta-fertiggerichte-versch-sorten-2889217",
+  "https://www.dealabs.com/bons-plans/vol-aller-retour-saint-denis-la-reunion-depart-de-paris-orly-3478682",
+  "https://www.chollometro.com/ofertas/juego-little-nightmares-enhanced-complete-edition-nintendo-switch-2-4k-60fps-ray-tracing-dlcs-pegi-16-2103473",
+  "https://www.chollometro.com/ofertas/soul-hackers-2-ps5-2103472",
+  "https://www.chollometro.com/ofertas/auriculares-panasonic-rbf10dek-2103469",
+  "https://www.chollometro.com/ofertas/auriculares-bluetooth-sony-wh-ch720n-blancos-cancelacion-ruido-anc-procesador-v1-35h-bateria-192g-2103468",
+  "https://www.chollometro.com/ofertas/alefica-maestra-del-mal-blu-ray-de-joachim-ronning-con-angelina-jolie-elle-fanning-harris-dickinson-michelle-pfeiffer-2103467",
+  "https://www.chollometro.com/ofertas/portatil-14-acer-aspire-lite-14-wuxga-ips-amd-ryzen-3-5400u-8gb-ram-512gb-ssd-windows-11-home-2103466",
+  "https://www.chollometro.com/ofertas/cecotec-placa-de-vitroceramica-compacta-2-fuegos-bolero-squad-v-2001-potencia-maxima-3000w-con-9-niveles-de-potencia-control-tactil-2103465",
+  "https://nl.pepper.com/aanbiedingen/70mai-dashcam-m200-1080p-hdr-431006",
+  "https://www.hotukdeals.com/deals/la-noire-5056402",
+  "https://www.hotukdeals.com/deals/oral-b-io3-ultimate-clean-electric-toothbrush-blush-pink-long-lasting-battery-with-travel-case-for-home-and-ps4999-at-amazon-5056399",
+  "https://www.hotukdeals.com/deals/a-round-up-of-the-best-supermarket-spirits-christmas-deals-megathread-whisky-bourbon-rum-brandy-5056401",
+  "https://www.hotukdeals.com/deals/mega-man-11-5056400"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796403278.3873758,
-  "ebay": 1796402963.034584
+  "ebay": 1796403885.8486218
  },
  "ebay_seen": {
   "187110721591": 139.1,
