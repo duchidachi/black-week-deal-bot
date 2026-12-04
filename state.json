@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/latouche-botin-de-mujer-con-tacon-medio-y-elastico-2103203",
-  "https://www.chollometro.com/ofertas/baseus-inspire-xc1-auriculares-open-ear-sound-by-bose-2103202",
-  "https://www.chollometro.com/ofertas/powerbank-magnetica-belkin-boostcharge-pro-10000-mah-qi2-15w-blanca-magsafe-soporte-plegable-usb-c-recogida-en-tienda-disponibleble-2103201",
-  "https://nl.pepper.com/aanbiedingen/bolcom-mini-brands-create-masterpieces-advent-kalender-series-1-mini-brands-books-2-eur599-2e-halve-prijs-430977",
   "https://www.hotukdeals.com/deals/ebac-4250-15-litre-dehumidifier-5-years-warranty-free-cc-also-ebac-4650-ps229-ebac-4850-ps269-5056215",
   "https://www.hotukdeals.com/deals/warhammer-40000-space-marine-master-crafted-edition-free-on-luna-5056214",
   "https://www.hotukdeals.com/deals/thermal-blackout-curtains-5056213",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/kim-ve-wong-salsa-soja-frasco-150ml-fermentada-de-forma-tradicional-2103735",
   "https://www.chollometro.com/ofertas/lego-caja-de-almacenamiento-apilable-varios-colores-2103734",
   "https://www.hotukdeals.com/deals/setanta-sports-5056580",
-  "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5056579"
+  "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5056579",
+  "https://www.mydealz.de/deals/magenta-moments-kostenloser-weihnachtsbaum-bei-obi-nordmanntanne-140-170-cm-2889409",
+  "https://www.dealabs.com/bons-plans/kebab-poulet-menus-complet-5-balles-3478873",
+  "https://www.dealabs.com/bons-plans/google-pixel-9a-256-go-3478868",
+  "https://nl.pepper.com/aanbiedingen/mcdonalds-december-deals-gelekt-431039"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796426455.63973,
-  "ebay": 1796427191.297815
+  "ebay": 1796428117.8736517
  },
  "ebay_seen": {
   "187110721591": 139.1,
