@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T21:44:01+00:00"
+   "checked": "2026-12-04T22:15:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T21:43:10+00:00"
+   "checked": "2026-12-04T22:16:41+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T21:42:52+00:00"
+   "checked": "2026-12-04T22:16:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T21:43:43+00:00"
+   "checked": "2026-12-04T22:16:52+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-04T21:41:58+00:00"
+   "checked": "2026-12-04T22:16:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T21:42:33+00:00"
+   "checked": "2026-12-04T22:15:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T21:43:25+00:00"
+   "checked": "2026-12-04T22:15:46+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/witt-weiden-bei-limango-ab-499-eur-steppwesten-ab-1199-eur-steppjacken-ab-1299-eur-pullover-ab-699-eur-mehr-vsk-2889030",
-  "https://www.mydealz.de/deals/imou-6x-smarter-rauchmelder-zsm1-matter-kompatibel-en14604-zertifiziert-2889029",
-  "https://www.mydealz.de/deals/netflix-serie-squid-game-young-hee-puppenspiel-rotes-grunes-licht-elektronische-puppe-mit-bewegungssensoren-leuchtenden-augen-prime-2889028",
-  "https://www.preisjaeger.at/deals/hudora-28245-inline-skates-mia-20-pixie-gr-33-36-373963",
-  "https://www.dealabs.com/bons-plans/emote-roi-des-barbares-noel-3478467",
-  "https://www.dealabs.com/bons-plans/pack-nintendo-console-nintendo-switch-2-camera-pour-nintendo-switch-2-3478465",
-  "https://www.dealabs.com/bons-plans/jbl-charge-6-3478464",
-  "https://www.chollometro.com/ofertas/nb-zapatillas-de-piel-vuelta-417-verde-2103149",
-  "https://www.chollometro.com/ofertas/solo-el-3-4-y-5-de-diciembre-te-devolvemos-toda-tu-compra-en-cheques-magicos-de-10eur-2103148",
-  "https://www.chollometro.com/ofertas/givova-talla-unica-35l-x-52an-x-35al-2103147",
-  "https://www.chollometro.com/ofertas/gorra-ellesse-blanco-2103146",
   "https://www.chollometro.com/ofertas/xbox-series-x-lego-batman-el-legado-del-caballero-oscuro-edicion-deluxe-2103145",
   "https://www.chollometro.com/ofertas/bourne-2-el-mito-blu-ray-2103144",
   "https://www.chollometro.com/ofertas/sennheiser-sport-true-wireless-auriculares-intraurales-bluetooth-2103143",
@@ -1558,7 +1547,18 @@
   "https://www.mydealz.de/deals/netto-marken-discount-jack-daniels-gentleman-jack-tennessee-whiskey-07l-40-vol-inkl-gratis-glas-fur-1999eur-2889369",
   "https://www.dealabs.com/bons-plans/lego-super-heroes-dc-67012-couverture-dc-comics-le-joker-67012-3478839",
   "https://www.dealabs.com/bons-plans/carte-graphique-palit-infinity-3-rtx-5080-16go-3478838",
-  "https://www.hotukdeals.com/deals/5g-router-zyxel-nr5103e-wi-fi-6-unlocked-white-excellent-refurbished-sold-by-red-rock-uk-ltd-wcode-5056545"
+  "https://www.hotukdeals.com/deals/5g-router-zyxel-nr5103e-wi-fi-6-unlocked-white-excellent-refurbished-sold-by-red-rock-uk-ltd-wcode-5056545",
+  "https://www.mydealz.de/deals/bluebrixx-pro-1018634-die-drei-figuren-bundle-1099-klemmbausteine-32-centteil-2889370",
+  "https://www.dealabs.com/bons-plans/deco-pere-noel-parachute-3478840",
+  "https://www.chollometro.com/ofertas/samsung-lavavajillas-libre-instalacion-60cm-14-cubiertos-dw60a6092fset-2103675",
+  "https://www.chollometro.com/ofertas/lokka-hoodie-iii-w-millet-blanco-forro-polare-de-trekking-de-mujer-2103674",
+  "https://www.chollometro.com/ofertas/dead-space-origin-pc-key-2103673",
+  "https://www.chollometro.com/ofertas/oral-b-io6-2103671",
+  "https://www.hotukdeals.com/deals/rabanne-fame-intense-eau-de-parfum-gift-set-5056549",
+  "https://www.hotukdeals.com/deals/lego-creator-3in1-playful-cat-31163-5056550",
+  "https://www.hotukdeals.com/deals/first-quiet-supersonic-x-59-flight-by-nasa-5056548",
+  "https://www.hotukdeals.com/deals/sony-wh-ch530-wireless-bluetooth-headphones-cobalt-5056547",
+  "https://www.hotukdeals.com/deals/haribo-120g-tube-at-heeon-foods-5056546"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796420501.0267935,
+  "geizhals": 1796422495.6588583,
   "ebay": 1796422177.751784
  },
  "ebay_seen": {
