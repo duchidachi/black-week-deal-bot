@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/dewalt-cranson-steel-toe-cap-nubuck-leather-lightweight-safety-work-boot-sizes-6-7-and-10-5056136",
-  "https://www.hotukdeals.com/deals/apple-iphone-16e-e-sim-5g-128gb-unlocked-ios-smartphone-all-colors-pristine-a-only-in-black-5056135",
-  "https://www.mydealz.de/deals/zalando-outlet-kostenlose-beanie-mutze-zu-deinem-einkauf-am-0512-2888999",
-  "https://www.mydealz.de/deals/voelkner-gourmetmaxx-heissluft-fritteuse-7-liter-1700-watt-sichtfenster-airfryer-2881629",
-  "https://www.mydealz.de/deals/tansania-sansibar-von-der-serengeti-nach-sansibar-2888888",
-  "https://www.mydealz.de/deals/logitech-gsammeldeal-sim-racing-sale-rs50-direct-drive-pro-racing-pedals-g920-g923-shifter-reduziert-2888997",
   "https://www.mydealz.de/deals/gewerbeleasing-loyalitat-cupra-tavascan-58-kwh-58-kwh-190-ps-fur-199eur-netto-mtl-30-mo-1290eur-uf-lf-042-gf-051-eff-24200eur-2888995",
   "https://www.mydealz.de/deals/bis-zu-40-rabatt-8-rabatt-extra-zb-mini-arches-fur-12441eur-statt-14990eur-2888986",
   "https://www.dealabs.com/bons-plans/lot-de-2-pneus-michelin-primacy-5-22545r17-91y-30eur-via-odr-3478445",
@@ -1558,7 +1552,13 @@
   "https://www.mydealz.de/deals/tonie-funf-freunde-und-die-doppelte-erfindung-2889322",
   "https://www.dealabs.com/bons-plans/ecran-pc-27-hkc-v2718qs-qhd-2560-x-1440-144hz-dalle-ips-1ms-3478803",
   "https://nl.pepper.com/aanbiedingen/koop-een-kobo-cadeaubon-van-eur50-of-meer-en-krijg-eur10-terug-431026",
-  "https://www.hotukdeals.com/deals/asrock-b650-livemixer-amd-b650-am5-atx-4-ddr5-hdmi-dp-25g-lan-pcie4-rgb-3x-m2-5056528"
+  "https://www.hotukdeals.com/deals/asrock-b650-livemixer-amd-b650-am5-atx-4-ddr5-hdmi-dp-25g-lan-pcie4-rgb-3x-m2-5056528",
+  "https://www.mydealz.de/deals/sonos-era-100-sl-schwarz-mit-coupon-bestpreis-2889328",
+  "https://www.dealabs.com/bons-plans/ventirad-processeur-deepcool-assassin-4s-double-tour-ventilateur-140-mm-pwm-interrupteur-mode-silencieuxperformance-3478809",
+  "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-32-samsung-odyssey-g5-g55h-ls32hg552euxen-qhd-2560-x-1440-180-hz-1-ms-3478806",
+  "https://www.dealabs.com/bons-plans/barre-de-son-sonos-beam-2-noir-via-coupon-3478808",
+  "https://www.hotukdeals.com/deals/peep-show-series-1-5-dvd-used-5056530",
+  "https://www.hotukdeals.com/deals/bowers-wilkins-px8-noise-cancelling-headphones-black-5056524"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796416512.8429632,
-  "ebay": 1796417262.51532
+  "ebay": 1796418189.7601402
  },
  "ebay_seen": {
   "187110721591": 139.1,
