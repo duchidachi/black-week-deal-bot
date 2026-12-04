@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T23:21:34+00:00"
+   "checked": "2026-12-04T23:55:22+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T23:21:14+00:00"
+   "checked": "2026-12-04T23:55:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T23:22:01+00:00"
+   "checked": "2026-12-04T23:54:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T23:22:49+00:00"
+   "checked": "2026-12-04T23:54:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-04T23:23:01+00:00"
+   "checked": "2026-12-04T23:54:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T23:22:34+00:00"
+   "checked": "2026-12-04T23:54:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T23:22:18+00:00"
+   "checked": "2026-12-04T23:55:02+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ebac-4250-15-litre-dehumidifier-5-years-warranty-free-cc-also-ebac-4650-ps229-ebac-4850-ps269-5056215",
-  "https://www.hotukdeals.com/deals/warhammer-40000-space-marine-master-crafted-edition-free-on-luna-5056214",
-  "https://www.hotukdeals.com/deals/thermal-blackout-curtains-5056213",
-  "https://www.hotukdeals.com/deals/club-chocolate-7pack-orangemint-at-farmffods-instore-5056212",
-  "https://www.hotukdeals.com/deals/linkin-park-hybrid-theory-limited-yellow-vinyl-5056211",
-  "https://www.hotukdeals.com/deals/huggies-pure-60pk-5056210",
-  "https://www.hotukdeals.com/deals/fnirsi-lcr-st2-plus-smart-lcresr-tweezer-meter-100khz-dual-mode-147-hd-display-type-c-welcome-deal-at-shenzhen-lizao-technology-5056208",
-  "https://www.hotukdeals.com/deals/anker-solix-c2000-gen-2-portable-power-station-5056207",
   "https://www.dealabs.com/bons-plans/abonnement-ligue-1-a-999-eurmois-pendant-2-mois-puis-1999-eurmois-engagement-12-mois-3478497",
   "https://www.chollometro.com/ofertas/dkny-vestido-ajustado-2103214",
   "https://www.chollometro.com/ofertas/lego-k-pop-demon-hunters-72537-40-acumulado-en-tu-tarjeta-2103213",
@@ -1558,7 +1550,15 @@
   "https://www.mydealz.de/deals/magenta-moments-kostenloser-weihnachtsbaum-bei-obi-nordmanntanne-140-170-cm-2889409",
   "https://www.dealabs.com/bons-plans/kebab-poulet-menus-complet-5-balles-3478873",
   "https://www.dealabs.com/bons-plans/google-pixel-9a-256-go-3478868",
-  "https://nl.pepper.com/aanbiedingen/mcdonalds-december-deals-gelekt-431039"
+  "https://nl.pepper.com/aanbiedingen/mcdonalds-december-deals-gelekt-431039",
+  "https://www.mydealz.de/deals/bosch-mum-serie-2-kuchenmaschine-mums2aw00-700-w-38-l-weiss-fur-8415-eur-inkl-versand-2889416",
+  "https://www.mydealz.de/deals/netto-md-kafer-caffe-1kg-verschiedene-sorten-fur-999eur-ohne-app-2889415",
+  "https://www.chollometro.com/ofertas/puleva-cafe-con-leche-capuccino-deliss-para-llevar-sin-gluten-12x240ml-2103736",
+  "https://www.chollometro.com/ofertas/zapatillas-calvin-klein-cupsole-lace-up-de-mujer-en-piel-negra-2103739",
+  "https://www.chollometro.com/ofertas/thunderbolts-4k-uhd-blu-ray-2103738",
+  "https://www.chollometro.com/ofertas/coco-blu-ray-2103737",
+  "https://nl.pepper.com/aanbiedingen/lays-max-ribbel-chips-fifa-argentina-steak-10-x-185-gram-at-bolcom-431040",
+  "https://www.hotukdeals.com/deals/the-c64-mini-black-edition-load-additional-games-via-usb-5056581"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796426455.63973,
+  "geizhals": 1796428432.8717468,
   "ebay": 1796428117.8736517
  },
  "ebay_seen": {
