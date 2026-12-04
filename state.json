@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/nothing-phone-4b-3478466",
-  "https://www.hotukdeals.com/deals/cotswold-outdoors-womens-waterproof-walking-hiking-boots-with-code-free-delivery-5056175",
-  "https://www.hotukdeals.com/deals/victorinox-swiss-army-knife-cadet-alox-silver-pocket-knife-9-functions-5056173",
-  "https://www.hotukdeals.com/deals/little-gem-lettuce-twin-pack-morrisons-more-card-walsall-5056172",
   "https://www.mydealz.de/deals/mortal-shell-ii-ps5-playstation-5-soulslike-physisch-fur-3228-eur-inkl-versand-amazonfr-2889035",
   "https://www.mydealz.de/deals/4-sunday-hotel-frankfurt-airport-doppelzimmer-mit-fruhstuck-79eur-pro-nacht-2889034",
   "https://www.mydealz.de/deals/ravensburger-27460-disney-labyrinth-der-familienspiel-klassiker-2-4-spieler-spiel-ab-7-jahren-beliebteste-disney-charaktere-prime-2889033",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/lexibook-super-mario-mini-lampara-de-noche-sin-cable-y-luz-nocturna-rojo-2103687",
   "https://www.chollometro.com/ofertas/ghost-blu-ray-2103686",
   "https://www.hotukdeals.com/deals/iphone-17-magnetic-silicone-phone-case-for-63-inch-beige-5056562",
-  "https://www.hotukdeals.com/deals/jbl-tour-pro-3-ps12599-delivered-from-amazoncouk-5056560"
+  "https://www.hotukdeals.com/deals/jbl-tour-pro-3-ps12599-delivered-from-amazoncouk-5056560",
+  "https://www.mydealz.de/deals/3-6-12-oder-24-monate-red-oder-black-clubmitgliedschaft-in-einem-studio-von-fitness-first-bis-zu-52-sparen-6-topcashback-2883694",
+  "https://www.dealabs.com/codes-promo/apple-macbook-neo-13-liquid-retina-a18-pro-multiple-couleur-et-version-3478852",
+  "https://www.chollometro.com/ofertas/avatar-pack-3-peliculas-4k-uhd-blu-ray-avatar-2009-avatar-el-sentido-del-agua-2022-avatar-fuego-y-ceniza-2025-2103688",
+  "https://www.hotukdeals.com/deals/samsung-t9-microsd-memory-card-256gb-read-up-to-200mbs-write-up-to-130mbs-discount-at-checkout-5056563"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796422495.6588583,
-  "ebay": 1796423223.3861094
+  "ebay": 1796424149.6491156
  },
  "ebay_seen": {
   "187110721591": 139.1,
