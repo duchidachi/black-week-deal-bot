@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T04:32:12+00:00"
+   "checked": "2026-12-04T05:05:23+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T04:32:57+00:00"
+   "checked": "2026-12-04T05:04:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T04:31:59+00:00"
+   "checked": "2026-12-04T05:06:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T04:32:31+00:00"
+   "checked": "2026-12-04T05:06:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 496.9,
-   "checked": "2026-12-04T04:32:41+00:00"
+   "checked": "2026-12-04T05:04:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T04:33:12+00:00"
+   "checked": "2026-12-04T05:05:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T04:33:23+00:00"
+   "checked": "2026-12-04T05:05:49+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/calefactor-de-bano-grunkel-de-2000w-uso-vertical-u-horizontal-con-2-niveles-de-potencia-2102076",
   "https://www.chollometro.com/ofertas/tissot-seastar-100040-mm-automatico-2102075",
   "https://www.hotukdeals.com/deals/worx-wg779e2-40v-powershare-cordless-lawnmower-34cm-230m2-40v-motor-grass-collection-bag-included-34cm-cutting-deck-covers-up-to-230m2-5055533",
   "https://www.mydealz.de/deals/aeg-warmepumpentrockner-tr9w75790-2888516",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/4x-lucozade-energy-orange-330ml-pack-of-24-2203550-each-subscribe-and-save-5055929",
   "https://www.mydealz.de/deals/amazon-kindle-unehelich-verliebt-und-jetzt-liebesroman-ebook-42706-bew-2888777",
   "https://www.dealabs.com/bons-plans/tablette-apple-ipad-a16-2025-128-go-argent-ou-bleu-via-80eur-fidelite-8318eur-en-ba-en-magasin-3478229",
-  "https://www.dealabs.com/bons-plans/belgique-pays-bas-xfx-swift-amd-radeon-rx-9070-gre-3478228"
+  "https://www.dealabs.com/bons-plans/belgique-pays-bas-xfx-swift-amd-radeon-rx-9070-gre-3478228",
+  "https://www.mydealz.de/deals/amazon-kindle-franklin-academy-episode-1-zeitmagie-abgeschlossene-handlung-fantasy-12-17-jahre-ebook-442100-bew-2836609"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796358685.9804265,
+  "geizhals": 1796360659.817644,
   "ebay": 1796360340.638308
  },
  "ebay_seen": {
@@ -1825,7 +1825,8 @@
   "https://www.mydealz.de/deals/microsoft-xbox-wireless-controller-velocity-green-fur-3999eur-joybuy-2882229",
   "https://www.mydealz.de/deals/anker-solix-solarbank-4-e5000-pro-5-kwh-solarmars-2000-wp-balkonkraftwerk-inkl-smart-meter-4-solarmodule-2878495",
   "https://www.mydealz.de/deals/10-16-tage-japan-rundreise-tokio-kyoto-osaka-ab-1999eur-fur-2-personen-inkl-flug-gepack-hotel-zug-jan-ab-muc-andere-teurer-2872923",
-  "https://www.mydealz.de/deals/lidl-shoop-11-cashback-ohne-gutschein-und-5-mit-gutschein-im-lidl-online-shop-2865024"
+  "https://www.mydealz.de/deals/lidl-shoop-11-cashback-ohne-gutschein-und-5-mit-gutschein-im-lidl-online-shop-2865024",
+  "https://www.mydealz.de/deals/amazon-kindle-franklin-academy-episode-1-zeitmagie-abgeschlossene-handlung-fantasy-12-17-jahre-ebook-442100-bew-2836609"
  ],
  "geizhals": {}
 }
