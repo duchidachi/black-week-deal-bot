@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T22:15:07+00:00"
+   "checked": "2026-12-04T22:48:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T22:16:41+00:00"
+   "checked": "2026-12-04T22:49:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T22:16:25+00:00"
+   "checked": "2026-12-04T22:48:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T22:16:52+00:00"
+   "checked": "2026-12-04T22:49:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-04T22:16:06+00:00"
+   "checked": "2026-12-04T22:49:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T22:15:23+00:00"
+   "checked": "2026-12-04T22:48:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T22:15:46+00:00"
+   "checked": "2026-12-04T22:50:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mortal-shell-ii-ps5-playstation-5-soulslike-physisch-fur-3228-eur-inkl-versand-amazonfr-2889035",
-  "https://www.mydealz.de/deals/4-sunday-hotel-frankfurt-airport-doppelzimmer-mit-fruhstuck-79eur-pro-nacht-2889034",
-  "https://www.mydealz.de/deals/ravensburger-27460-disney-labyrinth-der-familienspiel-klassiker-2-4-spieler-spiel-ab-7-jahren-beliebteste-disney-charaktere-prime-2889033",
-  "https://www.dealabs.com/bons-plans/bully-scholarship-edition-3478468",
-  "https://www.chollometro.com/ofertas/sudadera-con-capucha-ellesse-beige-2103155",
-  "https://www.chollometro.com/ofertas/corsair-rme-series-rm750e-atx-31-pcie-51-fuente-de-alimentacion-750w-cybenetics-gold-completamente-modular-negro-2103154",
-  "https://www.chollometro.com/ofertas/jersey-ellesse-gris-2103152",
   "https://www.chollometro.com/ofertas/coche-teledirigido-116-rc-dinosaurios-monster-truck-24ghz-20-kmh-radiocontrolado-2103151",
   "https://www.chollometro.com/ofertas/recopilacion-juegos-en-oferta-gog-saga-tomb-raider-the-walking-dead-warhammer-y-mas-2103150",
   "https://nl.pepper.com/aanbiedingen/hbm-benzine-aggregaat-3200-w-230-v-430974",
@@ -1558,7 +1551,14 @@
   "https://www.mydealz.de/deals/3-6-12-oder-24-monate-red-oder-black-clubmitgliedschaft-in-einem-studio-von-fitness-first-bis-zu-52-sparen-6-topcashback-2883694",
   "https://www.dealabs.com/codes-promo/apple-macbook-neo-13-liquid-retina-a18-pro-multiple-couleur-et-version-3478852",
   "https://www.chollometro.com/ofertas/avatar-pack-3-peliculas-4k-uhd-blu-ray-avatar-2009-avatar-el-sentido-del-agua-2022-avatar-fuego-y-ceniza-2025-2103688",
-  "https://www.hotukdeals.com/deals/samsung-t9-microsd-memory-card-256gb-read-up-to-200mbs-write-up-to-130mbs-discount-at-checkout-5056563"
+  "https://www.hotukdeals.com/deals/samsung-t9-microsd-memory-card-256gb-read-up-to-200mbs-write-up-to-130mbs-discount-at-checkout-5056563",
+  "https://www.mydealz.de/deals/amazon-siemens-iq700-waschmaschine-wg56b2a42-10-kg-1600-umin-i-dos-smartfinish-energieklasse-a-fur-75919-eur-inkl-lieferung-2889380",
+  "https://www.dealabs.com/bons-plans/apple-macbook-neo-13-liquid-retina-a18-pro-multiple-couleur-et-version-3478852",
+  "https://www.chollometro.com/ofertas/mcafee-total-protection-para-10-dispositivos-2103694",
+  "https://www.chollometro.com/ofertas/dron-con-camara-4k-hd-2103693",
+  "https://www.chollometro.com/ofertas/scottex-papel-higienico-scottex-seda-acolchado-pack-de-24-rollos-grandes-papel-higienico-3-capas-textura-acolchada-48-rollos-2103692",
+  "https://www.chollometro.com/ofertas/bicycle-disney-baraja-premium-de-la-bella-y-la-bestia-2103690",
+  "https://www.chollometro.com/ofertas/2x-scottex-papel-higienico-sensitive-42-rollos-con-3-capas-cuidado-delicado-gracias-al-toque-de-leche-de-almendras-total-84-rollos-2103689"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796422495.6588583,
+  "geizhals": 1796424467.1009877,
   "ebay": 1796424149.6491156
  },
  "ebay_seen": {
