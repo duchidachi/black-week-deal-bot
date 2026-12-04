@@ -20,7 +20,7 @@
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T12:45:50+00:00"
+   "checked": "2026-12-04T16:23:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/ssd-interne-crucial-e100-fanxiang-s880er-avec-dissipateur-thermique-2-to-pcie-gen4-nvme-m2-jusqua-7300-mos-3478295",
-  "https://www.chollometro.com/ofertas/adidas-originals-x-wales-bonner-karintha-croc-2102840",
-  "https://nl.pepper.com/aanbiedingen/ugreen-25-6gbps-externe-harde-schijfbehuizing-430928",
-  "https://nl.pepper.com/aanbiedingen/hikoki-accu-36v-duplexspijkerapparaat-nr3675ddw6z-430927",
-  "https://www.hotukdeals.com/deals/fifa-world-cup-rgb-hall-effect-switch-2-pc-wireless-controller-england-free-cc-5056013",
-  "https://www.mydealz.de/deals/travador-weihnachtsgutscheine-500eur-fur-399eur-250eur-fur-199eur-50eur-fur-19eur-2888858",
-  "https://www.preisjaeger.at/deals/samsung-oled-s85h-4k-65-zoll-163-cm-uhd-fernseher-smart-ai-tv-373949",
-  "https://www.dealabs.com/bons-plans/grande-peluche-disney-exemple-peluche-stitch-3478304",
-  "https://www.dealabs.com/bons-plans/epson-imprimante-multifonctions-jet-dencre-xp-3200-3478302",
-  "https://www.dealabs.com/bons-plans/50-de-remise-immediate-sur-le-2eme-playmobil-sur-le-moins-cher-des-deux-3478301",
-  "https://www.chollometro.com/ofertas/mclaren-mastercard-f1-puma-2026-team-1000th-gp-bomber-jacket-2102844",
   "https://www.chollometro.com/ofertas/puma-varion-zapato-deportivo-de-interiorunisex-adulto-2102843",
   "https://www.chollometro.com/ofertas/qjmotor-srt-900s-seguro-kit-de-3-maletas-2102841",
   "https://nl.pepper.com/aanbiedingen/delonghi-primadonna-soul-430908",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/cupones/6eur-de-descuento-en-tu-proximo-pedido-just-eat-2103440",
   "https://www.chollometro.com/ofertas/calvin-klein-round-buckle-35mm-fixed-lv04d7069g-cinturones-hombre-2103439",
   "https://www.chollometro.com/ofertas/huggies-huggies-little-hugs-unisex-baby-6-pack-basic-bodysuit-baby-toddler-formal-button-down-shirt-unisex-bebe-6-meses-2103437",
-  "https://www.hotukdeals.com/deals/veuve-clicquot-yellow-label-champagne-70cl-more-card-price-5056375"
+  "https://www.hotukdeals.com/deals/veuve-clicquot-yellow-label-champagne-70cl-more-card-price-5056375",
+  "https://www.preisjaeger.at/deals/boom-black-friday-angebote-zb-10-auf-ausgewahlte-woom-go-explore-und-off-50-auf-ausgewahlte-zubehor-bundles-371933",
+  "https://www.dealabs.com/bons-plans/marvels-wolverine-sur-ps5-3478661",
+  "https://www.dealabs.com/bons-plans/star-wars-lego-ultimate-collector-series-faucon-millenium-3478658",
+  "https://www.dealabs.com/bons-plans/2-accessoires-achetes-le-3eme-offert-sodastream-3478659",
+  "https://www.chollometro.com/ofertas/80-colores-rotuladores-acrilicos-punta-pincel-con-tinta-directa-2103446",
+  "https://www.chollometro.com/ofertas/adidas-unisex-pack-de-3-pares-de-calcetines-clasicos-2103438",
+  "https://www.chollometro.com/ofertas/lisen-soporte-tablet-2103444",
+  "https://www.hotukdeals.com/deals/rapesco-1501-eco-recycled-popper-wallets-a5-pack-of-50-5056379",
+  "https://www.hotukdeals.com/deals/carex-complete-original-anti-bacterial-hand-sanitiser-gel-50ml-pack-of-12-5056378",
+  "https://www.hotukdeals.com/deals/nortiv-8-mens-waterproof-lightweight-walking-boots-with-code-5056377",
+  "https://www.hotukdeals.com/deals/flymo-easilife-go-400-robot-lawnmower-5056376"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796399572.2799234,
+  "geizhals": 1796401422.3061867,
   "ebay": 1796401108.6525655
  },
  "ebay_seen": {
@@ -1842,8 +1842,8 @@
   "https://www.mydealz.de/deals/gartenbar-mit-barluke-und-pultdach-2886378"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796401242.8435245,
-  "blocked_since": 1796390355.4009
+  "blocks": 1,
+  "pause_until": 1796405035.011284,
+  "blocked_since": 1796401435.011286
  }
 }
