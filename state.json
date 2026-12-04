@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pro-breeze-electric-4-in-1-automatic-milk-frother-240ml-400w-hot-cold-foam-non-stick-interior-at-one-retail-group-fba-5055521",
-  "https://www.mydealz.de/deals/freebie-isipro-player-lizenz-lifetime-gratis-statt-899eur-player-fur-m3uxtream-playlists-androidiosfire-tv-2888497",
   "https://www.mydealz.de/deals/tcl-75p69k-75-zoll-led-tv-4k-ultra-hd-3840-x-2160-60-hz-hdr-10-hdr-10-dolby-vision-3x-hdmi-1x-usb-20-1x-usb-30-2888496",
   "https://www.mydealz.de/deals/mcfarlane-mortal-kombat-johnny-cage-nur-2239eur-warcraft-lich-king-4399-eur-2888495",
   "https://www.preisjaeger.at/deals/boss-boxer-trunk-690-statt-4290-373925",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/disney-dreamlight-valley-cozy-edition-sur-ps5-selection-de-magasins-3478220",
   "https://nl.pepper.com/aanbiedingen/google-pixel-10-5g-256gb-zwart-voor-eur-559-laagste-prijs-ooit-at-mediamarkt-430909",
   "https://www.hotukdeals.com/deals/seamless-leggings-5055903",
-  "https://www.hotukdeals.com/deals/fx-5000mah-portable-powerbank-type-c-input-black-5055902"
+  "https://www.hotukdeals.com/deals/fx-5000mah-portable-powerbank-type-c-input-black-5055902",
+  "https://www.mydealz.de/deals/appletv-adventskalender-tur-4-greenland-2-thriller-abenteuer-appletvprime-2888769",
+  "https://nl.pepper.com/aanbiedingen/google-pixel-11-5g-256gb-frost-voor-eur-678-laagste-prijs-ooit-at-mediamarkt-430910"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796350748.878921,
-  "ebay": 1796350429.7633064
+  "ebay": 1796351482.564957
  },
  "ebay_seen": {
   "187110721591": 139.1,
