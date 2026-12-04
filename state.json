@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/kaufland-moet-chandon-champagner-brut-imperial-2888597",
-  "https://www.preisjaeger.at/deals/mattel-k-pop-demon-hunters-huntrx-rumi-golden-singende-puppe-373938",
-  "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-s26-ultra-avec-galaxy-ai-256-go-chargeur-secteur-rapide-25w-inclus-violet-version-fr-via-odr-200eur-3477997",
-  "https://www.dealabs.com/bons-plans/diesel-only-the-brave-tattoo-eau-de-toilette-homme-boise-accord-pomme-granny-smith-bois-ambres-tabac-narguile-prevoyez-economiser-3477996",
-  "https://www.dealabs.com/bons-plans/joint-porte-et-fenetre-isolant-fenetre-anti-froid-5m-x-9mm-x-9mm-3477995",
-  "https://www.chollometro.com/ofertas/camel-active-laos-cinturon-para-hombre-000436-marron-29-cm-2102311",
-  "https://www.chollometro.com/ofertas/msi-mpg-274urdfw-e16m-monitor-gaming-4k-uhd-de-27-320hz-2102310",
   "https://www.chollometro.com/ofertas/music-boxing-machine-musical-boxing-machine-led-2102308",
   "https://www.hotukdeals.com/deals/cadbury-double-decker-chocolate-bar-multipack-4x437g-1748g-ps142ss-5055673",
   "https://www.hotukdeals.com/deals/mac-mini-m6-16gb-ram-256-5055672",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/disney-stitch-christmas-shaped-cushion-25x30cm-free-cc-only-limited-availability-5056043",
   "https://www.hotukdeals.com/deals/lego-creator-3in1-haunted-mansion-31167-wcode-free-cc-5056042",
   "https://www.hotukdeals.com/deals/fitted-sheet-emperor-pack-of-2-pre-washed-deep-pocket-14-charcoal-sold-by-homespun-global-llc-fba-5056041",
-  "https://www.hotukdeals.com/deals/comme-des-garcons-play-large-heart-chuck-taylor-70-all-star-high-blue-5056040"
+  "https://www.hotukdeals.com/deals/comme-des-garcons-play-large-heart-chuck-taylor-70-all-star-high-blue-5056040",
+  "https://www.mydealz.de/deals/kosmos-exit-kids-das-spiel-diverse-teile-monstermassiger-gruseliger-krabbeliger-ratselspass-ratselspass-im-dschungel-mehr-prime-2888886",
+  "https://www.mydealz.de/deals/brennenstuhl-versenkbarer-kabelturm-tower-power-tischsteckdosenleiste-3-fach-2x-usb-prime-2888885",
+  "https://www.mydealz.de/deals/12-monate-wolt-kostenlos-fur-telekom-kunden-5988eur-gespart-monatlich-30-freiminuten-gratis-freischaltung-bei-dott-wert-bis-zu-144eur-2888874",
+  "https://www.dealabs.com/bons-plans/baskets-adidas-tensaur-switch-36-au-38-3478333",
+  "https://www.dealabs.com/bons-plans/jean-homme-levis-511-slim-call-it-off-bleu-taille-32w-36l-3478332",
+  "https://www.dealabs.com/bons-plans/promo-jusqua-400e-sur-les-voyage-promovacances-3478331",
+  "https://nl.pepper.com/aanbiedingen/blond-amsterdam-personaliseren-voor-eur1-ipv-450-430934"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796372547.4853127,
-  "ebay": 1796373269.6524677
+  "ebay": 1796374194.829122
  },
  "ebay_seen": {
   "187110721591": 139.1,
