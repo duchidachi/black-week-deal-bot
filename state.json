@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pruebame-gratis-mayonesa-chovi-original-2102766",
-  "https://www.chollometro.com/ofertas/monitor-aoc-25g4sxu-245-full-hd-310hz-fast-ips-hdr400-con-altura-ajustable-2102765",
-  "https://www.hotukdeals.com/deals/worcester-bosch-2000-25kw-combi-boiler-installed-by-british-gas-5055962",
-  "https://www.hotukdeals.com/deals/rowntrees-fruit-pastilles-vegan-friendly-sweets-sharing-bag-143g-5055961",
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-biscoff-chocolate-advent-calendar-236-g-5055960",
-  "https://www.mydealz.de/deals/capri-sun-fur-229eur-bei-netto-md-ab-freitag-2888816",
-  "https://www.preisjaeger.at/deals/hidden-around-the-world-android-ios-gratis-im-epic-games-store-bis-zum-1012-17-uhr-373931",
-  "https://www.dealabs.com/bons-plans/hela-of-mice-magic-harmony-edition-sur-ps5-3478259",
-  "https://www.dealabs.com/bons-plans/paris-75-distribution-de-pains-depices-fortwenger-a-la-gare-de-lest-le-6-decembre-3478256",
-  "https://www.dealabs.com/bons-plans/20-bon-achat-consoles-ps5-switch-2-u-technologie-challans-85-le-0512-3478250",
   "https://www.dealabs.com/bons-plans/cooleo-ce85b8f0-6l-noir-3478257",
   "https://www.chollometro.com/ofertas/pepe-jeans-kenton-state-zapatillas-2102780",
   "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-gift-bar-extra-large-850g-5055967",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/mr-wonderful-carpeta-con-gomas-elasticas-30-fundas-de-plastico-transparente-2103360",
   "https://www.chollometro.com/ofertas/overcooked-overcooked-2-ps4-y-ps5-2103359",
   "https://www.hotukdeals.com/deals/asus-prime-b650-plus-wifi-amd-b650-am5-atx-4-ddr5-hdmi-dp-wi-fi-6e-25g-lan-2x-m2-5056332",
-  "https://www.hotukdeals.com/deals/chorus-ps4ps5-5056331"
+  "https://www.hotukdeals.com/deals/chorus-ps4ps5-5056331",
+  "https://www.mydealz.de/deals/canon-r5-mit-objektivadapter-top-preis-2889145",
+  "https://www.mydealz.de/deals/hori-klebevinylboden-twilight-eiche-5022-m2paket-2-mm-03-mm-nutzschicht-nkl-2331-feuchtraum-vsk-frei-ab-4-paketen-20088-m2-2889144",
+  "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-96-mo-3d-v-cache-2e-gen-socket-am5-version-tray-sans-ventirad-3478602",
+  "https://www.dealabs.com/bons-plans/bagster-sacoche-de-reservoir-moto-signature-lock-2022-2023-3478601",
+  "https://www.dealabs.com/bons-plans/montre-presage-classic-series-spb467j1-saumon-100m-saphir-bombe-72h-rdm-3478599",
+  "https://www.chollometro.com/ofertas/citizen-series-8-2103372",
+  "https://www.chollometro.com/ofertas/tensiometro-esperanza-ecb003-semiautomatico-lcd-brazo-superior-120-memorias-2103371",
+  "https://www.chollometro.com/ofertas/auriculares-conduccion-osea-shokz-openrun-pro-2-bluetooth-53-tecnologia-dualpitch-12h-bateria-ip55-2103370",
+  "https://www.chollometro.com/ofertas/set-de-cubiertos-de-bambu-brushboo-2103369",
+  "https://www.hotukdeals.com/deals/assassins-creed-black-flag-resynced-xbox-series-x-5056333"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796395886.7950969,
-  "ebay": 1796396493.848113
+  "ebay": 1796397414.9249885
  },
  "ebay_seen": {
   "187110721591": 139.1,
