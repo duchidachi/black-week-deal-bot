@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dickies-werkbroeken-en-utility-bodywarmer-430839",
   "https://www.mydealz.de/deals/10-tage-sommerferien-in-europarcs-fur-nur-928eur-mit-bis-zu-6-personen-dank-animod-gutscheinen-2888500",
   "https://www.mydealz.de/deals/playstation5-digital-edition-konsole-825-gb-59999eur-amazon-prime-2888499",
   "https://www.mydealz.de/deals/logitech-mx-keys-s-kabellos-tastatur-fra-azerty-prime-2888498",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/all-saints-all-saints-vinyl-2888771",
   "https://www.dealabs.com/bons-plans/dlc-prince-of-persia-the-lost-crown-complete-upgrade-pack-sur-xbox-oneseries-xs-399eur-sur-nintendo-switch-12-dematerialise-3478222",
   "https://www.dealabs.com/bons-plans/sg-adidas-f50-elite-sg-coral-blaze-beam-orangebleublanc-differents-model-mais-remise-differente-3478221",
-  "https://www.hotukdeals.com/deals/for-asda-george-rewards-members-only-spend-ps40-save-20-clothing-free-cc-5055904"
+  "https://www.hotukdeals.com/deals/for-asda-george-rewards-members-only-spend-ps40-save-20-clothing-free-cc-5055904",
+  "https://www.preisjaeger.at/deals/boss-boxer-trunk-690-statt-4290-373925"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796350748.878921,
-  "ebay": 1796351482.564957
+  "ebay": 1796352415.539994
  },
  "ebay_seen": {
   "187110721591": 139.1,
