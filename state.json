@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T22:48:15+00:00"
+   "checked": "2026-12-04T23:21:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T22:49:05+00:00"
+   "checked": "2026-12-04T23:21:14+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T22:48:51+00:00"
+   "checked": "2026-12-04T23:22:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T22:49:46+00:00"
+   "checked": "2026-12-04T23:22:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-04T22:49:26+00:00"
+   "checked": "2026-12-04T23:23:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T22:48:34+00:00"
+   "checked": "2026-12-04T23:22:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T22:50:00+00:00"
+   "checked": "2026-12-04T23:22:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/edeka-breuninger-gutschein-karte-min50eur-750-extra-payback-punkte-2889053",
-  "https://www.mydealz.de/deals/dji-osmo-pocket-4-gimbal-kamera-2889051",
-  "https://www.dealabs.com/bons-plans/velo-de-route-carbone-gusto-gtr-max-dura-ace-di2-12v-3478485",
-  "https://www.dealabs.com/bons-plans/pack-nintendo-console-nintendo-switch-2-bravely-default-flying-fairy-hd-remaster-3478482",
-  "https://www.chollometro.com/ofertas/zapatillas-de-running-de-hombre-ruven-john-smith-2103183",
-  "https://www.chollometro.com/ofertas/altavoz-inalambrico-lg-xboom-grab-30w-bluetooth-hasta-20h-bateria-resistencia-militar-ip67-5-anos-de-garantia-2103182",
-  "https://www.chollometro.com/ofertas/monitor-curvo-32-essential-g3-g35h-fhd-144-hz-2103181",
-  "https://www.chollometro.com/ofertas/kirbys-return-to-dream-land-deluxe-nintendo-switch-ed-italiana-2103180",
-  "https://www.chollometro.com/ofertas/ojo-a-esta-pala-por-solo-4658-eur-en-decathlon-en-otras-tiendas-especializadas-aparece-por-15895-eur-con-un-pvp-de-referencia-de-320-eur-2103174",
-  "https://nl.pepper.com/aanbiedingen/dji-mini-5-pro-at-joybuy-430976",
-  "https://www.hotukdeals.com/deals/cyberpowerpc-amd-ryzen-custom-pc-rx9060gb-ps74-amd-ryzen-5-5500f-intel-arc-b570-10gb-16gb-512gb-850w-gold-pci-e-40-5056195",
-  "https://www.hotukdeals.com/deals/ghost-orb-of-night-eau-de-parfum-ps2500-at-amazon-5056191",
   "https://www.hotukdeals.com/deals/fanta-orange-zero-sugar-24-x-330ml-cans-ps899-5056194",
   "https://www.hotukdeals.com/deals/philips-evnia-34m2c5501a-34-inch-wqhd-curved-gaming-monitor-180-hz-1-ms-freesync-premium-ambiglow-3440x1440-2x-hdmi-20-5056192",
   "https://www.hotukdeals.com/deals/fiskars-hand-trowel-fiber-composite-gardening-hand-tool-with-hang-hole-5056190",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/sihoo-doro-s100-chaise-de-bureau-ergonomique-avec-support-lombaire-3478865",
   "https://nl.pepper.com/aanbiedingen/gratis-zarqa-sensitive-oogcreme-15-ml-via-de-holland-barrett-app-5-december-431035",
   "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-encore-edition-nintendo-switch-2-5056572",
-  "https://www.hotukdeals.com/deals/apple-iphone-18-pro-clear-case-with-magsafe-genuine-apple-case-5056571"
+  "https://www.hotukdeals.com/deals/apple-iphone-18-pro-clear-case-with-magsafe-genuine-apple-case-5056571",
+  "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
+  "https://www.mydealz.de/deals/hape-20-rabatt-auf-spielzeug-gratis-eisenbahnlok-ab-4999-eur-bestellwert-2889400",
+  "https://www.preisjaeger.at/deals/garmin-vivoactive-6-smartwatch-in-lunar-goldbone-schwarz-oder-grun-373964",
+  "https://www.chollometro.com/ofertas/ducale-origine-juego-de-54-cartas-juego-de-poquer-2103717",
+  "https://www.chollometro.com/ofertas/hot-wheels-pack-de-5-coches-ferrari-a-escala-164-set-oficial-con-licencia-de-5-vehiculos-ferrari-2103715",
+  "https://www.chollometro.com/ofertas/pretty-woman-1990-garry-marshall-blu-ray-2103714",
+  "https://www.chollometro.com/ofertas/bomba-de-agua-para-bidon-electrica-perp-4000-d3-2103713",
+  "https://www.chollometro.com/ofertas/vuelos-baratos-desde-espana-a-europa-y-marruecos-desde-7eur-2103712",
+  "https://www.chollometro.com/ofertas/afeitadora-rotativa-2103711",
+  "https://www.chollometro.com/ofertas/36-cursos-de-udemy-en-espanol-gratis-100-de-descuento-hoy-con-cupon-activo-2103710",
+  "https://www.chollometro.com/ofertas/reloj-casio-digital-caja-de-resina-con-acabado-de-efecto-metalico-2103709",
+  "https://www.hotukdeals.com/deals/costellore-prosecco-doc-75cl-105-abv-england-only-5056573"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796424467.1009877,
+  "geizhals": 1796426455.63973,
   "ebay": 1796426138.829977
  },
  "ebay_seen": {
