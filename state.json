@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/seleccion-thyssen-2026-6-vinos-con-etiquetas-de-arte-2102716",
-  "https://www.chollometro.com/ofertas/auriculares-de-diadema-sennheiser-hd-450-bt-negros-bluetooth-con-cancelacion-2102715",
-  "https://www.chollometro.com/ofertas/haribo-vampire-sour-34-bolsas-de-175-g-2102714",
-  "https://www.chollometro.com/ofertas/haribo-crazy-skeletties-34-bolsas-de-160-g-2102713",
-  "https://www.chollometro.com/ofertas/garbanzos-cocidos-extra-celorrio-pack-de-24-400-g-2102711",
-  "https://www.chollometro.com/ofertas/tomate-entero-pelado-celorrio-pack-de-12-390-g-2102709",
   "https://www.chollometro.com/ofertas/barilla-spaghetti-no-5-pack-de-24-500-g-2102708",
   "https://www.chollometro.com/ofertas/cesar-guiso-campestre-de-pollo-y-verduras-14-150-g-2102706",
   "https://www.chollometro.com/ofertas/auriculares-de-boton-sennheiser-cx-true-wireless-bluetooth-negros-2102705",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/qudelix-q5k-plus-reference-bluetooth-headphone-amplifier-dac-parametric-eq-bluetooth-62-es9219-35mm-44mm-rechargeable-5056295",
   "https://www.hotukdeals.com/deals/ansio-icicle-outdoor-christmas-lights-760-led-26m-cool-white-83ft-icicle-lights-outdoor-indoor-ps3195-at-amazon-5056292",
   "https://www.hotukdeals.com/deals/lego-technic-42213-ford-bronco-suv-bricks-5056294",
-  "https://www.hotukdeals.com/deals/final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-5056293"
+  "https://www.hotukdeals.com/deals/final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-5056293",
+  "https://www.dealabs.com/bons-plans/manette-ps5-sony-dualsense-chroma-pearl-3478573",
+  "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
+  "https://www.chollometro.com/ofertas/lexibook-altavoz-karaoke-bluetooth-luminoso-con-microfono-disney-stitch-angel-2103323",
+  "https://www.chollometro.com/ofertas/melitta-solo-cafeteras-superautomaticas-pure-black-2103322",
+  "https://www.chollometro.com/ofertas/mochila-de-viaje-ciclismo-38-l-rockrider-xc-race-38-litros-2103320",
+  "https://www.chollometro.com/ofertas/teclado-mecanico-gaming-a61k-con-retroiluminacion-nuevos-usuarios-2103324"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796394042.4703186,
-  "ebay": 1796393726.942146
+  "ebay": 1796394648.6116667
  },
  "ebay_seen": {
   "187110721591": 139.1,
