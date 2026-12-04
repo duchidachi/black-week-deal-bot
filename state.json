@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/9070-xt-xfx-swift-white-3477868",
-  "https://www.dealabs.com/bons-plans/nike-acg-pegasus-chaussures-de-trail-pour-homme-ho26-du-40-au-46-3477869",
   "https://www.dealabs.com/bons-plans/between-horizons-lacuna-bundle-3477867",
   "https://www.chollometro.com/ofertas/funko-pop-movies-masters-of-the-universe-he-man-2102061",
   "https://www.chollometro.com/ofertas/luces-solares-led-exterior-jardin-2102060",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/robotime-puzzle-3d-bois-adulte-globe-lumineux-rotatif-automatique-avec-led-maquette-en-bois-mecaniquerotation-automatique-3478214",
   "https://www.hotukdeals.com/deals/sony-wh-1000xm6-headphomes-5055895",
   "https://www.hotukdeals.com/deals/crocs-crocband-flip-flop-unisex-leisure-shoes-various-colours-and-sizes-for-men-and-women-5055894",
-  "https://www.hotukdeals.com/deals/crocs-crocband-gum-clog-unisex-various-colours-5055896"
+  "https://www.hotukdeals.com/deals/crocs-crocband-gum-clog-unisex-various-colours-5055896",
+  "https://www.mydealz.de/deals/mcdonalds-adventskalendar-250-extra-punkte-2888765",
+  "https://www.hotukdeals.com/deals/nivea-derma-skin-clear-chemical-exfoliator-40ml-liquid-exfoliator-made-with-salicylic-acid-glycolic-acid-and-niacinamide-pack-of-2-5055897"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796346757.0675921,
-  "ebay": 1796347496.3380792
+  "ebay": 1796348424.1411586
  },
  "ebay_seen": {
   "187110721591": 139.1,
