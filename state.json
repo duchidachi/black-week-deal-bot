@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/carte-leclerc-jusqua-140eur-en-tickets-eleclerc-sur-les-pneus-goodyear-exclu-web-750eur-a-35eur-par-pneu-selon-taille-16-a-19-3477874",
   "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
   "https://www.chollometro.com/ofertas/bici-lapierre-xrm-69-naranja-2102069",
   "https://www.chollometro.com/ofertas/hs-old-spice-captain-champu-anticaspa-800ml-actua-desde-el-primer-lavado-hasta-100-de-proteccion-contra-la-caspa-fragancia-duradera-2102068",
@@ -1558,7 +1557,8 @@
   "https://www.preisjaeger.at/deals/boss-boxer-trunk-690-statt-4290-373925",
   "https://www.mydealz.de/deals/atomic-kitten-right-now-25th-anniversary-black-edition-vinyl-2888772",
   "https://www.hotukdeals.com/deals/2-x-dewalt-18v-4ah-li-ion-battery-dcb182-xj-w-auto-discount-ps6570-w-bq-club-signup-free-cc-bq-club-members-5055906",
-  "https://www.hotukdeals.com/deals/15-off-ps15-on-thursdays-fridays-saturdays-5055905"
+  "https://www.hotukdeals.com/deals/15-off-ps15-on-thursdays-fridays-saturdays-5055905",
+  "https://www.hotukdeals.com/deals/cadbury-heroes-roses-475g-quality-street-525g-lidl-plus-price-5055907"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796352735.0442543,
-  "ebay": 1796352415.539994
+  "ebay": 1796353471.5084372
  },
  "ebay_seen": {
   "187110721591": 139.1,
