@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sb-luning-pokemon-ultra-premium-kollektion-tag-oder-nacht-ordner-kollention-30-jahre-2889036",
-  "https://www.mydealz.de/deals/naruto-x-boruto-ultimate-ninja-storm-connections-ps5-playstation-5-anime-kampfspiel-physisch-fur-1998-eur-inkl-versand-amazonit-2889040",
-  "https://www.mydealz.de/deals/simde-5g-allnet-flat-mit-20-gb-ab-699eur-monatlich-2889039",
-  "https://www.mydealz.de/deals/puma-core-sportswear-jogginghose-in-4-farben-fur-25eur-statt-50eur-2889038",
-  "https://www.mydealz.de/deals/one-piece-pirate-warriors-4-ps5-playstation-5-action-physisch-fur-2674-eur-inkl-versand-amazonfr-2889037",
-  "https://www.preisjaeger.at/deals/mpreis-minus-25-sticker-wichtelsammelbonus-373944",
-  "https://www.dealabs.com/bons-plans/disque-ssd-fanxiang-s101q-25-pouces-sata-256-go-3478475",
-  "https://www.chollometro.com/ofertas/2x1-zapatillas-de-running-2103166",
   "https://www.chollometro.com/ofertas/robot-aspirador-cecotec-conga-2499-ultra-home-advanced-2103170",
   "https://www.chollometro.com/ofertas/bully-scholarship-edition-steamdeck-compatible-2103168",
   "https://www.chollometro.com/ofertas/zapatillas-nb-de-piel-vuelta-80-violeta-2103165",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/ecran-pc-gamer-aoc-238-fhd-180hz-ips-05-ms-hdr10-adaptive-sync-3478854",
   "https://www.dealabs.com/bons-plans/dji-osmo-nano-standard-64-go-3478853",
   "https://www.hotukdeals.com/deals/atari-50-the-anniversary-celebration-pc-steam-sold-by-hogames-w-code-5056565",
-  "https://www.hotukdeals.com/deals/blantons-original-single-barrel-5056564"
+  "https://www.hotukdeals.com/deals/blantons-original-single-barrel-5056564",
+  "https://www.dealabs.com/bons-plans/carte-graphique-nvidia-msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-nvidia-16-go-gddr7-3478857",
+  "https://www.dealabs.com/bons-plans/steelseries-apex-pro-tkl-gen-3-commutateurs-magnetiques-analogiques-omnipoint-30-3478856",
+  "https://www.dealabs.com/bons-plans/cafetiere-a-dosettes-philips-lm951220-lor-barista-absolu-noire-grise-ou-blanche-via-odr-3478855",
+  "https://www.chollometro.com/ofertas/los-inmortales-highlander-blu-ray-2103696",
+  "https://www.chollometro.com/ofertas/adidas-womens-chaqueta-impermeable-terrex-multi-25-layer-climaproof-2103695",
+  "https://nl.pepper.com/aanbiedingen/gratis-candlebags-max-2-stuks-gratis-thuisbezorgd-van-dela-431033",
+  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-tmnt-shredders-revenge-ultimate-edition-pc-steam-steam-deck-sold-by-alien-games-w-code-5056567",
+  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-tmnt-splintered-fate-pc-steam-steam-deck-sold-by-game-garden-w-code-5056566"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796424467.1009877,
-  "ebay": 1796424149.6491156
+  "ebay": 1796425211.6720471
  },
  "ebay_seen": {
   "187110721591": 139.1,
