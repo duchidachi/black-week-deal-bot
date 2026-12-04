@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pepsi-max-caffeine-free-cola-330ml-can-24-pack-5055973",
-  "https://www.hotukdeals.com/deals/lego-super-mario-game-boy-model-kit-for-adults-72046-5055972",
-  "https://www.hotukdeals.com/deals/juice-supermax-225w-30000mah-portable-power-bank-black-free-cc-5055971",
-  "https://www.hotukdeals.com/deals/dewalt-dxv20ph-corded-wet-dry-vacuum-20l-3-years-guarantee-ps40-w-new-sign-up-bq-club-members-free-cc-5055965",
-  "https://www.mydealz.de/deals/brennenstuhl-garant-s-4-kabeltrommel-stahl-h05rrf3g-15-4-buchsen-25m-ip44-2888825",
-  "https://www.mydealz.de/deals/music-studio-7-ls70h-wifi-bluetooth-speaker-schwarz-oder-weiss-2888823",
-  "https://www.dealabs.com/bons-plans/lampe-stitch-veilleuse-enfant-16-couleurs-led-avec-minuterie-3478262",
-  "https://www.chollometro.com/ofertas/dekit-grupo-rimobel-aran-mesa-de-comedor-melamina-nordic-75x140x90-cm-2102777",
   "https://www.chollometro.com/ofertas/pepe-jeans-taylor-break-m-sneak-hombre-algunas-tallas-455-por-20eur-2102776",
   "https://www.chollometro.com/ofertas/cecotec-freego-wash-twice-spray-2102775",
   "https://nl.pepper.com/aanbiedingen/makita-xgt-40v-invalzaag-sp001gz03-met-hornbach-lpg-430918",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/smart-watch-for-men-women-answermake-call185-smartwatch-5056339",
   "https://www.hotukdeals.com/deals/clairefontaine-5835c-pack-of-20-self-adhesive-envelopes-format-dl-11x22cm-120gsm-colour-black-invitation-events-correspondence-pollen-5056338",
   "https://www.hotukdeals.com/deals/hybrid-active-noise-cancelling-bluetooth-headphonesbluetooth-60-over-ear-wireless-headphones-5056337",
-  "https://www.hotukdeals.com/deals/tapo-d210-doorbell-camera-wireless-2k-3mp-ultra-clear-doorbell-camera-battery-video-doorbell-wireless-ring-chime-include-voucher-price-5056336"
+  "https://www.hotukdeals.com/deals/tapo-d210-doorbell-camera-wireless-2k-3mp-ultra-clear-doorbell-camera-battery-video-doorbell-wireless-ring-chime-include-voucher-price-5056336",
+  "https://www.mydealz.de/deals/flaconiparfumdreamscb-yves-saint-laurent-y-iced-cologne-eau-de-toilette-intense-100ml-o-60ml-5027eur-4377eur-neuer-2026-flanker-2889154",
+  "https://www.dealabs.com/bons-plans/two-point-campus-avec-50-cagnotte-carte-3478613",
+  "https://www.dealabs.com/bons-plans/lot-de-2-coffrets-makita-b-36192-48-pieces-forets-douilles-embouts-et-porte-embout-magnetique-3478612",
+  "https://www.dealabs.com/bons-plans/evoland-2-gratuit-sur-pc-dematerialise-steam-3478610",
+  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-lefant-m330-pro-3-en-1-5000-pa-vendeur-tiers-3478609",
+  "https://www.hotukdeals.com/deals/assassins-creed-shadows-claws-of-awaji-expansion-xboxpc-5056342",
+  "https://www.hotukdeals.com/deals/tesco-finest-tortilla-chips-chilli-salsa-roja-150g-5056341",
+  "https://www.hotukdeals.com/deals/ansio-christmas-tree-lights-500-led-125m41ft-cool-white-5056340"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796397729.6390083,
-  "ebay": 1796397414.9249885
+  "ebay": 1796398335.2557578
  },
  "ebay_seen": {
   "187110721591": 139.1,
