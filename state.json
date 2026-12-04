@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/trefl-marvel-across-the-comic-universe-legpuzzel-9000-stukjes-430970",
-  "https://www.hotukdeals.com/deals/terra-delyssa-organic-extra-virgin-olive-oil-2-x-1l-costco-grocery-delivery-5056147",
-  "https://www.hotukdeals.com/deals/50-off-selected-christmas-jumpers-18-styles-men-women-children-prices-from-ps450-cc-ps199-5056146",
-  "https://www.hotukdeals.com/deals/anker-solix-c300x-portable-power-station-100w-solar-panel-5056145",
-  "https://www.hotukdeals.com/deals/gothic-classic-playstation-5-ps5-5056144",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-s25-with-galaxy-ai12-gb-256-gb-50-mp-camera-silver-5056143",
   "https://www.hotukdeals.com/deals/new-balance-520v9-fresh-foam-mens-running-shoes-wcode-5056142",
   "https://www.mydealz.de/deals/bspicksport-adidas-herren-sneaker-run-84-fur-3999eur-auch-bei-picksport-versand-2889007",
   "https://www.mydealz.de/deals/saugroboter-ecovacs-deebot-x2-combo-blackweek-deal-2889006",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/huevo-de-dragon-iluminado-de-casa-de-dragones-rp-minis-2103643",
   "https://www.chollometro.com/ofertas/freidora-ninja-as101eugy-57l23l-cristal-2103640",
   "https://www.chollometro.com/ofertas/brooks-caldera-8-para-mujer-en-color-negro-y-blanco-2103639",
-  "https://www.hotukdeals.com/deals/the-best-of-dave-allen-dvd-used-5056532"
+  "https://www.hotukdeals.com/deals/the-best-of-dave-allen-dvd-used-5056532",
+  "https://www.mydealz.de/deals/sonos-five-wlan-speaker-five-white-2889345",
+  "https://www.mydealz.de/deals/amazon-sonos-sub-mini-in-schwarz-durch-coupon-2889344",
+  "https://www.mydealz.de/deals/google-tv-streamer-homatics-box-r-4k-plus-2889343",
+  "https://www.dealabs.com/bons-plans/eau-de-parfum-boss-bottled-infinite-100-ml-3478820",
+  "https://www.dealabs.com/bons-plans/air-fryer-ninja-foodi-flex-104l-7-en-1-bleu-nuit-3478819",
+  "https://www.hotukdeals.com/vouchers/oxfam-online-store-free-delivery-this-weekend-normally-ps395-5056534"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796418506.8165586,
-  "ebay": 1796418189.7601402
+  "ebay": 1796419256.0022752
  },
  "ebay_seen": {
   "187110721591": 139.1,
