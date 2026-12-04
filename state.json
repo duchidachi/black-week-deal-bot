@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aeg-warmepumpentrockner-tr9w75790-2888516",
-  "https://www.mydealz.de/deals/koorui-27-zoll-gaming-monitor-180hz-ips-fhd-flacher-pc-bildschirm-g2711v-prime-2888515",
-  "https://www.mydealz.de/deals/ferienvilla-in-der-normandie-ubernachtung-im-holzferienhaus-priv-pool-in-den-waldern-frankreichs-6-pers-2871734",
-  "https://www.preisjaeger.at/deals/bilaabilla-monster-ab-4-dosen-084eur-373811",
-  "https://www.preisjaeger.at/deals/hofer-30-auf-alle-zwiebeln-kartoffeln-und-wurzelgemuse-alle-sorten-und-packungsgrossen-373728",
   "https://www.dealabs.com/bons-plans/beurre-doux-de-normandie-elle-vire-2-plaquettes-de-250g-3477889",
   "https://www.dealabs.com/bons-plans/voyage-majorque-baleares-a-partir-de-4-jours-3-nuits-debut-mai-2027-3477888",
   "https://www.chollometro.com/ofertas/skechers-uno-stand-on-air-zapatillasmujer-2102083",
@@ -1558,7 +1553,12 @@
   "https://www.dealabs.com/bons-plans/belgique-pays-bas-xfx-swift-amd-radeon-rx-9070-gre-3478228",
   "https://www.mydealz.de/deals/amazon-kindle-franklin-academy-episode-1-zeitmagie-abgeschlossene-handlung-fantasy-12-17-jahre-ebook-442100-bew-2836609",
   "https://www.mydealz.de/deals/tim-burton-8-filme-set-inkl-mars-attacks-batman-pee-wee-ua-4k-uhd-hd-digital-at-amazon-video-2888779",
-  "https://www.mydealz.de/deals/best-secret-on-running-sammeldeal-cloudrunner-3-cloudpulse-2-cloudsurfer-2-cloudmonster-2-3-grossen-bis-48-7680eur-96eur-2888778"
+  "https://www.mydealz.de/deals/best-secret-on-running-sammeldeal-cloudrunner-3-cloudpulse-2-cloudsurfer-2-cloudmonster-2-3-grossen-bis-48-7680eur-96eur-2888778",
+  "https://www.mydealz.de/deals/cb-deal-adidas-trefoil-essentials-shirt-schwarz-weiss-100-baumwolle-gesticktes-logo-xs-m-2888780",
+  "https://www.hotukdeals.com/deals/the-elder-scrolls-v-skyrim-anniversary-edition-nintendo-switch-2-code-in-box-5055934",
+  "https://www.hotukdeals.com/deals/the-elder-scrolls-v-skyrim-anniversary-edition-nintendo-switch-2-game-free-cc-5055933",
+  "https://www.hotukdeals.com/deals/marvel-cosmic-invasion-nintendo-switch-free-cc-5055932",
+  "https://www.hotukdeals.com/deals/einhell-18v-125mm-li-ion-power-x-change-brushed-cordless-random-orbit-sander-free-18v-25ah-li-ion-battery-and-charger-when-bought-together-5055931"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796360659.817644,
-  "ebay": 1796360340.638308
+  "ebay": 1796361386.1919918
  },
  "ebay_seen": {
   "187110721591": 139.1,
