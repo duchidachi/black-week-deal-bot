@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bolso-hobo-crossover-mandarina-duck-md20-hobo-md-20-mujer-2103109",
-  "https://www.hotukdeals.com/deals/habitat-6ft-mixed-cashmere-christmas-tree-free-cc-5056165",
-  "https://www.hotukdeals.com/vouchers/christmas-wishlist-sale-codes-selected-items-5056164",
-  "https://www.mydealz.de/deals/ab-712-anker-solix-bp2700-erweiterungsakku-2688wh-lifepo4-ip65-stapelbar-kompatibel-zu-solarbank-3-pro-aliexpress-weihnachts-sale-2889031",
   "https://www.mydealz.de/deals/witt-weiden-bei-limango-ab-499-eur-steppwesten-ab-1199-eur-steppjacken-ab-1299-eur-pullover-ab-699-eur-mehr-vsk-2889030",
   "https://www.mydealz.de/deals/imou-6x-smarter-rauchmelder-zsm1-matter-kompatibel-en14604-zertifiziert-2889029",
   "https://www.mydealz.de/deals/netflix-serie-squid-game-young-hee-puppenspiel-rotes-grunes-licht-elektronische-puppe-mit-bewegungssensoren-leuchtenden-augen-prime-2889028",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/milka-cake-choc-bizcocho-con-pepitas-y-relleno-de-chocolate-350g-2103670",
   "https://nl.pepper.com/aanbiedingen/keukentrap-431030",
   "https://www.hotukdeals.com/deals/apple-airpods-pro-3-5056544",
-  "https://www.hotukdeals.com/deals/apple-macbook-neo-2026-13in-a18-pro-8gb-256gb-ps749-for-512gb-5056543"
+  "https://www.hotukdeals.com/deals/apple-macbook-neo-2026-13in-a18-pro-8gb-256gb-ps749-for-512gb-5056543",
+  "https://www.mydealz.de/deals/netto-marken-discount-jack-daniels-gentleman-jack-tennessee-whiskey-07l-40-vol-inkl-gratis-glas-fur-1999eur-2889369",
+  "https://www.dealabs.com/bons-plans/lego-super-heroes-dc-67012-couverture-dc-comics-le-joker-67012-3478839",
+  "https://www.dealabs.com/bons-plans/carte-graphique-palit-infinity-3-rtx-5080-16go-3478838",
+  "https://www.hotukdeals.com/deals/5g-router-zyxel-nr5103e-wi-fi-6-unlocked-white-excellent-refurbished-sold-by-red-rock-uk-ltd-wcode-5056545"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796420501.0267935,
-  "ebay": 1796421251.2024426
+  "ebay": 1796422177.751784
  },
  "ebay_seen": {
   "187110721591": 139.1,
