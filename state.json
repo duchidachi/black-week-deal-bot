@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/puma-carina-street-sneakers-dames-witgoud-maat-355-tm-425-430803",
-  "https://www.hotukdeals.com/deals/philips-replacement-shaver-blades-series-1000-3000-electric-shavers-sh3050-5055530",
   "https://www.hotukdeals.com/deals/sour-patch-kids-assortment-soft-chewy-sour-then-sweet-candies-350-g-amazon-fresh-selected-locations-5055529",
   "https://www.hotukdeals.com/deals/olaplex-no-4-bond-maintenance-shampoo-no-5-conditioner-twin-2-x-1000ml-5055528",
   "https://www.hotukdeals.com/deals/star-wars-dark-forces-ps5-5055527",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/sekonda-1575-blue-dial-leather-strap-watch-w31272-5055910",
   "https://www.preisjaeger.at/deals/mediamarkt-online-abverkauf-10-bei-vielen-online-sale-artikeln-im-online-shop-und-in-der-app-mymediamarkt-erforderlich-373926",
   "https://www.hotukdeals.com/deals/einhell-1800w-240v-210mm-corded-sliding-mitre-saw-tc-sm-21311-dua-w-auto-discount-ps72-w-bq-signup-members-free-cc-select-areas-5055911",
-  "https://www.hotukdeals.com/deals/wwe-elite-collection-cody-rhodes-action-figure-jey-uso-the-rock-knuckle-crunchers-wrestlemania-3-figure-set-ps1250-free-cc-5055912"
+  "https://www.hotukdeals.com/deals/wwe-elite-collection-cody-rhodes-action-figure-jey-uso-the-rock-knuckle-crunchers-wrestlemania-3-figure-set-ps1250-free-cc-5055912",
+  "https://www.hotukdeals.com/deals/toy-clearance-bluey-citycat-boat-playset-ps8-play-doh-rainbow-set-w-8-tubs-ps10-thomas-friends-controlled-train-ps1233-more-free-cc-5055914",
+  "https://www.hotukdeals.com/deals/ashfields-xl-21-day-matured-beef-joint-18-32-kg-price-per-kg-5055913"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796354719.6781235,
-  "ebay": 1796355456.1905208
+  "ebay": 1796356385.8747723
  },
  "ebay_seen": {
   "187110721591": 139.1,
