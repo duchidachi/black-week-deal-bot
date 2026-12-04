@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/picksport-urban-classics-herren-long-puffer-coat-tb8705-schwarz-mit-kapuze-2889019",
-  "https://www.preisjaeger.at/deals/dakine-rucksack-365-pack-21l-373962",
-  "https://www.dealabs.com/bons-plans/trousse-the-ritual-of-sakura-3478454",
-  "https://www.hotukdeals.com/deals/hisense-fc506n1swe-500l-high-capacity-chest-freezer-e-rated-in-white-5-year-warranty-suitabe-for-outbuildings-discount-at-checkout-5056163",
-  "https://www.hotukdeals.com/deals/denon-d-m41dab-dabdabfmcd-bluetooth-micro-system-with-speakers-2x30w-subwoofer-preout-2x-optical-input-black-or-silver-5056162",
-  "https://www.hotukdeals.com/deals/robinsons-apple-blackcurrant-no-added-sugar-squash-1l-bottle-x-6-bottles-6l-total-ps540-ss-ps478-max-spend-save-5056161",
-  "https://www.hotukdeals.com/deals/thermalright-assassin-king-120-se-white-argb-cpu-air-cooler-at-thermalrighteurfba-5056160",
-  "https://www.hotukdeals.com/deals/shades-by-niko-sour-ultimate-vibes-150g-sweets-10p-at-sainsburys-instore-5056154",
-  "https://www.mydealz.de/deals/joybuy-hoover-multiwash-hmqd-410cbl9-84-3-trommel-waschmaschine-1011-kg-direktantrieb-autodose-activesteam-aquastop-eek-a-2889027",
-  "https://www.mydealz.de/deals/ab-712-xiaomi-redmi-note-15-pro-5g-8256-gb-683-amoled-200mp-snapdragon-7s-gen-4-smartphone-aliexpress-weihnachts-sale-2889026",
-  "https://www.mydealz.de/deals/amazon-basics-aa-akkus-2400-mah-16er-pack-nimh-vorgeladen-078-eur-pro-stuck-spar-abo-prime-2889025",
-  "https://www.mydealz.de/deals/hotel-berlin-schoneberg-4-artim-hotel-zbb-3-nachte-inkl-fruhstuck-fur-2-personen-ab-270eur-2889023",
   "https://www.mydealz.de/deals/kwk-bleap-35eur-pramie-fur-den-werber-plastikkarte-personalisiert-2889018",
   "https://www.dealabs.com/bons-plans/makita-ensemble-de-mallettes-de-rangement-mbox-numeros-1-2-3-et-4-3478463",
   "https://www.dealabs.com/bons-plans/club-lookea-playa-djerba-tunisie-3478462",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/orbea-rise-h30-ebike-2103654",
   "https://www.chollometro.com/ofertas/jata-hogar-opc4-olla-a-presion-clasica-expres-4-l-2103652",
   "https://www.chollometro.com/ofertas/converse-sneakers-altas-ctas-hi-cuero-plena-flor-tallas-36-365-375-2103651",
-  "https://www.hotukdeals.com/deals/boots-led-face-mask-5056538"
+  "https://www.hotukdeals.com/deals/boots-led-face-mask-5056538",
+  "https://www.mydealz.de/deals/spirit-of-yorkshire-filey-bay-port-finish-batch-1-whisky-07l-46-spar-abo-2889365",
+  "https://www.mydealz.de/deals/kostenlose-3x-boxershorts-oder-bh-slip-inkl-versand-ohne-extra-kosten-2889364",
+  "https://www.mydealz.de/deals/lego-fortnite-77071-vorratslama-691-teile-fur-1999-eur-versand-vgp-2999-eur-2889363",
+  "https://www.mydealz.de/deals/philips-ambilight-tv-65pqs850112-65-zoll-4k-qled-smart-tv-2026-2889362",
+  "https://www.preisjaeger.at/deals/arctic-liquid-freezer-iii-280-a-rgb-white-cpu-wasserkuhler-amd-intel-pc-kuhler-373010",
+  "https://www.chollometro.com/ofertas/nivea-cellular-expert-filler-crema-de-noche-antiedadefecto-relleno-acido-hialuronico-noche-2103669",
+  "https://www.chollometro.com/ofertas/pepsi-cherry-zero-azucar-2103668",
+  "https://www.chollometro.com/ofertas/astro-bot-botella-de-agua-de-metal-botella-de-acero-inoxidable-de-500-ml-2103667",
+  "https://www.chollometro.com/ofertas/dispensador-de-comida-y-agua-para-mascotas-rojeco-2-en-1-wifi-blanco-2103666",
+  "https://www.chollometro.com/ofertas/zapatillas-de-baloncesto-hombre-adidas-own-the-game-3-tallas-44-23-47-13-y-49-13-2103665",
+  "https://www.hotukdeals.com/deals/oral-b-io2-electric-toothbrush-christmas-edition-black-4-brush-headstravel-case-5056540",
+  "https://www.hotukdeals.com/deals/ten-years-to-save-the-west-lessons-from-the-only-conservative-in-the-room-by-liz-truss-5056539"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796420501.0267935,
-  "ebay": 1796420183.3309634
+  "ebay": 1796421251.2024426
  },
  "ebay_seen": {
   "187110721591": 139.1,
