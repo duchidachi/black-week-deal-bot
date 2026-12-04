@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/ecran-pc-24-hkc-b2422f-qhd-2560-1440-ips-100hz-99-srgb-1x-port-usb-c-power-delivery-65w-3477839",
-  "https://www.chollometro.com/ofertas/playboy-wham-glam-perfume-for-women-eau-de-toilette-100-ml-fragrance-2102022",
-  "https://www.chollometro.com/ofertas/ciarra-purificador-de-agua-osmosis-inversa-agua-caliente-sin-instalacion-2102020",
-  "https://www.chollometro.com/ofertas/casio-ae-1600h-8bvef-digitaluhr-fur-herren-2102019",
   "https://www.chollometro.com/ofertas/bolso-de-mano-cartera-michael-kors-jet-set-medium-top-zip-convertible-wristlet-vanillaacorn-monograma-mk-piel-ultimas-unidades-2102017",
   "https://www.chollometro.com/ofertas/jennifer-lopez-live-eau-de-parfum-spray-100ml-fine-fragrance-from-an-approved-stockist-2102016",
   "https://www.hotukdeals.com/deals/echo-dot-max-graphite-with-alexa-early-access-upgrade-offer-without-having-to-return-device-selected-accounts-5055503",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/calvin-klein-ss-monologo-baby-rib-mini-dress-lv047f241g-vestidos-mujer-2102632",
   "https://www.chollometro.com/ofertas/auriculares-deportivos-sennheiser-cx-200-sport-true-wireless-sennheiser-2102631",
   "https://www.chollometro.com/ofertas/desigual-silviboho-dress-mujer-pack-de-1-2102629",
-  "https://nl.pepper.com/aanbiedingen/2-whopper-430901"
+  "https://nl.pepper.com/aanbiedingen/2-whopper-430901",
+  "https://www.dealabs.com/bons-plans/maillot-de-bain-1-piece-natation-femme-decathlon-kelly-kakior-3478199",
+  "https://www.dealabs.com/bons-plans/lego-technic-42232-megacar-sadairs-spear-de-koenigsegg-3478198",
+  "https://www.dealabs.com/bons-plans/pc-portable-gamer-gigabyte-aero-x16-ryzen-9-rtx-5060-16-go-1-to-3478197",
+  "https://www.dealabs.com/bons-plans/canon-pack-eos-r50-rf-s-18-45mm-f45-63-is-stm-micro-trepied-telecommande-carte-sd-chargeur-3478196"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796340790.2167933,
-  "ebay": 1796341542.5180764
+  "ebay": 1796342469.2021954
  },
  "ebay_seen": {
   "187110721591": 139.1,
