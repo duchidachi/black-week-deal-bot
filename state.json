@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T20:04:06+00:00"
+   "checked": "2026-12-04T20:35:55+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T20:02:56+00:00"
+   "checked": "2026-12-04T20:37:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T20:02:24+00:00"
+   "checked": "2026-12-04T20:36:14+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T20:03:14+00:00"
+   "checked": "2026-12-04T20:36:29+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-04T20:02:38+00:00"
+   "checked": "2026-12-04T20:37:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T20:03:52+00:00"
+   "checked": "2026-12-04T20:37:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T20:04:20+00:00"
+   "checked": "2026-12-04T20:35:35+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/soliver-wohndecke-doublesoft-150200-cm-2-kissenhullen-gratis-viele-farben-otto-up-2888979",
-  "https://www.dealabs.com/bons-plans/thief-bundle-3478429",
-  "https://www.dealabs.com/bons-plans/pc-portable-omen-16-am0095nf-16-wqxga-ips-3ms-ryzen-9-8940hx-rtx-5070-24go-ddr5-1to-3478428",
-  "https://www.dealabs.com/bons-plans/deck-commander-magic-the-gathering-marvel-super-heroes-gloire-a-fatalis-3478427",
-  "https://www.chollometro.com/ofertas/polly-pocket-estuche-2-en-1-diversion-con-conejitos-2103053",
-  "https://www.chollometro.com/ofertas/cargadores-acciona-20-en-1a-recarga-2103052",
-  "https://www.chollometro.com/ofertas/puma-chaqueta-minicats-para-bebes-y-ninos-pequenos-chaqueta-de-invierno-2103051",
-  "https://www.chollometro.com/ofertas/corbero-lavadora-carga-frontal-clt80514vin-8-kg-1400-rpm-inverter-16-programas-vapor-antialergica-inicio-diferido-2103050",
-  "https://www.chollometro.com/ofertas/puma-chaqueta-de-presentacion-puma-teamliga-varios-colores-2103047",
-  "https://www.hotukdeals.com/deals/httpswwwtescocomshopen-gbproducts296461559-5056126",
-  "https://www.hotukdeals.com/deals/wd-5tb-elements-ae-portable-external-hard-drive-usb-32-gen-1-wvoucher-5056125",
-  "https://www.hotukdeals.com/deals/gylefy-2m-christmas-tree-lights-for-indoor-outdoor-decorations-warm-white-5056124",
   "https://www.hotukdeals.com/deals/metro-exodus-gold-edition-pcsteam-5056123",
   "https://www.mydealz.de/deals/ifixit-pro-tech-go-toolkit-47-teilig-fur-2990eur-alternate-mit-wero-2888985",
   "https://www.mydealz.de/deals/salzburg-im-advent-stylisches-hotel-inkl-fruhstuck-parkplatz-fur-nur-89-eur-zu-zweit-2888984",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/membre-ca-recevez-10eur-en-bon-dachat-pour-lachat-dune-carte-cadeaux-de-50eur-ca-en-magasin-3478789",
   "https://nl.pepper.com/aanbiedingen/be-only-mediamarkt-tony-hawk-34-nintendo-switch-1-2-versie-431024",
   "https://www.hotukdeals.com/deals/hypershell-x-pro-s-exoskeleton-black-5056519",
-  "https://www.hotukdeals.com/deals/paco-rabanne-one-million-parfum-vapo-200ml-5056518"
+  "https://www.hotukdeals.com/deals/paco-rabanne-one-million-parfum-vapo-200ml-5056518",
+  "https://www.mydealz.de/deals/aldi-sud-ambiano-barber-rasierer-haarschneider-akku-usb-c-led-display-schwarzgold-2889313",
+  "https://www.dealabs.com/bons-plans/casque-bluetooth-jbl-live-680nc-reduction-de-bruit-adaptative-bluetooth-60-hi-res-audio-autonomie-80-h-multipoint-noir-3478795",
+  "https://www.dealabs.com/bons-plans/coffret-cle-a-cliquet-carre-14-douilles-6-pans-5-14mm-et-embouts-norauto-34-pieces-3478794",
+  "https://www.dealabs.com/bons-plans/casque-gaming-filaire-jbl-quantum-250-son-spatial-jbl-quantum-micro-a-reduction-de-bruit-3478793",
+  "https://www.dealabs.com/bons-plans/veste-de-pluie-homme-puffit-stm-tex-impermeable-multipoches-4-coloris-tailles-s-a-xxl-puffitcom-3478788",
+  "https://www.chollometro.com/ofertas/devir-dragonkeepers-juego-de-mesa-juego-de-mesa-familiar-cria-dragones-2103621",
+  "https://www.chollometro.com/ofertas/tapo-t110-sensor-inteligente-de-contacto-para-puertas-y-ventanas-app-automatizaciones-inteligentes-notificaciones-facil-instalacion-2103620",
+  "https://www.chollometro.com/ofertas/reebok-reebok-prime-event-zapatillasunisex-adulto-color-verde-negro-beige-oferta-mas-tallas-2103618",
+  "https://www.chollometro.com/ofertas/rayhaan-elixir-eau-de-parfum-100-ml-2103617",
+  "https://www.hotukdeals.com/deals/xbox-series-x-1tb-digital-edition-console-5056522",
+  "https://www.hotukdeals.com/deals/from-season-1-uhd-tv-series-prime-video-to-buy-5056521",
+  "https://www.hotukdeals.com/deals/fanta-lon-2-litre-bottles-in-store-5056520"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796414529.2940955,
+  "geizhals": 1796416512.8429632,
   "ebay": 1796416197.2332807
  },
  "ebay_seen": {
