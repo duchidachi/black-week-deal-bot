@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/cocotte-ovale-en-fonte-staub-29-cm-42-l-noire-tous-feux-dont-induction-fabriquee-en-france-3477878",
-  "https://www.dealabs.com/bons-plans/lego-botanicals-40460-les-roses-3477876",
   "https://www.chollometro.com/ofertas/organizador-multifuncional-con-multiples-cubos-2102071",
   "https://nl.pepper.com/aanbiedingen/puma-carina-street-sneakers-dames-witgoud-maat-355-tm-425-430803",
   "https://www.hotukdeals.com/deals/philips-replacement-shaver-blades-series-1000-3000-electric-shavers-sh3050-5055530",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/a-jugglers-tale-ps4ps5-playstation-digital-usk-6-plattformer-ps-erforderlich-ohne-224eur-at-ps-store-2857327",
   "https://www.mydealz.de/deals/doom-64-ps4-playstation-digitaler-download-first-person-shooter-bethesda-at-ps-store-2860168",
   "https://www.mydealz.de/deals/turok-dinosaur-hunter-ps4ps5-playstation-usk-16-digital-atari-at-ps-store-2860165",
-  "https://www.hotukdeals.com/deals/sekonda-1575-blue-dial-leather-strap-watch-w31272-5055910"
+  "https://www.hotukdeals.com/deals/sekonda-1575-blue-dial-leather-strap-watch-w31272-5055910",
+  "https://www.preisjaeger.at/deals/mediamarkt-online-abverkauf-10-bei-vielen-online-sale-artikeln-im-online-shop-und-in-der-app-mymediamarkt-erforderlich-373926",
+  "https://www.hotukdeals.com/deals/einhell-1800w-240v-210mm-corded-sliding-mitre-saw-tc-sm-21311-dua-w-auto-discount-ps72-w-bq-signup-members-free-cc-select-areas-5055911"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796354719.6781235,
-  "ebay": 1796354400.3702054
+  "ebay": 1796355456.1905208
  },
  "ebay_seen": {
   "187110721591": 139.1,
