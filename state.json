@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T03:59:15+00:00"
+   "checked": "2026-12-04T04:32:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T04:00:18+00:00"
+   "checked": "2026-12-04T04:32:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T03:58:46+00:00"
+   "checked": "2026-12-04T04:31:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T03:59:04+00:00"
+   "checked": "2026-12-04T04:32:31+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 496.9,
-   "checked": "2026-12-04T04:00:31+00:00"
+   "checked": "2026-12-04T04:32:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T03:59:49+00:00"
+   "checked": "2026-12-04T04:33:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T03:59:30+00:00"
+   "checked": "2026-12-04T04:33:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/hanseatic-bank-genialcard-visa-kreditkarte-50eur-bonus-dauerhaft-ohne-jahresgebuhr-im-ausland-gebuhrenfrei-bezahlen-bargeld-abheben-2888503",
-  "https://www.dealabs.com/bons-plans/pack-ps5-digitale-avec-2e-manette-et-station-de-charge-3477883",
-  "https://www.dealabs.com/bons-plans/sac-a-dos-the-north-face-borealis-classic-29l-asphalt-greyretro-oran-3477882",
   "https://www.dealabs.com/bons-plans/samsung-galaxy-s25-galaxy-ai-sans-contrat-android-12-go-de-ram-256-go-50-mp-4-couleurs-au-choix-3477879",
   "https://www.chollometro.com/ofertas/ravensburger-puzzle-1000-piezas-disney-vaiana-puzzle-adultos-14-70x50-cm-2102073",
   "https://www.chollometro.com/ofertas/ateroll-calefactor-bajo-consumo-1500-w-oscilacion-75-3-modos-modo-eco-de-ahorro-energetico-calefactor-silencioso-con-termostato-2102072",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/streets-of-rage-4-sur-pc-dematerialise-gog-sans-drm-3478225",
   "https://www.dealabs.com/bons-plans/call-of-duty-wwii-gold-edition-sur-ps4-et-ps5-dematerialise-3478224",
   "https://nl.pepper.com/aanbiedingen/27-acer-vero-b277-1920x1080-fhd-120hz-ips-430911",
-  "https://www.hotukdeals.com/deals/boss-bottled-infinite-eau-de-parfum-200ml-5055918"
+  "https://www.hotukdeals.com/deals/boss-bottled-infinite-eau-de-parfum-200ml-5055918",
+  "https://www.hotukdeals.com/deals/code-vein-2-ps5-free-cc-5055921",
+  "https://www.hotukdeals.com/deals/emporio-armani-stronger-with-you-spices-eau-de-parfum-100ml-5055920",
+  "https://www.hotukdeals.com/deals/tapo-c230-3k-5mp-pantilt-indoor-security-cctv-camera-sound-light-alarm-smart-ai-detection-360-view-night-vision-no-monthly-fee-5055919"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796356706.2805798,
+  "geizhals": 1796358685.9804265,
   "ebay": 1796358367.7703683
  },
  "ebay_seen": {
