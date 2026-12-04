@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T11:42:01+00:00"
+   "checked": "2026-12-04T12:13:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T11:40:33+00:00"
+   "checked": "2026-12-04T12:14:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T11:41:04+00:00"
+   "checked": "2026-12-04T12:13:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T11:40:17+00:00"
+   "checked": "2026-12-04T12:14:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 496.9,
-   "checked": "2026-12-04T11:40:48+00:00"
+   "checked": "2026-12-04T12:13:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T11:41:44+00:00"
+   "checked": "2026-12-04T12:13:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T11:40:00+00:00"
+   "checked": "2026-12-04T12:14:03+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/corporate-benefits-nintendo-eshop-card-95-rabatt-2888730",
-  "https://www.preisjaeger.at/deals/scuf-valor-pro-wireless-xbox-performance-controller-373919",
-  "https://www.dealabs.com/bons-plans/kit-solaire-plug-and-play-1030wc-biverre-wifi-integre-hoymiles-3478157",
-  "https://www.dealabs.com/bons-plans/fitbit-charge-6-porcelaine-argent-3478156",
-  "https://www.chollometro.com/ofertas/silla-de-escritorio-ridel-color-negro-2102574",
-  "https://www.hotukdeals.com/vouchers/extra-5-off-wcode-5055835",
-  "https://www.hotukdeals.com/deals/lego-star-wars-75454-imperial-remnant-at-at-with-int-4-in-app-promo-code-5055834",
-  "https://www.mydealz.de/deals/samsonite-x-boss-limited-edition-koffer-2888735",
   "https://www.dealabs.com/bons-plans/selection-de-baskets-nike-dunk-panda-en-cuir-ex-nike-dunk-high-retro-noir-et-blanc-du-36-au-495-3478158",
   "https://www.dealabs.com/bons-plans/34-en-bon-dachat-sur-tout-le-rayon-jouet-leclerc-sable-sur-sarthe-72300-samedi-5-decembre-3478147",
   "https://www.dealabs.com/bons-plans/boitier-pc-lian-li-lancool-217-noir-3478155",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/mr-wonderful-set-de-6-bolis-borrables-bo-bo-estuche-de-silicona-abeja-recogida-gratis-en-tienda-2103173",
   "https://www.chollometro.com/ofertas/skechers-uno-stand-on-air-zapatillas-hombre-precio-minimo-historico-muchas-tallas-disponibles-2103172",
   "https://nl.pepper.com/aanbiedingen/joybuy-tot-eur30-extra-korting-op-slimme-kerstdeals-430975",
-  "https://www.hotukdeals.com/deals/garmin-instinct-3-solar-45mm-rugged-gps-smartwatch-black-5056187"
+  "https://www.hotukdeals.com/deals/garmin-instinct-3-solar-45mm-rugged-gps-smartwatch-black-5056187",
+  "https://www.mydealz.de/deals/realtox-media-adventskalender-2889049",
+  "https://www.mydealz.de/deals/zeitschrift-mens-health-1j-55-eur-freebie-moglich-2889046",
+  "https://www.mydealz.de/deals/stanley-1913-quencher-h20-flowstate-trinkbecher-089l-azure-spulmaschinenfest-bpa-frei-prime-2889048",
+  "https://www.preisjaeger.at/deals/garmin-vivoactive-6-smartwatch-in-lunar-goldbone-schwarz-oder-grun-373964",
+  "https://www.dealabs.com/bons-plans/champagne-brut-prestige-demoiselle-vranken-75-cl-avec-etui-a-2552-eur-au-lieu-de-3190-eur-20-carrefour-3478480",
+  "https://www.dealabs.com/bons-plans/elizabeth-arden-5th-avenue-eau-de-parfum-femme-florale-spray-vaporisateur-3478481",
+  "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-ultrarun-5-tr-running-2103176",
+  "https://www.chollometro.com/ofertas/camiseta-i-love-90-teletexto-en-varios-colores-2103175"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796384379.820777,
+  "geizhals": 1796386372.001717,
   "ebay": 1796386057.0127544
  },
  "ebay_seen": {
