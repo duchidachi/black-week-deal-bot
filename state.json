@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pack-taladro-percutor-bosch-psb-750w-maletin-bosch-x-line-70-piezas-de-regalo-por-6999eur-recogida-gratis-2102084",
-  "https://nl.pepper.com/aanbiedingen/coleman-darwin-3-plus-tent-3-persoons-430841",
-  "https://www.hotukdeals.com/deals/primo-4-in-1-home-office-set-ps1499-ps375-handling-this-is-free-on-orders-over-ps2499-5055538",
   "https://www.hotukdeals.com/deals/samsung-odyssey-g5-ls27fg502s-27-qd-qled-180hz-gaming-monitor-5055537",
   "https://www.hotukdeals.com/deals/parkside-performance-cordless-impact-driver-set-5055535",
   "https://www.mydealz.de/deals/microsoft-xbox-wireless-controller-velocity-green-fur-3999eur-joybuy-2882229",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/mediamarkt-saturn-sonos-era-300-smart-speaker-dolby-atmos-6-treiber-wlan-bluetooth-airplay-2-trueplay-schwarz-oder-weiss-34999-eur-2888793",
   "https://www.mydealz.de/deals/muller-filiallieferung-cb-kosmos-exit-das-spiel-adventskalender-2026-das-versteckte-level-2888791",
   "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
-  "https://www.hotukdeals.com/deals/slayer-show-no-mercy-vinyl-lp-5055938"
+  "https://www.hotukdeals.com/deals/slayer-show-no-mercy-vinyl-lp-5055938",
+  "https://www.mydealz.de/deals/samsung-gq65s85h-65-oled-s85h-4k-120-hz-hdmi-21-g-syncfreesync-premium-dolby-atmos-fur-999-eur-amazon-2888795",
+  "https://www.mydealz.de/deals/fight-club-1999-uncut-fsk18-4k-blu-ray-imdb-88-brad-pitt-edward-norton-kultklub-bitte-nicht-kommentieren-regel-nr1-2888794",
+  "https://www.mydealz.de/deals/milan-spiele-firefly-das-spiel-10-jahre-sammler-edition-deutsch-2888792"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796362633.8004806,
-  "ebay": 1796362313.4975133
+  "ebay": 1796363369.6565318
  },
  "ebay_seen": {
   "187110721591": 139.1,
