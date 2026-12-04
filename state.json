@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/mr-wonderful-set-de-6-bolis-borrables-bo-bo-estuche-de-silicona-abeja-recogida-gratis-en-tienda-2103173",
-  "https://www.chollometro.com/ofertas/skechers-uno-stand-on-air-zapatillas-hombre-precio-minimo-historico-muchas-tallas-disponibles-2103172",
-  "https://nl.pepper.com/aanbiedingen/joybuy-tot-eur30-extra-korting-op-slimme-kerstdeals-430975",
-  "https://www.hotukdeals.com/deals/garmin-instinct-3-solar-45mm-rugged-gps-smartwatch-black-5056187",
-  "https://www.mydealz.de/deals/realtox-media-adventskalender-2889049",
-  "https://www.mydealz.de/deals/zeitschrift-mens-health-1j-55-eur-freebie-moglich-2889046",
-  "https://www.mydealz.de/deals/stanley-1913-quencher-h20-flowstate-trinkbecher-089l-azure-spulmaschinenfest-bpa-frei-prime-2889048",
-  "https://www.preisjaeger.at/deals/garmin-vivoactive-6-smartwatch-in-lunar-goldbone-schwarz-oder-grun-373964",
-  "https://www.dealabs.com/bons-plans/champagne-brut-prestige-demoiselle-vranken-75-cl-avec-etui-a-2552-eur-au-lieu-de-3190-eur-20-carrefour-3478480",
-  "https://www.dealabs.com/bons-plans/elizabeth-arden-5th-avenue-eau-de-parfum-femme-florale-spray-vaporisateur-3478481",
-  "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-ultrarun-5-tr-running-2103176",
-  "https://www.chollometro.com/ofertas/camiseta-i-love-90-teletexto-en-varios-colores-2103175",
   "https://www.mydealz.de/deals/edeka-breuninger-gutschein-karte-min50eur-750-extra-payback-punkte-2889053",
   "https://www.mydealz.de/deals/dji-osmo-pocket-4-gimbal-kamera-2889051",
   "https://www.dealabs.com/bons-plans/velo-de-route-carbone-gusto-gtr-max-dura-ace-di2-12v-3478485",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/monix-amalfi-set-24-piezas-de-cubiertos-con-cuchillo-chuletero-acero-inoxidable-180-2103700",
   "https://www.hotukdeals.com/deals/tp-link-archer-mr200-4g-router-with-sim-slot-ac750-two-detachable-antennas-5056570",
   "https://www.hotukdeals.com/deals/sonos-era-100-sl-wi-fi-bluetooth-stereo-smart-speaker-black-5056569",
-  "https://www.hotukdeals.com/vouchers/ps3-off-ps15-spend-on-beer-ciders-selected-accounts-making-24-cans-of-guinness-440ml-less-than-ps17-morecard-morrisons-walsall-5056568"
+  "https://www.hotukdeals.com/vouchers/ps3-off-ps15-spend-on-beer-ciders-selected-accounts-making-24-cans-of-guinness-440ml-less-than-ps17-morecard-morrisons-walsall-5056568",
+  "https://www.mydealz.de/deals/rewe-app-tur-5-10-bonus-auf-safte-wasser-energydrinks-limonaden-cola-nur-heute-2889399",
+  "https://www.mydealz.de/deals/adidas-run-70s-20-weiss-blau-fur-3279eur-amazon-2889398",
+  "https://www.mydealz.de/deals/dm-adventskalender-30-auf-ecover-2889397",
+  "https://www.mydealz.de/deals/penny-app-tur-5-20-auf-naturgut-artikel-2889395",
+  "https://www.mydealz.de/deals/kaufland-5-extra-guthaben-beim-kauf-von-everywish-gutscheinkarten-ab-10-dezember-2889394",
+  "https://www.preisjaeger.at/deals/muller-lego-adventkalender-373965",
+  "https://www.dealabs.com/bons-plans/wwe-2k26-sur-nintendo-switch-2-selection-de-magasins-3478867",
+  "https://www.dealabs.com/bons-plans/samsung-buds-3-fe-blanc-3478866",
+  "https://www.dealabs.com/bons-plans/sihoo-doro-s100-chaise-de-bureau-ergonomique-avec-support-lombaire-3478865",
+  "https://nl.pepper.com/aanbiedingen/gratis-zarqa-sensitive-oogcreme-15-ml-via-de-holland-barrett-app-5-december-431035",
+  "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-encore-edition-nintendo-switch-2-5056572",
+  "https://www.hotukdeals.com/deals/apple-iphone-18-pro-clear-case-with-magsafe-genuine-apple-case-5056571"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796424467.1009877,
-  "ebay": 1796425211.6720471
+  "ebay": 1796426138.829977
  },
  "ebay_seen": {
   "187110721591": 139.1,
