@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T05:05:23+00:00"
+   "checked": "2026-12-04T05:37:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T05:04:51+00:00"
+   "checked": "2026-12-04T05:38:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T05:06:16+00:00"
+   "checked": "2026-12-04T05:38:13+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T05:06:04+00:00"
+   "checked": "2026-12-04T05:38:47+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 496.9,
-   "checked": "2026-12-04T05:04:39+00:00"
+   "checked": "2026-12-04T05:39:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T05:05:07+00:00"
+   "checked": "2026-12-04T05:39:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T05:05:49+00:00"
+   "checked": "2026-12-04T05:38:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aida-verlockung-der-woche-zb-7-nachte-kanaren-madeira-ab-629eur-pp-auch-europas-atlantikkuste-karibik-mittelamerika-uvm-2888517",
-  "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
   "https://www.dealabs.com/bons-plans/montre-herbelin-safari-12630bt15-quartz-40-mm-cadran-bleu-bracelet-acier-bicolore-3477892",
   "https://www.dealabs.com/bons-plans/t-shirt-under-armour-bleu-ou-bordeaux-du-xs-au-xxl-3477891",
   "https://www.dealabs.com/bons-plans/veste-homme-regatta-frankie-impermeable-chaude-et-respirante-disponible-en-4-coloris-3477884",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/asterix-7-filme-als-set-4k-hd-digital-at-amazon-video-2888784",
   "https://www.mydealz.de/deals/mediamarkt-abholung-planet-zoo-console-edition-playstation-5-2888789",
   "https://www.mydealz.de/deals/dm-kneipp-2-x-duschgel-kaufen-1-x-handcreme-gratis-dazu-erhalten-2888787",
-  "https://www.hotukdeals.com/deals/gooloo-ge1500-jump-starter-power-bank-1500-a-tip-jump-starter-super-safe-12-v-car-battery-boosterpower-bank-joyplus-price-5055936"
+  "https://www.hotukdeals.com/deals/gooloo-ge1500-jump-starter-power-bank-1500-a-tip-jump-starter-super-safe-12-v-car-battery-boosterpower-bank-joyplus-price-5055936",
+  "https://www.mydealz.de/gutscheine/28-bei-burnhard-rabattcode-2888790",
+  "https://www.hotukdeals.com/deals/stella-artois-premium-lager-beer-cans-18-x-440ml-discount-at-checkout-ps1057-no-rush-includes-wales-scotland-5055937"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796360659.817644,
+  "geizhals": 1796362633.8004806,
   "ebay": 1796362313.4975133
  },
  "ebay_seen": {
