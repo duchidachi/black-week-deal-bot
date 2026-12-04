@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T11:08:49+00:00"
+   "checked": "2026-12-04T11:42:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T11:06:52+00:00"
+   "checked": "2026-12-04T11:40:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T11:07:42+00:00"
+   "checked": "2026-12-04T11:41:04+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T11:08:29+00:00"
+   "checked": "2026-12-04T11:40:17+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 496.9,
-   "checked": "2026-12-04T11:07:22+00:00"
+   "checked": "2026-12-04T11:40:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T11:08:02+00:00"
+   "checked": "2026-12-04T11:41:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T11:08:18+00:00"
+   "checked": "2026-12-04T11:40:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/versache-eros-after-shave-balm-comes-with-free-eau-fraiche-extreme-eau-de-parfum-deluxe-coffret-5055803",
-  "https://www.dealabs.com/bons-plans/cafetiere-nespresso-inissio-100-capsules-3478137",
-  "https://www.dealabs.com/bons-plans/batterie-electrique-donner-ded-80-noir-ou-blanc-3478136",
-  "https://www.dealabs.com/bons-plans/extracteur-de-jus-a-froid-ninja-neverclog-150w-pressage-lent-2-filtres-a-pulpe-jc151eu-3478134",
-  "https://www.chollometro.com/ofertas/hummel-hummel-slimmer-stadil-low-zapatillasunisex-adulto-2102521",
-  "https://www.hotukdeals.com/deals/dove-mencare-fresh-48hr-anti-perspirant-deodorant-spray-6x-200-ml-5055807",
-  "https://www.hotukdeals.com/deals/cerave-foaming-cleanser-refill-473ml-ps944-max-ss-5055806",
-  "https://www.dealabs.com/bons-plans/barbecue-electrique-et-fumoir-ninja-woodfire-7-en-1-2400-w-air-fryer-fumage-naturel-og701eu-3478138",
-  "https://www.hotukdeals.com/deals/tomb-raider-definitive-survivor-trilogy-xbox-one-key-europe-sold-by-x-games-store-ps399-w-eneba-wallet-5055812",
-  "https://www.hotukdeals.com/deals/laila-basmati-5kg-ps541-at-checkout-subscribe-and-save-5055811",
-  "https://www.hotukdeals.com/deals/ghost-cherish-eau-de-toilette-30-ml-5055810",
-  "https://www.hotukdeals.com/deals/rainbow-finyl-vinyl-2-x-vinyl-12-album-coloured-vinyl-limited-edition-5055809",
-  "https://www.hotukdeals.com/deals/ninja-thirsti-530ml-water-bottle-with-leak-proof-lid-mint-dw1801euukmt-5055808",
-  "https://www.mydealz.de/deals/kinderfahrrad-16-zoll-unter-65-kg-vorbestellung-februar-2888709",
-  "https://www.mydealz.de/deals/e-scooter-y8s-2888712",
-  "https://www.dealabs.com/bons-plans/friteuse-semi-professionnelle-tefal-filtra-pro-4l-2400w-filtration-dhuile-thermostat-reglable-3478142",
-  "https://www.dealabs.com/bons-plans/vans-skate-authentic-chaussure-true-white-3478140",
-  "https://www.dealabs.com/bons-plans/msi-raider-16-hx-16-led-qhd-240-hz-intel-core-ultra-9-275hx-geforce-rtx-5080-32-go-ddr5-ssd-1-to-windows-11-3478139",
-  "https://www.mydealz.de/deals/brettspiel-fromage-bgg-77-1-bis-4-spieler-2888715",
   "https://www.mydealz.de/deals/amazon-prime-govee-smart-led-lampen-e27-rgbww-im-2er-pack-fur-1399-eur-inkl-versand-7-eurstuck-wlan-alexa-google-assistant-2888714",
   "https://www.mydealz.de/deals/97828eur-eff-lg-55-c6-oled-tv-c69lb-8fach-payback-2888713",
   "https://www.dealabs.com/bons-plans/photos-sur-toiles-80-et-decorations-murales-3478145",
@@ -1558,7 +1539,26 @@
   "https://www.hotukdeals.com/deals/denon-d-m41dab-dabdabfmcd-bluetooth-micro-system-with-speakers-2x30w-subwoofer-preout-2x-optical-input-black-or-silver-5056162",
   "https://www.hotukdeals.com/deals/robinsons-apple-blackcurrant-no-added-sugar-squash-1l-bottle-x-6-bottles-6l-total-ps540-ss-ps478-max-spend-save-5056161",
   "https://www.hotukdeals.com/deals/thermalright-assassin-king-120-se-white-argb-cpu-air-cooler-at-thermalrighteurfba-5056160",
-  "https://www.hotukdeals.com/deals/shades-by-niko-sour-ultimate-vibes-150g-sweets-10p-at-sainsburys-instore-5056154"
+  "https://www.hotukdeals.com/deals/shades-by-niko-sour-ultimate-vibes-150g-sweets-10p-at-sainsburys-instore-5056154",
+  "https://www.mydealz.de/deals/joybuy-hoover-multiwash-hmqd-410cbl9-84-3-trommel-waschmaschine-1011-kg-direktantrieb-autodose-activesteam-aquastop-eek-a-2889027",
+  "https://www.mydealz.de/deals/ab-712-xiaomi-redmi-note-15-pro-5g-8256-gb-683-amoled-200mp-snapdragon-7s-gen-4-smartphone-aliexpress-weihnachts-sale-2889026",
+  "https://www.mydealz.de/deals/amazon-basics-aa-akkus-2400-mah-16er-pack-nimh-vorgeladen-078-eur-pro-stuck-spar-abo-prime-2889025",
+  "https://www.mydealz.de/deals/hotel-berlin-schoneberg-4-artim-hotel-zbb-3-nachte-inkl-fruhstuck-fur-2-personen-ab-270eur-2889023",
+  "https://www.mydealz.de/deals/kwk-bleap-35eur-pramie-fur-den-werber-plastikkarte-personalisiert-2889018",
+  "https://www.dealabs.com/bons-plans/makita-ensemble-de-mallettes-de-rangement-mbox-numeros-1-2-3-et-4-3478463",
+  "https://www.dealabs.com/bons-plans/club-lookea-playa-djerba-tunisie-3478462",
+  "https://www.dealabs.com/bons-plans/casque-sony-avec-reduction-de-bruit-3478461",
+  "https://www.dealabs.com/bons-plans/meuleuse-dangle-3478460",
+  "https://www.dealabs.com/bons-plans/scie-a-onglets-radiale-o216-mm-ls0816f-makita-3478459",
+  "https://www.chollometro.com/ofertas/hogwarts-legacy-para-ps5-en-formato-fisico-por-solo-1999-eur-especial-harry-potter-2103118",
+  "https://www.chollometro.com/ofertas/sonic-x-shadow-generations-para-nintendo-switch-2-2103117",
+  "https://www.chollometro.com/ofertas/himalaya-crema-alla-curcuma-che-schiarisce-le-macchie-scure-riduce-visibilmente-le-macchie-scure-in-1-settimana-50g-2103115",
+  "https://www.chollometro.com/ofertas/laserpecker-lp2-plus-safeguard-10w-4k-movil-150-materiales-2103114",
+  "https://www.chollometro.com/ofertas/secador-de-pelo-rowenta-signature-pro-beauty-cv7840-2103111",
+  "https://www.chollometro.com/ofertas/camiseta-nike-inglaterra-segunda-equipacion-mundial-2026-2103110",
+  "https://www.chollometro.com/ofertas/bolso-hobo-crossover-mandarina-duck-md20-hobo-md-20-mujer-2103109",
+  "https://www.hotukdeals.com/deals/habitat-6ft-mixed-cashmere-christmas-tree-free-cc-5056165",
+  "https://www.hotukdeals.com/vouchers/christmas-wishlist-sale-codes-selected-items-5056164"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796382400.1676793,
+  "geizhals": 1796384379.820777,
   "ebay": 1796384064.9419904
  },
  "ebay_seen": {
