@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/jbl-boombox-3-bluetooth-box-vergleichspreis-2888520",
-  "https://www.mydealz.de/deals/waschestander-vileda-infinity-flex-2888519",
-  "https://www.mydealz.de/deals/2er-pack-ledvance-sunathome-flex-led-streifen-tunable-white-je-3-m-2888518",
   "https://www.mydealz.de/deals/aida-verlockung-der-woche-zb-7-nachte-kanaren-madeira-ab-629eur-pp-auch-europas-atlantikkuste-karibik-mittelamerika-uvm-2888517",
   "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
   "https://www.dealabs.com/bons-plans/montre-herbelin-safari-12630bt15-quartz-40-mm-cadran-bleu-bracelet-acier-bicolore-3477892",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
   "https://www.mydealz.de/deals/neu-smasporre-decke-besonders-warm-240x220-cm-ikea-family-siegen-2888786",
   "https://www.mydealz.de/deals/flodder-trilogie-3-filme-als-set-hd-digital-1999eur-at-amazon-video-blu-ray-1749eur-via-prime-2888785",
-  "https://www.mydealz.de/deals/asterix-7-filme-als-set-4k-hd-digital-at-amazon-video-2888784"
+  "https://www.mydealz.de/deals/asterix-7-filme-als-set-4k-hd-digital-at-amazon-video-2888784",
+  "https://www.mydealz.de/deals/mediamarkt-abholung-planet-zoo-console-edition-playstation-5-2888789",
+  "https://www.mydealz.de/deals/dm-kneipp-2-x-duschgel-kaufen-1-x-handcreme-gratis-dazu-erhalten-2888787",
+  "https://www.hotukdeals.com/deals/gooloo-ge1500-jump-starter-power-bank-1500-a-tip-jump-starter-super-safe-12-v-car-battery-boosterpower-bank-joyplus-price-5055936"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796360659.817644,
-  "ebay": 1796361386.1919918
+  "ebay": 1796362313.4975133
  },
  "ebay_seen": {
   "187110721591": 139.1,
