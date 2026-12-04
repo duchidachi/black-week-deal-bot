@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/gutscheine/28-bei-burnhard-rabattcode-2888790",
-  "https://www.hotukdeals.com/deals/stella-artois-premium-lager-beer-cans-18-x-440ml-discount-at-checkout-ps1057-no-rush-includes-wales-scotland-5055937",
-  "https://www.mydealz.de/deals/mediamarkt-saturn-sonos-era-300-smart-speaker-dolby-atmos-6-treiber-wlan-bluetooth-airplay-2-trueplay-schwarz-oder-weiss-34999-eur-2888793",
-  "https://www.mydealz.de/deals/muller-filiallieferung-cb-kosmos-exit-das-spiel-adventskalender-2026-das-versteckte-level-2888791",
-  "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
-  "https://www.hotukdeals.com/deals/slayer-show-no-mercy-vinyl-lp-5055938",
-  "https://www.mydealz.de/deals/samsung-gq65s85h-65-oled-s85h-4k-120-hz-hdmi-21-g-syncfreesync-premium-dolby-atmos-fur-999-eur-amazon-2888795",
-  "https://www.mydealz.de/deals/fight-club-1999-uncut-fsk18-4k-blu-ray-imdb-88-brad-pitt-edward-norton-kultklub-bitte-nicht-kommentieren-regel-nr1-2888794",
-  "https://www.mydealz.de/deals/milan-spiele-firefly-das-spiel-10-jahre-sammler-edition-deutsch-2888792",
-  "https://www.mydealz.de/deals/amazon-kindle-die-bankelsangerin-mittelalter-krimi-wurttemberg-1450-abgeschlossener-fall-ebook-40535-bew-2888797",
   "https://nl.pepper.com/aanbiedingen/lidl-adventskalender-eur5-korting-vandaag-430914",
   "https://www.hotukdeals.com/deals/the-verve-a-storm-in-heaven-2016-remastered-vinyl-lp-5055939",
   "https://www.dealabs.com/bons-plans/haltere-hexagonal-en-fonte-caoutchouc-crivit-differents-poids-de-5-a-15-kg-ex-125-kg-3478231",
@@ -1558,7 +1548,17 @@
   "https://www.mydealz.de/deals/preisfehler-020eur-690eur-versand-spax-montagekoffer-l-boxx-mini-700-wirox-schrauben-set-senkkopf-t20-2889115",
   "https://www.mydealz.de/deals/shimano-ultegra-fd-2889114",
   "https://www.dealabs.com/bons-plans/total-quartz-9000-5w40-diesel-et-essence-5l-3478563",
-  "https://www.dealabs.com/bons-plans/match-foot-ac-milan-hotel-4-petit-dejeuner-saison-2026-2027-3478562"
+  "https://www.dealabs.com/bons-plans/match-foot-ac-milan-hotel-4-petit-dejeuner-saison-2026-2027-3478562",
+  "https://www.mydealz.de/deals/xbox-series-s-1tb-certified-refurbished-2889119",
+  "https://www.mydealz.de/deals/5-eur-peter-pane-gutschein-beim-kauf-eines-50-eur-gutscheins-geschenkt-2889116",
+  "https://www.mydealz.de/deals/shimano-pd-t8000-spd-gravel-mountainbike-fahrradpedale-2889117",
+  "https://www.preisjaeger.at/deals/silvester-eurotrip-ab-wien-bratislava-2-4-stadte-per-flug-ab-97-eur-paris-barcelona-venedig-rom-budapest-krakau-ua-373972",
+  "https://www.dealabs.com/bons-plans/100eur-offerts-a-louverture-de-votre-compte-avec-versement-initial-dau-moins-300eur-3478566",
+  "https://www.dealabs.com/bons-plans/apple-iphone-17-pro-max-69-5g-double-sim-256-go-bleu-intense-reconditionne-3478565",
+  "https://www.dealabs.com/bons-plans/casque-moto-integral-roof-ro200-en-fibre-de-verre-noir-mat-toutes-tailles-3478564",
+  "https://www.chollometro.com/ofertas/cat-quest-una-trilogia-miauravillosa-plateup-2103315",
+  "https://nl.pepper.com/aanbiedingen/lego-machtige-machines-42233-stapelkorting-4-stuks-voor-1117-at-bol-430990",
+  "https://nl.pepper.com/aanbiedingen/dji-osmo-360-ii-limitless-riding-combo-430989"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796392199.1631825,
+  "geizhals": 1796394042.4703186,
   "ebay": 1796393726.942146
  },
  "ebay_seen": {
@@ -1839,8 +1839,8 @@
   "https://www.mydealz.de/deals/ab-712-nintendo-switch-2-standalone-mit-eu-stecker-fur-35707-eur-aliexpress-weihnachts-sale-2888963"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796393955.4008985,
+  "blocks": 2,
+  "pause_until": 1796401242.8435245,
   "blocked_since": 1796390355.4009
  }
 }
