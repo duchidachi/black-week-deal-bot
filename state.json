@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/asterix-7-filme-als-set-4k-hd-digital-at-amazon-video-2888784",
-  "https://www.mydealz.de/deals/mediamarkt-abholung-planet-zoo-console-edition-playstation-5-2888789",
-  "https://www.mydealz.de/deals/dm-kneipp-2-x-duschgel-kaufen-1-x-handcreme-gratis-dazu-erhalten-2888787",
-  "https://www.hotukdeals.com/deals/gooloo-ge1500-jump-starter-power-bank-1500-a-tip-jump-starter-super-safe-12-v-car-battery-boosterpower-bank-joyplus-price-5055936",
   "https://www.mydealz.de/gutscheine/28-bei-burnhard-rabattcode-2888790",
   "https://www.hotukdeals.com/deals/stella-artois-premium-lager-beer-cans-18-x-440ml-discount-at-checkout-ps1057-no-rush-includes-wales-scotland-5055937",
   "https://www.mydealz.de/deals/mediamarkt-saturn-sonos-era-300-smart-speaker-dolby-atmos-6-treiber-wlan-bluetooth-airplay-2-trueplay-schwarz-oder-weiss-34999-eur-2888793",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/mercusys-ma530-bluetooth-54-adapter-for-pc-plug-play-5056290",
   "https://www.hotukdeals.com/deals/jlab-jbuds-mini-anc-jelle-colours-5056289",
   "https://www.hotukdeals.com/deals/a-building-full-of-cats-steam-pc-game-5056288",
-  "https://www.hotukdeals.com/deals/zitysport-boy-fleece-hoodie-kids-winter-plaid-fleece-full-zip-hoodie-fleece-sizes-8-15-with-voucher-sold-by-haixihui-fba-5056287"
+  "https://www.hotukdeals.com/deals/zitysport-boy-fleece-hoodie-kids-winter-plaid-fleece-full-zip-hoodie-fleece-sizes-8-15-with-voucher-sold-by-haixihui-fba-5056287",
+  "https://www.mydealz.de/deals/preisfehler-020eur-690eur-versand-spax-montagekoffer-l-boxx-mini-700-wirox-schrauben-set-senkkopf-t20-2889115",
+  "https://www.mydealz.de/deals/shimano-ultegra-fd-2889114",
+  "https://www.dealabs.com/bons-plans/total-quartz-9000-5w40-diesel-et-essence-5l-3478563",
+  "https://www.dealabs.com/bons-plans/match-foot-ac-milan-hotel-4-petit-dejeuner-saison-2026-2027-3478562"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796392199.1631825,
-  "ebay": 1796392805.8235252
+  "ebay": 1796393726.942146
  },
  "ebay_seen": {
   "187110721591": 139.1,
