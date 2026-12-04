@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/thomas-philipps-pepsi-cola-cola-zero-schwip-schwap-schwip-schwap-zero-50ct-pro-liter-150eur-pro-6-05liter-flaschen-2888729",
-  "https://www.mydealz.de/deals/qbrick-system-pro-organizer-300-kleinteileorganizer-2888728",
-  "https://www.mydealz.de/deals/half-life-alyx-1450eur-ein-vr-meisterwerk-fur-steam-vr-metacritic-93-novr-mod-verfugbar-steamvr-2888726",
-  "https://www.chollometro.com/ofertas/mesita-de-noche-vento-con-3-cajones-color-roble-2102573",
-  "https://www.chollometro.com/ofertas/tarjeta-playstation-network-60-eur-es-psn-key-spain-2102572",
-  "https://www.chollometro.com/ofertas/finish-quantum-all-in-1-pastillas-para-lavavajillas-80-capsulas-2102571",
-  "https://www.chollometro.com/ofertas/murky-divers-pharmacorps-edition-playstation-5-2102570",
-  "https://nl.pepper.com/aanbiedingen/keramische-tafelverwarming-1500w-compacte-kachel-voor-slechts-eur2799-430891",
-  "https://www.hotukdeals.com/deals/shinobi-art-of-vengeance-pc-steam-steam-deck-sold-by-keyverse-w-code-5055833",
-  "https://www.hotukdeals.com/deals/resident-evil-4-gold-edition-pc-steam-steam-deck-sold-by-keyverse-w-code-5055832",
-  "https://www.hotukdeals.com/deals/the-cheesecake-factory-original-cheesecake-181kg-instore-5055831",
-  "https://www.mydealz.de/deals/lego-speed-champions-2-fast-2-furious-honda-s2000-modellauto-77241-muller-click-collect-ggf-cb-11-effektiver-endpreis-ca-1780-eur-2888733",
-  "https://www.mydealz.de/deals/lokal-nurnberg-mc-donalds-hbf-big-mac-150eur-2888732",
   "https://www.mydealz.de/deals/corporate-benefits-nintendo-eshop-card-95-rabatt-2888730",
   "https://www.preisjaeger.at/deals/scuf-valor-pro-wireless-xbox-performance-controller-373919",
   "https://www.dealabs.com/bons-plans/kit-solaire-plug-and-play-1030wc-biverre-wifi-integre-hoymiles-3478157",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/le-baron-brie-truffle-500g-more-dec-flyer-food-deals-inside-instore-5056184",
   "https://www.hotukdeals.com/deals/6-x-large-reusable-christmas-tote-bags-with-handles-santa-tree-reindeer-designs-26x21x12cm-by-gomanche-fba-5056183",
   "https://www.hotukdeals.com/deals/space-tin-planet-vinyl-album-5056182",
-  "https://www.hotukdeals.com/vouchers/free-ps10-voucher-for-use-at-o2-via-priority-5056178"
+  "https://www.hotukdeals.com/vouchers/free-ps10-voucher-for-use-at-o2-via-priority-5056178",
+  "https://www.mydealz.de/deals/amazon-prime-joop-homme-duschgel-150ml-fur-602-eur-bzw-593-eur-bei-versand-ohne-eile-2889047",
+  "https://www.mydealz.de/deals/hamburg-villa-viva-schlafkabine-camping-ground-ab-1910eurnacht-meist-sonntags-inkl-dachterrassen-sauna-2889045",
+  "https://www.mydealz.de/deals/kitchenaid-classic-43l-kuchenmaschine-10-stufen-sanftanlauf-flachruhrer-knethaken-schneebesen-fur-349-euro-amazoncool-blue-2889044",
+  "https://www.mydealz.de/deals/the-blood-of-dawnwalker-collector-edition-pc-2889043",
+  "https://www.mydealz.de/deals/ab-712-growatt-nexa-2000-all-in-one-balkonspeicher-2048-wh-lifepo4-4-mppt-aliexpress-weihnachts-sale-2889042",
+  "https://www.preisjaeger.at/deals/muller-lego-adventkalender-373965",
+  "https://www.preisjaeger.at/deals/hunger-in-pvpve-extraction-shooter-373945",
+  "https://www.dealabs.com/bons-plans/montre-certina-ds-podium-gmt-c0344551105700-quartz-41-mm-cadran-noir-bracelet-acier-verre-saphir-100-m-3477948",
+  "https://www.dealabs.com/bons-plans/metro-awakening-deluxe-edition-steam-3478479",
+  "https://www.chollometro.com/ofertas/mr-wonderful-set-de-6-bolis-borrables-bo-bo-estuche-de-silicona-abeja-recogida-gratis-en-tienda-2103173",
+  "https://www.chollometro.com/ofertas/skechers-uno-stand-on-air-zapatillas-hombre-precio-minimo-historico-muchas-tallas-disponibles-2103172",
+  "https://nl.pepper.com/aanbiedingen/joybuy-tot-eur30-extra-korting-op-slimme-kerstdeals-430975",
+  "https://www.hotukdeals.com/deals/garmin-instinct-3-solar-45mm-rugged-gps-smartwatch-black-5056187"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796384379.820777,
-  "ebay": 1796385131.3984952
+  "ebay": 1796386057.0127544
  },
  "ebay_seen": {
   "187110721591": 139.1,
