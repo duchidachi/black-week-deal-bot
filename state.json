@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/keychron-v6-ultra-8k-draadloos-mechanisch-toetsenbord-us-qwerty-rode-switch-laagste-prijs-ooit-430952",
-  "https://www.hotukdeals.com/deals/linghams-chilli-relish-sauce-collection-pack-of-3-original-ginger-garlic-and-extra-hot-5056082",
-  "https://www.mydealz.de/deals/ggf-lokal-und-personalisiert-gibt-es-zum-55-jahrigen-geburtstag-einen-bigmac-fur-150-2888933",
-  "https://www.mydealz.de/deals/saturn-mediamarkt-50eur-geschenkkarte-kaufen-5eur-coupon-geschenkt-bekommen-2888932",
-  "https://www.mydealz.de/deals/couponplatz-050eur-sofortrabatt-auf-alle-oreo-produkte-2888931",
-  "https://www.mydealz.de/deals/kassel-ab-2-un-4-schlosshotel-bad-wilhelmshohe-inkl-frushtuck-1x-dinner-nutzung-des-wellnessbereichs-ab-313eur-fur-2-personen-2856568",
-  "https://www.mydealz.de/deals/niu-nqix-500-elektroroller-100kmh-doppelakku-9900watt-bis-100km-reichweite-regeneratives-bremssystem-2025er-neufahrzeuge-2888929",
-  "https://www.mydealz.de/deals/samsung-qn70h-75-zoll-neo-qled-4k-smart-tv-modelljahr-2026-2888928",
   "https://www.mydealz.de/deals/the-north-face-gore-tex-mountain-jacket-wassersaule-28000-mm-xs-bis-2xl-neukunden-fur-12560-2888927",
   "https://www.dealabs.com/bons-plans/ipad-128-go-bleu-ou-argent-80eur-bons-dachat-en-magasin-3478368",
   "https://www.dealabs.com/bons-plans/stabilo-boss-original-pastel-surligneur-pochette-x-6-surligneurs-pastel-coloris-assortis-3478383",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/bandai-anime-heroes-naruto-rikudou-2103538",
   "https://www.chollometro.com/ofertas/abanderado-camiseta-termica-manga-corta-cuello-redondo-termaltech-hombre-m-l-y-xl-2-colores-2103537",
   "https://www.hotukdeals.com/deals/carolina-herrera-testers-bad-boy-edt-100ml-la-bomba-intensa-ps5198-good-girl-edp-ps5850-blush-blush-elixir-la-bomba-with-code-5056467",
-  "https://www.hotukdeals.com/deals/ps20-off-ps50-spend-on-deliveroo-at-tesco-5056466"
+  "https://www.hotukdeals.com/deals/ps20-off-ps50-spend-on-deliveroo-at-tesco-5056466",
+  "https://www.mydealz.de/deals/philips-aromis-6000-oneup-5000-mediamarkt-essen-2889268",
+  "https://www.mydealz.de/deals/deloox-rasasi-hawas-london-eau-de-parfum-100ml-2857737",
+  "https://www.mydealz.de/deals/cb-wmf-2-in-1-raclette-lono-fur-8-personen-2889267",
+  "https://www.mydealz.de/deals/2x-parker-gel-kugelschreiber-urban-muted-black-ct-fur-1995eur-595eur-vsk-2-farbvarianten-verfugbar-2889266",
+  "https://www.dealabs.com/bons-plans/alimentation-pc-modulaire-msi-mpg-a1000gs-pcie5-1000-w-80-plus-gold-cybenetics-gold-atx-31-pcie-51-3478743",
+  "https://www.dealabs.com/bons-plans/parc-asterix-billet-1-jour-date-3478740",
+  "https://www.dealabs.com/bons-plans/capsules-de-cafe-en-aluminium-by-amazon-roma-intenso-compatibles-nespresso-100-unites-5-paquets-de-20-certifie-rainforest-alliance-3478742",
+  "https://www.chollometro.com/ofertas/dos-palabras-juego-de-mesa-familiar-y-de-amigos-para-formar-palabras-velocidad-y-estrategia-incluye-cartas-bloc-y-lapices-2103540"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796408828.6700711,
-  "ebay": 1796408499.8386006
+  "ebay": 1796409438.2891436
  },
  "ebay_seen": {
   "187110721591": 139.1,
