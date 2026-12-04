@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-04T00:07:13+00:00"
+   "checked": "2026-12-04T00:40:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-04T00:06:57+00:00"
+   "checked": "2026-12-04T00:40:20+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-04T00:08:36+00:00"
+   "checked": "2026-12-04T00:41:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-04T00:08:17+00:00"
+   "checked": "2026-12-04T00:41:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 496.9,
-   "checked": "2026-12-04T00:07:28+00:00"
+   "checked": "2026-12-04T00:40:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-04T00:07:58+00:00"
+   "checked": "2026-12-04T00:40:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-04T00:06:43+00:00"
+   "checked": "2026-12-04T00:41:42+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/playstation-5-digitale-sans-lecteur-cd-lecteur-cd-lost-soul-aside-3477853",
-  "https://www.dealabs.com/bons-plans/polaire-lee-cooper-octo-taille-du-s-au-4xl-3477852",
-  "https://www.dealabs.com/bons-plans/honor-pad-x9a-6ram128go-3477850",
-  "https://www.dealabs.com/bons-plans/sweat-a-capuche-kappa-folo-taille-du-s-au-xl-3477848",
-  "https://nl.pepper.com/aanbiedingen/vomar-kik-kaart-aanbieding-chocomel-voor-eur085-62-korting-430835",
-  "https://www.hotukdeals.com/deals/magnetic-rechargeable-hand-warmers-2-pack-6000mah-3-heat-settings-usb-c-fast-heating-at-suvivifba-5055511",
-  "https://www.mydealz.de/deals/ferrino-thar-2-campingzelt-in-sand-2-personen-210-x-130-x-105-cm-wasserdicht-bis-2000-mmm2-leichte-duraluminium-stangen-moskitonetz-2888482",
-  "https://www.mydealz.de/deals/rewe-x-lieferando-3x-13-euro-sparen-ab-30-eur-2877242",
-  "https://www.mydealz.de/deals/steam-lego-star-wars-die-skywalker-saga-pc-ab-499-eur-deluxe-599-eur-galactic-699-eur-statt-ab-4999-eur-2888481",
-  "https://www.preisjaeger.at/deals/nassau-deluxe-fine-art-set-132-teilig-373924",
-  "https://www.dealabs.com/bons-plans/flashback-3477855",
-  "https://www.dealabs.com/bons-plans/chaussures-de-trail-homme-hoka-speedgoat-7-noirgris-pointures-du-41-au-46-6-coloris-prix-variable-selon-le-modele-3477854",
-  "https://www.hotukdeals.com/deals/iniu-20000mah-power-bank-65w-port-at-simplelife-llcfba-5055516",
-  "https://www.hotukdeals.com/deals/sunlu-petg-3d-printer-filament-175mm-1kg-spool-impact-resistant-002mm-accuracy-8-for-6-5055515",
-  "https://www.hotukdeals.com/deals/ps7-off-and-ps20-spend-account-specific-5055513",
   "https://www.mydealz.de/deals/high-peak-nevada-3-kuppelzelt-fur-3-personen-205-205-120-cm-vorbau-wasserdicht-bis-2000-mm-36-kg-amazon-prime-2850694",
   "https://www.mydealz.de/deals/gorenje-g200-serie-freistehender-waschtrockner-8-kg-waschen-5-kg-trocknen-1400-umin-2888485",
   "https://www.mydealz.de/deals/timex-expedition-ridge-tw4b34400-orologio-digitale-al-quarzo-da-uomo-43-mm-cinturino-in-silicone-nero-e-cassa-nera-prime-2888483",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/resident-evil-1996-resident-evil-2-1998-resident-evil-3-nemesis-1999-resident-evil-0-hd-pc-steam-5055875",
   "https://www.hotukdeals.com/deals/dolce-gabbana-q-for-her-eau-de-parfum-gift-set-50ml-5055874",
   "https://www.hotukdeals.com/deals/pokemon-tcg-scarlet-violet-prismatic-evolutions-elite-trainer-box-5055873",
-  "https://www.hotukdeals.com/deals/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-5055872"
+  "https://www.hotukdeals.com/deals/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-5055872",
+  "https://www.dealabs.com/bons-plans/lot-de-100-enveloppes-matelassees-pour-envoi-enveloppes-a-bulles-kraft-et-blanc-differentes-tailles-m-office-180-x-260-mm-100-unites-3478204",
+  "https://www.chollometro.com/ofertas/otterbox-funda-sleek-para-samsung-galaxy-s24-2102651",
+  "https://www.chollometro.com/ofertas/tarjeta-psn-80eur-2102641",
+  "https://www.chollometro.com/ofertas/skechers-topnotch-city-dream-zapatillas-mujer-tallas-37al-39-2102649",
+  "https://www.chollometro.com/ofertas/pranarom-pachuli-hoja-aceite-esencial-aeqt-5ml-2102648",
+  "https://www.chollometro.com/ofertas/pepe-jeans-bandolera-jarvis-2102647",
+  "https://www.chollometro.com/ofertas/yeaupe-pro-arbol-de-navidad-artificial-180-cm-frondoso-realista-2102646",
+  "https://www.chollometro.com/ofertas/nike-zoom-vapor-16-academy-tf-sneakerhombre-2102645",
+  "https://www.chollometro.com/ofertas/masters-of-the-universe-turtles-of-grayskull-raphael-tortugas-ninja-2102644",
+  "https://nl.pepper.com/aanbiedingen/boom-met-ledverlichting-150cm216-leds-2-varianten-warm-wit-licht-action-430906",
+  "https://www.hotukdeals.com/deals/on-running-shoes-clothing-sale-up-to-63-off-eg-womens-cloudgo-running-mens-cloudspike-1500m-2-running-shoes-ps5499-5055882",
+  "https://www.hotukdeals.com/deals/nivea-men-hydrocare-face-scrub-pro-vitamin-b5-and-aloe-vera-75-ml-3x-exfoliating-mens-face-scrub-for-clean-refined-skin-travel-size-5055881",
+  "https://www.hotukdeals.com/deals/the-christmas-pig-by-j-k-rowling-kindle-edition-kobo-edition-ps099-5055880",
+  "https://www.hotukdeals.com/deals/band-of-brothers-commerative-set-dvd-used-very-good-wcode-5055879",
+  "https://www.hotukdeals.com/deals/dolce-gabbana-q-for-her-eau-de-parfum-gift-set-100ml-5055878"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796342785.9879174,
+  "geizhals": 1796344770.2032163,
   "ebay": 1796344453.6429095
  },
  "ebay_seen": {
