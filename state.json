@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/decathlon-van-rysel-carbon-rennrad-endurance-gravelbike-elektrische-sram-apex-incl-reparaturset-im-rahmen-886-kg-2889060",
-  "https://www.mydealz.de/deals/philips-barista-brew-halbautomatische-siebtrager-espressomaschine-psa322801-integriertes-kegelmahlwerk-58-mm-siebtrager-2889059",
-  "https://www.dealabs.com/bons-plans/sejour-2j1n-au-ski-a-vars-hotel-sowell-family-4-all-inclusive-des-141eur-pour-2-ex-18-au-1912-35-3478469",
-  "https://www.dealabs.com/bons-plans/patinoire-la-station-gratuite-du-11-au-20-decembre-place-de-leglise-fontenay-aux-roses-92-3478490",
-  "https://www.chollometro.com/ofertas/miravia-nuevos-cupones-desde-el-7-de-diciembre-2103200",
-  "https://www.chollometro.com/ofertas/monitor-gaming-27-lenovo-legion-27q-10-quad-hd-fast-ips-240-hz-05-ms-g-syncfreesync-2x-hdmi-21-ergonomico-2103198",
-  "https://www.chollometro.com/ofertas/viaje-a-italia-dvd-2103195",
   "https://www.chollometro.com/ofertas/tv-qled-43-tcl-43p7l-qled-4k-smart-tv-dvb-t2-procesador-aipq-dolby-vision-y-atmos-tcl-ai-onkyo-21-hi-fi-system-negro-2103194",
   "https://www.chollometro.com/ofertas/figura-ichibansho-naruto-shippuden-exclusiva-2103197",
   "https://www.hotukdeals.com/deals/free-bus-travel-bracknell-forest-weekends-west-berkshire-slough-windsor-maidenhead-saturdays-up-to-christmas-5056206",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/super-8-4k-uhd-blu-ray-2103718",
   "https://nl.pepper.com/aanbiedingen/eastpak-terminal-reistas-96-liter-black-denim-voor-eur3684-incl-verzending-bij-bol-431038",
   "https://www.hotukdeals.com/deals/xreal-one-ar-glases-in-store-clearance-5-locations-5056575",
-  "https://www.hotukdeals.com/deals/the-bakery-at-asda-6-hot-cross-buns-6pk-5056574"
+  "https://www.hotukdeals.com/deals/the-bakery-at-asda-6-hot-cross-buns-6pk-5056574",
+  "https://www.mydealz.de/deals/lidl-bis-zu-61-rabatt-respekta-kuche-malia-2889396",
+  "https://www.mydealz.de/deals/kaufland-old-spice-geschenkset-2889408",
+  "https://www.mydealz.de/deals/lubzer-urkraft-kasten-mehrweg-20-x-05-l-6-alkohol-fur-1125eur-im-spar-abo-1069956eur-pfand-2889407",
+  "https://www.dealabs.com/bons-plans/traceur-tag-lot-de-4-fonctionne-avec-apple-localiser-ios-uniquement-3478872",
+  "https://www.chollometro.com/ofertas/my-arcade-pac-man-45th-anniversary-mighty-player-2103730",
+  "https://www.chollometro.com/ofertas/dune-pack-1-2-4k-uhd-blu-ray-2103729",
+  "https://www.hotukdeals.com/deals/iindiana-jones-and-the-great-circle-ps5-5056576"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796426455.63973,
-  "ebay": 1796426138.829977
+  "ebay": 1796427191.297815
  },
  "ebay_seen": {
   "187110721591": 139.1,
