@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ateroll-calefactor-bajo-consumo-1500-w-oscilacion-75-3-modos-modo-eco-de-ahorro-energetico-calefactor-silencioso-con-termostato-2102072",
-  "https://nl.pepper.com/aanbiedingen/jbl-flip-essential-2-lokaal-s-gravenzande-ah-430840",
   "https://www.hotukdeals.com/deals/habitat-country-orange-large-roaster-5055532",
   "https://www.hotukdeals.com/deals/worx-wg779e2-40v-powershare-cordless-lawnmower-with-2-x-batteries-charger-5055531",
   "https://www.mydealz.de/deals/new-balance-fresh-foam-680-v8-waterproof-schuhe-40-475-2888514",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/emporio-armani-stronger-with-you-spices-eau-de-parfum-100ml-5055920",
   "https://www.hotukdeals.com/deals/tapo-c230-3k-5mp-pantilt-indoor-security-cctv-camera-sound-light-alarm-smart-ai-detection-360-view-night-vision-no-monthly-fee-5055919",
   "https://www.hotukdeals.com/deals/reanimal-nintendo-switch-2-free-cc-5055923",
-  "https://www.hotukdeals.com/deals/dying-light-essentials-edition-5055922"
+  "https://www.hotukdeals.com/deals/dying-light-essentials-edition-5055922",
+  "https://www.mydealz.de/deals/lego-marvel-super-heroes-76030-avengers-duell-mit-hydra-fur-6395-eur-inkl-comicbuch-eff-6187-eur-durch-payback-siehe-dealtext-2888776",
+  "https://www.hotukdeals.com/deals/dying-light-standard-to-definitive-edition-5055924"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796358685.9804265,
-  "ebay": 1796358367.7703683
+  "ebay": 1796359412.8080082
  },
  "ebay_seen": {
   "187110721591": 139.1,
