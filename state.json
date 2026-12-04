@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/retro-games-the-c64-mini-black-edition-prime-2888708",
-  "https://www.mydealz.de/deals/ca-savings-410-pa-tagesgeld-4-monate-bis-25000eur-neukunden-2888707",
-  "https://www.dealabs.com/bons-plans/clavier-gaming-mecanique-k70-core-se-rgb-dark-white-cherry-blossom-frna-3478133",
-  "https://www.dealabs.com/bons-plans/platine-vinyle-house-of-marley-soul-rebel-bluetooth-53-enceintes-integrees-20w-finition-bambou-3478132",
-  "https://www.dealabs.com/bons-plans/segway-max-g3-e-la-reine-des-trott-a-moins-de-700eur-3478131",
-  "https://www.dealabs.com/bons-plans/multicuiseur-moulinex-cookeo-6l-180-recettes-integrees-1600w-noir-ce85b8f0-20-eur-en-carte-cadeau-3478130",
-  "https://www.chollometro.com/ofertas/skechers-uno-stand-on-air-zapatillas-para-hombre-2102520",
-  "https://www.chollometro.com/ofertas/hp-100-raton-con-cable-sensor-optico-1600-ppp-conexion-usb-plug-and-play-2102519",
-  "https://www.chollometro.com/ofertas/jbl-flip-7-varios-colores-2102517",
-  "https://www.chollometro.com/ofertas/insta360-x4-air-2102515",
-  "https://www.hotukdeals.com/deals/evoland-free-to-keep-lenovo-game-key-drops-pc-steam-5055805",
   "https://www.hotukdeals.com/deals/versache-eros-after-shave-balm-comes-with-free-eau-fraiche-extreme-eau-de-parfum-deluxe-coffret-5055803",
   "https://www.dealabs.com/bons-plans/cafetiere-nespresso-inissio-100-capsules-3478137",
   "https://www.dealabs.com/bons-plans/batterie-electrique-donner-ded-80-noir-ou-blanc-3478136",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/get-trend-hot-wheels-socks-advent-calendar-2026-for-boys-24-pairs-sold-by-gettrend-5056156",
   "https://www.hotukdeals.com/deals/guinness-draught-nitrosurge-stout-41-vol-10x558ml-beer-cans-smooth-ps1425-ps1275-max-ss-5056155",
   "https://www.hotukdeals.com/deals/pepsi-max-cherry-cola-125l-bottle-x-6-bottles-75l-total-ps540-ss-ps478-max-spend-save-5056153",
-  "https://www.hotukdeals.com/deals/thaikhun-ps50-gift-card-for-ps35-5056151"
+  "https://www.hotukdeals.com/deals/thaikhun-ps50-gift-card-for-ps35-5056151",
+  "https://www.mydealz.de/deals/bigben-partybox-black-n-yellow-musikbox-soundbox-usb-c-tws-microsd-slot-aux-in-2889021",
+  "https://www.mydealz.de/deals/profizelt24de-toolport-professional-faltpavillon-3x6-m-40-mm-alu-hexagon-4-seitenteile-rolltasche-viele-varianten-2889020",
+  "https://www.mydealz.de/deals/4-personenzelt-von-bach-2889010",
+  "https://www.mydealz.de/deals/picksport-urban-classics-herren-long-puffer-coat-tb8705-schwarz-mit-kapuze-2889019",
+  "https://www.preisjaeger.at/deals/dakine-rucksack-365-pack-21l-373962",
+  "https://www.dealabs.com/bons-plans/trousse-the-ritual-of-sakura-3478454",
+  "https://www.hotukdeals.com/deals/hisense-fc506n1swe-500l-high-capacity-chest-freezer-e-rated-in-white-5-year-warranty-suitabe-for-outbuildings-discount-at-checkout-5056163",
+  "https://www.hotukdeals.com/deals/denon-d-m41dab-dabdabfmcd-bluetooth-micro-system-with-speakers-2x30w-subwoofer-preout-2x-optical-input-black-or-silver-5056162",
+  "https://www.hotukdeals.com/deals/robinsons-apple-blackcurrant-no-added-sugar-squash-1l-bottle-x-6-bottles-6l-total-ps540-ss-ps478-max-spend-save-5056161",
+  "https://www.hotukdeals.com/deals/thermalright-assassin-king-120-se-white-argb-cpu-air-cooler-at-thermalrighteurfba-5056160",
+  "https://www.hotukdeals.com/deals/shades-by-niko-sour-ultimate-vibes-150g-sweets-10p-at-sainsburys-instore-5056154"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796382400.1676793,
-  "ebay": 1796383138.807831
+  "ebay": 1796384064.9419904
  },
  "ebay_seen": {
   "187110721591": 139.1,
