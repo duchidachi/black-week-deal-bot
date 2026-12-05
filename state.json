@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mediamarkt-saturn-logitech-g-pro-x2-superstrike-lunar-eclipse-fur-129-eur-kabellose-gaming-maus-mit-hits-61-g-8-khz-2889093",
   "https://www.mydealz.de/deals/arlo-essential-2k-video-turklingel-inkl-chime-2-kabelloses-set-weiss-avdk4001-100pes-2889092",
   "https://www.dealabs.com/bons-plans/lave-linge-hublot-tcl-ff1408wa1-8-kg-1400-trmin-classe-a-moteur-inverter-bldc-lavage-vapeur-magic-flow-blanc-3478542",
   "https://www.dealabs.com/bons-plans/50-en-bons-dachats-sur-tout-le-magasin-dimanche-061226-carrefour-guichainville-27-3478476",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/homematic-ip-wandthermostat-2889453",
   "https://www.hotukdeals.com/deals/galaxy-minstrels-smooth-milk-chocolate-sugar-shell-sharing-pouch-1x195g-ss-ps233-max-ss-ps208-3-no-rush-delivery-discount-available-5056635",
   "https://www.mydealz.de/deals/parkside-wanduhr-fur-den-hobbyraum-oder-der-werkstatt-2889455",
-  "https://nl.pepper.com/aanbiedingen/sonos-era-100-sl-zwart-of-wit-laagste-prijs-ooit-431045"
+  "https://nl.pepper.com/aanbiedingen/sonos-era-100-sl-zwart-of-wit-laagste-prijs-ooit-431045",
+  "https://www.dealabs.com/bons-plans/still-wakes-the-deep-sur-ps5-3478906"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796446145.060726,
-  "ebay": 1796446869.715466
+  "ebay": 1796447793.1210403
  },
  "ebay_seen": {
   "187110721591": 139.1,
