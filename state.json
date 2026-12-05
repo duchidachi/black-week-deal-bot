@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ansell-hyflex-11-840-professional-work-gloves-abrasion-resistant-nitrile-coating-with-firm-grip-black-size-m-3-pairs-5056262",
-  "https://www.hotukdeals.com/deals/stella-artois-5056261",
-  "https://www.hotukdeals.com/deals/8p-a-litre-off-fuel-when-you-spend-ps60-in-store-exclusions-apply-asda-rewards-members-5056260",
-  "https://www.hotukdeals.com/deals/lorus-rt317lx9-gents-quartz-chrono-blue-date-dial-100m-wr-2-year-warranty-sold-by-lloydsjewellers-5056259",
   "https://www.hotukdeals.com/deals/weleda-hyaluronic-moisture-serum-drops-with-snow-mushroom-30ml-5056258",
   "https://www.mydealz.de/deals/alina-cosmetics-rabanne-1-million-black-eau-de-parfum-100ml-fur-6196-eur-oder-50ml-fur-4496-eur-oder-30ml-fur-3321-eur-2889099",
   "https://www.mydealz.de/deals/canon-originaltinte-cl-551-y-xl-grosse-xl-gelb-recyclebare-verpackung-packung-mit-2-2889094",
@@ -1558,7 +1554,11 @@
   "https://www.mydealz.de/deals/hmip-homematic-ip-rollladenaktor-hmip-froll-2889463",
   "https://www.mydealz.de/deals/petrus-opal-wasserdichter-wintermantel-s-m-l-neukunden-fur-5999-2889462",
   "https://www.mydealz.de/deals/be-quiet-pure-base-600-midi-tower-schwarz-schallgedammt-2-lufter-fur-4789-eur-inkl-versand-idealo-ab-6398-eur-alternate-2889465",
-  "https://www.chollometro.com/ofertas/stor-taza-termo-xl-acero-inoxidable-920-ml-super-mario-2103798"
+  "https://www.chollometro.com/ofertas/stor-taza-termo-xl-acero-inoxidable-920-ml-super-mario-2103798",
+  "https://www.mydealz.de/deals/oral-b-io-series-9-elektrische-zahnburste-2889467",
+  "https://www.mydealz.de/deals/ab-0612-spitzbub-studios-gratis-mutze-nach-wahl-im-wert-von-3490eur-zu-jeder-bestellung-ohne-mindestbestellwert-2889466",
+  "https://nl.pepper.com/aanbiedingen/gratis-10-edelstenen-at-brawl-stars-431046",
+  "https://www.hotukdeals.com/deals/free-bus-travel-bracknell-forest-weekends-west-berkshire-slough-windsor-maidenhead-saturdays-up-to-christmas-5056206"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796450089.1532876,
-  "ebay": 1796449774.4923844
+  "ebay": 1796450821.657633
  },
  "ebay_seen": {
   "187110721591": 139.1,
