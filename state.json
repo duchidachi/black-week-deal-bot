@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/007-first-light-ps5-3478522",
-  "https://nl.pepper.com/aanbiedingen/jurassic-park-minis-island-visitor-adventskalender-430980",
-  "https://www.hotukdeals.com/deals/apple-macbook-air-15-inch-laptop-with-m5-chip-built-for-ai-153-inch-liquid-retina-display-24gb-unified-memory-1tb-ssd-5056246",
   "https://www.hotukdeals.com/deals/lego-pokemon-smart-play-drone-search-for-mythical-mew-72161-5056245",
   "https://www.hotukdeals.com/deals/mouse-pi-for-hire-luna-standard-5056244",
   "https://www.mydealz.de/deals/adidas-unisex-kids-streettalk-sneaker-kinderschuhe-grosse-355-eu-prime-2889086",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/grand-prix-blu-ray-warner-bros-2103759",
   "https://www.hotukdeals.com/deals/12-month-xbox-game-pass-ultimate-xbox-onexbox-series-xspc-europe-uk-key-5056610",
   "https://www.hotukdeals.com/deals/6-month-xbox-game-pass-ultimate-xbox-onexbox-series-xspc-europe-uk-key-5056609",
-  "https://www.hotukdeals.com/vouchers/free-10-pack-10-pairs-site-builder-gloves-large-swg380-when-you-spend-ps10-0512-screwfix-rewards-members-5053731"
+  "https://www.hotukdeals.com/vouchers/free-10-pack-10-pairs-site-builder-gloves-large-swg380-when-you-spend-ps10-0512-screwfix-rewards-members-5053731",
+  "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-rayman-legends-retold-30e-credite-sur-la-carte-3478888",
+  "https://nl.pepper.com/aanbiedingen/pizza-mozzerella-431043",
+  "https://www.hotukdeals.com/deals/adidas-unisex-cushioned-sportswear-crew-socks-3-pair-pack-socks-5056611"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796432371.3683853,
-  "ebay": 1796432053.3878064
+  "ebay": 1796433098.3025029
  },
  "ebay_seen": {
   "187110721591": 139.1,
