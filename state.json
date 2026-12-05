@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cafetera-de-goteo-compacta-russell-hobbs-compact-home-2103799",
-  "https://www.chollometro.com/ofertas/2-x-museum-reserva-vino-tinto-doc-cigales-750-ml-variedad-tinta-del-pais-sabroso-y-armonico-perfecto-acompanante-de-platos-de-caza-2103797",
-  "https://www.chollometro.com/ofertas/2-x-gallina-blanca-caldo-casero-de-cocido-100-natural-1l-paquete-de-4-sin-conservantes-sin-gluten-y-bajo-en-grasa-2103795",
-  "https://www.chollometro.com/ofertas/2-x-scottex-papel-higienico-sensitive-42-rollos-con-3-capas-cuidado-delicado-gracias-al-toque-de-leche-de-almendras-7-packs-de-6-rollos-2103794",
-  "https://www.hotukdeals.com/deals/lego-star-wars-darth-vader-bust-75439-wcode-free-cc-5056648",
-  "https://www.hotukdeals.com/deals/blackdecker-20l-smart-dehumidifier-4-modes-quiet-65l-water-tank-24-hour-timer-white-bxeh60014gb-5056647",
-  "https://www.mydealz.de/deals/amazon-homematic-ip-smart-home-heizkorperthermostat-pure-161046a0-fur-4766-eur-dank-coupon-2889482",
-  "https://www.mydealz.de/deals/lokal-20-fach-punkte-mediamarkt-auf-alles-am-612-berlin-koln-bonn-und-weitere-2889481",
-  "https://www.mydealz.de/deals/rossmann-20-auf-alle-ideenwelt-artikel-nur-onlinr-2889478",
   "https://www.preisjaeger.at/deals/silvester-eurotrip-ab-wien-bratislava-2-4-stadte-per-flug-ab-97-eur-paris-barcelona-venedig-rom-budapest-krakau-ua-373972",
   "https://www.dealabs.com/bons-plans/national-telethon-2026-jusqua-1eur-reverse-a-lafm-telethon-pour-lachat-de-produits-solidaires-chez-carrefour-3478931",
   "https://www.dealabs.com/bons-plans/insta360-ace-pro-camera-daction-3478930",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/beavertown-neck-oil-10-x-330ml-5057017",
   "https://www.mydealz.de/deals/lego-weihnachtliches-lebkuchenhaus-40809-fur-2399-euro-bei-bezahlung-uber-wero-alternate-2889834",
   "https://www.mydealz.de/deals/audible-standard-3-monate-fur-je-099-eur-15-eur-audible-guthaben-geschenkt-auch-fur-berechtigte-ehemalige-kunden-2889833",
-  "https://www.mydealz.de/deals/my-boo-soto-classic-gravelbike-mit-bambusrahmen-2889832"
+  "https://www.mydealz.de/deals/my-boo-soto-classic-gravelbike-mit-bambusrahmen-2889832",
+  "https://www.mydealz.de/deals/lego-botanicals-japanischer-roter-ahorn-bonsai-baum-10348-fur-2654-euro-bei-bezahlung-uber-wero-alternate-2889836",
+  "https://www.preisjaeger.at/deals/wmf-quality-one-kochtopfset-9-teilig-cromargan-edelstahl-1810-5-topfe-4-glasdeckel-induktionsgeeignet-374016",
+  "https://www.dealabs.com/bons-plans/vileda-balai-plat-h2pro-3479249",
+  "https://www.chollometro.com/ofertas/konix-naruto-shippuden-mando-con-cable-para-nintendo-switch-switch-2-y-pc-2104479",
+  "https://www.chollometro.com/ofertas/sd-toys-set-taza-y-llavero-metalico-el-exorcista-2104477",
+  "https://www.chollometro.com/ofertas/maybelline-new-york-instant-anti-age-corrector-de-ojeras-2x-01light-2104476",
+  "https://www.hotukdeals.com/deals/davidoff-adventure-eau-de-toilette-100mp-5057021",
+  "https://www.hotukdeals.com/deals/waitrose-british-native-breeds-beef-mince-15-750g-5057020",
+  "https://www.hotukdeals.com/deals/styx-blades-of-greed-xbox-series-xs-xbox-cloud-gaming-5057019"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796491353.7727435,
+  "geizhals": 1796493196.2674546,
   "ebay": 1796492881.283148
  },
  "ebay_seen": {
@@ -1861,8 +1861,8 @@
   "https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796493105.9471183,
+  "blocks": 2,
+  "pause_until": 1796500396.7390146,
   "blocked_since": 1796489505.94712
  }
 }
