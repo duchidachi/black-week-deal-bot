@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/e-scooter-y8s-fur-307-2889583",
-  "https://www.mydealz.de/deals/philips-shaver-series-3000-s334213-rasierer-nass-trocken-skinprotect-bartschneider-ladestation-reisetasche-bestpreis-2889582",
-  "https://www.mydealz.de/deals/prime-philips-steamer-3000-serie-weiss-1000-w-2889581",
-  "https://www.mydealz.de/deals/ebookde-thalia-hugendubel-amazon-ebook-nordseekirimi-aenne-feddersen-und-der-vergessene-tod-kustenkrimi-43-13595-bew-auf-amazon-2889578",
-  "https://www.mydealz.de/deals/macbook-air-15-zoll-silber-16-gb-ram-1-tb-ssd-2889580",
-  "https://www.dealabs.com/bons-plans/paw-patrol-pat-patrouille-vehicule-rc-chase-voiture-telecommandee-chase-3479013",
-  "https://www.dealabs.com/bons-plans/kit-de-recharge-greenup-connecte-pour-voiture-electrique-prise-legrand-37-kw-compteur-wifi-tableau-de-protections-monte-3479011",
-  "https://www.chollometro.com/ofertas/bolso-replay-java-2103968",
-  "https://www.chollometro.com/ofertas/eukanuba-yorkshire-terrier-alimento-seco-para-perros-3-kg-2103967",
-  "https://www.chollometro.com/ofertas/vina-eguia-albarino-blanco-2024-do-rias-baixas-075-l-2103965",
   "https://www.chollometro.com/ofertas/tristar-plancha-de-vapor-2000-w-021-l-suela-de-ceramica-autolimpieza-2103964",
   "https://www.chollometro.com/ofertas/reloj-citizen-tsuyosa-nj0159-86z-mov-automatico-zafiro-caja-40mm-2103963",
   "https://www.chollometro.com/ofertas/konix-naruto-shippuden-funda-de-proteccion-y-transporte-nintendo-switch-2-2103962",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/mugler-alien-eau-de-parfum-gift-set-5057103",
   "https://www.hotukdeals.com/deals/drpawpaw-x-paddington-lip-balm-duo-with-keyring-2-x-4g-5057102",
   "https://www.hotukdeals.com/deals/chad-valley-dinosaur-play-tent-and-tunnel-5057101",
-  "https://www.hotukdeals.com/deals/320l-plastic-garden-storage-box-black-or-dark-grey-5057100"
+  "https://www.hotukdeals.com/deals/320l-plastic-garden-storage-box-black-or-dark-grey-5057100",
+  "https://www.mydealz.de/deals/kreafunk-orion-horetelefoner-2889924",
+  "https://www.mydealz.de/deals/bjork-vespertine-vinyl-2889921",
+  "https://www.chollometro.com/ofertas/mando-inalambrico-de-animal-crossing-para-nintendo-switch-2-2104683",
+  "https://www.chollometro.com/ofertas/drasanvi-azucar-de-abedul-puro-xilitol-edulcorante-100-natural-bajo-indice-glucemico-superalimento-cero-calorias-300-g-2104681",
+  "https://www.chollometro.com/ofertas/canarias-en-diciembre-vuelos-directos-por-solo-14eur-trayecto-29eur-ida-y-vuelta-salidas-desde-valencia-2104680",
+  "https://www.chollometro.com/ofertas/contour-raton-ergonomico-rollermouse-rojo-2104679",
+  "https://www.chollometro.com/ofertas/ugears-star-wars-at-st-walker-puzzle-3d-regalos-star-wars-para-hombres-2104676",
+  "https://www.chollometro.com/ofertas/lote-minecraft-dungeons-ii-deluxe-edition-switch-2-plus-turtle-beach-controller-travel-case-2104675",
+  "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-hojiblanca-5l-2104662",
+  "https://www.hotukdeals.com/deals/shark-stainstriker-stain-spot-cleaner-charcoal-5057104"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796504281.487232,
+  "geizhals": 1796506127.2610404,
   "ebay": 1796505811.79468
  },
  "ebay_seen": {
@@ -1859,7 +1859,8 @@
   "https://www.mydealz.de/deals/marstek-venus-e-30-512-kwh-ac-gekoppelter-stromspeicher-fur-balkonkraftwerk-pv-anlagen-799eur-bei-abholung-in-duisburg-2879964",
   "https://www.mydealz.de/deals/chio-dip-mild-salsa-200ml-prime-spar-abo-2867117",
   "https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214",
-  "https://www.mydealz.de/deals/profizelt24-15-rabatt-auf-alle-partyzelte-faltpavillons-gartenpavillons-pagodenzelte-zb-toolport-6x10m-2863624"
+  "https://www.mydealz.de/deals/profizelt24-15-rabatt-auf-alle-partyzelte-faltpavillons-gartenpavillons-pagodenzelte-zb-toolport-6x10m-2863624",
+  "https://www.mydealz.de/deals/corona-extra-premium-lager-dosenbier-einweg-internationales-lager-bier-24-x-033-l-zzgl-pfand-prime-spar-abo-2889908"
  ],
  "geizhals": {
   "blocks": 2,
