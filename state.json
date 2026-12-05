@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/montre-de-plongee-automatique-seiko-prospex-sumo-spb321j1-45-mm-cadran-bleu-bracelet-acier-saphir-200-m-3478628",
-  "https://www.dealabs.com/bons-plans/selection-de-15-jeux-en-promotion-sur-pc-a-moins-de-10eur-ex-the-spell-brigade-hitman-world-of-assassination-dematerialise-steam-3478627",
-  "https://www.dealabs.com/codes-promo/50eur-de-reduction-des-229eur-dachat-sur-une-selection-hp-3478626",
   "https://www.dealabs.com/bons-plans/montre-automatique-mido-multifort-skeleton-chronograph-m0386621704000-43-mm-cadran-bleu-squelette-bracelet-caoutchouc-saphir-100-m-3478625",
   "https://www.dealabs.com/bons-plans/10-sur-tous-les-jeux-de-societe-au-comptoir-des-arpenteurs-3478624",
   "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-s25-fe-5g-128go-noir-absolu-3478623",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/merrell-moab-adventure-3-waterproof-walking-shoes-uk-65-7-only-5056694",
   "https://www.hotukdeals.com/deals/buy-any-6-pack-and-get-a-free-6-pack-of-original-glazed-doughnuts-use-code-word-in-store-automatically-at-checkout-via-delivery-app-5056693",
   "https://www.hotukdeals.com/deals/amazon-basics-300-pack-aa-alkaline-industrial-batteries-15-volt-5-year-shelf-life-5056692",
-  "https://www.hotukdeals.com/deals/salter-air-fryers-wcode-verticook-dual-6l-double-xl-ps7199-toronto-verticook-ultra-air-9l-ps8099-dual-view-oven-xl-12l-ps9719-more-5056691"
+  "https://www.hotukdeals.com/deals/salter-air-fryers-wcode-verticook-dual-6l-double-xl-ps7199-toronto-verticook-ultra-air-9l-ps8099-dual-view-oven-xl-12l-ps9719-more-5056691",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-via-13470eur-en-bon-dachat-eleclerc-ruffec-3478975",
+  "https://www.hotukdeals.com/deals/various-hooded-longline-quilted-womens-puffer-coats-with-code-17-styles-available-5056697",
+  "https://www.hotukdeals.com/deals/soundcore-sleep-a20-by-anker-sleep-earbuds-5056696"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796457973.290834,
-  "ebay": 1796458701.7509906
+  "ebay": 1796459625.176033
  },
  "ebay_seen": {
   "187110721591": 139.1,
