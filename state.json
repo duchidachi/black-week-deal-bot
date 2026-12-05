@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/moto-ktm-1290-super-adventure-s-2024-grise-1290cm2-garantie-4ans-3478926",
-  "https://www.chollometro.com/ofertas/resident-evil-3-para-switch-2-gkc-2103832",
-  "https://www.chollometro.com/ofertas/waboba-pelota-saltarina-dark-side-of-moon-ballland-2103831",
-  "https://www.chollometro.com/ofertas/tarjeta-regalo-de-playstation-store-de-10eur-2103830",
-  "https://www.chollometro.com/ofertas/silent-hill-f-day-one-edition-ps5-2103829",
-  "https://www.chollometro.com/ofertas/tarjeta-regalo-de-playstation-store-de-20eur-2103828",
   "https://www.chollometro.com/ofertas/pantalla-fluval-reef-40-led-2103825",
   "https://www.chollometro.com/ofertas/bizak-mini-world-playset-cocina-con-5-bolas-set-de-cocina-de-juguete-en-miniatura-con-electrodomesticos-y-accesorios-ninos-y-ninas-2103822",
   "https://www.chollometro.com/ofertas/fuente-nox-hummer-gdm-1000w-80-plus-gold-modular-atx-31-pcie-51-2103819",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/camisetas-levis-desde-599-2104467",
   "https://www.hotukdeals.com/deals/car-park-capital-pc-steam-early-acces-overwhelmingly-positive-5057010",
   "https://www.hotukdeals.com/deals/monopoly-pokemon-5057009",
-  "https://www.hotukdeals.com/deals/lacoste-metropole-collection-link-bracelet-various-colours-using-voucher-5057008"
+  "https://www.hotukdeals.com/deals/lacoste-metropole-collection-link-bracelet-various-colours-using-voucher-5057008",
+  "https://www.mydealz.de/deals/vw-t-cross-r-line-limited-116-ps-6-gang-mj-2027-iq-matrix-kostenlose-lieferung-frei-konfig-neuwagen-auch-lifelimited-etc-2856687",
+  "https://www.dealabs.com/bons-plans/rowenta-x-force-flex-960-complete-rh2098wo-aspirateur-balai-sans-fil-100-aw-rouge-3479245",
+  "https://www.dealabs.com/bons-plans/chaussures-converse-chuck-taylor-all-star-ox-noir-unisexe-3479244",
+  "https://www.dealabs.com/bons-plans/banc-de-rangement-songmics-pouf-pliable-bout-de-lit-110-x-38-x-38-cm-gris-3479243",
+  "https://www.chollometro.com/ofertas/revell-03773-airbus-a350-900-turkish-airlines-2104469",
+  "https://www.hotukdeals.com/deals/kikkoman-naturally-brewed-original-soy-sauce-1-litre-100-natural-ingredients-authentic-premium-japanese-soy-sauce-5057012"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796491353.7727435,
-  "ebay": 1796491037.7836537
+  "ebay": 1796491960.4089885
  },
  "ebay_seen": {
   "187110721591": 139.1,
