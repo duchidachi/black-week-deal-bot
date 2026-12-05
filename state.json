@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T10:51:02+00:00"
+   "checked": "2026-12-05T11:25:09+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T10:50:34+00:00"
+   "checked": "2026-12-05T11:24:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T10:52:12+00:00"
+   "checked": "2026-12-05T11:23:27+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T10:51:47+00:00"
+   "checked": "2026-12-05T11:24:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T10:51:59+00:00"
+   "checked": "2026-12-05T11:23:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T10:51:35+00:00"
+   "checked": "2026-12-05T11:24:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T10:51:20+00:00"
+   "checked": "2026-12-05T11:24:54+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lenovo-idea-tab-display-11-25k-2560x1600-90hz-ram-8gb-memory-128gb-5056478",
-  "https://www.mydealz.de/deals/prime-bosch-professional-10-stuck-hss-spiralbohrer-pointteq-fur-metall-24-x-30-x-57-mm-zubehor-bohrschrauber-auch-andere-grossen-2889282",
-  "https://www.mydealz.de/deals/buchenholz-brennholz-kammergetrocknet-20-rm-komplette-lkw-lieferung-2889280",
-  "https://www.dealabs.com/bons-plans/alimentation-atx-thermalright-sp-1000w-platinium-blanchenoir-3478751",
-  "https://www.chollometro.com/ofertas/chaise-longue-izquierda-relax-electrica-lexi-3-colores-2103567",
-  "https://www.chollometro.com/ofertas/frigorifico-combi-hyundai-hcb18155nei01-no-frost-181cm-253l-e-inox-motor-inverter-2103566",
   "https://www.chollometro.com/ofertas/estuche-sherwood-lilo-stitch-rectangle-pencil-case-cremallera-2103564",
   "https://www.chollometro.com/ofertas/haier-frigorifico-multidoor-cube-90-series-5-cube-90e-classinoxsh5creh209mp-2103563",
   "https://www.chollometro.com/ofertas/chaise-longue-3-plazas-ciro-reversible-beige-o-negro-2103562",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/lotvde-24-rouleaux-de-papier-hygienique-renova-ultra-soin-3479081",
   "https://www.dealabs.com/bons-plans/vinyle-2lp-david-guetta-nothing-but-the-beat-3479080",
   "https://www.hotukdeals.com/deals/dragons-dogma-2-dark-arisen-expansion-pcsteam-5056812",
-  "https://www.hotukdeals.com/deals/medela-classic-personalfit-flex-double-pumping-kit-for-electric-pumps-compatible-with-freestyle-hands-free-and-swing-maxi-5056811"
+  "https://www.hotukdeals.com/deals/medela-classic-personalfit-flex-double-pumping-kit-for-electric-pumps-compatible-with-freestyle-hands-free-and-swing-maxi-5056811",
+  "https://www.mydealz.de/deals/steelseries-apex-pro-tkl-gen-3-tastatur-in-schwarz-weiss-hall-effekt-omnipoint-30-rapid-trigger-oled-display-rgb-tkl-de-amazonmms-2889655",
+  "https://www.mydealz.de/deals/norwegen-1-woche-330qm-ferienhaus-fur-21-personen-ab-333eur-ski-alpin-langlauf-nahe-bergen-2889653",
+  "https://www.dealabs.com/bons-plans/gamesir-g7-pro-pcxbox-semi-silver-3479086",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-watch-ultra-2025-5056815",
+  "https://www.hotukdeals.com/deals/funko-bitty-boxes-disney-lilo-stitch-lilos-home-with-scrump-5056814",
+  "https://www.hotukdeals.com/deals/willow-spread-200g-farmfoods-erdington-5056813"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796467814.8514943,
+  "geizhals": 1796469788.659716,
   "ebay": 1796469471.5832038
  },
  "ebay_seen": {
