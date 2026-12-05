@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/stor-multiple-sandwich-box-bluey-5056417",
-  "https://www.hotukdeals.com/deals/litogo-christmas-tree-lights-2m-5056416",
-  "https://www.hotukdeals.com/deals/free-delivery-on-all-food-and-grocery-orders-from-ps25-5056415",
-  "https://www.hotukdeals.com/deals/remington-colour-cut-mens-hair-clipper-hc5035-5056414",
-  "https://www.hotukdeals.com/deals/lg-27gm950b-b-27-lg-ultragear-evo-gm9-gaming-monitor-5k-hyper-mini-led-dual-mode-160-330hz-refresh-black-with-blc-5056413",
-  "https://www.mydealz.de/deals/8-tagige-rundreise-traumhaftes-kappadokien-2889238",
   "https://www.mydealz.de/deals/atm-gaming-quickstop-das-buchstaben-duell-familien-edition-fur-2-7-spieler-ab-7-jahren-prime-2889237",
   "https://www.mydealz.de/deals/nintendo-switch-mario-kart-8-deluxe-inkl-kostenlosen-switch-2-upgrade-at-joybuy-2889236",
   "https://www.mydealz.de/deals/cb-aeg-bugeleisen-db1740lg-easyline-farbe-linen-green-dampfstoss-90g-variabler-dampf-26g-anti-kalk-tropf-stopp-feinspray-2852328",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/juego-de-manualidades-para-hacer-llaveros-2104014",
   "https://www.chollometro.com/ofertas/guess-reloj-de-pulsera-para-mujer-mod-id-acero-inoxidable-2104011",
   "https://www.hotukdeals.com/deals/lg-oled42c66lb-42-oled-evo-ai-smart-4k-tv-2026-5056762",
-  "https://www.hotukdeals.com/deals/metallica-master-of-puppets-remastered-180gm-vinyl-album-5056761"
+  "https://www.hotukdeals.com/deals/metallica-master-of-puppets-remastered-180gm-vinyl-album-5056761",
+  "https://www.mydealz.de/deals/resident-evil-requiem-playstation-5-amazon-prime-1182-eur-coupon-anwenden-2889599",
+  "https://www.mydealz.de/deals/perfect-draft-fasser-bei-trinkgut-2889598",
+  "https://www.hotukdeals.com/deals/apple-macbook-neo-13-a18-pro-processor-8gb-ram-256gb-ssd-4-colours-2-year-guarantee-5056767",
+  "https://www.hotukdeals.com/deals/nordvpn-basic-10-devices-1-year-most-advanced-vpn-amazon-subscription-5056765",
+  "https://www.hotukdeals.com/deals/beats-powerbeats-pro-2-high-performance-earbuds-blackorangeblackpurple-5056766",
+  "https://www.hotukdeals.com/deals/bbunnahabhain-1978-45-yr-old-signatory-vintage-single-cask-whisky-70cl-426-5056764"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796463867.5157676,
-  "ebay": 1796464607.8251305
+  "ebay": 1796465531.2579365
  },
  "ebay_seen": {
   "187110721591": 139.1,
