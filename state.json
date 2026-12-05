@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T08:40:19+00:00"
+   "checked": "2026-12-05T09:12:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T08:40:44+00:00"
+   "checked": "2026-12-05T09:12:25+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T08:40:05+00:00"
+   "checked": "2026-12-05T09:13:26+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T08:39:12+00:00"
+   "checked": "2026-12-05T09:12:41+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T08:40:31+00:00"
+   "checked": "2026-12-05T09:13:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T08:39:31+00:00"
+   "checked": "2026-12-05T09:11:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T08:39:49+00:00"
+   "checked": "2026-12-05T09:13:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/kaufland-xtra-barilla-classic-pasta-versch-sorten-nudeln-2889182",
-  "https://www.preisjaeger.at/deals/bissell-2240n-spinwave-kabelloser-akku-bodenreiniger-373948",
-  "https://www.dealabs.com/bons-plans/acer-atlas-8-arc-g3-16go-ssd-512go-3478660",
-  "https://www.dealabs.com/codes-promo/2-accessoires-achetes-le-3eme-offert-sodastream-3478659",
-  "https://www.dealabs.com/bons-plans/sejour-5-jours-a-malte-mellieha-vols-ar-directs-hotel-viu57-avec-piscine-panoramique-rooftop-des-91eur-pers-3478656",
-  "https://www.dealabs.com/bons-plans/vol-paris-bva-dublin-du-1102-au-1602-3478653",
-  "https://www.chollometro.com/ofertas/nochevieja-en-ruta-2-3-ciudades-europeas-en-avion-desde-82-eur-paris-roma-edimburgo-venecia-milan-budapest-desde-6-aeropuertos-2103441",
-  "https://www.chollometro.com/cupones/6eur-de-descuento-en-tu-proximo-pedido-just-eat-2103440",
-  "https://www.chollometro.com/ofertas/calvin-klein-round-buckle-35mm-fixed-lv04d7069g-cinturones-hombre-2103439",
-  "https://www.chollometro.com/ofertas/huggies-huggies-little-hugs-unisex-baby-6-pack-basic-bodysuit-baby-toddler-formal-button-down-shirt-unisex-bebe-6-meses-2103437",
-  "https://www.hotukdeals.com/deals/veuve-clicquot-yellow-label-champagne-70cl-more-card-price-5056375",
-  "https://www.preisjaeger.at/deals/boom-black-friday-angebote-zb-10-auf-ausgewahlte-woom-go-explore-und-off-50-auf-ausgewahlte-zubehor-bundles-371933",
   "https://www.dealabs.com/bons-plans/marvels-wolverine-sur-ps5-3478661",
   "https://www.dealabs.com/bons-plans/star-wars-lego-ultimate-collector-series-faucon-millenium-3478658",
   "https://www.dealabs.com/bons-plans/2-accessoires-achetes-le-3eme-offert-sodastream-3478659",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-ii-royal-edition-sur-xbox-series-xis-pc-dematerialise-store-islande-2699eur-sur-store-france-3478992",
   "https://www.hotukdeals.com/deals/carrera-vengeance-mens-mountain-bike-limited-edition-black-gold-m-l-xl-frames-5056717",
   "https://www.hotukdeals.com/deals/marc-jacobs-daisy-love-eau-de-toilette-50ml-5056715",
-  "https://www.hotukdeals.com/deals/carrera-vengeance-mens-mountain-bike-black-xs-s-m-l-xl-frames-5056714"
+  "https://www.hotukdeals.com/deals/carrera-vengeance-mens-mountain-bike-black-xs-s-m-l-xl-frames-5056714",
+  "https://www.dealabs.com/bons-plans/lets-sing-2026-2-mics-sur-xbox-series-x-3479004",
+  "https://www.dealabs.com/bons-plans/guitare-folk-acoustique-martin-0-x1-black-gig-bag-inclus-3479003",
+  "https://www.chollometro.com/ofertas/chivas-regal-12-anos-whisky-escoces-de-mezcla-700-ml-cr-2103936",
+  "https://www.chollometro.com/ofertas/like-a-dragon-infinite-wealth-ps5-uk-2103934",
+  "https://www.chollometro.com/ofertas/solo-dlc-cronos-lazarus-para-sx-y-pc-store-islandesa-2103932",
+  "https://nl.pepper.com/aanbiedingen/ing-beleggen-ontvang-tijdelijk-tot-eur-200-cashback-431061",
+  "https://nl.pepper.com/aanbiedingen/ten-cate-fleece-badjas-431060",
+  "https://nl.pepper.com/kortingscode/20-korting-op-alles-bij-jeanscenternl-ook-kuyichi-431059",
+  "https://www.hotukdeals.com/deals/free-lego-christmas-ornament-make-take-instore-sutton-coldfield-poss-national-5049854",
+  "https://www.hotukdeals.com/deals/rabanne-fame-eau-de-parfum-spray-80ml-5056720",
+  "https://www.hotukdeals.com/deals/moschino-mini-giftset-collection-4-x-5ml-free-cc-5056719",
+  "https://www.hotukdeals.com/deals/morrisons-the-best-caramel-apple-crumble-mince-pies-4-pack-5056718"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796459939.2890496,
+  "geizhals": 1796461904.484209,
   "ebay": 1796461590.2247987
  },
  "ebay_seen": {
