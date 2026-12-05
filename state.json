@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/15-de-remise-des-70eur-dachat-3479015",
-  "https://www.dealabs.com/bons-plans/uniqlo-c-sweat-half-zip-pullover-vert-fonce-3479014",
-  "https://nl.pepper.com/aanbiedingen/einhell-tc-rh-800-4f-boorhamer-800w-26j-sds-plus-26mm-beton-431067",
-  "https://www.hotukdeals.com/deals/tanness-car-dehumidifier-bags-2x1kg-reusable-microwave-rechargeable-anti-slip-4-pack-ps1949-car-home-5056745",
-  "https://www.hotukdeals.com/deals/broforce-playstation-store-only-ps179-with-a-ps-plus-subscription-5056744",
   "https://www.hotukdeals.com/deals/cyberpunk-2077-xbox-series-xs-one-5056743",
   "https://www.hotukdeals.com/deals/san-miguel-especial-15x440ml-clubcard-price-5056742",
   "https://www.mydealz.de/deals/mediamarkt-5eur-coupon-geschenkt-bei-kauf-von-50eur-geschenkkarte-offline-2889588",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/pantalon-de-trabajo-para-dickies-action-flex-trouser-desde-eur399-4-colores-2104685",
   "https://www.chollometro.com/ofertas/duo-minecraft-dungeons-ii-deluxe-edition-switch-2-plus-turtle-beach-rematch-wireless-controlle-2104684",
   "https://www.chollometro.com/ofertas/gratis-consigue-045-eur-en-revolut-con-el-curso-de-monad-2104678",
-  "https://www.hotukdeals.com/deals/blur-magic-whip-rsd25-half-speed-zoetrope-picture-disc-vinyl-5057105"
+  "https://www.hotukdeals.com/deals/blur-magic-whip-rsd25-half-speed-zoetrope-picture-disc-vinyl-5057105",
+  "https://www.mydealz.de/deals/topcashback-150eur-cashback-fur-das-abonnieren-des-lego-magazin-fur-kinder-2889926",
+  "https://www.mydealz.de/deals/penny-paulaner-spezi-mit-der-penny-app-2889925",
+  "https://www.dealabs.com/bons-plans/sejour-5-grece-mykonos-3479306",
+  "https://www.chollometro.com/ofertas/6-botellas-mas-vilella-2023-2104691",
+  "https://www.chollometro.com/ofertas/camiseta-de-visitante-puma-para-hombre-de-chipre-del-norte-aun-quedan-4-tallas-2104690"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796506127.2610404,
-  "ebay": 1796505811.79468
+  "ebay": 1796506734.6774378
  },
  "ebay_seen": {
   "187110721591": 139.1,
