@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/coffret-2-cd-jacques-brel-ne-me-quitte-pas-le-plat-pays-3478869",
-  "https://www.chollometro.com/ofertas/gigabyte-tarjeta-grafica-rtx-5080-windforce-oc-sff-16gb-gddr7-2103727",
-  "https://www.chollometro.com/ofertas/forza-horizon-6-playstation-5-2103726",
-  "https://www.chollometro.com/ofertas/launch-x431-pad-iii-escaner-automotriz-de-diagnostico-envio-gratis-liquidacion-2103725",
-  "https://www.chollometro.com/ofertas/honor-watch-6-pro-15-amoled-tandem-ltpo-5500-nits-gps-l1l5-ip69k-correa-adicional-earbuds-clip-2-pro-garantia-total-12-meses-2103724",
   "https://www.chollometro.com/ofertas/kit-perforadora-hidraulica-80-kn-6-troqueles-bomba-manual-12-a-2-azul-2103723",
   "https://www.chollometro.com/ofertas/falomir-set-de-1-cubilete-de-plastico-2103722",
   "https://www.chollometro.com/ofertas/robot-aspirador-y-fregasuelos-no-name-mova-e20s-pro-navegacion-basica-13000-pa-wifi-2103721",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/ultje-erdnusse-pikant-180-g-179eur-suchard-express-kakaopulver-400g-beutel-215eur-spar-abo-prime-2859367",
   "https://www.dealabs.com/bons-plans/chargeur-voiture-allume-cigare-ugreen-90-w-cable-retractable-integre-ports-usb-c-usb-a-charge-rapide-coloris-noir-3479179",
   "https://www.dealabs.com/bons-plans/station-de-charge-sans-fil-3-en-1-ugreen-magflow-qi2-15-w-25-w-pliable-iphoneairpodsapple-watch-vendeur-tiers-3479178",
-  "https://www.hotukdeals.com/deals/apple-tv-free-for-1-month-new-and-returning-accounts-5056932"
+  "https://www.hotukdeals.com/deals/apple-tv-free-for-1-month-new-and-returning-accounts-5056932",
+  "https://www.mydealz.de/deals/vw-t-cross-life-10-tsi-2027-mit-95-ps-und-5-gang-0eur-uf-acc-travel-assist-side-assist-led-weitere-modelle-eu-neuwagen-2889768",
+  "https://www.mydealz.de/deals/prime-duschdas-care-duschgel-kokos-sheabutter-x-225-ml-2868204",
+  "https://www.dealabs.com/bons-plans/aquarium-tropical-pur-60-blanc-48l-kit-complet-3479180",
+  "https://www.hotukdeals.com/deals/biscoff-advent-calender-in-stock-now-ps1-5056935",
+  "https://www.hotukdeals.com/deals/hasbro-gaming-bop-it-disney-stitch-electronic-5056934"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796481620.1663897,
-  "ebay": 1796482336.2112684
+  "ebay": 1796483258.5462272
  },
  "ebay_seen": {
   "187110721591": 139.1,
