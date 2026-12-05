@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lagavulin-16-whisky-prime-2889172",
-  "https://www.mydealz.de/deals/globus-hasseroder-1-kasten-20-flaschen-versch-sorten-2889171",
-  "https://www.mydealz.de/deals/gartenbar-mit-barluke-und-pultdach-2886378",
-  "https://www.dealabs.com/bons-plans/livraison-mondial-relay-gratuite-3478644",
-  "https://www.dealabs.com/bons-plans/samsung-galaxy-s25-ai-12-gb-ram-256-go-50-mp-navy-bleu-marine-3478643",
-  "https://www.dealabs.com/bons-plans/spa-gonflable-carre-ospazia-6-places-filtre-et-bache-inclus-185-x-185-cm-3478641",
   "https://www.dealabs.com/bons-plans/poele-tefal-virtuoso-28-cm-compatible-tous-feux-acier-inoxydable-base-thermo-fusion-3478640",
   "https://www.chollometro.com/ofertas/body-earth-love-crema-de-manos-con-manteca-de-karite-set-de-regalo-para-manos-tamano-conveniente-locion-de-regalo-para-navidad-2103424",
   "https://www.chollometro.com/ofertas/konix-naruto-shippuden-raton-gaming-cableinalambrico-pc-edicion-pro-collector-numerada-26-000-dpi-2103423",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/little-people-collector-masters-of-the-universe-evil-warriors-set-5056704",
   "https://www.hotukdeals.com/deals/karcher-k5-wcm-flex-eco-booster-pressure-washer-5056703",
   "https://www.hotukdeals.com/deals/olmeca-altos-plata-tequila-100-blue-weber-agave-38-abv-70cl-5056702",
-  "https://www.hotukdeals.com/deals/apple-mac-mini-with-m6-chip-12-core-cpu-and-12-core-gpu-16gb-unified-memory-256gb-discount-at-checkout-5056701"
+  "https://www.hotukdeals.com/deals/apple-mac-mini-with-m6-chip-12-core-cpu-and-12-core-gpu-16gb-unified-memory-256gb-discount-at-checkout-5056701",
+  "https://www.mydealz.de/deals/creative-sound-blaster-gs3-pc-soundbar-usb-c-bt-54-ohne-subwoofer-24w-peak-fur-3599eur-inkl-versand-at-creative-2889556",
+  "https://www.mydealz.de/deals/amazon-prime-deja-vu-oriental-aperitif-07l-17-mit-coupon-fur-772eur-2889555",
+  "https://www.dealabs.com/bons-plans/30-en-bon-dachat-sur-les-consoles-nintendo-switch-oled-lite-pont-sainte-maxence-60-3478985",
+  "https://www.dealabs.com/bons-plans/velo-de-triathlon-van-rysel-shimano-ultegra-di2-2x12v-capteur-de-puissance-xcr-brut-blanc-3478984",
+  "https://www.dealabs.com/bons-plans/tee-shirt-volcom-a-manches-courtes-iconic-100-coton-taille-du-xs-au-xl-3478983",
+  "https://www.chollometro.com/ofertas/grupo-erik-archivador-4-anillas-toy-story-a4-carpeta-anillas-a4-con-separadores-de-tapa-dura-banda-elastica-carpetas-2103916"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796459939.2890496,
-  "ebay": 1796459625.176033
+  "ebay": 1796460667.053733
  },
  "ebay_seen": {
   "187110721591": 139.1,
