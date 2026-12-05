@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T05:55:37+00:00"
+   "checked": "2026-12-05T06:28:31+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T05:56:36+00:00"
+   "checked": "2026-12-05T06:28:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T05:55:06+00:00"
+   "checked": "2026-12-05T06:28:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T05:55:57+00:00"
+   "checked": "2026-12-05T06:28:56+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T05:55:18+00:00"
+   "checked": "2026-12-05T06:28:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T05:56:20+00:00"
+   "checked": "2026-12-05T06:29:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T05:56:07+00:00"
+   "checked": "2026-12-05T06:29:32+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-via-9340eur-sur-la-carte-de-fidelite-chateaugiron-35-3478546",
-  "https://www.dealabs.com/bons-plans/pack-nintendo-console-nintendo-switch-2-batterie-remplacable-legendes-pokemon-z-a-3478545",
-  "https://www.chollometro.com/ofertas/flowhole-power-bank-50000mah-bateria-externa-pd-30w-carga-rapida-powerbank-2103288",
-  "https://www.chollometro.com/ofertas/jbl-grip-altavoz-bluetooth-compacto-azul-sonido-jbl-pro-impermeabilita-ip68-autonomia-14-h-2103287",
-  "https://www.chollometro.com/ofertas/einhell-juego-de-5-discos-de-corte-de-inox-y-metal-de-115-x-1-mm-2103285",
   "https://www.chollometro.com/ofertas/bascula-de-cocina-digita-bascula-digital-10kg-medicion-precisa-hasta-1g-estilizada-y-delgada-balanza-para-alimentos-2103284",
   "https://www.chollometro.com/ofertas/zapatillas-asics-gel-cumulus-16-outlet-san-vicente-del-raspeig-2103283",
   "https://www.chollometro.com/ofertas/lol-surprise-plush-surprise-character-incluye-7-sorpresas-peluche-coleccionable-con-llavero-6-estilos-para-coleccionar-2103281",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/bose-ultra-open-bluetooth-earbuds-openaudio-multipoint-ipx4-ps14995-50-off-rrp-lowest-ever-on-amazon-5056636",
   "https://www.mydealz.de/deals/mcpaper-bundesweit-offline-20-rabatt-ab-20eur-einkaufswert-nur-heute-0512-2889458",
   "https://www.preisjaeger.at/gutschein/billa-clickcollect-online-shop-5eur-ab-59eur-einkauf-373969",
-  "https://www.mydealz.de/deals/philips-skylight-vitaup-led-panel-90x60-2889469"
+  "https://www.mydealz.de/deals/philips-skylight-vitaup-led-panel-90x60-2889469",
+  "https://www.mydealz.de/deals/berlin-nur-512-juleica-elektra-boulderhalle-eintritt-850-eur-statt-1450-eur-2889452",
+  "https://www.preisjaeger.at/gutschein/ikea-10eur-ab-50eur-373970",
+  "https://nl.pepper.com/aanbiedingen/super-mario-piranha-plant-escape-game-431047",
+  "https://www.hotukdeals.com/deals/gillette-labs-with-exfoliating-bar-with-a-magnetic-stand-free-cc-amazon-link-in-description-5056639",
+  "https://www.hotukdeals.com/deals/givenchy-gentleman-eau-de-parfum-boisee-100ml-wcode-5056638"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796450089.1532876,
+  "geizhals": 1796452060.7528498,
   "ebay": 1796451746.452617
  },
  "ebay_seen": {
