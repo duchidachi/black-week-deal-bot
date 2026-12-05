@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T09:12:51+00:00"
+   "checked": "2026-12-05T09:44:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T09:12:25+00:00"
+   "checked": "2026-12-05T09:45:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T09:13:26+00:00"
+   "checked": "2026-12-05T09:45:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T09:12:41+00:00"
+   "checked": "2026-12-05T09:46:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T09:13:11+00:00"
+   "checked": "2026-12-05T09:45:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T09:11:57+00:00"
+   "checked": "2026-12-05T09:46:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T09:13:40+00:00"
+   "checked": "2026-12-05T09:45:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/yfood-nahrungsriegel-3-verschiedene-sorten-52-reduziert-2889191",
-  "https://www.mydealz.de/deals/gears-of-war-e-day-liquid-cooled-weapon-skin-set-steam-xbox-nvidia-app-2889214",
-  "https://www.mydealz.de/deals/lokal-wolt-hannover-gutscheinfehler-cheeseburger-bei-mcdonalds-fur-1eur-hildesheimer-str-2889212",
-  "https://www.mydealz.de/deals/gog-broforce-forever-pc-mac-2889211",
-  "https://www.dealabs.com/bons-plans/varta-lanterne-led-3478678",
-  "https://www.chollometro.com/ofertas/paranormal-activity-allegados-blu-ray-de-william-eubank-director-2103461",
-  "https://nl.pepper.com/aanbiedingen/jumbo-alle-jumbo-donuts-50-korting-nieuw-zeg-hallo-tegen-nutella-peanut-431005",
-  "https://www.hotukdeals.com/deals/six-islands-blended-malt-a-blend-of-malts-from-jura-arran-skye-orkney-islay-mull-5056392",
-  "https://www.hotukdeals.com/deals/denon-d-m41dab-hifi-system-cd-player-w-speakers-black-5056391",
   "https://www.mydealz.de/deals/edeka-mh-np-butter-von-landliebe-2889216",
   "https://www.dealabs.com/bons-plans/bottes-pressotherapie-fit-king-ft-008a-massage-pour-mollets-cuisses-bras-pieds-via-remise-panier-vendeur-tiers-3478681",
   "https://www.dealabs.com/bons-plans/pc-portable-hp-omen-173-ryzen-ai-7-350-qhd-240hz-rtx-5070-32go-ddr5-1to-w11-3478680",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/konix-naruto-shippuden-funda-de-proteccion-y-transporte-nintendo-switch-2-2103962",
   "https://www.hotukdeals.com/deals/samsung-galaxy-buds4-pro-wireless-noise-cancelling-earbuds-black-plus-ps50-samsung-cashback-5056741",
   "https://www.hotukdeals.com/deals/samsung-galaxy-buds4-pro-wireless-noise-cancelling-earbuds-black-plus-ps50-samsung-cashback-5056726",
-  "https://www.hotukdeals.com/deals/usb-c-to-usb-c-cable-66ft-type-c-charger-cable-240w-usb-c-cables-5056739"
+  "https://www.hotukdeals.com/deals/usb-c-to-usb-c-cable-66ft-type-c-charger-cable-240w-usb-c-cables-5056739",
+  "https://www.mydealz.de/deals/philips-evnia-27m2n3200nf-27-zoll-monitor-ips-full-hd-144-hz-amazon-mm-saturn-2889585",
+  "https://www.dealabs.com/bons-plans/version-nouveau-client-combo-clavier-et-souris-sans-fil-phillips-serie-3000-spt6348b19-version-francaise-noir-3479017",
+  "https://www.dealabs.com/codes-promo/15-de-remise-des-70eur-dachat-3479015",
+  "https://www.dealabs.com/bons-plans/uniqlo-c-sweat-half-zip-pullover-vert-fonce-3479014",
+  "https://nl.pepper.com/aanbiedingen/einhell-tc-rh-800-4f-boorhamer-800w-26j-sds-plus-26mm-beton-431067",
+  "https://www.hotukdeals.com/deals/tanness-car-dehumidifier-bags-2x1kg-reusable-microwave-rechargeable-anti-slip-4-pack-ps1949-car-home-5056745",
+  "https://www.hotukdeals.com/deals/broforce-playstation-store-only-ps179-with-a-ps-plus-subscription-5056744",
+  "https://www.hotukdeals.com/deals/cyberpunk-2077-xbox-series-xs-one-5056743",
+  "https://www.hotukdeals.com/deals/san-miguel-especial-15x440ml-clubcard-price-5056742"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796461904.484209,
+  "geizhals": 1796463867.5157676,
   "ebay": 1796463554.0820775
  },
  "ebay_seen": {
