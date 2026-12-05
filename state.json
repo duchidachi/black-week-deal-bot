@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/gutschein/ikea-10eur-ab-50eur-373970",
   "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-via-9340eur-sur-la-carte-de-fidelite-chateaugiron-35-3478546",
   "https://www.dealabs.com/bons-plans/pack-nintendo-console-nintendo-switch-2-batterie-remplacable-legendes-pokemon-z-a-3478545",
   "https://www.chollometro.com/ofertas/flowhole-power-bank-50000mah-bateria-externa-pd-30w-carga-rapida-powerbank-2103288",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/lies-of-p-xbox-series-x-one-game-5056637",
   "https://www.hotukdeals.com/deals/bose-ultra-open-bluetooth-earbuds-openaudio-multipoint-ipx4-ps14995-50-off-rrp-lowest-ever-on-amazon-5056636",
   "https://www.mydealz.de/deals/mcpaper-bundesweit-offline-20-rabatt-ab-20eur-einkaufswert-nur-heute-0512-2889458",
-  "https://www.preisjaeger.at/gutschein/billa-clickcollect-online-shop-5eur-ab-59eur-einkauf-373969"
+  "https://www.preisjaeger.at/gutschein/billa-clickcollect-online-shop-5eur-ab-59eur-einkauf-373969",
+  "https://www.mydealz.de/deals/philips-skylight-vitaup-led-panel-90x60-2889469"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796450089.1532876,
-  "ebay": 1796450821.657633
+  "ebay": 1796451746.452617
  },
  "ebay_seen": {
   "187110721591": 139.1,
