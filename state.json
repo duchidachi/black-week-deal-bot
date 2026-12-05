@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/7eur-de-reduction-des-69eur-dachat-19eur-des-159eur-30eur-des-199eur-sur-une-selection-darticles-3478530",
-  "https://www.dealabs.com/bons-plans/maquette-moto-a-construire-bandai-meccano-pro-ducati-monster-315-pieces-3478528",
   "https://nl.pepper.com/aanbiedingen/thuisbezorgd-eur-6-korting-voor-sinterklaas-430982",
   "https://nl.pepper.com/aanbiedingen/arc-raiders-nu-beschikbaar-op-xbox-gamepass-430981",
   "https://nl.pepper.com/aanbiedingen/alfaparf-milano-semi-di-lino-diamond-illuminating-mask-500-ml-at-bol-430939",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/parasol-chauffant-a-gaz-vxoyo-135-kw-puissance-reglable-roulettes-gris-ardoise-via-coupon-3478898",
   "https://www.hotukdeals.com/deals/rollercoaster-tycoon-double-pack-includes-rollercoaster-tycoon-deluxe-rollercoaster-tycoon-2-triple-thrill-pack-pcsteam-5056622",
   "https://www.dealabs.com/bons-plans/chauffage-soufflant-ceramique-pelonis-2000w-5-modes-thermostat-mode-eco-minuterie-24h-via-coupon-3478899",
-  "https://www.hotukdeals.com/deals/armani-code-75ml-edt-refillable-bottle-5056623"
+  "https://www.hotukdeals.com/deals/armani-code-75ml-edt-refillable-bottle-5056623",
+  "https://www.mydealz.de/deals/alice-fox-cottage-spielkuche-in-beige-fur-5419-eur-inkl-versand-mit-advent-jollyroom-2889329",
+  "https://www.hotukdeals.com/deals/kenzo-kenzo-homme-eau-de-parfum-spray-110ml-5056624"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796436320.3646016,
-  "ebay": 1796437046.745665
+  "ebay": 1796437969.5944505
  },
  "ebay_seen": {
   "187110721591": 139.1,
