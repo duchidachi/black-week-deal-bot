@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/dm-lokal-gratis-dmbio-mandel-zimt-crunchy-probierportion-75g-zu-jedem-einkauf-2889558",
-  "https://www.mydealz.de/deals/payback-pramien-10fach-punkte-auf-google-play-gutscheine-entspricht-5-rabatt-2889557",
-  "https://www.mydealz.de/deals/tiroler-otztal-area-47-wasserpark-mit-ubernachtung-inkl-fruhstuck-eintritt-ab-109eur-pp-mai-jul-2871353",
-  "https://www.dealabs.com/bons-plans/marvel-cosmic-invasion-deluxe-edition-sur-nintendo-switch-2-3478991",
-  "https://www.dealabs.com/bons-plans/google-fitbit-air-noir-volcanique-3478989",
-  "https://www.dealabs.com/bons-plans/lego-architecture-21061-notre-dame-de-paris-via-24eur-sur-la-carte-de-fidelite-2-bons-dachats-de-20eur-3478988",
   "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-roborock-f25-gt-neo-20-000-pa-inclinable-a-180-3478987",
   "https://www.dealabs.com/bons-plans/40-de-remise-sur-une-large-gamme-des-2-produits-ex-2-peignoirs-de-bain-450gr-9850eur-3478986",
   "https://www.chollometro.com/ofertas/diadora-zapatillas-de-piel-rally-punched-verde-2103925",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/descenders-next-game-preview-xbox-one-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5057065",
   "https://www.hotukdeals.com/deals/addis-18l-kitchen-food-waste-recycling-bin-stackable-caddy-sage-green-5057063",
   "https://www.hotukdeals.com/deals/renpho-weighing-scales-body-weight-for-bmi-muscle-mass-fitness-5057062",
-  "https://www.hotukdeals.com/deals/jmexsuss-20m-white-christmas-tree-lights-outdoorfairy-lights-mains-powered-5057061"
+  "https://www.hotukdeals.com/deals/jmexsuss-20m-white-christmas-tree-lights-outdoorfairy-lights-mains-powered-5057061",
+  "https://www.mydealz.de/deals/scary-movie-2026-uhd-leihen-prime-video-2889903",
+  "https://www.chollometro.com/ofertas/famivac-robot-aspirador-y-friegasuelos20000pa-autovaciado-lavado-de-mopa-2104627",
+  "https://www.chollometro.com/ofertas/speed-racer-4k-uhd-bd-blu-ray-2104626",
+  "https://www.chollometro.com/ofertas/aucuu-bolsa-pecho-hombre-de-gran-capacidad-impermeable-bandolera-crossbody-para-viajar-correr-ciclismo-negocios-2104625",
+  "https://www.chollometro.com/ofertas/smartwatch-google-pixel-watch-4-sl-aluminio-2104624",
+  "https://www.hotukdeals.com/deals/google-pixel-10-128-gb-for-ps399-or-256gb-for-ps449-5057066"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796500575.519234,
-  "ebay": 1796501194.486135
+  "ebay": 1796502117.896533
  },
  "ebay_seen": {
   "187110721591": 139.1,
