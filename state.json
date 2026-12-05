@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-editions-trophee-officiel-de-la-coupe-du-monde-de-la-fifa-43020-26eur-sur-la-carte-de-fidelite-2-ba-de-20eur-hypermarches-participants-3479027",
-  "https://www.dealabs.com/bons-plans/wltoys-voiture-rc-116-44-3479025",
-  "https://www.dealabs.com/bons-plans/resident-evil-requiem-switch-2-3479024",
-  "https://www.dealabs.com/bons-plans/hollow-knight-nintendo-switch-2-edition-nintendo-switch-2-3479023",
-  "https://www.chollometro.com/ofertas/vimar-k40990-kit-videoportero-2103993",
-  "https://www.chollometro.com/ofertas/nike-performance-pegasus-42-zapatillas-running-asfalto-2103992",
-  "https://www.chollometro.com/ofertas/set-de-herramientas-para-electricista-de-1000v-13-piezas-2103991",
-  "https://www.chollometro.com/ofertas/travelers-club-maleta-de-mano-skyline-negro-55-cm-2103990",
-  "https://www.chollometro.com/ofertas/asus-tuf-gaming-lc-iii-360-argb-refrigeracion-liquida-360mm-intelamd-aura-sync-blanco-2103989",
-  "https://www.chollometro.com/ofertas/bolso-hecho-a-mano-love-moschino-2103988",
   "https://www.chollometro.com/ofertas/belkin-cargador-belkin-compacto-usb-c-de-20-w-2103987",
   "https://www.chollometro.com/ofertas/mcfarlane-poppy-playtime-daddy-long-legs-18-cm-2103986",
   "https://www.chollometro.com/ofertas/ferroli-exclusiv-dzr-35-emisor-termico-electrico-350w-termostato-digital-blanco-2103985",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/mesa-joola-inside-15-2104709",
   "https://www.chollometro.com/ofertas/plancha-vertical-a-vapor-1300w-plancha-ligera-portatil-ideal-para-casa-y-viajes-por-su-tamano-2104708",
   "https://www.chollometro.com/ofertas/zapatillas-de-adidas-adizero-stabile-5-tool-115-4-tallas-40-a-42-23-2104707",
-  "https://www.chollometro.com/ofertas/easy-fry-xl-surface-freidora-de-aire-gran-superficie-de-coccion-doble-resistencia-8-programas-automaticos-formato-compacto-2104710"
+  "https://www.chollometro.com/ofertas/easy-fry-xl-surface-freidora-de-aire-gran-superficie-de-coccion-doble-resistencia-8-programas-automaticos-formato-compacto-2104710",
+  "https://www.mydealz.de/deals/nintendo-switch-2-switch-sports-resort-set-2026-mit-austauschbarem-akku-amazonfr-20-euro-rabatt-an-der-kasse-2889938",
+  "https://www.mydealz.de/deals/tui-cruises-kreuzfahrten-in-die-karibik-fur-leute-mit-flugangst-abbis-hamburg-ab-4699eur-pp-2889937",
+  "https://www.mydealz.de/deals/gut-gunstig-h-milch-ab-066-eur-2889936",
+  "https://www.mydealz.de/deals/edeka-paulaner-cola-spezi-oder-limonade-20-05-l-fur-999-eur-1-flasche-cola-gratis-2889934",
+  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-pack-vintage-vice-city-sur-ps5-dematerialise-3479320",
+  "https://www.dealabs.com/bons-plans/lave-linge-hublot-pose-libre-beno-bm0wt41241fb-12-kg-induction-l60cm-1400-trsmin-energyspin-classe-a-10-anthracite-3479323",
+  "https://www.chollometro.com/ofertas/funko-bitty-pop-disney-casa-de-lilo-lilo-con-scrump-y-stitch-superheroe-2104716",
+  "https://www.chollometro.com/ofertas/xiaomi-watch-s5-46-mm-smartwatch-hombre-y-mujer-gps-21-dias-2104715",
+  "https://www.chollometro.com/ofertas/krups-serenity-superautomatica-4-bebidas-espumador-de-leche-cafe-en-grano-15-bares-17l-deposito-agua-negro-2104713",
+  "https://www.chollometro.com/ofertas/maserati-zapatillas-de-piel-unisex-maserati-tridente-37-38-39-40-2104711"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796507973.4328005,
-  "ebay": 1796507657.6030154
+  "ebay": 1796508580.3647196
  },
  "ebay_seen": {
   "187110721591": 139.1,
