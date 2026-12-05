@@ -20,7 +20,7 @@
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T16:20:32+00:00"
+   "checked": "2026-12-05T19:56:28+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/plumon-de-invierno-refrigiwear-original-short-sparkle-de-mujer-en-4-colores-tallas-xs-a-xl-2103903",
-  "https://www.chollometro.com/ofertas/french-bloom-le-blanc-champagne-00o-150cl-2103900",
-  "https://www.chollometro.com/ofertas/adidas-womens-camiseta-essentials-linear-cotton-2103899",
   "https://www.chollometro.com/ofertas/vasagle-juego-de-2-taburetes-de-bar-2103898",
   "https://www.chollometro.com/ofertas/bruder-mannesmann-juego-de-herramientas-87-pzs-acero-cv-2103896",
   "https://www.chollometro.com/ofertas/ofituria-folios-de-colores-pack-100-hojas-a3-80gr-2103895",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/pets-alive-mommy-turtle-surprise-de-zuru-juguete-robot-de-tortuga-mascota-2104600",
   "https://www.chollometro.com/ofertas/jblpro-psb-1-2104601",
   "https://nl.pepper.com/aanbiedingen/lego-botanicals-lovely-plants-11518-431109",
-  "https://www.hotukdeals.com/deals/funko-pop-plus-one-piece-luffy-egghead-5057056"
+  "https://www.hotukdeals.com/deals/funko-pop-plus-one-piece-luffy-egghead-5057056",
+  "https://www.mydealz.de/deals/lica-q3-43-kompaktkamera-neu-2889891",
+  "https://www.mydealz.de/deals/omen-hyperx-omen-15-ga0179ng-gaming-notebook-schwarz-intel-core-ultra-7-245h-nvidia-geforce-rtx-5060-16-gb-ddr5-512-gb-ssd-2889890",
+  "https://www.chollometro.com/ofertas/juego-de-mesa-go-gecko-go-2104608"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796498729.0462818,
+  "geizhals": 1796500575.519234,
   "ebay": 1796500259.040386
  },
  "ebay_seen": {
@@ -1861,8 +1861,8 @@
   "https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796500396.7390146,
-  "blocked_since": 1796489505.94712
+  "blocks": 1,
+  "pause_until": 1796504188.2457385,
+  "blocked_since": 1796500588.2457402
  }
 }
