@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/rexona-aerosol-all-over-body-ocean-rush-150-ml-2104028",
-  "https://www.chollometro.com/ofertas/reloj-hamilton-jazzmaster-performer-h36205130-mov-automatico-h10-zafiro-caja-38mm-precio-final-2104027",
-  "https://www.chollometro.com/ofertas/fuente-para-gatos-acero-inoxidable-26l-bebedero-gatos-automatico-inox-2104026",
-  "https://www.chollometro.com/ofertas/reloj-hamilton-khaki-navy-frogman-h77455331-mov-automatico-h10-zafiro-caja-41mm-30atm300m-precio-final-2104023",
-  "https://www.chollometro.com/ofertas/asus-tuf-gaming-lc-iii-240-argb-refrigeracion-liquida-cpu-240mm-intelamd-aura-sync-negro-2104020",
-  "https://www.chollometro.com/ofertas/reloj-hamilton-jazzmaster-performer-h36225770-mov-automatico-h10-zafiro-caja-38mm-precio-final-2104019",
-  "https://www.chollometro.com/ofertas/furinno-eficiente-escritorio-para-ordenador-portatil-madera-roble-blancoacero-inoxidable-3962-d-x-10058-w-x-8534-h-cm-2104017",
-  "https://www.chollometro.com/ofertas/reloj-hamilton-khaki-field-expedition-h70315540-mov-automatico-h10-zafiro-caja-41mm-precio-final-2104016",
-  "https://nl.pepper.com/aanbiedingen/makita-dum604rfx-18v-grasschaar-met-30ah-accu-en-lader-voor-eur8939-incl-verzending-bij-gereedschapcentrum-431072",
   "https://www.hotukdeals.com/deals/lego-super-mario-72046-game-boy-set-for-adults-get-a-ps10-voucher-to-redeem-off-your-next-eligible-purchase-of-ps50-or-more-free-cc-5056771",
   "https://www.hotukdeals.com/deals/philips-hue-outdoor-extension-cable-25m-black-5056770",
   "https://www.hotukdeals.com/deals/vodafone-upgrade-customer-200gb-5g-data-unlimited-mins-texts-veryme-reward-ps144-cashback-ps16pm12m-ps20-tcb-ps4pm-effective-5056769",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/hot-wheels-monster-trucks-charge-chase-challenge-2-trucks-track-set-5057144",
   "https://www.hotukdeals.com/deals/ready-or-not-pc-steam-steam-deck-5057142",
   "https://www.hotukdeals.com/deals/diet-zero-coca-cola-caffeine-free-dr-pepper-22-litre-for-ps2-and-amny-other-drinvs-5057141",
-  "https://www.hotukdeals.com/deals/hugo-boss-deodorant-spray-5057139"
+  "https://www.hotukdeals.com/deals/hugo-boss-deodorant-spray-5057139",
+  "https://www.preisjaeger.at/deals/vignette-2027-noch-im-dezember-zum-alten-preis-kaufen-aber-achtung-bei-der-18-tage-frist-online-374005",
+  "https://www.chollometro.com/ofertas/cthulhu-the-cosmic-abyss-playstation-5-2104744",
+  "https://nl.pepper.com/aanbiedingen/8x-afligem-blon-of-texels-skuumkoppe-033-blik-431112",
+  "https://www.hotukdeals.com/deals/barbie-bubble-sparkle-mermaid-doll-5057153",
+  "https://www.hotukdeals.com/deals/discovery-box-notino-his-signutare-scents-by-dolcegabbana-5057152",
+  "https://www.hotukdeals.com/deals/24-pack-mini-fidget-spinner-toys-goodie-bag-stuffers-5057151",
+  "https://www.hotukdeals.com/deals/barbie-petal-pop-scented-doll-and-accessories-5057150",
+  "https://www.hotukdeals.com/deals/valery-madelyn-12pcs-country-red-green-and-white-christmas-tree-decorations-metal-christmas-jingle-bells-xmas-hanging-pendants-ornaments-5057149",
+  "https://www.hotukdeals.com/deals/peppa-pig-rainy-day-dress-up-figure-5057147"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796509827.038056,
-  "ebay": 1796510434.1592796
+  "ebay": 1796511357.257965
  },
  "ebay_seen": {
   "187110721591": 139.1,
