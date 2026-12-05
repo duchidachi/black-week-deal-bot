@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T00:59:58+00:00"
+   "checked": "2026-12-05T01:32:52+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T01:01:13+00:00"
+   "checked": "2026-12-05T01:32:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T01:01:00+00:00"
+   "checked": "2026-12-05T01:33:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T01:00:25+00:00"
+   "checked": "2026-12-05T01:34:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T01:00:41+00:00"
+   "checked": "2026-12-05T01:34:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T01:00:14+00:00"
+   "checked": "2026-12-05T01:33:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T00:59:43+00:00"
+   "checked": "2026-12-05T01:33:06+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/la-fortaleza-escondida-vose-blu-ray-2103255",
-  "https://www.chollometro.com/ofertas/maleta-de-cabina-extensible-flux-azul-marino-modelo-5520-2103254",
-  "https://www.chollometro.com/ofertas/vuelos-directos-de-ida-y-vuelta-a-marruecos-tanger-y-marrakech-barcelona-36eur-madrid-35eur-malaga-30eur-de-diciembre-a-marzo-2103253",
   "https://www.chollometro.com/ofertas/ausla-lapices-carpintero-octogonal-rojo-175mm-72uds-marcador-trazo-firme-claro-madera-plomo-para-industria-y-carpinteria-2103252",
   "https://www.chollometro.com/ofertas/chollazo-patinete-electrico-xiaomi-electric-scooter-6-lite-por-229-eur-5180-eur-en-cupon-carrefour-precio-efectivo-17720-eur-2103251",
   "https://nl.pepper.com/aanbiedingen/philips-3000-series-na34200-airfryer-72l-at-expert-424766",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/flat-strips-with-chicken-200g-dog-treats-5056614",
   "https://www.hotukdeals.com/deals/hugo-boss-alive-30ml-5056613",
   "https://www.mydealz.de/deals/the-last-ninja-collection-bonus-games-7-spiele-modul-2620eur-nintendo-switch-hommage-an-goldene-zeiten-usk-amazon-prime-2845398",
-  "https://www.hotukdeals.com/deals/beautysaid-rainbow-stained-glass-window-film-privacy-multicolour-445x200cm-5056615"
+  "https://www.hotukdeals.com/deals/beautysaid-rainbow-stained-glass-window-film-privacy-multicolour-445x200cm-5056615",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-pose-libre-comfee-cdwpf1201pw-we-eu-12-couverts-8-programmes-wifi-classe-e-via-coupon-3478894",
+  "https://www.dealabs.com/bons-plans/jeu-split-fiction-xbox-3478893",
+  "https://www.hotukdeals.com/deals/match-annual-2027-the-uks-bestselling-football-annual-a-perfect-present-5056616"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796432371.3683853,
+  "geizhals": 1796434340.2979827,
   "ebay": 1796434022.3511062
  },
  "ebay_seen": {
