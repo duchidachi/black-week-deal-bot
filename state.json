@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/diset-memo-photo-objects-juego-educativo-de-memoria-3-anos-diset-memo-photo-objects-juego-educativo-de-memoria-visual-para-ninos-2103224",
-  "https://www.chollometro.com/ofertas/traventia-escapada-a-londres-entradas-harry-potter-warner-bros-vuelos-hotel-3-centrico-traslado-estudio-desde-248eurpers-2103222",
   "https://www.chollometro.com/ofertas/dkny-jeans-minifalda-de-malla-con-lentejuelas-pequenas-2103221",
   "https://www.chollometro.com/ofertas/juego-digital-aeterna-lucis-para-s-y-x-store-islandesa-2103220",
   "https://nl.pepper.com/aanbiedingen/ubiquity-unifi-dream-router-7-430978",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/club-chocolate-7pack-orangemint-at-farmffods-instore-5056212",
   "https://www.hotukdeals.com/deals/huggies-pure-60pk-5056210",
   "https://www.hotukdeals.com/deals/free-multiplayer-weekend-on-playstation-plus-5th-december-5054791",
-  "https://www.hotukdeals.com/deals/free-bus-travel-kent-medway-in-december-5012647"
+  "https://www.hotukdeals.com/deals/free-bus-travel-kent-medway-in-december-5012647",
+  "https://www.mydealz.de/deals/sony-wh-1000xm6-kabellose-noise-cancelling-kopfhorer-over-ear-2889426",
+  "https://www.hotukdeals.com/deals/president-squirty-cream-500g-at-farmfoods-instore-5056228"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796428432.8717468,
-  "ebay": 1796429170.889709
+  "ebay": 1796430096.6802294
  },
  "ebay_seen": {
   "187110721591": 139.1,
