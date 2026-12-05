@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T02:06:01+00:00"
+   "checked": "2026-12-05T02:39:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T02:05:45+00:00"
+   "checked": "2026-12-05T02:38:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T02:06:51+00:00"
+   "checked": "2026-12-05T02:38:35+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T02:07:03+00:00"
+   "checked": "2026-12-05T02:39:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T02:06:33+00:00"
+   "checked": "2026-12-05T02:39:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T02:06:21+00:00"
+   "checked": "2026-12-05T02:38:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T02:07:19+00:00"
+   "checked": "2026-12-05T02:40:07+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/thuisbezorgd-eur-6-korting-voor-sinterklaas-430982",
   "https://nl.pepper.com/aanbiedingen/arc-raiders-nu-beschikbaar-op-xbox-gamepass-430981",
   "https://nl.pepper.com/aanbiedingen/alfaparf-milano-semi-di-lino-diamond-illuminating-mask-500-ml-at-bol-430939",
   "https://www.hotukdeals.com/deals/bush-50-inch-50usf26-smart-4k-uhd-hdr-freely-fire-tv-5056254",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/chauffage-soufflant-ceramique-pelonis-2000w-5-modes-thermostat-mode-eco-minuterie-24h-via-coupon-3478899",
   "https://www.hotukdeals.com/deals/armani-code-75ml-edt-refillable-bottle-5056623",
   "https://www.mydealz.de/deals/alice-fox-cottage-spielkuche-in-beige-fur-5419-eur-inkl-versand-mit-advent-jollyroom-2889329",
-  "https://www.hotukdeals.com/deals/kenzo-kenzo-homme-eau-de-parfum-spray-110ml-5056624"
+  "https://www.hotukdeals.com/deals/kenzo-kenzo-homme-eau-de-parfum-spray-110ml-5056624",
+  "https://www.hotukdeals.com/deals/mugler-amen-rubber-flask-eau-de-toilette-100ml-spray-5056625"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796436320.3646016,
+  "geizhals": 1796438284.9100428,
   "ebay": 1796437969.5944505
  },
  "ebay_seen": {
