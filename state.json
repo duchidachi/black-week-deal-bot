@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cocina-la-casa-de-munecas-de-gabby-smoby-2103776",
-  "https://www.chollometro.com/ofertas/peluche-45-cm-mufasa-el-rey-leon-disney-simba-2103775",
-  "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-r20-h610-lga1700-ddr5-micro-atx-pcie-40-aura-sync-2103773",
-  "https://www.chollometro.com/ofertas/torre-corsair-frame-4000x-rs-negra-argb-vidrio-templado-modular-atx-con-4-ventiladores-rs120-pwm-2103772",
-  "https://www.chollometro.com/ofertas/corsair-frame-4000d-lcd-rs-argb-e-atx-negro-2103771",
-  "https://www.chollometro.com/ofertas/hotel-3-en-andorra-2103766",
   "https://www.chollometro.com/ofertas/el-club-de-la-lucha-blu-ray-brad-pitt-2103765",
   "https://www.chollometro.com/ofertas/ninja-detect-power-pro-batidora-de-vaso-2-en-1-2103762",
   "https://www.chollometro.com/ofertas/seiko-5-sports-automatic-srpj45k1-2103761",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/reebok-zig-dynamica-6-whitecore-blackenergy-red-2104452",
   "https://www.hotukdeals.com/deals/aqua-optima-laica-water-filter-jug-9-cartridges-5057006",
   "https://www.hotukdeals.com/deals/pcs-christmas-ribbon-gift-bags-24cm32cm-drawstring-xmas-gift-bags-5057005",
-  "https://www.hotukdeals.com/deals/womens-socks-secret-santa-gifts-christmas-stocking-fillers-girls-5-pairs-5057004"
+  "https://www.hotukdeals.com/deals/womens-socks-secret-santa-gifts-christmas-stocking-fillers-girls-5-pairs-5057004",
+  "https://www.mydealz.de/deals/kostenlos-gluhweinexpress-der-usedomer-baderbahn-ubb-am-samstag-12-dezember-2026-2889825",
+  "https://www.preisjaeger.at/deals/bowers-wilkins-px7-s2e-anthracite-black-anc-over-ear-aptx-hd-30-h-akku-geoffnete-retoure-373994",
+  "https://www.dealabs.com/bons-plans/jouet-lego-40820-minifigurine-du-pere-noel-grand-format-3479239",
+  "https://www.dealabs.com/bons-plans/urban-classic-long-puffer-coat-schwarz-du-s-au-5xl-3479238",
+  "https://www.chollometro.com/ofertas/columbia-gorra-twin-canyon-ball-gris-2104465",
+  "https://www.hotukdeals.com/deals/amazon-crunchy-peanut-butter-pack-of-4-5057007"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796489489.1655157,
-  "ebay": 1796490112.6830852
+  "ebay": 1796491037.7836537
  },
  "ebay_seen": {
   "187110721591": 139.1,
