@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/amd-ryzen-5-5600-et-ventilateur-3478826",
-  "https://www.dealabs.com/bons-plans/sneakers-homme-yeezy-boost-cushioning-taille-40-3478825",
-  "https://www.dealabs.com/bons-plans/pragmata-sur-pc-dematerialise-steam-3478824",
-  "https://www.dealabs.com/bons-plans/dune-awakening-sur-ps5-selection-de-magasins-3478823",
-  "https://www.chollometro.com/ofertas/alfombras-salon-200x300cm-vintage-alfombras-2103650",
-  "https://www.chollometro.com/ofertas/mando-inalambrico-realmz-sonic-turtle-beach-2103649",
-  "https://www.mydealz.de/deals/coswheel-r19-elektrisches-dirtbike-extras-kostenlos-2889356",
-  "https://www.mydealz.de/deals/italien-trenitalia-freccia-21-50-auf-den-base-tarif-fur-zwei-am-2512-frecciarossa-frecciargento-2889355",
-  "https://www.mydealz.de/deals/eff-979-sony-k65a69pb-bravia-6-oled-tv-65-zoll-164-cm-4k-uhd-hdr-tv-dolby-atmos-120-hz-google-tv-25-topcashback-wurzburg-2889354",
-  "https://www.mydealz.de/deals/aldi-sud-pokemon-plusch-rucksack-grosse-29-37cm-2889346",
-  "https://www.dealabs.com/bons-plans/casque-moto-modulaire-ls2-ff906-advand-solid-intercom-ls2-4x-tailles-xs-et-s-3478828",
-  "https://nl.pepper.com/aanbiedingen/sonos-beam-gen-2-zwart-laagste-prijs-ooit-431029",
   "https://nl.pepper.com/aanbiedingen/hkc-g24h3d-gaming-monitor-24-inch-fast-ips-240hz-voor-eur8999-431028",
   "https://www.mydealz.de/deals/paypal-20-cashback-bei-fashion-handlern-bis-zu-5eur-moglicherweise-personalisiert-2889359",
   "https://www.mydealz.de/deals/lorrach-rvl-5-eur-fairtiq-fahrtguthaben-mit-26rvl-bus-bahn-im-verbund-bis-1312-2889358",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/urban-classics-chaqueta-para-mujer-varias-tallas-2104212",
   "https://www.hotukdeals.com/deals/whatook-handheld-steam-cleaner-1200w-multipurpose-steam-cleaner-5056886",
   "https://www.hotukdeals.com/deals/amazon-echo-show-21-newest-gen-ps319-with-upgrade-offer-no-return-selected-accounts-who-currently-own-a-device-5056885",
-  "https://www.hotukdeals.com/deals/4-star-finland-countryside-break-3-nights-at-kuru-resort-wbreakfast-flights-from-london-inc-car-hire-2-adults-eg-2-feb-2027-5056884"
+  "https://www.hotukdeals.com/deals/4-star-finland-countryside-break-3-nights-at-kuru-resort-wbreakfast-flights-from-london-inc-car-hire-2-adults-eg-2-feb-2027-5056884",
+  "https://www.mydealz.de/deals/prime-rev-aquaform-sparset-10x-ausschalter-wechselschalter-ip44-grau-aufputzmontage-feuchtraum-geeignet-2889740",
+  "https://www.mydealz.de/deals/bar-schuhe-joe-nimble-explore-addict-wanderschuh-damen-herren-2889739",
+  "https://www.mydealz.de/deals/amazon-prime-kosmos-exit-die-ruckkehr-in-die-verlassene-hutte-fur-899-eur-2889738",
+  "https://www.dealabs.com/bons-plans/guitare-folk-lag-tramontane-t118d-dreadnought-table-cedre-rouge-massif-caisse-khaya-3479127",
+  "https://www.chollometro.com/ofertas/athlyt-mancuerna-hexagonal-de-caucho-2104223",
+  "https://www.chollometro.com/ofertas/cargador-de-carga-rapida-xiaomi-travel-charger-hypercharge-usb-tipo-a-67w-2104221",
+  "https://www.chollometro.com/ofertas/bebamour-proteccion-para-la-cabeza-del-bebe-suave-y-transpirable-soporte-reposacabezas-anti-caidas-2104219",
+  "https://www.chollometro.com/ofertas/mega-recopilacion-productos-reacondicionados-amazon-2104218",
+  "https://www.chollometro.com/ofertas/x-3-oreo-mini-golden-galletas-rellenas-sabor-a-vainilla-4-bolsitas-x-160g-1unidad-120-2104217",
+  "https://www.chollometro.com/ofertas/pack-de-6-sillas-emiset-polipiel-negro-2104216",
+  "https://www.hotukdeals.com/deals/terrys-chocolate-orange-5056888",
+  "https://www.hotukdeals.com/deals/byd-atto-2-150kw-comfort-65kwh-5dr-auto-electric-hatchback-pre-reg-collection-from-select-byd-dealerships-optional-delivery-5056887"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796475700.6747978,
-  "ebay": 1796476432.0080764
+  "ebay": 1796477355.1313653
  },
  "ebay_seen": {
   "187110721591": 139.1,
