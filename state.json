@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gratis-vly-protein-drink-20-g-protein-bei-sutter-2889075",
-  "https://www.preisjaeger.at/deals/philips-psa322801-barista-brew-halbautomatische-espressomaschine-373966",
-  "https://www.dealabs.com/bons-plans/chromagun-2-dye-hard-switch-2-3478520",
-  "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7700-8-coeurs-16-threads-45ghz-32mo-l3-am5-ddr5-sans-ventirad-3478519",
-  "https://www.dealabs.com/bons-plans/clavier-gaming-turtle-beach-vulcan-tkl-aimo-noir-3478518",
   "https://www.dealabs.com/bons-plans/lot-de-2-traceurs-bluetooth-onvis-pixie-tag-apple-localiser-ip67-autonomie-3-ans-via-coupon-vendeur-tiers-3478515",
   "https://www.chollometro.com/ofertas/bolso-de-hombro-venice-negro-modelo-946vnc1209-2103248",
   "https://www.chollometro.com/ofertas/derwent-2306558-lapices-de-colores-drawing-72-caja-metalica-mina-redonda-de-5mm-y-textura-cremosa-para-aplicar-colores-opacos-2103246",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/status-2-socket-cable-reel-with-15-metre-heavy-duty-extension-lead-5056602",
   "https://www.hotukdeals.com/deals/celebrations-milk-chocolates-pouch-325g-clubcard-price-5056601",
   "https://www.hotukdeals.com/deals/spear-jackson-cuttingset8k-kew-gardens-collection-vintage-bypass-anvil-secateur-set-5056600",
-  "https://www.mydealz.de/deals/amazon-bose-quietcomfort-ultra-2-gen-kopfhorer-in-3-farben-ab-26396eur-bestpreis-2889435"
+  "https://www.mydealz.de/deals/amazon-bose-quietcomfort-ultra-2-gen-kopfhorer-in-3-farben-ab-26396eur-bestpreis-2889435",
+  "https://www.hotukdeals.com/deals/buy-any-6-pack-and-get-a-free-6-pack-of-original-glazed-doughnuts-5056608",
+  "https://www.hotukdeals.com/deals/dungeon-crawler-carl-hardbacks-ps11-5056607",
+  "https://www.hotukdeals.com/deals/cool-maker-kpop-demon-hunters-huntrx-shimmer-foil-tattoos-ages-7-wvoucher-5056606",
+  "https://www.hotukdeals.com/deals/hisense-55e7stuk-pro-e7s-pro-55-qled-smart-television-4k-ultra-hd-grey-e-rated-5056605",
+  "https://www.hotukdeals.com/deals/death-stranding-directors-cut-xbox-series-xs-pc-5056604"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796430413.0487785,
-  "ebay": 1796431129.5821295
+  "ebay": 1796432053.3878064
  },
  "ebay_seen": {
   "187110721591": 139.1,
