@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/majorette-volkswagen-golf-gti-50-aniversario-pack-5-coches-164-3-anos-2104013",
-  "https://www.chollometro.com/ofertas/juego-de-manualidades-para-hacer-llaveros-2104014",
-  "https://www.chollometro.com/ofertas/guess-reloj-de-pulsera-para-mujer-mod-id-acero-inoxidable-2104011",
-  "https://www.hotukdeals.com/deals/lg-oled42c66lb-42-oled-evo-ai-smart-4k-tv-2026-5056762",
-  "https://www.hotukdeals.com/deals/metallica-master-of-puppets-remastered-180gm-vinyl-album-5056761",
   "https://www.mydealz.de/deals/resident-evil-requiem-playstation-5-amazon-prime-1182-eur-coupon-anwenden-2889599",
   "https://www.mydealz.de/deals/perfect-draft-fasser-bei-trinkgut-2889598",
   "https://www.hotukdeals.com/deals/apple-macbook-neo-13-a18-pro-processor-8gb-ram-256gb-ssd-4-colours-2-year-guarantee-5056767",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/hugo-boss-boss-the-scent-deodorant-spray-for-men-5057128",
   "https://www.hotukdeals.com/deals/chernobyl-4k-uhdblu-ray-5057127",
   "https://www.hotukdeals.com/deals/koka-original-chicken-flavour-oriental-style-instant-noodles-85-g-pack-of-30-188p-each-5057126",
-  "https://www.hotukdeals.com/deals/doom-eternal-pc-windows-sold-by-gamersuniverse-w-code-5057125"
+  "https://www.hotukdeals.com/deals/doom-eternal-pc-windows-sold-by-gamersuniverse-w-code-5057125",
+  "https://www.preisjaeger.at/deals/gerate-retter-pramie-nur-noch-bis-3112-bis-zu-130-eur-reparaturbonus-sichern-374004",
+  "https://www.chollometro.com/ofertas/naturgreen-aceite-de-sesamo-bio-de-primera-presion-502278-250-mililitros-2104735",
+  "https://www.hotukdeals.com/deals/victorinox-rally-swiss-army-knife-multitool-with-9-functions-red-5057133",
+  "https://www.hotukdeals.com/deals/hugo-boss-boss-the-scent-gift-set-for-men-5057132",
+  "https://www.hotukdeals.com/deals/aliens-dark-descent-pc-steam-5057131"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796509827.038056,
-  "ebay": 1796509512.4827504
+  "ebay": 1796510434.1592796
  },
  "ebay_seen": {
   "187110721591": 139.1,
