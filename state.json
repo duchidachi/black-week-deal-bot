@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/from-season-1-hd-tv-series-to-buy-5056688",
-  "https://www.hotukdeals.com/deals/jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-125ml-5056686",
-  "https://www.hotukdeals.com/deals/victorinox-swiss-classic-6-piece-breakfast-knife-wvoucher-5056685",
-  "https://www.hotukdeals.com/deals/bosch-silicone-twk7s04gb-3000w-17l-jug-kettle-silver-grey-red-2-year-guarantee-wcode-free-cc-5056684",
-  "https://www.mydealz.de/deals/mediamarkt-saturn-turtle-beach-vulcan-ii-tkl-pro-de-layout-gateron-magnetic-rapid-trigger-gaming-tastatur-2889537",
   "https://www.mydealz.de/deals/homematic-ip-schalt-mess-steckdose-2889536",
   "https://www.mydealz.de/deals/kaufland-50-auf-alle-adventskalender-schokolade-spielzeug-ratsel-tee-sonstiges-solange-der-vorrat-im-markt-reicht-2889535",
   "https://www.mydealz.de/deals/doppelpack-switch-2-controller-2889534",
@@ -1558,7 +1553,12 @@
   "https://www.preisjaeger.at/deals/lego-city-60510-adventkalender-2026-bausatz-fur-15eur-oder-lego-marvel-76340-adventskalender-fur-19eur-373819",
   "https://www.dealabs.com/bons-plans/lego-10300-exclu-cdiscount-la-machine-a-remonter-le-temps-de-retour-vers-le-futur-12999-eur-pour-les-nouveaux-clients-3479276",
   "https://www.chollometro.com/ofertas/mesa-de-billar-blanca-7-pies-diseno-premium-todo-incluido-2104558",
-  "https://www.chollometro.com/ofertas/2-antifaces-para-dormir-de-seda-ajustables-negro-y-rosa-2104557"
+  "https://www.chollometro.com/ofertas/2-antifaces-para-dormir-de-seda-ajustables-negro-y-rosa-2104557",
+  "https://www.mydealz.de/deals/hot-wheels-infinite-rush-day-one-edition-ps5-2889877",
+  "https://www.mydealz.de/deals/sony-wh-1000xm6-in-sand-pink-bluetooth-anc-over-ear-kopfhorer-expert-48282-emsdetten-2889878",
+  "https://www.dealabs.com/bons-plans/billet-de-train-ouigo-train-classique-de-paris-austerlitz-vers-bordeaux-st-jean-des-10eur-plusieurs-dates-ex-13-decembre-2026-3479277",
+  "https://www.chollometro.com/ofertas/microfono-dora-con-canciones-de-la-serie-2104562",
+  "https://www.chollometro.com/ofertas/figura-de-vinilo-funko-pop-animation-sakamoto-days-hyo-2104560"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796496884.489039,
-  "ebay": 1796497491.045464
+  "ebay": 1796498414.4599636
  },
  "ebay_seen": {
   "187110721591": 139.1,
