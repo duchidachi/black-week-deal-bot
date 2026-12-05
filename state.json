@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T12:29:27+00:00"
+   "checked": "2026-12-05T13:03:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T12:30:14+00:00"
+   "checked": "2026-12-05T13:01:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T12:30:54+00:00"
+   "checked": "2026-12-05T13:02:32+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T12:29:59+00:00"
+   "checked": "2026-12-05T13:02:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T12:30:27+00:00"
+   "checked": "2026-12-05T13:03:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T12:29:08+00:00"
+   "checked": "2026-12-05T13:03:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T12:29:42+00:00"
+   "checked": "2026-12-05T13:02:17+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/dan-da-dan-mega-bundle-4999eur-alle-volumes-der-1-staffel-alle-beilagen-und-extra-box-4-blu-rays-2889332",
-  "https://www.mydealz.de/deals/lokal-expert-peine-apple-iphone-17-pro-256-gb-vodafone-smart-l-unlimited-fur-4999-eurmonat-nur-49-eur-zuzahlung-2889331",
-  "https://www.dealabs.com/bons-plans/credit-agricole-jusqua-200eur-offerts-pour-louverture-dun-compte-bancaire-50eur-50eur-mobilite-bancaire-3478813",
-  "https://www.dealabs.com/bons-plans/enceinte-sans-fil-sonos-five-e-blanc-via-coupon-3478812",
-  "https://www.dealabs.com/bons-plans/four-encastrable-haier-pyrolyse-3478811",
-  "https://www.dealabs.com/bons-plans/pc-portable-gaming-acer-predator-helios-neo-16-ai-phn16-i71-950v-16-3478810",
   "https://www.hotukdeals.com/deals/wall-mounted-floating-shelves-for-wall-set-of-3-shelf-bookshelf-for-bedroom-living-room-office-bathroom-5056531",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-headphones-2nd-gen-black-ps259-with-code-jbc12630-5056529",
   "https://www.mydealz.de/deals/radtrikot-gonso-m-schwarz-grau-2889337",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/240-bolsas-para-excrementos-de-perro-24-rollos-extragruesas-fuertes-a-prueba-de-fugas-color-verde-2104191",
   "https://www.chollometro.com/ofertas/kustom-skis-chaqueta-de-deporte-solara-negro-2104190",
   "https://www.chollometro.com/ofertas/reloj-bauhaus-aviation-titanium-automatico-2104188",
-  "https://www.hotukdeals.com/deals/womens-fitted-festive-lights-pyjamas-m-size-only-5056867"
+  "https://www.hotukdeals.com/deals/womens-fitted-festive-lights-pyjamas-m-size-only-5056867",
+  "https://www.mydealz.de/deals/mediamarkt-10-prozent-zusatzlich-in-coupons-bis-500-euro-pro-person-2889725",
+  "https://www.chollometro.com/ofertas/emporio-armani-collar-colgante-para-hombre-en-acero-inoxidable-con-cierre-de-langosta-2104200",
+  "https://www.chollometro.com/ofertas/schleich-wild-life-cebra-modelo-14810-3129-cm-2104199",
+  "https://www.hotukdeals.com/deals/refurbished-dyson-hotcool-hf1-remote-link-pre-heat-heater-fan-whitesilver-with-code-ps20230-5056870",
+  "https://www.hotukdeals.com/deals/womens-festive-lights-crew-pyjamas-m-size-only-5056869",
+  "https://www.hotukdeals.com/deals/sonic-x-shadow-generations-digital-delux-edition-playstation-store-5056868"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796473736.1637542,
+  "geizhals": 1796475700.6747978,
   "ebay": 1796475384.2487597
  },
  "ebay_seen": {
