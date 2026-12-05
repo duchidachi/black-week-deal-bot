@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-star-wars-75269-duell-auf-mustafar-anakin-vs-obi-wan-6839-eur-mit-gutschein-2889276",
-  "https://www.dealabs.com/bons-plans/vin-rouge-moulin-du-chateau-la-lagune-2019-haut-medoc-75cl-3478747",
-  "https://www.dealabs.com/bons-plans/airfryer-9l-tristar-fr-9404su-a-fenetre-3478746",
-  "https://www.dealabs.com/bons-plans/samsung-galaxy-buds4-reduction-du-bruit-boitier-de-chargement-via-odr-de-30eur-3478745",
-  "https://nl.pepper.com/aanbiedingen/camember-koop-een-cadeaukaart-twv-minimaal-eur50-en-ontvang-gratis-een-voucher-van-eur10-431014",
-  "https://nl.pepper.com/aanbiedingen/dji-mic-3-1-tx-1-rx-draadloze-microfoon-voor-iphonecameraandroid-431013",
-  "https://www.hotukdeals.com/deals/american-classic-pan-europ-day-date-auto-automatic-42mm-h35435820-5056479",
-  "https://www.hotukdeals.com/deals/lindt-lindor-assorted-chocolate-truffles-box-200g-5056477",
-  "https://www.mydealz.de/deals/prime-wmf-kuchenminis-3in1-eismaschine-fur-frozen-joghurt-sorbet-und-eiscreme-gefrierbehalter-300-ml-2889279",
-  "https://www.dealabs.com/bons-plans/treuil-electrique-portable-12-volts-de-900-kilos-de-hbm-3478749",
-  "https://www.chollometro.com/ofertas/seasonic-core-gx-650w-80-plus-gold-modular-atx-31-pcie-fuentepsu-2103565",
   "https://www.hotukdeals.com/deals/lenovo-idea-tab-display-11-25k-2560x1600-90hz-ram-8gb-memory-128gb-5056478",
   "https://www.mydealz.de/deals/prime-bosch-professional-10-stuck-hss-spiralbohrer-pointteq-fur-metall-24-x-30-x-57-mm-zubehor-bohrschrauber-auch-andere-grossen-2889282",
   "https://www.mydealz.de/deals/buchenholz-brennholz-kammergetrocknet-20-rm-komplette-lkw-lieferung-2889280",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/chaqueta-aislante-the-north-face-huila-hombre-marron-tallas-xs-y-s-2104078",
   "https://www.hotukdeals.com/deals/fitbit-charge-6-obsidian-black-5056810",
   "https://www.hotukdeals.com/deals/metal-gear-solid-delta-snake-eater-deluxe-edition-ps5-5056809",
-  "https://www.hotukdeals.com/deals/fairy-original-washing-up-liquid-320ml-5056808"
+  "https://www.hotukdeals.com/deals/fairy-original-washing-up-liquid-320ml-5056808",
+  "https://www.mydealz.de/deals/anker-maggo-slim-powerbank-10000-mah-schwarz-2889652",
+  "https://www.mydealz.de/deals/amazon-braun-series-9-pro-9477cc-elektrorasierer-inkl-powercase-smartcare-reinigungsstation-wet-dry-silber-fur-27999eur-2889651",
+  "https://www.mydealz.de/deals/livbo-waschmaschinen-uberbauschrank-2889648",
+  "https://www.preisjaeger.at/deals/jak-daxters-25th-anniversary-4-kostenlose-playstation-avatare-ps5-ps4-ps3-ps-vita-373983",
+  "https://www.dealabs.com/bons-plans/casque-sans-fil-logitech-g-pro-x-3-lightspeed-blanc-ou-noir-transducteurs-graphene-50-mm-son-surround-71-70h-dautonomie-via-odr-40eur-3479084",
+  "https://www.dealabs.com/bons-plans/2025-26-manchester-city-home-shirt-3479083",
+  "https://www.dealabs.com/bons-plans/lentourloop-le-savoir-faire-vinyle-album-3479082",
+  "https://www.dealabs.com/bons-plans/lotvde-24-rouleaux-de-papier-hygienique-renova-ultra-soin-3479081",
+  "https://www.dealabs.com/bons-plans/vinyle-2lp-david-guetta-nothing-but-the-beat-3479080",
+  "https://www.hotukdeals.com/deals/dragons-dogma-2-dark-arisen-expansion-pcsteam-5056812",
+  "https://www.hotukdeals.com/deals/medela-classic-personalfit-flex-double-pumping-kit-for-electric-pumps-compatible-with-freestyle-hands-free-and-swing-maxi-5056811"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796467814.8514943,
-  "ebay": 1796468542.1350975
+  "ebay": 1796469471.5832038
  },
  "ebay_seen": {
   "187110721591": 139.1,
