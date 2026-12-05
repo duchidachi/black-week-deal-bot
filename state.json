@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/stor-taza-termo-xl-acero-inoxidable-920-ml-super-mario-2103798",
-  "https://www.mydealz.de/deals/oral-b-io-series-9-elektrische-zahnburste-2889467",
-  "https://www.mydealz.de/deals/ab-0612-spitzbub-studios-gratis-mutze-nach-wahl-im-wert-von-3490eur-zu-jeder-bestellung-ohne-mindestbestellwert-2889466",
-  "https://nl.pepper.com/aanbiedingen/gratis-10-edelstenen-at-brawl-stars-431046",
-  "https://www.hotukdeals.com/deals/free-bus-travel-bracknell-forest-weekends-west-berkshire-slough-windsor-maidenhead-saturdays-up-to-christmas-5056206",
-  "https://www.mydealz.de/deals/filiale-edeka-pringles-185g-dose-turchen-10-edeka-app-adventskalender-2889451",
-  "https://www.mydealz.de/deals/filiale-edeka-gratis-katjes-fruchtgummi-lakritz-210g-300g-10eur-mew-edeka-app-adventskalender-2889450",
-  "https://www.mydealz.de/deals/homematic-ip-heizkorperthermostat-basic-prime-2889468",
-  "https://www.mydealz.de/deals/amazon-kindle-tatort-sylt-sturmnacht-nordseekrimi-sylt-krimis-1-abgeschlossener-fall-ebook-436070-bew-2889447",
-  "https://www.dealabs.com/bons-plans/lidl-set-de-demarrage-perceuse-visseuse-et-visseuse-a-chocs-12v-parkside-performance-2-batteries-et-chargeur-via-coupon-3478911",
-  "https://www.hotukdeals.com/deals/lies-of-p-xbox-series-x-one-game-5056637",
-  "https://www.hotukdeals.com/deals/bose-ultra-open-bluetooth-earbuds-openaudio-multipoint-ipx4-ps14995-50-off-rrp-lowest-ever-on-amazon-5056636",
   "https://www.mydealz.de/deals/mcpaper-bundesweit-offline-20-rabatt-ab-20eur-einkaufswert-nur-heute-0512-2889458",
   "https://www.preisjaeger.at/gutschein/billa-clickcollect-online-shop-5eur-ab-59eur-einkauf-373969",
   "https://www.mydealz.de/deals/philips-skylight-vitaup-led-panel-90x60-2889469",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/lunar-remastered-collection-ps4-3479218",
   "https://www.chollometro.com/ofertas/x-3-botes-de-prima-mostaza-con-miel-elaborada-con-semillas-de-mostaza-x-3-de-285-g-2104426",
   "https://nl.pepper.com/aanbiedingen/optimel-drinkyoghurt-alle-literpakken-ook-proteine-halve-prijs-at-albert-heijn-vanaf-ma-712-431097",
-  "https://www.hotukdeals.com/deals/barbie-celine-dion-collectible-doll-12-price-5056987"
+  "https://www.hotukdeals.com/deals/barbie-celine-dion-collectible-doll-12-price-5056987",
+  "https://www.mydealz.de/deals/sesselfusshocker-skalborg-dunkelgrauer-stoffeiche-2889815",
+  "https://www.mydealz.de/deals/deutschlandticketinhaber-fur-rund-4-eur-von-munchen-nach-prag-2889814",
+  "https://www.mydealz.de/deals/captiva-pc-highend-gaming-r10-4001-amd-ryzen-7-9850x3d-64gb-ddr5-ram-nvidia-geforce-rtx-5080-16gb-2-tb-ssd-2889812",
+  "https://www.mydealz.de/deals/thalia-bucherde-weihnachtsmarchen-in-new-york-horbuch-jetzt-fur-0eur-kaufen-download-ab-712-lebenslang-behalten-2889811",
+  "https://www.mydealz.de/deals/titel-chromebook-perks-bis-zu-12-monate-google-ai-pro-5-tb-gemini-auch-bestandskunden-geforce-now-youtube-premium-gratis-2889810",
+  "https://www.mydealz.de/deals/lieferando-x-mediamarkt-25eur-gutschein-2889809",
+  "https://www.chollometro.com/ofertas/marvel-dagger-20eur-2104431",
+  "https://www.chollometro.com/ofertas/casco-integral-course-raider-evo-en-blanco-azul-negro-o-gris-2104425",
+  "https://www.hotukdeals.com/deals/hisense-32-inch-32e4stuk-led-full-hd-smart-tv-5056992",
+  "https://www.hotukdeals.com/deals/crown-wars-sacred-edition-xbox-series-xs-xbox-cloud-gaming-5056990",
+  "https://www.hotukdeals.com/deals/sandisk-microsdxc-card-for-nintendo-switch-128gb-5056989",
+  "https://www.hotukdeals.com/deals/outdoor-christmas-cluster-lights-600led-warm-white-15m5m-mains-powered-5056988"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796487506.2394786,
-  "ebay": 1796488240.0446272
+  "ebay": 1796489174.5435624
  },
  "ebay_seen": {
   "187110721591": 139.1,
