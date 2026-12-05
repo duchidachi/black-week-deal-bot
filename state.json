@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/basket-adidas-gazelle-lo-pro-taille-du-36-au-41-13-3478949",
-  "https://www.chollometro.com/ofertas/lenovo-loq-27q-10-monitor-gaming-fhd-27-ips-180-hz-05-ms-mprt-169-hdmi-21-dp-14-vesa-adaptive-sync-amd-freesync-2103869",
-  "https://www.chollometro.com/ofertas/soldador-con-bateria-para-bosch-home-and-garden-18-v-bateria-pba-de-60-w-soldador-sin-cable-temperatura-ajustable-de-180-480-c-2103868",
-  "https://www.chollometro.com/ofertas/raton-gaming-mojo-m1-negro-2103867",
   "https://www.chollometro.com/ofertas/nike-mochila-estuche-chicago-bulls-lakers-celtics-2103866",
   "https://www.chollometro.com/ofertas/reebok-cl-lthr-zapatillasunisex-ninostallas-225-255-y-26-2103865",
   "https://www.chollometro.com/ofertas/educa-borras-magia-clasica-con-los-100-trucos-mas-originales-y-divertidos-2103864",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/orient-ra-ac0q09r30b-reloj-hombre-mako-40-automatico-40mm-sumergible-20-at-2104528",
   "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-finca-casa-nueva-5l-2104527",
   "https://www.hotukdeals.com/deals/get-trend-disney-minnie-mouse-gabbys-dollhouse-24-pairs-socks-advent-calendar-2026-sb-gettrendfba-5057037",
-  "https://www.hotukdeals.com/deals/lego-botanicals-petite-sunny-bouquet-10347-5057036"
+  "https://www.hotukdeals.com/deals/lego-botanicals-petite-sunny-bouquet-10347-5057036",
+  "https://www.mydealz.de/deals/fortnite-og-skin-team-blau-anfuhrer-hangegleiter-fur-fortnite-crew-mitglieder-ruckkehr-nach-8-jahren-2889865",
+  "https://www.mydealz.de/deals/akg-n9-hybrid-kabellose-noise-cancelling-over-ear-kopfhorer-schwarz-lokal-abholbar-zb-berlin-mitte-2889864",
+  "https://www.mydealz.de/deals/carrera-hybrid-bahn-speedcore-challenge-2889860",
+  "https://www.dealabs.com/bons-plans/vileda-balai-vapeur-steam-plus-avec-housse-en-microfibre-et-powerpad-3479247"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796495040.0690465,
-  "ebay": 1796495646.8557303
+  "ebay": 1796496568.513815
  },
  "ebay_seen": {
   "187110721591": 139.1,
