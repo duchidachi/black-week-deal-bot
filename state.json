@@ -48,7 +48,7 @@
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T16:19:47+00:00"
+   "checked": "2026-12-05T16:51:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mcpaper-bundesweit-offline-20-rabatt-ab-20eur-einkaufswert-nur-heute-0512-2889458",
-  "https://www.preisjaeger.at/gutschein/billa-clickcollect-online-shop-5eur-ab-59eur-einkauf-373969",
-  "https://www.mydealz.de/deals/philips-skylight-vitaup-led-panel-90x60-2889469",
-  "https://www.mydealz.de/deals/berlin-nur-512-juleica-elektra-boulderhalle-eintritt-850-eur-statt-1450-eur-2889452",
-  "https://www.preisjaeger.at/gutschein/ikea-10eur-ab-50eur-373970",
-  "https://nl.pepper.com/aanbiedingen/super-mario-piranha-plant-escape-game-431047",
-  "https://www.hotukdeals.com/deals/gillette-labs-with-exfoliating-bar-with-a-magnetic-stand-free-cc-amazon-link-in-description-5056639",
-  "https://www.hotukdeals.com/deals/givenchy-gentleman-eau-de-parfum-boisee-100ml-wcode-5056638",
-  "https://www.mydealz.de/deals/tobla-divine-path-nintendo-switch-eshop-2843464",
-  "https://www.mydealz.de/deals/steam-dead-of-darkness-2847144",
-  "https://www.mydealz.de/deals/dataminers-gog-quasi-minesweeper-3d-2850404",
-  "https://www.mydealz.de/deals/steampc-tearscape-bloodborne-meets-zelda-a-link-to-the-past-2847096",
   "https://www.mydealz.de/deals/apple-tv-countdown-5-dezember-the-housemaid-wenn-sie-wusste-4k-kaufen-fur-499-eur-2889472",
   "https://www.mydealz.de/deals/aeg-tr6pb50wsb-6000-sensecook-mit-steamcrisp-einbaubackofen-wlan-fahig-pyrolytische-selbstreinigung-schwarz-2889471",
   "https://www.mydealz.de/deals/prey-digital-deluxe-edition-enthgameaddon-mooncrashtyphon-hunter-ps4-playstation-usk-16-bethesda-at-ps-store-2838849",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/hisense-32-inch-32e4stuk-led-full-hd-smart-tv-5056992",
   "https://www.hotukdeals.com/deals/crown-wars-sacred-edition-xbox-series-xs-xbox-cloud-gaming-5056990",
   "https://www.hotukdeals.com/deals/sandisk-microsdxc-card-for-nintendo-switch-128gb-5056989",
-  "https://www.hotukdeals.com/deals/outdoor-christmas-cluster-lights-600led-warm-white-15m5m-mains-powered-5056988"
+  "https://www.hotukdeals.com/deals/outdoor-christmas-cluster-lights-600led-warm-white-15m5m-mains-powered-5056988",
+  "https://www.dealabs.com/bons-plans/book-nook-de-noel-3479222",
+  "https://www.dealabs.com/bons-plans/tp-link-archer-axe75-routeur-wifi6e-tri-bande-axe5400mbps-3479219",
+  "https://www.chollometro.com/ofertas/adidas-sportswear-unisex-hoops-40-mid-shoes-2104437",
+  "https://www.chollometro.com/ofertas/harry-potter-voldermort-varita-2104436",
+  "https://www.chollometro.com/ofertas/arco-de-luz-grande-de-madera-saico-lb19023-diseno-invernal-escena-invernal-cabana-de-esqui-y-trineos-luz-calida-medidas-66x40x115-2104435",
+  "https://www.chollometro.com/ofertas/lassig-bolsa-para-panales-cambiador-fijacion-para-cochecito-de-bebe-soporte-para-botellas-verde-2104434",
+  "https://www.chollometro.com/ofertas/ravensburger-monster-high-puzzle-100-piezas-xxl-2104433",
+  "https://www.chollometro.com/ofertas/grand-theft-auto-vi-standard-edition-xbox-series-xs-2104432",
+  "https://www.chollometro.com/ofertas/lego-botanicals-lirio-de-la-paz-11504-2104428",
+  "https://www.hotukdeals.com/deals/brackit-bolt-cutter-8-200mm-cr-mo-steel-mini-cropper-tool-with-non-slip-rubber-handles-for-cutting-wires-cables-small-fasteners-5056995",
+  "https://www.hotukdeals.com/deals/ajazz-ak820-pro-5056994",
+  "https://www.hotukdeals.com/deals/steam-cleaner-for-home-5-bar-15l-tank-5056993"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796487506.2394786,
+  "geizhals": 1796489489.1655157,
   "ebay": 1796489174.5435624
  },
  "ebay_seen": {
@@ -1859,5 +1859,9 @@
   "https://www.mydealz.de/deals/marstek-venus-e-30-512-kwh-ac-gekoppelter-stromspeicher-fur-balkonkraftwerk-pv-anlagen-799eur-bei-abholung-in-duisburg-2879964",
   "https://www.mydealz.de/deals/chio-dip-mild-salsa-200ml-prime-spar-abo-2867117"
  ],
- "geizhals": {}
+ "geizhals": {
+  "blocks": 1,
+  "pause_until": 1796493105.9471183,
+  "blocked_since": 1796489505.94712
+ }
 }
