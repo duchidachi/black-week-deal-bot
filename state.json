@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/the-north-face-mens-simple-dome-t-shirt-sizes-xs-2xl-in-grey-l-in-black-5056655",
-  "https://www.mydealz.de/deals/tekken-8-playstation-5-physisch-fur-2245-eur-inkl-versand-41-bandai-namco-coolshop-2889491",
-  "https://www.mydealz.de/deals/cep-pro-run-omnispeed-laufschuhe-2889490",
-  "https://www.mydealz.de/deals/prime-otto-up-rolly-toys-set-traktor-junior-john-deere-traktor-fur-3-bis-7-jahrige-flusterlaufreifen-210cm-lang-2889489",
-  "https://www.preisjaeger.at/deals/android-stark-kettlebell-app-gratis-51-hd-ubungen-eigene-workouts-timer-ohne-werbung-373997",
-  "https://www.preisjaeger.at/deals/tefal-ice-force-messerblock-6-teilig-k232s5-5-edelstahlmesser-eisgehartet-spulmaschinenfest-holzblock-373996",
-  "https://www.dealabs.com/bons-plans/chaussures-femme-nike-air-force-one-07-daim-suede-ecru-du-355-au-425-3478939",
-  "https://www.dealabs.com/bons-plans/montre-casio-mtp-1303pd-2aveg-3478938",
-  "https://www.dealabs.com/bons-plans/33-en-bon-dachat-sur-le-petit-electromenager-3478934",
-  "https://www.dealabs.com/bons-plans/kit-de-tournevis-wera-kraftform-kompakt-vde-big-pack-05006617001-26-pieces-3478935",
   "https://www.chollometro.com/ofertas/conjunto-deportivo-para-mujer-zeus-milly-terry-o-klima-camiseta-pantalon-corto-azul-cieloazulblanco-2103849",
   "https://www.chollometro.com/ofertas/microondas-lg-gris-de-1150-w-y-25-l-mh6565cps-2103848",
   "https://www.chollometro.com/ofertas/belkin-boostcharge-cargador-de-pared-compacto-usb-c-de-20w-carga-rapida-usb-c-power-delivery-2103847",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/blasphemous-2104485",
   "https://www.chollometro.com/ofertas/hella-valuefit-1ga-357-110-002-led-faro-de-trabajo-ts1700-1224v-4-led-24-w-2104487",
   "https://www.chollometro.com/ofertas/glycine-combat-6-vintage-43mm-2104486",
-  "https://nl.pepper.com/aanbiedingen/lego-star-wars-battle-droid-met-stap-75428-bouwbaar-speelgoed-12-jaar-the-phantom-menace-1088-onderdelen-431100"
+  "https://nl.pepper.com/aanbiedingen/lego-star-wars-battle-droid-met-stap-75428-bouwbaar-speelgoed-12-jaar-the-phantom-menace-1088-onderdelen-431100",
+  "https://www.mydealz.de/deals/amazon-prime-die-feuerzangenbowle-hd-kaufvideo-1944-heinz-ruhmann-2889851",
+  "https://www.mydealz.de/deals/amazon-sammeldeal-prime-einhell-professional-akku-schlagbohrschrauber-power-x-change-50-70-nm-brushless-anti-kickback-ab-6714-eur-2889850",
+  "https://www.dealabs.com/bons-plans/jouet-lego-botanicals-11504-les-fleurs-de-lune-3479258",
+  "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
+  "https://www.chollometro.com/ofertas/polaroid-pld-6192s-gafas-mujer-2104498",
+  "https://www.chollometro.com/ofertas/donner-afinador-magnetico-con-pantalla-lcd-a-color-para-guitarra-acusticaelectrica-ukelele-bajo-violin-banjo-afinacion-dt-10-2104497",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-chaqueta-mainline-tallas-xs-a-xxl-2104496",
+  "https://www.chollometro.com/ofertas/reloj-lorus-grupo-seiko-hombre-ru425ax9-acero-automatico-2104493",
+  "https://www.hotukdeals.com/deals/remington-quickcut-hair-clippers-40-minute-use-9-combs-hc4250-wvoucher-5057027",
+  "https://www.hotukdeals.com/deals/van-rysel-12-speed-road-bike-ncr-cf-rival-axs-etap-blue-mxl-5057026"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796493196.2674546,
-  "ebay": 1796493803.1555657
+  "ebay": 1796494725.0466774
  },
  "ebay_seen": {
   "187110721591": 139.1,
