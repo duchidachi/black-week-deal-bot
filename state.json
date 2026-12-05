@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/43301-lego-slinky-ps8999-with-voucher-5056592",
-  "https://www.hotukdeals.com/deals/likiliki-cordless-tyre-inflator-150-psi-portable-air-compressor-digital-gauge-led-light-rechargeable-pump-black-5056591",
-  "https://www.mydealz.de/deals/netto-offlineapp-kerry-gold-butter-fur-088eur-2889427",
-  "https://www.dealabs.com/bons-plans/bosch-professional-marteau-perforateur-sans-fil-gbh-18v-36-c-sds-max-7j-en-malette-sans-batterie-sans-chargeur-3478880",
-  "https://www.dealabs.com/bons-plans/casque-sans-fil-bose-quietcomfort-2e-gen-son-spatial-reduction-de-bruit-24h-dautonomie-vert-menthe-via-coupon-noir-a-24198eur-3478879",
-  "https://www.hotukdeals.com/deals/flat-usb4-80-cable-80gbps-240w-8k60-4k240-c-to-c-tb4-metal-plugs-1m-5056593",
-  "https://www.hotukdeals.com/deals/chocolate-meltcookies-4pack-at-farmfoods-instore-5056227",
   "https://www.hotukdeals.com/deals/kitkat-3x-3-bars-7-pack-mini-chocolate-dippers-at-farmfoods-instore-5056220",
   "https://www.hotukdeals.com/deals/club-chocolate-7pack-orangemint-at-farmffods-instore-5056212",
   "https://www.hotukdeals.com/deals/huggies-pure-60pk-5056210",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/cable-usb-c-vers-usb-c-ugreen-uno-1-m-charge-rapide-100-w-pd-30-pps-45-w-design-robot-puce-e-marker-480-mbps-vendeur-tiers-3479196",
   "https://www.hotukdeals.com/deals/lego-creator-3in1-cute-hamster-with-a-flower-31376-5056948",
   "https://www.hotukdeals.com/deals/ancnoc-12-year-old-highland-single-malt-scotch-whisky-40-abv-70cl-5056947",
-  "https://www.hotukdeals.com/deals/google-pixel-10-256gb-obsidian-5056946"
+  "https://www.hotukdeals.com/deals/google-pixel-10-256gb-obsidian-5056946",
+  "https://www.mydealz.de/deals/prime-sharkoon-ak4-rgb-strip-pc-gehause-midi-tower-schwarz-mesh-front-rgb-2x-120-mm-lufter-usb-c-2889778",
+  "https://www.dealabs.com/bons-plans/photo-creator-deluxe-3479195",
+  "https://www.chollometro.com/ofertas/skechers-glide-step-pro-zapatillasmujer-glide-step-air-cooled-memory-foam-no-tie-fit-y-suela-flexible-de-traccion-2104362",
+  "https://www.chollometro.com/ofertas/pardo-vintage-jabon-natural-con-fragancia-rosa-y-sandalo-260-g-2104361",
+  "https://www.chollometro.com/ofertas/french-avenue-aromatix-forbidden-fruit-100ml-2104359",
+  "https://www.chollometro.com/ofertas/lote-de-red-dead-redemptionps4-ps5-y-red-dead-redemption-2-ps4-2104358",
+  "https://nl.pepper.com/aanbiedingen/ouwehands-dierenpark-light-nights-combiticket-voor-eur2850-pp-50-korting-431094"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796483575.1804883,
-  "ebay": 1796484302.2064939
+  "ebay": 1796485226.5522332
  },
  "ebay_seen": {
   "187110721591": 139.1,
