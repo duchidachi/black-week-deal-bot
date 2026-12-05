@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/forrest-gumpen-edicion-de-3-discos-4k-ultra-hd-blu-ray-blu-ray-extras-de-robert-zemeckis-director-con-tom-hanks-2103806",
-  "https://www.chollometro.com/ofertas/reloj-citizen-sport-chronograph-modern-ca4624-56l-eco-drive-39-mm-brazalete-de-acero-100-m-2103805",
-  "https://www.chollometro.com/ofertas/caravana-aventuras-bluey-moose-2103802",
   "https://www.chollometro.com/ofertas/cafetera-de-goteo-compacta-russell-hobbs-compact-home-2103799",
   "https://www.chollometro.com/ofertas/2-x-museum-reserva-vino-tinto-doc-cigales-750-ml-variedad-tinta-del-pais-sabroso-y-armonico-perfecto-acompanante-de-platos-de-caza-2103797",
   "https://www.chollometro.com/ofertas/2-x-gallina-blanca-caldo-casero-de-cocido-100-natural-1l-paquete-de-4-sin-conservantes-sin-gluten-y-bajo-en-grasa-2103795",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/sonax-xtreme-produit-dentretien-pour-plastiques-interieurs-et-exterieurs-500-ml-3479246",
   "https://www.chollometro.com/ofertas/citizen-reloj-analogico-de-cuarzo-para-mujer-con-correa-acero-inoxidable-pulsera-2104474",
   "https://www.hotukdeals.com/deals/5p-off-a-litre-of-fuel-for-amazon-prime-members-5057018",
-  "https://www.hotukdeals.com/deals/beavertown-neck-oil-10-x-330ml-5057017"
+  "https://www.hotukdeals.com/deals/beavertown-neck-oil-10-x-330ml-5057017",
+  "https://www.mydealz.de/deals/lego-weihnachtliches-lebkuchenhaus-40809-fur-2399-euro-bei-bezahlung-uber-wero-alternate-2889834",
+  "https://www.mydealz.de/deals/audible-standard-3-monate-fur-je-099-eur-15-eur-audible-guthaben-geschenkt-auch-fur-berechtigte-ehemalige-kunden-2889833",
+  "https://www.mydealz.de/deals/my-boo-soto-classic-gravelbike-mit-bambusrahmen-2889832"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796491353.7727435,
-  "ebay": 1796491960.4089885
+  "ebay": 1796492881.283148
  },
  "ebay_seen": {
   "187110721591": 139.1,
