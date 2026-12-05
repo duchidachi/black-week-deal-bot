@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/santas-savings-extra-20-off-eg-lowe-alpine-18l-daysack-endura-windproof-jacket-ps1799-passenger-windshell-jacket-ps3599-wcode-5056683",
-  "https://www.mydealz.de/deals/vodafone-gigakombi-apple-iphone-18-pro-256gb-vodafone-smart-lite-unlimited-5g-fur-2999eur-mtl-649eur-zz-0eur-ag-300-mbits-2889436",
-  "https://www.mydealz.de/deals/20-fach-punkte-in-der-app-mediamarkt-0612-media-markt-saturn-2889530",
-  "https://www.mydealz.de/deals/lowenzahn-classics-box-3-31-folgen-mit-peter-lustig-aus-der-beliebten-tv-kult-reihe-3-dvds-prime-2889529",
-  "https://www.mydealz.de/deals/metro-gutschein-20-eur-ab-100eur-brutto-einkauf-2889528",
-  "https://www.mydealz.de/deals/einhell-professional-akku-schlagbohrschrauber-tp-cd-1870-c-li-i-bl-solo-bestpreis-2889527",
-  "https://www.mydealz.de/deals/obi-energy-tracker-stromzahler-ausleser-strommessgerat-mit-heyobi-app-homeassistant-alternative-software-2889526",
-  "https://www.mydealz.de/deals/lustiges-taschenbuch-ltb-jahresabo-mit-15-rabatt-2889525",
   "https://www.mydealz.de/deals/philips-hue-ensis-cb-code-2889523",
   "https://www.preisjaeger.at/deals/lego-city-60510-adventkalender-2026-bausatz-fur-15eur-oder-lego-marvel-76340-adventskalender-fur-19eur-373819",
   "https://www.preisjaeger.at/deals/steelseries-apex-pro-tkl-weiss-gen-3-gaming-tastatur-373961",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/jbl-live-buds-4-auriculares-con-cancelacion-de-ruido-de-alta-resolucion-true-wireless-y-smart-charging-case-40h-ip55-4-colores-2104545",
   "https://www.chollometro.com/ofertas/funko-bitty-pop-display-harry-potter-hogwarts-castle-with-dumbledore-2104544",
   "https://www.chollometro.com/ofertas/mark-of-the-ninja-remastered-nintendo-switch-a-499eur-en-la-eshop-2104542",
-  "https://www.chollometro.com/ofertas/giftpack-5-coches-de-juguete-toyota-racing-majorette-2104541"
+  "https://www.chollometro.com/ofertas/giftpack-5-coches-de-juguete-toyota-racing-majorette-2104541",
+  "https://www.mydealz.de/deals/pokemon-tcg-mega-evolution-pitch-black-booster-bundle-englische-edition-2889869",
+  "https://www.mydealz.de/deals/ibood-dji-osmo-360-standard-combo-8k-360-action-cam-111-sensor-ip68-128-gb-fur-25495eur-inkl-versand-2889871",
+  "https://www.mydealz.de/deals/wizard-30-jahre-edition-kartenspiel-fur-1399-euro-3-6-spieler-spieldauer-ca-45-min-bgg-77-amazon-primeebay-2889870",
+  "https://www.preisjaeger.at/deals/samsung-qn900f-2025-65-neo-qled-8k-mini-led-tv-165-hz-4x-hdmi-21-dolby-atmos-entspiegelt-374001",
+  "https://www.hotukdeals.com/deals/fiskars-heavy-duty-scissors-length-21-cm-5057043",
+  "https://www.hotukdeals.com/deals/1500w-elecstore-15kw-oil-filled-radiator-cy2404nn-7-5057042",
+  "https://www.hotukdeals.com/deals/blue-nirvana-denim-short-sleeve-shirt-mlxl2xl-free-cc-5057041",
+  "https://www.hotukdeals.com/deals/rotary-seamatic-42mm-gmt-automatic-watch-5057040"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796496884.489039,
-  "ebay": 1796496568.513815
+  "ebay": 1796497491.045464
  },
  "ebay_seen": {
   "187110721591": 139.1,
