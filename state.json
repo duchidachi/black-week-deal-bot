@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/delsey-koffer-set-united-nest-fur-11995eur-595eur-vsk-103-liter-69-liter-36-liter-2889612",
-  "https://www.mydealz.de/deals/homematic-ip-kombisignalgeber-licht-sound-2889611",
-  "https://www.preisjaeger.at/gutschein/lidl-fotos-50-auf-memory-memo-spiel-373978",
-  "https://www.dealabs.com/bons-plans/montre-chronographe-seiko-ssb427p1-cadran-bleu-bracelet-argente-3479055",
-  "https://www.dealabs.com/bons-plans/chaise-de-bureau-gaming-razer-tarok-essentials-x-cloth-design-par-zen-noir-3479054",
-  "https://www.dealabs.com/bons-plans/velo-de-route-lapierre-xelius-drs-replica-carbone-shimano-dura-ace-di2-12v-capteur-de-puissance-5-999-eur-pvc-13-000-eur-3479053",
-  "https://www.dealabs.com/bons-plans/doogee-note59-pro-5g-smartphone-256-go-ecran-675-120-hz-android-15-nfc-3479052",
-  "https://www.dealabs.com/bons-plans/ecran-pc-gamer-32-samsung-odyssey-g5-g50f-ls32fg506euxen-qhd-2560-x-1440-180hz-dalle-ips-ajustable-en-hauteur-3479050",
-  "https://www.dealabs.com/bons-plans/barre-de-son-bose-solo-series-2-via-coupon-3479051",
-  "https://www.dealabs.com/codes-promo/abonnement-1-an-au-planificateur-de-trajets-e-routes-stellantis-3479048",
   "https://www.chollometro.com/ofertas/corsair-mm500-v2-alfombrilla-de-raton-ampliada-2104036",
   "https://www.chollometro.com/ofertas/bandeja-de-calentamiento-de-silicona-grande-calentador-de-comida-60x40cm-plegable-y-portatil-2104035",
   "https://www.chollometro.com/ofertas/camiseta-con-liciencia-segunda-unidad-al-50-2104034",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/flexo-led-7w-560lm-blanco-3000-4000-6000k-45x16x35-cm-2104750",
   "https://www.chollometro.com/ofertas/bolso-love-moschino-hecho-a-mano-2104748",
   "https://nl.pepper.com/aanbiedingen/kobo-clara-colour-e-reader-16-gb-zwart-430992",
-  "https://www.hotukdeals.com/deals/100w-right-angle-usb-c-to-c-fast-charging-cables-2pack3ft-sold-by-zjxd-uk-fba-5057156"
+  "https://www.hotukdeals.com/deals/100w-right-angle-usb-c-to-c-fast-charging-cables-2pack3ft-sold-by-zjxd-uk-fba-5057156",
+  "https://www.mydealz.de/deals/20-rabatt-auf-alle-parkside-artikel-bei-lidlde-lidl-plus-2889965",
+  "https://www.mydealz.de/deals/joybuy-20-zoll-abs-hartschale-handgepack-aluminium-eff-fur-926eur-2889964",
+  "https://www.mydealz.de/deals/mcdonalds-adventskalender-zb-04-l-fanta-oder-mezzo-mix-gratis-2889952",
+  "https://www.mydealz.de/deals/grand-theft-auto-v-1499eur-disc-xbox-series-x-amazon-prime-mediamarkt-saturn-abholung-2889962",
+  "https://www.mydealz.de/deals/penny-milka-schuttel-mich-weohnachtsmann-aus-schokolade-105g-ab-5eur-einkaufswert-bis-1012-per-app-coupon-adventskalender-2889961",
+  "https://www.preisjaeger.at/deals/strom-109-gas-162-im-grosshandel-jetzt-floater-tarif-prufen-und-vergleichen-374006",
+  "https://www.chollometro.com/ofertas/iphone-17-pro-max-256-gb-2104761",
+  "https://www.chollometro.com/ofertas/ravensburger-memory-peppa-pig-juego-de-memoria-para-mayores-de-3-anos-2104760",
+  "https://nl.pepper.com/aanbiedingen/kerst-snackles-20-cm-wibra-almere-3-varianten-431113",
+  "https://www.hotukdeals.com/deals/anker-usb-c-cable-4-ft-2-in-1-usb-c-to-usb-c-cable-140w-max-fast-charging-usb-20-braided-prime-exclusive-ankerdirect-uk-fba-5057157"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796511672.606598,
-  "ebay": 1796511357.257965
+  "ebay": 1796512416.4813218
  },
  "ebay_seen": {
   "187110721591": 139.1,
