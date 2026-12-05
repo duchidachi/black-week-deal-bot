@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/tv-75-lg-75ua75006la-2025-4k-uhd-hdr10-prohlg-alpha-7-gen8-vrrallm-airplay-2-webos-25-via-19470eur-fidelite-3478917",
-  "https://www.hotukdeals.com/deals/dyson-airwrap-id-multi-styler-dryer-with-diffuser-curly-coily-ceramic-patinatopaz-5056642",
-  "https://www.hotukdeals.com/deals/estee-lauder-glow-for-it-skincare-gift-set-free-boots-trending-beauty-box-with-advantage-card-5056641",
-  "https://www.mydealz.de/deals/mediamarkt-10-rabatt-sichern-durch-50eur-geschenkkarte-5eur-coupon-geschenkt-im-markt-media-markt-saturn-2889474",
-  "https://www.preisjaeger.at/deals/dyson-black-friday-flash-sale-373300",
-  "https://www.dealabs.com/bons-plans/guitare-electro-acoustique-martin-lx1re-little-martin-housse-incluse-3478919",
-  "https://www.dealabs.com/bons-plans/lisseur-ghd-sculpt-interaktives-blanc-3478918",
-  "https://www.hotukdeals.com/deals/hoover-hg2-hydro-turbo-slim-2-in-1-robot-vacuum-cleaner-mop-hg230h-160min-runtime-5056643",
   "https://www.mydealz.de/deals/mediamarkt-saturn-oral-b-io-series-9-geschenk-edition-elektrische-zahnburste-schwarz-3d-zahn-tracking-4-aufsteckbursten-fur-159-eur-2889475",
   "https://www.preisjaeger.at/deals/midyou-esstisch-rund-o-115-cm-akazie-massiv-bis-4-personen-schweizer-kante-373992",
   "https://www.preisjaeger.at/deals/morteens-couchtisch-montong-rund-eiche-massiv-mit-schwarzem-metallgestell-o-74cm-industrial-look-373991",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/asda-cruzcampo-beer-18x440ml-5056999",
   "https://www.hotukdeals.com/deals/pure-creatine-monohydrate-powder-315g-90-servings-with-voucher-ss-ps710-5056998",
   "https://www.hotukdeals.com/deals/7-night-med-cruise-brand-new-ship-msc-world-asia-balcony-cabin-2-adults-full-board-from-genoa-13-dec-2026-wcode-5056997",
-  "https://www.hotukdeals.com/deals/dora-discovery-tablet-free-cc-only-5056996"
+  "https://www.hotukdeals.com/deals/dora-discovery-tablet-free-cc-only-5056996",
+  "https://www.mydealz.de/deals/bombay-sapphire-gin-aldi-nord-2889822",
+  "https://www.preisjaeger.at/deals/ravensburger-scotland-yard-sherlock-holmes-edition-brettspiel-2-6-spieler-ab-10-jahren-373987",
+  "https://www.preisjaeger.at/deals/amazon-10-eur-sparen-ab-49-eur-einkauf-lebensmittel-snack-373989",
+  "https://www.dealabs.com/bons-plans/montant-de-la-tva-rembourse-soit-1667-du-prix-ttc-sur-une-selection-de-produits-apple-samsunghp-et-lenovo-3479230",
+  "https://www.chollometro.com/ofertas/adidas-originals-unisex-adimatic-shoes-2104448",
+  "https://www.chollometro.com/ofertas/reebok-unisex-club-c-bulc-greygreyblack-2104447",
+  "https://www.hotukdeals.com/deals/the-box-of-delights-dvd-used-5057001",
+  "https://www.hotukdeals.com/deals/station-to-station-pc-steam-key-5057000"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796489489.1655157,
-  "ebay": 1796489174.5435624
+  "ebay": 1796490112.6830852
  },
  "ebay_seen": {
   "187110721591": 139.1,
