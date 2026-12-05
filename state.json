@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/tonie-funf-freunde-und-die-doppelte-erfindung-2889322",
-  "https://www.dealabs.com/bons-plans/ecran-pc-27-hkc-v2718qs-qhd-2560-x-1440-144hz-dalle-ips-1ms-3478803",
-  "https://nl.pepper.com/aanbiedingen/koop-een-kobo-cadeaubon-van-eur50-of-meer-en-krijg-eur10-terug-431026",
-  "https://www.hotukdeals.com/deals/asrock-b650-livemixer-amd-b650-am5-atx-4-ddr5-hdmi-dp-25g-lan-pcie4-rgb-3x-m2-5056528",
-  "https://www.mydealz.de/deals/sonos-era-100-sl-schwarz-mit-coupon-bestpreis-2889328",
-  "https://www.dealabs.com/bons-plans/ventirad-processeur-deepcool-assassin-4s-double-tour-ventilateur-140-mm-pwm-interrupteur-mode-silencieuxperformance-3478809",
-  "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-32-samsung-odyssey-g5-g55h-ls32hg552euxen-qhd-2560-x-1440-180-hz-1-ms-3478806",
-  "https://www.dealabs.com/bons-plans/barre-de-son-sonos-beam-2-noir-via-coupon-3478808",
-  "https://www.hotukdeals.com/deals/peep-show-series-1-5-dvd-used-5056530",
-  "https://www.hotukdeals.com/deals/bowers-wilkins-px8-noise-cancelling-headphones-black-5056524",
-  "https://www.mydealz.de/deals/sonos-beam-gen-2-the-smart-soundbar-for-tv-music-and-more-white-2889334",
-  "https://www.mydealz.de/deals/lokal-greven-hagebau-worx-landroid-vision-rtk-m800-wr308e-2889333",
   "https://www.mydealz.de/deals/dan-da-dan-mega-bundle-4999eur-alle-volumes-der-1-staffel-alle-beilagen-und-extra-box-4-blu-rays-2889332",
   "https://www.mydealz.de/deals/lokal-expert-peine-apple-iphone-17-pro-256-gb-vodafone-smart-l-unlimited-fur-4999-eurmonat-nur-49-eur-zuzahlung-2889331",
   "https://www.dealabs.com/bons-plans/credit-agricole-jusqua-200eur-offerts-pour-louverture-dun-compte-bancaire-50eur-50eur-mobilite-bancaire-3478813",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/casque-sans-fil-a-reduction-de-bruit-active-sonos-ace-noir-ou-blanc-sonos-bluetooth-dolby-atmos-30h-dautonomie-3-mois-deezer-3479116",
   "https://www.hotukdeals.com/deals/free-lego-christmas-make-and-take-the-entertainer-shops-5056865",
   "https://www.hotukdeals.com/deals/aoc-ag346ucdam-34-inch-uw-qhd-gaming-monitor-curved-175hz-qd-oled-panel-003ms-gtg-hdr400-trueblack-freesync-prem-5056864",
-  "https://www.hotukdeals.com/deals/lenovo-yoga-slim-7-14-laptop-512-gb-ssd-intel-core-ultra-5-wi-fi-refurb-a-5056863"
+  "https://www.hotukdeals.com/deals/lenovo-yoga-slim-7-14-laptop-512-gb-ssd-intel-core-ultra-5-wi-fi-refurb-a-5056863",
+  "https://www.mydealz.de/deals/nintendo-switch-2-pro-controller-mit-galaxus-newsletter-5-eur-rabatt-6499-eur-2889724",
+  "https://www.mydealz.de/deals/ninja-creami-eismaschine-nur-10499eur-2889722",
+  "https://www.mydealz.de/deals/ps5-ea-sports-fc-27-lokal-lieferando-mediamarkt-fc27-fifa27-playstation-2853698",
+  "https://www.dealabs.com/bons-plans/chaussures-de-running-nike-vomero-18-tailles-40-a-46-via-remise-au-panier-3479118",
+  "https://www.chollometro.com/ofertas/reebok-viva-speed-zapatillas-2104197",
+  "https://www.chollometro.com/ofertas/wella-welloxon-oxidante-6-20vol-60-ml-2104196",
+  "https://www.chollometro.com/ofertas/cracovia-vuelos-directos-desde-16eur-trayecto-ida-y-vuelta-desde-barcelona-en-marzo-2104193",
+  "https://www.chollometro.com/ofertas/biotina-500mg-drasanvi-para-cabello-piel-y-unas-en-90-comprimidos-2104192",
+  "https://www.chollometro.com/ofertas/240-bolsas-para-excrementos-de-perro-24-rollos-extragruesas-fuertes-a-prueba-de-fugas-color-verde-2104191",
+  "https://www.chollometro.com/ofertas/kustom-skis-chaqueta-de-deporte-solara-negro-2104190",
+  "https://www.chollometro.com/ofertas/reloj-bauhaus-aviation-titanium-automatico-2104188",
+  "https://www.hotukdeals.com/deals/womens-fitted-festive-lights-pyjamas-m-size-only-5056867"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796473736.1637542,
-  "ebay": 1796474461.9492078
+  "ebay": 1796475384.2487597
  },
  "ebay_seen": {
   "187110721591": 139.1,
