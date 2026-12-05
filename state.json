@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/adidas-run-70s-20-weiss-blau-fur-3279eur-amazon-2889398",
-  "https://www.mydealz.de/deals/dm-adventskalender-30-auf-ecover-2889397",
-  "https://www.mydealz.de/deals/penny-app-tur-5-20-auf-naturgut-artikel-2889395",
-  "https://www.mydealz.de/deals/kaufland-5-extra-guthaben-beim-kauf-von-everywish-gutscheinkarten-ab-10-dezember-2889394",
-  "https://www.preisjaeger.at/deals/muller-lego-adventkalender-373965",
-  "https://www.dealabs.com/bons-plans/wwe-2k26-sur-nintendo-switch-2-selection-de-magasins-3478867",
-  "https://www.dealabs.com/bons-plans/samsung-buds-3-fe-blanc-3478866",
-  "https://www.dealabs.com/bons-plans/sihoo-doro-s100-chaise-de-bureau-ergonomique-avec-support-lombaire-3478865",
   "https://nl.pepper.com/aanbiedingen/gratis-zarqa-sensitive-oogcreme-15-ml-via-de-holland-barrett-app-5-december-431035",
   "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-encore-edition-nintendo-switch-2-5056572",
   "https://www.hotukdeals.com/deals/apple-iphone-18-pro-clear-case-with-magsafe-genuine-apple-case-5056571",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/simba-disney-stitch-peluche-de-25-cm-2104297",
   "https://nl.pepper.com/aanbiedingen/etos-diergaarde-blijdorp-vanaf-eur14-per-ticket-eur1150-korting-tot-45-voordeel-431092",
   "https://nl.pepper.com/aanbiedingen/dolce-gusto-2-x-16-cups-voor-699-431089",
-  "https://www.hotukdeals.com/deals/singing-machine-vocal-hero-ism9027-wi-fi-karaoke-system-with-2-wireless-microphones-discount-at-checkout-5056924"
+  "https://www.hotukdeals.com/deals/singing-machine-vocal-hero-ism9027-wi-fi-karaoke-system-with-2-wireless-microphones-discount-at-checkout-5056924",
+  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-pack-vintage-vice-city-sur-xbox-series-xs-dematerialise-3479173",
+  "https://www.dealabs.com/bons-plans/parka-longue-a-capuche-homme-ted-lapidus-doublure-sherpa-2-coloris-tailles-s-m-xl-et-xxl-3479171",
+  "https://www.chollometro.com/ofertas/carioca-lapices-de-colores-tita-eco-caja-de-144-lapices-2104308",
+  "https://www.chollometro.com/ofertas/galison-puzzle-1000-piezas-the-gilded-spine-2104306",
+  "https://www.chollometro.com/ofertas/jada-vehiculo-radio-control-spidey-escala-118-2104305",
+  "https://nl.pepper.com/aanbiedingen/duracell-aa-baterijen-431041",
+  "https://www.hotukdeals.com/deals/garmin-vivoactive-5-gps-smartwatch-amoled-touchscreen-5056927",
+  "https://www.hotukdeals.com/deals/2-3-or-4-nights-in-a-4-star-hotel-plaza-venice-wjanfeb-stays-incl-return-london-flights-3-4-or-5-days-exploring-the-wonders-of-venice-5056926"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796481620.1663897,
-  "ebay": 1796481304.0396235
+  "ebay": 1796482336.2112684
  },
  "ebay_seen": {
   "187110721591": 139.1,
