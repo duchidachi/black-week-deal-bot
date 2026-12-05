@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ugg-classic-micro-boot-black-size-8-11-wcode-blue-light-card-5056305",
-  "https://www.hotukdeals.com/deals/ugreen-ergonomic-wireless-vertical-computer-mouse-bluetooth-24ghz-sold-by-ugreen-group-limited-fba-5056304",
-  "https://www.hotukdeals.com/deals/loreal-paris-elvive-dream-lengths-restoring-shampoo-refill-pouch-500ml-ps220-max-ss-5056302",
-  "https://www.hotukdeals.com/deals/heated-gilet-via-three-rewards-app-5056301",
-  "https://www.hotukdeals.com/deals/bgs-3244-pneumatic-sandblaster-5056300",
-  "https://www.hotukdeals.com/deals/costco-fuel-prices-manchester-1409-unleaded-petrol-5056299",
-  "https://www.mydealz.de/deals/the-nioh-collection-ps5-playstation-5-nioh-1-2-complete-edition-physisch-osterreich-edition-fur-2999-eur-inkl-versand-joybuy-2889130",
-  "https://www.mydealz.de/deals/ab-712-honor-400-5g-8512-gb-mit-655-amoled-200mp-snapdragon-7-gen-3-8gb512gb-schwarz-eu-version-aliexpress-weihnachts-sale-2889129",
-  "https://www.mydealz.de/deals/peugeot-pm-03-300-motorrad-300-cm3-29ps-150kg-vollgetankt-digitales-tft-display-abs-neufahrzeuge-2889128",
-  "https://www.mydealz.de/deals/klein-gewerbeleasing-peugeot-3008-style-hybrid-automatik-fur-118eur-0eur-bereitstellung-auch-plus-oder-gt-36-monate-10t-km-glf-034-2889126",
-  "https://www.dealabs.com/bons-plans/via-scalapay-smartphone-683-xiaomi-redmi-note-17-pro-5g-6-256-go-amoled-15k-120-hz-8340-mah-67w-50-mp-ois-ip68-3478580",
-  "https://www.dealabs.com/bons-plans/t-shirt-officiel-world-of-warcraft-logo-lalliance-gris-femme-taille-slxlt-3478579",
   "https://www.chollometro.com/ofertas/carpeta-archivadora-a4carpeta-separadora-de-12-paginascarpeta-etiquetada-2103343",
   "https://www.chollometro.com/ofertas/asus-expertbook-b5-b5605caa-pl0133x-portatil-16-u5-325h-16gb-512gb-ssd-w11-2103342",
   "https://www.chollometro.com/ofertas/posca-set-de-9-rotuladores-de-pintura-acrilica-punta-ultrafina-de-07-mm-2103340",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/chloe-rose-naturelle-eau-de-parfum-100ml-5056656",
   "https://www.hotukdeals.com/deals/super-soft-bedding-protection-bundle-free-cc-5056654",
   "https://www.hotukdeals.com/deals/2000-free-tesco-secret-santa-gifts-worth-up-to-ps10-200-each-at-10-stores-edinburgh-gateshead-leeds-salford-stoke-leicester-more-5056653",
-  "https://www.hotukdeals.com/deals/estee-lauder-advanced-night-repair-serum-95ml-gift-set-free-boots-trending-beauty-box-with-advantage-card-5056651"
+  "https://www.hotukdeals.com/deals/estee-lauder-advanced-night-repair-serum-95ml-gift-set-free-boots-trending-beauty-box-with-advantage-card-5056651",
+  "https://www.mydealz.de/deals/amazon-homematic-ip-heizkorperthermostat-evo-silber-hmip-etrv-e-s-156650a0-fur-6396-eur-dank-coupon-2889488",
+  "https://www.preisjaeger.at/deals/prime-lavazza-crema-e-gusto-tradizione-italiana-1-kg-373973",
+  "https://www.chollometro.com/ofertas/diadora-zapatillas-fenice-gris-claro-2103838",
+  "https://www.chollometro.com/ofertas/zapatillas-nike-air-max-270-blanco-negro-tallas-385-a-495-2103837",
+  "https://www.chollometro.com/ofertas/escapada-urbana-en-valenciahabitacion-premium-incluida-en-hotel-dwo-valencia4desayuon-pxp-2-persona-minimo-dicembre-2103836",
+  "https://www.chollometro.com/ofertas/3-noches-con-todo-incluido-en-fuerteventura-desde-123eur-hasta-octubre-2027-2103835",
+  "https://www.chollometro.com/ofertas/porteria-profesional-de-futbol-con-red-2103834",
+  "https://www.chollometro.com/ofertas/novela-javier-2000-2103833",
+  "https://www.hotukdeals.com/deals/apple-macbook-neo-13-inch-apple-a18-pro-chip-6core-cpu-and-5core-gpu-8gb-ram-256gb-ssd-5056662",
+  "https://www.hotukdeals.com/deals/dewalt-brushless-hammer-drill-driver-kit-includes-2-x-2-ah-batteries-with-kit-bag-charger-5056661",
+  "https://www.hotukdeals.com/deals/lego-ideas-peanuts-snoopys-doghouse-21368-wcode-free-cc-5056660",
+  "https://www.hotukdeals.com/deals/the-north-face-mens-simple-dome-t-shirt-sizes-xs-2xl-in-grey-l-in-black-5056655"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796454031.3091106,
-  "ebay": 1796454756.893071
+  "ebay": 1796455681.1935883
  },
  "ebay_seen": {
   "187110721591": 139.1,
