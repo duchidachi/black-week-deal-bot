@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T16:18:46+00:00"
+   "checked": "2026-12-05T23:03:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T16:19:35+00:00"
+   "checked": "2026-12-05T23:01:29+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T19:56:28+00:00"
+   "checked": "2026-12-05T23:02:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T16:19:17+00:00"
+   "checked": "2026-12-05T23:03:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 504.76,
-   "checked": "2026-12-05T16:20:02+00:00"
+   "last": 503.9,
+   "checked": "2026-12-05T23:02:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T16:51:45+00:00"
+   "checked": "2026-12-05T23:02:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T16:18:57+00:00"
+   "checked": "2026-12-05T23:02:54+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lego-super-mario-72046-game-boy-set-for-adults-get-a-ps10-voucher-to-redeem-off-your-next-eligible-purchase-of-ps50-or-more-free-cc-5056771",
-  "https://www.hotukdeals.com/deals/philips-hue-outdoor-extension-cable-25m-black-5056770",
-  "https://www.hotukdeals.com/deals/vodafone-upgrade-customer-200gb-5g-data-unlimited-mins-texts-veryme-reward-ps144-cashback-ps16pm12m-ps20-tcb-ps4pm-effective-5056769",
-  "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
-  "https://www.mydealz.de/deals/mega-man-11-fur-449eur-at-steam-2889610",
-  "https://www.mydealz.de/deals/philips-kaffeevollautomat-ep120000-1500-w-2889609",
   "https://www.mydealz.de/deals/ankundigung-morgen-15-auf-alles-bei-tchibo-auch-kaffee-2889608",
   "https://www.mydealz.de/deals/avatar-frontiers-of-pandora-from-the-ashes-edition-playstation-5-enthalt-basisspiel-und-erweiterung-amazon-prime-5eur-coupon-2889607",
   "https://www.mydealz.de/deals/philips-kaffeevollautomat-lattego-2300-schwarz-ep233110-2889605",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/24-pack-mini-fidget-spinner-toys-goodie-bag-stuffers-5057151",
   "https://www.hotukdeals.com/deals/barbie-petal-pop-scented-doll-and-accessories-5057150",
   "https://www.hotukdeals.com/deals/valery-madelyn-12pcs-country-red-green-and-white-christmas-tree-decorations-metal-christmas-jingle-bells-xmas-hanging-pendants-ornaments-5057149",
-  "https://www.hotukdeals.com/deals/peppa-pig-rainy-day-dress-up-figure-5057147"
+  "https://www.hotukdeals.com/deals/peppa-pig-rainy-day-dress-up-figure-5057147",
+  "https://www.mydealz.de/deals/die-grosse-sause-399eur-hd-digital-louis-de-funes-apple-tv-amazon-video-2889948",
+  "https://www.mydealz.de/deals/wero-corsair-nautilus-360-rs-lcd-360-mm-aio-schwarz-generaluberholt-2889947",
+  "https://www.mydealz.de/deals/finanzen-invest-spartanien-70eur-pramie-von-spartanien-fur-die-depoteroffnung-erhalten-2889946",
+  "https://www.dealabs.com/bons-plans/casque-shokz-3479333",
+  "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
+  "https://www.hotukdeals.com/deals/highland-cow-gifts-for-women-positive-crochet-animals-cow-keyring-positive-gifts-5057154"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796509827.038056,
+  "geizhals": 1796511672.606598,
   "ebay": 1796511357.257965
  },
  "ebay_seen": {
@@ -1862,9 +1862,5 @@
   "https://www.mydealz.de/deals/profizelt24-15-rabatt-auf-alle-partyzelte-faltpavillons-gartenpavillons-pagodenzelte-zb-toolport-6x10m-2863624",
   "https://www.mydealz.de/deals/corona-extra-premium-lager-dosenbier-einweg-internationales-lager-bier-24-x-033-l-zzgl-pfand-prime-spar-abo-2889908"
  ],
- "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796511482.0948808,
-  "blocked_since": 1796500588.2457402
- }
+ "geizhals": {}
 }
