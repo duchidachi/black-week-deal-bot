@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/resident-evil-requiem-pc-steam-sold-by-digital-imperium-w-code-5056273",
-  "https://www.mydealz.de/deals/sika-epoxidharz-bodenbeschichtung-sikafloor-garage-kieselgrau-6kg-prime-2889101",
-  "https://www.mydealz.de/deals/tamron-18-300mm-f35-63-di-iii-a-vc-vxd-fur-sony-e-mount-aps-c-reisezoom-mit-bildstabilisator-2889103",
-  "https://www.dealabs.com/bons-plans/raspberry-pi-5-3478552",
-  "https://www.chollometro.com/ofertas/philips-sonicare-advancedclean-edicion-limitada-cepillo-de-dientes-electrico-2103295",
-  "https://www.chollometro.com/ofertas/portatil-lenovo-chrome-2-en-1-14itn10-14-wuxga-intel-core-3-n355-8-gb-256-gb-ufs-hd-graphics-google-chromeos-sin-cargador-2103294",
   "https://www.hotukdeals.com/deals/hot-wheels-premium-mercedes-amg-petronas-formula-one-team-2-pack-5056277",
   "https://www.hotukdeals.com/deals/rescuemycar-vehicle-breakdown-cover-with-national-recovery-home-assistance-no-excess-with-code-price-varies-by-car-agemake-5056276",
   "https://www.hotukdeals.com/deals/apple-iphone-17-256gb-5056275",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/pustefix-malefix-street-chalk-stencil-set-unicornio-2103816",
   "https://nl.pepper.com/aanbiedingen/rainbow-high-littles-zwembaddag-met-blush-speelset-431049",
   "https://nl.pepper.com/aanbiedingen/40-nuggets-4-sauzen-dagdeal-buger-king-431048",
-  "https://www.hotukdeals.com/deals/bosch-professional-18v-40ah-li-ion-coolpack-battery-starter-set-3-pieces-free-cc-5056640"
+  "https://www.hotukdeals.com/deals/bosch-professional-18v-40ah-li-ion-coolpack-battery-starter-set-3-pieces-free-cc-5056640",
+  "https://www.mydealz.de/deals/scorn-steam-2842365",
+  "https://www.preisjaeger.at/deals/ravensburger-scotland-yard-sherlock-holmes-edition-brettspiel-2-6-spieler-ab-10-jahren-373987",
+  "https://www.preisjaeger.at/deals/franzis-67275-porsche-911-turbo-motorsport-adventkalender-143-373971",
+  "https://www.dealabs.com/bons-plans/tv-75-lg-75ua75006la-2025-4k-uhd-hdr10-prohlg-alpha-7-gen8-vrrallm-airplay-2-webos-25-via-19470eur-fidelite-3478917",
+  "https://www.hotukdeals.com/deals/dyson-airwrap-id-multi-styler-dryer-with-diffuser-curly-coily-ceramic-patinatopaz-5056642",
+  "https://www.hotukdeals.com/deals/estee-lauder-glow-for-it-skincare-gift-set-free-boots-trending-beauty-box-with-advantage-card-5056641"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796452060.7528498,
-  "ebay": 1796451746.452617
+  "ebay": 1796452792.7121518
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1846,7 +1846,8 @@
   "https://www.mydealz.de/deals/sonos-arc-ultra-bei-amazon-2889320",
   "https://www.mydealz.de/deals/30eur-deutsche-bahn-geschenkkarte-fur-27eur-2889339",
   "https://www.mydealz.de/deals/the-last-ninja-collection-bonus-games-7-spiele-modul-2620eur-nintendo-switch-hommage-an-goldene-zeiten-usk-amazon-prime-2845398",
-  "https://www.mydealz.de/deals/brennenstuhl-premium-line-steckdosenleiste-6-fach-fur-die-wandmontage-3m-prime-2846998"
+  "https://www.mydealz.de/deals/brennenstuhl-premium-line-steckdosenleiste-6-fach-fur-die-wandmontage-3m-prime-2846998",
+  "https://www.mydealz.de/deals/scorn-steam-2842365"
  ],
  "geizhals": {}
 }
