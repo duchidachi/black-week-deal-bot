@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T23:03:11+00:00"
+   "checked": "2026-12-05T23:35:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T23:01:29+00:00"
+   "checked": "2026-12-05T23:34:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T23:02:42+00:00"
+   "checked": "2026-12-05T23:35:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T23:03:28+00:00"
+   "checked": "2026-12-05T23:35:20+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-05T23:02:22+00:00"
+   "checked": "2026-12-05T23:36:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T23:02:04+00:00"
+   "checked": "2026-12-05T23:36:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T23:02:54+00:00"
+   "checked": "2026-12-05T23:35:34+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/skullcandy-dime-2-true-wireless-earbuds-true-black-s2dbw-p740-5056787",
-  "https://www.hotukdeals.com/deals/karcher-khd-4-pressure-washer-with-stone-facade-cleaner-in-store-spotted-at-tilbury-at-lidl-5056786",
-  "https://www.hotukdeals.com/deals/motorola-rokr-600-bluetooth-speaker-black-30w-ip67-waterproof-5056784",
-  "https://www.hotukdeals.com/deals/cirorld-mens-socks-6-pairs-socks-mens-5056785",
-  "https://www.hotukdeals.com/deals/the-temper-trap-sungazer-vinyl-album-also-ps945-libertine-by-gene-5056783",
-  "https://www.dealabs.com/bons-plans/lidl-set-dembouts-de-vissage-et-de-forets-impact-parkside-performance-pbbs-35-a1-35-pieces-via-coupon-3479057",
   "https://www.chollometro.com/ofertas/bioparc-valencia-por-1-eur-para-ninos-incluso-el-pase-anual-2104050",
   "https://www.chollometro.com/ofertas/nike-air-zoom-spiridon-sp-tallas-35-a-41-2104047",
   "https://www.chollometro.com/ofertas/nici-peluche-rana-frowin-28-cm-2104046",
@@ -1558,7 +1552,13 @@
   "https://nl.pepper.com/aanbiedingen/snackles-disney-mickey-mouse-35-cm-431115",
   "https://www.hotukdeals.com/vouchers/subway-20-off-any-footlong-sub-via-subway-app-account-specific-5057162",
   "https://www.hotukdeals.com/deals/disaronno-originale-amaretto-liqueur-1l-5057161",
-  "https://www.hotukdeals.com/deals/amazon-kindle-coloursoft-newest-gen-with-colour-display-16gb-5057160"
+  "https://www.hotukdeals.com/deals/amazon-kindle-coloursoft-newest-gen-with-colour-display-16gb-5057160",
+  "https://www.mydealz.de/deals/the-elf-on-the-shelf-weihnachtshelden-nintendo-switch-playstation-5-muller-click-collect-online-bestellen-abholen-2889978",
+  "https://www.mydealz.de/deals/abus-powerdome-mips-2889977",
+  "https://www.mydealz.de/deals/payback-ernstings-family-24fach-auf-den-online-einkauf-uber-payback-entspricht-12-rabatt-2889976",
+  "https://www.dealabs.com/bons-plans/fallout-76-sur-xbox-one-series-xs-dematerialise-3479347",
+  "https://www.chollometro.com/ofertas/casio-mtd-140d-2avdf-reloj-deportivo-con-esfera-azul-acero-inoxidable-y-resistencia-al-agua-de-100-m-2104769",
+  "https://www.hotukdeals.com/deals/lego-2k-drive-ps4-with-lego-3-in-1-aquadirt-racer-physical-disk-5057163"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796511672.606598,
+  "geizhals": 1796513653.9161506,
   "ebay": 1796513338.3713276
  },
  "ebay_seen": {
