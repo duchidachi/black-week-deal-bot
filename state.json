@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-05T13:03:45+00:00"
+   "checked": "2026-12-05T13:36:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-05T13:01:53+00:00"
+   "checked": "2026-12-05T13:36:15+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-05T13:02:32+00:00"
+   "checked": "2026-12-05T13:35:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-05T13:02:06+00:00"
+   "checked": "2026-12-05T13:34:43+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 504.76,
-   "checked": "2026-12-05T13:03:25+00:00"
+   "checked": "2026-12-05T13:35:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-05T13:03:10+00:00"
+   "checked": "2026-12-05T13:34:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-05T13:02:17+00:00"
+   "checked": "2026-12-05T13:35:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/hkc-g24h3d-gaming-monitor-24-inch-fast-ips-240hz-voor-eur8999-431028",
-  "https://www.mydealz.de/deals/paypal-20-cashback-bei-fashion-handlern-bis-zu-5eur-moglicherweise-personalisiert-2889359",
-  "https://www.mydealz.de/deals/lorrach-rvl-5-eur-fairtiq-fahrtguthaben-mit-26rvl-bus-bahn-im-verbund-bis-1312-2889358",
-  "https://www.mydealz.de/deals/amazon-ravensburger-scotland-yard-sherlock-holmes-edition-de-27344-fur-20-eur-mit-prime-26-brettspiel-2889357",
-  "https://www.hotukdeals.com/deals/jean-paul-gaultier-le-male-elixir-absolu-75ml-5056537",
-  "https://www.mydealz.de/deals/sonos-era-100-sl-weiss-2889361",
-  "https://www.mydealz.de/deals/modbrix-1018625-kristall-konflikt-bundle-2420-klemmbausteine-18-centteil-2889360",
   "https://www.dealabs.com/bons-plans/easy-fry-flex-dual-9l-inox-ez922df0-3478833",
   "https://www.dealabs.com/bons-plans/pack-de-2-micro-jbl-partybox-wireless-mic-via-coupon-3478832",
   "https://www.dealabs.com/bons-plans/assassins-creed-black-flag-resynced-edition-de-lancement-sur-ps5-3478830",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/x-3-oreo-mini-golden-galletas-rellenas-sabor-a-vainilla-4-bolsitas-x-160g-1unidad-120-2104217",
   "https://www.chollometro.com/ofertas/pack-de-6-sillas-emiset-polipiel-negro-2104216",
   "https://www.hotukdeals.com/deals/terrys-chocolate-orange-5056888",
-  "https://www.hotukdeals.com/deals/byd-atto-2-150kw-comfort-65kwh-5dr-auto-electric-hatchback-pre-reg-collection-from-select-byd-dealerships-optional-delivery-5056887"
+  "https://www.hotukdeals.com/deals/byd-atto-2-150kw-comfort-65kwh-5dr-auto-electric-hatchback-pre-reg-collection-from-select-byd-dealerships-optional-delivery-5056887",
+  "https://www.mydealz.de/deals/prime-verbatim-mini-gan-charger-65-w-2-ports-usb-c-ladegerat-mit-reisestecker-austauschbar-ideal-fur-reisen-2889741",
+  "https://www.dealabs.com/bons-plans/sejour-spa-2j1n-pour-2-en-bourgogne-hotel-4-petit-dej-spa-sauna-hammam-bain-a-remous-bassin-relaxation-ex-du-1712-au-1812-3479132",
+  "https://www.dealabs.com/bons-plans/livraison-offerte-sur-tout-le-site-hors-marketplace-3479131",
+  "https://www.dealabs.com/bons-plans/final-fantasy-vii-rebirth-sur-ps5-dematerialise-3479130",
+  "https://www.dealabs.com/bons-plans/montre-automatique-mido-ocean-star-200-m0269301104100-calibre-80-41-mm-verre-saphir-80-h-200-m-3479129",
+  "https://www.hotukdeals.com/deals/oral-b-pro-cross-action-toothbrush-heads-black-10-pack-5056890",
+  "https://www.hotukdeals.com/deals/the-curry-guy-easiest-ever-200-super-simple-indian-and-asian-restaurant-and-takeaway-classics-by-dan-toombs-5056889"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796475700.6747978,
+  "geizhals": 1796477670.1903043,
   "ebay": 1796477355.1313653
  },
  "ebay_seen": {
