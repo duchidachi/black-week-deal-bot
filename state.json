@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/blasphemous-blasphemous-2-bundle-playstation-store-5056746",
-  "https://www.mydealz.de/gutscheine/15eur-rabatt-ab-99eur-einkaufswert-2889591",
-  "https://www.mydealz.de/deals/workzone-transporthilfe-mit-teleskop-griff-traglast-max-250-kg-fur-999-euro-aldi-sud-2889592",
-  "https://www.mydealz.de/deals/dymo-prageband-3d-schwarz-blau-rot-fur-junior-omega-beschriftungsgerat-amazon-prime-2889590",
-  "https://www.mydealz.de/deals/lokal-leipzig-rewe-pokemon-30er-ordner-kollektion-2889589",
-  "https://www.mydealz.de/deals/powerbar-powergel-multiflavour-box-12x41g-high-carb-energie-gele-21-kohlenhydratverhaltnis-natrium-2889586",
   "https://www.dealabs.com/bons-plans/pc-portable-gamer-msi-gaming-crosshair-17-hx-ai-3479028",
   "https://www.dealabs.com/bons-plans/lego-editions-trophee-officiel-de-la-coupe-du-monde-de-la-fifa-43020-26eur-sur-la-carte-de-fidelite-2-ba-de-20eur-hypermarches-participants-3479027",
   "https://www.dealabs.com/bons-plans/wltoys-voiture-rc-116-44-3479025",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/deconovo-mantel-de-mesa-cuadrado-antimanchas-impermeable-130x130-cm-2104702",
   "https://www.hotukdeals.com/deals/babyliss-air-power-pro-hair-dryer-with-diffuser-2-nozzles-free-cc-5057113",
   "https://www.hotukdeals.com/deals/gillettelabs-body-intimate-i7-hair-trimmer-for-men-5057112",
-  "https://www.hotukdeals.com/deals/aeg-built-in-pyrolytic-oven-ou5pb40sm-72-l-class-a-stainless-steel-5057111"
+  "https://www.hotukdeals.com/deals/aeg-built-in-pyrolytic-oven-ou5pb40sm-72-l-class-a-stainless-steel-5057111",
+  "https://www.mydealz.de/deals/groupon-balett-klassiker-schwannensee-neujahr-fur-gunstige-preise-2889932",
+  "https://www.mydealz.de/deals/nakskov-relaxsessel-nakskov-dunkelgrau-wohnzimmer-2889930",
+  "https://www.dealabs.com/bons-plans/barre-de-son-harman-kardon-enchant-1100-3479322",
+  "https://www.chollometro.com/ofertas/mesa-joola-inside-15-2104709",
+  "https://www.chollometro.com/ofertas/plancha-vertical-a-vapor-1300w-plancha-ligera-portatil-ideal-para-casa-y-viajes-por-su-tamano-2104708",
+  "https://www.chollometro.com/ofertas/zapatillas-de-adidas-adizero-stabile-5-tool-115-4-tallas-40-a-42-23-2104707"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796506127.2610404,
+  "geizhals": 1796507973.4328005,
   "ebay": 1796507657.6030154
  },
  "ebay_seen": {
