@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/alice-trapped-in-wonderland-gratuit-sur-android-dematerialise-play-store-3479097",
-  "https://www.dealabs.com/bons-plans/tv-qled-mini-led-tcl-85c805-215-cm-4k-uhd-google-tv-aluminium-brosse-3479094",
-  "https://www.dealabs.com/bons-plans/airbnb-experience-gratuite-3479095",
-  "https://nl.pepper.com/aanbiedingen/chiq-m55qn9e-55-4k-uhd-mini-led-qled-tv-431081",
   "https://www.hotukdeals.com/deals/moo-free-bing-bunny-chocolate-advent-calendar-free-from-vegan-5056823",
   "https://www.hotukdeals.com/deals/boss-bottled-elixir-parfum-intense-for-him-woody-fragrance-with-notes-of-incense-vetiver-and-cedarwood-high-longevity-100ml-5056822",
   "https://www.mydealz.de/deals/dacia-bigster-inkl-lieferung-140-ps-auch-lpg-auch-expression-journey-extreme-160ps-4x4-allrad-oder-auch-hybrid-eu-neuwagen-2889681",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/set-de-snorkel-jelex-deepsea-con-aletas-negro-44-48-2104831",
   "https://www.chollometro.com/ofertas/set-de-cana-de-pescar-telescopica-kirkjubour-agnatha-de-240-m-talla-unica-2104830",
   "https://www.chollometro.com/ofertas/camiseta-de-beisbol-hidetoshi-wakashima-bc-kiyota-negra-xl-2104829",
-  "https://www.chollometro.com/ofertas/jelex-neon-luz-led-balon-de-futbol-negronaranja-5-2090798"
+  "https://www.chollometro.com/ofertas/jelex-neon-luz-led-balon-de-futbol-negronaranja-5-2090798",
+  "https://www.mydealz.de/deals/ab-0712-bosch-professional-akku-bohrschrauber-gsr-12v-15-mit-2x-2ah-akkus-tasche-und-zubehorset-fur-9499eur-toom-2890052",
+  "https://www.dealabs.com/bons-plans/bonnet-leger-et-respirant-pour-homme-et-femme-3479384",
+  "https://nl.pepper.com/aanbiedingen/coolbest-fruitdrink-aanbieding-431124",
+  "https://www.hotukdeals.com/deals/2-x-sprite-2-litre-bottle-or-4-for-ps357-discount-at-checkout-5057216"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796539317.528084,
-  "ebay": 1796539000.0387855
+  "ebay": 1796540042.6590273
  },
  "ebay_seen": {
   "187110721591": 139.1,
