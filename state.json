@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/hanayama-huzzle-zelda-30-373986",
-  "https://www.dealabs.com/bons-plans/vtt-semi-rigide-rockrider-expl-100-29-cadre-aluminium-bleu-32999-eur-40-eur-offerts-en-carte-cadeau-3479166",
-  "https://www.dealabs.com/bons-plans/table-pliante-portable-multi-usages-3479164",
-  "https://www.dealabs.com/bons-plans/decathlon-vtt-enfant-rockrider-expl-500-20-vert-6-9-ans-18699-eur-avec-le-code-ride-3479163",
-  "https://www.chollometro.com/ofertas/calefactor-emma-envio-24h-ultrasilencioso-con-niveles-de-potencia-estufa-con-proteccion-de-sobrecalentamiento-2104293",
-  "https://www.chollometro.com/cupones/hasta-un-60-en-albumes-de-fotos-calendarios-y-cuadros-personalizados-35-en-todo-lo-demas-2104291",
-  "https://www.chollometro.com/ofertas/queso-de-oveja-semicurado-la-antigua-queseria-leche-pasteurizada-2-meses-plata-world-cheese-awards-2025-26-mora-toledo-400g-aprox-2104288",
-  "https://www.chollometro.com/ofertas/lou-laguiole-tradition-cuberteria-48-piezas-inox-12-personas-perla-2104286",
-  "https://www.chollometro.com/ofertas/alfombra-moderna-lavable-con-diseno-de-marmol-antideslizante-y-resistente-a-manchas-160x230-2104285",
-  "https://www.hotukdeals.com/deals/fairy-platinum-plus-dishwasher-tablets-breeze-54-capsules-discount-at-checkout-5056921",
-  "https://www.hotukdeals.com/deals/nhs-hsc-staff-two-free-ps15-uber-rides-ps15-free-uber-eats-meal-groceries-to-redeem-2425-december-5056920",
-  "https://www.mydealz.de/deals/schmidt-spiele-der-geheimnisvolle-brunnen-ab-5-j-2-4-spieler-ca-25-min-3d-spielmaterial-fordert-beobachtungsgabe-muller-abholung-2889760",
   "https://www.mydealz.de/deals/noris-blob-spritziges-geschicklichkeitsspiel-ab-5-jahren-1-2-spieler-fordert-feinmotorik-konzentration-muller-abholung-2889759",
   "https://www.mydealz.de/deals/bonn-kameha-grand-2-nachte-fur-2-personen-fur-23540-euro-inkl-beherbergungssteuer-fruhstuck-spa-mit-infinity-pool-late-checkout-2889758",
   "https://www.preisjaeger.at/deals/samsung-galaxy-buds-core-schwarz-anc-bis-35-h-akku-ip54-galaxy-ai-dolmetscher-bluetooth-54-374011",
@@ -1558,7 +1546,19 @@
   "https://nl.pepper.com/aanbiedingen/unicorn-academy-sophias-lichtgevende-halsketting-en-ring-431134",
   "https://www.hotukdeals.com/deals/south-park-stick-of-truth-xbox-oneseries-xs-eu-uk-key-snow-day-ps449-the-fractured-but-whole-ps649-gold-edition-ps1049-pc-key-5057286",
   "https://www.hotukdeals.com/deals/amazon-essentials-girls-easy-iron-long-sleeve-peter-pan-school-uniform-shirt-pack-of-2-ages-5-6-5057285",
-  "https://www.hotukdeals.com/deals/nike-air-force-1-07-lv8-sneaker-size-5-black-grey-black-5057283"
+  "https://www.hotukdeals.com/deals/nike-air-force-1-07-lv8-sneaker-size-5-black-grey-black-5057283",
+  "https://www.mydealz.de/deals/dyson-v15s-detect-submarine-dyson-r1-nurovi-dry-saugroboter-2890126",
+  "https://www.mydealz.de/gutscheine/mosjade-15-2890125",
+  "https://www.dealabs.com/bons-plans/rhum-vieux-agricole-jm-terroir-volcanique-martinique-43-vol-70-cl-3479457",
+  "https://www.dealabs.com/bons-plans/loq-15-r7-windows-11-home-16gb-1tb-rtx-5050-3479456",
+  "https://www.dealabs.com/bons-plans/air-fryer-ninja-foodi-flex-systeme-smart-cook-104l-6-en-1-3479454",
+  "https://www.dealabs.com/bons-plans/noel-gaulois-au-parc-asterix-sensations-attractions-et-magie-familiale-avec-1-entree-adulte-ou-enfant-3479453",
+  "https://www.dealabs.com/bons-plans/mr-cuisine-smart-silver-crest-3479421",
+  "https://www.chollometro.com/ofertas/chupa-chups-gominolas-mini-tubos-de-fresa-acida-150g-paquete-de-2-2104995",
+  "https://nl.pepper.com/aanbiedingen/verzameltopic-online-adventkalendets-431135",
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-cotton-blend-ribbed-halter-neck-top-with-resin-detail-5057290",
+  "https://www.hotukdeals.com/deals/masterplug-smart-ev-home-wall-charger-for-type-2-electric-and-plug-in-hybrid-vehicles-tethered-with-5m-cable-mode-3-app-control-5057289",
+  "https://www.hotukdeals.com/deals/hultafors-professional-carpenters-pencil-incl-long-lasting-graphite-lead-sharpener-5057287"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796547249.1318262,
-  "ebay": 1796547975.6352003
+  "ebay": 1796548921.6339011
  },
  "ebay_seen": {
   "187110721591": 139.1,
