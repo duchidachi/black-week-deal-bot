@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/cosori-doppel-heissluftfritteuse-2890155",
-  "https://www.dealabs.com/bons-plans/chaussure-de-randonnee-adidas-terrex-anylander-climawarm-marron-du-40-au-4913-3479491",
-  "https://www.chollometro.com/ofertas/zapatillas-de-casa-biomecanics-2105066",
-  "https://www.chollometro.com/ofertas/american-tourister-take2cabin-bolsa-de-viaje-3-en-1-ryanair-40-cm-25-l-2105065",
-  "https://www.chollometro.com/ofertas/puma-zapatillas-palermo-unisex-blancas-tallas-37-a-48-2105064",
-  "https://www.chollometro.com/ofertas/mattel-masters-of-the-universe-hypno-hkm71-2105063",
   "https://www.chollometro.com/ofertas/logitech-g-pro-x-wireless-lightspeed-auriculares-blue-voce-pro-g-50-mm-negro-2105062",
   "https://www.hotukdeals.com/deals/maloney-mens-wind-resistant-insulated-jacket-black-5057334",
   "https://www.hotukdeals.com/deals/rab-ridge-gloves-beluga-size-large-5057333",
@@ -1558,7 +1552,13 @@
   "https://nl.pepper.com/aanbiedingen/stanley-gereedschapskoffer-essential-16-inch-431126",
   "https://www.hotukdeals.com/deals/gangs-of-sherwood-lionheart-edition-xbox-series-xs-xbox-cloud-gaming-5057696",
   "https://www.hotukdeals.com/deals/ask-italian-kids-eat-for-ps1-sun-thurs-max-2-kids-5057695",
-  "https://www.hotukdeals.com/deals/lego-wall-e-43279-in-store-sainsburys-hazel-grove-5057694"
+  "https://www.hotukdeals.com/deals/lego-wall-e-43279-in-store-sainsburys-hazel-grove-5057694",
+  "https://www.mydealz.de/deals/prime-paw-patrol-chase-rc-polizeiauto-25-cm-mit-fernbedienung-und-licht-spin-master-6073298-2890465",
+  "https://www.dealabs.com/bons-plans/new-balance-chaussures-de-trail-homme-venym-multicolore-3479867",
+  "https://www.chollometro.com/ofertas/pantalon-de-entrenamiento-para-hombre-manchester-city-puma-con-bolsillos-2105700",
+  "https://www.chollometro.com/ofertas/adolfo-dominguez-agua-fresca-bergamota-ambar-eau-de-toilette-para-hombre-200ml-2105699",
+  "https://www.chollometro.com/ofertas/trona-de-madera-para-munecas-de-42-cm-max-2105698",
+  "https://www.hotukdeals.com/deals/log-burner-fan-adjustable-airflow-6-blade-stove-fan-5057698"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796596911.8218563,
-  "ebay": 1796596597.0252147
+  "ebay": 1796597648.137654
  },
  "ebay_seen": {
   "187110721591": 139.1,
