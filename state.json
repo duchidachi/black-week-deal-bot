@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T00:40:28+00:00"
+   "checked": "2026-12-06T01:14:27+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T00:40:42+00:00"
+   "checked": "2026-12-06T01:13:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T00:41:34+00:00"
+   "checked": "2026-12-06T01:15:13+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T00:40:59+00:00"
+   "checked": "2026-12-06T01:13:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T00:41:16+00:00"
+   "checked": "2026-12-06T01:14:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T00:42:13+00:00"
+   "checked": "2026-12-06T01:13:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-06T00:41:53+00:00"
+   "checked": "2026-12-06T01:14:39+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/rewe-wagner-backfrischecity-179-010-buko-088-butterstreichzarte-111-milch-38-099-010-jacobs-kaffee-499-movenpick-2889650",
   "https://www.mydealz.de/gutscheine/22-rabatt-bei-pizza-pasta-code-pp22-in-der-app-bis-16122026-baden-wurttemberg-bayern-2889645",
   "https://www.preisjaeger.at/deals/lidl-plus-gurke-eur079stuck-373982",
   "https://www.dealabs.com/bons-plans/piles-rechargeables-aaa-eneloop-prevoyez-et-economiser-3479079",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/lidl-online-20-v-8-ah-smart-akku-paps-208-a1-2889999",
   "https://www.hotukdeals.com/deals/never-forget-a-name-again-the-science-and-simplicity-of-remembering-anyone-you-meet-5057191",
   "https://www.hotukdeals.com/deals/catan-6th-edition-5057190",
-  "https://www.mydealz.de/deals/muller-jean-paul-gaultier-le-beau-le-parfum-eau-de-parfum-intense-125ml-fur-5306eur-nur-4756eur-bei-filiallieferung-und-corporate-benefits-2890001"
+  "https://www.mydealz.de/deals/muller-jean-paul-gaultier-le-beau-le-parfum-eau-de-parfum-intense-125ml-fur-5306eur-nur-4756eur-bei-filiallieferung-und-corporate-benefits-2890001",
+  "https://www.mydealz.de/deals/topcashback-erhohtes-cashback-bei-groupon-neukunden-bei-events-bis-10-2890002"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796517611.9080856,
+  "geizhals": 1796519595.7474344,
   "ebay": 1796519280.7666783
  },
  "ebay_seen": {
