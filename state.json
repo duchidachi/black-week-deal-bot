@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/prime-stanley-multi-schraubendreher-34-tlg-set-stht0-70885-2877806",
-  "https://www.hotukdeals.com/deals/mugler-alien-eau-de-parfum-gift-set-5057103",
-  "https://www.hotukdeals.com/deals/drpawpaw-x-paddington-lip-balm-duo-with-keyring-2-x-4g-5057102",
-  "https://www.hotukdeals.com/deals/chad-valley-dinosaur-play-tent-and-tunnel-5057101",
-  "https://www.hotukdeals.com/deals/320l-plastic-garden-storage-box-black-or-dark-grey-5057100",
-  "https://www.mydealz.de/deals/kreafunk-orion-horetelefoner-2889924",
   "https://www.mydealz.de/deals/bjork-vespertine-vinyl-2889921",
   "https://www.chollometro.com/ofertas/mando-inalambrico-de-animal-crossing-para-nintendo-switch-2-2104683",
   "https://www.chollometro.com/ofertas/drasanvi-azucar-de-abedul-puro-xilitol-edulcorante-100-natural-bajo-indice-glucemico-superalimento-cero-calorias-300-g-2104681",
@@ -1558,7 +1552,13 @@
   "https://nl.pepper.com/aanbiedingen/darksiders-iii-nintendo-switch-nintendo-eshop-431148",
   "https://www.hotukdeals.com/deals/cape-herb-spice-texan-steakhouse-seasoning-100-g-tin-1-pack-5057486",
   "https://www.hotukdeals.com/deals/free-coffee-upon-signup-and-10th-one-also-free-spar-barista-bar-app-scotland-only-5057485",
-  "https://www.hotukdeals.com/deals/lego-fortnite-klombo-figure-building-toy-77077-w-code-free-cc-5057483"
+  "https://www.hotukdeals.com/deals/lego-fortnite-klombo-figure-building-toy-77077-w-code-free-cc-5057483",
+  "https://www.mydealz.de/deals/aldi-sud-activ-energy-50-st-alkaline-batterien-749eur-oder-8-st-wiederaufladbare-batterien-799eur-aa-bzw-aaa-015eurst-bzw-1eurst-2890290",
+  "https://www.dealabs.com/bons-plans/25eur-par-tranche-de-100eur-sur-tout-le-magasin-dont-consoles-jv-lego-tv-ordinateur-manege-a-bijouxetc-hors-livre-et-carte-cadeaux-3479627",
+  "https://www.dealabs.com/bons-plans/galaxy-s25-12-256go-3479625",
+  "https://www.dealabs.com/bons-plans/lot-de-2-pantalons-jack-jones-coupe-slim-beige-et-bleu-tailles-27-au-36-3479621",
+  "https://www.chollometro.com/ofertas/megarecopilacion-funkos-3x2-2105303",
+  "https://www.chollometro.com/ofertas/repetidor-wifi-ac1200-amplificador-senal-wifi-repetidor-de-doble-banda-5-ghz-y-24-ghz-con-4-antenas-externas-2105301"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796565939.2003298,
-  "ebay": 1796565622.879788
+  "ebay": 1796566549.856699
  },
  "ebay_seen": {
   "187110721591": 139.1,
