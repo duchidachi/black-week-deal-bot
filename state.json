@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T19:59:50+00:00"
+   "checked": "2026-12-06T20:31:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T19:59:36+00:00"
+   "checked": "2026-12-06T20:32:50+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T19:59:15+00:00"
+   "checked": "2026-12-06T20:32:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T19:58:57+00:00"
+   "checked": "2026-12-06T20:31:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T19:58:38+00:00"
+   "checked": "2026-12-06T20:31:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T19:58:20+00:00"
+   "checked": "2026-12-06T20:32:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T19:58:04+00:00"
+   "checked": "2026-12-06T20:31:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sillon-de-escritorio-gerencia-ejecutiva-con-soporte-lumbar-y-reposapies-2104965",
-  "https://www.chollometro.com/ofertas/joma-chaqueta-capucha-y-cremallera-tallas-s-a-xxl-3-colores-2104963",
-  "https://www.chollometro.com/ofertas/playmobil-carruaje-de-boda-real-ref-4258-por-3499eur-2104962",
-  "https://www.chollometro.com/ofertas/amzchef-licuadora-prensado-en-frio-extractor-de-zumos-y-verduras-2104961",
-  "https://www.chollometro.com/ofertas/levis-lv-1077s-gafas-de-sol-mujer-2104960",
-  "https://www.hotukdeals.com/deals/estee-lauder-holiday-blockbuster-free-estee-lauder-5-piece-skincare-set-gift-wcode-5057282",
-  "https://www.hotukdeals.com/deals/hp-deskjet-2910-all-in-one-wireless-inkjet-printer-3-months-free-instant-ink-5057281",
-  "https://www.hotukdeals.com/deals/hello-kitty-manga-doll-golden-diva-japanese-fashion-doll-with-fashion-looks-manga-195cm-figure-with-15-points-of-articulation-5057280",
-  "https://www.hotukdeals.com/deals/helly-hansen-mens-lifaloft-insulated-jacket-signal-green-sizes-l-xl-2xl-5057279",
-  "https://www.hotukdeals.com/deals/resonance-a-plague-tale-legacy-ps5-new-box-very-good-disc-wcode-sold-by-boomerang-video-games-5057278",
   "https://www.mydealz.de/deals/6kg-bio-clementinen-aus-spanien-kwk-adoption-2890124",
   "https://www.mydealz.de/deals/lego-schwebender-baby-elefant-40814-bausatz-fur-erwachsene-18-402-teile-prime-2890123",
   "https://www.mydealz.de/deals/dell-latitude-5440-14-laptop-sammeldeal-ab-369eur-touch-lan-intel-13th-gen-i5-1335u-16gb-ram-256gb-m2-ssd-2x-usb-c-tb4-refurbished-2858838",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/ambipur-toiletblokken-of-wc-gel-voor-149-431168",
   "https://www.hotukdeals.com/deals/block-jam-free-ps5ps4-game-5057648",
   "https://www.hotukdeals.com/deals/top-trumps-bluey-specials-card-game-play-with-bluey-bingo-and-all-their-friends-and-family-educational-aged-6-plus-5057647",
-  "https://www.hotukdeals.com/deals/lego-art-japanese-cherry-blossom-landscape-set-31218-free-cc-5057646"
+  "https://www.hotukdeals.com/deals/lego-art-japanese-cherry-blossom-landscape-set-31218-free-cc-5057646",
+  "https://www.mydealz.de/deals/vodafone-netz-sim-only-check24-trikot-gratis-spusu-allnetsms-flat-50gb-5g-bis-200mbits-schweiz-roaming-im-1-monat-090eur-durch-bonus-2890429",
+  "https://www.preisjaeger.at/deals/georg-doppelter-speed-bei-smart-smart-pro-5g-tarif-374046",
+  "https://www.dealabs.com/bons-plans/esim-suisse-orange-travel-internet-illimite-10-jours-a-577eur-ou-50-go-a-899eur-30-jours-swisscom-salt-sunrise-3479787",
+  "https://www.dealabs.com/bons-plans/veste-dhiver-rains-taille-l-3479809",
+  "https://www.chollometro.com/ofertas/chaqueta-de-moto-softshell-revit-afterburn-h2o-mujer-impermeable-forro-termico-extr-azul-34-36-38-y-40-verde-en-34-36-y-40-2105624",
+  "https://www.chollometro.com/ofertas/gorra-adultos-givova-2105623",
+  "https://www.chollometro.com/ofertas/orient-mako-kamasu-automatico-esfera-naranja-bisel-negro-zafiro-y-200-m-2105622",
+  "https://www.chollometro.com/ofertas/chaqueta-de-moto-deportiva-revit-apex-clase-aaa-nivel-2-cuero-forro-termico-extraible-rojo-tallas-48-50-52-y-54-gris-en-50-2105621",
+  "https://www.chollometro.com/ofertas/gabor-bags-mochila-lenea-para-mujer-8-l-2105620",
+  "https://www.hotukdeals.com/deals/mystery-avatar-tiles-free-ps5-game-5057649"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796587060.4541013,
+  "geizhals": 1796589049.5214624,
   "ebay": 1796588734.2633193
  },
  "ebay_seen": {
