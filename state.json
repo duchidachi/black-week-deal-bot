@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T18:19:14+00:00"
+   "checked": "2026-12-06T18:52:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T18:19:52+00:00"
+   "checked": "2026-12-06T18:52:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T18:19:33+00:00"
+   "checked": "2026-12-06T18:52:40+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T18:20:04+00:00"
+   "checked": "2026-12-06T18:53:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T18:20:55+00:00"
+   "checked": "2026-12-06T18:53:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T18:20:15+00:00"
+   "checked": "2026-12-06T18:52:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T18:20:31+00:00"
+   "checked": "2026-12-06T18:53:01+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ritz-originalcheese-flavour-crackers-150g-clubcard-price-5057246",
-  "https://www.hotukdeals.com/deals/merlin-double-value-with-nectar-points-5057245",
-  "https://www.mydealz.de/deals/kostenlos-kanu-kajak-fahren-deswddknorfin-mull-sammeln-kostenlos-fahren-greenkayak-2791430",
-  "https://www.mydealz.de/deals/london-england-2-nachte-im-5-hotel-intercontinental-inkl-flug-fruhstuck-spa-extras-340eur-pp-themse-blick-2873233",
-  "https://www.mydealz.de/deals/google-pixel-11-256-gb-telekom-40-gb-2890082",
-  "https://www.mydealz.de/deals/amazon-prime-stone-reef-innensechskantschlussel-set-13-tlg-127-10-mm-kugelkopf-farbig-2890080",
-  "https://www.dealabs.com/codes-promo/15-extra-sur-les-essentiels-beaute-3479404",
-  "https://www.dealabs.com/bons-plans/lot-de-2-paquets-de-500g-de-cafe-en-grains-meo-bio-3479401",
   "https://www.dealabs.com/bons-plans/nike-air-max-270-3479399",
   "https://www.chollometro.com/ofertas/hasta-60-de-descuento-en-nike-outlet-2103450",
   "https://www.mydealz.de/deals/bis-zu-40-auf-whey-proteinpulver-eiweisspulver-etc-auf-prozis-2890085",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/sejours-center-parcs-ex-3j2n-pour-2-au-domaine-les-bois-francs-27-pdj-compris-du-03052027-au-05052027-taxe-de-sejour-comprises-3479737",
   "https://www.chollometro.com/ofertas/catherine-lansfield-cosy-diamond-manta-137-x-170-cm-color-gris-plateado-2105537",
   "https://www.chollometro.com/ofertas/2unidades-philips-avent-biberon-natural-response-biberon-para-bebes-recien-nacidos-de-125-ml-sin-bpa-a-partir-de-0-meses-2105535",
-  "https://www.hotukdeals.com/deals/mammut-lithium-25l-hiking-backpack-integrated-raincover-hydration-compatible-5057615"
+  "https://www.hotukdeals.com/deals/mammut-lithium-25l-hiking-backpack-integrated-raincover-hydration-compatible-5057615",
+  "https://www.mydealz.de/deals/amazon-kindle-verdorbenes-land-die-blaue-auferstehung-2-abgeschlossener-fall-zombie-thriller-ebook-45570-bew-2890392",
+  "https://www.mydealz.de/deals/verbatim-mini-gan-charger-140w-display-3x-usb-c-usb-a-schnellladegerat-2890391",
+  "https://www.preisjaeger.at/deals/amazon-beats-solo-buds-verschiedene-farben-374023",
+  "https://www.dealabs.com/bons-plans/chaise-de-bureau-juskys-baltimore-ergonomique-reglable-appui-tete-et-lombaire-3479742",
+  "https://www.dealabs.com/codes-promo/des-59-euros-dachat-5-euros-offert-3479751",
+  "https://www.chollometro.com/ofertas/2-packs-philips-avent-chupetes-ultra-air-diseno-anatomico-para-bebes-de-6-a-18-meses-2-chupetes-por-pack-2105540",
+  "https://nl.pepper.com/aanbiedingen/msi-mpg-321urx-qd-oled-32-inch-4k-431129",
+  "https://www.hotukdeals.com/deals/chocolate-fudge-lava-cakes-pots-co-4-90g-5057616"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796581138.6536467,
+  "geizhals": 1796583107.1583874,
   "ebay": 1796582790.9828467
  },
  "ebay_seen": {
@@ -1874,7 +1874,8 @@
   "https://www.mydealz.de/deals/pumuckl-der-horspiel-klassiker-original-horspiel-serie-meister-eder-und-sein-pumuckl-kostenlos-2744463",
   "https://www.mydealz.de/deals/burostuhl-baltimore-mit-coupon-fur-35eur-2872021",
   "https://www.mydealz.de/deals/salomon-sale-zb-salomon-examotion-salomon-cross-hike-tracker-gore-tex-salomon-x-ultra-tracker-gore-tex-uvm-2862355",
-  "https://www.mydealz.de/deals/ard-sounds-professor-van-dusen-kult-horspiel-reihe-von-rias-und-deutschlandradio-1978-bis-1999-als-gratis-download-neu-e66-2750225"
+  "https://www.mydealz.de/deals/ard-sounds-professor-van-dusen-kult-horspiel-reihe-von-rias-und-deutschlandradio-1978-bis-1999-als-gratis-download-neu-e66-2750225",
+  "https://www.mydealz.de/deals/garage-ringtones-pro-eigene-klingeltone-aus-musik-videos-erstellen-google-play-store-2860987"
  ],
  "geizhals": {}
 }
