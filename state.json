@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T17:47:47+00:00"
+   "checked": "2026-12-06T18:19:14+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T17:46:31+00:00"
+   "checked": "2026-12-06T18:19:52+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T17:47:32+00:00"
+   "checked": "2026-12-06T18:19:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T17:46:50+00:00"
+   "checked": "2026-12-06T18:20:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T17:46:17+00:00"
+   "checked": "2026-12-06T18:20:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T17:48:05+00:00"
+   "checked": "2026-12-06T18:20:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T17:47:04+00:00"
+   "checked": "2026-12-06T18:20:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/legoland-deutschland-2027-flexibles-tagesticket-fur-39-eur-statt-64-eur-kassenpreis-fur-alle-ohne-mitarbeiterzugang-25-jahre-jubilaum-2890066",
-  "https://www.mydealz.de/deals/automatikuhr-breitling-sammeldeal-zb-top-time-b01-racing-limited-edition-38mm-10bar-manufakturkaliber-mit-70h-gangreserve-2890065",
-  "https://www.mydealz.de/deals/mind-games-pro-denkspiele-google-playstore-2890064",
-  "https://www.mydealz.de/deals/trelock-fahrradbeleuchtungs-set-ls-290-pulse-line-fur-2495eur-595eur-vsk-650-lumen-11-leuchtmodi-bis-zu-26-stunden-akkulaufzeit-2890062",
   "https://www.dealabs.com/bons-plans/15-de-reduction-sur-tout-le-site-cumulable-avec-les-promotions-3479389",
   "https://www.chollometro.com/ofertas/stor-taza-ceramica-3d-420-ml-en-caja-regalo-stitch-coconut-2104855",
   "https://www.hotukdeals.com/deals/flintronic-car-steering-wheel-cover-pvc-leather-sold-by-flintronic-eu-fba-5057229",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/gucci-guilty-elixir-pour-homme-60ml-2105506",
   "https://www.chollometro.com/ofertas/train-sim-world-3-2105505",
   "https://www.hotukdeals.com/deals/399-piece-ultimate-tool-kit-socket-set-screw-drivers-more-5057597",
-  "https://www.hotukdeals.com/deals/philips-nt365016-nose-trimmer-window-box-grey-1-count-pack-of-1-unisex-adult-5057596"
+  "https://www.hotukdeals.com/deals/philips-nt365016-nose-trimmer-window-box-grey-1-count-pack-of-1-unisex-adult-5057596",
+  "https://www.mydealz.de/deals/hp-laserjet-mfp-m248dw-3-in-1-sw-laser-multifunktionsdrucker-a4-30-seitenmin-duplex-wlan-lan-alza-lieferung-paketshop-2890384",
+  "https://www.mydealz.de/deals/catan-seefahrer-erweiterung-zu-dem-brettspiel-catan-das-spiel-684679-3-4-spieler-spieldauer-ca-90-min-bgg-72-amazon-prime-2890383",
+  "https://www.dealabs.com/bons-plans/cadre-de-lit-140-x-190-cm-rembourre-en-velours-cotele-tiroir-rose-3479732",
+  "https://www.hotukdeals.com/deals/joseph-joseph-elevate-fusion-kitchen-utensils-set-of-3-reduced-to-clear-5057598"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796579161.8727214,
+  "geizhals": 1796581138.6536467,
   "ebay": 1796580822.5045958
  },
  "ebay_seen": {
