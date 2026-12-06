@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/homematic-ip-stellmotor-falmot-fussbodenheizung-prime-2889628",
-  "https://www.mydealz.de/deals/sapphire-pulse-amd-radeon-rx-9070-xt-gaming-16gb-dual-hdmidual-dp-2889626",
-  "https://www.dealabs.com/bons-plans/miniature-solido-118-bmw-m3-e36-coupe-1991-3479062",
-  "https://www.dealabs.com/bons-plans/baskets-nike-x-kobe-air-force-1-low-steam-du-405-au-495-3479056",
-  "https://www.chollometro.com/ofertas/diadora-botas-de-futbol-maximus-2104058",
-  "https://www.chollometro.com/ofertas/milan-estuche-portatodo-5-compartimentos-serie-especial-fingers-2104057",
-  "https://www.chollometro.com/ofertas/bicycle-color-series-berry-baraja-de-cartas-de-coleccionista-2104055",
-  "https://www.chollometro.com/ofertas/di4-steamclean-multi-10-max-mopalimpiador-a-vapor-multifuncion-10-en-1-1500w-2104054",
-  "https://www.chollometro.com/ofertas/zapatillas-de-piel-diadora-piper-move-hombre-2104052",
-  "https://www.chollometro.com/ofertas/la-sportiva-zapatillas-de-deporte-bushido-iii-2104051",
-  "https://www.hotukdeals.com/deals/outsmarted-interactive-remote-quiz-5056793",
-  "https://www.mydealz.de/deals/lego-city-arktis-truck-mit-labor-spielset-spielzeug-fur-kinder-60471-2889635",
-  "https://www.mydealz.de/deals/stanley-1913-iceflow-bottle-twist-flip-071-l-bis-17-std-kalt-auslaufsicher-spulmaschinenfest-bpa-frei-edelstahl-amazon-prime-2889634",
   "https://www.mydealz.de/deals/bosch-professional-18v-kettensage-gke-18v-40-2889633",
   "https://www.mydealz.de/deals/esm-hp-elitebook-865-g9-16-ryzen-7-pro-6850u-16-gb-ddr5-500-gb-nvme-win-11-pro-refurbished-gut-fur-50310-eur-mit-code-geschenk10-2889627",
   "https://www.preisjaeger.at/deals/spritpreisbremse-stark-abgeschwacht-was-jetzt-beim-tanken-gilt-und-wann-es-am-gunstigsten-ist-374007",
@@ -1558,7 +1545,20 @@
   "https://www.dealabs.com/bons-plans/pneu-ete-bridgestone-turanza-6-enliten-24540-r20-99y-xl-tourisme-suv-4x4-3479348",
   "https://www.chollometro.com/ofertas/masajeador-de-pies-3-en-1-neuropatia-2104771",
   "https://nl.pepper.com/aanbiedingen/dagdeal-parkside-mobiele-lastafel-431116",
-  "https://www.hotukdeals.com/deals/battlefield-6-xbox-series-ps5-physical-disk-free-cc-5057166"
+  "https://www.hotukdeals.com/deals/battlefield-6-xbox-series-ps5-physical-disk-free-cc-5057166",
+  "https://www.mydealz.de/deals/peak-desgin-micro-clutch-kameragriff-fur-mirrorless-2889982",
+  "https://www.mydealz.de/deals/kaufland-fontastic-schnellladegerat-65-w-usb-a-und-usb-c-2889973",
+  "https://www.mydealz.de/gutscheine/musikals-30-40-reduziert-2889981",
+  "https://www.mydealz.de/deals/globus-2-butter-schokobrotchen-per-meinglobus-app-adventskalender-gultig-und-abhokbar-im-markt-bis-9-dezember-2889980",
+  "https://www.dealabs.com/bons-plans/siege-de-simulation-oplite-gtr-s8-infinity-force-cockpit-pour-pilotes-de-course-3479351",
+  "https://www.chollometro.com/ofertas/baseus-mc1-blanc-open-earbuds-bluetooth-earbuds-with-clip-2104774",
+  "https://www.chollometro.com/ofertas/funko-bitty-pop-disney-the-nightmare-before-christmas-jack-sally-zero-2104773",
+  "https://www.chollometro.com/ofertas/shokz-open-ear-openfit-air-bluetooth-headphones-with-micro-ip54-black-2104772",
+  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps80-spend-at-morrisons-first-1500-opt-ins-5057170",
+  "https://www.hotukdeals.com/deals/marvel-cosmic-invasion-nintendo-switch-5057169",
+  "https://www.hotukdeals.com/deals/ps25-bonus-on-ps250-spend-at-meta-5057168",
+  "https://www.hotukdeals.com/deals/historic-sundays-free-entry-6th-december-scotland-5045575",
+  "https://www.hotukdeals.com/deals/asus-vivobook-go-15-e1504ta-156-laptop-intel-celeron-128-gb-ufs-silver-5057167"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796513653.9161506,
-  "ebay": 1796514388.1920846
+  "ebay": 1796515305.7503498
  },
  "ebay_seen": {
   "187110721591": 139.1,
