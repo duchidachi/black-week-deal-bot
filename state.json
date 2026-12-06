@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T21:04:13+00:00"
+   "checked": "2026-12-06T21:37:04+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T21:05:16+00:00"
+   "checked": "2026-12-06T21:37:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T21:04:57+00:00"
+   "checked": "2026-12-06T21:37:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T21:04:02+00:00"
+   "checked": "2026-12-06T21:36:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T21:04:31+00:00"
+   "checked": "2026-12-06T21:38:08+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T21:04:46+00:00"
+   "checked": "2026-12-06T21:36:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T21:03:49+00:00"
+   "checked": "2026-12-06T21:38:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/kinder-figura-de-chocolate-papa-noel-2105006",
-  "https://www.chollometro.com/ofertas/mando-con-cable-mejorado-power-a-woo-hoo-mario-switch-2105005",
-  "https://www.chollometro.com/ofertas/cazadora-cuello-biker-2105003",
-  "https://www.chollometro.com/ofertas/alojamiento-en-el-el-castell-de-ciutat-4en-la-seu-durgellincluye-copa-de-bienvenidaacceso-ilimitado-spaparkingwi-fi-enero-a-abril-2105002",
-  "https://www.chollometro.com/ofertas/philips-evnia-27m2n3500nf-gaming-monitor-27-pulgadas-144hz-2k-panel-ips-hdr10-g-sync-2105001",
-  "https://www.chollometro.com/ofertas/nike-performance-giannis-immortality-5-unisex-zapatillas-de-baloncesto-2105000",
-  "https://www.hotukdeals.com/deals/portwest-s466-hi-vis-contrast-winter-traffic-jacket-quilt-lined-5057307",
-  "https://www.hotukdeals.com/deals/mens-ugg-tasman-weather-hybrid-trainer-black-size-7-wcode-blue-light-card-5057306",
-  "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-active-noise-cancellation-usbc-charging-discount-at-checkout-5057304",
-  "https://www.hotukdeals.com/deals/giorgio-armani-acqua-di-gio-parfum-200ml-wcode-5057303",
-  "https://www.hotukdeals.com/deals/amazon-essentials-baby-girls-rash-guard-one-piece-swimsuit-size-12-months-5057288",
-  "https://www.mydealz.de/deals/familienurlaub-in-berlin-am-wannsee-2890148",
-  "https://www.mydealz.de/deals/das-werk-modellbausatz-bundeswehr-kampfpanzer-leopard-2a7v-im-massstab-116-2881705",
   "https://www.mydealz.de/deals/heinz-tomato-ketchup-mayonnaise-das-originallidl-2890145",
   "https://www.dealabs.com/bons-plans/coffret-barbie-corine-de-farme-via-coupon-3479470",
   "https://www.dealabs.com/bons-plans/quad-adulte-smx-wrx-200-3479469",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/londres-desde-18eur-el-trayecto-vuelos-directos-desde-madrid-en-febrero-2105652",
   "https://www.hotukdeals.com/deals/boys-from-the-blackstuff-dvd-5057669",
   "https://www.hotukdeals.com/deals/elvis-costello-get-happy-import-vinyl-5057671",
-  "https://www.hotukdeals.com/deals/queens-domain-5057670"
+  "https://www.hotukdeals.com/deals/queens-domain-5057670",
+  "https://www.mydealz.de/deals/flaconiparfumdreamscb-gucci-guilty-elixir-de-parfum-pour-homme-60ml-o-pd-mit-corporate-benefits-5994eur-parfumo-herren-topliste-nr-92-2890444",
+  "https://www.mydealz.de/deals/schneeflockchen-eine-winterlicher-liebesroman-gratis-ebook-amazon-kindle-43-500-bewertungen-2862698",
+  "https://www.mydealz.de/deals/grenoble-bus-und-tram-im-m-reso-netz-am-12-1912-gratis-statt-2-eur-pro-fahrt-2890443",
+  "https://www.mydealz.de/deals/gamakay-tk75-tmr-gaming-tastatur-75-iso-de-phoenix-silent-switches-8k-tri-mode-fur-8050eur-inkl-versand-at-banggood-eu-lager-2890442",
+  "https://www.mydealz.de/deals/lokal-aachen-cineplex-gratis-kostenlose-kinosessel-mussen-selbst-ausgebaut-werden-merchflohmarkt-montag-14122026-ab-10-uhr-2890441",
+  "https://www.mydealz.de/deals/colmar-elsass-alle-trace-busse-am-1213-und-192012-gratis-statt-150-eur-pro-fahrt-2890440",
+  "https://www.dealabs.com/bons-plans/station-de-charge-switch-avec-support-de-recharge-pliable-indicateurs-led-dock-compact-4-manettes-simultanement-vendeur-tiers-3479841",
+  "https://www.dealabs.com/bons-plans/nettoyant-salle-de-bain-cillit-bang-1l-3479840",
+  "https://www.dealabs.com/bons-plans/lego-architecture-paris-ville-de-lamour-21064-3479839",
+  "https://www.chollometro.com/ofertas/cable-hdmi-de-ultra-alta-velocidad-para-playstation-5-2-m-licencia-oficial-2105657",
+  "https://www.chollometro.com/ofertas/barra-de-sonido-ultimea-aura-a60-pro-71-dolby-atmos-surround-2105655",
+  "https://www.hotukdeals.com/deals/fintiso-damascus-filleting-knife-7-inch-boning-knife-for-meat-made-of-67-layer-japanese-high-carbon-steel-5057674",
+  "https://www.hotukdeals.com/deals/lego-technic-koenigsegg-sadairs-spear-megacar-42232-toys-for-10-off-5057672"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796591016.5922742,
+  "geizhals": 1796592980.0035143,
   "ebay": 1796592663.5137746
  },
  "ebay_seen": {
@@ -1876,7 +1876,8 @@
   "https://www.mydealz.de/deals/salomon-sale-zb-salomon-examotion-salomon-cross-hike-tracker-gore-tex-salomon-x-ultra-tracker-gore-tex-uvm-2862355",
   "https://www.mydealz.de/deals/ard-sounds-professor-van-dusen-kult-horspiel-reihe-von-rias-und-deutschlandradio-1978-bis-1999-als-gratis-download-neu-e66-2750225",
   "https://www.mydealz.de/deals/garage-ringtones-pro-eigene-klingeltone-aus-musik-videos-erstellen-google-play-store-2860987",
-  "https://www.mydealz.de/deals/amazon-kindle-trager-des-feuers-band-i-die-wiedergeburt-fantasy-10-jahren-ebook-43930-bew-2853668"
+  "https://www.mydealz.de/deals/amazon-kindle-trager-des-feuers-band-i-die-wiedergeburt-fantasy-10-jahren-ebook-43930-bew-2853668",
+  "https://www.mydealz.de/deals/schneeflockchen-eine-winterlicher-liebesroman-gratis-ebook-amazon-kindle-43-500-bewertungen-2862698"
  ],
  "geizhals": {}
 }
