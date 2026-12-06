@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T19:25:15+00:00"
+   "checked": "2026-12-06T19:59:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T19:25:00+00:00"
+   "checked": "2026-12-06T19:59:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T19:26:35+00:00"
+   "checked": "2026-12-06T19:59:15+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T19:25:32+00:00"
+   "checked": "2026-12-06T19:58:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T19:26:47+00:00"
+   "checked": "2026-12-06T19:58:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T19:26:21+00:00"
+   "checked": "2026-12-06T19:58:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T19:25:51+00:00"
+   "checked": "2026-12-06T19:58:04+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-11370-stranger-things-la-maison-creel-3479412",
-  "https://www.hotukdeals.com/deals/notino-discovery-boxes-skincare-from-ps250-fragrance-ps6-extra-15-off-ps10-with-code-includes-mugler-gaultier-paco-rabanne-5057266",
-  "https://www.hotukdeals.com/deals/indiana-jones-and-the-great-circle-ps5-disc-5057265",
-  "https://www.mydealz.de/deals/realmyst-masterpiece-edition-nintendo-switch-metacritic-79-at-eshop-2890106",
-  "https://www.dealabs.com/bons-plans/doudoune-a-capuche-homme-columbia-puffect-iv-omni-shield-isolation-thermarator-noir-tailles-s-a-xxl-3479432",
-  "https://www.dealabs.com/bons-plans/corsair-nautilus-360-rs-argb-liquid-cooling-360mm-3479435",
-  "https://www.hotukdeals.com/deals/adanola-sale-loads-included-5057270",
   "https://www.hotukdeals.com/deals/soft-stretch-crew-neck-knitted-jumpers-with-code-7-colours-available-5057269",
   "https://www.hotukdeals.com/deals/insta360-x5-white-waterproof-8k-360-action-camera-triple-ai-chip-flowstate-stabilisation-invisible-selfie-stick-effect-5057268",
   "https://www.hotukdeals.com/deals/tapo-c500-1080p-pantilt-outdoor-security-camera-cctv-camera-360-view-5057267",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/silla-gaming-ergonomica-raptor-diseno-racing-altura-regulable-2105592",
   "https://www.hotukdeals.com/deals/sandisk-dual-phone-drive-for-iphone-256gb-5057634",
   "https://www.hotukdeals.com/deals/ultty-space-heater-and-bladeless-fan-combo-2000w-electric-heater-with-remote-5057633",
-  "https://www.hotukdeals.com/deals/womens-boots-5057635"
+  "https://www.hotukdeals.com/deals/womens-boots-5057635",
+  "https://www.mydealz.de/deals/asus-prime-750w-gold-black-edition-vollmodulares-atx-31-netzteil-mit-16-pin-grafikkartenkabel-2890422",
+  "https://www.preisjaeger.at/deals/steam-world-racing-2-champion-edition-85-374010",
+  "https://www.dealabs.com/bons-plans/nike-jordan-t-shirt-mens-white-midnight-navy-xs-a-2xl-3479781",
+  "https://www.dealabs.com/bons-plans/mise-a-niveau-echo-time-reveil-connecte-alexa-3479780",
+  "https://www.dealabs.com/bons-plans/servante-datelier-scheppach-tw1000-equipee-de-263-outils-a-35609-eur-au-lieu-de-39990-eur-chez-roady-3479778",
+  "https://www.chollometro.com/ofertas/pack-3-boxers-tommy-hilfiger-2105597",
+  "https://nl.pepper.com/aanbiedingen/jlab-epic-draadloze-bluetooth-speaker-431165"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796585081.158927,
+  "geizhals": 1796587060.4541013,
   "ebay": 1796586744.9292247
  },
  "ebay_seen": {
