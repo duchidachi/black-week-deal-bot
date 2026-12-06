@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T05:03:44+00:00"
+   "checked": "2026-12-06T05:38:06+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T05:03:55+00:00"
+   "checked": "2026-12-06T05:37:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T05:04:57+00:00"
+   "checked": "2026-12-06T05:36:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T05:04:26+00:00"
+   "checked": "2026-12-06T05:36:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T05:04:14+00:00"
+   "checked": "2026-12-06T05:37:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T05:03:08+00:00"
+   "checked": "2026-12-06T05:36:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-06T05:04:44+00:00"
+   "checked": "2026-12-06T05:37:28+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/raven-works-anorak-hackle-azul-2104098",
-  "https://www.chollometro.com/ofertas/pumpkin-jack-nintendo-switch-a-299eur-en-la-eshop-2104097",
   "https://www.chollometro.com/ofertas/kustom-skis-chaqueta-de-deporte-solara-negro-2104096",
   "https://www.chollometro.com/ofertas/moving-out-nintendo-switch-a-249eur-en-la-eshop-2104095",
   "https://www.chollometro.com/ofertas/the-north-face-zapatillas-de-trail-running-summit-vectiv-sky-mujeres-tallas-36-365-37-38-20-descuento-con-codigo-2104094",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/monster-high-boo-riginal-cleo-de-nile-puppe-jkm47-mit-party-outfit-und-zubehor-2890031",
   "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2890030",
   "https://www.hotukdeals.com/deals/cambridge-audio-sx50-pair-of-bookshelf-100w-speakers-compact-passive-hi-fi-speakers-matte-black-sold-by-cambridge-audio-fba-5057213",
-  "https://www.hotukdeals.com/deals/ninja-luxe-cafe-mini-2-in-1-espresso-filter-coffee-machine-with-built-in-bean-grinder-manual-milk-frother-es301uk-5057212"
+  "https://www.hotukdeals.com/deals/ninja-luxe-cafe-mini-2-in-1-espresso-filter-coffee-machine-with-built-in-bean-grinder-manual-milk-frother-es301uk-5057212",
+  "https://www.mydealz.de/deals/cinestar-nikolausaktion-kinoticket-inkl-popcorn-ab-990-eur-kids-teens-erwachsene-bis-zu-50-sparen-2890034",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-mega-2890033"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796533369.3703728,
+  "geizhals": 1796535351.5670178,
   "ebay": 1796535032.8690288
  },
  "ebay_seen": {
@@ -1861,7 +1861,8 @@
   "https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214",
   "https://www.mydealz.de/deals/profizelt24-15-rabatt-auf-alle-partyzelte-faltpavillons-gartenpavillons-pagodenzelte-zb-toolport-6x10m-2863624",
   "https://www.mydealz.de/deals/corona-extra-premium-lager-dosenbier-einweg-internationales-lager-bier-24-x-033-l-zzgl-pfand-prime-spar-abo-2889908",
-  "https://www.mydealz.de/deals/lidl-ab-111-parkside-performance-20v-akku-drehschlagschrauber-ppdssa-20-li-b2-ohne-akkuladegerat-2859668"
+  "https://www.mydealz.de/deals/lidl-ab-111-parkside-performance-20v-akku-drehschlagschrauber-ppdssa-20-li-b2-ohne-akkuladegerat-2859668",
+  "https://www.mydealz.de/deals/lidl-plus-20-auf-alle-parkside-produkte-2889950"
  ],
  "geizhals": {}
 }
