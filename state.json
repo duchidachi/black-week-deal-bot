@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/einhell-akku-autokompressor-ce-cc-18-li-solo-2889649",
   "https://www.mydealz.de/deals/rewe-wagner-backfrischecity-179-010-buko-088-butterstreichzarte-111-milch-38-099-010-jacobs-kaffee-499-movenpick-2889650",
   "https://www.mydealz.de/gutscheine/22-rabatt-bei-pizza-pasta-code-pp22-in-der-app-bis-16122026-baden-wurttemberg-bayern-2889645",
   "https://www.preisjaeger.at/deals/lidl-plus-gurke-eur079stuck-373982",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/prison-on-fire-i-ii-limited-edition-4k-uhd-blu-ray-presale-08022027-sold-by-rarewaves-outlet-wcode-5057189",
   "https://www.mydealz.de/deals/lidl-online-20-v-8-ah-smart-akku-paps-208-a1-2889999",
   "https://www.hotukdeals.com/deals/never-forget-a-name-again-the-science-and-simplicity-of-remembering-anyone-you-meet-5057191",
-  "https://www.hotukdeals.com/deals/catan-6th-edition-5057190"
+  "https://www.hotukdeals.com/deals/catan-6th-edition-5057190",
+  "https://www.mydealz.de/deals/muller-jean-paul-gaultier-le-beau-le-parfum-eau-de-parfum-intense-125ml-fur-5306eur-nur-4756eur-bei-filiallieferung-und-corporate-benefits-2890001"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796517611.9080856,
-  "ebay": 1796518359.2006183
+  "ebay": 1796519280.7666783
  },
  "ebay_seen": {
   "187110721591": 139.1,
