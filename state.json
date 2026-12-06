@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/medela-classic-personalfit-flex-double-pumping-kit-for-electric-pumps-compatible-with-freestyle-hands-free-and-swing-maxi-5056811",
   "https://www.mydealz.de/deals/steelseries-apex-pro-tkl-gen-3-tastatur-in-schwarz-weiss-hall-effekt-omnipoint-30-rapid-trigger-oled-display-rgb-tkl-de-amazonmms-2889655",
   "https://www.mydealz.de/deals/norwegen-1-woche-330qm-ferienhaus-fur-21-personen-ab-333eur-ski-alpin-langlauf-nahe-bergen-2889653",
   "https://www.dealabs.com/bons-plans/gamesir-g7-pro-pcxbox-semi-silver-3479086",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/flomasta-towel-radiator-800mm-x-500mm-1238btu-ps1256-black-ps1345-1200mm-x-450mm-1672btu-ps1526-more-w-code-rewards-members-cc-5057195",
   "https://www.dealabs.com/bons-plans/samsung-tu50m70h-2026-tv-mini-led-4k-50-126-cm-smart-tv-3479367",
   "https://www.mydealz.de/deals/cariqa-app-schnellladen-an-ua-schnellladestationen-bis-360kw-deutschlandweit-for-free-zb-bremen-kassel-viele-weitere-stadte-2890015",
-  "https://www.hotukdeals.com/deals/tom-ford-velvet-orchid-100ml-edp-5057196"
+  "https://www.hotukdeals.com/deals/tom-ford-velvet-orchid-100ml-edp-5057196",
+  "https://www.dealabs.com/bons-plans/asterix-obelix-xxl3-le-menhir-de-cristal-sur-nintendo-switch-dematerialise-3479368"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796525469.6744018,
-  "ebay": 1796526196.1319213
+  "ebay": 1796527117.011232
  },
  "ebay_seen": {
   "187110721591": 139.1,
