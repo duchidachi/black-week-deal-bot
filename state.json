@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/xiaomi-17t-pro-512-go-via-bonus-reprise-de-50eur-orange-3479334",
-  "https://www.chollometro.com/ofertas/tefal-daily-cook-sarten-24-cm-acero-inoxidable-2104758",
-  "https://www.chollometro.com/ofertas/columpio-nido-2104757",
-  "https://www.chollometro.com/ofertas/freidora-de-acero-inoxidable-2104756",
-  "https://www.chollometro.com/ofertas/powera-mando-de-nintendo-switch-zelda-toon-link-2104755",
-  "https://www.chollometro.com/ofertas/sierra-de-incision-inalambrica-de-20-v-parkside-2104754",
   "https://www.chollometro.com/ofertas/almohada-cervical-ortopedica-de-espuma-viscoelastica-ergonomica-2104753",
   "https://www.chollometro.com/ofertas/huida-explosiva-en-vagoneta-con-steve-de-10-cm-y-accesorios-de-mineria-figura-de-coleccion-inspirada-en-la-pelicula-2104752",
   "https://www.chollometro.com/ofertas/flexo-led-7w-560lm-blanco-3000-4000-6000k-45x16x35-cm-2104750",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/merrell-grey-cham-redux-sieve-se-walking-trainers-5057532",
   "https://www.hotukdeals.com/deals/belkin-65-w-gan-dual-usb-type-c-nintendo-switch-2-charger-free-cc-5057531",
   "https://www.hotukdeals.com/deals/crime-thriller-stacy-green-the-girls-in-the-snow-kindle-edition-5057530",
-  "https://www.hotukdeals.com/deals/10-pairs-amazon-essentials-mens-cotton-cushioned-moisture-wicking-ankle-sports-socks-12-14-ps427-ss-5057529"
+  "https://www.hotukdeals.com/deals/10-pairs-amazon-essentials-mens-cotton-cushioned-moisture-wicking-ankle-sports-socks-12-14-ps427-ss-5057529",
+  "https://www.mydealz.de/deals/lokal-aachen-backerei-moss-kostenlose-backstubenfuhrungen-an-3-terminen-anmeldung-ist-verbindlich-2890331",
+  "https://www.preisjaeger.at/deals/hofer-kinder-eislaufschuhe-um-1499-372087",
+  "https://www.dealabs.com/bons-plans/calendrier-de-lavent-yankeecandle-12-jours-de-noel-3479661",
+  "https://www.dealabs.com/bons-plans/iniu-batterie-externe-petit-20000mah-45w-3479660",
+  "https://www.hotukdeals.com/deals/10-pairs-amazon-essentials-unisex-kids-and-toddlers-cotton-crew-socks-l-age-8-12-5057535",
+  "https://www.hotukdeals.com/deals/tm-lewin-cyber-week-sale-up-to-70-discount-eg-t-shirts-down-to-ps8-5057524"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796571505.168804,
-  "ebay": 1796571190.6207469
+  "ebay": 1796572114.3954332
  },
  "ebay_seen": {
   "187110721591": 139.1,
