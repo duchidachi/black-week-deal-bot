@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T08:56:06+00:00"
+   "checked": "2026-12-06T13:34:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/asus-zenbook-14-oled-laptop-intel-core-ultra-7-255h-1tb-ssd-16gb-ram-fhd-oled-touchscreen-refurbished-very-good-argos-ebay-store-5057071",
-  "https://www.hotukdeals.com/deals/portable-air-conditioning-10000btu-unit-with-heat-function-white-ps20102-pre-order-april-delivery-or-ps18503-if-buy-3-5057070",
-  "https://www.mydealz.de/deals/corona-extra-premium-lager-dosenbier-einweg-internationales-lager-bier-24-x-033-l-zzgl-pfand-prime-spar-abo-2889908",
-  "https://www.dealabs.com/bons-plans/fondue-electrique-severin-3479302",
-  "https://www.dealabs.com/bons-plans/montre-automatique-hamilton-khaki-murph-h70405710-38mm-3479301",
-  "https://www.chollometro.com/ofertas/regalo-madre-vela-original-con-mensaje-2104636",
-  "https://nl.pepper.com/aanbiedingen/merken-festival-bij-dreamland-25-korting-op-tal-van-merken-met-oa-lego-playmobil-trust-jbl-431110",
-  "https://www.hotukdeals.com/deals/amazon-alexa-11-tablet-8gb-ram-64gb-25k-display-google-play-in-3-colours-amethyst-graphite-matcha-5057073",
-  "https://www.hotukdeals.com/deals/grime-ii-definitive-edition-xbox-series-x-5057072",
-  "https://www.mydealz.de/deals/lefeld-einhell-power-x-change-baustellenradio-kraftixx-40-nm-akkuschrauber-25-ah-akku-ladegerat-fur-5589-eur-inkl-vsk-2889909",
-  "https://www.chollometro.com/ofertas/philips-mg953115-serie-9000-15-en-1-con-oneblade-inlcuida-27-longitudes-02-20mm-beardsense-120min-autonomia-usb-a-impermeable-2104641",
-  "https://www.chollometro.com/ofertas/norman-el-hombre-que-lo-conseguia-todo-blu-ray-richard-gere-2104640",
   "https://www.chollometro.com/ofertas/58pcs-construcciones-magneticas-set-castillo-2104637",
   "https://www.hotukdeals.com/deals/2-x-weleda-gift-sets-for-ps821-max-ss-5057078",
   "https://www.hotukdeals.com/deals/bial-mens-walletrfid-blocking-leather-bifold-wallet-5057077",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/lego-botanicals-10280-flower-bouquet-set-5057457",
   "https://www.hotukdeals.com/deals/playmobil-dinos-brachiosaurus-encounter-with-hovercraft-dino-playset-5057456",
   "https://www.hotukdeals.com/deals/dkoni-hs-158-bicycle-helmet-adult-usb-rechargeable-with-front-and-rear-light-5057455",
-  "https://www.hotukdeals.com/deals/dkoni-hs-062-adult-mountain-cycling-helmet-blackorange-m-54-58cm-other-colours-and-sizes-5057452"
+  "https://www.hotukdeals.com/deals/dkoni-hs-062-adult-mountain-cycling-helmet-blackorange-m-54-58cm-other-colours-and-sizes-5057452",
+  "https://www.mydealz.de/deals/perfectdraft-black-zapfanlage-mit-anheuser-busch-bud-fass-und-perfectdraft-glasern-2890270",
+  "https://www.dealabs.com/bons-plans/jet-kave-adventure-sur-nintendo-switch-dematerialise-3479600",
+  "https://www.dealabs.com/bons-plans/philips-aspirateur-balai-sans-fil-avec-brosse-360-3479598",
+  "https://www.dealabs.com/bons-plans/lot-de-3-t-shirt-jack-jones-100-coton-col-rond-tailles-s-au-xxl-3479596",
+  "https://www.dealabs.com/bons-plans/xperia-5-iv-128-go-blanc-ecru-white-reconditionne-excellent-etat-3479595",
+  "https://www.dealabs.com/bons-plans/chargeur-voiture-electrique-type-2-37-kw-16a-cable-7-m-prise-domestique-application-wi-fi-3479593",
+  "https://www.dealabs.com/bons-plans/amplificateur-a-lampe-pour-guitare-electrique-ashdown-sx-5c-12-pouces-5-w-3479594",
+  "https://www.chollometro.com/ofertas/amazon-basics-par-de-mancuernas-de-neopreno-8kg-2105267",
+  "https://www.chollometro.com/ofertas/asus-rog-strix-1000w-platinum-fuente-de-alimentacion-2105265",
+  "https://nl.pepper.com/aanbiedingen/ixxi-voucher-eur65-tegoed-voor-eur50-431144",
+  "https://www.hotukdeals.com/deals/foldable-drone-with-1080p-hd-camera-for-beginners-28-lcd-screen-remote-3-speed-modes-optical-flow-positioning-one-key-takeoff-landing-5057461",
+  "https://www.hotukdeals.com/deals/john-frieda-go-blonder-lightening-shampoo-250ml-blonde-hair-5057460"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796562220.9420233,
+  "geizhals": 1796564074.6389565,
   "ebay": 1796563758.504932
  },
  "ebay_seen": {
@@ -1875,8 +1875,8 @@
   "https://www.mydealz.de/deals/burostuhl-baltimore-mit-coupon-fur-35eur-2872021"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796563866.4163134,
-  "blocked_since": 1796552968.4103758
+  "blocks": 1,
+  "pause_until": 1796567691.4223301,
+  "blocked_since": 1796564091.4223316
  }
 }
