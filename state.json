@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/vol-allerretour-paris-cdg-madere-portugal-du-30-mars-au-06-avril-bagage-a-main-inclus-3479089",
-  "https://www.dealabs.com/bons-plans/jbl-go-essential-2-enceinte-bluetooth-portable-noir-3479091",
   "https://www.dealabs.com/bons-plans/tv-philips-55pus8450-qled-ambilight-4k-titan-os-via-134eur70-en-bon-dachat-3479088",
   "https://nl.pepper.com/aanbiedingen/30-korting-op-hele-collectie-neongrijs-oa-susan-bijl-colorful-standard-431079",
   "https://www.hotukdeals.com/deals/willies-cacao-72-rio-caribe-dark-chocolate-50g-coffee-nutty-notes-single-estate-venezuelan-cocoa-vegan-artisan-made-5056818",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/brettspiel-co2-zweite-chance-de-fur-3489-eur-inkl-versand-bei-fantasywelt-2890021",
   "https://www.hotukdeals.com/deals/boots-beauty-christmas-cracker-cheer-5057198",
   "https://www.mydealz.de/deals/bad-homburg-bus-und-bahn-gratis-am-12-1912-im-stadtgebiet-statt-3-eur-pro-fahrt-2890024",
-  "https://www.mydealz.de/deals/lidl-parkside-performance-ppws-10-a2-fur-135eur-20v-akku-kombihammer-pkhap-2058-a1-solo-fur-56eur-statt-100eur-2890025"
+  "https://www.mydealz.de/deals/lidl-parkside-performance-ppws-10-a2-fur-135eur-20v-akku-kombihammer-pkhap-2058-a1-solo-fur-56eur-statt-100eur-2890025",
+  "https://www.hotukdeals.com/deals/michael-kors-gorgeous-eau-de-parfum-50ml-5057200",
+  "https://www.hotukdeals.com/deals/paradoxe-eau-de-parfum-spray-100ml-5057199"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796529404.3381457,
-  "ebay": 1796530137.347008
+  "ebay": 1796531065.7494643
  },
  "ebay_seen": {
   "187110721591": 139.1,
