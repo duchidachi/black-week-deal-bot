@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T23:16:26+00:00"
+   "checked": "2026-12-06T23:49:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T23:15:52+00:00"
+   "checked": "2026-12-06T23:49:29+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T23:15:21+00:00"
+   "checked": "2026-12-06T23:48:38+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T23:15:41+00:00"
+   "checked": "2026-12-06T23:48:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-06T23:16:43+00:00"
+   "checked": "2026-12-06T23:48:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T23:15:06+00:00"
+   "checked": "2026-12-06T23:48:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T23:16:11+00:00"
+   "checked": "2026-12-06T23:49:12+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/plancha-vertical-philips-1000-lista-en-30s-1800w-3-ajustes-de-vapor-styleboard-integrado-optimaltemp-elimina-999-bacterias-2105112",
-  "https://www.chollometro.com/ofertas/playmobil-modern-car-71020-ferrari-sf90-stradale-supercoche-2105111",
-  "https://nl.pepper.com/aanbiedingen/gratis-growspot-plus-lifetime-plantenzorg-app-app-store-google-play-431139",
-  "https://www.hotukdeals.com/deals/edipets-dog-lead-durable-slip-rope-with-soft-padded-handle-highly-reflective-threads-for-small-medium-large-dogs-47-5057371",
-  "https://www.hotukdeals.com/deals/pop-funko-movies-masters-of-the-universe-he-man-5057370",
-  "https://www.hotukdeals.com/deals/pop-funko-bitty-4-pack-disney-princess-arielmulantiana-mystery-5057368",
-  "https://www.hotukdeals.com/deals/regatta-mens-frankie-borg-body-warmer-navy-khaki-sizes-s-3xl-wcode-5057366",
-  "https://www.mydealz.de/deals/huawei-watch-gt-6-pro-smartwatch-gps-sportuhr-mit-ekg-46mm-schwarz-2890200",
-  "https://www.mydealz.de/deals/zoch-heckmeck-am-bratwurmeck-2-7-spieler-ab-8-jahren-mit-8-wurfeln-16-spielplattchen-ca-20-minuten-spielzeit-made-in-germany-prime-2890199",
-  "https://www.dealabs.com/bons-plans/paris-75-entree-gratuite-au-salon-des-vins-des-vignerons-independants-initiations-gratuites-a-la-degustation-3479519",
-  "https://www.dealabs.com/bons-plans/paris-et-la-defense-cadeau-de-noel-nashi-argan-offert-sur-simple-inscription-jusquau-24-decembre-3479518",
-  "https://www.dealabs.com/bons-plans/ile-de-france-bus-de-noel-rencontre-avec-le-pere-noel-animations-et-distribution-de-chocolat-chaud-a-servon-du-8-au-19-decembre-3479514",
   "https://www.dealabs.com/bons-plans/playmobil-71468-metiers-a-risque-4-personnages-et-accessoires-3479516",
   "https://nl.pepper.com/aanbiedingen/2-x-3-denksport-puzzelboekjes-431140",
   "https://www.hotukdeals.com/deals/diablo-iv-4-age-of-hatred-nintendo-switch-2-5057374",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/reloj-analogico-hombre-tommy-hilfiger-tyson-1710711-gris-cuarzo-multifuncion-acero-43mm-5-atm-2105757",
   "https://www.chollometro.com/ofertas/technics-eah-az40m2en-auriculares-inalambricos-con-cancelacion-de-ruido-2105756",
   "https://www.chollometro.com/ofertas/chaqueta-bomber-puma-x-aston-martin-aramco-f1-team-para-hombre-tallas-s-l-xl-y-xxl-2105755",
-  "https://www.chollometro.com/ofertas/auriculares-bluetooth-sony-wh-ch730n-todos-los-colores-cancelacion-ruido-anc-plegables-75h-bateria-bluetooth-60-2105754"
+  "https://www.chollometro.com/ofertas/auriculares-bluetooth-sony-wh-ch730n-todos-los-colores-cancelacion-ruido-anc-plegables-75h-bateria-bluetooth-60-2105754",
+  "https://www.mydealz.de/deals/mediamarkt-geschenkkarte-50eur-kaufen-5eur-gratis-2890492",
+  "https://www.mydealz.de/deals/2-cheeseburger-oder-2-chickenburger-fur-3eur-2890491",
+  "https://www.chollometro.com/ofertas/sword-of-the-necromancer-collection-special-edition-switch-2105767",
+  "https://www.chollometro.com/ofertas/smart-tv-65-xiaomi-tv-f-65-2026-4k-uhd-fire-os-8-alexa-game-boost-120hz-2gb32gb-apple-airplay-2105766",
+  "https://www.chollometro.com/ofertas/lego-botanicals-rosas-40460-2105765",
+  "https://www.chollometro.com/ofertas/braun-texstyle-1-si-1019-plancha-de-vapor-con-revestimiento-antiadherente-2105762",
+  "https://www.chollometro.com/ofertas/thor-1-4-blu-ray-pack-4-peliculas-thor-el-mundo-oscuro-ragnarok-love-and-thunder-2105760",
+  "https://www.chollometro.com/ofertas/princess-freidora-de-aire-slim-8-l-2000-w-ventana-de-visualizacion-2105759",
+  "https://www.chollometro.com/ofertas/30-in-1-game-collection-volumen-1-nintendo-switch-2105758",
+  "https://www.chollometro.com/ofertas/zapatillas-puma-park-lifestyle-ii-unisex-tallas-36-a-40-41-y-445-2105747",
+  "https://www.hotukdeals.com/deals/magnifica-evo-next-ecam31060b-bean-to-cup-coffee-machine-black-2-years-warranty-5057708",
+  "https://www.hotukdeals.com/deals/citizen-sport-automatic-yellow-43mm-5057707"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796598886.0526419,
+  "geizhals": 1796600866.5522075,
   "ebay": 1796600552.2678142
  },
  "ebay_seen": {
