@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/beldray-la028297tq-clothes-pegs-48-pack-ultra-grip-clothespins-with-hanging-storage-basket-5056908",
-  "https://www.hotukdeals.com/deals/2-for-ps2-fanta-grape-soft-drink-bottle-2l-clubcard-price-other-flavours-too-5056907",
-  "https://www.hotukdeals.com/deals/twix-milk-drink-bottle-meredith-road-in-ipswich-5056905",
-  "https://www.hotukdeals.com/deals/hellmanns-buffalo-ranch-424g-farmfoods-blackpool-5056904",
-  "https://www.mydealz.de/deals/kosmos-ubongo-junior-rasantes-legespiel-fur-kinder-ab-5-jahren-1-4-spieler-knobelspass-logisches-denken-amazon-prime-2889748",
-  "https://www.mydealz.de/deals/ravensburger-matsch-quatsch-kinderspiel-ab-3-jahren-1-5-spieler-kooperativ-oder-kompetitiv-3d-aufbau-muller-abholung-2889747",
-  "https://www.dealabs.com/bons-plans/offres-enchantees-boulangerie-ange-7-promos-gourmandes-du-1er-au-24-decembre-panettone-a-50-12-bulles-dange-a-5eur-3479151",
-  "https://www.dealabs.com/bons-plans/siege-auto-nouveau-ne-maxi-cosi-pebble-360-i-size-siege-auto-bebe-40-83-cm-essential-green-3479150",
   "https://www.dealabs.com/bons-plans/sejour-spa-2j1n-pour-2-dans-les-hautes-alpes-hotel-4-petit-dej-spa-sauna-hammam-bains-nordiques-ex-du-1804-au-1904-3479149",
   "https://www.dealabs.com/bons-plans/klarstein-plaque-induction-avec-hotte-integree-4-feux-3479148",
   "https://nl.pepper.com/aanbiedingen/spa-fruit-niet-bruisend-gratis-1-fles-naar-keuze-klein-of-groot-via-100-cashback-at-hashting-431085",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/orbitals-switch2-3479437",
   "https://nl.pepper.com/aanbiedingen/corsair-vanguard-pro-96-mgx-hyperdrive-qwerty-us-zwart-431133",
   "https://www.hotukdeals.com/deals/lenovo-ideapad-slim-3-14-laptop-intel-core-5-512-gb-ssd-cosmic-blue-5057274",
-  "https://www.hotukdeals.com/deals/bowers-wilkins-pi6-true-wireless-noise-cancelling-earbuds-storm-grey-5057273"
+  "https://www.hotukdeals.com/deals/bowers-wilkins-pi6-true-wireless-noise-cancelling-earbuds-storm-grey-5057273",
+  "https://www.mydealz.de/deals/fujitsu-q7010-mini-pc-sammeldeal-ab-159eur-i3-10100t-intel-i5-10500t-816gb-ram-256-512-gb-ssd-refurbished-office-pc-proxmox-server-2890117",
+  "https://www.mydealz.de/deals/alice-cooper-road-lim-orange-marbles-2-vinyl-lp-dvd-2890115",
+  "https://www.mydealz.de/deals/brunner-outdoor-hot-point-induktionskochplatte-2000w-speziell-fur-camping-fur-3382eur-inkl-versand-2890114",
+  "https://www.dealabs.com/bons-plans/30-de-remise-des-2-articles-achetes-3479442",
+  "https://www.dealabs.com/bons-plans/ps-gratuit-ce-weekend-5-et-6-decembre-3479441",
+  "https://www.dealabs.com/bons-plans/pack-de-3-boosters-tuckbox-yu-gi-oh-les-glorieux-vainqueurs-3479440",
+  "https://www.hotukdeals.com/deals/3-x-2-litres-delayed-dispatch-7up-zero-pink-lemonade-ss-ps270ps210-5057276",
+  "https://www.hotukdeals.com/deals/sonic-x-shadow-generations-nintendo-switch-2-5057275"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796547249.1318262,
-  "ebay": 1796546930.9343143
+  "ebay": 1796547975.6352003
  },
  "ebay_seen": {
   "187110721591": 139.1,
