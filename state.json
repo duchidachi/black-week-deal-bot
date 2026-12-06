@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/camiseta-de-visitante-puma-para-hombre-de-chipre-del-norte-aun-quedan-4-tallas-2104690",
-  "https://www.mydealz.de/deals/elden-ring-tarnished-edition-nintendo-switch-2-gkc-at-netgames-2855917",
-  "https://www.mydealz.de/deals/penny-hedura-klapphocker-gross-599-euro-und-klein-399-euro-2889927",
-  "https://www.dealabs.com/bons-plans/rat-cine-serie-26-ans-3479316",
   "https://www.chollometro.com/ofertas/sudadera-con-capucha-para-hombre-reebok-cl-xs-s-m-2104698",
   "https://www.chollometro.com/ofertas/bufanda-tercera-equipacion-real-madrid-2104697",
   "https://www.chollometro.com/ofertas/philips-recortadora-todo-en-uno-de-10-en-1-serie-5000-afeitadora-y-cortapelos-hombre-para-rostro-cabeza-y-cuerpo-2104696",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/radiateur-electrique-noirot-amarok-inertie-seche-3479629",
   "https://nl.pepper.com/aanbiedingen/aardapple-kruimig-4kg-prijs-oorlog-at-aldi-431150",
   "https://www.hotukdeals.com/deals/google-pixel-10-sim-free-google-pixel-10-5g-128gb-ai-mobile-phone-50-off-in-app-5057497",
-  "https://www.hotukdeals.com/deals/cape-herb-spice-smokehouse-bbq-seasoning-100-g-tin-1-pack-5057496"
+  "https://www.hotukdeals.com/deals/cape-herb-spice-smokehouse-bbq-seasoning-100-g-tin-1-pack-5057496",
+  "https://www.mydealz.de/deals/sherlock-holmes-the-devils-daughter-nintendo-switch-eshop-2890295",
+  "https://www.dealabs.com/bons-plans/via-app-lego-pokemon-72150-goinfrex-3479631",
+  "https://www.dealabs.com/bons-plans/sejour-5-grece-mykonos-3479306",
+  "https://www.chollometro.com/ofertas/zapatillas-nike-sportswear-gato-tallas-365-a-44-excepto-37-2105313"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796565939.2003298,
+  "geizhals": 1796567790.1767225,
   "ebay": 1796567472.4662697
  },
  "ebay_seen": {
@@ -1875,8 +1875,8 @@
   "https://www.mydealz.de/deals/burostuhl-baltimore-mit-coupon-fur-35eur-2872021"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796567691.4223301,
+  "blocks": 2,
+  "pause_until": 1796574991.041272,
   "blocked_since": 1796564091.4223316
  }
 }
