@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T22:10:51+00:00"
+   "checked": "2026-12-06T22:43:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T22:10:38+00:00"
+   "checked": "2026-12-06T22:42:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T22:10:21+00:00"
+   "checked": "2026-12-06T22:42:38+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T22:09:25+00:00"
+   "checked": "2026-12-06T22:42:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T22:10:10+00:00"
+   "checked": "2026-12-06T22:43:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T22:11:07+00:00"
+   "checked": "2026-12-06T22:44:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T22:09:53+00:00"
+   "checked": "2026-12-06T22:42:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/blend-a-dent-plus-bester-halt-premium-crema-adhesiva-40-g-2105055",
-  "https://www.chollometro.com/ofertas/pack-24-botellines-cerveza-1906-reserva-especial-xs-20-cl-2105054",
-  "https://www.chollometro.com/ofertas/juego-de-25-sellos-de-madera-personalizados-con-diseno-de-goma-2105053",
-  "https://nl.pepper.com/aanbiedingen/stanley-gereedschapskoffer-essential-16-inch-431126",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-buds-fe-wireless-earbuds-active-noise-cancelling-comfort-fit-white-5057331",
-  "https://www.hotukdeals.com/deals/500l-heavy-duty-garden-waste-bags-reinforced-base-edge-2-pack-sold-by-beelike-limited-uk-fba-5057329",
-  "https://www.hotukdeals.com/deals/shark-flexstyle-next-gen-ioncurl-air-styler-hair-dryer-pink-5057328",
-  "https://www.hotukdeals.com/deals/lancome-miracle-femme-edp-spray-100ml-5057327",
-  "https://www.mydealz.de/deals/amex-all-accor-30-transferbonus-auf-membership-rewards-punkte-rechnerisch-130-eur-hotelguthaben-fur-15000-mr-bis-1312-2890162",
-  "https://www.dealabs.com/bons-plans/wd-elements-ae-5-to-disque-dur-portable-externe-superspeed-usb-32-gen-1usb-30-capacite-accrue-prete-a-lemploi-formate-via-coupon-3479485",
   "https://www.dealabs.com/bons-plans/baseus-mc1-pro-ecouteurs-ouverts-clip-doreille-amplification-des-basses-bluetooth-60-annulation-du-bruit-dappel-ip67-batterie-40h-3479486",
   "https://www.dealabs.com/bons-plans/panier-basket-b700-3479487",
   "https://www.dealabs.com/bons-plans/baseus-bowie-mc1-casque-ouvert-ecouteur-conduction-osseuse-renforcement-des-basses-bluetooth-54-reduction-du-bruit-ip57-3479481",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/grey-goose-loriginal-vodka-700ml-5057692",
   "https://www.hotukdeals.com/deals/fairy-max-power-washing-up-liquid-antibacterial-545ml-ps298-each-or-3-for-ps6-ps2-each-5057690",
   "https://www.hotukdeals.com/deals/casio-green-face-series-daydate-analogue-watch-mrw-210h-3bvef-5057689",
-  "https://www.hotukdeals.com/deals/bentley-for-men-eau-de-toilette-for-men-100ml-5057688"
+  "https://www.hotukdeals.com/deals/bentley-for-men-eau-de-toilette-for-men-100ml-5057688",
+  "https://www.mydealz.de/deals/personalisiert-ihg-one-rewards-5000-bonuspunkte-alle-2-nachte-usa-und-uk-2890463",
+  "https://www.mydealz.de/deals/amex-offers-1000-membership-rewards-extrapunkte-ab-100-eur-gesamtumsatz-bei-alternate-2890462",
+  "https://www.mydealz.de/deals/hasbro-gaming-risiko-brettspiel-fur-2999-eur-inkl-versand-2890461",
+  "https://www.mydealz.de/deals/lokal-aachen-babos-neueroffnung-doner-fur-1-eur-am-samstag-den-12122026-ab-14-uhr-2890460",
+  "https://www.preisjaeger.at/deals/mattel-spiele-bei-hofer-374013",
+  "https://www.chollometro.com/ofertas/rain-x-limpiaparabrisas-coche-2en1-repele-lluvia-aguanieve-500ml-2105691",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-women-th-icon-washbag-nylon-corp-aw0aw18926-neceser-de-lavado-color-azul-space-blue-talla-unica-2105690",
+  "https://www.chollometro.com/ofertas/x-pro-termometro-inalambrico-para-carne-con-wi-fi-dual-y-bluetooth-2105689",
+  "https://www.chollometro.com/ofertas/4-x-milka-choco-finas-galletas-con-chocolate-con-leche-126g-finas-galletas-milka-con-chocolate-con-leche-de-los-alpes-149eur-la-unidad-2105688",
+  "https://www.hotukdeals.com/deals/calvin-klein-icon-cotton-stretch-3-pack-relaxed-dart-trunks-blackwhite-all-sizes-5057693"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796594944.8008044,
+  "geizhals": 1796596911.8218563,
   "ebay": 1796596597.0252147
  },
  "ebay_seen": {
