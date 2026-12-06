@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lentourloop-le-savoir-faire-vinyle-album-3479082",
   "https://www.dealabs.com/bons-plans/lotvde-24-rouleaux-de-papier-hygienique-renova-ultra-soin-3479081",
   "https://www.dealabs.com/bons-plans/vinyle-2lp-david-guetta-nothing-but-the-beat-3479080",
   "https://www.hotukdeals.com/deals/dragons-dogma-2-dark-arisen-expansion-pcsteam-5056812",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/mediamarkt-bundesweit-50eur-geschenkkarte-kaufen-und-5eur-coupon-gratis-erhalten-10-bonus-bis-0712-2890013",
   "https://www.dealabs.com/bons-plans/mind-games-pro-gratuit-sur-android-dematerialise-play-store-3479365",
   "https://www.dealabs.com/bons-plans/camelbak-apex-veste-de-course-pro-run-avec-2-gourdes-de-500ml-3479366",
-  "https://www.mydealz.de/deals/forbidden-green-limited-edition-green-vinyl-2890014"
+  "https://www.mydealz.de/deals/forbidden-green-limited-edition-green-vinyl-2890014",
+  "https://www.hotukdeals.com/deals/flomasta-towel-radiator-800mm-x-500mm-1238btu-ps1256-black-ps1345-1200mm-x-450mm-1672btu-ps1526-more-w-code-rewards-members-cc-5057195"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796523515.9386861,
-  "ebay": 1796524232.8381176
+  "ebay": 1796525155.2700536
  },
  "ebay_seen": {
   "187110721591": 139.1,
