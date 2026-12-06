@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/chupa-chups-mini-tubos-gominolas-de-fresa-acida-150-g-2105034",
-  "https://www.chollometro.com/ofertas/cartera-sherwood-geo-13-x-10-x-15-cm-y-3x2-2105032",
-  "https://www.chollometro.com/ofertas/nintendo-switch-aggelos-2-2105030",
-  "https://www.chollometro.com/ofertas/6-bolsas-de-turron-suchard-2105029",
-  "https://www.chollometro.com/ofertas/the-strangers-blu-ray-2105027",
   "https://www.chollometro.com/ofertas/corsair-vengeance-modulo-de-memoria-32-gb-2-x-16-gb-ddr5-262-pin-so-dimm-2105028",
   "https://www.chollometro.com/ofertas/la-grandeza-de-la-vida-blu-ray-2105025",
   "https://www.chollometro.com/ofertas/jd-cable-ethernet-cat-7-cable-diseno-plano-trenzado-de-nylon-de-alta-velocidad-cable-de-red-10gbps-600mhz-30m-2105024",
@@ -1558,7 +1553,12 @@
   "https://www.dealabs.com/bons-plans/machine-a-cafe-dolce-gusto-neo-latte-avec-3-paquets-de-capsules-dolce-gusto-neo-via-6999eur-sur-la-carte-de-fid-magasins-participants-3479838",
   "https://www.chollometro.com/ofertas/ipanema-chanclas-mujer-talla-35-al-42-2105669",
   "https://www.chollometro.com/ofertas/kids-licensing-botella-de-agua-ninos-y-ninas-cantimplora-de-aluminio-con-asa-y-cierre-de-clic-libre-de-bpa-y-toxinas-600-ml-2105667",
-  "https://www.hotukdeals.com/deals/stuhrling-original-depthmaster-quartz-42mm-diver-watch-with-rubber-strap-5057679"
+  "https://www.hotukdeals.com/deals/stuhrling-original-depthmaster-quartz-42mm-diver-watch-with-rubber-strap-5057679",
+  "https://www.dealabs.com/bons-plans/sweat-shirt-essentials-embroidered-small-logo-3479850",
+  "https://www.dealabs.com/bons-plans/cerf-volant-decathlon-statique-enfant-raie-bleu-3479853",
+  "https://nl.pepper.com/aanbiedingen/20-korting-op-je-gehele-winkelmandje-op-lidlnl-431137",
+  "https://nl.pepper.com/aanbiedingen/gillette-venus-pro-smooth-sensitive-navulmesjes-12-stuks-237-per-stuk-431136",
+  "https://www.hotukdeals.com/deals/philips-oneblade-360-beard-trimmer-for-face-with-3-click-on-stubble-combs-trim-edge-shave-5057681"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796592980.0035143,
-  "ebay": 1796593706.1850584
+  "ebay": 1796594629.4066315
  },
  "ebay_seen": {
   "187110721591": 139.1,
