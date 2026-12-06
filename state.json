@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bledina-tarritos-de-platano-manzana-y-mango-para-bebe-6x125g-2104074",
-  "https://www.chollometro.com/ofertas/cariuma-salvas-leather-white-2104073",
   "https://www.chollometro.com/ofertas/ferroli-sec-600-emisor-termico-electrico-seco-600w-cronotermostato-digital-programable-blanco-2104071",
   "https://www.chollometro.com/ofertas/reebok-split-flex-blackftw-white-2104070",
   "https://www.chollometro.com/ofertas/set-de-manualidades-ninos-3-anos-2104068",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/geox-womens-d-serilda-ankle-boot-using-voucher-5057180",
   "https://www.mydealz.de/deals/online-werkstatt-sauger-ppwd-30-b2-mit-smart-app-steuerung-2889992",
   "https://nl.pepper.com/aanbiedingen/google-fitbit-air-activity-tracker-at-amazon-it-laagste-prijs-ooit-431118",
-  "https://www.hotukdeals.com/deals/versace-eros-eau-de-toilette-100ml-5057183"
+  "https://www.hotukdeals.com/deals/versace-eros-eau-de-toilette-100ml-5057183",
+  "https://www.hotukdeals.com/deals/deluxe-echalion-shallots-300g-swede-each-5057186",
+  "https://www.hotukdeals.com/deals/k-by-dolce-gabbana-eau-de-toilette-100ml-5057185"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796515620.8154402,
-  "ebay": 1796516373.1109586
+  "ebay": 1796517296.7852664
  },
  "ebay_seen": {
   "187110721591": 139.1,
