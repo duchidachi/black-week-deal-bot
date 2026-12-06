@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/deal-zum-nikolaus-braun-rasierer-nevo-11000cc-2890050",
-  "https://www.mydealz.de/deals/gmx-topmail-adventsangebot-fur-1-euro-2890049",
-  "https://www.mydealz.de/deals/limango-6-eur-nikolaus-gutschein-ab-60-eur-mbw-auf-2000-einlosungen-begrenzt-z-b-fur-tonies-haba-co-2890048",
-  "https://www.dealabs.com/bons-plans/polaire-chaude-de-voile-decathlon-100-bleu-clair-taille-36-au-48-differents-coloris-disponibles-3479383",
-  "https://www.chollometro.com/ofertas/zapatillas-tipo-slip-on-unisex-citroen-color-crudo-y100261-m054-37-2104832",
-  "https://www.chollometro.com/ofertas/set-de-snorkel-jelex-deepsea-con-aletas-negro-44-48-2104831",
-  "https://www.chollometro.com/ofertas/set-de-cana-de-pescar-telescopica-kirkjubour-agnatha-de-240-m-talla-unica-2104830",
   "https://www.chollometro.com/ofertas/camiseta-de-beisbol-hidetoshi-wakashima-bc-kiyota-negra-xl-2104829",
   "https://www.chollometro.com/ofertas/jelex-neon-luz-led-balon-de-futbol-negronaranja-5-2090798",
   "https://www.mydealz.de/deals/ab-0712-bosch-professional-akku-bohrschrauber-gsr-12v-15-mit-2x-2ah-akkus-tasche-und-zubehorset-fur-9499eur-toom-2890052",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/juego-ropa-de-cama-264x226cm-2105473",
   "https://www.chollometro.com/ofertas/maixabel-blu-ray-2105471",
   "https://www.chollometro.com/ofertas/juego-de-2-sillas-vintage-diane-de-terciopelo-rosa-patas-de-metal-2105470",
-  "https://www.chollometro.com/ofertas/tribord-jersey-marinero-vela-100-hombre-azul-marino-2105469"
+  "https://www.chollometro.com/ofertas/tribord-jersey-marinero-vela-100-hombre-azul-marino-2105469",
+  "https://www.mydealz.de/deals/scoot-ride-my-first-rutscher-2890367",
+  "https://www.dealabs.com/bons-plans/etam-5-eur-de-reduction-offerts-des-linscription-gratuite-au-programme-de-fidelite-magasin-ou-etamcom-3479712",
+  "https://www.dealabs.com/bons-plans/lot-de-3-dummy-plug-hdmi-emulateur-de-moniteur-3479711",
+  "https://www.dealabs.com/bons-plans/ultimea-skywave-x50-barre-de-son-514-dolby-atmos-760w-sub-8-2-enceintes-rear-sans-fil-gan-hdmi-earc-bt-54-3479710",
+  "https://www.chollometro.com/ofertas/npc-eyes-sight-system-pro-2105483",
+  "https://www.chollometro.com/ofertas/irrigador-bucal-de-viaje-2105476",
+  "https://www.hotukdeals.com/deals/lego-technic-green-bugatti-chiron-pur-sport-hypercar-42241-free-cc-5057584"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796577199.6862493,
-  "ebay": 1796577923.6433241
+  "ebay": 1796578847.172649
  },
  "ebay_seen": {
   "187110721591": 139.1,
