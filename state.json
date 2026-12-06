@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/willies-cacao-72-rio-caribe-dark-chocolate-50g-coffee-nutty-notes-single-estate-venezuelan-cocoa-vegan-artisan-made-5056818",
   "https://www.hotukdeals.com/deals/lego-star-wars-the-skywalker-saga-deluxe-edition-ps499-galactic-edition-ps599-pcsteam-5056817",
   "https://www.hotukdeals.com/deals/mortlach-16-year-old-single-malt-scotch-whisky-434-vol-70cl-5056816",
   "https://www.mydealz.de/deals/hama-usb-hub-ultra-slim-mit-4-usb-a-32-5-gbits-usb-c-adapter-aluminiumgehause-fur-1387-eur-i-prime-2889664",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/michael-kors-gorgeous-eau-de-parfum-50ml-5057200",
   "https://www.hotukdeals.com/deals/paradoxe-eau-de-parfum-spray-100ml-5057199",
   "https://www.mydealz.de/deals/castle-of-heart-retold-fur-299eur-im-nintendo-eshop-switch-switch-2-2890027",
-  "https://www.hotukdeals.com/deals/karaoke-machine-portable-bluetooth-speaker-with-2-wireless-microphones-5057201"
+  "https://www.hotukdeals.com/deals/karaoke-machine-portable-bluetooth-speaker-with-2-wireless-microphones-5057201",
+  "https://www.mydealz.de/deals/payback-15000-punkte-15000-extra-500-basis-fur-sky-abo-ab-entertainment-3-pakete-z-b-alles-von-sky-2890028"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796531385.0390487,
-  "ebay": 1796531065.7494643
+  "ebay": 1796532124.7808194
  },
  "ebay_seen": {
   "187110721591": 139.1,
