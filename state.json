@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/porsche-panamera-gts-3996-cm3-500ps-hd-matrix-led-beifahrerdisplay-porsche-innodrive-komfortsitze-ahk-panorama-neufahrz-2867925",
-  "https://www.mydealz.de/deals/raclette-ambiance-inkl-tischgrill-funktion-abnehmbares-kabel-2890078",
-  "https://www.mydealz.de/deals/filiale-edeka-kw-51-5eur-coupon-75eur-mew-rabatt-auf-funny-frisch-gluhwein-merci-kinderriegel-duplo-lebkuchen-app-adventskalender-2890074",
-  "https://www.mydealz.de/deals/labdoocb-eff-236102eur-hp-hyperx-omen-35l-gaming-pc-gt18-0772ng-rtx-5080-ultra-7-270k-32gb-6000mhz-ddr5-1tb-ssd-win-11-2881506",
-  "https://www.preisjaeger.at/deals/amazon-beats-solo-buds-verschiedene-farben-374023",
-  "https://www.preisjaeger.at/gutschein/hofer-fotos-50-auf-leinwande-374009",
-  "https://www.chollometro.com/ofertas/mr-wonderful-album-de-viaje-2-identificadores-de-maleta-love-actually-64-pag-y-pegatinas-2104882",
-  "https://nl.pepper.com/aanbiedingen/msi-mpg-321urx-qd-oled-32-inch-4k-431129",
   "https://www.hotukdeals.com/deals/ritz-originalcheese-flavour-crackers-150g-clubcard-price-5057246",
   "https://www.hotukdeals.com/deals/merlin-double-value-with-nectar-points-5057245",
   "https://www.mydealz.de/deals/kostenlos-kanu-kajak-fahren-deswddknorfin-mull-sammeln-kostenlos-fahren-greenkayak-2791430",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/border-pioneer-pc-steam-5057614",
   "https://www.hotukdeals.com/deals/apc-back-ups-500va-tower-230v-avr-3x-iec-sockets-5057613",
   "https://www.hotukdeals.com/deals/bench-tucin-mens-polo-shirt-5057612",
-  "https://www.hotukdeals.com/vouchers/save-20-on-full-price-items-in-store-at-jd-sports-via-blue-light-card-5057608"
+  "https://www.hotukdeals.com/vouchers/save-20-on-full-price-items-in-store-at-jd-sports-via-blue-light-card-5057608",
+  "https://www.mydealz.de/deals/twinseasons-big-agnes-copperspur-ul2-ultralight-2-personen-zelt-trekking-camping-2890394",
+  "https://www.mydealz.de/deals/iptv-smart-player-pro-werbefreier-iptv-player-mit-m3u-unterstutzung-und-chromecast-google-play-storeandroid-2890393",
+  "https://www.dealabs.com/bons-plans/marseille-100-repas-gratuit-3479746",
+  "https://www.dealabs.com/bons-plans/machine-a-cafe-krups-nescafe-dolce-gusto-piccolo-xs-15-bars-3479749",
+  "https://www.dealabs.com/bons-plans/sejours-center-parcs-ex-3j2n-pour-2-au-domaine-les-bois-francs-27-pdj-compris-du-03052027-au-05052027-taxe-de-sejour-comprises-3479737",
+  "https://www.chollometro.com/ofertas/catherine-lansfield-cosy-diamond-manta-137-x-170-cm-color-gris-plateado-2105537",
+  "https://www.chollometro.com/ofertas/2unidades-philips-avent-biberon-natural-response-biberon-para-bebes-recien-nacidos-de-125-ml-sin-bpa-a-partir-de-0-meses-2105535",
+  "https://www.hotukdeals.com/deals/mammut-lithium-25l-hiking-backpack-integrated-raincover-hydration-compatible-5057615"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796581138.6536467,
-  "ebay": 1796581865.8784683
+  "ebay": 1796582790.9828467
  },
  "ebay_seen": {
   "187110721591": 139.1,
