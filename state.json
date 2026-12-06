@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/amazon-basics-funda-universal-para-nintendo-switch-con-12-ranuras-para-tarjetas-de-juego-compatible-con-switch-2-y-switch-oled-negra-2104579",
-  "https://www.chollometro.com/ofertas/teclado-gaming-con-cable-the-g-lab-tkl-switch-negro-2104578",
-  "https://www.chollometro.com/ofertas/tabu-reinvention-el-juego-de-mesa-en-el-que-para-ganar-tendras-que-evitar-las-palabras-prohibidas-ahora-completamente-renovado-2104575",
-  "https://www.chollometro.com/ofertas/hugo-gerik-sz35-cinturon-hombre-2104573",
-  "https://www.chollometro.com/ofertas/puerto-de-indias-pack-ginebra-de-limon-premium-copa-de-cristal-amarilla-de-regalo-pack-lemonberry-premium-gin-70-cl-375o-2104571",
-  "https://www.chollometro.com/ofertas/lorus-ru405ax9-reloj-hombre-automatico-43mm-10atm-2104570",
-  "https://www.chollometro.com/ofertas/puerto-de-indias-pack-ginebra-de-melon-premium-copa-de-cristal-verde-de-regalo-pack-sweet-melon-premium-gin-70-cl-375o-2104569",
-  "https://www.chollometro.com/ofertas/caja-be-quiet-pure-base-501-airflow-window-negra-atx-con-2-ventiladores-pure-wings-3-de-140-mm-2104568",
   "https://www.chollometro.com/ofertas/silla-de-coche-45-105cm-2104567",
   "https://www.hotukdeals.com/deals/365-sd-24kg-adjustable-dumbbell-wcode-5057053",
   "https://www.hotukdeals.com/deals/lego-technic-aston-martin-aramco-amr25-f1-car-42240-wvoucher-5057052",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/joyplus-lot-de-3-boites-de-conservation-rectangulaires-avec-couvercles-a-clapet-3479568",
   "https://www.hotukdeals.com/deals/lego-architecture-21062-trevi-fountain-set-5057430",
   "https://www.hotukdeals.com/deals/play-doh-4-pack-85-grams-vibrant-colours-5057429",
-  "https://www.hotukdeals.com/deals/quality-street-chocolate-sharing-tin-700g-clubcard-price-5057428"
+  "https://www.hotukdeals.com/deals/quality-street-chocolate-sharing-tin-700g-clubcard-price-5057428",
+  "https://www.mydealz.de/deals/clif-bar-chocolate-almond-fudge-12x68g-2890255",
+  "https://www.mydealz.de/deals/rossmann-ideenwelt-digitale-heissluftfritteuse-55l-gratis-lieferung-in-filiale-2890254",
+  "https://www.preisjaeger.at/deals/scheppach-tb99-werkzeugkoffer-90-teilig-schraubendreher-ratsche-zangen-hammer-sage-wasserwaage-374036",
+  "https://www.dealabs.com/bons-plans/abri-de-rangement-exterieur-591-l-x-356-l-x-728-h-3479570",
+  "https://www.dealabs.com/bons-plans/montre-automatique-tissot-le-locle-powermatic-80-39-mm-cadran-argente-ou-noir-80-h-de-reserve-de-marche-t0064071603300-05300-3479569",
+  "https://www.hotukdeals.com/deals/hisense-50-inch-50a6stuk-4k-5057433",
+  "https://www.hotukdeals.com/deals/lego-star-wars-75453-offworld-sandcrawler-mudhorn-set-5057432",
+  "https://www.hotukdeals.com/deals/lego-star-wars-venator-class-attack-cruiser-75441-5057431"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796560371.9590528,
-  "ebay": 1796560057.1362083
+  "ebay": 1796560981.5094352
  },
  "ebay_seen": {
   "187110721591": 139.1,
