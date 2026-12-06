@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/joybuy-le-creuset-signature-brat-servierpfanne-o-23-cm-meringue-grillplatte-30-cm-schwarz-matt-fur-5305-eur-inkl-versand-2889687",
   "https://www.mydealz.de/deals/notino-calvin-klein-ck-one-eau-de-toilette-geschenkset-100ml-edt-150ml-deo-fur-1813-eur-290-eur-versand-gls-pick-up-ab-39-eur-ohne-2889686",
   "https://www.dealabs.com/bons-plans/coffret-14-cd-serge-lama-lintegrale-studios-1964-1992-inedits-et-autres-raretes-3479099",
   "https://www.hotukdeals.com/deals/guinness-475litre-mini-keg-and-tap-device-bundle-42abv-pre-order-from-7-december-5056839",
@@ -1558,7 +1557,8 @@
   "https://www.chollometro.com/ofertas/carretilla-de-transporte-2104789",
   "https://www.chollometro.com/ofertas/atornillador-de-impacto-angular-a-bateria-paws-20-a1-sin-bateria-ni-cargador-2104788",
   "https://nl.pepper.com/aanbiedingen/silvergear-oplaadbare-led-reflectie-armbanden-2-stuks-wandelen-fietsen-sporten-veilig-zichtbaar-voor-nog-geen-eur3-per-set-431125",
-  "https://www.hotukdeals.com/deals/lego-monkey-palace-board-game-ninjago-destinys-bounty-adventures-board-game-ps1749-5057218"
+  "https://www.hotukdeals.com/deals/lego-monkey-palace-board-game-ninjago-destinys-bounty-adventures-board-game-ps1749-5057218",
+  "https://www.hotukdeals.com/deals/xiaomi-sound-outdoor-red-5057219"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796539317.528084,
-  "ebay": 1796540042.6590273
+  "ebay": 1796540969.8283346
  },
  "ebay_seen": {
   "187110721591": 139.1,
