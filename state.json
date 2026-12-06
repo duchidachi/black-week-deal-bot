@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gut-gunstig-h-milch-ab-066-eur-2889936",
-  "https://www.mydealz.de/deals/edeka-paulaner-cola-spezi-oder-limonade-20-05-l-fur-999-eur-1-flasche-cola-gratis-2889934",
-  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-pack-vintage-vice-city-sur-ps5-dematerialise-3479320",
-  "https://www.dealabs.com/bons-plans/lave-linge-hublot-pose-libre-beno-bm0wt41241fb-12-kg-induction-l60cm-1400-trsmin-energyspin-classe-a-10-anthracite-3479323",
-  "https://www.chollometro.com/ofertas/funko-bitty-pop-disney-casa-de-lilo-lilo-con-scrump-y-stitch-superheroe-2104716",
-  "https://www.chollometro.com/ofertas/xiaomi-watch-s5-46-mm-smartwatch-hombre-y-mujer-gps-21-dias-2104715",
   "https://www.chollometro.com/ofertas/krups-serenity-superautomatica-4-bebidas-espumador-de-leche-cafe-en-grano-15-bares-17l-deposito-agua-negro-2104713",
   "https://www.chollometro.com/ofertas/maserati-zapatillas-de-piel-unisex-maserati-tridente-37-38-39-40-2104711",
   "https://www.mydealz.de/deals/fuxlife-komfort-bollerwagen-fx-ct800-2889940",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/mochila-unisex-bench-polaris-15-l-bag-no-6-grey-2105317",
   "https://www.hotukdeals.com/deals/carhartt-mens-knit-cuffed-beanie-carhartt-brown-os-5057507",
   "https://www.hotukdeals.com/deals/lego-harry-potter-forbidden-forest-expecto-patronum-76475-5057506",
-  "https://www.hotukdeals.com/deals/bosch-ixo8-cordless-screwdriver-with-storage-box-bit-set-limited-time-free-delivery-ps2333-wfirst-order-code-5057505"
+  "https://www.hotukdeals.com/deals/bosch-ixo8-cordless-screwdriver-with-storage-box-bit-set-limited-time-free-delivery-ps2333-wfirst-order-code-5057505",
+  "https://www.mydealz.de/deals/amazonpetromax-petromax-pizzaschneider-grosser-edelstahl-pizzaroller-mit-walnussholzgriff-2890308",
+  "https://www.mydealz.de/deals/lauren-ralph-lauren-damen-bademantel-in-grau-lounge-by-zalando-2890307",
+  "https://www.mydealz.de/deals/star-trek-der-film-kinoversion-blu-ray-dt-ton-at-fanfactory-2890306",
+  "https://www.mydealz.de/deals/bis-60-auf-heydude-schuhe-2890305",
+  "https://www.chollometro.com/ofertas/5-carpetas-de-anillas-organizadora-de-documentos-formato-a4-sinner-27x32-cm-2105323",
+  "https://www.hotukdeals.com/deals/chicken-shoot-xmas-edition-free-to-keep-pc-gog-5057508"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796567790.1767225,
-  "ebay": 1796568400.2831993
+  "ebay": 1796569337.7139444
  },
  "ebay_seen": {
   "187110721591": 139.1,
