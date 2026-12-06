@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T00:07:14+00:00"
+   "checked": "2026-12-06T00:40:28+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T00:08:06+00:00"
+   "checked": "2026-12-06T00:40:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T00:07:47+00:00"
+   "checked": "2026-12-06T00:41:34+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T00:08:25+00:00"
+   "checked": "2026-12-06T00:40:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T00:09:25+00:00"
+   "checked": "2026-12-06T00:41:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T00:08:45+00:00"
+   "checked": "2026-12-06T00:42:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-06T00:09:06+00:00"
+   "checked": "2026-12-06T00:41:53+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ferroli-sec-600-emisor-termico-electrico-seco-600w-cronotermostato-digital-programable-blanco-2104071",
-  "https://www.chollometro.com/ofertas/reebok-split-flex-blackftw-white-2104070",
-  "https://www.chollometro.com/ofertas/set-de-manualidades-ninos-3-anos-2104068",
-  "https://www.chollometro.com/ofertas/powergym-ginseng-1000-mg-con-jalea-real-y-vitamina-c-viales-sabor-naranja-pack-24-x-10-ml-total-240-ml-cad-28022027-2104066",
   "https://www.chollometro.com/ofertas/skechers-botas-mujer-lovely-vibe-fall-oferta-varias-tallas-2104065",
   "https://www.chollometro.com/ofertas/clasique-fragancia-para-mujer-100-ml-emb-generico-2104064",
   "https://www.chollometro.com/ofertas/doca-rioja-el-rayo-olarra-crianza-2022-x-6-2104059",
@@ -1558,7 +1554,11 @@
   "https://nl.pepper.com/aanbiedingen/google-fitbit-air-activity-tracker-at-amazon-it-laagste-prijs-ooit-431118",
   "https://www.hotukdeals.com/deals/versace-eros-eau-de-toilette-100ml-5057183",
   "https://www.hotukdeals.com/deals/deluxe-echalion-shallots-300g-swede-each-5057186",
-  "https://www.hotukdeals.com/deals/k-by-dolce-gabbana-eau-de-toilette-100ml-5057185"
+  "https://www.hotukdeals.com/deals/k-by-dolce-gabbana-eau-de-toilette-100ml-5057185",
+  "https://www.mydealz.de/deals/lidl-ab-1611-parkside-performance-20v-akku-schlagbohrschrauber-set-psbsap-20-li-d4-2-akkus-ladegerat-alu-koffer-98-tlg-zubehor-2866708",
+  "https://www.mydealz.de/deals/lidl-ab-111-parkside-performance-20v-akku-drehschlagschrauber-ppdssa-20-li-b2-ohne-akkuladegerat-2859668",
+  "https://www.dealabs.com/bons-plans/reebok-relora-sneaker-whiteblueblack-3479356",
+  "https://nl.pepper.com/aanbiedingen/gta-6-vice-city-vintage-pack-ps5-eneba-431119"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796515620.8154402,
+  "geizhals": 1796517611.9080856,
   "ebay": 1796517296.7852664
  },
  "ebay_seen": {
@@ -1860,7 +1860,8 @@
   "https://www.mydealz.de/deals/chio-dip-mild-salsa-200ml-prime-spar-abo-2867117",
   "https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214",
   "https://www.mydealz.de/deals/profizelt24-15-rabatt-auf-alle-partyzelte-faltpavillons-gartenpavillons-pagodenzelte-zb-toolport-6x10m-2863624",
-  "https://www.mydealz.de/deals/corona-extra-premium-lager-dosenbier-einweg-internationales-lager-bier-24-x-033-l-zzgl-pfand-prime-spar-abo-2889908"
+  "https://www.mydealz.de/deals/corona-extra-premium-lager-dosenbier-einweg-internationales-lager-bier-24-x-033-l-zzgl-pfand-prime-spar-abo-2889908",
+  "https://www.mydealz.de/deals/lidl-ab-111-parkside-performance-20v-akku-drehschlagschrauber-ppdssa-20-li-b2-ohne-akkuladegerat-2859668"
  ],
  "geizhals": {}
 }
