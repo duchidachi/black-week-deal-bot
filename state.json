@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/asda-burger-sweets-scanning-as-10p-laces-3p-hunts-cross-store-5056805",
-  "https://www.hotukdeals.com/deals/nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-console-5056803",
   "https://www.mydealz.de/deals/cherry-kc-200-mx-mechanische-tastatur-mit-silent-red-switches-deutsches-qwertz-layout-kabelgebunden-per-usb-a-metallplatte-prime-2889647",
   "https://www.mydealz.de/deals/tomb-raider-iv-vi-remastered-starring-lara-croft-1870eur-fur-nintendo-switch-1599eur-fur-playstation-5-ps5-physisch-amazon-prime-2889646",
   "https://www.mydealz.de/deals/22-rabatt-bei-pizza-pasta-code-pp22-in-der-app-bis-16122026-baden-wurttemberg-bayern-2889645",
@@ -1558,7 +1556,9 @@
   "https://nl.pepper.com/aanbiedingen/gta-6-vice-city-vintage-pack-ps5-eneba-431119",
   "https://www.dealabs.com/bons-plans/samsung-galaxy-buds3-fe-ecouteurs-bluetooth-sans-fil-noir-3479357",
   "https://www.hotukdeals.com/deals/kingdom-come-deliverance-royal-edition-pcsteam-5057188",
-  "https://www.hotukdeals.com/deals/ninja-sale-es301uk-luxe-cafe-mini-espresso-coffee-machine-ps29999-dz400uk-max-dual-zone-air-fryer-95l-ps139-ninja-dz300uk-ps10999-5057187"
+  "https://www.hotukdeals.com/deals/ninja-sale-es301uk-luxe-cafe-mini-espresso-coffee-machine-ps29999-dz400uk-max-dual-zone-air-fryer-95l-ps139-ninja-dz300uk-ps10999-5057187",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2889994",
+  "https://www.mydealz.de/deals/lidld-parkside-kombiset-mit-8-akku-geraten-3-akkus-ladegerat-trolley-bohr-und-drehschlagschrauber-multifunktionswerkzeug-und-mehr-2889993"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796517611.9080856,
-  "ebay": 1796517296.7852664
+  "ebay": 1796518359.2006183
  },
  "ebay_seen": {
   "187110721591": 139.1,
