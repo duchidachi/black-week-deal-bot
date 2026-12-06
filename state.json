@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T13:34:51+00:00"
+   "checked": "2026-12-06T16:41:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T08:54:41+00:00"
+   "checked": "2026-12-06T16:41:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T10:29:28+00:00"
+   "checked": "2026-12-06T16:41:41+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T08:55:34+00:00"
+   "checked": "2026-12-06T16:40:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T08:55:05+00:00"
+   "checked": "2026-12-06T16:42:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T08:55:16+00:00"
+   "checked": "2026-12-06T16:41:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
-   "last": 529.99,
-   "checked": "2026-12-06T08:54:53+00:00"
+   "last": 529.98,
+   "checked": "2026-12-06T16:40:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/one-free-in-store-bakery-treat-with-ps30-shop-via-lidl-plus-app-5057176",
-  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2889991",
-  "https://nl.pepper.com/aanbiedingen/gratis-11-switch-games-bij-no-gravity-games-7-17-dec-us-account-431111",
-  "https://www.hotukdeals.com/deals/little-nightmares-ii-enhanced-edition-ps5-free-cc-only-limited-locations-5057182",
-  "https://www.hotukdeals.com/deals/shokz-openfit-air-white-earphones-with-case-excellent-refurbished-wcode-sold-by-pro-avit-5057181",
-  "https://www.hotukdeals.com/deals/geox-womens-d-serilda-ankle-boot-using-voucher-5057180",
-  "https://www.mydealz.de/deals/online-werkstatt-sauger-ppwd-30-b2-mit-smart-app-steuerung-2889992",
   "https://nl.pepper.com/aanbiedingen/google-fitbit-air-activity-tracker-at-amazon-it-laagste-prijs-ooit-431118",
   "https://www.hotukdeals.com/deals/versace-eros-eau-de-toilette-100ml-5057183",
   "https://www.hotukdeals.com/deals/deluxe-echalion-shallots-300g-swede-each-5057186",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/hama-reloj-para-entfant-maui-sil-horl-mesa-av-fction-despertador-o16-cm-2105408",
   "https://www.hotukdeals.com/deals/yawn-air-deluxe-self-inflating-airbed-with-custom-fitted-sheet-included-single-size-great-guest-bed-camping-mattress-5057554",
   "https://www.hotukdeals.com/deals/tcl-k70-power-8gb256gb-in-space-grey-5057553",
-  "https://www.hotukdeals.com/deals/marathon-deluxe-edition-pc-key-5057552"
+  "https://www.hotukdeals.com/deals/marathon-deluxe-edition-pc-key-5057552",
+  "https://www.mydealz.de/deals/arboleaf-korperfettwaage-mit-27-coupon-2890344",
+  "https://www.dealabs.com/bons-plans/jeu-video-pour-switch-it-takes-two-boite-3479690",
+  "https://www.chollometro.com/ofertas/russell-hobbs-arrocera-14l-300-w-blanco-y-negro-2105425",
+  "https://www.chollometro.com/ofertas/puig-3864h-new-generation-sport-pantalla-sport-pmma-ahumado-2105423",
+  "https://www.chollometro.com/ofertas/brelley-altavoz-bluetooth-con-graves-extra-20horas-de-reproduccion-ipx7-resistente-al-agua-a-los-golpes-sonido-potente-para-la-ducha-2105422",
+  "https://www.chollometro.com/ofertas/sudadera-entrenamiento-fc-barcelona-2105424",
+  "https://www.hotukdeals.com/deals/kenwood-blp41a0ct-jug-blender-650-w-white-5057555"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796573359.2588155,
+  "geizhals": 1796575211.8955462,
   "ebay": 1796574895.5392516
  },
  "ebay_seen": {
@@ -1874,9 +1874,5 @@
   "https://www.mydealz.de/deals/pumuckl-der-horspiel-klassiker-original-horspiel-serie-meister-eder-und-sein-pumuckl-kostenlos-2744463",
   "https://www.mydealz.de/deals/burostuhl-baltimore-mit-coupon-fur-35eur-2872021"
  ],
- "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796574991.041272,
-  "blocked_since": 1796564091.4223316
- }
+ "geizhals": {}
 }
