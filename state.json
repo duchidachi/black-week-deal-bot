@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/iceland-luxury-18-month-matured-christmas-pudding-400g-5056801",
-  "https://www.mydealz.de/deals/le-creuset-signature-brater-rund-20-cm-bamboo-green-fur-10851-le-creuset-signature-brater-rund-26-cm-sea-salt-fur-12824eur-joybuy-2889642",
-  "https://www.mydealz.de/deals/automatikuhr-tudor-black-bay-58-manufakturwerk-kaliber-mt5402-cosc-4hz-70h-39mm-200m-2889641",
-  "https://www.mydealz.de/deals/outlet46-canon-pixma-ts3351-3-in-1-drucker-wlan-tintenstrahl-multifunktionsdrucker-mit-scanner-kopierer-b-ware-gepruft-weiss-2889640",
-  "https://www.mydealz.de/deals/heidelberg-ubernachtung-im-premier-inn-ab-61eurnacht-zentral-gelegen-zur-weihnachtszeit-2869102",
-  "https://www.mydealz.de/deals/prime-marsupilami-2-salsa-palombia-nintendo-switch-2871452",
-  "https://www.mydealz.de/deals/lego-21368-ideas-peanuts-snoopys-hundehutte-fur-4007eur-alternate-mit-wero-2889639",
-  "https://www.mydealz.de/deals/jak-daxter-psn-avatare-2889638",
   "https://www.preisjaeger.at/gutschein/deichmann-20-auf-nicht-reduzierte-boots-und-stiefel-ab-39eur-373980",
   "https://www.dealabs.com/bons-plans/vinyle-lp-color-mariah-carey-merry-christmas-red-20th-anniversary-edition-3479072",
   "https://www.dealabs.com/bons-plans/chargeur-mural-xiaomi-33-watts-3479071",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/crofton-magic-mug-5051312",
   "https://www.hotukdeals.com/deals/ambiano-electric-hot-water-bottle-5051309",
   "https://www.hotukdeals.com/deals/grinch-topple-tower-christmas-game-assortment-5048162",
-  "https://www.hotukdeals.com/deals/refurb-titan-ttbvp25-2-254cc-2-stroke-petrol-blower-vac-5057175"
+  "https://www.hotukdeals.com/deals/refurb-titan-ttbvp25-2-254cc-2-stroke-petrol-blower-vac-5057175",
+  "https://www.mydealz.de/deals/lidl-20-parkside-adventskalender-2889989",
+  "https://www.mydealz.de/deals/3er-pack-adidas-tennissocken-bei-aldi-nord-ab-dem-1712-im-angebot-fur-nur-799eur-gr-37-45-in-drei-varianten-2889988",
+  "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-24gb-ram-4tb-ssd-silber-fur-292900-eur-edu-284113-eur-2889987",
+  "https://nl.pepper.com/aanbiedingen/30-extra-korting-op-cosmetica-van-jacob-hooy-holland-barrett-431117",
+  "https://www.hotukdeals.com/deals/playstation-5-console-1tb-two-dualsense-wireless-controllers-bundle-5057179",
+  "https://www.hotukdeals.com/deals/2-x-lego-technic-monster-jam-sparkle-smash-pull-back-42220-discount-at-checkout-5057177",
+  "https://www.hotukdeals.com/deals/bosch-2607019506-screwdriving-and-socket-set-38-piece-5057178",
+  "https://www.hotukdeals.com/deals/one-free-in-store-bakery-treat-with-ps30-shop-via-lidl-plus-app-5057176"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796515620.8154402,
-  "ebay": 1796515305.7503498
+  "ebay": 1796516373.1109586
  },
  "ebay_seen": {
   "187110721591": 139.1,
