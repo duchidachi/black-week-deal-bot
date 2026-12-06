@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bad-boys-rock-jayce-gratis-ebook-44-14k-bewertungen-amazon-kindle-2889703",
-  "https://www.mydealz.de/deals/uncharted-remastered-legacy-of-thieves-collection-ps5-playstation-disc-version-naughty-dog-usk-16-2889707",
-  "https://www.mydealz.de/deals/ing-375-zinsen-pa-fur-4-monate-auf-das-erste-extrakonto-kostenlos-kein-mindestbetrag-keine-kundigungsfrist-auf-max-250000-2889706",
-  "https://www.mydealz.de/deals/vw-tiguan-trend-limited-15-etsi-2027er-led-acc-keylesskameradcockppro-kostenlose-lieferung-frei-konfig-neuwagen-ab-27680eur-2889704",
-  "https://www.chollometro.com/ofertas/essence-base-de-maquillaje-en-barra-soft-focus-natural-10g-2104165",
-  "https://www.chollometro.com/ofertas/do-toro-piedra-reserva-2021-tinta-de-toro-garnacha-tinta-750clx6-2104164",
   "https://www.chollometro.com/ofertas/rilastil-dermaprotect-50-crema-solar-facial-50-ml-2104163",
   "https://www.chollometro.com/ofertas/brasero-exteriores-22x22x26cm-brasero-sin-humo-acero-inoxidable-mini-chimenea-de-mesa-cesta-para-fuego-barril-de-fuego-con-soporte-2104162",
   "https://www.chollometro.com/ofertas/adidas-originals-unisex-galaxy-og-shoes-2104160",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/zapatillas-nike-zoom-vomero-roam-2104851",
   "https://www.chollometro.com/ofertas/spin-master-primal-hatch-huevo-dinosaurio-hibrido-2104852",
   "https://www.hotukdeals.com/deals/baylis-harding-cosmic-pamper-gift-set-5057232",
-  "https://www.hotukdeals.com/deals/lego-speed-champions-ken-blocks-65-ford-mustang-lego-editions-olivia-rodrigos-vinyl-ps18-free-cc-5057231"
+  "https://www.hotukdeals.com/deals/lego-speed-champions-ken-blocks-65-ford-mustang-lego-editions-olivia-rodrigos-vinyl-ps18-free-cc-5057231",
+  "https://www.mydealz.de/deals/muller-emporio-armani-stronger-with-you-powerfully-8410-parfumo-100ml-5164eur-oder-sogar-nur-4614eur-mit-cb-abholung-filiale-2890068",
+  "https://www.preisjaeger.at/deals/android-mind-games-pro-denkspiele-gratis-gedachtnis-aufmerksamkeits-und-rechenspiele-ohne-werbung-374021",
+  "https://www.dealabs.com/bons-plans/paillasson-original-fisura-en-fibre-de-coco-avec-support-antiderapant-en-pvc-3479392",
+  "https://www.hotukdeals.com/deals/corgi-diecast-model-cars-cc00605-thunderbirds-fab-collection-fab-1-classic-car-collectible-checkout-price-5057235",
+  "https://www.hotukdeals.com/deals/helly-hansen-mens-durawool-long-sleeve-baselayer-top-washed-navy-ps3999-with-code-xmas20-5057234",
+  "https://www.hotukdeals.com/deals/fjern-mens-klifra-hooded-full-zip-light-grid-fleece-urban-chicmustard-ps2399-with-code-xmas20-5057230"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796541288.8257625,
-  "ebay": 1796542031.7949328
+  "ebay": 1796542959.4004712
  },
  "ebay_seen": {
   "187110721591": 139.1,
