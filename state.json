@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/fisura-felpudo-de-coco-para-la-entrada-de-casa-arcoiris-2105101",
-  "https://www.hotukdeals.com/deals/free-paramount-for-9-months-for-sky-vip-customers-5057365",
-  "https://www.mydealz.de/deals/4-ersatzbursten-beurer-sc-premium-whiten-burstenkopfe-fur-elektrische-zahnburste-philips-sonicare-schallzahnbursten-prime-2890198",
-  "https://www.mydealz.de/deals/15-bei-tink-zb-doppelpack-philipps-hue-resonate-outdoor-leuchte-2890196",
-  "https://www.mydealz.de/deals/nur-heute-rossmann-ideenwelt-sofortbildkamera-mit-20-rabatt-filiallieferung-2890197",
-  "https://www.mydealz.de/deals/ebookde-12-cashb-auf-ebooks-horbuchdownloads-mit-topcashback-auch-auf-red-ebooks-zb-die-totgeglaubte-von-m-robotham-eff-444-eur-2890194",
-  "https://www.mydealz.de/deals/huch-cat-stax-knobelspiel-mit-44-aufgaben-ab-7-jahren-1-spieler-12-katzenfiguren-4-schwierigkeitsstufen-muller-abholung-2890195",
-  "https://www.dealabs.com/bons-plans/boitier-pc-corsair-frame-4000x-rs-argb-noir-3479515",
-  "https://www.chollometro.com/ofertas/varsovia-hotel-mariott-the-westin-warsaw-5-2105117",
-  "https://www.chollometro.com/ofertas/nike-gamma-force-de-piel-tallas-355-40-445-2105116",
-  "https://www.chollometro.com/ofertas/trust-gaming-gxt-590-bosi-mando-inalambrico-bluetooth-para-movil-y-pc-con-bateria-recargable-2105115",
-  "https://www.chollometro.com/cupones/descuento-del-iva-en-gran-variedad-de-productos-2105113",
   "https://www.chollometro.com/ofertas/plancha-vertical-philips-1000-lista-en-30s-1800w-3-ajustes-de-vapor-styleboard-integrado-optimaltemp-elimina-999-bacterias-2105112",
   "https://www.chollometro.com/ofertas/playmobil-modern-car-71020-ferrari-sf90-stradale-supercoche-2105111",
   "https://nl.pepper.com/aanbiedingen/gratis-growspot-plus-lifetime-plantenzorg-app-app-store-google-play-431139",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/garmin-forerunner-265-envio-desde-espana-2105739",
   "https://www.chollometro.com/ofertas/jabra-panacast-40-vbs-con-controlador-tactil-2105738",
   "https://nl.pepper.com/aanbiedingen/nasa-2027-wetenschapskalender-gratis-te-downloaden-431179",
-  "https://www.hotukdeals.com/deals/sea-salt-and-paper-5057705"
+  "https://www.hotukdeals.com/deals/sea-salt-and-paper-5057705",
+  "https://www.mydealz.de/deals/penny-app-adventskalender-turchen-7-10-rabatt-auf-den-gesamten-einkauf-4-tage-gultig-2890490",
+  "https://www.mydealz.de/deals/wiha-zai-hause-4v-akkuschrauber-set-mit-4-bits-und-usb-c-ladekabel-magnetischer-bithalter-drehmomentvorwahl-und-led-licht-prime-2874203",
+  "https://www.mydealz.de/deals/bs-270-stanley-1913-artikel-im-sale-zb-stanley-quencherr-h2o-flowstate-tumbler-118l-isolierte-trinkflasche-4-farben-2890488",
+  "https://www.dealabs.com/bons-plans/montre-connectee-garmin-fenix-9-gps-multisports-51mm-amoled-jusqua-29-jours-dautonomie-gris-bracelet-silicone-3479898",
+  "https://www.dealabs.com/bons-plans/trotec-climatiseur-pac-s-3510-sh-450-m3h-pour-pieces-jusqua-100-m2-appareil-4-en-1-3479897",
+  "https://www.dealabs.com/bons-plans/detecteur-de-fuite-deau-sans-fil-sonoff-snzb-05p-zigbee-ip67-3479896",
+  "https://www.dealabs.com/bons-plans/nettoyeur-detacheur-valberg-sp3-3479895",
+  "https://www.dealabs.com/bons-plans/casquette-element-unisexe-noire-3479894",
+  "https://www.chollometro.com/ofertas/reloj-analogico-hombre-tommy-hilfiger-tyson-1710711-gris-cuarzo-multifuncion-acero-43mm-5-atm-2105757",
+  "https://www.chollometro.com/ofertas/technics-eah-az40m2en-auriculares-inalambricos-con-cancelacion-de-ruido-2105756",
+  "https://www.chollometro.com/ofertas/chaqueta-bomber-puma-x-aston-martin-aramco-f1-team-para-hombre-tallas-s-l-xl-y-xxl-2105755",
+  "https://www.chollometro.com/ofertas/auriculares-bluetooth-sony-wh-ch730n-todos-los-colores-cancelacion-ruido-anc-plegables-75h-bateria-bluetooth-60-2105754"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796598886.0526419,
-  "ebay": 1796599629.4448066
+  "ebay": 1796600552.2678142
  },
  "ebay_seen": {
   "187110721591": 139.1,
