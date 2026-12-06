@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/reebok-unisex-zig-hypnotica-whitefuture-cyanbarely-grey-2104450",
-  "https://www.hotukdeals.com/deals/britney-spears-curious-eau-de-parfum-100-ml-free-cc-5057003",
-  "https://www.hotukdeals.com/deals/city-game-studio-your-game-dev-adventure-begins-pc-steam-5057002",
-  "https://www.mydealz.de/deals/flaconi-versace-eros-pour-homme-parfum-100ml-2889824",
-  "https://www.preisjaeger.at/deals/dyson-hushjet-mini-cool-handventilator-ceramic-pink-5-stufen-6-h-akku-usb-c-geoffnete-retoure-373993",
   "https://www.preisjaeger.at/deals/midyou-esstisch-rund-o-115-cm-akazie-massiv-bis-4-personen-schweizer-kante-373992",
   "https://www.preisjaeger.at/deals/morteens-couchtisch-montong-rund-eiche-massiv-mit-schwarzem-metallgestell-o-74cm-industrial-look-373991",
   "https://www.preisjaeger.at/deals/xxxlutz-schnitzel-6er-tray-coca-cola-025-l-um-eur7-373990",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/diablo-iv-4-age-of-hatred-nintendo-switch-2-5057374",
   "https://www.hotukdeals.com/deals/xiaomi-redmi-note-15-pro-4g-12gb512gb-6500mah-45w-battery-200mp-ois-main-camera-677-120hz-display-xiaomi-cellphone-gold-5057373",
   "https://www.hotukdeals.com/deals/berghaus-womens-mtn-arete-lightweight-insulated-jacket-sizes-8-to-18-5057372",
-  "https://www.hotukdeals.com/deals/volvo-ex40-core-single-motor-extended-range-2027-electric-rwd-5-seats-356-miles-brand-new-free-ohme-charger-with-installation-5057367"
+  "https://www.hotukdeals.com/deals/volvo-ex40-core-single-motor-extended-range-2027-electric-rwd-5-seats-356-miles-brand-new-free-ohme-charger-with-installation-5057367",
+  "https://www.mydealz.de/deals/schmidt-spiele-wurfel-ligretto-2-4-spieler-ab-8-jahren-ca-20-min-24-transparente-wurfel-inkl-ablageplan-bechern-muller-abholung-2890201",
+  "https://www.hotukdeals.com/deals/oxford-touch-4-ring-binder-a4-hard-cover-elastic-closure-5057378",
+  "https://www.hotukdeals.com/deals/monster-high-skulltimate-secrets-jinafire-suitcase-set-clawdeen-wolf-ps1499-5057377",
+  "https://www.hotukdeals.com/deals/tocol-for-iphone-17-case-compatible-with-magsafe-black-full-camera-protection-15ft-military-grade-shockproof-sold-by-hatoshi-eu-5057376",
+  "https://www.hotukdeals.com/deals/tresemme-lamellar-gloss-salon-grade-shampoo-250-ml-5057375"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796554817.500686,
-  "ebay": 1796554501.8056698
+  "ebay": 1796555425.7331886
  },
  "ebay_seen": {
   "187110721591": 139.1,
