@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/hoka-womens-stinson-7-trail-running-shoes-whitewhite-ps5999-5057236",
-  "https://www.mydealz.de/deals/super-mario-odyssey-nintendo-switch-usk-prime-otto-up-2890088",
-  "https://www.mydealz.de/deals/27-gigabyte-g27q20t-wqhd-200hz-ips-350cdm2-typ-apl-100-gaming-monitor-2890087",
   "https://www.mydealz.de/deals/volkswagen-golf-8-variant-15-etsieu-bestellfahrzeuglimousine-ab-19995eurauch-als-lifestylelimited-tdi-4motion-oder-dsg116-204ps-2890086",
   "https://www.dealabs.com/bons-plans/lansay-hotel-jeu-de-societe-3479416",
   "https://www.dealabs.com/bons-plans/bouteille-de-vin-rouge-chateau-de-ferrand-2018-saint-emilion-grand-cru-classe-75cl-3479415",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/casio-mtp-vd01l-1ev-reloj-analogico-deportivo-con-esfera-negra-acero-inoxidable-correa-de-cuero-y-resistencia-al-agua-50-m-2105545",
   "https://www.chollometro.com/ofertas/pepe-jeans-tape-monedero-casual-fabricada-en-piel-2105544",
   "https://www.chollometro.com/ofertas/winnes-mini-gps-tracker-gpsagpslbs-localizador-magnetico-impermeable-2105541",
-  "https://www.hotukdeals.com/deals/fiskars-8-inch-powerarc-serrated-hardware-shears-5057618"
+  "https://www.hotukdeals.com/deals/fiskars-8-inch-powerarc-serrated-hardware-shears-5057618",
+  "https://www.preisjaeger.at/deals/puma-beat-the-clock-heute-bis-zu-30-extrarabatt-auf-bereits-reduzierte-styles-schnell-sein-374024",
+  "https://www.dealabs.com/bons-plans/pull-femme-100-laine-merinos-uniqlo-a-2999-eur-au-lieu-de-3990-eur-eur-taille-xxs-axxl-3479756",
+  "https://www.hotukdeals.com/deals/dji-mavic-3-pro-cine-premium-combo-with-dji-rc-pro-controller-online-5057619"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796583107.1583874,
-  "ebay": 1796582790.9828467
+  "ebay": 1796583839.389707
  },
  "ebay_seen": {
   "187110721591": 139.1,
