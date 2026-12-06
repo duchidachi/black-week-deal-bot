@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/milano-chaqueta-acolchada-dos-colores-azul-y-gris-todas-las-tallas-recogida-en-tienda-gratis-2105068",
-  "https://www.hotukdeals.com/deals/raleigh-womens-long-insulated-jacket-washed-black-5057336",
-  "https://www.hotukdeals.com/deals/sonos-arc-white-certified-refurbished-smart-soundbar-dolby-atmos-airplay-2-or-two-for-ps71390-5057335",
-  "https://www.mydealz.de/deals/axus-axd55-digitalpiano-88-gewichtete-hammertasten-und-sustainpedal-2890173",
-  "https://www.preisjaeger.at/deals/tipp-gunstige-kaffeebohnen-bei-mediamarkt-zb-segafredo-intermezzo-um-1299-eur-364602",
-  "https://www.preisjaeger.at/deals/boss-anett-sm-flap-wallet-schwarz-kleine-damen-geldborse-mit-double-b-monogramm-4-kartenfacher-374030",
-  "https://www.dealabs.com/bons-plans/volant-de-course-et-pedalier-logitech-g923-3479503",
-  "https://www.dealabs.com/bons-plans/reconditionne-corsair-icue-link-titan-360-rx-lcd-3479501",
-  "https://www.dealabs.com/bons-plans/guitare-electrique-vox-apache-rouge-avec-ampli-integre-3479500",
-  "https://www.chollometro.com/ofertas/barbie-signature-muneca-de-coleccion-80o-aniversario-de-mattel-jbj17-2105082",
-  "https://www.chollometro.com/ofertas/gafas-hawkers-desde-1299eur-2105081",
-  "https://www.chollometro.com/ofertas/reebok-split-flex-zapatillas-de-senderismo-tallas-36-37-375-40-2105080",
   "https://www.hotukdeals.com/deals/glen-mens-chunky-knitted-zip-neck-jumper-chestnut-brown-5057344",
   "https://www.hotukdeals.com/deals/workpro-5-in-1-200mm-8-multi-functional-pliers-set-free-cc-5057343",
   "https://www.hotukdeals.com/deals/poc-obex-pure-ski-snowboarding-helmet-pink-5057342",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/mattel-games-dos-segunda-edicion-juego-de-cartas-7-2-6-jugadores-incluye-reglas-especiales-y-carta-comodin-dos-para-toda-la-familia-2105703",
   "https://nl.pepper.com/aanbiedingen/expert-dagdeal-philips-oneup-5000-series-xv511301-elektrische-dweil-incl-extra-dweildoek-bxa010900-430985",
   "https://www.hotukdeals.com/deals/granicell-rechargeable-batteries-with-charger-8-bay-smart-charger-individual-slots-4-aa-2800mah-and-4-aaa-5057700",
-  "https://www.hotukdeals.com/deals/minecraft-nintendo-switch-2-free-cc-5057699"
+  "https://www.hotukdeals.com/deals/minecraft-nintendo-switch-2-free-cc-5057699",
+  "https://www.mydealz.de/deals/cb-adidas-geschenkkarten-mit-16-rabatt-kombinierbar-mit-30-cb-rabatt-bzw-5-extra-rabatt-auf-sale-2890477",
+  "https://www.mydealz.de/deals/quirion-shoop-55eur-cashback-100eur-pramie-fur-neukunden-2890476",
+  "https://www.mydealz.de/deals/shoop-aliexpress-18-cashback-bis-zu-55eur-rabatt-2890475",
+  "https://www.mydealz.de/deals/corporate-benefits-zalando-geschenkkarten-mit-15-rabatt-z-b-100-eur-guthaben-fur-85-eur-auch-auf-sale-artikel-einlosbar-2890474",
+  "https://www.preisjaeger.at/deals/bis-zu-40-auf-whey-proteinpulver-eiweisspulver-etc-auf-prozis-374029",
+  "https://www.dealabs.com/bons-plans/switch-ethernet-ugreen-6-ports-5x-25g-rj45-1x-sfp-10g-vendeur-tiers-3479872",
+  "https://www.dealabs.com/bons-plans/absolum-sur-nintendo-switch-ou-ps5-3479874",
+  "https://www.dealabs.com/bons-plans/jouet-lego-pokemon-72162-chasse-au-tresor-devoli-et-lokhlass-smart-play-via-15eur-sur-la-carte-fidelite-3479873",
+  "https://www.dealabs.com/bons-plans/34-en-cagnotte-fidelite-sur-une-selection-de-petit-electromenager-3479871",
+  "https://nl.pepper.com/aanbiedingen/bolcom-2e-halve-prijs-op-philips-hue-431174",
+  "https://nl.pepper.com/aanbiedingen/win-een-jaarvoorraad-aan-chocolade-van-okono-holland-barrett-431173",
+  "https://www.hotukdeals.com/deals/nivada-grenchen-chronomaster-38mm-full-black-leather-strap-watch-85015a15-5057701"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796596911.8218563,
-  "ebay": 1796597648.137654
+  "ebay": 1796598570.2353652
  },
  "ebay_seen": {
   "187110721591": 139.1,
