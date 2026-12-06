@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-06T18:52:21+00:00"
+   "checked": "2026-12-06T19:25:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-06T18:52:05+00:00"
+   "checked": "2026-12-06T19:25:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-06T18:52:40+00:00"
+   "checked": "2026-12-06T19:26:35+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-06T18:53:35+00:00"
+   "checked": "2026-12-06T19:25:32+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.9,
-   "checked": "2026-12-06T18:53:48+00:00"
+   "checked": "2026-12-06T19:26:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-06T18:52:50+00:00"
+   "checked": "2026-12-06T19:26:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-06T18:53:01+00:00"
+   "checked": "2026-12-06T19:25:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/xbox-controller-5057253",
-  "https://www.hotukdeals.com/deals/lego-star-wars-arc-170-starfighter-75402-5057252",
-  "https://www.mydealz.de/deals/5-nachte-im-sudharz-fur-2-personen-inkl-halbpension-getranke-wellness-fur-444-eur-8880-eurnacht-fur-beide-2890095",
-  "https://www.mydealz.de/deals/muller-filialabholung-emporio-armani-stronger-with-you-100ml-fur-nur-3960eur-oder-mit-cb-3740eur-platz-135-parfums-herren-2890094",
-  "https://www.mydealz.de/deals/enders-explorer-ii-gasgrill-50-mbar-modell-2104-bei-fritz-berger-2890093",
   "https://www.mydealz.de/deals/moritz-moritz-18-teiliges-geschirrset-aus-steinzeug-in-beige-fur-6999-eur-versandkostenfrei-2890092",
   "https://www.mydealz.de/deals/1-volleyball-bundesliga-sv-warnemunde-912-ticket-sitzplatz-2890091",
   "https://www.dealabs.com/bons-plans/vol-allerretour-paris-bva-faro-portugal-du-10-janvier-au-17-janvier-bagage-a-main-inclus-3479420",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/calandre-paco-rabbane-pour-homme-eau-de-toilette-natural-spray-100-ml-2105551",
   "https://www.chollometro.com/ofertas/muvit-io-termostato-inteligente-cableado-y-hub-para-internet-2105555",
   "https://www.chollometro.com/ofertas/vidal-golosinas-bloody-eyes-golosina-rellena-de-gelatina-sabor-fresa-con-forma-de-ojo-sangriento-chuches-halloweensin-gluten-75-u-2105554",
-  "https://www.chollometro.com/ofertas/gorra-mujer-levis-2105553"
+  "https://www.chollometro.com/ofertas/gorra-mujer-levis-2105553",
+  "https://www.dealabs.com/bons-plans/le-calendrier-des-jeux-gratuits-chez-epic-3479762",
+  "https://www.dealabs.com/bons-plans/chaussures-de-randonnee-adidas-terrex-anylander-noir-plusieurs-tailles-disponibles-3479761",
+  "https://nl.pepper.com/aanbiedingen/trelock-ls-290-pulse-line-fietsverlichtingsset-431130",
+  "https://www.hotukdeals.com/deals/helly-hansen-unisex-hh-duffel-bag-2-70l-5057624",
+  "https://www.hotukdeals.com/deals/marshall-bromley-450-party-speaker-400w-40hr-battery-stage-lights-black-5057623"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796583107.1583874,
+  "geizhals": 1796585081.158927,
   "ebay": 1796584764.8055673
  },
  "ebay_seen": {
