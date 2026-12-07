@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T06:57:37+00:00"
+   "checked": "2026-12-07T07:31:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T06:57:47+00:00"
+   "checked": "2026-12-07T07:29:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T06:58:07+00:00"
+   "checked": "2026-12-07T07:29:43+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-07T06:56:42+00:00"
+   "checked": "2026-12-07T07:30:33+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T06:57:06+00:00"
+   "checked": "2026-12-07T07:30:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T06:57:24+00:00"
+   "checked": "2026-12-07T07:31:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-07T06:58:18+00:00"
+   "checked": "2026-12-07T07:30:47+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/nerthus-botella-termica-doble-pared-acero-inoxidable-500-ml-2105342",
-  "https://www.chollometro.com/ofertas/oral-b-pro-expert-blanqueamiento-saludable-dentifrico-blanqueador-12x75-ml-2105341",
-  "https://www.chollometro.com/ofertas/asus-tuf-gaming-a1-carcasa-ssd-usb-c-32-10-gbps-ip68-2105340",
-  "https://www.chollometro.com/ofertas/nuevo-3-anos-de-garantia-100-original-2105339",
-  "https://www.hotukdeals.com/deals/majority-bowfell-dolby-soundbar-bluetooth-refurbished-5057520",
-  "https://www.hotukdeals.com/deals/lg-43nu900b6laaek-5057519",
-  "https://www.hotukdeals.com/deals/aeg-7000-sensidry-heat-pump-8-kg-tumble-dryer-tr718ae4b-5057518",
-  "https://www.hotukdeals.com/deals/like-a-dragon-pirate-yakuza-in-hawaii-pc-steam-steam-deck-sold-by-pardis-game-w-code-5057517",
-  "https://www.mydealz.de/deals/beko-bbis17300bcs-einbau-backofen-72-l-12-programme-eek-a-katalytische-ruckwand-softclose-teleskop-auszug-touch-display-2889661",
-  "https://www.mydealz.de/deals/brugge-belgien-mit-dem-bus-zum-wintergloed-fur-1-eur-hin-und-zuruck-statt-6-eur-an-silvester-gratis-2890316",
-  "https://www.mydealz.de/deals/pagopace-bezahlringe-mit-bis-zu-50eur-rabatt-2890315",
   "https://www.mydealz.de/deals/kaufland-becks-pilsgold-2005-od-24033-2890314",
   "https://www.dealabs.com/bons-plans/bus-transcom-gratuits-les-samedis-12-et-19-decembre-grand-cognac-16-3479652",
   "https://www.dealabs.com/bons-plans/the-north-face-borealis-sling-3479651",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/chaqueta-aislante-de-senderismo-salomon-outline-2105990",
   "https://nl.pepper.com/kortingscode/aantal-soorten-finess-verf-midden-segment-in-de-aanbieding-431204",
   "https://nl.pepper.com/aanbiedingen/apple-watch-series-11-smartwatch-46-mm-gps-gitzwart-aluminium-at-amazon-431203",
-  "https://www.hotukdeals.com/deals/apple-macbook-pro-2025-142in-m5-16gb-1tb-space-black-24gb-1tb-ps1699-free-cc-selected-stores-5057861"
+  "https://www.hotukdeals.com/deals/apple-macbook-pro-2025-142in-m5-16gb-1tb-space-black-24gb-1tb-ps1699-free-cc-selected-stores-5057861",
+  "https://www.mydealz.de/deals/flip-7-899eur-kartenspiel-von-kosmos-amazon-prime-muller-online-abholen-2890590",
+  "https://www.mydealz.de/deals/gq-abo-6-ausgaben-fur-690-eur-2848589",
+  "https://www.preisjaeger.at/deals/hoverair-aqua-drohne-standard-combo-orangeschwarz-bestpreis-374053",
+  "https://www.dealabs.com/bons-plans/tenda-switch-ethernet-25gbps-5-ports-switch-25-gigabit-unmanaged-3479999",
+  "https://www.dealabs.com/bons-plans/iniu-10000mah-batterie-externe-mini-45w-charge-rapide-voyage-power-bank-3479998",
+  "https://www.dealabs.com/bons-plans/aspirateur-laveur-nettoyeur-vapeur-sans-fil-roborock-f25-steam-25kpa-3479994",
+  "https://www.dealabs.com/bons-plans/lego-architecture-architecture-tower-bridge-21067-lego-3479996",
+  "https://nl.pepper.com/aanbiedingen/skechers-uno-stand-on-air-sneakers-heren-at-amazon-431205",
+  "https://www.hotukdeals.com/deals/hisense-65u8qtuk-65-inch-mini-led-hd-smart-tv-5-year-warranty-412ch-90w-dolby-vision-iq-discount-at-checkout-5057865",
+  "https://www.hotukdeals.com/deals/logitech-g-g502-hero-wired-gaming-mouse-hero-25k-sensor-black-5057863",
+  "https://www.hotukdeals.com/deals/panda-memory-foam-bamboo-mattress-topper-single-at-costco-5057862"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796626586.4202611,
+  "geizhals": 1796628562.7470295,
   "ebay": 1796628237.190918
  },
  "ebay_seen": {
