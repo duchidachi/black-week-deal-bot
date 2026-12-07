@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/titan-quest-ultimate-edition-2890223",
-  "https://www.dealabs.com/bons-plans/sac-a-dos-de-trekking-homme-5010l-mt900-symbium-simond-3479541",
   "https://www.dealabs.com/bons-plans/panier-basket-b700-3479540",
   "https://www.chollometro.com/ofertas/pucci-pups-adopta-un-cachorro-3-perritos-de-peluche-cama-cocker-spaniel-boston-terrier-beagle-2105184",
   "https://www.hotukdeals.com/deals/mixer-tilt-head-47l-artisan-monochrome-white-5057404",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/westmark-salatschleuder-fortuna-5-l-o-26-cm-bpa-frei-amazon-prime-2890524",
   "https://www.dealabs.com/bons-plans/boss-bottled-bottled-aftershave-lotion-for-men-100ml-3479921",
   "https://www.dealabs.com/bons-plans/hugo-boss-boss-bottled-parfum-200ml-3479920",
-  "https://www.hotukdeals.com/deals/marshall-speakers-headphones-sale-at-argos-up-to-44-off-prices-from-ps6999-5057757"
+  "https://www.hotukdeals.com/deals/marshall-speakers-headphones-sale-at-argos-up-to-44-off-prices-from-ps6999-5057757",
+  "https://www.dealabs.com/bons-plans/new-balance-chaussure-de-trail-running-homme-new-balance-fresh-foam-x-garoe-v2-gris-bleu-3479923",
+  "https://www.dealabs.com/bons-plans/enceintes-bluetooth-edifier-r1010bt-noir-vendues-par-paire-3479922"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796606768.8260286,
-  "ebay": 1796607494.0958695
+  "ebay": 1796608415.3995728
  },
  "ebay_seen": {
   "187110721591": 139.1,
