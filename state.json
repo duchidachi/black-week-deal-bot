@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ravensburger-puzzle-1500-piezas-pokemon-classics-2105273",
-  "https://www.hotukdeals.com/deals/lego-speed-champions-77255-lightning-mcqueen-get-a-ps10-voucher-to-redeem-off-your-next-eligible-purchase-of-ps50-or-more-free-cc-5057471",
-  "https://www.hotukdeals.com/deals/boss-bottled-elixir-parfum-intense-100ml-with-voucher-ps54-ps48-with-ss-5057470",
-  "https://www.hotukdeals.com/deals/iptv-smart-player-pro-android-app-5057466",
-  "https://www.hotukdeals.com/deals/cs-virgin-wood-pulp-toilet-tissue-3-ply-140g-10-rolls-soft-durable-family-economical-pack-5057465",
-  "https://www.mydealz.de/deals/ikea-ludwigsburg-strala-schneemann-standleuchte-2890284",
-  "https://www.preisjaeger.at/deals/doppelte-punkte-bei-mediamarkt-bei-online-bestellen-und-in-der-filiale-abholen-374020",
-  "https://www.dealabs.com/bons-plans/imprimante-bambulab-p1s-combi-3479612",
-  "https://www.dealabs.com/bons-plans/dark-souls-remastered-3479609",
-  "https://www.dealabs.com/bons-plans/tic-tac-boom-junior-3479607",
-  "https://www.chollometro.com/ofertas/logitech-g-pro-x-auriculares-gaming-con-microfono-para-pcpsxbox-2105280",
-  "https://www.chollometro.com/ofertas/adidas-handball-spezial-para-hombre-en-beige-exterior-de-piel-2105279",
-  "https://www.chollometro.com/ofertas/x-2-paquetes-de-krit-finas-al-punto-de-sal-x-2-150g-2105278",
-  "https://www.mydealz.de/deals/kia-ev9-air-761-kwh-218ps-385ps-508ps-rwd-o-awd-998-kwh-auch-black-edition-earth-gt-line-oder-gt-dt-neuwagen-forderfahig-2890286",
   "https://www.mydealz.de/deals/perfectdraft-pro-black-zapfanlage-mit-leffe-blonde-fass-und-perfectdraft-glasern-2890283",
   "https://www.dealabs.com/bons-plans/veste-blouson-a-capuche-jack-jones-divers-coloris-tailles-xs-au-xxl-3479610",
   "https://www.chollometro.com/ofertas/apple-watch-ultra-2-gps-cellular-49-mm-titanio-negro-reacondicionado-2105284",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/mercusys-mw300re-amplificador-senal-wifi-repetidor-wifi-300mbps-3-antenas-2105951",
   "https://www.hotukdeals.com/deals/dreo-20-db-silent-standing-fan-42-5057819",
   "https://www.hotukdeals.com/deals/halfords-essentials-camping-bed-free-cc-5057818",
-  "https://www.hotukdeals.com/deals/wrigleys-extra-chewing-gum-spearmint-flavour-46-pieces-sugar-free-chewing-gum-ss-ps162ps153-5057817"
+  "https://www.hotukdeals.com/deals/wrigleys-extra-chewing-gum-spearmint-flavour-46-pieces-sugar-free-chewing-gum-ss-ps162ps153-5057817",
+  "https://www.mydealz.de/deals/prime-severin-hm-3820-handmixer-300-w-5-stufen-turbo-2-ruhrbesen-2-knethaken-aus-edelstahl-weiss-2890568",
+  "https://www.mydealz.de/deals/mcdonalds-adventskalender-cafe-small-espresso-small-oder-capuccino-small-bei-mobiler-bestellung-gratis-2890567",
+  "https://www.dealabs.com/bons-plans/vol-allerretour-lyon-porto-portugal-du-07-mai-au-14-mai-bagage-a-main-inclus-3479940",
+  "https://www.dealabs.com/bons-plans/montre-automatique-orient-sun-moon-ra-ak0803y30b-41mm-3479965",
+  "https://www.dealabs.com/bons-plans/samsung-43m70h-tv-mini-led-2026-43-4k-smart-tv-3476500",
+  "https://www.dealabs.com/bons-plans/amazon-basics-chargeur-mural-usb-c-nano-gan-a-chargement-rapide-120w-3-ports-pour-ordinateurs-portables-tablettes-et-telephones-noir-3479964",
+  "https://www.dealabs.com/bons-plans/casque-edifier-w830nb-reduction-active-du-bruit-vendeur-tiers-3479963",
+  "https://www.dealabs.com/bons-plans/cult-of-the-lamb-unholy-edition-dlc-woolhaven-a-1149eur-sur-nintendo-switch-dematerialise-eshop-3479962",
+  "https://nl.pepper.com/aanbiedingen/31387-lego-creator-klassiek-piratenschip-431195",
+  "https://nl.pepper.com/aanbiedingen/goede-champagne-veuve-durant-van-lanson-voor-weinig-431194",
+  "https://www.hotukdeals.com/deals/montblanc-legend-red-eau-de-parfum-200ml-5057823",
+  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-ultimate-edition-upgrade-xbox-series-xs-dlc-uk-key-5057822",
+  "https://www.hotukdeals.com/deals/medicube-booster-pro-x-2-5057821",
+  "https://www.hotukdeals.com/deals/oreo-mini-vanilla-sandwich-biscuits-snack-114g-5057820"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796624593.302612,
-  "ebay": 1796624276.1172347
+  "ebay": 1796625341.8364344
  },
  "ebay_seen": {
   "187110721591": 139.1,
