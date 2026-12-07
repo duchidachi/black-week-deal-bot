@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/20-off-dining-out-ps20-to-ps200-egift-card-ps20-to-ps200-physical-gift-card-ps30-to-ps100-5057904",
-  "https://www.hotukdeals.com/deals/amazon-basics-magnetic-dry-erase-board-plasticaluminium-frame-white-216-cm-x-28-cm-5057903",
-  "https://www.hotukdeals.com/deals/ps15-amazon-reward-with-ps100-one4all-exchange-gift-card-5057902",
-  "https://www.hotukdeals.com/deals/aselected-claw-hammer-set-2-pcs-025-kg-and-075kg-heavy-duty-5057901",
-  "https://www.hotukdeals.com/deals/odeon-limitless-plus-egift-card-5057900",
-  "https://www.hotukdeals.com/deals/shark-powerdetect-pet-cordless-vacuum-ip1251uk-70-min-runtime-5-yr-guarantee-ps9999-ps30-delivery-free-collection-5057899",
-  "https://www.hotukdeals.com/deals/birkenstock-arizona-black-size-35-5-55-75-5057898",
-  "https://www.hotukdeals.com/deals/gift-cards-15-off-uber-uber-eats-netflix-hm-just-eat-deliveroo-one4all-restaurant-hotels-meta-5057897",
-  "https://www.hotukdeals.com/deals/no-gravity-games-christmas-giveaway-starting-7th-december-5053201",
-  "https://www.hotukdeals.com/deals/crocs-crocband-clog-adult-unisex-5057896",
-  "https://www.hotukdeals.com/deals/easysmx-wireless-game-controller-anti-drift-enhanced-pc-controllerdual-mode-triggers1000hzrgbbluetooth-pc-gamepadswitchiosandroid-5057895",
   "https://www.mydealz.de/deals/paladone-princess-peach-thermoeffekt-tasse-300-ml-motivwechsel-bei-heissen-getranken-offiziell-lizenziert-rosa-nintendo-fanbecher-prime-2873841",
   "https://www.mydealz.de/deals/lidl-jagermeister-mit-gratis-bommelmutze-oder-schneller-brille-geschenkset-2890618",
   "https://www.mydealz.de/deals/amazon-prime-sparabo-amando-perez-endless-summer-eau-de-parfum-50ml-sommerduft-unisex-12-parfumol-2890617",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/batman-1989-batman-returns-1992-4k-digital-dolby-atmos-vision-5058325",
   "https://www.hotukdeals.com/deals/10kg-cast-iron-weight-plates-for-1-bar-with-grip-handles-5058324",
   "https://www.hotukdeals.com/deals/handheld-vacuum-cleaner-cordless-27000pa-car-vacuum-cleaner4-in-1-powerful-suction-5058323",
-  "https://www.hotukdeals.com/deals/the-lord-of-the-rings-the-motion-picture-trilogy-extended-editions-4k-digital-5058322"
+  "https://www.hotukdeals.com/deals/the-lord-of-the-rings-the-motion-picture-trilogy-extended-editions-4k-digital-5058322",
+  "https://www.mydealz.de/deals/iphone-17-pro-max-cosmic-orange-256-gb-esim-zustand-premium-12-monate-garantie-2871924",
+  "https://www.dealabs.com/bons-plans/parkside-set-de-forets-et-burins-11-pieces-ou-set-de-forets-5-pieces-pgbs-2-b2-sds-plus-lidl-sannois-local-3480350",
+  "https://www.dealabs.com/bons-plans/msi-forge-gm340-wireless-black-souris-optique-sans-filfilaire-12kdpi-1000hz1ms-6-boutons-batterie-82h-rgb-57g-24-ghzbtusb-20-3480347",
+  "https://www.dealabs.com/bons-plans/lampe-figure-champignon-super-mario-brothers-marchandise-collectible-officielle-avec-sons-3480345",
+  "https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-fit-5-pro-originale-3480349",
+  "https://www.dealabs.com/bons-plans/nordvpn-rembourse-a-100-pour-toute-premiere-souscription-a-un-abonnement-nordvpn-via-widilo-3480348",
+  "https://www.dealabs.com/bons-plans/wolfang-camera-solaire-dexterieur-1080p-ptz-wifi-360-24-g-uniquement-detection-de-mouvement-pir-vision-nocturne-couleur-ip65-3480341",
+  "https://www.chollometro.com/ofertas/recopilacion-under-armour-en-prive-by-zalando-sudaderas-chaquetas-camisetas-y-zapatillas-hasta-78-desde-1250-eur-2106594",
+  "https://www.chollometro.com/ofertas/samsung-q600h-barra-de-sonido-312ch-dolby-atmos-2026-2106593",
+  "https://www.chollometro.com/ofertas/6-tabletas-milka-mmmax-2106591",
+  "https://www.chollometro.com/ofertas/simba-muneca-steffi-love-hair-beads-29-cm-2106590"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796650325.8794622,
-  "ebay": 1796650009.2865112
+  "ebay": 1796651063.764912
  },
  "ebay_seen": {
   "187110721591": 139.1,
