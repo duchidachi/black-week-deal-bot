@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lumibricksfunwhole-f9069-underground-dance-battle-429-klemmbausteine-gobricks-integrierte-led-beleuchtung-2890625",
-  "https://www.mydealz.de/gutscheine/5-eur-enbw-ladeguthaben-nur-mit-vorteilstarif-uber-mobility-2890624",
-  "https://www.mydealz.de/deals/prime-sonoff-zigbee-30-usb-dongle-plus-zbdongle-p-home-assistant-zigbee2mqtt-zha-iobroker-cc2652p-2890623",
-  "https://www.mydealz.de/deals/aliexpress-xiaomi-kompakter-heizlufter-eu-stecker-versand-aus-polen-fur-3167-eur-eff-2502-eur-mit-topcashback-2884749",
-  "https://www.dealabs.com/bons-plans/baseus-station-daccueil-4k-at-120-hz-stations-daccueil-9-en-1-2-hdmi-double-ecran-3480054",
-  "https://www.dealabs.com/bons-plans/selection-de-montres-automatiques-hamilton-homme-en-promotion-ex-hamilton-khaki-field-expedition-h70315540-3480056",
-  "https://www.dealabs.com/bons-plans/baseus-enerfill-chargeur-usb-c-70w-chargeur-rapide-gan6-a-3-ports-3480055",
-  "https://www.dealabs.com/bons-plans/chargeur-usb-c-anker-45w-avec-ecran-intelligent-recharge-rapide-reconnaissance-intelligente-vendeur-tiers-3480050",
-  "https://www.dealabs.com/bons-plans/coque-spigen-samsung-galaxy-s26-noire-2-verres-trempes-3480053",
-  "https://www.chollometro.com/ofertas/sony-wh-ch730n-auriculares-inalambricos-con-cancelacion-de-ruido-2106086",
-  "https://www.chollometro.com/ofertas/mueble-para-tv-de-hasta-55-pulgadas-madera-de-ingenieria-espressoblack-classic-tube-1834w-x-58h-x-396d-cm-2106084",
-  "https://www.chollometro.com/ofertas/amazon-essentials-pantalones-chinos-elasticos-con-parte-delantera-lisa-corte-clasico-varios-colores-y-todas-las-tallas-2106085",
-  "https://www.chollometro.com/ofertas/amazon-echo-spot-despertador-inteligente-con-sonido-de-calidad-blanco-con-acceso-anticipado-a-alexa-2106083",
   "https://www.chollometro.com/ofertas/puzzle-super-mario-happy-holidays-1000-piezas-2106080",
   "https://www.chollometro.com/ofertas/dickies-chaqueta-lifestyle-gen-hybrid-en-gris-por-2999eur-2106079",
   "https://www.chollometro.com/ofertas/secadora-bomba-de-calor-infiniton-8-kg-16-programas-clase-d-blanca-sd-bc8dwn-2106078",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/laagste-prijs-ooit-alienware-aw2725qf-monitor-686-cm-27-3840-x-2160-pixels-4k-ultra-hd-lcd-zwart-431288",
   "https://www.hotukdeals.com/deals/star-wars-24-day-sock-advent-calendar-12-pairs-5058335",
   "https://www.hotukdeals.com/deals/lego-star-wars-the-razor-crest-75447-5058334",
-  "https://www.hotukdeals.com/deals/gigabyte-p750bs-80-plus-bronze-non-modular-750w-power-supply-unit-flat-cables-3-year-warranty-5058333"
+  "https://www.hotukdeals.com/deals/gigabyte-p750bs-80-plus-bronze-non-modular-750w-power-supply-unit-flat-cables-3-year-warranty-5058333",
+  "https://www.mydealz.de/deals/bestpreis-apple-airpods-5-mit-wireless-charging-case-fur-12648eur-inkl-gebuhren-at-mediamarkt-uber-lieferando-2890931",
+  "https://www.mydealz.de/deals/peaq-ptv-32h-5026c-led-fernseher-32-zoll-81-cm-hd-2x-hdmi-usb-dvb-ct2s2-vesa-200x200-2-jahre-garantie-mediamarktsaturn-2890932",
+  "https://www.mydealz.de/deals/bambu-lab-p2s-combo-2890929",
+  "https://www.mydealz.de/deals/apple-store-itunes-guthaben-de-150-eur-fur-12708-eur-1528-rabatt-inkl-gebuhren-mit-klarna-und-code-2890930",
+  "https://www.preisjaeger.at/deals/playmobil-sky-trails-starter-kit-71969-kugelbahn-fur-tisch-bett-und-fensterbank-uber-100-teile-ab-7-jahren-374060",
+  "https://www.preisjaeger.at/deals/penny-5eur-fur-250-os-374059",
+  "https://www.dealabs.com/bons-plans/carte-mere-asus-prime-x870-p-pcie-50-usb4-atx-am5-3480365",
+  "https://www.dealabs.com/bons-plans/via-cagnotte-champagne-charles-lafitte-brit-belle-cuvee-3480364",
+  "https://www.dealabs.com/bons-plans/30-credites-sur-la-carte-sourire-sur-les-ampoules-osram-3480362",
+  "https://www.chollometro.com/ofertas/abrigo-de-invierno-karl-lagerfeld-negro-por-105-eur-pvp-429-eur-en-prive-by-zalando-2106620",
+  "https://www.chollometro.com/ofertas/iniu-pack-de-2-cables-usb-c-a-usb-c-de-240-w-pd-2-m-2106619",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-watch-7-44mm-lte-sm-l315-smartwatch-green-silver-used-excellent-redrock-uk-uk-mainland-with-code-5058337",
+  "https://www.hotukdeals.com/deals/mario-kart-world-nintendo-switch-2-5058336"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796650325.8794622,
-  "ebay": 1796651063.764912
+  "ebay": 1796651988.5005245
  },
  "ebay_seen": {
   "187110721591": 139.1,
