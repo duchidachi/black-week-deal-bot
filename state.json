@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T16:52:16+00:00"
+   "checked": "2026-12-07T17:24:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T16:51:59+00:00"
+   "checked": "2026-12-07T17:23:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T16:50:49+00:00"
+   "checked": "2026-12-07T17:24:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-07T16:50:30+00:00"
+   "checked": "2026-12-07T17:25:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T16:51:10+00:00"
+   "checked": "2026-12-07T17:24:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T16:51:22+00:00"
+   "checked": "2026-12-07T17:24:08+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-07T16:51:39+00:00"
+   "checked": "2026-12-07T17:23:41+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sofirn-q8-plus-taschenlampe-inkl-3-21700-akkus-16000-lumen-6-cree-xhp50b-554-m-reichweite-anduril-20-powerbank-funktion-ip68-2890752",
-  "https://www.mydealz.de/deals/hasbro-trivial-pursuit-classic-edition-quiz-brettspiel-mit-2400-fragen-6-wissensbereiche-400-karten-2-6-spieler-ab-16-jahren-prime-2889752",
-  "https://www.mydealz.de/deals/hitster-platinum-edition-mit-lautsprecher-4995eur-inkl-versand-premium-partyspiel-mit-500-songs-fur-erwachsene-amazon-2890751",
-  "https://www.mydealz.de/deals/fly-future-lab-hub-bausteine-set-2574-teile-retro-futuristische-stadtstation-mit-raumschiff-bwr108-2890750",
-  "https://www.mydealz.de/deals/personalisiert-mediamarkt-onlineoffline-google-pixel-11-256gb-eff-549eur-mit-100eur-gutschein-150eur-trade-in-2890749",
-  "https://www.mydealz.de/deals/wltoys-16101-116-4wd-offroad-rc-buggy-rot-schwarz-mit-zwei-akkus-bis-zu-50-kmh-led-scheinwerfer-metall-stossdampfer-de-versand-2890748",
-  "https://www.dealabs.com/bons-plans/landau-pour-poupon-corolle-cybex-priam-3480187",
-  "https://www.dealabs.com/bons-plans/selection-darticles-lacoste-et-ralph-lauren-en-promotion-ex-t-shirt-ajuste-lacoste-100-coton-blanc-du-s-au-xxl-3480186",
-  "https://www.dealabs.com/bons-plans/smartphone-pliable-686-xiaomi-mix-flip-12-512-go-snapdragon-8-gen-3-leica-50mp-3480182",
-  "https://www.dealabs.com/bons-plans/ssd-interne-2to-7300-mbs-pcie-40-x4-m2-2280-nvme-tlc-3d-3480185",
-  "https://www.dealabs.com/bons-plans/raquette-de-padel-nox-at10-genius-12k-alum-xtrem-edition-speciale-italie-agustin-tapia-3480183",
-  "https://www.chollometro.com/ofertas/hidrolimpiadora-einhell-tc-hp-1334-2106317",
-  "https://nl.pepper.com/aanbiedingen/lego-101-dalmatiers-puppy-43269-laagte-prijs-ooit-52-korting-op-lego-adviesprijs-at-dreamland-431262",
-  "https://nl.pepper.com/aanbiedingen/amd-ryzen-7-9800x3d-processor-8-cores-52-ghz-prijs-na-klarna-korting-at-aliexpress-gratis-verzending-vanuit-frankrijk-431261",
-  "https://www.hotukdeals.com/deals/braun-silk-epil-series-9-9-041-epilator-5058092",
-  "https://www.hotukdeals.com/deals/redmi-17-smartphone-4128gb-oak-green-7500mah-battery-45w-charging-5058091",
-  "https://www.hotukdeals.com/deals/dyson-airstrait-hair-straightener-nickel-copper-strawberry-bronze-blush-pink-wcode-5058090",
-  "https://www.hotukdeals.com/deals/merrell-mens-vapor-glove-7-sneaker-5058089",
   "https://www.hotukdeals.com/deals/middle-earth-extended-editions-the-hobbit-the-lord-of-the-rings-6-film-collection-4k-uhd-to-buy-prime-video-5058088",
   "https://www.hotukdeals.com/vouchers/30-off-cineworld-unlimited-12-month-membership-w-unique-code-new-members-further-15-off-w-gift-cards-5058087",
   "https://www.hotukdeals.com/deals/ecoflow-stream-5000-balcony-solar-battery-storage-free-next-day-delivery-5058086",
@@ -1558,7 +1540,25 @@
   "https://www.chollometro.com/ofertas/gigabyte-h810m-s2h-gen5-placa-base-cpus-intel-core-ultra-serie-2-hasta-6400-mhz-ddr5-1-m2-pcie-40-lan-1-gbe-usb-32-gen-1-2106876",
   "https://nl.pepper.com/aanbiedingen/android-ios-pictogrid-premium-levenslang-gratis-japanse-puzzels-in-picross-stijl-431319",
   "https://www.hotukdeals.com/deals/brooklyn-camping-chair-with-thermal-bag-wireless-speaker-green-black-free-cc-5058500",
-  "https://www.hotukdeals.com/deals/sistema-klip-it-plus-leakproof-food-storage-containers-22l-airtight-stackable-3-count-5058498"
+  "https://www.hotukdeals.com/deals/sistema-klip-it-plus-leakproof-food-storage-containers-22l-airtight-stackable-3-count-5058498",
+  "https://www.mydealz.de/deals/playmobil-christmas-weihnachtskugel-klassik-mit-weihnachtsmann-72224-prime-2891057",
+  "https://www.mydealz.de/deals/bosch-hochdruckreiniger-easyaquatak-110-prime-2889176",
+  "https://www.mydealz.de/deals/brennenstuhl-eco-line-steckdosenleiste-6-fach-prime-2891056",
+  "https://www.mydealz.de/deals/auto-abo-byd-seal-excellence-awd-530-ps-825-kwh-20000km-12-monate-fur-579eurmtl-alles-inklusive-ausser-strom-2891055",
+  "https://www.mydealz.de/deals/listerine-cool-mint-intensiv-mundspulung-500-ml-prime-spar-abo-2854126",
+  "https://www.preisjaeger.at/deals/lego-city-60509-hafenguterzug-mit-kran-und-lkw-374101",
+  "https://www.dealabs.com/bons-plans/date-de-sortie-prevue-04032027-nintendo-kirby-and-the-world-beyond-nintendo-switch-2-3480496",
+  "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3480495",
+  "https://www.chollometro.com/ofertas/lego-botanicals-lirio-de-la-paz-11504-2106885",
+  "https://www.chollometro.com/ofertas/adidas-uefa-champions-league-2627-real-madrid-club-2106884",
+  "https://www.chollometro.com/ofertas/destino-roma-3-noches-con-desayunos-en-h10-roma-citta-de-4-2-personas-incluidas-2106883",
+  "https://www.chollometro.com/ofertas/agenda-escolar-stitch-y-angel-20262027-de-grupo-erik-dia-por-pagina-tapa-dura-y-pegatinas-2106881",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-reloj-de-cuarzo-con-doble-husos-horarios-para-hombre-con-correa-de-acero-inoxidable-o-de-cuero-2106880",
+  "https://www.chollometro.com/ofertas/jbl-endurance-pace-auriculares-deportivos-open-ear-negrogris-2106879",
+  "https://www.chollometro.com/ofertas/barra-sonido-samsung-q990h-1114ch-dolby-atmos-2026-2106878",
+  "https://nl.pepper.com/aanbiedingen/amazon-echo-show-8-met-52-korting-431320",
+  "https://www.hotukdeals.com/deals/2-night-krakow-spa-hotel-escape-inc-flights-kubus-hotel-2-adults-ps139pp-luton-flights-select-dates-eg-24-feb-2027-5058502",
+  "https://www.hotukdeals.com/deals/high-on-life-nintendo-switch-2-edition-5058501"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796662198.1432128,
+  "geizhals": 1796664189.8779075,
   "ebay": 1796663874.2568374
  },
  "ebay_seen": {
