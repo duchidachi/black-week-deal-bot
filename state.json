@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T06:25:32+00:00"
+   "checked": "2026-12-07T06:57:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T06:24:10+00:00"
+   "checked": "2026-12-07T06:57:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T06:24:54+00:00"
+   "checked": "2026-12-07T06:58:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-07T06:25:14+00:00"
+   "checked": "2026-12-07T06:56:42+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T06:24:37+00:00"
+   "checked": "2026-12-07T06:57:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T06:23:51+00:00"
+   "checked": "2026-12-07T06:57:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-07T06:23:31+00:00"
+   "checked": "2026-12-07T06:58:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lego-fortnite-klombo-figure-building-toy-77077-w-code-free-cc-5057483",
-  "https://www.mydealz.de/deals/aldi-sud-activ-energy-50-st-alkaline-batterien-749eur-oder-8-st-wiederaufladbare-batterien-799eur-aa-bzw-aaa-015eurst-bzw-1eurst-2890290",
-  "https://www.dealabs.com/bons-plans/25eur-par-tranche-de-100eur-sur-tout-le-magasin-dont-consoles-jv-lego-tv-ordinateur-manege-a-bijouxetc-hors-livre-et-carte-cadeaux-3479627",
-  "https://www.dealabs.com/bons-plans/galaxy-s25-12-256go-3479625",
-  "https://www.dealabs.com/bons-plans/lot-de-2-pantalons-jack-jones-coupe-slim-beige-et-bleu-tailles-27-au-36-3479621",
-  "https://www.chollometro.com/ofertas/megarecopilacion-funkos-3x2-2105303",
-  "https://www.chollometro.com/ofertas/repetidor-wifi-ac1200-amplificador-senal-wifi-repetidor-de-doble-banda-5-ghz-y-24-ghz-con-4-antenas-externas-2105301",
-  "https://www.mydealz.de/deals/amd-radeon-asus-9060-xt-16gb-prime-2890292",
-  "https://www.hotukdeals.com/deals/96-percent-off-5057490",
-  "https://www.hotukdeals.com/deals/rac-breakdown-cover-with-roadside-assistance-national-recovery-1-year-plus-ps7125-quidco-cashback-5057484",
-  "https://www.hotukdeals.com/deals/300-mbps-full-fibre-broadband-double-the-speed-of-150mbps-price-5057488",
-  "https://www.hotukdeals.com/deals/10-pairs-amazon-essentials-mens-performance-cotton-cushioned-breathable-athletic-no-show-sports-socks-7-11-white-5057487",
-  "https://www.chollometro.com/ofertas/quiksilver-modern-wave-denim-pant-jeans-hombre-2105308",
-  "https://www.chollometro.com/ofertas/colgate-triple-accion-xtra-fresh-pasta-de-dientes-pack-12x75-ml-2105307",
-  "https://www.chollometro.com/ofertas/philips-sonicare-serie-4100-cepillo-dental-sonico-con-sensor-de-presion-4-ajustes-de-cepillado-easystart-smartimer-21-dias-estuche-2105306",
-  "https://www.hotukdeals.com/deals/the-pink-stuff-miracle-cleaning-paste-200g-squeezable-all-purpose-cleaner-5057494",
   "https://www.hotukdeals.com/deals/94-percent-off-5057493",
   "https://www.hotukdeals.com/deals/lego-technic-nasa-artemis-space-launch-system-rocket-42221-free-cc-5057492",
   "https://www.mydealz.de/deals/nintendo-eshop-lonely-mountains-downhill-599eur-nintendo-switch-jpn-379eur-2890294",
@@ -1558,7 +1542,23 @@
   "https://www.dealabs.com/bons-plans/iscooter-dx6pro-trottinette-electrique-pour-adultes-batterie-52-v-20-ah-autonomie-de-100-km-pneus-tout-terrain-17-pouces-3479969",
   "https://www.hotukdeals.com/deals/mens-dkny-giants-available-in-black-white-grey-olive-charcoal-navy-5057839",
   "https://www.hotukdeals.com/deals/forge-steel-mixed-multi-bit-screwdriver-set-23-pieces-free-cc-5057838",
-  "https://www.hotukdeals.com/deals/samsung-mx-st50fxu-tower-party-speaker-240-watts-automatic-discount-at-checkout-5057837"
+  "https://www.hotukdeals.com/deals/samsung-mx-st50fxu-tower-party-speaker-240-watts-automatic-discount-at-checkout-5057837",
+  "https://www.mydealz.de/deals/fahrrad-helm-giant-roost-mips-2-farben365gs-und-l-2890579",
+  "https://www.mydealz.de/deals/remington-glatteisen-proluxe-s9100-2890578",
+  "https://www.mydealz.de/deals/kesper-tranchierbrett-mit-saftrille-akazienholz-32-x-21-cm-28180-prime-2890576",
+  "https://www.dealabs.com/bons-plans/ugreen-25g-adaptateur-usb-30-vers-rj45-ethernet-2500-mbps-lan-3479957",
+  "https://www.dealabs.com/bons-plans/aspirateur-laveur-roborock-f25-gt-gen2-set-20000-pa-autonettoyage-90c-inclinaison-180-vendeur-roborock-3479972",
+  "https://www.dealabs.com/bons-plans/imprimante-thermique-portable-orgsta-t003-bluetoothusb-batterie-2-200-mah-vendeur-tiers-3479970",
+  "https://www.dealabs.com/bons-plans/tv-65-hisense-65u7s-pro-dalle-mat-anti-reflet-qled-164-cm-2026-via-odr-de-200eur-3479971",
+  "https://nl.pepper.com/aanbiedingen/gratis-bij-jumbo-met-tikkie-431198",
+  "https://nl.pepper.com/aanbiedingen/goedekope-decoupeerzaag-bij-cranenbroek-431197",
+  "https://www.hotukdeals.com/deals/stanley-0-90-949-adjustable-bi-material-wrench-250mm-free-cc-5057846",
+  "https://www.hotukdeals.com/deals/morrisons-morecard-selected-accounts-save-ps2-when-you-spend-ps10-on-frozen-food-in-store-walsall-5057845",
+  "https://www.hotukdeals.com/deals/lego-icons-star-trek-uss-enterprise-ncc-1701-d-10356-5057844",
+  "https://www.hotukdeals.com/deals/baseus-65w-usb-c-charger-plug-uk-macbook-charger-pps-3-port-fast-charging-compact-gan-usb-c-charger-baseus-brand-store-fba-5057843",
+  "https://www.hotukdeals.com/deals/lego-star-wars-death-star-75419-5057842",
+  "https://www.hotukdeals.com/deals/3-mo-ths-free-broadband-with-hyperoptic-location-specific-via-the-gym-group-app-5057841",
+  "https://www.hotukdeals.com/deals/30-off-all-coca-cola-products-lidl-advent-calendar-offer-monday-0712-5057840"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796624593.302612,
+  "geizhals": 1796626586.4202611,
   "ebay": 1796626269.1788034
  },
  "ebay_seen": {
