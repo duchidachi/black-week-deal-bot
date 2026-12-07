@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T17:24:26+00:00"
+   "checked": "2026-12-07T17:56:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T17:23:30+00:00"
+   "checked": "2026-12-07T17:56:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T17:24:36+00:00"
+   "checked": "2026-12-07T17:57:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,53 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-07T17:25:10+00:00"
+   "checked": "2026-12-07T17:56:53+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T17:24:54+00:00"
+   "checked": "2026-12-07T17:57:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T17:24:08+00:00"
+   "checked": "2026-12-07T17:57:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-07T17:23:41+00:00"
+   "checked": "2026-12-07T17:57:22+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/mens-5-pack-t-shirts-with-code-8-styles-available-size-s-xxl-5058122",
-  "https://www.hotukdeals.com/deals/lego-pokemon-smart-play-eevee-and-laprass-treasure-hunt-72162-5058121",
-  "https://www.hotukdeals.com/deals/sanctuary-spa-signature-bodycare-duo-gift-set-body-wash-150ml-exfoliating-body-scrub-100ml-jasmine-grapefruit-vanilla-fragrance-5058120",
-  "https://www.hotukdeals.com/deals/anker-soundcore-p30i-adaptive-noise-cancelling-wireless-earbuds-5058119",
-  "https://www.hotukdeals.com/deals/songmics-jewellery-box-glass-top-organiser-3-layer-24-x-16-x-125-cm-earring-and-necklace-storage-cream-tan-5058118",
-  "https://www.hotukdeals.com/deals/amazon-basics-fast-charging-usb-c-nano-gan-wall-charger-65w-2-port-for-laptops-tablets-phones-black-5058117",
-  "https://www.hotukdeals.com/deals/mens-dkny-giants-5058116",
-  "https://www.hotukdeals.com/deals/logitech-g432-wired-gaming-headset-5058115",
-  "https://www.hotukdeals.com/deals/odeon-limitless-plus-egift-card-uk-redemption-delivered-by-email-or-sms-a-year-of-limitless-movies-at-odeon-5058114",
-  "https://www.hotukdeals.com/deals/amazon-basics-fast-charging-usb-c-nano-gan-wall-charger-65w-1-port-pd-31-for-laptops-tablets-phones-black-5058113",
-  "https://www.hotukdeals.com/deals/soundcore-anker-q20i-5058112",
-  "https://www.hotukdeals.com/vouchers/10-off-christmas-gifting-5058111",
-  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-bonus-the-vintage-vice-city-pack-xbox-series-xs-key-5058110",
-  "https://www.mydealz.de/deals/vidaxl-kinder-bmx-fahrrad-in-weiss-20-zoll-stahlrahmen-verstellbarer-lenker-und-sattel-linearzugbremse-1-gang-ab-9-jahren-ab-140cm-2890781",
-  "https://www.mydealz.de/deals/bocholt-stadtbus-gratis-am-verkaufsoffenen-3-advent-so-1312-auch-c11-bis-aalten-nl-statt-250-eur-100-2890780",
-  "https://www.mydealz.de/deals/bruno-marc-herren-chukka-ankle-casual-boots-schnurschuhe-herrenschuhe-gr-39-495-2890776",
-  "https://www.mydealz.de/deals/amazon-prime-osram-night-breaker-220-h7-220-mehr-helligkeit-halogen-scheinwerferlampe-2-lampen-2890777",
-  "https://www.dealabs.com/bons-plans/spta-kit-de-polisseuse-mini-orbitale-aleatoire-255076-mm-pour-le-detaillage-de-voiture-la-correction-de-peinture-3480207",
-  "https://www.dealabs.com/bons-plans/zenitech-prise-electrique-murale-double-schuko-16a-blanc-3480210",
-  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-bluetooth-qcy-ailybuds-e20-reduction-active-du-bruit-noir-3480209",
-  "https://www.dealabs.com/bons-plans/detecteur-de-fuite-deau-zigbee-sonoff-snzb-05p-3480205",
-  "https://www.dealabs.com/bons-plans/book-nook-noel-kit-de-maison-miniature-de-noel-a-construire-coupon-3480204",
   "https://www.chollometro.com/ofertas/langostinos-cocidos-375-gr-carrefour-compras-50eur-cupon-club-2106370",
   "https://www.chollometro.com/ofertas/amazon-essentials-sofia-grainge-conjuntos-de-pijama-a-juego-para-la-familia-2106369",
   "https://www.chollometro.com/ofertas/amazon-essentials-mochila-clasicade-diarioescolar-2106368",
@@ -1558,7 +1536,29 @@
   "https://nl.pepper.com/aanbiedingen/philips-hue-smart-stekkers-3-stuks-431321",
   "https://www.hotukdeals.com/deals/niorasen-merino-wool-hiking-socks-for-men-women-3-pairs-5058522",
   "https://www.hotukdeals.com/deals/sanctuary-spa-aqua-serenity-body-wash-250ml-ss-ps355-5058521",
-  "https://www.hotukdeals.com/deals/the-sopranos-the-complete-series-4k-ultra-hd-5058520"
+  "https://www.hotukdeals.com/deals/the-sopranos-the-complete-series-4k-ultra-hd-5058520",
+  "https://www.mydealz.de/deals/playmobil-dinos-triceratops-mit-jungtier-71821-29-teile-ab-4-jahren-prime-2891077",
+  "https://www.mydealz.de/deals/msc-seaside-ab-miami-4-tage-karibik-2891076",
+  "https://www.mydealz.de/deals/lokal-lg-77-c5-oled-tv-4fach-payback-127108eur-effektiv-2891075",
+  "https://www.preisjaeger.at/deals/grand-theft-auto-vi-ultimate-edition-xbox-series-xs-xbox-374075",
+  "https://www.dealabs.com/bons-plans/chargeur-secteur-usb-c-anker-nano-30-w-gan-charge-rapide-poweriq-30-pps-ultra-compact-protection-activeshield-30-vendeur-tiers-3480525",
+  "https://www.dealabs.com/bons-plans/hub-usb-c-8-en-1-anker-powerexpand-double-hdmi-4k-dual-1080p-ethernet-gigabit-power-delivery-85-w-usb-a-sdmicrosd-vendeur-tiers-3480523",
+  "https://www.dealabs.com/bons-plans/lot-de-2-casques-bluetooth-bose-quietcomfort-a-reduction-de-bruit-active-reconditionnes-par-bose-13998-eur-lunite-3480526",
+  "https://www.chollometro.com/ofertas/puma-club-ii-era-unisex-zapatillas-en-muchos-colores-y-tallas-2106921",
+  "https://www.chollometro.com/ofertas/armani-exchange-reloj-para-hombre-movimiento-de-cuarzo-a-dos-agujas-y-40-mm-2106920",
+  "https://www.chollometro.com/ofertas/star-wars-the-black-series-the-mandalorian-grogu-arvala-7-exclusive-6-action-figure-2106918",
+  "https://www.chollometro.com/ofertas/gafas-piscina-adultos-antivaho-uv-vision-clara-ajuste-facil-2106919",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-reloj-de-movimiento-de-cuarzo-para-mujer-con-correa-de-acero-inoxidable-2106917",
+  "https://www.chollometro.com/ofertas/cecotec-lavadora-8kg-carga-frontal-bolero-dresscode-8500-inverter-steel-a-1900w-1400-rpm-motor-inverter-plus-bajo-consumo-2106916",
+  "https://www.chollometro.com/ofertas/lampara-de-mesa-led-minecraft-licencia-oficial-2106915",
+  "https://www.chollometro.com/ofertas/pepe-jeans-britanny-chaquetas-bomber-verde-2106914",
+  "https://www.chollometro.com/ofertas/polaroid-now-generation-3-camara-instantanea-varios-colores-2106913",
+  "https://www.chollometro.com/ofertas/speedo-aquapulse-pro-gafas-de-natacion-unisex-adulto-2106912",
+  "https://nl.pepper.com/aanbiedingen/bosch-powerpack-725wh-ebike-frame-accu-431318",
+  "https://www.hotukdeals.com/deals/baylis-harding-citrus-lime-mint-refreshing-trio-gift-set-for-men-5058526",
+  "https://www.hotukdeals.com/deals/quilted-dog-coat-4-colours-available-xs-ps560-s-ps560-m-ps7-l-ps840-free-cc-5058525",
+  "https://www.hotukdeals.com/deals/sockwaddles-merino-wool-hiking-socks-men-women-36-pairs-thermal-warm-5058524",
+  "https://www.hotukdeals.com/vouchers/ps10-off-no-min-spend-dine-in-frankie-bennys-5058523"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796664189.8779075,
+  "geizhals": 1796666161.1157842,
   "ebay": 1796665844.8390253
  },
  "ebay_seen": {
@@ -1918,7 +1918,8 @@
   "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
   "https://www.mydealz.de/deals/turkische-riviera-zb-7-nachte-im-5-hotel-mit-flugen-transfer-all-inclusive-2-personen-2859110",
   "https://www.mydealz.de/deals/10x-paar-arbeitshandschuhe-tk-gruppe-extra-power-grip-prime-2870836",
-  "https://www.mydealz.de/deals/mira-classics-mira-das-fliegende-haus-staffel-1-horspiel-horbuch-fur-kids-von-3-8-adventskalender-mira-songs-links-im-text-2885051"
+  "https://www.mydealz.de/deals/mira-classics-mira-das-fliegende-haus-staffel-1-horspiel-horbuch-fur-kids-von-3-8-adventskalender-mira-songs-links-im-text-2885051",
+  "https://www.mydealz.de/deals/apple-watch-ultra-2-49mm-titan-titan-natur-gps-cellular-zustand-hervorragend-12m-garantie-2850879"
  ],
  "geizhals": {}
 }
