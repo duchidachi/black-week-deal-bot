@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T15:12:10+00:00"
+   "checked": "2026-12-07T15:44:48+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T15:11:41+00:00"
+   "checked": "2026-12-07T15:44:29+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T15:11:55+00:00"
+   "checked": "2026-12-07T15:45:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,54 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-07T15:13:15+00:00"
+   "checked": "2026-12-07T15:45:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T15:13:00+00:00"
+   "checked": "2026-12-07T15:46:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T15:12:45+00:00"
+   "checked": "2026-12-07T15:46:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-07T15:12:31+00:00"
+   "checked": "2026-12-07T15:45:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/chef-sommelier-vasos-de-agua-primary-35-cl-juego-de-6-cristal-267eurud-envio-y-devolucion-gratis-con-amazon-prime-2106201",
-  "https://www.chollometro.com/ofertas/smartwatch-gps-garmin-fenix-9-51mm-amoled-sapphire-titanio-dlc-carbon-mapas-linterna-led-garmin-pay-2106195",
-  "https://nl.pepper.com/aanbiedingen/hillmiles-milecity-1-26-e-bike-250w-36v-13ah-tot-120-km-bereik-at-aliexpress-431246",
-  "https://nl.pepper.com/aanbiedingen/xiaomi-smart-humidifier-2-luchtbevochtiger-431244",
-  "https://nl.pepper.com/aanbiedingen/nu-een-lego-santa-40820-cadeau-bij-eur200-aankoop-opop-at-intertoys-431242",
-  "https://www.hotukdeals.com/deals/blukar-mini-torch-rechargeable-edc-keychain-with-3-lighting-modes-ipx6-waterproof-sold-by-flying-store-fba-5058002",
-  "https://www.hotukdeals.com/deals/zimpli-baff-bombz-magic-brush-4-bath-bombs-colour-changing-bath-toy-5058001",
-  "https://www.hotukdeals.com/deals/the-simpsons-talking-krusty-doll-plush-by-jakks-pacific-16-41cm-5057999",
-  "https://www.hotukdeals.com/deals/pingles-are-a-pound-at-morrisons-with-a-more-card-5058000",
-  "https://www.hotukdeals.com/deals/razer-deathadder-essential-optical-gaming-mouse-5057998",
-  "https://www.hotukdeals.com/deals/remington-quick-cut-hair-clippers-9-comb-attachments-wcode-free-click-collect-5057997",
-  "https://www.hotukdeals.com/deals/ugreen-45w-gan-usb-c-wall-charger-3-ports-2-usb-c-1-usb-a-93-efficiency-compact-at-ugreen-fba-5057996",
-  "https://www.hotukdeals.com/deals/4-x-fitted-bridgestone-turanza-6-ultra-high-performance-22545-r17-91w-xl-evr-tyres-with-code-5057993",
-  "https://www.hotukdeals.com/deals/msi-roamii-be-lite-wifi-7-mesh-system-dual-band-2-pack-5057992",
-  "https://www.mydealz.de/deals/art-epaper-abo-12-ausgaben-fur-12104-eur-mit-120-eur-bestchoice-115-eur-amazon-oder-125-eur-zalando-gutschein-2863956",
-  "https://www.mydealz.de/deals/cupra-formentor-formentor-vz-4x4-dsg-333ps-automatik-alcantara-edge-paket-led-19-felgen-uvm-eu-neuwagen-mit-tz-2890696",
-  "https://www.mydealz.de/deals/ltur-urlaubsauktionen-singlefamiliepaar-12-traumreisen-voller-sonne-genuss-und-erholung-als-auktion-2890695",
-  "https://www.mydealz.de/deals/kyocera-ecosys-pa2101cx-a4-farblaserdrucker-fur-16703-eur-inkl-versand-lan-usb-automatischer-duplexdruck-2890694",
-  "https://www.mydealz.de/deals/kostenlose-santa-throne-barbarian-king-emote-in-clash-royale-2890693",
-  "https://www.mydealz.de/deals/lego-botanicals-11509-bluhender-kaktus-fur-16eur-2890692",
-  "https://www.mydealz.de/deals/prime-sonoff-snzb-02d-zigbee-temperatur-und-feuchtigkeitssensor-mit-display-2890691",
-  "https://www.mydealz.de/deals/prime-workpro-spitzzange-195-mm-cr-v-stahl-drahtschneider-abisolierfunktion-13-26-mm-rutschfester-tpr-griff-multifunktionszange-2890690",
-  "https://www.mydealz.de/deals/avm-fritz-wlan-stick-6700-wi-fi-7-usb-wlan-client-6448-mbits-2890689",
   "https://www.mydealz.de/deals/acer-pm161qb1-mobiler-156-zoll-monitor-fur-5855-eur-inkl-versand-full-hd-ips-60-hz-usb-c-hdmi-2890688",
   "https://www.mydealz.de/deals/lsc-smart-connect-smarte-aurora-stehlampe-bei-action-2890687",
   "https://www.dealabs.com/bons-plans/ventilateur-extracteur-dair-bumsou-100mm-5-modes-3-vitesses-telecommande-vendeur-tiers-3480124",
@@ -1558,7 +1535,30 @@
   "https://www.hotukdeals.com/deals/casio-g-shock-g-steel-gst-b1000-series-bluetooth-solar-mens-watch-with-code-5058413",
   "https://www.hotukdeals.com/deals/21v-cordless-pressure-washer-high-pressure-water-spray-gun-battery-powered-car-washer-with-2x-1500mah-batteries-with-code-northseg-store-5058412",
   "https://www.hotukdeals.com/deals/philips-sonicare-next-generation-diamondclean-8500-sonic-electric-toothbrush-with-smart-pressure-feedback-and-18-settings-5058411",
-  "https://www.hotukdeals.com/deals/alpaca-wool-gloves-men-women-winter-thermal-touchscreen-gloves-l-5058410"
+  "https://www.hotukdeals.com/deals/alpaca-wool-gloves-men-women-winter-thermal-touchscreen-gloves-l-5058410",
+  "https://www.mydealz.de/deals/saunahaus-grillkota-holzhaus-mit-integriertem-grillplatz-und-grossen-fenstern-2890995",
+  "https://www.mydealz.de/deals/db-lounge-gratis-mini-milka-weihnachtsmann-2890999",
+  "https://www.mydealz.de/deals/kartenspiel-secret-hitler-umsonst-ausdrucken-printplay-2890998",
+  "https://www.mydealz.de/deals/apple-offizielle-airtags-2-gen-4er-pack-joybuy-2890997",
+  "https://www.preisjaeger.at/deals/info-deal-billa-25-bons-ab-1012-auch-wieder-auf-immer-clever-preise-gultig-374096",
+  "https://www.preisjaeger.at/gutschein/pagro-20-auf-den-einkauf-ab-30eur-374069",
+  "https://www.dealabs.com/bons-plans/lampe-darth-vader-avec-effets-sonores-3480449",
+  "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-ai-smartphone-256-go-noir-3480448",
+  "https://www.dealabs.com/bons-plans/console-portable-7-msi-claw-7-ai-a2vm-021fr-intel-core-ultra-7-258v-32gb-lpddr5x-ssd-512gb-3480447",
+  "https://www.dealabs.com/bons-plans/rameur-connecte-et-compact-training-rower-900-3480446",
+  "https://www.chollometro.com/ofertas/moldeador-y-secador-de-pelo-ionico-5-en-1-con-tecnologia-coanda-cepillo-alisador-rizador-voluminizador-400m-iones-2106742",
+  "https://www.chollometro.com/ofertas/hell-is-us-playstation-5-2106741",
+  "https://www.chollometro.com/ofertas/guantes-de-boxeo-everlast-powerlock-ideales-para-saco-manoplas-y-sparring-cierre-de-velcro-espuma-avanzada-y-agarre-ergonomico-10-oz-2106740",
+  "https://www.chollometro.com/ofertas/levis-paisley-bandana-2106739",
+  "https://www.chollometro.com/ofertas/crocs-classic-camouflage-zueco-ninos-t2930-2106737",
+  "https://www.chollometro.com/ofertas/lacoste-l6029s-gafas-unisex-adulto-2106736",
+  "https://www.chollometro.com/ofertas/mandarina-duck-hunter-crossover-handbag-mujer-2106735",
+  "https://nl.pepper.com/aanbiedingen/boska-monaco-kaasschaaf-431306",
+  "https://nl.pepper.com/aanbiedingen/woensdag-gratis-snowglobe-at-mcdonalds-431305",
+  "https://www.hotukdeals.com/deals/songmics-set-of-2-4-tier-60-x-30-x-1335-cm-plastic-garage-shelving-units-wcode-5058419",
+  "https://www.hotukdeals.com/deals/2-x-electric-candle-lighter-rechargeable-usb-electronic-flameless-5058417",
+  "https://www.hotukdeals.com/deals/new-thinkrider-x2max-smart-bike-trainer-mtb-road-bicycle-home-trainer-with-code-thinkrider-overseas-official-store-5058416",
+  "https://www.hotukdeals.com/deals/lego-city-vintage-steam-train-60511-ps4608-with-code-via-app-new-app-users-free-cc-5058415"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796656269.0737967,
+  "geizhals": 1796658252.8206873,
   "ebay": 1796657936.8573806
  },
  "ebay_seen": {
