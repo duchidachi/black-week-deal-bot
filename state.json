@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/nintendo-eshop-high-on-life-1459eur-nintendo-switch-1-2-edition-2890953",
-  "https://www.mydealz.de/deals/amazon-prime-kidrobot-sonic-the-hedgehog-hugme-40-cm-grosses-kuscheltier-mit-vibrationsfunktion-2890952",
-  "https://www.preisjaeger.at/deals/ca-50eur-gutschein-kaufen-und-10eur-on-top-bekommen-und-10-auf-euren-einkauf-ab-60eur-374089",
-  "https://www.preisjaeger.at/deals/lego-creator-3in1-gruner-drache-31161-374062",
-  "https://www.preisjaeger.at/deals/fritzrepeater-3000-ax-im-angebot-direkt-beim-hersteller-374061",
-  "https://www.dealabs.com/bons-plans/pack-de-6x33cl-biere-choffe-chez-carrefour-3480396",
-  "https://www.dealabs.com/bons-plans/pack-samsung-galaxy-a56-5g-128go-graphite-powerbank-3480393",
-  "https://www.dealabs.com/bons-plans/converse-sport-casual-ox-vintage-white-du-36-au-465-3480392",
-  "https://www.dealabs.com/bons-plans/nescafe-dolce-gusto-genio-s-3480391",
-  "https://www.dealabs.com/bons-plans/lunettes-connectees-rayneogt-3480373",
   "https://www.chollometro.com/ofertas/100-metros-de-luces-de-navidad-para-exterior-1000-leds-multicolor-2106644",
   "https://www.chollometro.com/ofertas/libreria-con-3-compartimentos-abiertos-70-x-30-x-70-cm-blanco-2106641",
   "https://www.chollometro.com/ofertas/recopilacion-hasta-76-descuento-en-mango-outlet-2106642",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/bizak-interferencias-juego-de-mesa-a-partir-de-8-anos-divertido-y-rapido-juego-de-dibujo-de-4-a-6-jugadores-2107241",
   "https://nl.pepper.com/aanbiedingen/petromax-gietijzeren-steelpan-met-deksel-hoogwaardige-kwaliteit-voor-eur2890-42-431345",
   "https://www.hotukdeals.com/deals/byoma-the-hydrated-bright-lab-kit-ps566-max-ss-5058743",
-  "https://www.hotukdeals.com/deals/gritin-night-light-5058742"
+  "https://www.hotukdeals.com/deals/gritin-night-light-5058742",
+  "https://www.mydealz.de/deals/10eur-sofortrabatt-bei-alternate-ab-29eur-durch-wero-zahlung-bis-zu-5x-2891210",
+  "https://www.mydealz.de/deals/cover-your-assets-cb-club-neukunde-674eur-2891209",
+  "https://www.dealabs.com/bons-plans/carte-graphique-xfx-mercury-amd-radeon-rx-9070-xt-oc-gaming-edition-16-go-gddr6-3480746",
+  "https://www.chollometro.com/ofertas/razer-raiju-v3-pro-mando-inalambrico-e-sports-para-playstation-5-y-pc-4-botones-extraibles-y-2-garras-de-agarre-2107255",
+  "https://www.chollometro.com/ofertas/secador-profesional-eolux-ex04-multi-styler-2107254",
+  "https://www.chollometro.com/ofertas/parkside-juego-de-alicates-de-precision-5-piezas-2107253",
+  "https://nl.pepper.com/aanbiedingen/vriendenloterij-uithof-schaatsen-dierenpark-amersfoort-of-the-chocolate-factory-11-gratis-431358",
+  "https://www.hotukdeals.com/deals/zimpli-6-pack-santa-surprise-bath-bombs-with-toys-christmas-gift-set-6-large-100g-santa-bath-bombs-with-all-6-different-christmas-toys-5058745",
+  "https://www.hotukdeals.com/deals/grip-socks-30-midcalf-length-white-100-off-5058744",
+  "https://www.hotukdeals.com/deals/colemans-sauces-all-varieties-165g-asda-5058718"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796684025.4926982,
-  "ebay": 1796684759.427536
+  "ebay": 1796685687.403657
  },
  "ebay_seen": {
   "187110721591": 139.1,
