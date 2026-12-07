@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T12:59:57+00:00"
+   "checked": "2026-12-07T13:32:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T12:59:29+00:00"
+   "checked": "2026-12-07T13:34:12+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T12:59:09+00:00"
+   "checked": "2026-12-07T13:32:52+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,48 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-07T13:00:44+00:00"
+   "checked": "2026-12-07T13:32:22+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T12:59:46+00:00"
+   "checked": "2026-12-07T13:34:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T13:00:28+00:00"
+   "checked": "2026-12-07T13:33:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-07T13:00:15+00:00"
+   "checked": "2026-12-07T13:33:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/exploding-kittens-juego-vamos-a-pegarnos-con-espadas-de-mentira-2106029",
-  "https://www.chollometro.com/ofertas/tommy-hilfiger-reloj-analogico-de-cuarzo-multifuncion-para-hombre-con-correa-de-acero-inoxidable-o-en-piel-2106028",
-  "https://www.chollometro.com/ofertas/pack-de-2-camisetas-levis-2106027",
-  "https://www.chollometro.com/ofertas/rubies-disfraz-ladybug-jumpsuitcon-antifaz-oficial1250eur-3-4anos-1680eur-5-6anos-2106025",
-  "https://www.chollometro.com/ofertas/amazon-basics-cable-de-carga-rapida-usb-a-a-usb-c-usb-20-transferencia-de-datos-de-480mbps-certificado-usb-if-90-cm-2106024",
-  "https://www.chollometro.com/ofertas/boss-reloj-cronografo-de-cuarzo-para-hombre-coleccion-candor-chrono-disponible-con-pulsera-de-acero-inoxidable-correa-de-cuero-o-silicona-2106023",
-  "https://www.chollometro.com/ofertas/amazon-basics-premium-tijeras-de-cocina-multifuncion-2032-cm-negro-2106022",
-  "https://nl.pepper.com/aanbiedingen/playmobil-country-grote-boerderij-72160-bijna-goedkoopste-ooit-431212",
-  "https://nl.pepper.com/aanbiedingen/xiaomi-redmi-note-15-pro-8gb-256gb-5g-global-version-424945",
-  "https://nl.pepper.com/aanbiedingen/amoudo-156-inch-1920x1080p-uitbreidbaar-display-ips-lcd-paneel-draagbare-monitor-vesa-usbc-mini-hdmi-431211",
-  "https://www.hotukdeals.com/deals/drumond-park-articulate-for-kids-family-board-games-ages-6-4-20-players-5057894",
-  "https://www.hotukdeals.com/deals/salomon-mens-daintree-gore-tex-waterproof-hiking-boots-sizes-75-125-wunidays-code-5057893",
-  "https://www.mydealz.de/deals/3-fur-49eur-media-markt-saturn-playstation-4-playstation-5-nintendo-switch-xbox-markt-abholung-2890612",
-  "https://www.mydealz.de/deals/wero-lumibricksfunwhole-f9069-underground-dance-battle-429-klemmbausteine-gobricks-integrierte-led-beleuchtung-35ctteil-2890611",
-  "https://www.mydealz.de/deals/einhell-nass-trockensauger-te-vc-5090-sacl-1300-w-2890610",
-  "https://www.mydealz.de/deals/amazon-15-33-rabatt-auf-geschenkgutscheine-wie-zb-zalando-hm-nike-waipu-tv-uber-meta-quest-rtl-google-play-etc-2845360",
-  "https://www.dealabs.com/codes-promo/4-magazines-thematiques-au-choix-15-eur-soit-1-offert-et-frais-de-port-gratuit-3480045",
   "https://www.dealabs.com/codes-promo/ikea-20-eur-en-coupon-de-reduction-pour-lachat-dun-sapin-a-2999-eur-3480044",
   "https://www.dealabs.com/bons-plans/casque-gaming-steelseries-arctis-nova-pro-pour-xbox-pc-ps5-ps4-switch-3480039",
   "https://www.dealabs.com/codes-promo/timex-code-promo-noel-sur-tout-le-site-3480043",
@@ -1558,7 +1541,24 @@
   "https://www.hotukdeals.com/deals/lego-technic-mclaren-mcl39-f1-car-42228-5058316",
   "https://www.hotukdeals.com/deals/lego-pokemon-eevee-72151-free-cc-5058315",
   "https://www.hotukdeals.com/deals/pro-z790-p-wifi-intel-14th13th12th-gen-core-cpu-lga-1700-ddr5-7000mhzoc-pcie-50-40-x16-4-x-m2-g-5058314",
-  "https://www.hotukdeals.com/deals/worx-wg737e1-40v-brushless-cordless-37cm-lawn-mower-x2-50ah-ps17999-for-new-customers-with-code-5058313"
+  "https://www.hotukdeals.com/deals/worx-wg737e1-40v-brushless-cordless-37cm-lawn-mower-x2-50ah-ps17999-for-new-customers-with-code-5058313",
+  "https://www.mydealz.de/deals/30-kinderzeitschriften-abos-mit-pramien-rabatt-z-b-lego-jurassic-world-fur-3366eur-10eur-amazon-gutschein-playmobil-geolino-lissy-2890890",
+  "https://www.mydealz.de/deals/flying-goose-sriracha-mayoo-sauce-pikante-mayonnaise-leicht-scharf-orange-kappe-vegetarisch-455ml-2853382",
+  "https://www.mydealz.de/deals/lego-ninjago-71839-arins-spinjitzu-battle-mech-213-teile-neu-ovp-2890911",
+  "https://www.mydealz.de/deals/ravensburger-puzzle-der-zauberschuler-harry-potter-1000-teile-puzzle-prime-2890917",
+  "https://www.mydealz.de/deals/amazon-esun-pla-basic-filament-175mm-orange-2kg-2890916",
+  "https://www.mydealz.de/deals/1-kg-lavazza-espresso-barista-intenso-kaffeebohnen-intensitat-910-sparabo-5-rabattcoupon-personalisiert-prime-ohne-eile-1386-eur-2890914",
+  "https://www.mydealz.de/deals/lenovo-legion-34w-2c-34-zoll-uwqhd-va-monitor-240hz-1500r-freesync-premium-3440x1440-2890913",
+  "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-elite-trainer-box-englisch-2890908",
+  "https://www.mydealz.de/deals/teil-gzg-heinz-mayo-original-tomato-ketchup-50-cashback-2x-einlosbar-2890912",
+  "https://www.preisjaeger.at/deals/ariel-waschmittel-bei-penny-374088",
+  "https://www.preisjaeger.at/deals/acer-vero-amr020-maus-rechts-und-linkshandig-schwarz-374058",
+  "https://www.preisjaeger.at/deals/hp-schutzhulle-reversible-11-zoll-schwarzgeo-374057",
+  "https://www.dealabs.com/bons-plans/coffret-steelbook-4k-blu-ray-running-man-3480333",
+  "https://www.dealabs.com/bons-plans/extincteur-anaf-1kg-a-poudre-contre-les-feux-de-classe-abc-3480342",
+  "https://www.chollometro.com/ofertas/lexibook-coche-rc-extreme-crosslander-2106581",
+  "https://nl.pepper.com/aanbiedingen/ziggo-vodafone-priority-25-op-janzen-giftsets-431285",
+  "https://www.hotukdeals.com/deals/osaka-japan-8-nights-in-35-hotel-keihan-yodoyabashi-incl-flights-diy-2-travelers-ps674pp-next-to-metro-river-mar-1-11-5058320"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796648332.4754138,
+  "geizhals": 1796650325.8794622,
   "ebay": 1796650009.2865112
  },
  "ebay_seen": {
@@ -1912,7 +1912,9 @@
   "https://www.mydealz.de/deals/prime-wiha-essential-feinmechaniker-schraubendreher-set-7-tlg-in-tasche-45896-feinmechaniker-werkzeug-set-2877927",
   "https://www.mydealz.de/deals/marstek-saturn-b2500d-speicher-solarspeicher-224-kwh-fur-balkonkraftwerk-plugplay-speicher-fur-pv-anlage-erweiterbar-2838968",
   "https://www.mydealz.de/deals/dinner-in-der-grossen-halle-von-hogwarts-harry-potter-an-evening-at-warner-bros-studio-tour-london-2-un-ab-498eur-pp-fluge-ab-67eur-2881722",
-  "https://www.mydealz.de/deals/philips-hue-essential-smart-led-a60-lampe-e27-4er-pack-white-and-color-ambiance-fur-4499eur-amazon-prime-2873032"
+  "https://www.mydealz.de/deals/philips-hue-essential-smart-led-a60-lampe-e27-4er-pack-white-and-color-ambiance-fur-4499eur-amazon-prime-2873032",
+  "https://www.mydealz.de/deals/flying-goose-sriracha-mayoo-sauce-pikante-mayonnaise-leicht-scharf-orange-kappe-vegetarisch-455ml-2853382",
+  "https://www.mydealz.de/deals/aliexpress-effektiv-21515-euro-amd-ryzen-7-7800x3d-cpu-8-kerne-bis-50-ghz-96mb-3d-v-cache-am5-fur-23489-eur-mit-code-paypal-2865496"
  ],
  "geizhals": {}
 }
