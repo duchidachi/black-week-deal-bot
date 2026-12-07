@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T01:27:40+00:00"
+   "checked": "2026-12-07T01:59:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T01:26:26+00:00"
+   "checked": "2026-12-07T02:01:12+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T01:27:53+00:00"
+   "checked": "2026-12-07T02:00:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-07T01:27:14+00:00"
+   "checked": "2026-12-07T02:00:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T01:27:26+00:00"
+   "checked": "2026-12-07T02:00:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T01:26:47+00:00"
+   "checked": "2026-12-07T01:59:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-07T01:28:06+00:00"
+   "checked": "2026-12-07T01:59:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/panier-basket-b700-3479540",
-  "https://www.chollometro.com/ofertas/pucci-pups-adopta-un-cachorro-3-perritos-de-peluche-cama-cocker-spaniel-boston-terrier-beagle-2105184",
-  "https://www.hotukdeals.com/deals/mixer-tilt-head-47l-artisan-monochrome-white-5057404",
   "https://www.hotukdeals.com/deals/hisense-wf1i1142bwl3-11kg-washing-machine-white-1400-rpm-a-rated-5057403",
   "https://www.hotukdeals.com/deals/shark-stratos-xl-upright-vacuum-az3000ukt-28l-anti-hair-wrap-plus-5-year-guarantee-free-cc-5057402",
   "https://www.hotukdeals.com/deals/ashfields-xxl-beef-roasting-joint-5057401",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/hugo-boss-boss-bottled-parfum-200ml-3479920",
   "https://www.hotukdeals.com/deals/marshall-speakers-headphones-sale-at-argos-up-to-44-off-prices-from-ps6999-5057757",
   "https://www.dealabs.com/bons-plans/new-balance-chaussure-de-trail-running-homme-new-balance-fresh-foam-x-garoe-v2-gris-bleu-3479923",
-  "https://www.dealabs.com/bons-plans/enceintes-bluetooth-edifier-r1010bt-noir-vendues-par-paire-3479922"
+  "https://www.dealabs.com/bons-plans/enceintes-bluetooth-edifier-r1010bt-noir-vendues-par-paire-3479922",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-blend-jumper-l-xl-5057760",
+  "https://www.hotukdeals.com/deals/anker-soundcore-bluetooth-speaker-upgraded-version-with-24h-playtime-ipx5-waterproof-stereo-sound-66ft-bluetooth-range-built-in-mic-5057759",
+  "https://www.hotukdeals.com/deals/year-end-sale-upto-20-off-bridgestonegoodyearperelli-eg-4x-fully-fitted-tyres-bridgestone-turanza-6-2254517-91w-ev-with-code-5057758"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796606768.8260286,
+  "geizhals": 1796608739.3503,
   "ebay": 1796608415.3995728
  },
  "ebay_seen": {
