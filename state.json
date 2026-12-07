@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/gutscheine/online-netto-onlineshop-20eur-bei-150eur-mindesbestellwert-2890234",
   "https://www.preisjaeger.at/deals/7eur-freebet-374017",
   "https://www.dealabs.com/bons-plans/casque-bluetooth-jbl-3479550",
   "https://www.chollometro.com/ofertas/acer-nitro-v-15-portatil-gaming-156-full-hd-core-i7-rtx-5050-16gb-ram-2105214",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/30-gutschrift-bis-max-170eur-pro-karte-amex-offers-personalisiert-2890536",
   "https://www.mydealz.de/deals/wall-street-journal-digital-jahresabo-24-eur-2890535",
   "https://www.dealabs.com/bons-plans/machine-a-cafe-a-grain-krups-essential-compacte-yy8135fd-ecran-lcd-15-bars-broyeur-3-moutures-buse-vapeur-fabriquee-en-france-3479936",
-  "https://www.hotukdeals.com/deals/cirorld-mens-socks-6-pairs-socks-mens-5057780"
+  "https://www.hotukdeals.com/deals/cirorld-mens-socks-6-pairs-socks-mens-5057780",
+  "https://www.dealabs.com/bons-plans/gxtrust-ravox-casque-gaming-sans-fil-bluetooth-24-ghz-blanc-3479937"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796616679.8915231,
-  "ebay": 1796617409.7896466
+  "ebay": 1796618333.2673955
  },
  "ebay_seen": {
   "187110721591": 139.1,
