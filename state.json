@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/kwk-personlicher-ki-agent-muse-1-milliarde-tokens-fur-beide-2890961",
-  "https://www.mydealz.de/deals/ecovacs-winbot-w2s-pro-omni-care-kit-fensterputzroboter-mit-station-2890960",
-  "https://www.preisjaeger.at/deals/muller-schwarzer-peter-piatnik-427220-374063",
   "https://www.dealabs.com/bons-plans/thermostat-de-radiateur-blancconnecte-3480413",
   "https://www.dealabs.com/bons-plans/stanley-cle-a-molette-bi-matiere-8-200-mm-0-90-948-finition-phosphate-protectrice-poignee-ergonomique-3480410",
   "https://www.dealabs.com/bons-plans/resident-evil-4-gold-edition-dematerialise-steam-3480412",
@@ -1558,7 +1555,10 @@
   "https://nl.pepper.com/aanbiedingen/philips-hue-smart-socket-3-stuks-431359",
   "https://www.hotukdeals.com/deals/easter-return-flights-london-gatwick-to-mykonos-29-mar-6-apr-2027-non-stop-easyjet-ps82-5058751",
   "https://www.hotukdeals.com/vouchers/ps20-off-2-tyres-ps40-off-4-tyres-black-circles-5058750",
-  "https://www.hotukdeals.com/deals/morrisons-sweetclem-easy-peelers-free-with-next-in-store-shop-selected-app-accounts-morecard-morrisons-5058749"
+  "https://www.hotukdeals.com/deals/morrisons-sweetclem-easy-peelers-free-with-next-in-store-shop-selected-app-accounts-morecard-morrisons-5058749",
+  "https://www.chollometro.com/ofertas/figuras-hasbro-transformers-earthspark-con-multiples-modos-de-transformacion-y-detalles-realistas-2107276",
+  "https://www.chollometro.com/ofertas/monstruos-university-blu-ray-2107275",
+  "https://www.hotukdeals.com/deals/lego-ninjago-x-1-ninja-charger-15th-anniversary-71867-5058753"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796686007.0250888,
-  "ebay": 1796685687.403657
+  "ebay": 1796686752.0038152
  },
  "ebay_seen": {
   "187110721591": 139.1,
