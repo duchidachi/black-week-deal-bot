@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lacoste-sport-elite-125-2-colores-2105989",
-  "https://nl.pepper.com/aanbiedingen/parkside-20-v-accu-bandzaag-excl-accu-en-lader-431202",
-  "https://nl.pepper.com/aanbiedingen/hyte-x50-modern-performance-atx-mid-tower-pc-gaming-case-wild-cherry-431201",
-  "https://nl.pepper.com/aanbiedingen/aliexpress-kortingscodes-aliexpress-christmas-sale-geldig-van-7-december-tot-en-met-13-december-430960",
-  "https://www.hotukdeals.com/deals/philips-oneblade-first-shave-with-anti-friction-blade-qp132420-wadvent-calendar-offer-5057860",
-  "https://www.hotukdeals.com/deals/apple-watch-se-3-gps-40mm-aluminium-case-navysand-sport-band-wcode-via-app-5057858",
-  "https://www.hotukdeals.com/deals/mac-allister-3-tread-foldable-aluminium-step-ladder-free-cc-5057857",
-  "https://www.hotukdeals.com/deals/lego-super-mario-mario-kart-luigi-mach-8-72050-5057856",
-  "https://www.hotukdeals.com/deals/morrisons-21-day-matured-british-beef-roasting-joint-or-scotch-beef-ps599-per-kg-more-card-price-5057855",
-  "https://www.mydealz.de/deals/amazon-basics-aa-alkali-batterien-industriequalitat-200-stuck-grosspackung-prime-2890587",
-  "https://www.mydealz.de/deals/amazon-kindle-va-sturm-nicht-schuldig-ostfrieslandkrimi-eva-sturm-ermittelt-32-abgeschlossener-fall-ebook-45770-bew-2890586",
-  "https://www.preisjaeger.at/deals/penny-11-gratis-auf-iglo-374052",
-  "https://www.preisjaeger.at/deals/apple-mac-mini-m6-12-core-cpu-12-core-gpu-16-gb-ram-256-gb-ssd-wi-fi-7-373073",
-  "https://www.dealabs.com/bons-plans/egouttoir-a-vaisselle-songmics-bec-rotatif-360-et-extensible-porte-couverts-31-x-42-x-185-cm-noir-3479993",
   "https://www.dealabs.com/bons-plans/ponceuse-excentrique-sans-fil-bosch-power-for-all-ao18li-125-mm-18v-sans-batterie-3479992",
   "https://www.dealabs.com/bons-plans/monster-hunter-world-sur-pc-dematerialise-steam-3479991",
   "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-beats-studio-buds-3479990",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/pny-elite-microsdxc-card-128gb-class-10-uhs-i-u1-100mbs-a1-v10-sold-and-fulfilled-by-amazon-uk-limited-time-deal-5058277",
   "https://www.hotukdeals.com/deals/lego-city-passenger-jet-60492-5058275",
   "https://www.hotukdeals.com/deals/logitech-g-g29-se-driving-force-racing-wheel-and-pedals-for-pcmac-black-5058274",
-  "https://www.hotukdeals.com/deals/melitta-barista-se-black-f830-003-bean-to-cup-coffee-machine-5058273"
+  "https://www.hotukdeals.com/deals/melitta-barista-se-black-f830-003-bean-to-cup-coffee-machine-5058273",
+  "https://www.mydealz.de/deals/bosch-akku-staubsauger-unlimited-7-wechselakku-knickrohr-hygiene-filter-xxl-polsterduse-led-beleuchtung-turbostufe-2890884",
+  "https://www.mydealz.de/deals/cb-sonos-era-300-set-2890883",
+  "https://www.mydealz.de/deals/asus-prime-750w-gold-black-edition-pc-netzteil-atx-31-pcie-51-kompatibel-80-plus-cybernetics-gold-2890882",
+  "https://www.mydealz.de/deals/vorverkauf-nintendo-switch-2-joy-con-set-kirby-release-am-04032027-ottoup-2890881",
+  "https://www.mydealz.de/deals/fritzsmart-thermo-302-amazon-oder-ebay-4599eur-von-fritz-heizkorperregler-effizientes-heizen-komfort-thermostat-2890880",
+  "https://www.dealabs.com/bons-plans/clavier-mecanique-keychron-c2-pro-8k-azerty-interrupteurs-marron-vendeur-tiers-keychron-3480308",
+  "https://www.dealabs.com/bons-plans/tenir-la-ligne-tower-defense-version-complete-offerte-sur-ios-3480307",
+  "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-54-ghz-socket-am5-expedie-de-france-3480306",
+  "https://www.dealabs.com/bons-plans/pack-ma-fabrique-a-histoires-lunii-casque-coque-plusieurs-coloris-vendeur-tiers-3480305",
+  "https://www.chollometro.com/ofertas/lekue-set-5-utensilios-esenciales-de-cocina-con-base-de-soporte-silicona-platino-2106532",
+  "https://www.chollometro.com/ofertas/amazon-basics-set-3-cestas-de-rejilla-rectangular-2106530",
+  "https://nl.pepper.com/aanbiedingen/philips-hue-devote-s-plafondlamp-431281",
+  "https://www.hotukdeals.com/deals/ninja-perfect-temperature-17l-kettle-free-click-collect-5058282",
+  "https://www.hotukdeals.com/deals/orient-mako-gmt-sapphire-43mm-orange-dial-steel-mens-automatic-watch-with-code-5058281"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796646353.807139,
-  "ebay": 1796647092.9405456
+  "ebay": 1796648016.6610959
  },
  "ebay_seen": {
   "187110721591": 139.1,
