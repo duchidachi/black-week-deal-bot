@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T04:12:29+00:00"
+   "checked": "2026-12-07T04:45:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T04:11:59+00:00"
+   "checked": "2026-12-07T04:45:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T04:13:19+00:00"
+   "checked": "2026-12-07T04:45:04+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-07T04:12:45+00:00"
+   "checked": "2026-12-07T04:46:00+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T04:13:01+00:00"
+   "checked": "2026-12-07T04:46:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T04:12:13+00:00"
+   "checked": "2026-12-07T04:44:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-07T04:11:36+00:00"
+   "checked": "2026-12-07T04:44:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/7eur-freebet-374017",
   "https://www.dealabs.com/bons-plans/casque-bluetooth-jbl-3479550",
   "https://www.chollometro.com/ofertas/acer-nitro-v-15-portatil-gaming-156-full-hd-core-i7-rtx-5050-16gb-ram-2105214",
   "https://www.chollometro.com/ofertas/deuter-weybridge-205-bolsa-impermeable-2105213",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/wall-street-journal-digital-jahresabo-24-eur-2890535",
   "https://www.dealabs.com/bons-plans/machine-a-cafe-a-grain-krups-essential-compacte-yy8135fd-ecran-lcd-15-bars-broyeur-3-moutures-buse-vapeur-fabriquee-en-france-3479936",
   "https://www.hotukdeals.com/deals/cirorld-mens-socks-6-pairs-socks-mens-5057780",
-  "https://www.dealabs.com/bons-plans/gxtrust-ravox-casque-gaming-sans-fil-bluetooth-24-ghz-blanc-3479937"
+  "https://www.dealabs.com/bons-plans/gxtrust-ravox-casque-gaming-sans-fil-bluetooth-24-ghz-blanc-3479937",
+  "https://www.mydealz.de/deals/lokal-hamburg-harburgedeka-center-sodastream-pepsi-sirup-440-ml-fur-111-eur-statt-499-eur-78-abverkauf-2890538"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796616679.8915231,
+  "geizhals": 1796618652.0517285,
   "ebay": 1796618333.2673955
  },
  "ebay_seen": {
