@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/bryant-7-drawer-chest-5058195",
-  "https://www.hotukdeals.com/deals/hypervolt-home-3-pro-5m-tethered-space-grey-type-2-ev-charger-hv3proaasg050t2-5058194",
-  "https://www.hotukdeals.com/deals/benrinnes-1992-33-yr-old-rare-find-for-whisky-show-single-malt-whisky-70cl-516-5058193",
-  "https://www.hotukdeals.com/deals/dorma-burford-tassel-throw-150cm-x-200cm-5058192",
-  "https://www.mydealz.de/deals/gaskocher-enders-brisbane-2-2wahl-2890809",
-  "https://www.mydealz.de/deals/httpsmapsappgoogldzujc6ratsbjh8xq8g-stic-2890808",
-  "https://www.mydealz.de/deals/cervelo-soloist-105-di2-20252026-alu-rader-2890805",
-  "https://www.mydealz.de/deals/domyos-3-in-1-rudergerat-woodrower-decathlon-2890803",
   "https://www.preisjaeger.at/deals/spar-app-3-stuck-milka-tafel-85-100-g-um-089-eurst-mit-joker-374083",
   "https://www.dealabs.com/bons-plans/lampe-de-lecture-a-clip-vif-dor-harry-potter-paladone-3480245",
   "https://www.dealabs.com/bons-plans/siukie-pl108w-clavier-mecanique-108-touches-interrupteur-detachable-3-modes-rgb-blanc-3480243",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/roborock-qrevo-curv-2-pro-robot-aspirador-y-fregasuelos-25000-pa-2106972",
   "https://nl.pepper.com/aanbiedingen/mcdonalds-pokemon-kaarten-happy-meal-431329",
   "https://www.hotukdeals.com/deals/silence-pcsteam-5058558",
-  "https://www.hotukdeals.com/deals/skittles-darkside-fruity-sweets-chewy-candy-funsize-party-pack-324g-amazon-fresh-selected-locations-5058557"
+  "https://www.hotukdeals.com/deals/skittles-darkside-fruity-sweets-chewy-candy-funsize-party-pack-324g-amazon-fresh-selected-locations-5058557",
+  "https://www.mydealz.de/deals/vasagle-nachttisch-snapsemble-mit-1-schublade-beistelltisch-nachtschrank-superschnelle-montage-schlafzimmer-wolkenweiss-2877479",
+  "https://www.mydealz.de/deals/vulkkano-sub8-aktiver-subwoofer-8-zoll-80w-rms-30hz-250hz-2891120",
+  "https://www.mydealz.de/deals/roborock-saros-z70-saugroboter-mit-wischfunktion-omnigrip-arm-ki-gestutzt-fur-59099eur-bzw-55899eur-als-joyplus-mitglied-bestpreis-2891119",
+  "https://www.dealabs.com/bons-plans/gravel-special-edition-sur-xbox-one-series-xs-dematerialise-3480566",
+  "https://www.chollometro.com/ofertas/recopilacion-de-cafes-carrefour-hasta-un-56-de-descuento-60-capsulas-dolce-gusto-por-750-eur-nespresso-cafe-molido-y-soluble-2106981",
+  "https://www.hotukdeals.com/deals/the-inner-world-pcsteam-5058561",
+  "https://www.hotukdeals.com/deals/wrestlequest-pc-5058560",
+  "https://www.hotukdeals.com/deals/hisense-ax5125h-5058559"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796668126.4020991,
-  "ebay": 1796668869.9635346
+  "ebay": 1796669801.195609
  },
  "ebay_seen": {
   "187110721591": 139.1,
