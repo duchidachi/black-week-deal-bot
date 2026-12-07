@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T05:50:25+00:00"
+   "checked": "2026-12-07T06:25:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T05:51:27+00:00"
+   "checked": "2026-12-07T06:24:10+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T05:50:58+00:00"
+   "checked": "2026-12-07T06:24:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-07T05:51:16+00:00"
+   "checked": "2026-12-07T06:25:14+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T05:50:44+00:00"
+   "checked": "2026-12-07T06:24:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T05:51:42+00:00"
+   "checked": "2026-12-07T06:23:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-07T05:52:18+00:00"
+   "checked": "2026-12-07T06:23:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/bouteille-de-vin-rouge-chateau-la-rose-cotes-rol-2016-saint-emilion-grand-cru-3479604",
-  "https://www.dealabs.com/bons-plans/selection-de-39-jeux-passes-en-free-to-play-sur-pc-ex-folie-minerale-the-last-delivery-man-on-earth-dreamfisher-steam-3479602",
-  "https://www.dealabs.com/bons-plans/rail-de-rangement-moto-constands-m2-3479601",
-  "https://www.chollometro.com/ofertas/seleccion-de-cursos-online-gratuitos-2105270",
-  "https://www.chollometro.com/ofertas/caja-fuerte-superficie-standers-digital-llave-de-emergencia-9l-2105269",
-  "https://www.chollometro.com/ofertas/casa-monchhichi-playset-con-terraza-puente-y-escalera-la-tribu-de-los-monchhichi-2105268",
-  "https://www.hotukdeals.com/deals/elegance-gentle-soft-quilted-toilet-tissue-3-ply-32-rolls-5057468",
   "https://www.hotukdeals.com/deals/friendship-gifts-for-women-crystal-suncatcher-5057464",
   "https://www.hotukdeals.com/deals/lego-technic-nasa-artemis-space-launch-system-rocket-42221-5057463",
   "https://www.hotukdeals.com/deals/sim-free-samsung-galaxy-a18-4g-128gb-ai-mobile-phone-black9777925-5057462",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/2-ton-bottle-jack-hydraulic-jack-heavy-duty-sold-by-chameleon-codewing-ltd-5057809",
   "https://www.hotukdeals.com/deals/snickers-creamy-peanut-butter-milk-chocolate-snack-treats-multipack-146g-ss-ps149ps141-5057808",
   "https://www.hotukdeals.com/deals/medicube-jelly-gel-mask-with-brightening-kojic-acid-turmeric-4ea-ss-ps902-5057807",
-  "https://www.hotukdeals.com/deals/oxo-vegetable-stock-cubes-24-cubes-save-25p-at-checkout-ps3ps251-ss-5057806"
+  "https://www.hotukdeals.com/deals/oxo-vegetable-stock-cubes-24-cubes-save-25p-at-checkout-ps3ps251-ss-5057806",
+  "https://www.dealabs.com/bons-plans/cable-audio-amazon-basics-rca-a-rca-de-1524m-pour-caisson-de-basses-avec-prises-plaquees-or-3479954",
+  "https://www.hotukdeals.com/deals/outsunny-3-tier-mini-greenhouse-with-pe-cover-127h-x-59w-x-39d-cm-green-5057816",
+  "https://www.hotukdeals.com/deals/lego-pokemon-72168-rayquaza-set-for-adults-5057815",
+  "https://www.hotukdeals.com/deals/amazon-basics-small-tool-bag-305-cm-grey-5057814",
+  "https://www.hotukdeals.com/deals/daz-washing-powder-125-washes-family-pack-laundry-detergent-ss-ps1170ps1047-5057813",
+  "https://www.hotukdeals.com/deals/meaco-dry-arete-one-10l-dehumidifier-air-purifier-5-year-warranty-5057812",
+  "https://www.hotukdeals.com/deals/old-bay-seasoning-blend-of-zesty-savoury-herbs-spices-perfect-for-meat-poultry-seafood-280g-jar-ss-ps332ps297-5057811"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796622611.5624454,
+  "geizhals": 1796624593.302612,
   "ebay": 1796624276.1172347
  },
  "ebay_seen": {
