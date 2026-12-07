@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/r-type-dx-5-spiele-auf-einer-game-boy-kassette-gbgbc-deluxe-edition-vorbestellung-release-28022027-2890233",
   "https://www.mydealz.de/deals/hotel-schweizer-hof-kassel-inkl-fruhstuck-wellness-freizeitpaket-pp-2-nachte-2890232",
   "https://www.mydealz.de/deals/antalya-turkei-5-nachte-im-5-sherwood-exclusive-lara-inkl-flug-transfer-all-inclusive-ab-475eur-pp-beheizte-pools-2858681",
   "https://www.dealabs.com/bons-plans/eoiwuy-support-ordinateur-portable-rotation-360-3479548",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/forest-master-8-ton-log-splitter-code-stack-5057770",
   "https://www.mydealz.de/deals/decathlon-15-auf-fitnessgerate-fur-zuhause-ab-200eur-mindestbestellwert-2890531",
   "https://www.mydealz.de/deals/kaufland-xtra-personalisiert-2-coppenrath-wiese-brotchen-gratis-ab-5eur-mew-2890530",
-  "https://www.mydealz.de/deals/razer-blackshark-v2-pro-2023-kabelloses-gaming-headset-schwarz-fur-95-eur-vergleich-11099-eur-galaxus-2890532"
+  "https://www.mydealz.de/deals/razer-blackshark-v2-pro-2023-kabelloses-gaming-headset-schwarz-fur-95-eur-vergleich-11099-eur-galaxus-2890532",
+  "https://www.mydealz.de/deals/parkside-druckluft-werkzeugset-inkl-zubehor-lidl-plus-2890533"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796612711.8211157,
-  "ebay": 1796612392.1785867
+  "ebay": 1796613451.7359185
  },
  "ebay_seen": {
   "187110721591": 139.1,
