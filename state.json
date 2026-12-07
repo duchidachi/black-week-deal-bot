@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/hotel-schweizer-hof-kassel-inkl-fruhstuck-wellness-freizeitpaket-pp-2-nachte-2890232",
-  "https://www.mydealz.de/deals/antalya-turkei-5-nachte-im-5-sherwood-exclusive-lara-inkl-flug-transfer-all-inclusive-ab-475eur-pp-beheizte-pools-2858681",
-  "https://www.dealabs.com/bons-plans/eoiwuy-support-ordinateur-portable-rotation-360-3479548",
-  "https://www.dealabs.com/bons-plans/collector-calendrier-de-lavent-yankee-candle-3479547",
-  "https://www.dealabs.com/bons-plans/50-en-bon-d-achat-sur-rayon-jouet-3479546",
-  "https://www.dealabs.com/bons-plans/lot-de-4-valises-burton-london-gris-fonce-3479544",
   "https://www.chollometro.com/ofertas/3l-aceite-de-oliva-virgen-extra-consum-2105205",
   "https://www.chollometro.com/ofertas/skechers-hombre-meroe-alden-slip-in-entrenador-tallas-43-al-455-2105202",
   "https://www.chollometro.com/ofertas/reacondicionados-rl-corsair-nautilus-360-rs-argb-por-4999-eur-y-mas-icue-link-titan-240360-h170i-lcd-420mm-noctua-nh-d15s-2105198",
@@ -1558,7 +1552,13 @@
   "https://www.mydealz.de/deals/decathlon-15-auf-fitnessgerate-fur-zuhause-ab-200eur-mindestbestellwert-2890531",
   "https://www.mydealz.de/deals/kaufland-xtra-personalisiert-2-coppenrath-wiese-brotchen-gratis-ab-5eur-mew-2890530",
   "https://www.mydealz.de/deals/razer-blackshark-v2-pro-2023-kabelloses-gaming-headset-schwarz-fur-95-eur-vergleich-11099-eur-galaxus-2890532",
-  "https://www.mydealz.de/deals/parkside-druckluft-werkzeugset-inkl-zubehor-lidl-plus-2890533"
+  "https://www.mydealz.de/deals/parkside-druckluft-werkzeugset-inkl-zubehor-lidl-plus-2890533",
+  "https://www.dealabs.com/bons-plans/chargeur-usb-ugreen-nexode-100w-3-ports-vendeur-tiers-3479932",
+  "https://www.dealabs.com/bons-plans/chargeur-usb-c-anker-nano-45w-avec-cable-18m-noir-ou-blanc-vendeur-tiers-3479931",
+  "https://nl.pepper.com/aanbiedingen/3x-yula-living-vogelgeluiden-huisje-met-bewegingsensor-431188",
+  "https://www.hotukdeals.com/deals/baseus-picogo-am41-03-ultra-slim-5000mah-qi1-75w-for-iphone-magsafe-power-bank-pd-20w-wired-titanium-sold-by-baseus-store-fba-5057773",
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-buttons-bag-100g-with-more-card-via-app-in-store-selected-accounts-5057772",
+  "https://www.hotukdeals.com/deals/50-of-on-lidle-festive-faves-5057771"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796612711.8211157,
-  "ebay": 1796613451.7359185
+  "ebay": 1796614377.1492715
  },
  "ebay_seen": {
   "187110721591": 139.1,
