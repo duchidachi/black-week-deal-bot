@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pack-of-two-led-gu10-250l-bulbs-warm-white-5057413",
   "https://www.hotukdeals.com/deals/cadbury-fingers-114g-5057416",
   "https://www.hotukdeals.com/deals/calvin-klein-man-eau-de-toilette-for-men-5057415",
   "https://www.hotukdeals.com/deals/willo-the-wisp-the-complete-collection-series-one-two-blu-ray-5057414",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/volkswagen-vw-golf-variant-tsi-inkl-lieferung-auch-als-r-333ps-r-line-life-limited-o-style-mitohne-dsg-etsi-o-tdieu-neuwagen-2890521",
   "https://www.mydealz.de/deals/555-extra-punkte-bei-bezahlung-mit-payback-pay-2890497",
   "https://www.mydealz.de/deals/lokal-hamburg-harburgaldi-nord-whisky-restbestand-bulleit-bourbon-fur-1499-eur-talisker-skye-singleton-andalucia-resera-2890541",
-  "https://www.preisjaeger.at/deals/billa-und-billa-plus-biersammelpass-374049"
+  "https://www.preisjaeger.at/deals/billa-und-billa-plus-biersammelpass-374049",
+  "https://www.mydealz.de/deals/galeria-adventskalender-30-auf-wasche-schlafanzug-unterwasche-t-shirt-boss-falke-manguun-tommy-hilfiger-uvm-2890543"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796618652.0517285,
-  "ebay": 1796619388.9149
+  "ebay": 1796620316.4955764
  },
  "ebay_seen": {
   "187110721591": 139.1,
