@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-07T05:17:44+00:00"
+   "checked": "2026-12-07T05:50:25+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-07T05:18:15+00:00"
+   "checked": "2026-12-07T05:51:27+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-07T05:18:43+00:00"
+   "checked": "2026-12-07T05:50:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.99,
-   "checked": "2026-12-07T05:18:30+00:00"
+   "checked": "2026-12-07T05:51:16+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-07T05:18:04+00:00"
+   "checked": "2026-12-07T05:50:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-07T05:18:56+00:00"
+   "checked": "2026-12-07T05:51:42+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.98,
-   "checked": "2026-12-07T05:19:13+00:00"
+   "checked": "2026-12-07T05:52:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/echappees-belles-11-routes-mythiques-dexception-3479559",
-  "https://www.chollometro.com/ofertas/snowrunner-ps4-2105222",
-  "https://www.chollometro.com/ofertas/skechers-hillcrest-zapatillas-de-senderismo-hombre-2105221",
-  "https://www.chollometro.com/ofertas/robot-de-cocina-multifuncion-totalchef-rk10-2105218",
-  "https://www.chollometro.com/ofertas/china-shangai-vuelos-directos-de-ida-y-vuelta-equipaje-facturado-gratis-por-solo-498eur-mayo-junio-salidas-desde-barcelona-2105216",
-  "https://www.hotukdeals.com/deals/lego-botanicals-bouquet-of-roses-10328-5057424",
-  "https://www.hotukdeals.com/deals/pure-air4-e-scooter-5057423",
   "https://www.hotukdeals.com/deals/baylis-harding-wild-cherry-vanilla-luxury-large-stack-gift-set-limited-edition-nectar-price-5057422",
   "https://www.hotukdeals.com/deals/quality-street-assorted-chocolate-christmas-tin-700g-discount-at-checkout-5057421",
   "https://www.mydealz.de/deals/lyon-bus-metro-tram-am-812-ab-16-uhr-gratis-statt-210-eur-je-fahrt-in-zone-1-2-2890249",
@@ -1558,7 +1551,14 @@
   "https://www.mydealz.de/deals/cotsoco-nackenmassagegerat-mit-warme-3d-shiatsu-2890550",
   "https://www.mydealz.de/deals/nivea-in-dusch-body-milk-400-ml-korpercreme-mit-mandel-ol-und-wasseraktivierter-5in1-pflege-formel-spar-abo-prime-2890549",
   "https://www.mydealz.de/deals/rewe-bonus-gutschein-im-adventskalender-10-auf-tiefkuhlkost-2890551",
-  "https://www.hotukdeals.com/deals/30-days-free-amazon-prime-trial-via-the-gym-group-app-5057786"
+  "https://www.hotukdeals.com/deals/30-days-free-amazon-prime-trial-via-the-gym-group-app-5057786",
+  "https://www.mydealz.de/deals/inglourious-basterds-quentin-tarantino-digital-2890553",
+  "https://www.mydealz.de/deals/todimart-t3a-e-scooter-mit-abe-36v-78ah-20kmh-25-35km-reichweite-app-steuerung-faltbar-bis-120-kg-belastbar-versand-aus-de-2890552",
+  "https://www.dealabs.com/bons-plans/coffret-tomb-raider-iv-vi-remastered-starring-lara-croft-sur-ps5-selection-de-magasins-3479945",
+  "https://www.hotukdeals.com/deals/magnusson-aluminium-folding-work-platform-600mm-x-475mm-x-390mm-free-cc-5057790",
+  "https://www.hotukdeals.com/deals/forge-steel-mixed-angle-screwdriver-set-112-pieces-free-cc-5057789",
+  "https://www.hotukdeals.com/deals/free-1-month-apple-music-trial-via-the-gym-group-app-new-subscribers-only-5057788",
+  "https://www.hotukdeals.com/deals/halfords-2-tonne-low-profile-hydraulic-trolley-jack-free-cc-5057787"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796620633.1569293,
+  "geizhals": 1796622611.5624454,
   "ebay": 1796622291.2914443
  },
  "ebay_seen": {
