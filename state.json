@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/amazon-basics-set-3-cestas-de-rejilla-rectangular-2106530",
-  "https://nl.pepper.com/aanbiedingen/philips-hue-devote-s-plafondlamp-431281",
-  "https://www.hotukdeals.com/deals/ninja-perfect-temperature-17l-kettle-free-click-collect-5058282",
-  "https://www.hotukdeals.com/deals/orient-mako-gmt-sapphire-43mm-orange-dial-steel-mens-automatic-watch-with-code-5058281",
-  "https://www.mydealz.de/deals/telekom-netz-congstar-nintendo-switch-2-allnet-flat-250gb-5g-25eurmonat-ez-2995eur-2869834",
-  "https://www.dealabs.com/bons-plans/nintendo-switch-2-pro-controller-black-3480314",
-  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-83l-easy-fry-dual-essential-yy6022fb-tefal-3480313",
-  "https://www.dealabs.com/bons-plans/lampe-paladone-fortnite-peely-3480310",
   "https://www.dealabs.com/bons-plans/lot-de-10-surligneurs-stabilo-swing-cool-pastel-3480303",
   "https://www.dealabs.com/bons-plans/lego-icons-le-seigneur-des-anneaux-barad-dur-10333-3480309",
   "https://www.chollometro.com/ofertas/4-x-matutano-bugles-3ds-conos-de-maiz-85-g-085eur-cada-unidad-2106542",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/jvc-ha-z330t-a-compact-true-wireless-earbuds-active-noise-cancelling-lightweight-stylish-design-bt-52-waterproof-ipx4-blue-5058654",
   "https://www.hotukdeals.com/deals/hammerite-ultima-paint-750ml-multiple-colours-5058652",
   "https://www.hotukdeals.com/deals/lego-ninjago-destinys-bounty-board-game-5058650",
-  "https://www.hotukdeals.com/deals/tapo-p11-mini-smart-wi-fi-plug-energy-monitoring4-pack-5058651"
+  "https://www.hotukdeals.com/deals/tapo-p11-mini-smart-wi-fi-plug-energy-monitoring4-pack-5058651",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-dobble-connect-power-up-jeu-dobservation-2-a-8-joueurs-via-6eur-sur-la-carte-fidelite-3480659",
+  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-wave-buds-2-blanc-jbl-3480658",
+  "https://www.dealabs.com/bons-plans/cocotte-staub-en-fonte-emaillee-24cm-3480656",
+  "https://www.chollometro.com/ofertas/teclado-mecanico-ajazz-nk68-65-cableado-envio-gratis-nuevos-usuarios-2107119",
+  "https://www.chollometro.com/ofertas/otuken-rise-of-the-steppe-2107117",
+  "https://www.hotukdeals.com/deals/aairsk-gt900-dual-suspension-electric-mountain-bike-5058659",
+  "https://www.hotukdeals.com/deals/free-album-download-various-artists-cuneiform-records-the-albums-of-2026-5058658",
+  "https://www.hotukdeals.com/deals/wago-221-splicing-connector-assortment-25-pack-235-port-lever-nut-connectors-12-24-awg-sold-shipped-by-electrical4all-5058657"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796676088.9265833,
-  "ebay": 1796675767.21395
+  "ebay": 1796676832.0111568
  },
  "ebay_seen": {
   "187110721591": 139.1,
