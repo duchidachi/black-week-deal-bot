@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/orbegozo-kfm-330-cafetera-italiana-3-tazas-apta-para-cocina-de-gas-vitroceramica-y-electrica-2105139",
-  "https://www.hotukdeals.com/deals/up-to-50-off-christmas-gifts-includes-lynx-bulldog-loreal-revolution-nivea-more-eg-lip-balm-set-lynx-africa-duo-ps399-free-c-5057385",
-  "https://www.mydealz.de/deals/lenovo-thinkpad-universal-usb-c-dock-40ay-5d21b41471-inkl-90w-netzteil-refurbished-sehr-gut-fur-8680-eur-inkl-versand-your-next-it-2890218",
-  "https://www.mydealz.de/deals/dm-adventskalender-30-auf-braun-online-offline-2890217",
-  "https://www.mydealz.de/deals/leuchturm-notizbuch-b6-2890216",
-  "https://www.mydealz.de/deals/mediamarkt-20-fach-punkte-in-der-app-nintendo-switch-2-mario-kart-world-fur-effektiv-44910-eur-nintendo-switch-2-42309-eur-2890215",
-  "https://www.mydealz.de/deals/bundesweit-payback-10fachp-coupon-auf-fast-alles-ab-2-eur-bei-netto-md-2890214",
-  "https://www.mydealz.de/deals/doppio-passo-bio-lokal-globus-neutraubling-2890213",
-  "https://www.mydealz.de/deals/amd-ryzen-9-9900x-geforce-rtx-5080-16g-32gb-ddr5-2tb-m2-ssd-gaming-pc-2890212",
-  "https://www.mydealz.de/deals/enpass-premium-lifetime-passwortmanager-ohne-abo-fur-6839-eur-40-windows-macos-linux-android-ios-2890211",
-  "https://www.mydealz.de/deals/osram-flex-cob-led-streifen-5-m-in-warmem-gelb-homogenes-licht-fur-wohnraume-5-m-lange-24-w-2100-lm-3000-k-bis-30000-std-ip20-2890210",
-  "https://www.dealabs.com/bons-plans/monopoly-go-jeu-de-plateau-familial-jeu-de-societe-strategique-inspire-du-jeu-mobile-3479529",
-  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-batterie-remplacable-100-en-bons-dachat-eleclerc-bollene-84-saint-paul-3-chateaux-26-3479531",
-  "https://www.dealabs.com/bons-plans/calvin-klein-icon-boxers-en-coton-stretch-coupe-decontractee-lot-de-3-pour-homme-3479530",
   "https://www.chollometro.com/ofertas/stabilo-rotulador-premium-pen-68-2105162",
   "https://www.chollometro.com/ofertas/arcos-cuchillo-carnicero-acero-inoxidable-nitrum-200-mm-cuchillo-profesional-para-cortar-carne-pescado-y-verduras-mango-de-polioximetileno-2105159",
   "https://www.chollometro.com/ofertas/taza-lilo-y-stich-coco-2105158",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/amazon-basics-cordless-screwdriver-36v-rechargeable-electric-screwdriver-by-skil-300-rpm-5-nm-usb-c-led-lights-34-piece-bit-set-5057718",
   "https://www.hotukdeals.com/deals/amazon-basics-portable-desk-fan-7-inch-quiet-operation-cooling-3-speed-settings-90-variable-tilt-white-5057717",
   "https://www.hotukdeals.com/deals/3-x-rimmel-soft-kohl-eyeliner-black-ps463-max-ss-5057716",
-  "https://www.hotukdeals.com/deals/ltd-escape-the-dark-castle-board-game-thetbl001-a11-5057715"
+  "https://www.hotukdeals.com/deals/ltd-escape-the-dark-castle-board-game-thetbl001-a11-5057715",
+  "https://www.mydealz.de/deals/lidl-plus-weihnachtsstern-oder-schokolade-umsonst-2890503",
+  "https://www.mydealz.de/deals/amazon-basics-by-skil-akku-schraubendreher-wiederaufladbar-36-v-4v-max-mit-10-teiligem-bit-set-und-usb-kabel-prime-2890502",
+  "https://www.mydealz.de/deals/terra-creta-olivenol-5l-2890501",
+  "https://www.mydealz.de/deals/jayo-petg-3d-druck-filament-11-kg-10-11-kg-fur-ca-587-eurkg-verschiedene-farben-und-farbmixe-fur-viele-fdm-drucker-geeignet-2890500",
+  "https://www.dealabs.com/bons-plans/coque-spigen-tough-armor-magfit-compatible-samsung-galaxy-s26-ultra-vendeur-tiers-3479909",
+  "https://www.hotukdeals.com/deals/orico-pixcharge-10000mah-power-bank-pixel-display-portable-charger-with-built-in-usb-c-cable-5057727",
+  "https://www.hotukdeals.com/deals/lego-icons-the-lord-of-the-rings-minas-tirith-11377-5057726",
+  "https://www.hotukdeals.com/deals/lego-icons-the-lord-of-the-rings-rivendell-10316-5057725",
+  "https://www.hotukdeals.com/deals/ravenswatch-xbox-one-xbox-series-xs-xbox-cloud-gaming-5057724",
+  "https://www.hotukdeals.com/deals/lego-icons-star-trek-uss-enterprise-ncc-1701-d-10356-5057723",
+  "https://www.hotukdeals.com/deals/soundcore-anker-boom-3i-by-anker-rugged-50w-outdoor-bluetooth-speaker-sold-by-ankerdirect-uk-fba-5057722",
+  "https://www.hotukdeals.com/vouchers/christmas-wishlist-sale-codes-selected-items-5056164",
+  "https://www.hotukdeals.com/deals/xxl-sweet-bbq-pork-rib-rack-5054884",
+  "https://www.hotukdeals.com/deals/royal-greenland-coldwater-prawns-1kg-5055854"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796600866.5522075,
-  "ebay": 1796601595.9332473
+  "ebay": 1796602519.5987945
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1881,7 +1881,8 @@
   "https://www.mydealz.de/deals/schneeflockchen-eine-winterlicher-liebesroman-gratis-ebook-amazon-kindle-43-500-bewertungen-2862698",
   "https://www.mydealz.de/deals/gas-donerroboter-mit-schneidsystem-4-brenner-max-95-kg-2871358",
   "https://www.mydealz.de/deals/roborock-saros-z70-saugroboter-mit-wischfunktion-und-omnigrip-greifarm-22000-pa-heisswasser-moppwasche-adaptilift-chassis-2868388",
-  "https://www.mydealz.de/deals/indiana-jones-und-der-grosse-kreis-premium-edition-ps5-playstation-store-2862695"
+  "https://www.mydealz.de/deals/indiana-jones-und-der-grosse-kreis-premium-edition-ps5-playstation-store-2862695",
+  "https://www.mydealz.de/deals/wiha-essential-stiftschlussel-set-14-tlg-2875980"
  ],
  "geizhals": {}
 }
