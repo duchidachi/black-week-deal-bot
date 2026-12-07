@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/eau-de-parfum-boss-bottled-infinite-100-ml-3479551",
-  "https://www.hotukdeals.com/deals/snackles-series-2-wave-2-snack-swap-monkey-35-cm-by-zuru-cuddly-squishy-comfort-plush-with-license-snack-brand-accessory-monkey-5057420",
   "https://www.hotukdeals.com/deals/lego-technic-mercedes-amg-f1-w14-e-performance-42171-5057419",
   "https://www.hotukdeals.com/deals/domestos-power-fresh-toilet-gel-floral-fresh-6-x-750-ml-ss-ps849-plus-10-voucher-5057418",
   "https://www.hotukdeals.com/deals/hustle-flow-4k-blu-ray-5057417",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/amazon-solarway-1000-w-solarmodule-2500-w-bifazial-glasglas-full-black-n-type-2849019",
   "https://www.mydealz.de/deals/switchbot-ki-art-frame-73-mit-farb-e-ink-display-2846558",
   "https://www.hotukdeals.com/deals/by-amazon-toilet-cistern-block-blue-2x50g-5057785",
-  "https://www.hotukdeals.com/deals/buy-a-hot-drink-and-get-a-free-slice-of-cake-at-the-place-to-eat-or-platter-john-lewis-via-john-lewis-app-5057784"
+  "https://www.hotukdeals.com/deals/buy-a-hot-drink-and-get-a-free-slice-of-cake-at-the-place-to-eat-or-platter-john-lewis-via-john-lewis-app-5057784",
+  "https://www.mydealz.de/deals/heise-make-sonderheft-2024-alte-handys-neue-projekte-pdf-2890544",
+  "https://www.dealabs.com/bons-plans/sac-a-dos-patagonia-fieldsmith-lid-pack-28l-3479939"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796620633.1569293,
-  "ebay": 1796620316.4955764
+  "ebay": 1796621364.541877
  },
  "ebay_seen": {
   "187110721591": 139.1,
