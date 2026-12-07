@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/burostuhl-baltimore-mit-coupon-fur-35eur-2872021",
-  "https://www.mydealz.de/deals/mondraker-sly-r-2026-light-e-mtb-mit-bosch-sx-400-wh-und-sram-eagle-axs-grosse-m-bis-xl-2890222",
-  "https://www.dealabs.com/bons-plans/jusqua-20-sur-une-selection-de-pots-de-miel-3479539",
-  "https://www.dealabs.com/bons-plans/eau-de-toilette-tommy-hilfiger-new-york-100ml-3479538",
   "https://www.dealabs.com/bons-plans/velo-de-gravel-lapierre-crosshill-cf-80-carbon-sram-force-xplr-axs-13v-roues-zipp-303-xplr-s-xs-ou-xl-3479537",
   "https://www.dealabs.com/bons-plans/1-demi-poulet-riz-aloco-sauce-verte-orangina-3479536",
   "https://www.dealabs.com/bons-plans/le-coq-sportif-ess-tee-ss-n1-t-shirt-homme-3479535",
@@ -1558,7 +1554,11 @@
   "https://www.mydealz.de/deals/yello-uber-shoop-50eur-cashback-auf-valide-vertragsabschlusse-von-strom-gas-warme-und-autostrom-2890515",
   "https://www.hotukdeals.com/deals/siramico-coatings-anti-mould-paint-10-years-resistant-1-litre-ps1443-max-ss-sold-shipped-by-siramico-coatings-ltd-5057746",
   "https://www.hotukdeals.com/deals/tapo-c210-2k-3mp-pantilt-indoor-security-camera-back-down-to-black-friday-price-5057745",
-  "https://www.hotukdeals.com/deals/amazon-basics-25w-qi22-certified-wireless-charging-pad-magsafe-magnetic-iphoneandroidgoogle-no-adapter-black-5057744"
+  "https://www.hotukdeals.com/deals/amazon-basics-25w-qi22-certified-wireless-charging-pad-magsafe-magnetic-iphoneandroidgoogle-no-adapter-black-5057744",
+  "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2890519",
+  "https://www.preisjaeger.at/gutschein/lidl-fotos-30-auf-alle-fotogeschenke-tassen-magnete-puzzle-kerze-374033",
+  "https://www.hotukdeals.com/deals/buffalo-trace-kentucky-straight-bourbon-whiskey-70cl-40-abv-5057748",
+  "https://www.hotukdeals.com/deals/rimmel-60-seconds-super-shine-nail-polish-430-coralicious-quick-dry-nail-polish-ultra-shiny-finish-easy-to-applyvibrant-colour-8ml-5057747"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796604802.0874302,
-  "ebay": 1796604486.6845875
+  "ebay": 1796605529.561055
  },
  "ebay_seen": {
   "187110721591": 139.1,
