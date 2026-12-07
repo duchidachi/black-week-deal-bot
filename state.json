@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/perfectdraft-black-zapfanlage-mit-anheuser-busch-bud-fass-und-perfectdraft-glasern-2890270",
-  "https://www.dealabs.com/bons-plans/jet-kave-adventure-sur-nintendo-switch-dematerialise-3479600",
-  "https://www.dealabs.com/bons-plans/philips-aspirateur-balai-sans-fil-avec-brosse-360-3479598",
-  "https://www.dealabs.com/bons-plans/lot-de-3-t-shirt-jack-jones-100-coton-col-rond-tailles-s-au-xxl-3479596",
-  "https://www.dealabs.com/bons-plans/xperia-5-iv-128-go-blanc-ecru-white-reconditionne-excellent-etat-3479595",
-  "https://www.dealabs.com/bons-plans/chargeur-voiture-electrique-type-2-37-kw-16a-cable-7-m-prise-domestique-application-wi-fi-3479593",
-  "https://www.dealabs.com/bons-plans/amplificateur-a-lampe-pour-guitare-electrique-ashdown-sx-5c-12-pouces-5-w-3479594",
-  "https://www.chollometro.com/ofertas/amazon-basics-par-de-mancuernas-de-neopreno-8kg-2105267",
-  "https://www.chollometro.com/ofertas/asus-rog-strix-1000w-platinum-fuente-de-alimentacion-2105265",
-  "https://nl.pepper.com/aanbiedingen/ixxi-voucher-eur65-tegoed-voor-eur50-431144",
-  "https://www.hotukdeals.com/deals/foldable-drone-with-1080p-hd-camera-for-beginners-28-lcd-screen-remote-3-speed-modes-optical-flow-positioning-one-key-takeoff-landing-5057461",
-  "https://www.hotukdeals.com/deals/john-frieda-go-blonder-lightening-shampoo-250ml-blonde-hair-5057460",
   "https://www.dealabs.com/bons-plans/bouteille-de-vin-rouge-chateau-la-rose-cotes-rol-2016-saint-emilion-grand-cru-3479604",
   "https://www.dealabs.com/bons-plans/selection-de-39-jeux-passes-en-free-to-play-sur-pc-ex-folie-minerale-the-last-delivery-man-on-earth-dreamfisher-steam-3479602",
   "https://www.dealabs.com/bons-plans/rail-de-rangement-moto-constands-m2-3479601",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/mcvities-milk-chocolate-caramel-biscuit-slices-multipack-5057804",
   "https://www.hotukdeals.com/deals/price-reductions-on-tommy-hilfiger-watches-5057803",
   "https://www.hotukdeals.com/deals/john-lewis-app-reward-for-select-customer-a-crumble-mince-pie-and-drink-5057802",
-  "https://www.hotukdeals.com/deals/jordans-country-crisp-dark-chocolate-6-boxes-save-ps660-at-checkout-ps15ps1176-ss-5057801"
+  "https://www.hotukdeals.com/deals/jordans-country-crisp-dark-chocolate-6-boxes-save-ps660-at-checkout-ps15ps1176-ss-5057801",
+  "https://www.mydealz.de/deals/westmark-fett-trenn-kanne-5-jahre-garantie-fullvolumen-1-liter-kunststoff-transparent-prime-2890565",
+  "https://www.mydealz.de/deals/mellansel-ausziehtisch-eichenfurnier-220x95x75-cm-ikea-family-siegen-2890563",
+  "https://www.mydealz.de/deals/prinzessin-mononoke-chihiros-reise-ins-zauberland-der-junge-und-der-reiher-wie-der-wind-sich-hebt-ghibli-miyazaki-amazon-vod-2890562",
+  "https://www.mydealz.de/deals/prime-spar-abo-abtei-nase-frei-nasenspray-20-ml-meerwasser-eukalyptus-140-spruhstosse-wirkt-in-2-minuten-ohne-gewohn-effekt-2890561",
+  "https://www.dealabs.com/bons-plans/client-amex-platinum-30-de-vos-achats-rembourses-chez-amazon-3479952",
+  "https://www.dealabs.com/bons-plans/client-amex-platinum-50eur-rembourses-sur-votre-carte-des-250eur-chez-amazon-3479951",
+  "https://www.chollometro.com/ofertas/casco-de-moto-racing-suomy-sr-gp-evo-top-racer-tricarboco-ece2206-1-dd-con-pinlock-tallas-de-xs-a-2xl-2105949",
+  "https://www.hotukdeals.com/deals/2-pack-wall-thermometers-for-indoor-and-outdoor-temperature-monitoring-two-thermometers-with-celsius-and-fahrenheit-scales-5057810",
+  "https://www.hotukdeals.com/deals/2-ton-bottle-jack-hydraulic-jack-heavy-duty-sold-by-chameleon-codewing-ltd-5057809",
+  "https://www.hotukdeals.com/deals/snickers-creamy-peanut-butter-milk-chocolate-snack-treats-multipack-146g-ss-ps149ps141-5057808",
+  "https://www.hotukdeals.com/deals/medicube-jelly-gel-mask-with-brightening-kojic-acid-turmeric-4ea-ss-ps902-5057807",
+  "https://www.hotukdeals.com/deals/oxo-vegetable-stock-cubes-24-cubes-save-25p-at-checkout-ps3ps251-ss-5057806"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796622611.5624454,
-  "ebay": 1796623349.659969
+  "ebay": 1796624276.1172347
  },
  "ebay_seen": {
   "187110721591": 139.1,
