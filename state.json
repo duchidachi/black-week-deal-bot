@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/wmf-maza-para-carne-2105297",
-  "https://www.chollometro.com/cupones/30-sin-compra-minima-y-40-en-pedidos-superiores-a-60eur-en-dreambooks-2105298",
-  "https://www.chollometro.com/ofertas/ibili-tostador-acero-estanado-20-x-20-x-5-cm-perfecto-para-camper-2105293",
-  "https://nl.pepper.com/aanbiedingen/darksiders-iii-nintendo-switch-nintendo-eshop-431148",
-  "https://www.hotukdeals.com/deals/cape-herb-spice-texan-steakhouse-seasoning-100-g-tin-1-pack-5057486",
-  "https://www.hotukdeals.com/deals/free-coffee-upon-signup-and-10th-one-also-free-spar-barista-bar-app-scotland-only-5057485",
   "https://www.hotukdeals.com/deals/lego-fortnite-klombo-figure-building-toy-77077-w-code-free-cc-5057483",
   "https://www.mydealz.de/deals/aldi-sud-activ-energy-50-st-alkaline-batterien-749eur-oder-8-st-wiederaufladbare-batterien-799eur-aa-bzw-aaa-015eurst-bzw-1eurst-2890290",
   "https://www.dealabs.com/bons-plans/25eur-par-tranche-de-100eur-sur-tout-le-magasin-dont-consoles-jv-lego-tv-ordinateur-manege-a-bijouxetc-hors-livre-et-carte-cadeaux-3479627",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/amazon-basics-long-reach-pliers-set-black-3-count-5057831",
   "https://www.hotukdeals.com/deals/hisense-55u8qtuk-55-inch-mini-led-4k-uhd-smart-tv-or-65-inch-ps799-5-year-warranty-auto-discount-at-checkout-5057830",
   "https://www.hotukdeals.com/deals/amazon-basics-27-piece-ratchet-screwdriver-set-with-magnetic-bit-holder-black-5057829",
-  "https://www.hotukdeals.com/deals/woodwick-scented-candle-with-crackling-wick-vanilla-sea-salt-5057828"
+  "https://www.hotukdeals.com/deals/woodwick-scented-candle-with-crackling-wick-vanilla-sea-salt-5057828",
+  "https://www.mydealz.de/deals/cosori-airfryer-turbo-tower-pro-108l-dual-blaze-tech-pfas-freie-keramikbeschichtung-heissluftfritteuse-2630w-eissilber-2890577",
+  "https://www.preisjaeger.at/deals/bodum-kenya-kaffeebereiter-1l-374037",
+  "https://www.dealabs.com/bons-plans/iscooter-dx6pro-trottinette-electrique-pour-adultes-batterie-52-v-20-ah-autonomie-de-100-km-pneus-tout-terrain-17-pouces-3479969",
+  "https://www.hotukdeals.com/deals/mens-dkny-giants-available-in-black-white-grey-olive-charcoal-navy-5057839",
+  "https://www.hotukdeals.com/deals/forge-steel-mixed-multi-bit-screwdriver-set-23-pieces-free-cc-5057838",
+  "https://www.hotukdeals.com/deals/samsung-mx-st50fxu-tower-party-speaker-240-watts-automatic-discount-at-checkout-5057837"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796624593.302612,
-  "ebay": 1796625341.8364344
+  "ebay": 1796626269.1788034
  },
  "ebay_seen": {
   "187110721591": 139.1,
