@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-deckbau-kollektion-1-holografische-karte-39-trainerkarten-1-boosterpack-2890227",
-  "https://www.mydealz.de/deals/4-centrovital-wellness-hotel-bei-berlin-inkl-fruhstuck-spa-fur-99-euro-fur-2-personen-pro-nacht-2890228",
-  "https://www.mydealz.de/deals/trinkgut-moet-chandon-brut-imperial-champagner-075-l-in-geschenkverpackung-fur-3599-eur-2890226",
-  "https://www.mydealz.de/deals/schmidt-spielesammlung-mit-300-spielmoglichkeiten-brett-wurfel-und-kartenspiele-ab-6-jahren-ab-1-spieler-amazon-prime-2890225",
-  "https://www.chollometro.com/ofertas/ccafetera-delonghi-icona-vintage-varios-colores-2105188",
-  "https://www.chollometro.com/ofertas/adidas-essentials-small-logo-t-shirt-camiseta-de-manga-corta-mujer-2105187",
   "https://www.chollometro.com/ofertas/meta-glasses-gafas-con-ia-adventurer-grandes-tortoise-lentes-en-marron-2105186",
   "https://www.hotukdeals.com/deals/8-mars-soft-nougat-caramel-milk-chocolate-bar-multipack-276g-5057406",
   "https://www.hotukdeals.com/deals/sonive-double-mattress-topper-topper-135-x-190cm-deep-fitted-grey-5057405",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/year-end-sale-upto-20-off-bridgestonegoodyearperelli-eg-4x-fully-fitted-tyres-bridgestone-turanza-6-2254517-91w-ev-with-code-5057758",
   "https://www.hotukdeals.com/deals/star-wars-dark-forces-remaster-ps5-game-5057763",
   "https://www.hotukdeals.com/deals/4x-fully-fitted-bridgestone-turanza-t005-tyres-22545-r17-91w-wcode-5057762",
-  "https://www.hotukdeals.com/deals/10-pairs-of-socks-amazon-essentials-mens-comfortable-durable-half-cushioned-cotton-crew-sports-socks-5-11-5057761"
+  "https://www.hotukdeals.com/deals/10-pairs-of-socks-amazon-essentials-mens-comfortable-durable-half-cushioned-cotton-crew-sports-socks-5-11-5057761",
+  "https://www.mydealz.de/deals/1917-399eur-uhd-digital-apple-tv-amazon-video-2890526",
+  "https://www.mydealz.de/deals/belkin-soundform-dot-noise-cancelling-kopfhorer-kabellos-anc-in-4-farben-erhaltlich-je-1999eur-prime-2890525",
+  "https://www.dealabs.com/bons-plans/maquette-en-bois-big-ben-ou-tower-bridge-avec-led-via-remise-au-poanier-3479924",
+  "https://www.hotukdeals.com/deals/transcend-usd350v-high-endurance-256gb-5057766",
+  "https://www.hotukdeals.com/deals/hot-wheels-monster-trucks-stunt-mayhem-ps5-game-5057765",
+  "https://www.hotukdeals.com/deals/amazon-basics-vacuum-storage-bags-for-clothes-medium-5-pack-clear-5057764"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796608739.3503,
-  "ebay": 1796608415.3995728
+  "ebay": 1796609481.273841
  },
  "ebay_seen": {
   "187110721591": 139.1,
