@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T10:25:42+00:00"
+   "checked": "2026-12-08T10:59:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T10:26:32+00:00"
+   "checked": "2026-12-08T10:58:52+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T10:26:46+00:00"
+   "checked": "2026-12-08T10:58:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,48 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T10:25:26+00:00"
+   "checked": "2026-12-08T10:59:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T10:27:05+00:00"
+   "checked": "2026-12-08T10:58:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T10:25:15+00:00"
+   "checked": "2026-12-08T11:00:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T10:26:16+00:00"
+   "checked": "2026-12-08T10:59:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cmf-buds-2-plus-tws-earphones-50db-active-noise-cancelling-ldac-hi-res-audio-615h-battery-fast-charge-with-code-sold-by-vertex-uk-store-5058670",
-  "https://www.mydealz.de/deals/wilfa-probaker-v2-schwarz-km1gs-70-inkl-edelstahl-knethaken-2026-version-2891173",
-  "https://www.mydealz.de/deals/lapierre-spicy-cf-69-shimano-12v-full-suspension-mountainbike-29275-weissmattblau-2025-2891172",
-  "https://www.dealabs.com/bons-plans/tissot-chemin-des-tourelles-automatique-3480679",
-  "https://www.dealabs.com/bons-plans/lego-city-le-camion-de-recyclage-60495-via-10eur-de-fidelite-3480073",
-  "https://www.dealabs.com/bons-plans/ventouse-hbm-pour-carrelage-avec-pompe-a-vide-110-kg-3480678",
-  "https://www.dealabs.com/bons-plans/barres-proteinees-raw-flapjack-20-g-12-x-75-g-cookies-and-cream-via-prevoyez-et-economisez-3480674",
-  "https://www.chollometro.com/ofertas/airport-madness-3d-version-completa-16415-gratis-2107148",
-  "https://www.chollometro.com/ofertas/bandolera-marc-opolo-2107147",
-  "https://www.chollometro.com/ofertas/emporio-armani-mujer-reloj-de-32mm-de-acero-inoxidable-pulsera-2107145",
-  "https://www.chollometro.com/ofertas/fossil-blue-reloj-para-hombre-gmt-con-correa-de-piel-2107143",
-  "https://nl.pepper.com/aanbiedingen/differnz-randloos-wandcloset-met-zitting-matzwart-431342",
-  "https://www.hotukdeals.com/deals/back-in-stock-ps5-1tb-two-duelsense-controllers-december-delivery-ps60999-5058683",
-  "https://www.hotukdeals.com/deals/bosch-tassimo-finesse-friendly-starter-kit-bundle-40-coffee-pods-5058682",
-  "https://www.hotukdeals.com/deals/worx-wg927e-40v-powershare-lawnmower-trimmer-twin-pack-2x20v-5058681",
-  "https://www.hotukdeals.com/deals/franks-redhot-original-cayenne-pepper-sauce-x-6-5058680",
-  "https://www.hotukdeals.com/deals/urao-c108-101-inch-narrow-bezel-octa-core-tablet-pc-android-15-24gb420gb-virtual-ram-128gb-rom-5000mah-hd-8001280-screen-dual-camera-5058679",
   "https://www.hotukdeals.com/deals/harvester-breakfast-with-santa-kids-breakfast-surprise-gift-festive-activity-from-ps1299-per-child-5058678",
   "https://www.hotukdeals.com/deals/uperfect-185-inch-120hz-external-portable-screen-laptop-secondary-screen-with-type-c-mini-hdmi-second-display-for-mac-laptop-5058677",
   "https://www.hotukdeals.com/deals/worx-wg733e-20v-brushless-cordless-lawnmower-33cm-200m2-5058676",
@@ -1558,7 +1541,24 @@
   "https://www.chollometro.com/ofertas/funko-pop-rides-deluxe-no-123-harry-potter-sobre-buckbeak-el-prisionero-de-azkaban-2107656",
   "https://www.chollometro.com/ofertas/do-yecla-castano-coleccion-cepas-viejas-2020-75cl-x6-2107663",
   "https://www.hotukdeals.com/deals/cadbury-bournville-cocoa-powder-250-g-approximately-62-servings-amazon-fresh-selected-locations-5059092",
-  "https://www.hotukdeals.com/deals/pantene-molecular-bond-repair-hair-mask-300ml-ps446-prime-ss-5059091"
+  "https://www.hotukdeals.com/deals/pantene-molecular-bond-repair-hair-mask-300ml-ps446-prime-ss-5059091",
+  "https://www.mydealz.de/deals/bayern-starnberger-see-ab-1-nacht-fur-2-personen-im-seehotel-leoni-4-inkl-halbpension-spa-mit-pool-dez-2026-bis-dez-2027-2891372",
+  "https://www.mydealz.de/deals/wandpuzzle-126-teile-mehrfarbige-weltkarte-aus-holz-2891441",
+  "https://www.preisjaeger.at/deals/shopping-gutscheine-bei-mediamarkt-uber-getcards-413-374106",
+  "https://www.dealabs.com/bons-plans/selection-de-sweats-homme-reebok-en-promotion-cols-ronds-quarts-de-zip-capuches-3481047",
+  "https://www.dealabs.com/bons-plans/75404-lego-star-wars-le-transport-dassaut-de-classe-acclamator-3481046",
+  "https://www.dealabs.com/bons-plans/coffret-blu-ray-saint-seiya-les-chevaliers-du-zodiaque-les-5-films-edition-steelbook-3481040",
+  "https://www.chollometro.com/ofertas/juego-de-cubiertos-para-12-personas-cuberteria-acero-inoxidable-de-72-piezas-2107683",
+  "https://www.chollometro.com/ofertas/tatay-set-de-bano-con-dosificador-vaso-jabonera-libre-de-bpa-2107682",
+  "https://www.chollometro.com/ofertas/gafas-de-fiesta-con-contador-de-cervezas-folat-beer-count-2107681",
+  "https://www.chollometro.com/ofertas/jbl-tune-buds-2-auriculares-con-cancelacion-de-ruido-turquesa-bluetooth-53-hasta-48-hrs-de-autonomia-ip54-diseno-ergonomico-2107679",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-tommy-eau-de-toilette-hombre-200ml-2107678",
+  "https://nl.pepper.com/aanbiedingen/ns-wintercity-eerste-klas-upgrade-voor-eur1-431425",
+  "https://www.hotukdeals.com/deals/lebara-sim-only-ps214-50gb-mse-exclusive-monthly-plan-ps790-ps214-5059097",
+  "https://www.hotukdeals.com/deals/technics-eah-az40m2ek-wireless-earbuds-with-noise-cancelling-multipoint-bluetooth-comfortable-in-ear-headset-5059096",
+  "https://www.hotukdeals.com/deals/raidou-remastered-the-mystery-of-the-soulless-army-playstation-5-5059095",
+  "https://www.hotukdeals.com/deals/fiskars-herb-snips-length-129-cm-5059094",
+  "https://www.hotukdeals.com/deals/amazon-soft-toilet-tissue-2-ply-45-rolls-200-sheets-per-roll-265proll-ps1015-max-ss-225proll-5059093"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796725498.7373772,
+  "geizhals": 1796727470.195454,
   "ebay": 1796727155.3486605
  },
  "ebay_seen": {
