@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T15:15:55+00:00"
+   "checked": "2026-12-08T15:48:35+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T15:17:21+00:00"
+   "checked": "2026-12-08T15:50:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T15:16:40+00:00"
+   "checked": "2026-12-08T15:49:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T15:15:41+00:00"
+   "checked": "2026-12-08T15:48:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T15:17:09+00:00"
+   "checked": "2026-12-08T15:50:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T15:16:56+00:00"
+   "checked": "2026-12-08T15:49:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T15:16:10+00:00"
+   "checked": "2026-12-08T15:49:36+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/home-trainer-wahoo-kickr-core-2-zwift-cog-and-click-pignon-orange-3e-generation-3480868",
-  "https://www.dealabs.com/bons-plans/montre-citizen-zenshin-aw0130-85ze-eco-drive-super-titanium-10atm-saphir-398mm-vendeur-luna-time-3480867",
-  "https://www.chollometro.com/ofertas/ugreen-switch-kvm-hdmidp-20-2-entradas-3-salidas-8k-60-hz-para-2-pc-2107392",
-  "https://www.chollometro.com/ofertas/logitech-b110-wired-usb-mouse-2107389",
-  "https://www.chollometro.com/ofertas/simba-fluffyfly-peluche-mariposa-inflable-30-cm-efecto-sorpresa-con-confeti-peluche-blandito-con-ojos-arcoiris-4-modelos-surtidos-envio-2107388",
-  "https://www.chollometro.com/ofertas/sonos-era-100-altavoz-inteligente-con-wi-fi-bluetooth-compatible-con-amazon-alexa-negro-2107387",
-  "https://www.chollometro.com/ofertas/skechers-hombre-summits-high-range-slip-in-entrenador-muchas-tallas-y-colores-disponibles-2107385",
-  "https://www.hotukdeals.com/deals/nothing-ear-45db-anc-lhdc-50-ldac-hi-res-audio-405h-playtime-with-code-vertex-uk-store-5058891",
-  "https://www.hotukdeals.com/deals/12pcs-ring-size-adjuster-set-invisible-tpu-guard-sizer-pads-spiral-tightener-for-loose-bands-5058890",
-  "https://www.hotukdeals.com/deals/baylis-harding-sweet-mandarin-grapefruit-indulgent-body-pamper-duo-gift-set-vegan-friendly-pack-of-2-5058889",
   "https://www.hotukdeals.com/deals/red-dead-redemption-pc-steam-5058888",
   "https://www.hotukdeals.com/deals/security-door-chain-lock-heavy-duty-stainless-steel-5058887",
   "https://www.hotukdeals.com/deals/baseus-bluetooth-headphones-over-ear-superbass-80h-playtimeai-enc-clear-calls-with-checkout-discount-sold-by-baseus-brand-store-fba-5058886",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/la-divina-reinox-olla-para-induccion-22-cm-2108034",
   "https://www.chollometro.com/ofertas/sonoff-zbminil2-interruptor-inteligente-zigbee-sin-neutro-mini-modulo-rele-para-luz-control-de-2-vias-2108033",
   "https://www.hotukdeals.com/deals/reebok-mens-club-c-85-pump-low-top-trainers-whiteblack-or-blackwhite-uk-4-75-5059358",
-  "https://www.hotukdeals.com/deals/ecoflow-rapid-pro-desktop-charger-power-bank-bundle-320w-6-in-1-5-ports-gan-302-lcd-at-ecoflow-fba-5059357"
+  "https://www.hotukdeals.com/deals/ecoflow-rapid-pro-desktop-charger-power-bank-bundle-320w-6-in-1-5-ports-gan-302-lcd-at-ecoflow-fba-5059357",
+  "https://www.mydealz.de/deals/fitx-fur-24-eur-statt-29-eur-im-monat-studenten-2891646",
+  "https://www.mydealz.de/deals/nothing-phone-3-5g-smartphone-667-amoled-120-hz-12-gb-256-gb-snapdragon-8s-gen-4-5150-mah-2891645",
+  "https://www.mydealz.de/deals/jumbo-party-co-family-multi-test-brettspiel-3-bis-15-spieler-ab-8-jahren-prime-2891643",
+  "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
+  "https://www.dealabs.com/bons-plans/radiateur-electrique-a-convection-1500-w-thermostat-reglable-chauffage-dappoint-3481263",
+  "https://www.dealabs.com/bons-plans/etudiants-annee-gratuite-aux-outils-jetbrains-3481262",
+  "https://nl.pepper.com/aanbiedingen/ikea-malm-bedframe-hoog-met-2-bedlades-at-ikea-431478",
+  "https://nl.pepper.com/aanbiedingen/sporthotel-tirolerhof-itter-tirol-7-nachten-all-inclusive-light-2-pers-rustig-voorseizoen-na-de-meivakantie-at-vakantiepiraten-431394",
+  "https://nl.pepper.com/aanbiedingen/paladone-super-mario-mushroom-3d-lamp-431481",
+  "https://www.hotukdeals.com/deals/samsung-s90h-55-oled-glare-free-4k-vision-ai-smart-tv-2026-qe55s90h-5059360"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796742928.0486543,
-  "ebay": 1796743967.970588
+  "geizhals": 1796744897.2898133,
+  "ebay": 1796744897.2898133
  },
  "ebay_seen": {
   "187110721591": 139.1,
