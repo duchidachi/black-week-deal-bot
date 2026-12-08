@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T06:04:00+00:00"
+   "checked": "2026-12-08T06:35:28+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T06:03:20+00:00"
+   "checked": "2026-12-08T06:37:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T06:03:45+00:00"
+   "checked": "2026-12-08T06:36:04+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T06:04:29+00:00"
+   "checked": "2026-12-08T06:36:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T06:04:11+00:00"
+   "checked": "2026-12-08T06:36:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T06:03:32+00:00"
+   "checked": "2026-12-08T06:35:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T06:03:09+00:00"
+   "checked": "2026-12-08T06:36:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/2-x-scottex-acolchado-papel-higienico-63-rollos-total-126-rollos-029eur-rollo-2106770",
-  "https://www.chollometro.com/ofertas/converse-chuck-taylor-all-star-lift-hi-platform-zapatillas-altas-de-lona-con-plataforma-negras-445-45-46-48-2106767",
-  "https://nl.pepper.com/aanbiedingen/comfee-cdwef1034bw-vrijstaande-vaatwasser-45cm-met-10-couverts-431313",
-  "https://nl.pepper.com/kortingscode/gratis-kaart-pcl-adventskalender-bonus-431312",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-trousers-for-casual-wear-5058440",
-  "https://www.hotukdeals.com/deals/regina-blitz-kitchen-towel-rolls-x2-aldi-instore-5058439",
-  "https://www.hotukdeals.com/deals/bisto-gravy-granules-all-varieties-asda-5058438",
-  "https://www.hotukdeals.com/deals/ecoflow-10000mah-45w-power-bank-70cm-retractable-cable-usb-c-usb-a-ports-compact-travel-charger-sold-by-ecoflow-europe-fba-5058436",
-  "https://www.hotukdeals.com/deals/anzarun-lite-trainers-black-white-white-w-code-free-del-via-app-members-5058435",
   "https://www.hotukdeals.com/deals/rayman-legends-retold-xbox-series-xs-5058434",
   "https://www.hotukdeals.com/deals/free-single-lindor-milk-chocolate-truffle-chance-to-win-ps50-spend-if-you-pick-up-a-golden-one-4pm-daily-in-store-5057620",
   "https://www.mydealz.de/deals/devialet-dione-512-high-end-soundbar-mit-950watt-dolby-atmos-airplay2-17-treiber-2891018",
@@ -1558,7 +1549,16 @@
   "https://www.mydealz.de/deals/piko-96566-e-lok-rh-2800-120003-sncb-ep-iv-spur-h0-2891263",
   "https://www.mydealz.de/deals/playmobil-animals-friends-elefant-mit-tierpfleger-72068-43-teile-ab-4-jahren-prime-2891262",
   "https://www.hotukdeals.com/deals/felix-gray-cat-food-free-sample0-5058853",
-  "https://www.hotukdeals.com/deals/lego-creator-3in1-fierce-shark-with-a-treasure-chest-31381-379-pieces-5058852"
+  "https://www.hotukdeals.com/deals/lego-creator-3in1-fierce-shark-with-a-treasure-chest-31381-379-pieces-5058852",
+  "https://www.preisjaeger.at/deals/meross-matter-wlan-schalter-unterputz-2-stuck-374082",
+  "https://www.dealabs.com/bons-plans/camera-de-surveillance-exterieure-baseus-security-x1-pro-double-suivi-ia-surveillance-300-vision-nocturne-3480837",
+  "https://www.dealabs.com/bons-plans/rameur-a-eau-pliable-kingsmith-5-niveaux-chene-rouge-120-kg-max-compatible-appli-3480836",
+  "https://www.dealabs.com/bons-plans/prise-connectee-sonoff-zigbee-s60zbtpf-3480835",
+  "https://www.dealabs.com/bons-plans/madness-inside-gratuit-sur-pc-dematerialise-3480834",
+  "https://nl.pepper.com/aanbiedingen/ontvang-500-extra-mijn-hb-punten-eur5-bij-je-aankoop-431373",
+  "https://www.hotukdeals.com/deals/alone-in-the-dark-anthology-steam-pc-5058856",
+  "https://www.hotukdeals.com/deals/lego-star-wars-75436-the-mandalorian-grogus-speeder-bike-set-58-pieces-free-cc-5058855",
+  "https://www.hotukdeals.com/deals/beef-pork-lamb-better-than-half-price-morecard-morrisons-walsall-5058854"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796709758.3432767,
+  "geizhals": 1796711715.1395159,
   "ebay": 1796711400.5156112
  },
  "ebay_seen": {
