@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/songmics-ijsblokjesmachine-met-zelfreinigingsfunctie-431412",
-  "https://www.hotukdeals.com/deals/blackstone-bronco-open-flame-grill-bbq-with-cover-released-delivered-march-2027-with-code-5059019",
-  "https://www.hotukdeals.com/deals/echo-spot-newest-gen-smart-alarm-clock-with-vibrant-sound-black-with-alexa-early-access-pack-of-2-5059018",
-  "https://www.hotukdeals.com/deals/lego-harry-potter-hogwarts-castle-sorting-hat-ceremony-76460-2-for-ps15-at-checkout-5059017",
-  "https://www.hotukdeals.com/deals/kinetik-wellbeing-smart-bluetooth-rechargeable-all-in-one-blood-pressure-monitor-free-click-and-collect-5059016",
-  "https://www.hotukdeals.com/deals/nikeadidas-2627-shirts-arsenal-away-s-2xl-liverpool-away-all-sizes-england-away-s-3xl-ps5849-man-utd-home-all-sizes-away-2xl-more-5059015",
-  "https://www.mydealz.de/deals/adidas-herren-questar-4-running-shoes-white-95schuhe-gr-44-2891390",
-  "https://www.mydealz.de/deals/stalingrad-1993-digital-apple-tv-2891389",
-  "https://www.mydealz.de/deals/uniqlo-click-collect-velours-pullover-soft-polokragen-5-farben-xs-3xl-click-collect-oder-versand-2891387",
-  "https://www.mydealz.de/deals/pixi-lynn-und-opas-tod-lynn-und-omas-letzte-wunsche-2-x-pixi-buch-grais-kinder-ab-4-jahren-2757368",
-  "https://www.mydealz.de/deals/gratis-mal-und-lesebucher-forscherabenteuer-hefte-fur-kinder-zu-besuch-bei-hummel-co-frosch-co-wurm-co-ua-print-pdf-2756564",
-  "https://www.mydealz.de/deals/amazon-audible-horspiele-rufus-t-feuerflieg-der-greif-die-vorboten-kohlrabenschwarz-marvels-wastelanders-star-lord-gratis-2752851",
-  "https://www.mydealz.de/deals/apple-airpods-pro-3-fur-184-euro-ohne-finanzierung-bei-telekom-2891385",
   "https://www.mydealz.de/deals/uniqlo-velours-pullover-soft-polokragen-in-5-farben-xs-bis-3xl-2990eur-versand-puffertech-jacke-3990eur-versand-t-shirt-790eur-v-2891384",
   "https://www.mydealz.de/deals/lokal-kaufland-sindelfingen-sodastream-crystal-glaskaraffen-2er-pack-07-l-fur-1299-eur-statt-1999-eur-35-rabatt-2891383",
   "https://www.dealabs.com/bons-plans/30-de-reduction-sur-une-selection-dexperiences-airbnb-ex-croisiere-d1h-sur-la-seine-au-depart-de-la-tour-eiffel-avec-guide-3480439",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/jungle-loving-in-stereo-vinyl-5059487",
   "https://www.hotukdeals.com/deals/yashe-20cm-nonstick-frying-pan-granite-coating-skillet-for-eggs-pancakes-and-bacon-induction-compatible-easy-to-clean-5059486",
   "https://www.hotukdeals.com/vouchers/free-coke-with-dune-part-3-or-avengers-doomsday-in-odeon-5059485",
-  "https://www.hotukdeals.com/deals/swizzels-marvellous-mallows-drumstick-raspberry-milk-flavour-marshmallows-ps125-price-marked-marshmallow-sweets-12x100g-bags-5059484"
+  "https://www.hotukdeals.com/deals/swizzels-marvellous-mallows-drumstick-raspberry-milk-flavour-marshmallows-ps125-price-marked-marshmallow-sweets-12x100g-bags-5059484",
+  "https://www.mydealz.de/deals/lego-pokemon-evoli-72151-fur-3379-euro-bei-bezahlung-uber-wero-alternate-2891730",
+  "https://www.mydealz.de/deals/action-philips-powerbank-10000-mah-20-w-schwarz-ab-1612-fur-795-eur-2891729",
+  "https://www.mydealz.de/deals/kosmos-elektro-co-experimentierkasten-60-versuche-8-12-jahre-fur-2480-eur-2891728",
+  "https://www.dealabs.com/codes-promo/50e-de-remise-supplementaire-sur-le-motorola-signature-27-3481375",
+  "https://www.dealabs.com/bons-plans/nuxe-the-prodigieux-collection-26-set-de-parfums-3481373",
+  "https://www.dealabs.com/bons-plans/chained-echoes-sur-pc-dematerialise-steam-3481371",
+  "https://www.dealabs.com/bons-plans/soiree-vip-fnac-one-3481369",
+  "https://www.chollometro.com/ofertas/juego-de-3-maletas-wittchen-fuerta-line-2108246",
+  "https://www.chollometro.com/ofertas/warhammer-40000-rogue-trader-pc-clave-steam-global-valida-espana-entrega-digital-instantanea-en-loaded-2108245",
+  "https://www.chollometro.com/ofertas/haier-sbs-90-series-5-hsr5918dimp-frigorifico-americanoo-side-by-side-dispensador-de-agua-y-hielo-total-no-frost-capacidad-xxl-511l-inox-2108244",
+  "https://www.chollometro.com/ofertas/clarks-derbies-baystone-plain-cuero-tallas-395-415-43-2108243",
+  "https://www.chollometro.com/ofertas/libro-40-travesuras-del-elfo-de-navidad-ideas-magicas-y-divertidas-2108241",
+  "https://www.chollometro.com/ofertas/chained-echoes-2108229"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796752834.934064,
-  "ebay": 1796752834.934064
+  "ebay": 1796753895.1848667
  },
  "ebay_seen": {
   "187110721591": 139.1,
