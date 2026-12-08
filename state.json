@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T23:00:45+00:00"
+   "checked": "2026-12-08T23:33:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T22:59:13+00:00"
+   "checked": "2026-12-08T23:33:16+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T22:59:51+00:00"
+   "checked": "2026-12-08T23:32:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T22:58:59+00:00"
+   "checked": "2026-12-08T23:32:40+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T22:59:31+00:00"
+   "checked": "2026-12-08T23:32:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T23:00:16+00:00"
+   "checked": "2026-12-08T23:31:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T23:00:04+00:00"
+   "checked": "2026-12-08T23:32:55+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/no-country-for-old-men-edition-limitee-steelbook-fnac-3481210",
-  "https://www.dealabs.com/bons-plans/velo-electrique-enfant-freeboy-y3-36-v-52-ah-roues-12-25-kmh-15-km-dautonomie-3481209",
-  "https://www.dealabs.com/bons-plans/cairn-sur-pc-dematerialise-steam-3481195",
-  "https://www.chollometro.com/ofertas/recopilacion-dulces-con-descuento-el-corte-ingles-2107986",
-  "https://www.chollometro.com/ofertas/hidden-games-escena-del-crimen-un-crimen-escalofriante-juego-detective-2107985",
-  "https://www.chollometro.com/ofertas/silla-de-comedor-kastrup-blancocolor-roble-natural-jysk-2107984",
-  "https://www.chollometro.com/ofertas/m-ledme-panel-de-superficie-serie-slim-20w-2000lm-luz-fria-6000k-lampara-de-techo-de-interiores-ip20-2107983",
-  "https://www.chollometro.com/ofertas/shelly-1-mini-gen3-micromodulo-rele-interruptor-wi-fi-y-matter-x2-2107980",
   "https://nl.pepper.com/aanbiedingen/diverse-jan-van-haasteren-puzzels-1000-stukjes-eur-1095-amazon-intertoys-431468",
   "https://nl.pepper.com/aanbiedingen/apple-airtag-2e-generatie-4-stuks-nbbcom-431469",
   "https://nl.pepper.com/aanbiedingen/the-legend-of-zelda-breath-of-the-wild-creating-a-champion-hardcover-431467",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/poncho-de-lluvia-emergencia-reutilizable-impermeable-para-hombres-mujeres-adultos-camping-senderismo-suministros-de-emergencia-2108620",
   "https://www.chollometro.com/ofertas/bolsa-de-dormir-para-camping-ligera-4-estaciones-calida-envelope-para-senderismo-exterior-mummy-algodon-invierno-bolsa-de-dormir-2108615",
   "https://www.hotukdeals.com/deals/quaker-oat-so-simple-strawberry-raspberry-cranberry-porridge-sachets-10x339g-york-5059692",
-  "https://www.hotukdeals.com/deals/nivea-derma-skin-clear-toner-200-ml-cleansing-and-hydrating-toner-with-salicylic-acid-sea-salt-and-niacinamide-ps140-ss-5059691"
+  "https://www.hotukdeals.com/deals/nivea-derma-skin-clear-toner-200-ml-cleansing-and-hydrating-toner-with-salicylic-acid-sea-salt-and-niacinamide-ps140-ss-5059691",
+  "https://www.mydealz.de/deals/spar-abo-redbreast-12-jahre-single-pot-still-irish-whiskey-whisky-3034eur-im-5er-abo-2891864",
+  "https://www.mydealz.de/deals/amazon-prime-joop-wow-for-men-eau-de-toilette-100ml-fur-2299-eur-2276-eur-bei-versand-ohne-eile-2891863",
+  "https://www.mydealz.de/deals/parkside-12v-akku-multifunktionswerkzeug-pamfws-12-a1-mit-akkuladegerat-2891862",
+  "https://www.chollometro.com/ofertas/firetv-stick-amazon-4k-2026-release-negro-2108627",
+  "https://www.hotukdeals.com/deals/blink-video-doorbell-indoor-outdoor-camera-home-security-system-5059695",
+  "https://www.hotukdeals.com/deals/toblerone-golden-milk-chocolate-honey-almond-nougat-340g-at-checkout-ps251with-ss-5059696",
+  "https://www.hotukdeals.com/deals/hellmanns-430ml-chilli-charger-mayonnaise-sauce-york-5059694",
+  "https://www.hotukdeals.com/deals/draper-tools-xp1000-vde-interchangeable-blade-screwdriver-set-10-piece-5059693"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796770720.556451,
-  "ebay": 1796771772.594218
+  "geizhals": 1796772698.5125778,
+  "ebay": 1796772698.5125778
  },
  "ebay_seen": {
   "187110721591": 139.1,
