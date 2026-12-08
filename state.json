@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T07:42:33+00:00"
+   "checked": "2026-12-08T08:16:08+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T07:41:47+00:00"
+   "checked": "2026-12-08T08:14:28+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T07:41:29+00:00"
+   "checked": "2026-12-08T08:15:35+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T07:42:06+00:00"
+   "checked": "2026-12-08T08:14:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T07:43:24+00:00"
+   "checked": "2026-12-08T08:15:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T07:42:50+00:00"
+   "checked": "2026-12-08T08:15:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T07:42:18+00:00"
+   "checked": "2026-12-08T08:14:43+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bosch-hochdruckreiniger-easyaquatak-110-prime-2889176",
-  "https://www.mydealz.de/deals/brennenstuhl-eco-line-steckdosenleiste-6-fach-prime-2891056",
-  "https://www.mydealz.de/deals/auto-abo-byd-seal-excellence-awd-530-ps-825-kwh-20000km-12-monate-fur-579eurmtl-alles-inklusive-ausser-strom-2891055",
-  "https://www.mydealz.de/deals/listerine-cool-mint-intensiv-mundspulung-500-ml-prime-spar-abo-2854126",
-  "https://www.preisjaeger.at/deals/lego-city-60509-hafenguterzug-mit-kran-und-lkw-374101",
-  "https://www.dealabs.com/bons-plans/date-de-sortie-prevue-04032027-nintendo-kirby-and-the-world-beyond-nintendo-switch-2-3480496",
-  "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3480495",
-  "https://www.chollometro.com/ofertas/lego-botanicals-lirio-de-la-paz-11504-2106885",
-  "https://www.chollometro.com/ofertas/adidas-uefa-champions-league-2627-real-madrid-club-2106884",
-  "https://www.chollometro.com/ofertas/destino-roma-3-noches-con-desayunos-en-h10-roma-citta-de-4-2-personas-incluidas-2106883",
-  "https://www.chollometro.com/ofertas/agenda-escolar-stitch-y-angel-20262027-de-grupo-erik-dia-por-pagina-tapa-dura-y-pegatinas-2106881",
-  "https://www.chollometro.com/ofertas/tommy-hilfiger-reloj-de-cuarzo-con-doble-husos-horarios-para-hombre-con-correa-de-acero-inoxidable-o-de-cuero-2106880",
-  "https://www.chollometro.com/ofertas/jbl-endurance-pace-auriculares-deportivos-open-ear-negrogris-2106879",
-  "https://www.chollometro.com/ofertas/barra-sonido-samsung-q990h-1114ch-dolby-atmos-2026-2106878",
-  "https://nl.pepper.com/aanbiedingen/amazon-echo-show-8-met-52-korting-431320",
-  "https://www.hotukdeals.com/deals/2-night-krakow-spa-hotel-escape-inc-flights-kubus-hotel-2-adults-ps139pp-luton-flights-select-dates-eg-24-feb-2027-5058502",
-  "https://www.hotukdeals.com/deals/high-on-life-nintendo-switch-2-edition-5058501",
-  "https://www.mydealz.de/deals/50-eur-pramie-kostenfreies-altersvorsorgedepot-easybank-2891061",
   "https://www.mydealz.de/deals/farscape-verschollen-im-all-komplettbox-alle-5-staffeln-mit-deutscher-synchro-blu-ray-at-amazon-2891060",
   "https://www.mydealz.de/deals/playmobil-christmas-weihnachtskugel-spielzeugentwickler-mit-tuftler-santa-72222-prime-2891059",
   "https://www.mydealz.de/deals/babylon-5-the-road-home-2023-4k-dolby-vision-digital-omu-at-apple-tv-itunes-amazon-video-2891058",
@@ -1558,7 +1540,25 @@
   "https://www.hotukdeals.com/deals/ugreen-15w-for-magsafe-charger-stand-2-in-1-qi2-wireless-charger-stand-sold-by-ugreen-fba-5058909",
   "https://www.hotukdeals.com/deals/lg-series-7-ai-direct-drive-f4x7011tsb-11kg-1400rpm-washing-machine-a-rated-in-silver-5-year-warranty-5058908",
   "https://www.hotukdeals.com/deals/ugreen-nexode-100w-fast-charger-usb-c-plug4-port-gan-laptop-charger-sold-by-ugreen-group-limited-uk-fba-5058907",
-  "https://www.hotukdeals.com/deals/18-440ml-cans-stella-artois-morecard-morrisons-walsall-5058906"
+  "https://www.hotukdeals.com/deals/18-440ml-cans-stella-artois-morecard-morrisons-walsall-5058906",
+  "https://www.mydealz.de/deals/schwabische-alb-4-hotel-mit-fruhstuck-ab-50eur-pp-nacht-inkl-thermen-eintritt-2861187",
+  "https://www.mydealz.de/deals/toom-abverkauf-bosch-professional-und-bosch-grun-lokal-57537-wissen-zb-gsr-gsa-gsb-gic-2891322",
+  "https://www.mydealz.de/deals/ibiza-im-schnee-2891321",
+  "https://www.dealabs.com/bons-plans/amazon-basics-lot-de-100-forets-multi-embouts-pour-perceuse-et-tournevis-3480899",
+  "https://www.dealabs.com/bons-plans/microsdxc-carte-memoire-flash-adaptateur-pny-64gb-pro-elite-u3-v30-a1-3480901",
+  "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-9-9950x-3480900",
+  "https://www.dealabs.com/bons-plans/rhum-agricole-st-james-imperial-martinique-40-vol-70-cl-389-eur-en-ticket-leclerc-3480898",
+  "https://www.chollometro.com/ofertas/zapatillas-de-futbol-sala-para-ninos-v-s2-goalgetter-jr-indoor-404135-03-puma-2107425",
+  "https://nl.pepper.com/aanbiedingen/bijenkorf-tot-50-korting-sale-is-gestart-431385",
+  "https://nl.pepper.com/aanbiedingen/edifier-g2000-pro-rgb-gaming-luidsprekers-bluetooth-54-in-wit-of-zwart-at-amazon-nl-431384",
+  "https://nl.pepper.com/aanbiedingen/smeg-keukenmachine-800-w-48l-rvs-mengkom-50s-style-at-cooblue-431383",
+  "https://www.hotukdeals.com/deals/snailax-leg-massager-machine-with-compression-heated-knee-and-calf-massage-with-voucher-sold-by-snailax-fba-5058917",
+  "https://www.hotukdeals.com/deals/ugreen-finetrack-slim-wallet-tracker-for-apple-find-my-17mm-rechargeable-ip68-waterproof-ugreen-group-fba-5058916",
+  "https://www.hotukdeals.com/deals/q-acoustics-3050i-floorstanding-speakers-in-english-walnut-with-6-year-warranty-at-peter-tyson-5058915",
+  "https://www.hotukdeals.com/deals/comfier-leg-massager-for-circulation-compression-calf-foot-wraps-with-heat-with-checkout-discount-sold-by-comfier-eu-fba-5058914",
+  "https://www.hotukdeals.com/deals/venom-led-cooling-display-stand-for-switch-2-black-free-cc-5058912",
+  "https://www.hotukdeals.com/deals/comfier-shiatsu-foot-massager-with-heat-compression-3-kneading-3-compression-levels-with-voucher-sold-by-comfier-eu-fba-5058910",
+  "https://www.hotukdeals.com/deals/tefal-easy-fry-flex-9l-air-fryer-zone-divider-viewing-window-black-5058911"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796715676.1869044,
+  "geizhals": 1796717647.5817795,
   "ebay": 1796717332.6652875
  },
  "ebay_seen": {
@@ -1925,7 +1925,8 @@
   "https://www.mydealz.de/deals/yamaha-arius-ydp-105-digitalpiano-weiss-schwarz-rosenholz-88-tasten-ghs-tastatur-2882501",
   "https://www.mydealz.de/deals/kinder-cards-5er-pack-kekswaffeln-mit-milch-kakaocreme-128-g-169eur-moglich-spar-abo-prime-2856289",
   "https://www.mydealz.de/deals/xiaomi-redmi-pad-2-tablet-97-120hz-4128gb-snapdragon-6s-gen-2-2k-120hz-display-7600mah-fur-13625eur-aliexpress-2888506",
-  "https://www.mydealz.de/deals/google-non-profit-programm-100-tb-cloudspeicher-kostenlos-eigene-mail-name-at-organisationde-10000-werbe-budget-google-2692707"
+  "https://www.mydealz.de/deals/google-non-profit-programm-100-tb-cloudspeicher-kostenlos-eigene-mail-name-at-organisationde-10000-werbe-budget-google-2692707",
+  "https://www.mydealz.de/deals/schwabische-alb-4-hotel-mit-fruhstuck-ab-50eur-pp-nacht-inkl-thermen-eintritt-2861187"
  ],
  "geizhals": {}
 }
