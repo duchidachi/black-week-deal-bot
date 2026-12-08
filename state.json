@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/console-portable-7-msi-claw-7-ai-a2vm-021fr-intel-core-ultra-7-258v-32gb-lpddr5x-ssd-512gb-3480447",
-  "https://www.dealabs.com/bons-plans/rameur-connecte-et-compact-training-rower-900-3480446",
-  "https://www.chollometro.com/ofertas/moldeador-y-secador-de-pelo-ionico-5-en-1-con-tecnologia-coanda-cepillo-alisador-rizador-voluminizador-400m-iones-2106742",
-  "https://www.chollometro.com/ofertas/hell-is-us-playstation-5-2106741",
-  "https://www.chollometro.com/ofertas/guantes-de-boxeo-everlast-powerlock-ideales-para-saco-manoplas-y-sparring-cierre-de-velcro-espuma-avanzada-y-agarre-ergonomico-10-oz-2106740",
-  "https://www.chollometro.com/ofertas/levis-paisley-bandana-2106739",
-  "https://www.chollometro.com/ofertas/crocs-classic-camouflage-zueco-ninos-t2930-2106737",
-  "https://www.chollometro.com/ofertas/lacoste-l6029s-gafas-unisex-adulto-2106736",
   "https://www.chollometro.com/ofertas/mandarina-duck-hunter-crossover-handbag-mujer-2106735",
   "https://nl.pepper.com/aanbiedingen/boska-monaco-kaasschaaf-431306",
   "https://nl.pepper.com/aanbiedingen/woensdag-gratis-snowglobe-at-mcdonalds-431305",
@@ -1558,7 +1550,15 @@
   "https://www.mydealz.de/deals/kickers-gesamtausgabe-ova-blu-ray-at-prime-2891247",
   "https://www.mydealz.de/deals/hyperx-procast-grossmembran-kondensatormikrofon-xlr-anschluss-nierenformige-richtcharakteristik-schaltb-80hz-hochpassfilter-10db-pad-2891246",
   "https://nl.pepper.com/kortingscode/kerstverblijf-bij-europarcs-431369",
-  "https://www.hotukdeals.com/deals/game-of-thrones-the-complete-collection-4k-ultra-hd-5058838"
+  "https://www.hotukdeals.com/deals/game-of-thrones-the-complete-collection-4k-ultra-hd-5058838",
+  "https://www.mydealz.de/deals/jack-wolfskin-jasper-wasserdichte-funktionsjacke-wassersaule-20000-mm-unterarm-rv-gr-m-bis-xl-neukunden-fur-7839-2891253",
+  "https://www.mydealz.de/deals/turtle-beach-stealth-pro-ii-gaming-headset-pcps5-kabellos-anc-60-mm-treiber-wechselakkus-2891252",
+  "https://www.dealabs.com/bons-plans/sid-meiers-civilization-vii-ps5-3480823",
+  "https://www.hotukdeals.com/deals/dkny-mens-fleece-dressing-gown-more-colour-available-5058843",
+  "https://www.hotukdeals.com/deals/half-price-morrisons-british-or-new-zealand-whole-lamb-leg-more-card-price-5058842",
+  "https://www.hotukdeals.com/deals/a-nightmare-on-elm-street-7-film-collection-4k-uhd-5058841",
+  "https://www.hotukdeals.com/deals/cuisinart-chefs-classic-11-piece-stainless-steel-cookware-set-5058840",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-buds4-pro-wireless-bluetooth-earbuds-real-metal-blade-headphones-ps79-with-cad-5058839"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796707773.5293996,
-  "ebay": 1796708510.1636608
+  "ebay": 1796709443.9172542
  },
  "ebay_seen": {
   "187110721591": 139.1,
