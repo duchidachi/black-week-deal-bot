@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/garmin-forerunner-265-gps-2890983",
-  "https://www.mydealz.de/deals/prime-adidas-unisex-linear-crew-cushioned-socks-3er-pack-gepolstert-crew-lange-2890982",
-  "https://www.mydealz.de/deals/2er-pack-ledlenser-k6r-led-schlusselbundleuchte-fur-998-eur-inkl-vsk-oder-1298-eur-mit-rotlicht-wiederaufladbar-usb-a-2890981",
-  "https://www.preisjaeger.at/deals/lego-harry-potter-76419-schloss-hogwarts-mit-schlossgelande-374093",
-  "https://www.dealabs.com/bons-plans/vinyle-deftones-diamond-eyes-3480432",
-  "https://www.dealabs.com/bons-plans/exposition-animee-gratuite-le-pain-depices-de-noel-1-000-m2-a-lhotel-de-ville-jusquau-3-janvier-le-havre-76-3480435",
   "https://www.dealabs.com/bons-plans/lego-technic-42241-hypercar-bugatti-chiron-pur-sport-verte-via-15eur-de-fidelite-3480434",
   "https://www.dealabs.com/bons-plans/creative-live-audio-a3-interface-audio-usb-c-2x2-3480433",
   "https://www.dealabs.com/bons-plans/new-balance-1000-3480431",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/kingdom-come-deliverance-saga-bundle-xbox-5058792",
   "https://www.hotukdeals.com/deals/aunno-universal-travel-adapter-plug-for-eu-usa-australia-with-2-usb-c-2-usb-ports-5058793",
   "https://www.mydealz.de/deals/edeka-app-pepsi-pepsi-zero-125l-fur-069-eur-zzgl-pfand-nur-heute-0812-evtl-lokal-personalisiert-2891228",
-  "https://www.hotukdeals.com/deals/timex-ironman-triathlon-30-lap-shock-resistant-indiglo-light-200m-wr-watch-t5k195su-5058794"
+  "https://www.hotukdeals.com/deals/timex-ironman-triathlon-30-lap-shock-resistant-indiglo-light-200m-wr-watch-t5k195su-5058794",
+  "https://www.mydealz.de/deals/vtech-interaktiver-videoglobus-lernglobus-mit-bildschirm-stift-2891229",
+  "https://www.dealabs.com/bons-plans/generateur-electrique-bluetti-elite-30-v2-288wh-600w-1500w-surcharge-recharge-70-min-batterie-lifepo4-vendeur-tiers-3480789",
+  "https://www.dealabs.com/bons-plans/postal-2-sur-pc-dematerialise-steam-3480788",
+  "https://www.dealabs.com/bons-plans/promotion-tablette-sun-56-minimum-1-lot-de-deux-pack-pour-que-ca-passe-a-70-3480787",
+  "https://www.dealabs.com/bons-plans/air-fryer-cosori-turbo-tower-108l-3-niveaux-cuisson-6-en-1-3480786",
+  "https://www.hotukdeals.com/deals/boots-upper-arm-blood-pressure-monitor-ps9-with-student-discount-ps150-cc-free-with-ps15-spend-5058795"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796695901.126091,
-  "ebay": 1796696645.2447379
+  "ebay": 1796697569.2241464
  },
  "ebay_seen": {
   "187110721591": 139.1,
