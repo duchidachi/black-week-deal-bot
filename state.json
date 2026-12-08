@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/greemotion-mesa-de-jardin-toulouse-mesa-exterior-cuadrada-de-acero-plastificado-mesa-comedor-con-pata-niveladora90x74x90cm-gris-hierro-2106840",
-  "https://www.chollometro.com/ofertas/juego-ropa-de-cama-reversible-250x200cm-2106838",
-  "https://www.chollometro.com/ofertas/catan-2025-de-kosmos-juego-de-mesa-estrategico-para-3-4-jugadores-aleman-2106837",
-  "https://www.chollometro.com/ofertas/napoles-vuelos-directos-por-15-euros-el-trayecto-ida-y-vuelta-desde-29eur-febrero-2106836",
-  "https://www.chollometro.com/ofertas/sabana-bajera-cama-160-algodon-poliester-lila-2106834",
-  "https://www.chollometro.com/ofertas/sparco-spc1100l-funda-de-volante-para-coche-universal-y-ergonomica-color-azulnegro-2106833",
-  "https://www.hotukdeals.com/deals/wetherspoons-skegness-red-lion-5058484",
-  "https://www.hotukdeals.com/deals/aero-milk-chocolate-sharing-bar-90g-discount-at-checkout-5058483",
-  "https://www.hotukdeals.com/deals/puma-darter-pro-2-running-shoes-size-6-13-pounce-lite-2-ps1920-velocity-nitro-4-ps3960-wcode-free-app-delivery-5058481",
-  "https://www.hotukdeals.com/deals/wolfbox-4000a-jump-starter-with-160psi-air-compressor-12v-car-battery-booster-with-code-wolfbox-auto-store-5058480",
-  "https://www.hotukdeals.com/deals/acer-predator-cestus-335-gaming-mouse-2000hz-polling-rate-upto-19000-dpi-400-ips-400-ips-wcode-5058479",
-  "https://www.hotukdeals.com/deals/potensic-atom-2-drone-with-camera-4k-hdr-video-8k-photo-under-249g-3-axis-gimbal-10km-transmission-ai-track-vertical-shooting-5058477",
-  "https://www.mydealz.de/deals/bosch-designline-wasserkocher-twk3p420-17-liter-2400-watt-edelstahlschwarz-prime-2891045",
-  "https://www.mydealz.de/deals/bloomtown-a-different-story-nintendo-switch-metacritic-76-eshop-2891044",
   "https://www.mydealz.de/deals/lokal-koln-adventssamstage-parken-an-der-lanxess-arena-ab-2-eurstd-inkl-nahverkehrs-tagesticket-fur-bis-zu-5-personen-12-1912-2891043",
   "https://www.preisjaeger.at/deals/smyth-toys-20-auf-alle-gesellschaftsspiele-ab-20eur-374100",
   "https://www.chollometro.com/ofertas/helly-hansen-emiko-shell-jacket-chaqueta-de-esqui-hombre-2106859",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/red-dead-redemption-pc-steam-5058888",
   "https://www.hotukdeals.com/deals/security-door-chain-lock-heavy-duty-stainless-steel-5058887",
   "https://www.hotukdeals.com/deals/baseus-bluetooth-headphones-over-ear-superbass-80h-playtimeai-enc-clear-calls-with-checkout-discount-sold-by-baseus-brand-store-fba-5058886",
-  "https://www.hotukdeals.com/deals/blenderbottle-strada-stainless-steel-shaker-bottle-740ml-2-pack-5058885"
+  "https://www.hotukdeals.com/deals/blenderbottle-strada-stainless-steel-shaker-bottle-740ml-2-pack-5058885",
+  "https://www.mydealz.de/deals/angeln-angelrolle-abu-garcia-revo-x-spinnangelrolle-sp30-3000er-2891306",
+  "https://www.mydealz.de/deals/hello-kitty-party-land-launch-edition-nintendo-switch-1-2-fur-3499eur-amazon-prime-media-markt-abholung-2891305",
+  "https://www.preisjaeger.at/deals/ibiza-im-schnee-374114",
+  "https://www.dealabs.com/bons-plans/ezvalo-applique-murale-led-sans-fil-rechargeable-3-temperatures-de-couleur-telecommande-controle-tactile-360-pivotant-reglable-3480883",
+  "https://www.dealabs.com/bons-plans/clementine-de-corse-igp-3480882",
+  "https://www.dealabs.com/bons-plans/passeport-gourmand-alsace-bas-rhin-ou-haut-rhin-38-3480881",
+  "https://www.dealabs.com/bons-plans/tondeuse-king-c-beard-trimmer-pro-3480879",
+  "https://www.dealabs.com/bons-plans/lot-de-2-rideaux-occultant-thermiques-isolant-135x240-cm-vendeur-tiers-3480875",
+  "https://www.dealabs.com/bons-plans/lacoste-montre-chronographe-homme-boston-ref-2011079-bracelet-en-acier-inoxydable-3480878",
+  "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-c80-portable-sans-encre-compatible-formats-a4-a5-b5-etletter-3480876",
+  "https://www.hotukdeals.com/deals/ticket-to-ride-refresh-family-board-game-5058895",
+  "https://www.hotukdeals.com/deals/danish-endurance-merino-wool-neck-gaiter-snood-neck-warmer-sold-by-danish-endurance-uk-fba-5058894",
+  "https://www.hotukdeals.com/deals/wolfcraft-hook-screwdriver-manual-t-handle-14-hex-bit-for-eyebolts-5058893",
+  "https://www.hotukdeals.com/deals/bluey-advent-calendar-2026-for-girls-24-hair-accessories-5058892"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796715676.1869044,
-  "ebay": 1796715361.4762554
+  "ebay": 1796716411.0919101
  },
  "ebay_seen": {
   "187110721591": 139.1,
