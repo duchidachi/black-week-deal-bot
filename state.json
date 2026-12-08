@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T01:40:51+00:00"
+   "checked": "2026-12-08T02:13:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T01:39:09+00:00"
+   "checked": "2026-12-08T02:13:23+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T01:39:50+00:00"
+   "checked": "2026-12-08T02:12:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T01:40:29+00:00"
+   "checked": "2026-12-08T02:12:18+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T01:40:10+00:00"
+   "checked": "2026-12-08T02:12:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T01:40:39+00:00"
+   "checked": "2026-12-08T02:12:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T01:39:20+00:00"
+   "checked": "2026-12-08T02:13:11+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/under-armour-mens-eu-tech-tee-xl-5058393",
   "https://www.hotukdeals.com/deals/maltesers-milk-chocolate-gift-box-310g-selected-locations-5058392",
   "https://www.hotukdeals.com/deals/ninja-af110uk-47l-air-fryer-grey-7769698-5058391",
   "https://www.mydealz.de/deals/turkische-riviera-zb-7-nachte-im-5-hotel-mit-flugen-transfer-all-inclusive-2-personen-2859110",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/still-gin-by-dre-snoop-premium-american-gin-70cl-gift-box-425-abv-premium-gin-gift-5058789",
   "https://www.hotukdeals.com/deals/ps10-tuesday-nivea-men-loreal-ted-baker-no-7-liz-earle-lumene-fenty-more-ps150-cc-5058788",
   "https://www.hotukdeals.com/deals/dolce-gabbana-the-one-pour-homme-eau-de-parfum-100ml-5058791",
-  "https://www.hotukdeals.com/deals/joyic-272-cm-l-shaped-modular-sectional-sofa-set-of-deep-seat-boneless-couch-grey-black-ps19602-joyplus-price-5058790"
+  "https://www.hotukdeals.com/deals/joyic-272-cm-l-shaped-modular-sectional-sofa-set-of-deep-seat-boneless-couch-grey-black-ps19602-joyplus-price-5058790",
+  "https://www.hotukdeals.com/deals/kingdom-come-deliverance-saga-bundle-xbox-5058792"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796693934.81547,
+  "geizhals": 1796695901.126091,
   "ebay": 1796695584.7574732
  },
  "ebay_seen": {
