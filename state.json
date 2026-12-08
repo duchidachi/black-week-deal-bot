@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/cabaia-pochette-avant-medium-colombo-3480427",
   "https://www.chollometro.com/ofertas/michael-kors-billie-dam-40-mm-guldtonat-ro-2106707",
   "https://www.chollometro.com/ofertas/gioseppo-eitzen-botasmujer-2106706",
   "https://www.chollometro.com/ofertas/radar-y-luz-trasera-bicicleta-garmin-varia-rtl515-deteccion-140m-visibilidad-16km-16h-antbt-ipx7-2106705",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/shadow-tactics-blades-of-the-shogun-sur-pc-dematerialise-steam-3480790",
   "https://www.hotukdeals.com/deals/eufy-solar-security-3k-dual-camera-solocam-s340-security-camera-360-surveillance-no-monthly-fee-built-in-8gb-sold-by-ankerdirect-fba-5058796",
   "https://www.hotukdeals.com/deals/elbow-grease-all-purpose-descaler-3-pack-liquid-sachets-up-to-100-limescale-removal-for-kettles-irons-shower-ps110-ps123-wss-5058797",
-  "https://www.hotukdeals.com/deals/baseus-s1-lite-solocam-solar-security-camera-outdoor-wireless-ip67-waterproof-sold-by-baseus-brand-store-fba-5058798"
+  "https://www.hotukdeals.com/deals/baseus-s1-lite-solocam-solar-security-camera-outdoor-wireless-ip67-waterproof-sold-by-baseus-brand-store-fba-5058798",
+  "https://www.mydealz.de/deals/aldi-sud-fr-1112-sa-1212-aktion-93-gratis-5-delikatess-schinken-wurstchen-im-glas-einzelpreis-glas-149eur-statt-199eur-2891230"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796697885.2855093,
-  "ebay": 1796698606.2827132
+  "ebay": 1796699529.1545413
  },
  "ebay_seen": {
   "187110721591": 139.1,
