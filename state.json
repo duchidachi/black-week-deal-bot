@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pack-de-2106702",
   "https://www.chollometro.com/ofertas/teclado-inalambrico-2106700",
   "https://www.chollometro.com/ofertas/auriculares-headset-gaming-asus-tuf-h1-usb-c-2106699",
   "https://www.chollometro.com/ofertas/sombrero-trekking-impermeable-mt900-gris-oscuro-otro-color-17eur-2106698",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/zurbruggen-reisenthel-carrybag-frame-leo-macchiato-2891231",
   "https://www.hotukdeals.com/deals/del-monte-fruit-cocktail-in-juice-415g-amazon-fresh-selected-locations-5058802",
   "https://www.hotukdeals.com/deals/amazon-basics-18-piece-dinner-set-for-6-white-porcelain-coupe-5058801",
-  "https://www.hotukdeals.com/deals/munchies-milk-chocolate-caramel-sharing-bag-104g-amazon-fresh-selected-locations-5058800"
+  "https://www.hotukdeals.com/deals/munchies-milk-chocolate-caramel-sharing-bag-104g-amazon-fresh-selected-locations-5058800",
+  "https://www.hotukdeals.com/deals/oxo-rich-beef-stock-pots-with-rosemary-4-x-20-g-5058803"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796699872.290866,
-  "ebay": 1796699529.1545413
+  "ebay": 1796700599.3791757
  },
  "ebay_seen": {
   "187110721591": 139.1,
