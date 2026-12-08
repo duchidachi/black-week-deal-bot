@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/soundcore-p30i-anc-earbuds-45h-playtime-bluetooth-54-2-in-1-case-phone-stand-ip54-all-5-colours-ankerdirect-uk-fba-5058851",
-  "https://www.hotukdeals.com/deals/lego-marvel-shield-helicarrier-76354-3057-pieces-5058850",
-  "https://www.mydealz.de/deals/einhell-akku-bohrschrauber-te-cd-1850-li-solo-2891266",
-  "https://www.mydealz.de/deals/osprey-atmos-ag-lt-50-liter-trekking-rucksack-inkl-regenhulle-neukunden-10-euro-2891265",
-  "https://www.mydealz.de/deals/ysr086-drum-steel-digital-ysr087-pulse-grid-watch-face-wearos-watchfacegoogle-play-store-2891264",
-  "https://www.mydealz.de/deals/piko-96566-e-lok-rh-2800-120003-sncb-ep-iv-spur-h0-2891263",
-  "https://www.mydealz.de/deals/playmobil-animals-friends-elefant-mit-tierpfleger-72068-43-teile-ab-4-jahren-prime-2891262",
-  "https://www.hotukdeals.com/deals/felix-gray-cat-food-free-sample0-5058853",
-  "https://www.hotukdeals.com/deals/lego-creator-3in1-fierce-shark-with-a-treasure-chest-31381-379-pieces-5058852",
-  "https://www.preisjaeger.at/deals/meross-matter-wlan-schalter-unterputz-2-stuck-374082",
-  "https://www.dealabs.com/bons-plans/camera-de-surveillance-exterieure-baseus-security-x1-pro-double-suivi-ia-surveillance-300-vision-nocturne-3480837",
-  "https://www.dealabs.com/bons-plans/rameur-a-eau-pliable-kingsmith-5-niveaux-chene-rouge-120-kg-max-compatible-appli-3480836",
-  "https://www.dealabs.com/bons-plans/prise-connectee-sonoff-zigbee-s60zbtpf-3480835",
   "https://www.dealabs.com/bons-plans/madness-inside-gratuit-sur-pc-dematerialise-3480834",
   "https://nl.pepper.com/aanbiedingen/ontvang-500-extra-mijn-hb-punten-eur5-bij-je-aankoop-431373",
   "https://www.hotukdeals.com/deals/alone-in-the-dark-anthology-steam-pc-5058856",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/diverse-jan-van-haasteren-puzzels-1000-stukjes-eur-1095-amazon-intertoys-431468",
   "https://nl.pepper.com/aanbiedingen/apple-airtag-2e-generatie-4-stuks-nbbcom-431469",
   "https://nl.pepper.com/aanbiedingen/the-legend-of-zelda-breath-of-the-wild-creating-a-champion-hardcover-431467",
-  "https://www.hotukdeals.com/deals/tower-electric-carving-knife-with-fork-storage-case-120w-3-year-warranty-5059328"
+  "https://www.hotukdeals.com/deals/tower-electric-carving-knife-with-fork-storage-case-120w-3-year-warranty-5059328",
+  "https://www.mydealz.de/deals/alpine-sleepdeep-ohrstopsel-zum-schlafen-schnarchen-3-paar-s-m-l-1363-eur-als-sparabo-prime-2891610",
+  "https://www.mydealz.de/deals/auto-abo-hyundai-tucson-n-line-150-ps-369eur-pm-24m-10000-km-pa-2891608",
+  "https://www.mydealz.de/deals/prime-kaiweets-km100s-digitalmultimeter-mit-beleuchtetem-display-und-messleitungen-2891607",
+  "https://www.dealabs.com/bons-plans/smartphone-683-xiaomi-17t-pro-5g-12-go-ram-256-go-dimensity-9500-7000-mah-via-paiement-scalapay-3481217",
+  "https://www.dealabs.com/bons-plans/drone-dji-flip-4k-uhd-rc-n3-leger-249g-nacelle-3-axes-3481214",
+  "https://www.dealabs.com/bons-plans/oneplus-nord-ce6-smartphone-edition-mondiale-8-256-go-batterie-7500mah-oxygenos16-snapdragon-7s-gen-4-camera-50mp-sans-chargeur-3481216",
+  "https://www.dealabs.com/bons-plans/four-a-pizza-yashe-rouge-1200w-3481215",
+  "https://www.dealabs.com/bons-plans/tv-65-samsung-the-frame-pro-65ls03fw-2025-mini-led-4k-144-hz-mode-art-anti-reflet-899eur-meilleur-prix-constate-3481213",
+  "https://nl.pepper.com/aanbiedingen/hifiman-edition-xs-431470",
+  "https://www.hotukdeals.com/deals/11-night-celebrity-greece-cruise-only-2-adults-inside-cabin-full-board-12-apr-2027-with-code-5059332",
+  "https://www.hotukdeals.com/deals/timex-expedition-acadia-mens-40mm-black-watch-green-ps2709-5059331",
+  "https://www.hotukdeals.com/deals/1-free-beer-a-week-at-selected-pubs-currently-london-only-free-signup-via-heineken-pubscription-5059330",
+  "https://www.hotukdeals.com/deals/bows-duvet-cover-and-pillowcase-set-double-ps8-king-960-free-cc-5059329"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796740935.2526643,
-  "ebay": 1796740935.2526643
+  "ebay": 1796742001.6332815
  },
  "ebay_seen": {
   "187110721591": 139.1,
