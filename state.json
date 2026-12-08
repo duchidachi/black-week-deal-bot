@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T02:45:57+00:00"
+   "checked": "2026-12-08T03:19:19+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T02:46:27+00:00"
+   "checked": "2026-12-08T03:18:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T02:46:38+00:00"
+   "checked": "2026-12-08T03:18:48+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T02:46:14+00:00"
+   "checked": "2026-12-08T03:18:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T02:44:57+00:00"
+   "checked": "2026-12-08T03:19:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T02:45:41+00:00"
+   "checked": "2026-12-08T03:18:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T02:45:31+00:00"
+   "checked": "2026-12-08T03:19:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/michael-kors-billie-dam-40-mm-guldtonat-ro-2106707",
   "https://www.chollometro.com/ofertas/gioseppo-eitzen-botasmujer-2106706",
   "https://www.chollometro.com/ofertas/radar-y-luz-trasera-bicicleta-garmin-varia-rtl515-deteccion-140m-visibilidad-16km-16h-antbt-ipx7-2106705",
   "https://www.chollometro.com/ofertas/cecotec-bolero-coolmarket-tt-114-l-mini-nevera-blanca-clase-e-puerta-reversible-2106704",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/eufy-solar-security-3k-dual-camera-solocam-s340-security-camera-360-surveillance-no-monthly-fee-built-in-8gb-sold-by-ankerdirect-fba-5058796",
   "https://www.hotukdeals.com/deals/elbow-grease-all-purpose-descaler-3-pack-liquid-sachets-up-to-100-limescale-removal-for-kettles-irons-shower-ps110-ps123-wss-5058797",
   "https://www.hotukdeals.com/deals/baseus-s1-lite-solocam-solar-security-camera-outdoor-wireless-ip67-waterproof-sold-by-baseus-brand-store-fba-5058798",
-  "https://www.mydealz.de/deals/aldi-sud-fr-1112-sa-1212-aktion-93-gratis-5-delikatess-schinken-wurstchen-im-glas-einzelpreis-glas-149eur-statt-199eur-2891230"
+  "https://www.mydealz.de/deals/aldi-sud-fr-1112-sa-1212-aktion-93-gratis-5-delikatess-schinken-wurstchen-im-glas-einzelpreis-glas-149eur-statt-199eur-2891230",
+  "https://www.mydealz.de/deals/zurbruggen-reisenthel-carrybag-frame-leo-macchiato-2891231"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796697885.2855093,
+  "geizhals": 1796699872.290866,
   "ebay": 1796699529.1545413
  },
  "ebay_seen": {
