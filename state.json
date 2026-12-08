@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T04:57:01+00:00"
+   "checked": "2026-12-08T05:30:27+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T04:58:45+00:00"
+   "checked": "2026-12-08T05:30:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T04:58:33+00:00"
+   "checked": "2026-12-08T05:31:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T04:57:55+00:00"
+   "checked": "2026-12-08T05:31:24+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T04:57:40+00:00"
+   "checked": "2026-12-08T05:30:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T04:57:14+00:00"
+   "checked": "2026-12-08T05:30:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T04:57:28+00:00"
+   "checked": "2026-12-08T05:31:13+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/paladone-lampe-one-piece-chopper-18-cm-3480444",
-  "https://www.dealabs.com/bons-plans/cartes-cadeaux-hm-de-25eur-a-150eur-a-15-ex-carte-cadeau-de-100eur-dematerialise-3480443",
-  "https://www.dealabs.com/bons-plans/dongle-sonoff-zigbee-usb-plus-zbdongle-e-3480440",
   "https://www.chollometro.com/ofertas/2-amazon-echo-spot-ultima-generacion-despertador-inteligente-con-sonido-de-calidad-negro-con-acceso-anticipado-a-alexa-2106730",
   "https://www.chollometro.com/ofertas/nerthus-fih-1512-fiambrera-termica-tipo-bolso-negra-con-recipiente-hermetico-1l-doble-compartimento-ideal-para-trabajo-oficina-2106733",
   "https://www.chollometro.com/ofertas/just-dance-decades-of-hits-actualizacion-gratuita-a-switch-2-2106732",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/veste-running-chaude-et-respirante-homme-kiprun-run-flow-noir-taille-s-au-2xl-3480813",
   "https://www.dealabs.com/bons-plans/raquette-de-squash-head-extreme-120-grise-jaune-3480812",
   "https://www.hotukdeals.com/deals/half-price-jbl-tune-beam-2-in-ear-true-wireless-earbuds-black-7519367-5058824",
-  "https://www.hotukdeals.com/deals/special-offer-playstation-portal-remote-player-4652959-5058823"
+  "https://www.hotukdeals.com/deals/special-offer-playstation-portal-remote-player-4652959-5058823",
+  "https://www.hotukdeals.com/deals/free-bus-travel-in-stoke-on-trent-1213-1920-december-5058827",
+  "https://www.hotukdeals.com/deals/swingball-reflex-tennis-trainer-multicolour-outdoor-activities-garden-games-tennis-5058826",
+  "https://www.hotukdeals.com/deals/certified-refurbished-echo-dot-5th-generation-2022-smart-bluetooth-speaker-with-alexa-and-alexaearly-access-blueblackwhite-5058825"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796705800.9601388,
+  "geizhals": 1796707773.5293996,
   "ebay": 1796707458.938056
  },
  "ebay_seen": {
