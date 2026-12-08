@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T02:13:39+00:00"
+   "checked": "2026-12-08T02:45:57+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T02:13:23+00:00"
+   "checked": "2026-12-08T02:46:27+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T02:12:54+00:00"
+   "checked": "2026-12-08T02:46:38+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T02:12:18+00:00"
+   "checked": "2026-12-08T02:46:14+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T02:12:02+00:00"
+   "checked": "2026-12-08T02:44:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T02:12:38+00:00"
+   "checked": "2026-12-08T02:45:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T02:13:11+00:00"
+   "checked": "2026-12-08T02:45:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-technic-42241-hypercar-bugatti-chiron-pur-sport-verte-via-15eur-de-fidelite-3480434",
   "https://www.dealabs.com/bons-plans/creative-live-audio-a3-interface-audio-usb-c-2x2-3480433",
   "https://www.dealabs.com/bons-plans/new-balance-1000-3480431",
   "https://www.dealabs.com/bons-plans/little-big-adventure-sur-pc-dematerialise-steam-3480430",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/postal-2-sur-pc-dematerialise-steam-3480788",
   "https://www.dealabs.com/bons-plans/promotion-tablette-sun-56-minimum-1-lot-de-deux-pack-pour-que-ca-passe-a-70-3480787",
   "https://www.dealabs.com/bons-plans/air-fryer-cosori-turbo-tower-108l-3-niveaux-cuisson-6-en-1-3480786",
-  "https://www.hotukdeals.com/deals/boots-upper-arm-blood-pressure-monitor-ps9-with-student-discount-ps150-cc-free-with-ps15-spend-5058795"
+  "https://www.hotukdeals.com/deals/boots-upper-arm-blood-pressure-monitor-ps9-with-student-discount-ps150-cc-free-with-ps15-spend-5058795",
+  "https://www.preisjaeger.at/deals/lego-harry-potter-76419-schloss-hogwarts-mit-schlossgelande-374093"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796695901.126091,
+  "geizhals": 1796697885.2855093,
   "ebay": 1796697569.2241464
  },
  "ebay_seen": {
