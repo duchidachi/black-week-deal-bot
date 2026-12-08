@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/disney-stitch-24-day-sock-advent-calendar-12-pairs-5058375",
-  "https://www.mydealz.de/deals/vw-tiguan-r-line-15-etsi-dsg-mit-150-ps-als-tageszulassung-0eur-uf-bei-abholung-pano-hud-360-matrix-ahk-weitere-modelle-tz-2890972",
-  "https://www.mydealz.de/deals/adidas-essentials-3-streifen-climawarm-herren-winterjacke-jy3014-fur-4994-eur-inkl-versand-sportspar-2890971",
   "https://www.mydealz.de/deals/gund-flora-pluschhase-mit-guck-guck-funktion-babyspielzeug-ab-10-monaten-prime-2890970",
   "https://www.preisjaeger.at/deals/baseus-stylus-stift-fur-ipad-2018-2025-374066",
   "https://www.dealabs.com/bons-plans/barre-de-son-marshall-heston-120-noire-3480422",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/whats-occurgin-taffy-apple-gin-liqueur-50cl-gin-18-5058764",
   "https://www.chollometro.com/ofertas/maquina-revolucionaria-para-eliminar-grasa-cinturon-de-aire-adelgazante-masajeador-de-fitness-estimulador-de-perdida-de-peso-2107301",
   "https://www.chollometro.com/ofertas/helly-hansen-dubliner-jacket-mens-2107300",
-  "https://www.chollometro.com/ofertas/carcasa-de-teclado-modular-barebones-glorious-gmmk-tkl-85-en-negro-iso-2107299"
+  "https://www.chollometro.com/ofertas/carcasa-de-teclado-modular-barebones-glorious-gmmk-tkl-85-en-negro-iso-2107299",
+  "https://www.hotukdeals.com/deals/jbl-live-670-nc-wireless-on-ear-headphones-with-noise-cancelling-technology-and-65-hour-battery-life-black-or-blue-white-price-ps4399-5058772",
+  "https://www.hotukdeals.com/deals/mr-h-french-premium-gin-gift-set-vegan-crafted-in-alsace-40-abv-5058769",
+  "https://www.hotukdeals.com/deals/astonish-protect-care-peony-bloom-antibacterial-hand-wash-3-x-600ml-5058771"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796687997.6877391,
-  "ebay": 1796688736.7063324
+  "ebay": 1796689662.2111285
  },
  "ebay_seen": {
   "187110721591": 139.1,
