@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T20:47:05+00:00"
+   "checked": "2026-12-08T21:20:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T20:46:47+00:00"
+   "checked": "2026-12-08T21:20:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T20:47:59+00:00"
+   "checked": "2026-12-08T21:21:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T20:47:40+00:00"
+   "checked": "2026-12-08T21:21:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T20:46:29+00:00"
+   "checked": "2026-12-08T21:19:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T20:47:26+00:00"
+   "checked": "2026-12-08T21:19:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T20:48:17+00:00"
+   "checked": "2026-12-08T21:21:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/vw-volkswagen-id3-neo-life170ps50kwh5-jahre100000km-garantieruckfahrkamerasitzheizung18-raderapp-connecteu-bestell-mit-tz-2856604",
-  "https://www.mydealz.de/deals/flexispot-kana-japandi-bettgestell-90-x-200-cm-ahorn-massives-kautschukholz-steckverbindungen-ohne-werkzeug-25-cm-bodenfreiheit-2891380",
-  "https://www.mydealz.de/deals/honor-pad-x9a-tablet-wlan-115-120-hz-25k-honor-fullview-display-8300-mah-akku-globale-version-qualcomm-snapdragon-685-2891539",
-  "https://www.mydealz.de/deals/arctic-liquid-freezer-iii-pro-360-a-rgb-wasserkuhlung-weiss-am5-1700-1851-am4-wasserkuhlung-mit-wero-nur-4990eur-2891538",
-  "https://www.mydealz.de/deals/jungfrau-ski-region-ch-samstags-bis-zu-3-kinder-6-15-j-gratis-zur-tageskarte-eines-erwachsenen-rund-89eur-spart-41eur-pro-kind-2891536",
-  "https://www.mydealz.de/deals/brennenstuhl-co2-messgerat-c2m-l-4050-zur-uberwachung-der-luftqualitat-co2-ampelanzeige-alarmsignal-ndir-sensor-50-ppm-2883951",
-  "https://www.preisjaeger.at/deals/apple-gift-card-10-als-gutschein-retour-374108",
-  "https://www.preisjaeger.at/deals/zwilling-besteckset-king-poliert-100-tlg-stabil-und-guter-griff-374107",
-  "https://www.dealabs.com/bons-plans/grohe-eurosmart-cosmopolitan-mitigeur-lavabo-vidage-a-tirette-17cm-3481139",
-  "https://www.dealabs.com/bons-plans/ecran-pc-245-aoc-agon-pro-ag256fs-fhd-390hz-3481138",
-  "https://www.dealabs.com/bons-plans/grohe-eurosmart-cosmopolitan-mitigeur-lavabo-vidage-a-tirette-3481137",
-  "https://www.dealabs.com/bons-plans/pack-switch-2-zelda-ocarina-of-time-ivry-sur-seine-94-3481136",
-  "https://www.dealabs.com/bons-plans/imprimante-3d-anycubic-kobra-3-max-combo-vitesse-600-mms-impression-420-420-500-mm-3481135",
-  "https://www.dealabs.com/bons-plans/american-crew-boost-pre-styler-shampoing-volume-homme-3481132",
-  "https://www.dealabs.com/bons-plans/grohe-grohtherm-800-thermostatique-baindouche-anti-brulure-38c-3481134",
-  "https://www.dealabs.com/bons-plans/selection-de-jeans-carhartt-wip-homme-en-promotion-simple-norco-et-single-knee-3481133",
-  "https://www.dealabs.com/bons-plans/selection-de-cartes-cadeaux-en-promotion-sur-amazon-jusqua-15-3481127",
-  "https://www.dealabs.com/bons-plans/amd-ryzen-7-9850x3d-8-coeurs-47-ghz-en-mode-basse-consommation-56-ghz-en-mode-boost-96-mo-de-cache-l3-socket-am5-ddr5-120-w-tdp-3481116",
-  "https://www.chollometro.com/ofertas/asus-tuf-gaming-lc-ii-240-argb-kit-de-refrigeracion-liquida-240mm-negro-2107838",
   "https://www.hotukdeals.com/deals/songmics-led-mirror-jewellery-cabinet-walldoor-mounted-42-x-10-x-108-cm-5059240",
   "https://www.hotukdeals.com/deals/starlight-express-fleece-dual-underblanket-5059239",
   "https://www.hotukdeals.com/deals/flomasta-1800mm-x-600mm-2890btu-black-curved-towel-radiator-5059238",
@@ -1558,7 +1539,26 @@
   "https://www.hotukdeals.com/deals/pro-breeze-20lday-smart-compressor-dehumidifier-with-laundry-mode-wi-fi-5059609",
   "https://www.hotukdeals.com/deals/fenge-yugen-y310-monitor-stand-108cm-white-5059608",
   "https://www.hotukdeals.com/deals/lego-star-wars-k-2so-security-droid-75434-5059607",
-  "https://www.hotukdeals.com/deals/sainsburys-00-alcohol-free-blackcurrant-spritz-taste-the-difference-75cl-nectar-price-5059606"
+  "https://www.hotukdeals.com/deals/sainsburys-00-alcohol-free-blackcurrant-spritz-taste-the-difference-75cl-nectar-price-5059606",
+  "https://www.mydealz.de/deals/ugreen-usb-c-ladegerat-65-watt-3-port-2-x-usb-c-1-x-usb-kompaktes-netzteil-iphone-charger-2891805",
+  "https://www.mydealz.de/deals/muller-prada-paradigme-neue-le-parfum-variante-50ml-fur-5771-eur-nur-5221-eur-mit-corporate-benefits-2891804",
+  "https://www.dealabs.com/bons-plans/brise-vue-occultant-woltu-800-x-90-cm-pvc-resistant-aux-uv-et-aux-intemperies-gris-vendeur-tiers-3481477",
+  "https://www.chollometro.com/ofertas/coche-teledirigido-adulto-118-4x4-todoterreno-coche-rc-24-ghz-2-baterias-1300-mah-velocidad-ajustabletransmision-metalica-2108476",
+  "https://www.chollometro.com/ofertas/amazon-basics-caballete-rectangular-plegable-portatil-paquete-de-2-capacidad-de-408-kg-con-ganchos-de-almacenamiento-facil-de-usar-2108475",
+  "https://www.chollometro.com/ofertas/lexar-ram-ddr4-16gb-kit-2x8gb-3200-mhz-2108474",
+  "https://www.chollometro.com/ofertas/colchon-viscoelastico-012138-2108473",
+  "https://www.chollometro.com/ofertas/maleta-infantil-disney-frozen-2108472",
+  "https://www.chollometro.com/ofertas/pendientes-infantiles-disney-minnie-2108468",
+  "https://www.chollometro.com/ofertas/goplus-7-en-1-triangulo-de-escalada-para-ninos-de-1-ano-montessori-escalador-con-tobogan-rampa-arco-juguetes-de-escalada-de-madera-2108467",
+  "https://www.chollometro.com/ofertas/stanley-stht0-54127-mazas-cuadrado-1250g-2108465",
+  "https://www.chollometro.com/ofertas/juego-de-1275-bloques-de-construccion-de-casa-de-terror-2108466",
+  "https://nl.pepper.com/aanbiedingen/metz-55-inch-140-cm-qled-google-tv-55mqe8000z-431514",
+  "https://www.hotukdeals.com/deals/dove-body-mind-essentials-gift-set-2-piece-5059615",
+  "https://www.hotukdeals.com/deals/british-general-900-series-13a-2-gang-sp-switched-socket-24a-12w-2-outlet-type-a-c-usb-charger-white-5059614",
+  "https://www.hotukdeals.com/deals/msi-265-mag-274qp-qd-oled-x24-gaming-monitor-backorder-wqhd-1440p-240hz-freesync-gsync-5059613",
+  "https://www.hotukdeals.com/deals/grind-250ml-caffe-latte-chocolate-orange-latte-iced-coffee-nectar-card-5059612",
+  "https://www.hotukdeals.com/deals/john-candy-limited-run-gift-box-blu-ray-5059611",
+  "https://www.hotukdeals.com/deals/sainsburys-100g-chicken-liver-pork-pate-with-sage-bacon-nectar-card-5059610"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796762758.1487975,
-  "ebay": 1796763822.584632
+  "geizhals": 1796764748.240639,
+  "ebay": 1796764748.240639
  },
  "ebay_seen": {
   "187110721591": 139.1,
