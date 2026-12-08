@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/jack-daniels-tennessee-honey-whiskey-liqueur-1l-5058398",
-  "https://www.hotukdeals.com/deals/integral-128gb-microsd-card-premium-high-speed-4k-video-memory-card-up-to-100mbs-read-50mbs-write-uhs-i-u3-class-10-a1-app-performance-5058397",
-  "https://www.hotukdeals.com/deals/maxsun-ms-modt-230h-d4-wifi-motherboard-16gb-ps319-32gb-ps389-integrated-core-7-230h-cpu-10-cores-ddr4-pci-e-50-5058396",
-  "https://www.hotukdeals.com/deals/ugreen-nexode-air-65w-usb-c-fast-charger-with-cable-foldable-gan-grey-white-ps2420-sold-by-ugreen-group-limited-uk-fba-5058395",
   "https://www.mydealz.de/deals/10x-paar-arbeitshandschuhe-tk-gruppe-extra-power-grip-prime-2870836",
   "https://www.mydealz.de/deals/parfimoparfumzentrum-armaf-odyssey-nexus-eau-de-parfum-herren-100-ml-fur-nur-2085eur-2113eur-inkl-gratisversand-84-von-10-auf-parfumo-2890987",
   "https://www.mydealz.de/deals/world-of-warships-legends-360-tage-premium-zum-halben-preis-2890986",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/machine-a-gezeifier-sodastream-terra-3-bouteilles-1l-cylindre-60l-noire-3480792",
   "https://nl.pepper.com/aanbiedingen/houtskool-bbq-boretti-fratello-20-431366",
   "https://www.hotukdeals.com/deals/by-amazon-soft-toilet-tissue-2-ply-9-rolls-1-pack-of-9-200-sheets-per-roll-ss-ps261-max-ss-ps234-5058807",
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-little-bars-4-x-18-g-pack-of-1-ss-95p85p-5058806"
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-little-bars-4-x-18-g-pack-of-1-ss-95p85p-5058806",
+  "https://www.mydealz.de/deals/lokal-wolfsburg-rosle-fondue-set-2891233",
+  "https://www.dealabs.com/bons-plans/montre-connectee-samsung-galaxy-watch9-bluetooth-40-mm-graphite-3480795",
+  "https://www.hotukdeals.com/deals/border-biscuits-butterscotchlemon-drizzle-melts-150gfiery-ginger-crunch-135g-nectar-price-5058809",
+  "https://www.hotukdeals.com/deals/majority-d50x-60w-active-bluetooth-bookshelf-speakers-hi-fi-20-hd-sound-hdmi-arc-optical-aux-usb-3yr-warranty-sold-by-izillafba-5058808"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796699872.290866,
-  "ebay": 1796700599.3791757
+  "ebay": 1796701523.622044
  },
  "ebay_seen": {
   "187110721591": 139.1,
