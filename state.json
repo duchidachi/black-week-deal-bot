@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T21:52:52+00:00"
+   "checked": "2026-12-08T22:27:29+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T21:53:02+00:00"
+   "checked": "2026-12-08T22:27:08+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T21:53:38+00:00"
+   "checked": "2026-12-08T22:27:48+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T21:53:22+00:00"
+   "checked": "2026-12-08T22:26:22+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T21:54:23+00:00"
+   "checked": "2026-12-08T22:25:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T21:54:40+00:00"
+   "checked": "2026-12-08T22:26:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T21:54:11+00:00"
+   "checked": "2026-12-08T22:26:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/twinings-happy-birthday-favourites-collection-gift-box-40-tea-bags-8-premium-green-herbal-infusions-ideal-birthday-gift-5059284",
-  "https://www.hotukdeals.com/deals/blakely-wall-light-chrome-5059283",
-  "https://www.mydealz.de/deals/steam-escape-initiative-kostenlos-ab-dem-24-dezember-kostenpflichtig-2891570",
-  "https://www.mydealz.de/deals/vorbestellung-metro-2039-day-one-edition-playstation-5-xbox-series-x-fur-5365eur-amazonfr-2891568",
-  "https://www.mydealz.de/deals/philips-oneblade-360-grad-ersatzklingen-4-stk-fur-2788-eur-entspricht-697stk-mit-cashback-2419-eur-bzw-605eurstk-philips-qp44050-2891567",
-  "https://www.mydealz.de/deals/titisee-neustadt-deutschland-2-nachte-im-hotel-inkl-fruhstuck-saunafitness-187eur-pp-ravennaschlucht-weihnachtsmarkt-dez-2026-2852237",
-  "https://www.mydealz.de/deals/netto-e-auto-in-der-weihnachtszeit-fur-39-cent-pro-kwh-schnellladen-2891565",
-  "https://www.preisjaeger.at/gutschein/theatercouch-wien-25-auf-alle-vorstellungen-374140",
-  "https://www.dealabs.com/bons-plans/escape-initiative-gratuit-sur-pc-dematerialise-steam-3481168",
-  "https://www.dealabs.com/bons-plans/precommande-007-first-light-deluxe-edition-sur-nintendo-switch-2-3481167",
-  "https://www.dealabs.com/bons-plans/nintendo-switch-2-v2-3481163",
-  "https://www.chollometro.com/ofertas/zapatillas-vans-filmore-hi-vansguard-tallas-27-a-32-2107927",
-  "https://www.chollometro.com/ofertas/auriculares-inalambricos-technics-eah-az40m2es-con-cancelacion-activa-de-ruido-anc-bluetooth-multipunto-3-dispositivos-y-ldac-2107925",
   "https://www.chollometro.com/ofertas/zte-nubia-z80-ultra-2107924",
   "https://www.chollometro.com/ofertas/puzzle-dragon-ball-de-200-piezas-2107923",
   "https://www.chollometro.com/ofertas/resident-evil-7-gold-edition-ps5-2107922",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/cashback-op-nieuuwe-ondernemersverzekeringen-431493",
   "https://www.hotukdeals.com/deals/pokemon-tcg-30th-celebration-elite-trainer-box-1-full-art-promo-card-9-booster-packs-premium-accessories-5059658",
   "https://www.hotukdeals.com/deals/echo-dot-2022-model-charcoal-tapo-l530ba-smart-light-bulb-b22-works-with-alexa-smart-home-starter-kit-with-alexa-early-access-5059657",
-  "https://www.hotukdeals.com/deals/clarks-mens-jaxen-go-leather-chelsea-boots-black-or-beeswax-ps2878-inc-vat-in-store-at-costco-membership-required-5059637"
+  "https://www.hotukdeals.com/deals/clarks-mens-jaxen-go-leather-chelsea-boots-black-or-beeswax-ps2878-inc-vat-in-store-at-costco-membership-required-5059637",
+  "https://www.dealabs.com/bons-plans/sac-a-dos-glaciere-crivit-10-l-l-21-l-16-h-38-cm-3481514",
+  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-ninja-everclad-2-poeles-tous-feux-24-et-28-cm-3481513",
+  "https://www.dealabs.com/bons-plans/corsair-rs120-argb-120mm-ventilateurs-pwm-3481512",
+  "https://www.chollometro.com/ofertas/le-coq-sportif-zapatos-unisex-jet-star-2-2108549",
+  "https://www.chollometro.com/ofertas/le-coq-sportif-zapatillas-lcs-ollie-con-detalles-de-ante-2108548",
+  "https://www.chollometro.com/ofertas/5-pilas-cr2032-o-cr2025-en-tiendas-el-16-12-a-22-12-2108547",
+  "https://www.chollometro.com/ofertas/olight-perun-3-linterna-frontal-recargable-3000-lumen-20-dias-max-impermeable-ip68-especial-senderismo-nocturno-y-pesca-2108546",
+  "https://www.chollometro.com/ofertas/essence-8h-matte-comfort-perfilador-de-labios-de-larga-duracion-resultado-inmediato-mate-03g-2108545",
+  "https://www.chollometro.com/ofertas/mrwonderful-taza-take-away-termica-you-only-live-once-taza-de-acero-inoxidable-doble-pared-mantiene-calor-y-frio-370-ml-2108544",
+  "https://www.chollometro.com/ofertas/playmobil-action-heroes-71463-hidroavion-de-bomberos-2108543",
+  "https://www.chollometro.com/ofertas/levis-big-tall-511-slim-fit-vaqueros-hombre-2108542",
+  "https://www.hotukdeals.com/deals/shokz-bone-conduction-headphones-openrun-pro-2-black-5059661",
+  "https://www.hotukdeals.com/deals/garmin-forerunner-55-gps-watch-black-5059660"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796766751.3071995,
-  "ebay": 1796767807.1191313
+  "geizhals": 1796768733.6082056,
+  "ebay": 1796768733.6082056
  },
  "ebay_seen": {
   "187110721591": 139.1,
