@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T19:41:29+00:00"
+   "checked": "2026-12-08T20:14:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T19:40:31+00:00"
+   "checked": "2026-12-08T20:14:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T19:42:10+00:00"
+   "checked": "2026-12-08T20:13:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T19:41:18+00:00"
+   "checked": "2026-12-08T20:15:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T19:41:01+00:00"
+   "checked": "2026-12-08T20:13:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T19:41:42+00:00"
+   "checked": "2026-12-08T20:13:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T19:40:44+00:00"
+   "checked": "2026-12-08T20:13:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/tcl-c1-3481055",
-  "https://www.dealabs.com/bons-plans/aspirateur-rowenta-ro3134ea-3481045",
-  "https://www.chollometro.com/ofertas/nocilla-pistacho-crema-de-cacao-sin-aceite-de-palma-180g-sin-gluten-paquete-de-2-2107709",
-  "https://www.chollometro.com/ofertas/ergobaby-evolve-3-en-1-hamaca-para-bebes-y-primera-infancia-de-25-a-132-kg-2107708",
-  "https://www.chollometro.com/ofertas/samsung-galaxy-a57-5g8gb-256gb-67-super-amoled-plus-fhd-gran-angular-50mp-2107707",
-  "https://www.chollometro.com/ofertas/lilliputiens-elvis-peluche-bebe-fosforescente-con-libro-desde-6-meses-libro-de-tela-sobre-la-rutina-nocturna-26-cm-2107706",
-  "https://www.chollometro.com/ofertas/amazon-essentials-ninos-calcetines-deportivos-de-algodon-acolchados-de-2-4-anos-de-4-5-anos-496eur-2107704",
-  "https://www.chollometro.com/ofertas/amazon-basics-paquete-de-200-pilas-industriales-alcalinas-aa-15-voltios-vida-util-de-5-anos-2107702",
   "https://www.chollometro.com/ofertas/altavoz-bluetooth-potente-80w-2107701",
   "https://www.chollometro.com/ofertas/paquete-oddboxx-con-los-4-juegos-steam-2107705",
   "https://nl.pepper.com/aanbiedingen/lego-71054-minifigure-serie-30-box-preorder-met-36-minifigs-3-complete-sets-eur291-per-minifiguur-adviesprijs-eur14364-431431",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/klarstein-stand-mixer-food-mixer-for-baking-5l-bowl-1300w-cream-5059567",
   "https://www.hotukdeals.com/deals/under-armour-mens-tech-20-short-sleeve-tee-5059566",
   "https://www.hotukdeals.com/deals/hypervolt-home-3-pro-5m-tethered-space-white-black-type-2-ev-charger-hv3proaasg050t2-5059565",
-  "https://www.hotukdeals.com/deals/thermos-stainless-king-cranberry-red-drinks-flask-12l-24h-hot-24h-cold-5059564"
+  "https://www.hotukdeals.com/deals/thermos-stainless-king-cranberry-red-drinks-flask-12l-24h-hot-24h-cold-5059564",
+  "https://www.dealabs.com/bons-plans/vestes-dentrainement-adidas-sportswear-en-bleu-denim-3481443",
+  "https://www.chollometro.com/ofertas/regleta-de-exterior-2108398",
+  "https://www.chollometro.com/ofertas/tocadiscos-sony-ps-lx3bt-2108396",
+  "https://www.chollometro.com/ofertas/medicube-mascarilla-facial-hidrata-y-mejora-la-firmeza-y-luminosidad-de-la-piel-con-colageno-hidrolizado-cosmetica-coreana-75-ml-2108394",
+  "https://www.chollometro.com/ofertas/shark-steampickup-mopa-de-vapor-3-en-1-para-suelos-duros-420-ml-blanco-2108392",
+  "https://www.chollometro.com/ofertas/woomax-disney-disfraces-de-rompecabezas-de-madera-19-piezas-125-x-14-cm-mickey-48723-multicolor-trajes-2108393",
+  "https://www.hotukdeals.com/deals/lego-botanicals-tulip-bouquet-11501-5059573",
+  "https://www.hotukdeals.com/deals/asmodee-ticket-to-ride-london-the-addictive-bus-adventure-board-game-5059571"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796758815.9973812,
-  "ebay": 1796759857.9195461
+  "geizhals": 1796760784.6060777,
+  "ebay": 1796760784.6060777
  },
  "ebay_seen": {
   "187110721591": 139.1,
