@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T09:21:32+00:00"
+   "checked": "2026-12-08T09:54:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T09:20:01+00:00"
+   "checked": "2026-12-08T09:53:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T09:21:01+00:00"
+   "checked": "2026-12-08T09:52:39+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T09:20:16+00:00"
+   "checked": "2026-12-08T09:53:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T09:20:28+00:00"
+   "checked": "2026-12-08T09:53:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T09:21:18+00:00"
+   "checked": "2026-12-08T09:52:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T09:21:43+00:00"
+   "checked": "2026-12-08T09:53:35+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lave-linge-hublot-comfee-cfp01ew70w-jd-7-kg-1400-trmin-classe-a-moteur-inverter-bldc-ultra-fin-40-cm-3480596",
-  "https://www.dealabs.com/bons-plans/lampe-de-poche-led-olight-i-mini-2-rechargeable-par-usb-petit-porte-cles-vendeurs-tiers-3480594",
-  "https://www.dealabs.com/bons-plans/coque-spigen-liquid-crystal-sideral-ou-transparent-compatible-samsung-galaxy-s25-ultra-vendeur-tiers-3480593",
-  "https://www.dealabs.com/bons-plans/songmics-miroir-mural-moderne-en-forme-de-petale-60-x-45-cm-3480592",
-  "https://www.dealabs.com/bons-plans/traceur-ugreen-finetrack-slim-wallet-compatible-avec-apple-find-my-autonomie-7-ans-ip68-alerte-100db-vendeur-tiers-3480591",
-  "https://www.chollometro.com/ofertas/polonia-cracovia-vuelos-directos-por-solo-16eur-trayecto-33eur-ida-y-vuelta-marzo-salidas-desde-barcelona-2107036",
-  "https://www.chollometro.com/ofertas/puma-class-relaxed-longsleeve-polo-fl-sudaderas-de-cuello-redondo-mujer-pack-de-1-oferta-verdeblanco-beige-2107034",
-  "https://www.chollometro.com/ofertas/marvel-legends-series-future-foundation-mister-fantastic-y-spider-man-15-cm-2107033",
-  "https://www.chollometro.com/ofertas/pret-a-porter-eau-de-toilette-spray-para-mujer-50-ml-2107032",
-  "https://www.chollometro.com/ofertas/star-wars-episodios-1-3-dvd-ediciones-remasterizadas-la-amenaza-fantasma-el-ataque-de-los-clones-la-venganza-de-los-sith-2107031",
-  "https://www.chollometro.com/ofertas/reloj-fossil-riley-para-mujer-cronografo-correa-de-acero-o-cuero-2107030",
-  "https://www.chollometro.com/ofertas/tefal-ingenio-serenity-juego-de-5-piezas-6-accesorios-azul-cielo-2107029",
-  "https://www.chollometro.com/ofertas/gafas-xrar-viture-pro-2-micro-oled-120-hz-1600-nits-146-pulgadas-2107028",
-  "https://www.chollometro.com/ofertas/24-pilas-aaa-duracell-alcalinas-2107027",
-  "https://www.chollometro.com/ofertas/amazon-basics-cable-de-audio-estereo-conector-macho-de-35-mm-a-conector-macho-de-35-mm-24-m-auxiliary-negro-2107025",
-  "https://www.chollometro.com/ofertas/amazon-echo-spot-ultima-generacion-despertador-inteligente-con-sonido-de-calidad-azul-con-acceso-anticipado-a-alexa-paquete-de-2-2107023",
-  "https://www.chollometro.com/ofertas/amazon-basics-par-de-mancuernas-de-neopreno-2107022",
-  "https://nl.pepper.com/aanbiedingen/steam-hunting-simulator-2-voor-eur099-laagste-steam-prijs-tot-nu-toe-431334",
   "https://www.hotukdeals.com/deals/hollow-knight-steam-5058593",
   "https://www.hotukdeals.com/deals/vans-premium-denim-station-jacket-5058590",
   "https://www.hotukdeals.com/deals/adidas-advantage-20-shoes-5058592",
@@ -1558,7 +1540,25 @@
   "https://www.hotukdeals.com/deals/echo-spot-newest-gen-smart-alarm-clock-with-vibrant-sound-black-with-alexa-early-access-pack-of-2-5059018",
   "https://www.hotukdeals.com/deals/lego-harry-potter-hogwarts-castle-sorting-hat-ceremony-76460-2-for-ps15-at-checkout-5059017",
   "https://www.hotukdeals.com/deals/kinetik-wellbeing-smart-bluetooth-rechargeable-all-in-one-blood-pressure-monitor-free-click-and-collect-5059016",
-  "https://www.hotukdeals.com/deals/nikeadidas-2627-shirts-arsenal-away-s-2xl-liverpool-away-all-sizes-england-away-s-3xl-ps5849-man-utd-home-all-sizes-away-2xl-more-5059015"
+  "https://www.hotukdeals.com/deals/nikeadidas-2627-shirts-arsenal-away-s-2xl-liverpool-away-all-sizes-england-away-s-3xl-ps5849-man-utd-home-all-sizes-away-2xl-more-5059015",
+  "https://www.mydealz.de/deals/adidas-herren-questar-4-running-shoes-white-95schuhe-gr-44-2891390",
+  "https://www.mydealz.de/deals/stalingrad-1993-digital-apple-tv-2891389",
+  "https://www.mydealz.de/deals/uniqlo-click-collect-velours-pullover-soft-polokragen-5-farben-xs-3xl-click-collect-oder-versand-2891387",
+  "https://www.mydealz.de/deals/pixi-lynn-und-opas-tod-lynn-und-omas-letzte-wunsche-2-x-pixi-buch-grais-kinder-ab-4-jahren-2757368",
+  "https://www.mydealz.de/deals/gratis-mal-und-lesebucher-forscherabenteuer-hefte-fur-kinder-zu-besuch-bei-hummel-co-frosch-co-wurm-co-ua-print-pdf-2756564",
+  "https://www.mydealz.de/deals/amazon-audible-horspiele-rufus-t-feuerflieg-der-greif-die-vorboten-kohlrabenschwarz-marvels-wastelanders-star-lord-gratis-2752851",
+  "https://www.mydealz.de/deals/apple-airpods-pro-3-fur-184-euro-ohne-finanzierung-bei-telekom-2891385",
+  "https://www.mydealz.de/deals/uniqlo-velours-pullover-soft-polokragen-in-5-farben-xs-bis-3xl-2990eur-versand-puffertech-jacke-3990eur-versand-t-shirt-790eur-v-2891384",
+  "https://www.mydealz.de/deals/lokal-kaufland-sindelfingen-sodastream-crystal-glaskaraffen-2er-pack-07-l-fur-1299-eur-statt-1999-eur-35-rabatt-2891383",
+  "https://www.dealabs.com/bons-plans/30-de-reduction-sur-une-selection-dexperiences-airbnb-ex-croisiere-d1h-sur-la-seine-au-depart-de-la-tour-eiffel-avec-guide-3480439",
+  "https://www.dealabs.com/bons-plans/montre-zeppelin-lz-127-graf-quartz-homme-42mm-76425-3480985",
+  "https://www.chollometro.com/ofertas/glorious-reposamunecas-acolchado-y-grueso-25mm-para-jugar-compact-negro-2107567",
+  "https://www.chollometro.com/ofertas/imanes-de-refrigerador-super-mario-bros-producto-oficial-nintendo-set-magnetico-de-63-personajes-iconicos-de-mario-retro-2107566",
+  "https://www.hotukdeals.com/deals/gamesir-kaleid-smoke-transparent-rgb-wired-xbox-game-controller-with-ps4-discount-5059025",
+  "https://www.hotukdeals.com/deals/maltesers-milk-chocolate-honeycomb-fun-size-candy-bags-11-x-195g-215g-total-ps274-ss-ps225-max-ss-1-no-rush-delivery-5059024",
+  "https://www.hotukdeals.com/deals/vicks-babyrub-5059023",
+  "https://www.hotukdeals.com/deals/2026-76-geely-ex2-85kw-max-47kwh-5dr-auto-otr-price-inc-1yr-tax-5059022",
+  "https://www.hotukdeals.com/deals/dkny-mens-portland-trunks-pack-of-5-5059020"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796721582.5771475,
+  "geizhals": 1796723547.3832145,
   "ebay": 1796723231.9731126
  },
  "ebay_seen": {
