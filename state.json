@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T22:27:29+00:00"
+   "checked": "2026-12-08T23:00:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T22:27:08+00:00"
+   "checked": "2026-12-08T22:59:13+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T22:27:48+00:00"
+   "checked": "2026-12-08T22:59:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T22:26:22+00:00"
+   "checked": "2026-12-08T22:58:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T22:25:53+00:00"
+   "checked": "2026-12-08T22:59:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T22:26:05+00:00"
+   "checked": "2026-12-08T23:00:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-08T22:26:57+00:00"
+   "checked": "2026-12-08T23:00:04+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/the-north-face-erebus-herren-daunenjacke-in-mineral-ink-600er-daunen-dryvent-reissverschlusstaschen-wasserdicht-winddicht-gr-s-2xl-2891580",
-  "https://www.dealabs.com/bons-plans/the-oddboxx-sur-pc-dematerialise-3481187",
-  "https://www.dealabs.com/bons-plans/via-scalapay-tablette-112-xiaomi-pad-8-pro-8-256-go-version-globale-entrepot-france-3481188",
-  "https://www.dealabs.com/bons-plans/montre-casio-edifice-classic-efr-s108de-3avuef-verre-saphire-3481186",
-  "https://www.dealabs.com/bons-plans/vtt-29-rockrider-expl-100-50e-anniversaire-mono-plateau-1x8v-microshift-suntour-100mm-disques-tailles-l-ou-xl-3481181",
-  "https://www.chollometro.com/ofertas/monix-bateria-denmark-9-piezas-aluminio-fundido-estilo-moderno-libre-pfoa-fondo-difusor-2107946",
-  "https://www.chollometro.com/ofertas/bendy-and-the-dark-revival-ps5-2107945",
   "https://www.mydealz.de/deals/cb-lg-oled65g59ls-65-zoll-evo-ai-g5-4k-smart-tv-2891588",
   "https://www.mydealz.de/deals/aqara-motion-sensor-p1-zigbee-30-lichtsensor-bis-5-jahre-batterie-doppelpack-fur-2999-eur-15-eur-pro-sensor-2891589",
   "https://www.mydealz.de/deals/telekom-magentatv-smart-inkl-rtl-monatlich-wechselbar-netflix-disney-oder-hbo-max-6-monate-0eur-25eur-cb-eff-871eur-mtl-2891587",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/filament-petg-ignifuge-norme-en-13501-1-blanc-ou-noir-3481533",
   "https://www.chollometro.com/ofertas/juguetes-montessori-juguetes-ninos-3-anos-juguetes-de-madera-2108573",
   "https://www.chollometro.com/ofertas/raton-gaming-inalambrico-steelseries-aerox-5-wireless-74g-ultraligero-9-botones-18000-dpi-24ghzbt-ip54-rgb-2108572",
-  "https://www.hotukdeals.com/deals/veracosy-mens-quilted-two-tone-slippers-with-anti-skid-outsole-89-black-sb-veracosy-direct-fba-5059679"
+  "https://www.hotukdeals.com/deals/veracosy-mens-quilted-two-tone-slippers-with-anti-skid-outsole-89-black-sb-veracosy-direct-fba-5059679",
+  "https://www.mydealz.de/deals/brokk-weihnachtswichtel-brokk-h20cm-div-und-verschiedene-andere-grossen-click-collect-2891839",
+  "https://www.mydealz.de/deals/mcdonalds-app-9turchen-2891838",
+  "https://www.dealabs.com/bons-plans/camera-compacte-kodak-charmera-3481535",
+  "https://www.chollometro.com/ofertas/cargador-rapido-philips-30w-2108577",
+  "https://www.chollometro.com/ofertas/zippo-encendedor-a-prueba-de-viento-psychedelic-cannabis-2108574",
+  "https://www.hotukdeals.com/deals/bottle-bottle-travel-mug-afternoon-muse-350-milliliters-easy-carry-keep-hot-and-cold-for-8-hours-food-grade-stainless-steel-5059682",
+  "https://www.hotukdeals.com/deals/dove-mencare-eucalyptusmint-3-in-1-hair-body-wash-shower-gel-6x-250-ml-5059681"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796768733.6082056,
-  "ebay": 1796769793.3376272
+  "geizhals": 1796770720.556451,
+  "ebay": 1796770720.556451
  },
  "ebay_seen": {
   "187110721591": 139.1,
