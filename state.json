@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ninja-af110uk-47l-air-fryer-grey-7769698-5058391",
   "https://www.mydealz.de/deals/turkische-riviera-zb-7-nachte-im-5-hotel-mit-flugen-transfer-all-inclusive-2-personen-2859110",
   "https://www.mydealz.de/deals/garmin-forerunner-265-gps-2890983",
   "https://www.mydealz.de/deals/prime-adidas-unisex-linear-crew-cushioned-socks-3er-pack-gepolstert-crew-lange-2890982",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/dolce-gabbana-the-one-pour-homme-eau-de-parfum-100ml-5058791",
   "https://www.hotukdeals.com/deals/joyic-272-cm-l-shaped-modular-sectional-sofa-set-of-deep-seat-boneless-couch-grey-black-ps19602-joyplus-price-5058790",
   "https://www.hotukdeals.com/deals/kingdom-come-deliverance-saga-bundle-xbox-5058792",
-  "https://www.hotukdeals.com/deals/aunno-universal-travel-adapter-plug-for-eu-usa-australia-with-2-usb-c-2-usb-ports-5058793"
+  "https://www.hotukdeals.com/deals/aunno-universal-travel-adapter-plug-for-eu-usa-australia-with-2-usb-c-2-usb-ports-5058793",
+  "https://www.mydealz.de/deals/edeka-app-pepsi-pepsi-zero-125l-fur-069-eur-zzgl-pfand-nur-heute-0812-evtl-lokal-personalisiert-2891228"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796695901.126091,
-  "ebay": 1796695584.7574732
+  "ebay": 1796696645.2447379
  },
  "ebay_seen": {
   "187110721591": 139.1,
