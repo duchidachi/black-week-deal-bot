@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-08T00:00:12+00:00"
+   "checked": "2026-12-08T00:34:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-08T00:00:56+00:00"
+   "checked": "2026-12-08T00:33:44+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-08T00:01:57+00:00"
+   "checked": "2026-12-08T00:34:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-08T00:01:24+00:00"
+   "checked": "2026-12-08T00:34:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-08T00:00:24+00:00"
+   "checked": "2026-12-08T00:35:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-08T00:01:13+00:00"
+   "checked": "2026-12-08T00:33:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-08T00:01:39+00:00"
+   "checked": "2026-12-08T00:33:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gund-flora-pluschhase-mit-guck-guck-funktion-babyspielzeug-ab-10-monaten-prime-2890970",
-  "https://www.preisjaeger.at/deals/baseus-stylus-stift-fur-ipad-2018-2025-374066",
-  "https://www.dealabs.com/bons-plans/barre-de-son-marshall-heston-120-noire-3480422",
-  "https://www.chollometro.com/ofertas/maxi-cosi-zelia-s-trio-cochecito-3-en-1-25397eur-2106679",
-  "https://www.hotukdeals.com/deals/amazon-fire-hd-8-tablet-case12th10th-generation20242022-release-black-5058383",
   "https://www.hotukdeals.com/deals/wilkinson-sword-hydro-5-ultimate-mens-razor-handle-1-blade-refill-one-time-purchase-price-subscribe-save-ps358-2-pack-ps754-5058380",
   "https://www.mydealz.de/deals/lokal-09661-lidl-5-eur-rabatt-ab-30-eur-einkaufswert-coupon-oder-lidl-plus-app-2890976",
   "https://www.mydealz.de/deals/eufycam-s4-starter-set-11-1x-4k-solar-kamera-homebase-3-2890975",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/carcasa-de-teclado-modular-barebones-glorious-gmmk-tkl-85-en-negro-iso-2107299",
   "https://www.hotukdeals.com/deals/jbl-live-670-nc-wireless-on-ear-headphones-with-noise-cancelling-technology-and-65-hour-battery-life-black-or-blue-white-price-ps4399-5058772",
   "https://www.hotukdeals.com/deals/mr-h-french-premium-gin-gift-set-vegan-crafted-in-alsace-40-abv-5058769",
-  "https://www.hotukdeals.com/deals/astonish-protect-care-peony-bloom-antibacterial-hand-wash-3-x-600ml-5058771"
+  "https://www.hotukdeals.com/deals/astonish-protect-care-peony-bloom-antibacterial-hand-wash-3-x-600ml-5058771",
+  "https://www.mydealz.de/deals/hugendubel-tonies-horfigur-lieblings-kinderlieder-weihnachtslieder-2-neuauflage-2022-ab-3-jahren-fur-899-eur-2891223",
+  "https://www.mydealz.de/deals/ps4-ps5-south-park-der-stab-der-wahrheit-die-rektakulare-zerreissprobe-fur-nur-1199-eur-2891222",
+  "https://www.chollometro.com/ofertas/pizarra-magnetica-de-pared-nobo-585-x-430-mm-a2-2107304",
+  "https://www.chollometro.com/ofertas/chipolino-trona-multifuncional-3-en-1-pudding-practica-compacta-y-versatil-2107303",
+  "https://www.chollometro.com/ofertas/coche-radiocontrol-todoterreno-bizak-exost-fire-beast-2107302"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,7 +1570,7 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796687997.6877391,
+  "geizhals": 1796689979.0865128,
   "ebay": 1796689662.2111285
  },
  "ebay_seen": {
@@ -1922,7 +1922,8 @@
   "https://www.mydealz.de/deals/apple-watch-ultra-2-49mm-titan-titan-natur-gps-cellular-zustand-hervorragend-12m-garantie-2850879",
   "https://www.mydealz.de/deals/prime-iniu-ultra-mini-powerbank-10000mah-45w-schnellladen-mit-usb-c-kabel-flugtauglich-reise-essential-komp-alle-gerate-10000-2883446",
   "https://www.mydealz.de/deals/fluge-nach-kapstadt-sudafrika-nonstop-von-frankfurt-berlin-hamburg-munchen-zurich-prag-wien-mit-stop-inkl-ruckflug-ok-de-condor-2855760",
-  "https://www.mydealz.de/deals/yamaha-arius-ydp-105-digitalpiano-weiss-schwarz-rosenholz-88-tasten-ghs-tastatur-2882501"
+  "https://www.mydealz.de/deals/yamaha-arius-ydp-105-digitalpiano-weiss-schwarz-rosenholz-88-tasten-ghs-tastatur-2882501",
+  "https://www.mydealz.de/deals/kinder-cards-5er-pack-kekswaffeln-mit-milch-kakaocreme-128-g-169eur-moglich-spar-abo-prime-2856289"
  ],
  "geizhals": {}
 }
