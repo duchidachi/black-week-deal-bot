@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T02:18:02+00:00"
+   "checked": "2026-12-09T02:51:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T02:18:15+00:00"
+   "checked": "2026-12-09T02:51:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T02:17:51+00:00"
+   "checked": "2026-12-09T02:49:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-09T02:16:52+00:00"
+   "checked": "2026-12-09T02:50:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-09T02:18:33+00:00"
+   "checked": "2026-12-09T02:49:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T02:17:24+00:00"
+   "checked": "2026-12-09T02:51:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T02:17:35+00:00"
+   "checked": "2026-12-09T02:50:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/beats-2108059",
-  "https://www.chollometro.com/ofertas/vinilo-elvis-presley-the-rock-n-roots-2108060",
   "https://www.chollometro.com/ofertas/papel-pintado-fotografico-de-marvel-184x254cm-2108058",
   "https://www.hotukdeals.com/deals/intel-core-i5-14400f-cpu-processor-oem-10-cores-6p-4e-ddr4-or-ddr5-socket-lga1700-pci-e-50-40-5059371",
   "https://www.hotukdeals.com/deals/malta-7-night-holiday-return-flights-from-manchester-4-star-solana-hotel-spa-mellieha-15-22-january-2027-5059370",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/amazon-basics-md023-full-sized-wireless-keyboard-mouse-combo-24-ghz-usb-receiver-uk-layout-5059782",
   "https://www.mydealz.de/deals/spar-abo-kavalan-solist-vinho-barrique-single-malt-whisky-8941eur-im-5er-abo-2891911",
   "https://www.dealabs.com/bons-plans/dying-light-2-stay-human-reloaded-edition-sur-xbox-one-et-xbox-series-xis-dematerialise-3481598",
-  "https://www.hotukdeals.com/deals/heinz-cream-of-tomato-soup-6x400g-ss-ps356-max-ss-ps319-5059783"
+  "https://www.hotukdeals.com/deals/heinz-cream-of-tomato-soup-6x400g-ss-ps356-max-ss-ps319-5059783",
+  "https://www.hotukdeals.com/deals/peroni-nastro-azzurro-italian-lager-24-x-330ml-5059785",
+  "https://www.hotukdeals.com/deals/currys-steam-boys-calendar-2027-5059784"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796782591.6457446,
-  "ebay": 1796783635.4698567
+  "geizhals": 1796784559.1957679,
+  "ebay": 1796784559.1957679
  },
  "ebay_seen": {
   "187110721591": 139.1,
