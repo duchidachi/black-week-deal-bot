@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-mens-tiro24-c-trainer-tracksuit-top-2109077",
-  "https://www.chollometro.com/ofertas/asmodee-azul-duel-juego-de-mesa-tactico-y-de-estrategia-2109076",
-  "https://nl.pepper.com/aanbiedingen/woensdag-gratis-snowglobe-at-mcdonalds-431305",
-  "https://www.hotukdeals.com/deals/ribena-blackcurrant-juice-drink-cartons-multipack-24x250ml-ss-ps540ps510-5060102",
-  "https://www.hotukdeals.com/deals/davidoff-cool-water-woman-eau-de-toilette-spray-30ml-5060103",
-  "https://www.hotukdeals.com/deals/john-carpenters-toxic-commando-ps5-xbox-series-x-free-click-collect-5060101",
-  "https://www.hotukdeals.com/deals/mens-christmas-t-shirts-with-code-8-styles-available-5060100",
-  "https://www.hotukdeals.com/deals/seagate-expansion-v2-16tb-desktop-hard-drive-ps36499-marketing-code-5060099",
-  "https://www.hotukdeals.com/deals/xiaomi-redmi-note-14-128gb-ps89-256gb-ps99-note-15-ps11610-256gb-with-student-discount-redmi-a5-64gb-ps5310-128gb-ps7110-5060098",
-  "https://www.hotukdeals.com/deals/guinness-draught-stout-41-vol-15x440ml-beer-cansps1275-with-max-ss-5060097",
-  "https://www.mydealz.de/deals/cb-adidas-originals-trefoil-essentials-herren-t-shirts-regular-fit-in-7-farben-ab-1544-eur-effektiv-ab-1297-eur-100-baumwolle-2892171",
-  "https://www.mydealz.de/deals/silvester-im-spa-hotel-in-berlin-2892170",
-  "https://www.mydealz.de/deals/humsienk-12v-314ah-lifepo4-lithium-batterie-4019-wh-200a-bms-mini-format-fur-26137-eur-mit-klarna-sonst-29437-eur-cashback-2892168",
-  "https://www.mydealz.de/deals/rewe-10-rewe-bonusguthaben-auf-apple-und-nintendo-eshop-guthaben-apple-25eur50eur100eur-nintendo-alle-stufen-ab-14-dezember-im-markt-2892169",
-  "https://www.preisjaeger.at/deals/melitta-original-kaffeefilter-80-stk-374155",
   "https://www.preisjaeger.at/deals/preisfehler-back-then-kostenlos-ps5-playstation-store-374154",
   "https://www.dealabs.com/bons-plans/kids-chronicles-la-prophetie-du-vieux-chene-vf-chez-philibert-3481863",
   "https://www.dealabs.com/bons-plans/apple-macbook-pro-16-liquid-retina-xdr-m5-pro-cpu-18-coeurs-gpu-20-coeurs-48go-ram-ssd-1to-noir-sideral-3481862",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/mochila-connector-f02024-31-l-gris-claro-2109612",
   "https://www.hotukdeals.com/deals/amarula-original-marula-fruit-cream-liqueur-70cl-notes-of-vanilla-and-caramel-5060543",
   "https://www.hotukdeals.com/deals/mattel-brick-shop-lamborghini-miura-ps8499-5060542",
-  "https://www.hotukdeals.com/deals/bench-sonar-mens-hoodie-blue-marl-5060541"
+  "https://www.hotukdeals.com/deals/bench-sonar-mens-hoodie-blue-marl-5060541",
+  "https://www.mydealz.de/deals/corporate-benefits-sony-wf-1000xm5-kabellose-noise-cancelling-kopfhorer-alle-farben-2892465",
+  "https://www.mydealz.de/deals/mercedes-benz-cla-250-shooting-brake-progressive-272-ps-200-kw-elektro-heckantrieb-automatik-800-volt-technik-panoramadach-5g-led-2892463",
+  "https://www.mydealz.de/deals/rock-antennestortebekker-50-eur-gutschein-fur-nur-25-eur-50-z-b-shampoo-5er-set-eff-25-eur-bartpflege-set-rasierhobel-set-3499-eur-2892462",
+  "https://www.dealabs.com/bons-plans/kena-bridge-of-spirits-ledition-deluxe-sur-ps5-3482236",
+  "https://www.dealabs.com/bons-plans/compteur-denergie-triphase-connecte-meross-emp06p-3482235",
+  "https://www.dealabs.com/bons-plans/50-rembourse-en-bon-dachat-sur-le-rayon-multimedia-des-50eur-dchat-intermarche-redon-35-3482234",
+  "https://www.dealabs.com/bons-plans/samsung-galaxy-buds-4-3482233",
+  "https://www.dealabs.com/bons-plans/inscryption-sur-pc-dematerialise-steam-3482232",
+  "https://www.chollometro.com/ofertas/by-amazon-agua-tonica-india-24-x-250ml-unidad-a-028eur-2109634",
+  "https://www.chollometro.com/ofertas/parker-im-boligrafo-negro-mate-con-detalles-cromados-punta-mediana-con-tinta-azule-caja-para-regalo-2109622",
+  "https://nl.pepper.com/aanbiedingen/lego-grote-minifiguur-431665",
+  "https://nl.pepper.com/aanbiedingen/one4all-cadeaukaart-15-korting-hunkemoller-20-korting-trekpleister-431656",
+  "https://www.hotukdeals.com/deals/soundcore-p31i-nc-noise-cancelling-true-wireless-earphones-ps1799-5060547",
+  "https://www.hotukdeals.com/deals/cupra-formentor-15-etsi-150-v1-5dr-dsg-2026-used-pre-ref-delivered-or-free-collection-5060546",
+  "https://www.hotukdeals.com/deals/ferrero-collection-box-48-chocolates-518g-otp-ps1539-ss-ps1462-5060544"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796840422.3607152,
-  "ebay": 1796840422.3607152
+  "ebay": 1796841461.4212773
  },
  "ebay_seen": {
   "187110721591": 139.1,
