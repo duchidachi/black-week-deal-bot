@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T18:55:12+00:00"
+   "checked": "2026-12-09T19:26:57+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T18:53:58+00:00"
+   "checked": "2026-12-09T19:28:10+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
-   "last": 438.27,
-   "checked": "2026-12-09T18:53:39+00:00"
+   "last": 467.63,
+   "checked": "2026-12-09T19:26:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-09T18:54:42+00:00"
+   "checked": "2026-12-09T19:27:53+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.9,
-   "checked": "2026-12-09T18:54:16+00:00"
+   "checked": "2026-12-09T19:27:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T18:54:28+00:00"
+   "checked": "2026-12-09T19:26:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T18:55:00+00:00"
+   "checked": "2026-12-09T19:27:10+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/steelseries-aerox-5-raton-para-juegos-holey-rgb-diseno-ultraligero-resistente-al-agua-sensor-optico-truemove-air-de-18-k-dpi-2109133",
-  "https://www.chollometro.com/ofertas/barritas-ricas-en-proteinas-warrior-crunch-20-g-pack-de-12-x-64-g-masa-de-galletas-con-pepitas-de-chocolate-2109132",
-  "https://www.chollometro.com/ofertas/warrior-creatina-eaa-polvo-270-g-aminoacidos-frutos-del-bosque-2109129",
-  "https://www.chollometro.com/ofertas/decathlon-jersey-marinero-hombre-algodon-blanco-rayas-azul-2109128",
-  "https://www.chollometro.com/ofertas/simon-rack-banco-de-trabajo-1210x610-mm-panel-perforado-y-cajon-ecowork-capacidad-de-carga-220-kg-taller-azulgalvanizado-sin-cajon-96eur-2109127",
-  "https://www.chollometro.com/ofertas/marc-jacobs-the-small-tote-bag-mujer-2109126",
-  "https://www.chollometro.com/ofertas/maquina-vertuo-pop-de-nespresso-de-regalo-por-compra-de-150-capsulas-2109123",
-  "https://www.chollometro.com/ofertas/alhambra-reserva-1925-cerveza-lager-pack-12-botellas-x-225clen-compra-recurrente-2109121",
-  "https://www.chollometro.com/ofertas/quechua-gorra-de-senderismo-ninos-mh100-kid-verde-2109118",
-  "https://www.hotukdeals.com/deals/joe-sephs-gourmet-popcorn-christmas-advent-calendar-2026-5060152",
   "https://www.hotukdeals.com/deals/placebo-meds-vinyl-lp-5060151",
   "https://www.hotukdeals.com/deals/silver-heated-winged-clothes-airer-5060150",
   "https://www.hotukdeals.com/deals/3-x-fanta-orange-soft-drink-bottle-2-litres-5060149",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/lip-smacker-coca-cola-party-pack-balsamo-labial-set-de-8-piezas-surtidas-con-sabores-autenticos-de-fanta-y-sprite-2109679",
   "https://nl.pepper.com/aanbiedingen/salora-airtable-flow-bluetooth-tafelspeaker-431675",
   "https://www.hotukdeals.com/deals/hi-very-nice-jacket-on-sale-at-blacks-online-5060576",
-  "https://www.hotukdeals.com/deals/ciroc-coconut-flavoured-vodka-375-vol-70c-5060575"
+  "https://www.hotukdeals.com/deals/ciroc-coconut-flavoured-vodka-375-vol-70c-5060575",
+  "https://www.mydealz.de/deals/prime-ugreen-magsafe-autohalterung-fur-tesla-model-3y-360-drehbar-fur-5-11-mm-displays-12-n52-magnete-werkzeuglose-montage-2878792",
+  "https://www.mydealz.de/deals/dead-by-daylight-adventskalender-und-santas-best-effort-banner-2892490",
+  "https://www.dealabs.com/bons-plans/gratuit-gta-1-2-1997-1998-retro-pc-windows-3482260",
+  "https://www.chollometro.com/ofertas/chaqueta-impermeable-3-capas-the-north-face-dryzzle-futurelight-ii-dwr-tallas-s-a-xl-2109686",
+  "https://www.chollometro.com/ofertas/mattel-minecraft-la-figura-creaking-2109684",
+  "https://www.chollometro.com/ofertas/carhartt-force-sweatshirt-sudadera-mujer-tambien-en-gris-2109670",
+  "https://www.chollometro.com/ofertas/inscryption-steam-2109668",
+  "https://www.chollometro.com/ofertas/intel-xeon-e-2414-procesador-de-4-nucleos-12-mb-de-cache-260-ghz-lga-1700-tray-2109666",
+  "https://nl.pepper.com/aanbiedingen/lego-minifigures-shrek-serie-71053-431676",
+  "https://www.hotukdeals.com/deals/red-kite-play-gym-woodland-walks-free-click-c-5060577"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796842388.4946063,
-  "ebay": 1796843441.5503802
+  "geizhals": 1796844365.813592,
+  "ebay": 1796844365.813592
  },
  "ebay_seen": {
   "187110721591": 139.1,
