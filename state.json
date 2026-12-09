@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T02:51:03+00:00"
+   "checked": "2026-12-09T03:24:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T02:51:32+00:00"
+   "checked": "2026-12-09T03:23:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T02:49:30+00:00"
+   "checked": "2026-12-09T03:24:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-09T02:50:11+00:00"
+   "checked": "2026-12-09T03:22:55+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-09T02:49:50+00:00"
+   "checked": "2026-12-09T03:22:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T02:51:20+00:00"
+   "checked": "2026-12-09T03:24:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T02:50:48+00:00"
+   "checked": "2026-12-09T03:23:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-gen-ii-over-ear-headphones-in-black-claim-ps70-gift-card-discount-applied-at-checkout-5059378",
   "https://www.hotukdeals.com/deals/lego-marvel-spider-man-prison-transport-chase-76349-5059377",
   "https://www.hotukdeals.com/deals/giant-60cm-christmas-polar-bear-toy-in-santa-hat-soft-filled-plush-cuddly-gift-5059376",
   "https://www.hotukdeals.com/deals/yazoo-chocolate-milkshake-milk-drink-300-ml-pack-of-12-possibly-cheaper-on-ss-5059374",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/12-pairs-cushioned-sports-socks-for-men-women-cotton-crew-socks-5059793",
   "https://www.hotukdeals.com/deals/bakers-meaty-meals-dry-dog-food-beef-27kg-amazon-fresh-selected-locations-5059792",
   "https://www.mydealz.de/deals/sonoff-zigbee-30-usb-dongle-plus-mg24-zigbee-gateway-mit-efr32mg24-thread-zigbee-usb-stick-2891914",
-  "https://www.preisjaeger.at/deals/playstation-wrap-up-2026-kostenlos-playstation-avatar-ps5-ps4-ps3-ps-vita-374157"
+  "https://www.preisjaeger.at/deals/playstation-wrap-up-2026-kostenlos-playstation-avatar-ps5-ps4-ps3-ps-vita-374157",
+  "https://www.dealabs.com/bons-plans/jouet-lego-classic-la-plaque-de-construction-grise-11024-48-x-48-tenons-3481600"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796784559.1957679,
-  "ebay": 1796785617.3238285
+  "geizhals": 1796786543.2174633,
+  "ebay": 1796786543.2174633
  },
  "ebay_seen": {
   "187110721591": 139.1,
