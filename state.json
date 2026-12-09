@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T03:55:55+00:00"
+   "checked": "2026-12-09T04:28:52+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T03:56:11+00:00"
+   "checked": "2026-12-09T04:28:10+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T03:57:13+00:00"
+   "checked": "2026-12-09T04:28:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-09T03:55:44+00:00"
+   "checked": "2026-12-09T04:29:23+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-09T03:57:00+00:00"
+   "checked": "2026-12-09T04:29:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T03:56:43+00:00"
+   "checked": "2026-12-09T04:28:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T03:55:28+00:00"
+   "checked": "2026-12-09T04:29:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cecotec-plancha-de-pelo-estrecha-con-cable-lisse-keratin-2108077",
-  "https://www.chollometro.com/ofertas/felco-630-sierra-de-poda-sierra-curva-con-corte-tirante-longitud-de-la-hoja-33-cm-diametro-de-corte-120-mm-longitud-495-mm-2108081",
   "https://www.chollometro.com/ofertas/kipling-elysia-bandolera-mediana-bolsos-de-hombro-en-azul-negro-41eur-y-verde-4490eur-2108080",
   "https://www.chollometro.com/ofertas/cerradura-tesa-assa-abloy-2108078",
   "https://www.chollometro.com/ofertas/hudora-turnreck-fabian-barra-alta-de-gimnasia-para-exterior-2108075",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/lego-76355-batmobil-180eur-cb-164eur-43302-main-street-300eur-cb-273eur-76476-zaubereiministerium-380eur-cb-346eur-71861-alte-stadt-253eur-cb-230eur-2891917",
   "https://www.hotukdeals.com/deals/urao-c108-101-inch-narrow-bezel-octa-core-tablet-pc-android-15-24gb420gb-virtual-ram-128gb-rom-5000mah-uk-plug-wcode-urao-uk-store-5059799",
   "https://www.mydealz.de/deals/metro-harburg-weber-classic-kettle-o47cm-holzkohlegrill-2891918",
-  "https://www.hotukdeals.com/deals/choice-carsun-rechargeable-air-pump-tire-inflator-portable-compressor-digital-cordless-car-tyre-inflator-wcode-carsun-official-store-5059800"
+  "https://www.hotukdeals.com/deals/choice-carsun-rechargeable-air-pump-tire-inflator-portable-compressor-digital-cordless-car-tyre-inflator-wcode-carsun-official-store-5059800",
+  "https://www.hotukdeals.com/deals/the-dining-out-egift-card-5059802",
+  "https://www.hotukdeals.com/deals/20-off-all-tu-clothing-brands-includes-sale-items-extra-10-off-selected-christmas-partywear-with-code-free-cc-wys-ps15-5059801"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796788517.4993849,
-  "ebay": 1796789557.621534
+  "geizhals": 1796790479.1427717,
+  "ebay": 1796790479.1427717
  },
  "ebay_seen": {
   "187110721591": 139.1,
