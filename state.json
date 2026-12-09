@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sac-de-transport-trekking-simond-duffel-500-extend-30l-a-40l-format-cabine-garanti-10-ans-toile-deperlante-3481677",
-  "https://www.dealabs.com/bons-plans/lot-de-scotch-par-6-3481682",
-  "https://www.chollometro.com/ofertas/marcilla-gran-aroma-cafe-molido-natural-250-g-2108848",
-  "https://www.chollometro.com/ofertas/mould-king-10215-juego-de-construccion-de-motor-de-superdeportivo-koenig-739-piezas-2108845",
-  "https://www.chollometro.com/ofertas/a4-impresora-portatil-termica-d80-sin-tinta-bluetooth-2108843",
-  "https://www.chollometro.com/ofertas/trunki-0076-gb01-manta-de-viaje-color-verde-2108842",
-  "https://www.hotukdeals.com/deals/segafredo-zanetti-coffee-beans-foresta-1kg-pack-ps1189-ps1064-ss-5059869",
-  "https://www.hotukdeals.com/deals/technics-eah-az80-noise-cancelling-wireless-earbuds-silver-5059868",
-  "https://www.mydealz.de/deals/prime-mmsaturn-fitbit-versa-4-smartwatch-mit-gps-amoled-6-tage-laufzeit-inkl-3-monate-google-health-premium-schwarz-blau-rosa-2892010",
-  "https://www.mydealz.de/deals/ysr231-ysr225-ysr223-ysr219-watch-face-wearos-watchfacegoogle-play-store-2892009",
-  "https://www.mydealz.de/deals/ashampoo-burning-studio-2027-kostenlose-vollversion-2892008",
-  "https://www.dealabs.com/bons-plans/puma-explore-nitro-femmes-4-pointures-dispo-3481690",
-  "https://www.dealabs.com/bons-plans/bureau-enfant-ninco-mon-bureau-extensible-avec-siege-integre-des-3-ans-3481687",
-  "https://www.dealabs.com/bons-plans/batterie-externe-ecoflow-rapid-mag-qi2-10-000-mah-15-w-3481685",
   "https://www.dealabs.com/bons-plans/lot-de-brossettes-de-brosse-a-dents-philips-sonicare-w2-optimal-white-via-prevoyez-et-economisez-3481680",
   "https://www.chollometro.com/ofertas/moschino-logo-zapatillas-negras-tallas-40-41-42-y-43-2108849",
   "https://www.chollometro.com/ofertas/schleich-dinosaurs-tyrannosaurus-rex-14587-12-x-32-x-15-cm-2108855",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/acer-aspire-spin-asp14-61n-amd-ryzen-ai-5-330-16gb-512gb-uma-14-wuxga-ips-120hz-touch-windows-11-silver-with-code-5060355",
   "https://www.hotukdeals.com/deals/merrell-mens-morphlitetrail-running-multiple-colours-and-sizes-5060354",
   "https://www.hotukdeals.com/deals/kitchen-knife-set6piece-stainless-steel-kitchen-knives-with-block-5060353",
-  "https://www.hotukdeals.com/deals/dead-island-definitive-edition-pc-steam-5060352"
+  "https://www.hotukdeals.com/deals/dead-island-definitive-edition-pc-steam-5060352",
+  "https://www.mydealz.de/deals/hornbach-aqmos-wasserspender-drinking-2892312",
+  "https://www.mydealz.de/deals/e-mtb-lapierre-overvolt-glp-iii-elite-carbonbosch-cx-800whfox38float-x-2025-sxl-2892311",
+  "https://www.mydealz.de/deals/cooles-nintendo-merchandise-zwei-kalender-und-super-mario-einkaufstasche-2892310",
+  "https://www.mydealz.de/deals/prime-ugreen-nexode-air-100w-avs-usb-c-ladegerat-fur-iphone-18-propro-max-laptops-tablets-handys-kopfhorer-2892309",
+  "https://www.mydealz.de/deals/anker-solix-v1-smart-ev-charger-11-kw-wallbox-mit-pv-uberschussladen-shelly-kompatibilitat-und-rfid-installation-nur-2026-2892306",
+  "https://www.dealabs.com/bons-plans/memoire-ram-netac-ddr4-2x16go-3200mhz-shadow-iii-compatible-xmp20-double-canal-3482048",
+  "https://www.dealabs.com/bons-plans/yakuza-0-directors-cut-playstation-5-3482047",
+  "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-bosch-oneflow-serie-4-bhf41ws-24000-pa-autonomie-40-min-aspiration-a-sec-autonettoyage-et-sechage-a-chaud-3482046",
+  "https://www.dealabs.com/bons-plans/what-remains-of-edith-finch-sur-nintendo-switch-dematerialise-3482044",
+  "https://nl.pepper.com/aanbiedingen/25-korting-op-alles-at-hema-winkel-en-online-431622",
+  "https://www.hotukdeals.com/deals/pcsteam-deck-project-zomboid-windows-macos-linux-early-access-5060360",
+  "https://www.hotukdeals.com/deals/guiness-world-records-football-edition-5060359",
+  "https://www.hotukdeals.com/deals/amazon-basics-portable-digital-air-compressor-heavy-duty-tyre-inflator-with-12v-dc-dual-cylinder-120-psi-auto-shut-off-led-light-5060358",
+  "https://www.hotukdeals.com/deals/lego-creator-3in1-wild-animals-majestic-lion-31386-5060357"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796826547.5406146,
-  "ebay": 1796826547.5406146
+  "ebay": 1796827595.9898825
  },
  "ebay_seen": {
   "187110721591": 139.1,
