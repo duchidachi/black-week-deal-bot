@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T01:12:14+00:00"
+   "checked": "2026-12-09T01:45:08+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T01:12:01+00:00"
+   "checked": "2026-12-09T01:44:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T01:12:25+00:00"
+   "checked": "2026-12-09T01:44:04+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-09T01:13:02+00:00"
+   "checked": "2026-12-09T01:45:32+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-09T01:11:08+00:00"
+   "checked": "2026-12-09T01:45:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T01:11:27+00:00"
+   "checked": "2026-12-09T01:44:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T01:12:44+00:00"
+   "checked": "2026-12-09T01:44:37+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/dream-works-shrek-2-remastered-para-ps5-2108057",
-  "https://www.chollometro.com/ofertas/cerradura-yale-locks-40mm-2108055",
   "https://www.chollometro.com/ofertas/recopilatorio-de-juegos-de-mesa-en-oferta-y-liquidacion-descuentos-destacados-hasta-67-en-santuario-games-y-que-de-juguetes-2108052",
   "https://nl.pepper.com/aanbiedingen/2x-eufy-solocam-s340-431483",
   "https://www.hotukdeals.com/deals/grifema-swivel-tilt-tv-wall-bracket-for-26-to-65-inch-tvs-5059367",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/ancnoc-12-year-old-highland-single-malt-scotch-whisky-40-abv-70cl-max-only-ss-ps2286-5059775",
   "https://www.mydealz.de/deals/spar-abo-porto-cruz-tawny-portwein-705eur-im-5er-abo-2891902",
   "https://www.hotukdeals.com/deals/gatatol-qi22-25w-magnetic-wireless-charger-15m-fast-charging-pad-compatible-with-magsafe-30w-adapter-sold-by-ricchel-limited-fba-5059778",
-  "https://www.hotukdeals.com/deals/discovery-box-notino-the-party-edit-armani-lancome-rabbane-carolina-wcode-ps10-spemd-required-5059777"
+  "https://www.hotukdeals.com/deals/discovery-box-notino-the-party-edit-armani-lancome-rabbane-carolina-wcode-ps10-spemd-required-5059777",
+  "https://www.dealabs.com/bons-plans/intercom-cardo-packtalk-pro-duo-3481594",
+  "https://www.hotukdeals.com/deals/old-spice-captain-travel-size-men-kit-50-ml-90-ml-wcode-5059779"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796778653.0161564,
-  "ebay": 1796779704.9095805
+  "geizhals": 1796780629.393166,
+  "ebay": 1796780629.393166
  },
  "ebay_seen": {
   "187110721591": 139.1,
