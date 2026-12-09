@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T18:21:03+00:00"
+   "checked": "2026-12-09T18:55:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T18:20:39+00:00"
+   "checked": "2026-12-09T18:53:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T18:21:19+00:00"
+   "checked": "2026-12-09T18:53:39+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-09T18:22:15+00:00"
+   "checked": "2026-12-09T18:54:42+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.9,
-   "checked": "2026-12-09T18:21:58+00:00"
+   "checked": "2026-12-09T18:54:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T18:21:34+00:00"
+   "checked": "2026-12-09T18:54:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T18:21:45+00:00"
+   "checked": "2026-12-09T18:55:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/citizen-sleeper-2-dematerialise-switch-2-3481872",
-  "https://www.dealabs.com/bons-plans/carryboo-150-couches-saines-et-ultra-absorbantes-taille-3-4-9kg-3481871",
-  "https://www.chollometro.com/ofertas/nike-pegasus-plus-zapatillas-mujeres-2109099",
-  "https://www.chollometro.com/ofertas/espejo-recargable-con-luz-led-10x-aumento-y-3-colores-brillo-ajustable-pinzas-2109096",
-  "https://www.chollometro.com/ofertas/schott-plumifero-largo-con-capucha-schott-altamont-smu-2109095",
-  "https://www.chollometro.com/ofertas/grupo-erik-estuche-felpa-disney-alicia-gato-cheshire-fucsia-2109093",
-  "https://nl.pepper.com/aanbiedingen/troetelbeertjes-knuffel-431585",
-  "https://www.hotukdeals.com/deals/mcguigan-black-label-red-wine-75cl-abv-may-vary-5060119",
-  "https://www.hotukdeals.com/deals/lego-super-mario-donkey-kong-arcade-building-set-for-adults-72051-wcode-5060118",
   "https://www.hotukdeals.com/deals/davidoff-the-game-eau-de-toilette-100ml-5060117",
   "https://www.mydealz.de/deals/valor-mortis-fur-playstation-5-otto-up-2855213",
   "https://www.mydealz.de/deals/cobi-battleship-tirpitz-4839-2892180",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/starlink-residential-broadband-100mbps-ps1025-avg-monthly-1-5060556",
   "https://www.hotukdeals.com/deals/2-tier-songmics-dish-drainer-rack-360-rotatable-spout-42x31x365cm-cutlery-holder-draining-board-ink-black-5060555",
   "https://www.hotukdeals.com/deals/hush-puppies-mens-arthurslip-blue-on-size-12-only-5060554",
-  "https://www.hotukdeals.com/deals/worx-120mm-worxsaw-bargain-5060553"
+  "https://www.hotukdeals.com/deals/worx-120mm-worxsaw-bargain-5060553",
+  "https://www.mydealz.de/deals/growatt-noah-2000-2048kwh-balkonkraftwerk-speicher-lifepo4-mit-1800-w-pv-eingangsleistung-paypal-und-klarna-2892471",
+  "https://www.dealabs.com/bons-plans/selection-darticles-crocs-en-promotion-ex-sabots-classic-blanc-casse-semelle-3-cm-3482246",
+  "https://www.dealabs.com/bons-plans/lidl-set-de-douilles-parkside-94-pieces-3482245",
+  "https://www.dealabs.com/bons-plans/lunetted-h1wkers-2-pour-le-prix-dun-3482243",
+  "https://nl.pepper.com/aanbiedingen/steam-dying-light-2-stay-human-reloaded-edition-431672",
+  "https://www.hotukdeals.com/deals/jack-links-biltong-jerky-original-12-pack-12-x-20-g-gluten-free-meat-snack-high-protein-dried-meat-for-gym-fitness-outdoor-5060564",
+  "https://www.hotukdeals.com/vouchers/all-new-deliveroo-codes-for-dec-up-to-40-off-5060563",
+  "https://www.hotukdeals.com/deals/lego-botanicals-rocking-plants-11506-toys-for-9-artificial-plants-pastel-coloured-pots-faux-flowers-253-pieces-5060562",
+  "https://www.hotukdeals.com/deals/pepsi-max-caffeine-free-cola-24-x-330ml-ss-ps677ps606-5060561"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796840422.3607152,
-  "ebay": 1796841461.4212773
+  "geizhals": 1796842388.4946063,
+  "ebay": 1796842388.4946063
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1952,7 +1952,8 @@
   "https://www.mydealz.de/deals/prime-aidea-mikrofasertucher-50er-pack-30x30-cm-blau-extrem-saugstark-kratz-streifenfrei-waschbar-bis-zu-300-mal-2857362",
   "https://www.mydealz.de/deals/eff-48412-xiaomi-tv-f-pro-75-190-cm-4k-uhd-qled-smart-tv-fire-os8-hdr10-memc-energieklasse-g-4fach-payback-2877420",
   "https://www.mydealz.de/deals/ghost-of-yotei-ps5-fur-2499eur-inkl-versand-prime-2882796",
-  "https://www.mydealz.de/deals/bum-simulator-pc-steam-2853064"
+  "https://www.mydealz.de/deals/bum-simulator-pc-steam-2853064",
+  "https://www.mydealz.de/deals/steam-call-of-juarez-gunslinger-kostenlos-2892440"
  ],
  "geizhals": {}
 }
