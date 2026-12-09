@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T21:40:54+00:00"
+   "checked": "2026-12-09T22:13:18+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T21:40:17+00:00"
+   "checked": "2026-12-09T22:12:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-09T21:41:07+00:00"
+   "checked": "2026-12-09T22:14:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-09T21:39:27+00:00"
+   "checked": "2026-12-09T22:14:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.9,
-   "checked": "2026-12-09T21:39:41+00:00"
+   "checked": "2026-12-09T22:13:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T21:41:26+00:00"
+   "checked": "2026-12-09T22:13:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T21:39:58+00:00"
+   "checked": "2026-12-09T22:13:06+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/remington-heritage-bartschneider-mb9100-retro-design-edelstahlklingen-8-aufsatze-60-min-akku-schnellladefunktion-2892268",
-  "https://www.mydealz.de/deals/zendure-solarflow-ab2000l-erweiterungsakku-2853253",
-  "https://www.dealabs.com/bons-plans/videoprojecteur-xgimi-elfin-flip-plus-cadeau-etui-en-silicone-pour-telecommande-3481992",
-  "https://www.chollometro.com/ofertas/bering-14440-reloj-solar-para-hombre-con-caja-de-acero-inoxidable-40-mm-2109260",
-  "https://www.chollometro.com/ofertas/telepizza-truco-para-3-pizzas-5-ingredientes-895eur-cada-una-2685eur-total-2109259",
-  "https://www.chollometro.com/ofertas/thomas-sabo-connect-textile-bracelet-925-sterling-silver-tambien-en-negro-2109258",
-  "https://www.chollometro.com/ofertas/nestle-caja-roja-bombones-198g-2109256",
-  "https://www.hotukdeals.com/deals/wrist-trainer-exercise-bodybuilding-training-handgrip-5-to-60kg-adjustable-welcome-deal-at-jinhua-city-coexistence-import-and-export-co-5060310",
-  "https://www.hotukdeals.com/vouchers/free-playstation-wrap-up-2026-avatar-5060309",
-  "https://www.hotukdeals.com/deals/hats-scarf-touchscreen-gloves-set-for-men-women-thick-warm-beanie-gloves-neck-set-with-knit-fleece-lined-5060308",
   "https://www.hotukdeals.com/deals/huawei-band-11-pro-fitness-tracker-smart-watch-built-in-gps-isle-blue-162-amoled-sleep-tracker-heart-rate-spo2-14-day-battery-5060307",
   "https://www.hotukdeals.com/deals/personalised-house-number-plaque-various-styles-sold-by-craftmonk-5060305",
   "https://www.hotukdeals.com/deals/counting-crows-butter-miracle-suite-one-vinyl-lp-5060306",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/ryobi-r18usb-0-18v-li-ion-accu-usb-lader-431700",
   "https://www.hotukdeals.com/deals/sony-wh-1000xm4-platinum-silver-new-open-box-5060697",
   "https://www.hotukdeals.com/deals/the-classic-mario-kart-world-pleass-read-the-description-in-the-link-5060696",
-  "https://www.hotukdeals.com/deals/calvin-klein-unisex-hair-body-perfume-mist-5060695"
+  "https://www.hotukdeals.com/deals/calvin-klein-unisex-hair-body-perfume-mist-5060695",
+  "https://www.mydealz.de/deals/hamatom-shop-herren-t-shirt-fck-nzs-100-baumwolle-s-5xl-fur-990-eur-vsk-statt-2990-eur-2892574",
+  "https://www.mydealz.de/deals/lenovo-thunderbolt-5-kabel-1m-2892573",
+  "https://www.dealabs.com/bons-plans/gta-1-3482370",
+  "https://www.chollometro.com/ofertas/camiseta-deportiva-joma-2109810",
+  "https://www.chollometro.com/ofertas/blister-2-bombillas-coche-osram-ultra-life-r5w-12v-5w-casquillo-ba15s-larga-duracion-matricula-y-posicion-2109808",
+  "https://www.chollometro.com/ofertas/lexar-play-pro-express-71-256gb-900mbs-v30-u3-tarjeta-microsdxc-2109807",
+  "https://nl.pepper.com/aanbiedingen/bailey-robust-led-rope-360-25m-5wm-10000lm-rood-ip65-431701",
+  "https://www.hotukdeals.com/deals/blazblue-entropy-effect-x-deluxe-edition-ps5-5060700",
+  "https://www.hotukdeals.com/deals/peroni-red-47-abv-24-x-330ml-5060699",
+  "https://www.hotukdeals.com/deals/wilkinson-sword-hydro-5-ultimate-9-blades-handle-at-costco-5060698"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796852349.9563172,
-  "ebay": 1796853410.9794075
+  "geizhals": 1796854337.3216305,
+  "ebay": 1796854337.3216305
  },
  "ebay_seen": {
   "187110721591": 139.1,
