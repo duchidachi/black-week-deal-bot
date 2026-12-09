@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/stanley-1-55-515-pie-de-cabra-340mm-2108462",
-  "https://www.hotukdeals.com/deals/pro-breeze-20lday-smart-compressor-dehumidifier-with-laundry-mode-wi-fi-5059609",
-  "https://www.hotukdeals.com/deals/fenge-yugen-y310-monitor-stand-108cm-white-5059608",
-  "https://www.hotukdeals.com/deals/lego-star-wars-k-2so-security-droid-75434-5059607",
-  "https://www.hotukdeals.com/deals/sainsburys-00-alcohol-free-blackcurrant-spritz-taste-the-difference-75cl-nectar-price-5059606",
-  "https://www.mydealz.de/deals/ugreen-usb-c-ladegerat-65-watt-3-port-2-x-usb-c-1-x-usb-kompaktes-netzteil-iphone-charger-2891805",
-  "https://www.mydealz.de/deals/muller-prada-paradigme-neue-le-parfum-variante-50ml-fur-5771-eur-nur-5221-eur-mit-corporate-benefits-2891804",
-  "https://www.dealabs.com/bons-plans/brise-vue-occultant-woltu-800-x-90-cm-pvc-resistant-aux-uv-et-aux-intemperies-gris-vendeur-tiers-3481477",
-  "https://www.chollometro.com/ofertas/coche-teledirigido-adulto-118-4x4-todoterreno-coche-rc-24-ghz-2-baterias-1300-mah-velocidad-ajustabletransmision-metalica-2108476",
-  "https://www.chollometro.com/ofertas/amazon-basics-caballete-rectangular-plegable-portatil-paquete-de-2-capacidad-de-408-kg-con-ganchos-de-almacenamiento-facil-de-usar-2108475",
-  "https://www.chollometro.com/ofertas/lexar-ram-ddr4-16gb-kit-2x8gb-3200-mhz-2108474",
   "https://www.chollometro.com/ofertas/colchon-viscoelastico-012138-2108473",
   "https://www.chollometro.com/ofertas/maleta-infantil-disney-frozen-2108472",
   "https://www.chollometro.com/ofertas/pendientes-infantiles-disney-minnie-2108468",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/ron-zacapa-solera-gran-reserva-rum-70cl-with-gift-box-5060003",
   "https://www.hotukdeals.com/deals/beauty-discovery-box-notino-icons-for-her-by-dolcegabbana-app-only-20-wcode-website-use-code-christmas-for-15-5060002",
   "https://www.hotukdeals.com/deals/lego-marvel-spider-man-vs-hulk-epic-clash-set-76350-5060001",
-  "https://www.hotukdeals.com/deals/carling-lager-18-440ml-cans-asda-5060000"
+  "https://www.hotukdeals.com/deals/carling-lager-18-440ml-cans-asda-5060000",
+  "https://www.mydealz.de/deals/urban-meuble-designer-loungesessel-mit-integrierter-hunde-katzen-hohle-2892111",
+  "https://www.mydealz.de/deals/sonos-arc-ultra-soundbar-mit-dolby-atmos-2892110",
+  "https://www.preisjaeger.at/deals/philips-avent-scf35800-flaschenwarmer-374175",
+  "https://www.dealabs.com/bons-plans/the-g-lab-keys-elite-400-wb-3481802",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-tiletum-3481800",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-edition-40eme-anniversaire-de-the-legend-of-zelda-3481799",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-edition-40eme-anniversaire-de-the-legend-of-zelda-3481798",
+  "https://www.dealabs.com/bons-plans/tv-oled-4k-55-139-cm-120hz-oled55b5-lg-3481797",
+  "https://nl.pepper.com/aanbiedingen/adidas-pet-431568",
+  "https://www.hotukdeals.com/deals/hibiki-japanese-harmony-whisky-70-cl-43-abv-5060010",
+  "https://www.hotukdeals.com/deals/remington-proluxe-heated-hair-rollers-5060009"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796809375.949317,
-  "ebay": 1796809375.949317
+  "ebay": 1796810301.7640922
  },
  "ebay_seen": {
   "187110721591": 139.1,
