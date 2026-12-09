@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/gutscheine/every-foods-vegane-fertiggerichte-tiefgekuhlt-mit-25-rabatt-2891664",
-  "https://www.mydealz.de/deals/animod-4-romantik-hotel-tuchmacher-gorlitz-2-nachte-fur-2-personen-inkl-fruhstuck-3-gang-menu-fur-24998-eur-12499-eur-pp-2891661",
   "https://www.dealabs.com/bons-plans/meguiars-g13616f-brillance-eclair-interieur-473ml-3481279",
   "https://www.chollometro.com/ofertas/fuente-para-mascotas-de-23-litros-recargable-envio-gratis-para-nuevos-usuarios-2108070",
   "https://www.chollometro.com/ofertas/albania-7-dias-desde-98eur-vuelos-alojamiento-coche-en-abril-santander-2108062",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/hai-karate-sharp-lime-after-shave-lotion-100ml-sharp-new-twist-legendary-fun-5059780",
   "https://nl.pepper.com/aanbiedingen/gratis-avatar-playstation-wrap-up-2026-playstation-431529",
   "https://www.mydealz.de/deals/lafee-schatten-licht-white-black-2lp-vinyl-2891908",
-  "https://nl.pepper.com/aanbiedingen/extra-korting-bij-lego-eur30-bij-besteding-van-eur200-eur50-bij-besteding-van-eur300-40904-festive-lantern-vanaf-eur80-aan-lego-sets-431530"
+  "https://nl.pepper.com/aanbiedingen/extra-korting-bij-lego-eur30-bij-besteding-van-eur200-eur50-bij-besteding-van-eur300-40904-festive-lantern-vanaf-eur80-aan-lego-sets-431530",
+  "https://www.mydealz.de/deals/jpc-keine-versandkosten-ohne-mbw-fur-cd-dvd-und-blu-ray-medien-gilt-bis-einschliesslich-sonntag-2891910",
+  "https://www.hotukdeals.com/deals/amazon-basics-electric-kettle-17l-3000-w-bpa-free-with-360-base-auto-shut-off-and-removable-anti-scale-filter-matte-black-5059781"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796782591.6457446,
-  "ebay": 1796782591.6457446
+  "ebay": 1796783635.4698567
  },
  "ebay_seen": {
   "187110721591": 139.1,
