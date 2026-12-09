@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-icons-der-herr-der-ringe-minas-tirith-11377-2891656",
-  "https://www.mydealz.de/deals/3-monate-apple-music-fur-0-euro-2891655",
-  "https://www.preisjaeger.at/deals/xiaomi-redmi-note-15-pro-plus-5g-8gb-256gb-bei-aliexpress-im-angebot-374137",
   "https://www.preisjaeger.at/deals/isy-igp-2000-bk-wireless-gamepad-kabellos-oder-kabelgebunden-multiplattformkompatibel-black-374116",
   "https://www.dealabs.com/bons-plans/champagne-charles-lafitte-belle-cuvee-3481276",
   "https://www.dealabs.com/bons-plans/camera-surveillance-exterieure-eufy-babyphone-e21-4k-uhd-hybride-wi-fimode-hors-ligne-3481274",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/lego-30eur-rabatt-auf-sets-ab-200eur-50eur-rabatt-auf-sets-ab-300-eur-gwp-payback-2891898",
   "https://www.dealabs.com/bons-plans/5-paires-collants-femme-opaques-taille-l-3481592",
   "https://www.hotukdeals.com/deals/johnny-cree-single-malt-scotch-whisky-40-vol-70cl-ps1805ps1615-ss-5059772",
-  "https://www.hotukdeals.com/deals/20-off-all-tu-clothing-inc-up-to-50-off-sale-free-cc-5059771"
+  "https://www.hotukdeals.com/deals/20-off-all-tu-clothing-inc-up-to-50-off-sale-free-cc-5059771",
+  "https://www.mydealz.de/deals/grey-attack-back-to-greysland-vinyl-prime-2891899",
+  "https://www.hotukdeals.com/deals/st-remy-vsop-french-brandy-36-70cl-ps1368ps1292-ss-5059774",
+  "https://www.hotukdeals.com/deals/warninks-advocaat-liqueur-70cl-172-abv-5059773"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796778653.0161564,
-  "ebay": 1796778653.0161564
+  "ebay": 1796779704.9095805
  },
  "ebay_seen": {
   "187110721591": 139.1,
