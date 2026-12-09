@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/spar-abo-jura-14-jahre-american-rye-cask-single-malt-scotch-whisky-2447eur-im-5er-abo-2891896",
-  "https://www.mydealz.de/deals/lidl-ab-2112-milchaufschaumer-severin-sm-3588-mit-schokoladenfunktion-fur-3999-eur-2891894",
-  "https://www.hotukdeals.com/deals/wild-turkey-101-1l-505-abv-bold-and-smooth-kentucky-bourbon-5059769",
-  "https://www.hotukdeals.com/deals/sonos-arc-ultra-smart-soundbar-with-dolby-atmos-voice-control-black-5059768",
-  "https://www.hotukdeals.com/deals/7up-zero-lemon-lime-cans-24-x-330ml-ss-ps702-5059767",
-  "https://www.hotukdeals.com/deals/speyburn-10-year-old-single-malt-scotch-whisky-40-abv-70cl-10-off-voucher-ss-ps2014-or-just-after-voucher-5059766",
-  "https://www.mydealz.de/deals/lego-30eur-rabatt-auf-sets-ab-200eur-50eur-rabatt-auf-sets-ab-300-eur-gwp-payback-2891898",
-  "https://www.dealabs.com/bons-plans/5-paires-collants-femme-opaques-taille-l-3481592",
-  "https://www.hotukdeals.com/deals/johnny-cree-single-malt-scotch-whisky-40-vol-70cl-ps1805ps1615-ss-5059772",
-  "https://www.hotukdeals.com/deals/20-off-all-tu-clothing-inc-up-to-50-off-sale-free-cc-5059771",
-  "https://www.mydealz.de/deals/grey-attack-back-to-greysland-vinyl-prime-2891899",
-  "https://www.hotukdeals.com/deals/st-remy-vsop-french-brandy-36-70cl-ps1368ps1292-ss-5059774",
-  "https://www.hotukdeals.com/deals/warninks-advocaat-liqueur-70cl-172-abv-5059773",
-  "https://www.preisjaeger.at/deals/xiaomi-redmi-note-15-pro-plus-5g-8gb-256gb-bei-aliexpress-im-angebot-374137",
   "https://www.dealabs.com/bons-plans/rain-x-r26022-anti-buee-bouteille-pare-brise-de-voiture-vitres-de-salle-de-bain-200-ml-3481593",
   "https://www.hotukdeals.com/deals/beauty-discovery-box-fragrances-set-armani-rabbane-azzaro-wcode-5059776",
   "https://www.hotukdeals.com/deals/ancnoc-12-year-old-highland-single-malt-scotch-whisky-40-abv-70cl-max-only-ss-ps2286-5059775",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/lego-ninjago-battle-at-the-dragons-blade-71871-5060210",
   "https://www.hotukdeals.com/deals/sire-s1-strat-syle-electric-guitar-5060209",
   "https://www.hotukdeals.com/deals/sky-vip-rewards-sainsburys-stone-baked-pizza-5060208",
-  "https://www.hotukdeals.com/deals/ox-club-hammer-sledgehammer-with-fibreglass-handle-forged-and-induction-hardened-hammerhead-25-lb-11-kg-4lb18kg-ps1343-5060207"
+  "https://www.hotukdeals.com/deals/ox-club-hammer-sledgehammer-with-fibreglass-handle-forged-and-induction-hardened-hammerhead-25-lb-11-kg-4lb18kg-ps1343-5060207",
+  "https://www.mydealz.de/deals/disgaea-mayhem-deluxe-edition-playstation-5-fur-2920eur-joybuy-2892221",
+  "https://www.mydealz.de/deals/msi-mag-342cqrde-e2-curved-gaming-monitor-34-ultrawide-uwqhd-3440-1440-180hz-1ms-mprt-va-hdr10-freesync-premium-hohenverstellbar-2892222",
+  "https://www.mydealz.de/deals/photosi-40-rabatt-auf-alle-produkte-ab-60eur-mbw-fotobucher-wandbilder-kalender-fotoabzuge-und-poster-2892220",
+  "https://www.dealabs.com/bons-plans/pantalon-de-travail-dickies-redhawk-pro-dk0a4xsublk1-noir-plusieurs-tailles-3481930",
+  "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
+  "https://www.dealabs.com/bons-plans/short-de-running-adidas-bmw-berlin-marathon-2-en-1-jz6450-tailles-s-a-xxl-3481928",
+  "https://www.dealabs.com/bons-plans/bonnet-de-course-dhiver-double-polaire-avec-ouverture-gxcror-3481927",
+  "https://www.dealabs.com/bons-plans/bonnet-de-course-thermique-hasagei-3481926",
+  "https://nl.pepper.com/aanbiedingen/odorex-431595",
+  "https://nl.pepper.com/aanbiedingen/hatchn-yoshi-431594",
+  "https://www.hotukdeals.com/deals/cities-skylines-ii-pc-steam-5060216",
+  "https://www.hotukdeals.com/deals/dreame-pocket-neo-hair-dryer-reserve-collect-lidl-plus-account-needed-5060215",
+  "https://www.hotukdeals.com/deals/kefitevd-mens-lumberjack-jacket-flannel-padded-shirt-winter-warm-checked-shirts-casual-quilted-lined-jackets-with-pockets-5060214",
+  "https://www.hotukdeals.com/deals/midea-mf100w60-6kg-1000rpm-freestanding-washing-machine-with-code-5060212"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796818650.837073,
-  "ebay": 1796818650.837073
+  "ebay": 1796819687.6613011
  },
  "ebay_seen": {
   "187110721591": 139.1,
