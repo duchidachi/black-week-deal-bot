@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/orthomol-immun-produktprobe-jetzt-kostenlos-anfordern-2891745",
-  "https://www.mydealz.de/deals/vw-volkswagen-id-buzz190ps58k-whzusatzlich-forderfahigauch-als-idbuzz-pro286psoder-long-proeu-bestellfahrzeug-2843869",
-  "https://www.preisjaeger.at/deals/hofer-ravensburger-3d-puzzle-374150",
-  "https://www.dealabs.com/bons-plans/tuyau-de-carburant-kit-5-mm-24-metres-316-tuyau-dessence-kit-avec-20-colliers-durite-essence-gasoil-carburant-tuyau-3481400",
-  "https://www.dealabs.com/bons-plans/adidas-stan-smith-80s-w-croc-footwear-white-footwear-white-green-du-36-au-4223-et-4423-48-3481398",
-  "https://www.chollometro.com/ofertas/mortal-kombat-1-standard-edition-xbsx-2108314",
-  "https://www.chollometro.com/ofertas/unsouled-nsw-2108315",
-  "https://www.chollometro.com/ofertas/yingeniva-mochila-de-compresion-de-viaje-al-vacio-con-correa-para-el-hombro-2108313",
-  "https://www.chollometro.com/ofertas/cecotec-lavadora-8-kg-carga-frontal-bolero-dresscode-8500-inverter-a-haircatch-kit-1900w-1400-rpm-motor-inverter-plus-2108312",
-  "https://www.chollometro.com/ofertas/taurus-miami-legend-sandwichera-3-en-1-900w-placas-grill-y-gofres-2108310",
-  "https://www.chollometro.com/ofertas/kipling-city-pack-mini-mochila-bolso-mujer-varios-colores-2108308",
-  "https://www.hotukdeals.com/deals/price-magnum-12-x-17ml-bonbon-cherry-milk-chocolate-gold-caramel-billionaire-white-chocolate-cookies-ice-cream-frozen-snack-nectar-5059516",
   "https://www.mydealz.de/deals/ntenso-powerbank-xs10000-10000-mah-externer-akku-fur-iphone-samsung-amzon-ptime-2891748",
   "https://www.mydealz.de/deals/aliexpress-joyor-y8-s-e-scooter-mit-strassenzulassung-abe-26ah-akku-120-kg-tragkraft-fur-31528-eur-cashback-2891747",
   "https://www.dealabs.com/bons-plans/climatiseur-reversible-daikin-siesta-atxc35earxc35e-12-000-btu-35-kw-a-r32-wi-fi-integre-3481401",
@@ -1558,7 +1546,19 @@
   "https://nl.pepper.com/aanbiedingen/lidl-gietijzeren-pompoen-pan-eur2499-gietijzeren-fondue-pan-eur2999-meer-gietijzeren-pannen-eur999-eur2999-431550",
   "https://nl.pepper.com/aanbiedingen/hillmiles-milecity-1-26-e-bike-250w-36v-13ah-tot-120-km-bereik-at-aliexpress-431246",
   "https://www.hotukdeals.com/deals/calvin-klein-ck-in2u-eau-de-toilette-for-men-50ml-100ml-ps1267-150ml-ps1526-wcode-5059894",
-  "https://www.hotukdeals.com/deals/xbox-series-x-1tb-digital-edition-5059893"
+  "https://www.hotukdeals.com/deals/xbox-series-x-1tb-digital-edition-5059893",
+  "https://www.mydealz.de/deals/dji-osmo-action-6-standard-combo-action-kamera-111-quadratsensor-50-gb-speicher-mit-gutschein-klarna-2892038",
+  "https://www.mydealz.de/gutscheine/tchibo-15-auf-kaffee-19grams-wildkaffee-bonanza-etc-2892037",
+  "https://www.mydealz.de/deals/bluebrixx-pro-1018635-die-drei-3d-bild-bundle-2353-klemmbausteine-32-centteil-2892036",
+  "https://www.mydealz.de/deals/zendure-solarflow-2400-pro-24kwh-2000w-balkonkraftwerk-mit-speicher-komplettset-4x-solarpanels-dabei-2892035",
+  "https://www.mydealz.de/deals/honor-pad-10-eu-version-android-wlan-tablet-8gb256gb-10100mah-akku-121-zoll-120hz-25k-display-snapdragon-7-g-3-18451-eur-m-klarna-2892034",
+  "https://www.mydealz.de/deals/flexispot-ergox-max-grau-bis-300-kg-ergonomischer-burostuhl-mit-4d-kopfstutze-5d-armlehnen-2892032",
+  "https://www.preisjaeger.at/deals/ninja-dualzone-xl-heissluftfritteuse-dz901-mit-95-l-fassungsvermogen-und-2-schubladen-in-versch-farben-mit-cb-12749eur-374165",
+  "https://www.dealabs.com/bons-plans/des-2-pneus-pneus-auto-4x4-et-camionnette-etehiver4-saisons-michelin-jusqua-100eur-rembourses-en-72h-via-odr-allopneus-3481721",
+  "https://nl.pepper.com/aanbiedingen/xbox-dying-light-2-stay-human-reloaded-edition-431551",
+  "https://www.hotukdeals.com/deals/calvin-klein-t-shirt-ss-30s-eu-slim-fit-black-size-xl-5059897",
+  "https://www.hotukdeals.com/deals/lego-star-wars-andor-rebel-u-wing-starfighter-set-75399-594-pieces-w-code-5059896",
+  "https://www.hotukdeals.com/deals/bedsure-corduroy-fleece-cat-bed-51x51cm-white-washable-high-sides-reversible-cushion-discount-at-checkout-by-bedsure-comfy-pet-fba-5059895"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796803807.707311,
-  "ebay": 1796803807.707311
+  "ebay": 1796804730.8952622
  },
  "ebay_seen": {
   "187110721591": 139.1,
