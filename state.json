@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T16:42:10+00:00"
+   "checked": "2026-12-09T17:14:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T16:41:50+00:00"
+   "checked": "2026-12-09T17:15:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T16:42:54+00:00"
+   "checked": "2026-12-09T17:16:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-09T16:43:07+00:00"
+   "checked": "2026-12-09T17:15:47+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 503.76,
-   "checked": "2026-12-09T16:42:22+00:00"
+   "last": 501.9,
+   "checked": "2026-12-09T17:15:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T16:42:37+00:00"
+   "checked": "2026-12-09T17:16:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
-   "last": 529.98,
-   "checked": "2026-12-09T16:43:22+00:00"
+   "last": 524.66,
+   "checked": "2026-12-09T17:15:16+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lifewit-cesto-para-la-ropa-sucia-con-tapa-105l-beige-cesta-ropa-sucia-con-asas-de-bambu-y-una-bolsa-extraible-2108995",
-  "https://www.chollometro.com/ofertas/wahl-kit-de-viaje-portatil-recortador-de-barba-y-orejasnariz-kit-recortador-de-nariz-y-orejas-lavable-estuche-de-viaje-de-tacto-suave-2108993",
-  "https://www.chollometro.com/ofertas/recopilatorio-mejores-ofertas-de-fin-de-ano-en-playstation-store-2108992",
-  "https://nl.pepper.com/aanbiedingen/lego-speed-champions-ken-blocks-65-ford-mustang-hoonicorn-v1-77262-431567",
-  "https://nl.pepper.com/aanbiedingen/stanley-quencher-h20-flowstate-tumbler-12l-in-de-kleur-azure-431565",
-  "https://www.hotukdeals.com/deals/2-for-ps2-nectar-price-2-litres-coke-zero-diet-coke-no-caffeine-diet-coke-coke-zero-cherry-or-cherry-float-no-caffeine-coke-zero-5059999",
-  "https://www.hotukdeals.com/deals/lego-harry-potter-25-off-lego-harry-potter-hogsmeade-village-collectors-edition-76457-5059998",
-  "https://www.hotukdeals.com/deals/podofo-wireless-carplay-android-auto-portable-smart-player-5-inch-multimedia-video-player-with-code-podofo-uk-flagship-store-5059997",
-  "https://www.hotukdeals.com/deals/talisker-2021-special-release-single-malt-scotch-2012-8-year-old-5059996",
-  "https://www.mydealz.de/deals/fluge-gabelflug-posen-sao-paulo-berlin-mit-united-inkl-2-koffern-45970eur-hin-zuruck-2-umstiege-marz-apr-2027-2892109",
-  "https://www.mydealz.de/deals/zoom-erlebniswelt-in-gelsenkirchen-vergunstigt-zoo-2892108",
-  "https://www.mydealz.de/deals/hrs-hotel-nymphenburg-city-munchen-dz-inkl-fruhstuck-2892107",
-  "https://www.preisjaeger.at/deals/hugo-analog-quarzuhr-fur-herren-first-kollektion-erhaltlich-mit-edelstahl-oder-lederarmband-374171",
-  "https://www.preisjaeger.at/deals/sammel-deal-die-neuen-action-wochenangebote-sind-da-zb-marshmallow-lutscher-um-059-cent-374174",
   "https://www.dealabs.com/bons-plans/keychron-k0-max-27-macro-pad-bt-5324ghzusb-c-windowsmac-brownbanana-switch-3481796",
   "https://www.dealabs.com/bons-plans/microphone-sennheiser-hd-500-bam-noir-pour-casques-serie-500-3481795",
   "https://www.dealabs.com/bons-plans/ecran-pc-24-dell-se2426hg-fhd-240hz-fast-ips-05ms-amd-freesync-premium-99-srgb-hdr10-3481794",
@@ -1558,7 +1544,21 @@
   "https://www.dealabs.com/bons-plans/tracker-android-rolling-square-airnotch-pro-3482177",
   "https://nl.pepper.com/aanbiedingen/so-youve-been-cursed-bordspel-en-431655",
   "https://nl.pepper.com/aanbiedingen/beko-bcsa283e4sn-vrijstaande-koel-vriescombinatie-283-liter-inhoud-nofrost-zilver-431654",
-  "https://www.hotukdeals.com/deals/tomtom-speed-camera-detector-for-cars-5060469"
+  "https://www.hotukdeals.com/deals/tomtom-speed-camera-detector-for-cars-5060469",
+  "https://www.mydealz.de/deals/cb-lg-oled-tv-48-zoll-g5-oled48g59ls-2892407",
+  "https://www.mydealz.de/deals/lego-creator-3in1-wilde-tiere-prachtiges-nashorn-mit-vogeln-31171-780-teile-2892405",
+  "https://www.mydealz.de/deals/globus-markthalle-100eur-globus-geschenkkarte-kaufen-und-5eur-gutschein-dazu-erhalten-ggf-nur-im-saarland-2892404",
+  "https://www.preisjaeger.at/deals/honor-600-2568gb-oder-5128gb-in-drei-verschiedenen-farben-374185",
+  "https://www.preisjaeger.at/deals/hofer-merci-finest-selection-mit-30-cashback-374210",
+  "https://www.dealabs.com/bons-plans/montre-solaire-pour-homme-40mm-bering-14440-boitier-et-cadran-en-acier-inoxydable-verre-saphir-bracelet-milanais-5-atm-3482181",
+  "https://www.dealabs.com/bons-plans/vacances-dhiver-zone-c-paris-beauvais-naples-barcelone-paris-du-6-au-13-fevrier-3-vols-a-69-eur-ryanair-vueling-3482180",
+  "https://www.dealabs.com/bons-plans/tp-link-tapo-c660-kit-4k-3482179",
+  "https://www.chollometro.com/ofertas/fischer-surtido-de-220-tornillos-para-madera-2109477",
+  "https://www.chollometro.com/cupones/descarga-la-app-y-llevate-un-20-con-el-codigo-asosapp-2109475",
+  "https://www.chollometro.com/ofertas/lego-76463-harry-potter-castillo-de-hogwarts-ala-de-enfermeria-2109476",
+  "https://www.hotukdeals.com/deals/womens-adidas-by-stella-mccartney-clogs-core-blackcore-blackcore-black-5060472",
+  "https://www.hotukdeals.com/deals/asda-waterlooville-spirit-clearout-inc-hendricks-flora-adora-gin-ps1378-rattler-pink-gin-ps1190-5060471",
+  "https://www.hotukdeals.com/deals/kootion-25-inch-solid-state-drive-128gb-internal-hard-drive-wcode-at-kootion-flagship-official-store-5060470"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796834480.1806862,
-  "ebay": 1796835546.743016
+  "geizhals": 1796836474.1320612,
+  "ebay": 1796836474.1320612
  },
  "ebay_seen": {
   "187110721591": 139.1,
