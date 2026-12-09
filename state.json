@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/rayman-legends-retold-switch-2-5059501",
-  "https://www.hotukdeals.com/deals/lg-43nu90ob6la-43-4k-uhd-nano-ai-smart-tv-with-hdr10-pro-webos-thinq-al-5059500",
-  "https://www.hotukdeals.com/deals/skullcandy-barrel-black-bluetooth-speaker-5059499",
-  "https://www.hotukdeals.com/deals/insomnia-vinyl-faithless-5059498",
-  "https://www.mydealz.de/deals/ipad-a16-128-gb-wifi-silber-2891740",
-  "https://www.mydealz.de/deals/earmusic-turning-to-crime-vinyl-lp-eur4999-arctic-monkeys-favourite-worst-nightmare-vinyl-lp-2891739",
-  "https://www.dealabs.com/bons-plans/iniu-batterie-externe-petit-20000mah-45w-remise-au-panier-vendeur-iniu-3481391",
-  "https://www.dealabs.com/bons-plans/wanted-coffret-eau-de-parfum-intense-gel-cheveux-corps-et-format-voyage-3481392",
   "https://www.chollometro.com/ofertas/dolce-gabbana-the-one-gold-set-de-regalo-2108289",
   "https://www.chollometro.com/ofertas/8-cuencos-irrompibles-655-ml-reutilizables-lavavajillas-y-microondas-polipropileno-pp-2108287",
   "https://www.chollometro.com/ofertas/alzador-bajo-access-125-150-cm-recogida-gratis-en-tienda-2108286",
@@ -1558,7 +1550,15 @@
   "https://nl.pepper.com/aanbiedingen/lidl-coca-cola-2-liter-eur169-431544",
   "https://www.hotukdeals.com/deals/lego-editions-43014-scuderia-ferrari-hp-charles-leclerc-helmet-set-886-pieces-5059886",
   "https://www.hotukdeals.com/deals/jack-jones-premium-blu-archie-logo-t-shirt-size-l-5059885",
-  "https://www.hotukdeals.com/deals/english-cheesecake-company-484g-festive-mince-pie-cheesecake-nectar-price-5059884"
+  "https://www.hotukdeals.com/deals/english-cheesecake-company-484g-festive-mince-pie-cheesecake-nectar-price-5059884",
+  "https://www.mydealz.de/deals/isle-of-raasay-the-draam-single-malt-scotch-whisky-07l-464-prime-2892022",
+  "https://www.dealabs.com/bons-plans/polaire-de-randonnee-montagne-homme-quechua-mh500-demi-zip-230-gm2-300g-7-10c-s-a-3xl-2-coloris-3481708",
+  "https://www.dealabs.com/bons-plans/selection-de-vestes-sweat-et-maillots-puma-dentrainement-en-promotion-ex-sweat-puma-jaune-tailles-xs-a-l-3481704",
+  "https://www.dealabs.com/bons-plans/systeme-audio-tout-en-un-yamaha-musiccast-tsx-n237d-bluetooth-cd-aux-airplay-2-3481707",
+  "https://www.dealabs.com/bons-plans/pixel-10a-5g-noir-volcanique-128-go-429eur-bonus-reprise-50eur-3481706",
+  "https://nl.pepper.com/aanbiedingen/crpg-pack-isometric-immersion-bundle-at-humble-bundle-pathfinder-disco-elysium-gamedec-en-meer-431546",
+  "https://www.hotukdeals.com/deals/disney-stitch-hot-water-bottle-slippers-foot-warmer-with-plush-fleece-cover-18l-sold-by-get-trendfba-5059888",
+  "https://www.hotukdeals.com/deals/neck-massager-back-massager-with-heat-deep-tissue-3d-kneading-5059887"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796801960.6126206,
-  "ebay": 1796802885.5549862
+  "geizhals": 1796803807.707311,
+  "ebay": 1796803807.707311
  },
  "ebay_seen": {
   "187110721591": 139.1,
