@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/grifema-swivel-tilt-tv-wall-bracket-for-26-to-65-inch-tvs-5059367",
-  "https://www.hotukdeals.com/deals/whitley-neill-london-dry-gin-413-1l-packaging-may-vary-5059366",
   "https://www.mydealz.de/deals/carpuride-w702s-pro-2891665",
   "https://www.mydealz.de/gutscheine/bis-zum-13-dezember-versandkostenfrei-im-dhb-shop-bestellen-2891666",
   "https://www.mydealz.de/deals/dying-light-definitive-10th-anniversary-edition-491eur-essentials-179eur-open-world-horror-rpg-shooter-steam-key-pc-mac-deck-2891663",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/intercom-cardo-packtalk-pro-duo-3481594",
   "https://www.hotukdeals.com/deals/old-spice-captain-travel-size-men-kit-50-ml-90-ml-wcode-5059779",
   "https://www.dealabs.com/bons-plans/30eur-de-reduction-des-200eur-dachat-ou-50eur-des-300eur-sur-tout-le-site-lego-hors-exclusions-3481596",
-  "https://www.dealabs.com/bons-plans/robotime-lk703c-feerie-machine-a-ecrire-mecanique-en-bois-324-pieces-a-4513-eur-avec-coupon-prime-3481595"
+  "https://www.dealabs.com/bons-plans/robotime-lk703c-feerie-machine-a-ecrire-mecanique-en-bois-324-pieces-a-4513-eur-avec-coupon-prime-3481595",
+  "https://www.dealabs.com/bons-plans/007-first-light-sur-pc-dematerialise-steam-3481597",
+  "https://www.hotukdeals.com/deals/hai-karate-sharp-lime-after-shave-lotion-100ml-sharp-new-twist-legendary-fun-5059780"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796780629.393166,
-  "ebay": 1796780629.393166
+  "ebay": 1796781667.5833774
  },
  "ebay_seen": {
   "187110721591": 139.1,
