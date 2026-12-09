@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/prime-ugreen-nexode-air-100w-avs-usb-c-ladegerat-fur-iphone-18-propro-max-laptops-tablets-handys-kopfhorer-2892309",
-  "https://www.mydealz.de/deals/anker-solix-v1-smart-ev-charger-11-kw-wallbox-mit-pv-uberschussladen-shelly-kompatibilitat-und-rfid-installation-nur-2026-2892306",
-  "https://www.dealabs.com/bons-plans/memoire-ram-netac-ddr4-2x16go-3200mhz-shadow-iii-compatible-xmp20-double-canal-3482048",
-  "https://www.dealabs.com/bons-plans/yakuza-0-directors-cut-playstation-5-3482047",
-  "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-bosch-oneflow-serie-4-bhf41ws-24000-pa-autonomie-40-min-aspiration-a-sec-autonettoyage-et-sechage-a-chaud-3482046",
-  "https://www.dealabs.com/bons-plans/what-remains-of-edith-finch-sur-nintendo-switch-dematerialise-3482044",
-  "https://nl.pepper.com/aanbiedingen/25-korting-op-alles-at-hema-winkel-en-online-431622",
-  "https://www.hotukdeals.com/deals/pcsteam-deck-project-zomboid-windows-macos-linux-early-access-5060360",
   "https://www.hotukdeals.com/deals/guiness-world-records-football-edition-5060359",
   "https://www.hotukdeals.com/deals/amazon-basics-portable-digital-air-compressor-heavy-duty-tyre-inflator-with-12v-dc-dual-cylinder-120-psi-auto-shut-off-led-light-5060358",
   "https://www.hotukdeals.com/deals/lego-creator-3in1-wild-animals-majestic-lion-31386-5060357",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/apple-imac-2024-24in-m4-10-core-16gb-256gb-pink-free-cc-5060740",
   "https://www.hotukdeals.com/deals/apple-watch-se-3-gps-4044mm-ps189ps219-5060739",
   "https://www.hotukdeals.com/deals/wurkkos-hd01-torch-and-laser-pointer-2-for-ps3698-5060737",
-  "https://www.hotukdeals.com/deals/dead-island-series-bundle-123-dlc-5060738"
+  "https://www.hotukdeals.com/deals/dead-island-series-bundle-123-dlc-5060738",
+  "https://www.dealabs.com/bons-plans/paris-sur-la-seine-hotel-off-paris-seine-4-3482419",
+  "https://www.chollometro.com/ofertas/rituals-regala-perfumes-mini-eau-de-parfum-gratis-regalos-navidenos-exclusivos-2109891",
+  "https://www.chollometro.com/ofertas/sierra-circular-recargable-de-20-v-parkside-performance-2109890",
+  "https://www.chollometro.com/ofertas/juego-de-limas-de-taller-17-piezas-parkside-2109889",
+  "https://www.chollometro.com/ofertas/triciclo-evolutivo-plegable-7-en-1-bebes-y-ninos-6-meses-a-5-anos-direccion-parental-capota-arnes-cestas-2109888",
+  "https://www.chollometro.com/ofertas/megarecopilatorio-109-cursos-y-examenes-de-practica-de-udemy-en-espanol-gratis-2109887",
+  "https://www.chollometro.com/ofertas/tienes-perro-purina-one-te-devuelve-hasta-20-eur-en-su-comida-2109886",
+  "https://www.chollometro.com/ofertas/mochila-borealis-classic-gris-the-north-face-2109885"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796858194.9689922,
-  "ebay": 1796859144.6266868
+  "geizhals": 1796860073.3705814,
+  "ebay": 1796860073.3705814
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1957,8 +1957,8 @@
   "https://www.mydealz.de/deals/bauhaus-designklassiker-wagenfeld-wg-24-mit-klarglasfuss-von-tecnolumen-einmalig-auf-der-expo-real-2026-eingesetzt-wohn-design-2852370"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796859941.9751055,
+  "blocks": 2,
+  "pause_until": 1796867274.2331774,
   "blocked_since": 1796856341.9751077
  }
 }
