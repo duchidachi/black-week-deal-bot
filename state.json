@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/patagonia-disperser-roll-top-pack-40l-rucksack-2891635",
-  "https://www.mydealz.de/deals/tefal-optigrill-xl-kontaktgrill-mit-automatischen-grillprogrammen-rezeptbuch-b-ware-gepruft-gc-7228-schwarz-2891634",
-  "https://www.mydealz.de/deals/privatleasing-skoda-karoq-sportline-20-tsi-4x4-dsg-190-ps-fur-169eur-24-monate-10000-km-lf-036-gf-048-eff-22692eur-loyal-2891633",
-  "https://www.dealabs.com/bons-plans/smart-tv-65-165-cm-xiaomi-2026-l65mb-faveu-4k-uhd-fire-os8-3481255",
-  "https://www.dealabs.com/bons-plans/coffret-scream-lintegrale-7-films-4k-3481254",
-  "https://www.dealabs.com/bons-plans/metal-gear-solid-master-collection-vol2-sur-ps5-version-switch-2-a-3352eur-3481253",
-  "https://www.dealabs.com/bons-plans/wago-lot-de-100-mini-bornes-de-connexion-3481252",
-  "https://www.dealabs.com/bons-plans/toki-tori-2-nintendo-switch-edition-3481251",
   "https://www.chollometro.com/ofertas/amazon-basics-paquete-de-10-pilas-de-litio-cr123a-de-3-v-vida-util-de-10-anos-2108031",
   "https://www.chollometro.com/ofertas/aro-navideno-para-interior-y-exterior-de-60-cm-de-alto-y-12-cm-de-ancho-2108029",
   "https://www.chollometro.com/ofertas/barbie-en-el-cascanueces-muneca-clara-funcion-sorpresa-de-tutu-tutu-ombre-collar-relicario-de-corazon-y-caja-de-regalo-2108027",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/72-off-marks-spencer-womens-leather-ankle-boots-in-golden-tan-ms-5059727",
   "https://www.hotukdeals.com/deals/lego-speed-champions-77264-jaguar-project-7-land-rover-defender-5059726",
   "https://www.hotukdeals.com/deals/ohs-sweetie-pies-print-duvet-cover-set-magenta-5059725",
-  "https://www.hotukdeals.com/deals/spend-and-save-on-selected-gifts-hosting-essentials-inc-lego-sets-ps10-off-ps100-ps30-off-ps250-ps75-off-ps500-ps120-off-ps750-w-code-5059724"
+  "https://www.hotukdeals.com/deals/spend-and-save-on-selected-gifts-hosting-essentials-inc-lego-sets-ps10-off-ps100-ps30-off-ps250-ps75-off-ps500-ps120-off-ps750-w-code-5059724",
+  "https://www.dealabs.com/bons-plans/tensiometre-de-poignet-beurer-bc-27-detection-darythmie-indicateur-de-risque-compatible-apple-health-3481582",
+  "https://www.dealabs.com/bons-plans/metroid-prime-4-beyond-switch-2-3481581",
+  "https://nl.pepper.com/aanbiedingen/page-431526",
+  "https://www.hotukdeals.com/deals/3-x-6-x-150ml-18-total-sure-men-active-dry-48hr-anti-perspirant-deodorant-spray-ss-ps1645ps1378-5059732",
+  "https://www.hotukdeals.com/deals/mumm-marlborough-brut-prestige-75cl-5059733",
+  "https://www.hotukdeals.com/deals/snackles-disney-14-inch-plush-sulleylce-cream-sulley-by-zuru-plush-with-snack-accessory-5059731",
+  "https://www.hotukdeals.com/deals/46-off-hoover-bagless-cylinder-vacuum-cleaner-hp1-pet-box-damaged-5059730",
+  "https://www.hotukdeals.com/deals/coco-eve-ps10-stocking-stuffers-full-size-5059729"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796774686.9440022,
-  "ebay": 1796774686.9440022
+  "ebay": 1796775750.519351
  },
  "ebay_seen": {
   "187110721591": 139.1,
