@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/paladone-super-mario-mushroom-3d-lamp-431481",
-  "https://www.hotukdeals.com/deals/samsung-s90h-55-oled-glare-free-4k-vision-ai-smart-tv-2026-qe55s90h-5059360",
-  "https://www.mydealz.de/deals/yankee-candle-christmas-cookie-2891650",
-  "https://www.mydealz.de/deals/amazon-basics-beutelloser-staubsauger-700-watt-15l-schwarzblau-2891652",
-  "https://www.mydealz.de/deals/prag-5-eurostars-thalia-im-zentrum-ab-1-nacht-ab-59eur-fur-2-inkl-city-tax-direktbuchung-jan-marz-so-do-2891651",
-  "https://www.mydealz.de/deals/roborock-saros-10r-staubsauger-roboter-mit-wischfunktion-22000-paupgrade-von-s8-maxv-ultra-2891649",
-  "https://www.mydealz.de/deals/prime-bosch-mymoment-twk2m163-kabelloser-wasserkocher-17-l-2400-w-abschaltautomatik-uberhitzungsschutz-kalkfilter-schwarz-matt-2891648",
   "https://www.dealabs.com/bons-plans/station-de-charge-sans-fil-3-en-1-ugreen-magflow-qi2-15-w-25-w-pliable-iphoneairpodsapple-watch-vendeur-tiers-3479178",
   "https://www.dealabs.com/bons-plans/clients-red-by-sfr-smartphone-honor-magic7-pro-5g-512-go-snapdragon-8-elite-ecran-oled-120-hz-12-go-ram-via-100-eur-dodr-3481266",
   "https://www.dealabs.com/bons-plans/mini-ferrari-f80-lego-offert-dans-les-legostores-3481269",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/raton-gaming-con-cable-steelseries-aerox-3-blanco-2108676",
   "https://www.chollometro.com/ofertas/pantalones-chandal-puma-s-xl-2108675",
   "https://www.hotukdeals.com/vouchers/ps10-off-ps50-screwfix-reward-members-5059750",
-  "https://www.hotukdeals.com/deals/kinder-bueno-20x43g-instore-costco-sunbury-5059749"
+  "https://www.hotukdeals.com/deals/kinder-bueno-20x43g-instore-costco-sunbury-5059749",
+  "https://www.mydealz.de/deals/lg-oled-evo-ai-c6-oled42c6elb-4k-uhd-106-cm-42-artnr-282245-2891886",
+  "https://www.hotukdeals.com/deals/lindt-selection-extra-fine-continental-chocolate-box-extra-large-ss-ps1282-5059756",
+  "https://www.hotukdeals.com/deals/guess-gift-set-for-men-wcode-on-app-only-5059755",
+  "https://www.hotukdeals.com/deals/thatchers-blood-orange-fruit-cider-10-x-440ml-cans-ps767-ss-5059754",
+  "https://www.hotukdeals.com/deals/guess-gift-set-20-of-on-app-only-15-off-on-website-5059753",
+  "https://www.hotukdeals.com/deals/thatchers-gold-apple-cider-10-x-440ml-cans-ps767-ss-5059752",
+  "https://www.hotukdeals.com/deals/6-carex-editions-rose-garden-hand-wash-pack-of-6-antibacterial-hand-soap-250ml-5059751"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796776676.3467324,
-  "ebay": 1796776676.3467324
+  "ebay": 1796777725.7131763
  },
  "ebay_seen": {
   "187110721591": 139.1,
