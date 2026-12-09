@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T00:39:10+00:00"
+   "checked": "2026-12-09T01:12:14+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T00:38:08+00:00"
+   "checked": "2026-12-09T01:12:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T00:40:01+00:00"
+   "checked": "2026-12-09T01:12:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 348.77,
-   "checked": "2026-12-09T00:38:38+00:00"
+   "checked": "2026-12-09T01:13:02+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-09T00:38:54+00:00"
+   "checked": "2026-12-09T01:11:08+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T00:39:42+00:00"
+   "checked": "2026-12-09T01:11:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-09T00:39:23+00:00"
+   "checked": "2026-12-09T01:12:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/amazon-basics-25w-qi22-certified-wireless-charging-station-magsafe-compatible-45w-adapter-5059362",
-  "https://www.hotukdeals.com/deals/aveeno-deep-moisture-mode-activated-gift-set-for-very-dry-sensitive-skin-ps2279-save-ps929-at-checkout-5059361",
-  "https://www.mydealz.de/deals/uber-gutscheingold-sonos-sub-mini-in-beiden-farben-fur-30650eur-2891654",
-  "https://www.mydealz.de/deals/bruno-marc-herren-dress-casual-formelle-chukka-stiefel-gr-41-47-2891647",
-  "https://www.mydealz.de/deals/lakritz-toffee-kaubonbons-mit-sussholzsaft-3-stangen-toffees-mit-lakritz-geschmack-zartschmelzende-dragees-3-x-41g-prime-15-spar-abo-2891653",
-  "https://www.preisjaeger.at/deals/ibiza-im-schnee-374114",
   "https://www.dealabs.com/bons-plans/edifier-r20bt-enceintes-usb-bluetooth-60-hi-fi-sans-fil-noir-vendeur-tiers-3481271",
   "https://www.chollometro.com/ofertas/logitech-m240-silencioso-bluetooth-raton-inalambrico-compacto-2108049",
   "https://www.chollometro.com/ofertas/mepal-multi-bowl-cirqula-redondo-4-partes-caja-de-almacenamiento-hermetica-para-nevera-y-microondas-500-1000-2000-3000-ml-2108048",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/old-spice-captain-gift-set-5059763",
   "https://www.hotukdeals.com/deals/hp-450g-squeezy-brown-sauce-5059762",
   "https://www.hotukdeals.com/deals/bankhall-single-malt-whisky-40-1l-5059761",
-  "https://www.hotukdeals.com/deals/5-nts-2-adults-2-children-feb-half-term-break-20-25-feb-apartment-wkitchen-tenerife-ps115pp-ps23pppn-incl-liverpool-flights-5059760"
+  "https://www.hotukdeals.com/deals/5-nts-2-adults-2-children-feb-half-term-break-20-25-feb-apartment-wkitchen-tenerife-ps115pp-ps23pppn-incl-liverpool-flights-5059760",
+  "https://www.mydealz.de/deals/lego-star-wars-lebkuchen-at-at-40806-fur-1799-eur-fur-begrenzte-zeit-erhaltlich-2891893",
+  "https://www.mydealz.de/deals/max-buettner-reconnect-vinyl-prime-2891892",
+  "https://www.dealabs.com/bons-plans/siege-auto-pallas-b-i-size-cbx-by-cybex-76-a-150-cm-9-a-50-kg-15-mois-a-12-ans-pure-black-3481591",
+  "https://www.dealabs.com/bons-plans/tribord-gilet-softshell-de-voile-sans-manche-coupe-vent-homme-900-gris-clair-3481590",
+  "https://nl.pepper.com/aanbiedingen/realme-16-pro-5g-smartphone-8gb512gb-pebble-grey-eu-versie-431528",
+  "https://www.hotukdeals.com/deals/jack-daniels-tennessee-whiskey-sinatra-select-1-l-5059765"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796776676.3467324,
-  "ebay": 1796777725.7131763
+  "geizhals": 1796778653.0161564,
+  "ebay": 1796778653.0161564
  },
  "ebay_seen": {
   "187110721591": 139.1,
