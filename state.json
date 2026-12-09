@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/reebok-flexagon-energy-tr-4-zapatillas-mujer-2-colores-2109103",
-  "https://nl.pepper.com/aanbiedingen/tefal-essential-rvs-waterkoker-17-liter-2200-w-voor-eur1795-bij-action-431586",
-  "https://www.hotukdeals.com/deals/boots-tooky-toys-wooden-forest-activity-table-5060132",
-  "https://www.hotukdeals.com/deals/jbl-tune-530bt-wireless-on-ear-headphones-black-free-mophie-30w-wall-charger-free-delivery-with-joyplus-5060131",
-  "https://www.hotukdeals.com/deals/poderm-nail-care-polish-with-tea-tree-top-coat-8-ml-swiss-lab-5060130",
-  "https://www.hotukdeals.com/deals/burnt-faith-brandy-70-cl-double-distilled-in-the-uks-first-brandy-house-5060128",
-  "https://www.hotukdeals.com/deals/razer-basilisk-v3-x-hyperspeed-customisable-wireless-gaming-mouse-pcmac-5060127",
-  "https://www.mydealz.de/deals/source-code-mediabook-edition-4k-blu-ray-blu-ray-fur-2799eur-amazon-prime-media-markt-abholung-2892188",
-  "https://www.mydealz.de/deals/tp-link-tapo-tc85-kit-solar-uberwachungskamera-2k-4mp-ip66-farb-nachtsicht-zwei-wege-audio-wlan-fur-den-aussenbereich-2892145",
   "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-comfee-cdwmto201d-reservoir-deau-5l-lavage-vapeur-98c-via-coupon-3481885",
   "https://www.dealabs.com/bons-plans/braun-exactfit-2-bua4050-tensiometre-bras-cliniquement-valide-detection-arythmie-brassard-22-a-42-cm-selection-de-magasins-3481884",
   "https://nl.pepper.com/aanbiedingen/hema-takkie-of-siepie-schut-bol-431581",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/reloj-bulova-racer-2109647",
   "https://www.chollometro.com/ofertas/tv-samsung-led-tu75u8005huxxc-75-4k-559eur-en-pccomponentes-2109645",
   "https://www.hotukdeals.com/deals/tiny-love-gymini-deluxe-baby-play-gym-with-music-into-the-farm-5060572",
-  "https://www.hotukdeals.com/deals/fab-sonicrafter-5060571"
+  "https://www.hotukdeals.com/deals/fab-sonicrafter-5060571",
+  "https://www.mydealz.de/deals/michael-jackson-bad-vinyl-prime-2892483",
+  "https://www.mydealz.de/deals/rewe-meggle-feine-butter-2892482",
+  "https://www.dealabs.com/bons-plans/chaussure-de-running-asics-novablast-6-plusieurs-coloris-du-40-au-505-3482255",
+  "https://www.dealabs.com/bons-plans/diplomatico-distillery-collection-n1-batch-kettle-3482254",
+  "https://www.dealabs.com/bons-plans/cardigan-relax-en-maille-souffle-yarn-uniqlo-7-coloris-tailles-xxs-a-2xl-3482251",
+  "https://www.chollometro.com/ofertas/coreparts-lampara-de-proyector-330w-para-sony-3000-horas-2109664",
+  "https://www.chollometro.com/ofertas/amazon-essentials-ninos-sudaderas-de-forro-polar-con-capucha-2109662",
+  "https://nl.pepper.com/aanbiedingen/happymeal-pokemon-nederland-431674",
+  "https://www.hotukdeals.com/deals/thomas-sabo-sterling-silver-singapore-charm-club-connect-bracelet-with-extension-chain-16cm-19cm-5060573"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796842388.4946063,
-  "ebay": 1796842388.4946063
+  "ebay": 1796843441.5503802
  },
  "ebay_seen": {
   "187110721591": 139.1,
