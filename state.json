@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/toniebox-2-starter-set-mit-my-first-tonies-bauernhof-2891981",
-  "https://www.mydealz.de/deals/google-pixel-watch-5-45-mm-lte-verschiedene-farben-mit-gemini-und-bis-zu-40-stunden-akkulaufzeit-2891980",
-  "https://www.mydealz.de/deals/suntory-toki-japanese-blended-whisky-07l-43-prime-spar-abo-1853eur-bei-5-spar-abos-2891979",
-  "https://www.mydealz.de/deals/vorwerk-thermomix-tm6-2891978",
-  "https://www.mydealz.de/deals/alibaba-nk-godox-gm6s-pro-kamera-monitor-55-ips-touchscreen-1920x1080-4k-video-2000-nits-unterstutzt-benutzerdefinierte-3d-luts-2891977",
-  "https://www.dealabs.com/bons-plans/tondeuse-a-barbe-braun-series-7-bt7545-40-longueurs-gris-3481663",
-  "https://www.chollometro.com/ofertas/atelier-yumia-la-alquimista-de-los-recuerdos-y-la-tierra-imaginada-ps4-2108809",
-  "https://www.chollometro.com/ofertas/feliway-classic-spray-antiestres-para-gatos-60-ml60-2108808",
-  "https://www.chollometro.com/ofertas/bolsa-de-viaje-stitch-oficial-disney-2108807",
-  "https://www.chollometro.com/ofertas/trails-in-the-sky-2nd-chapter-ps5switchswitch-2-2108803",
-  "https://www.chollometro.com/ofertas/buchel-antirrobo-de-bicicleta-para-ninos-i-colorido-y-sin-llave-i-antirrobo-de-bicicleta-con-combinacion-2108802",
-  "https://nl.pepper.com/aanbiedingen/word-nu-klant-bij-abn-amro-en-verdien-tot-eur250-431539",
-  "https://nl.pepper.com/aanbiedingen/gta-1-2-gratis-1997-1998-431538",
   "https://www.hotukdeals.com/deals/epson-expression-xp-2200-inkjet-printer-readyprint-flex-compatible-5059847",
   "https://www.hotukdeals.com/deals/apple-macbook-neo-13-inch-apple-a18-pro-chip-6core-cpu-and-5core-gpu-8gb-ram-512gb-ssd-touch-id-discount-at-checkout-5059846",
   "https://www.hotukdeals.com/deals/apple-macbook-pro-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-ram-2tb-ssd-16-inch-discount-at-checkout-5059845",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/lichtgevend-led-hardloopvest-oplaadbaar-en-verstelbaar-431616",
   "https://nl.pepper.com/aanbiedingen/diverse-monitoren-30-korting-waarmee-laagste-prijs-ooit-en-honderden-euros-goedkoper-dan-de-concurrent-431615",
   "https://www.hotukdeals.com/deals/samsung-galaxy-tab-a11-87-tablet-64-gb-grey-2yr-warranty-5060326",
-  "https://www.hotukdeals.com/deals/dji-neo-mini-drone-with-4k-uhd-camera-5060325"
+  "https://www.hotukdeals.com/deals/dji-neo-mini-drone-with-4k-uhd-camera-5060325",
+  "https://www.mydealz.de/deals/nintendo-eshop-florence-109eur-nintendo-switch-metacritic-90-2892287",
+  "https://www.mydealz.de/deals/vileda-reinigungssystem-spinclean-b-ware-neuwertig-2892286",
+  "https://www.dealabs.com/bons-plans/table-dappoint-3-niveaux-vasagle-let335k05-multiprise-integree-structure-acier-18-x-45-x-58-cm-differents-coloris-3482015",
+  "https://www.dealabs.com/bons-plans/sony-manette-ps5-sans-fil-dualsense-cosmic-red-ou-nova-pink-ou-starlight-blue-4999eur-via-app-nouveau-client-3482013",
+  "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-tri-bande-glinet-flint-4-gl-be14000-maison-vpn-soho-3482012",
+  "https://www.dealabs.com/codes-promo/via-app-20eur-de-remise-immediate-des-200eur-dachat-sur-tous-les-rayons-hors-marketplace-3482011",
+  "https://www.dealabs.com/bons-plans/filet-de-saumon-atlantique-via-575eur-sur-la-carte-fidelite-beaune-la-rolande-45-3482010",
+  "https://www.chollometro.com/ofertas/sunex-9606m-juego-de-llaves-combinadas-metricas-6-piezas-2109292",
+  "https://www.hotukdeals.com/deals/2-nights-prague-feb-selected-dates-2-people-4-gold-bank-hotel-w-breakfast-bottle-of-wine-hotel-only-5060331",
+  "https://www.hotukdeals.com/deals/pringles-bbq-sour-cream-salt-and-vinegar-165g-spar-ni-5060330",
+  "https://www.hotukdeals.com/deals/honor-magic8-pro-512gb-12gb-ram-5g-dual-simesim-unlocked-smartphone-black-b-5060329",
+  "https://www.hotukdeals.com/deals/guerlain-jicky-extrait-30-ml-extrait-30-ml-5060328",
+  "https://www.hotukdeals.com/deals/nescafe-dolce-gusto-flat-white-coffee-pods-16-pods-multipack-of-3-5060327"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796824565.473349,
-  "ebay": 1796824565.473349
+  "ebay": 1796825619.0423033
  },
  "ebay_seen": {
   "187110721591": 139.1,
