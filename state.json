@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-09T13:57:24+00:00"
+   "checked": "2026-12-09T14:29:54+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T13:57:12+00:00"
+   "checked": "2026-12-09T14:29:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 438.27,
-   "checked": "2026-12-09T13:56:56+00:00"
+   "checked": "2026-12-09T14:30:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-09T13:56:22+00:00"
+   "checked": "2026-12-09T14:30:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 503.76,
-   "checked": "2026-12-09T13:57:45+00:00"
+   "checked": "2026-12-09T14:30:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T13:56:40+00:00"
+   "checked": "2026-12-09T14:31:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
-   "last": 524.67,
-   "checked": "2026-12-09T13:57:56+00:00"
+   "last": 529.99,
+   "checked": "2026-12-09T14:29:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/pack-pastis-51-pastis-de-marseille-6-verres-1-carafe-45-70cl-3481667",
-  "https://www.dealabs.com/bons-plans/basic-fit-tous-les-abonnements-profitent-gratuitement-des-avantages-ultimate-jusquau-31-decembre-3481366",
-  "https://www.dealabs.com/bons-plans/bumbu-cream-liqueur-de-rhum-avec-etui-15-70cl-3481666",
-  "https://www.chollometro.com/ofertas/dungeon-munchies-deluxe-edition-ps5-2108827",
-  "https://www.chollometro.com/ofertas/mucho-mas-blanco-6-botellas-x-750ml-2108824",
-  "https://www.chollometro.com/ofertas/taza-cool-xl-harry-potter-920-ml-2108823",
-  "https://www.chollometro.com/ofertas/angels-envy-le-kentucky-straight-bourbon-whisky-433-70-cl-2108821",
   "https://nl.pepper.com/aanbiedingen/philips-hue-led-lamp-kogellamp-e14-fitting-bevat-2-lampen-aanpasbaar-wit-en-gekleurd-licht-431536",
   "https://nl.pepper.com/aanbiedingen/tp-link-tapo-p100-slimme-stekker-1-pack-of-2-pack-at-amazon-431540",
   "https://www.hotukdeals.com/deals/x-4k-german-release-5059855",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/kelloggs-rice-krispies-squares-totally-chocolatey-4-bars-ps1-at-farm-foods-5060338",
   "https://www.hotukdeals.com/deals/kelloggs-pop-tarts-chocotastic-or-strawberry-sensation-8-pack-ps1-each-at-farm-foods-5060337",
   "https://www.hotukdeals.com/deals/ritter-sport-haribo-balla-bites-limited-edition-100g-ps1-at-farm-foods-5060336",
-  "https://www.hotukdeals.com/deals/crisp-n-dry-rapeseed-oil-3l-ps399-at-farm-foods-5-day-special-5060335"
+  "https://www.hotukdeals.com/deals/crisp-n-dry-rapeseed-oil-3l-ps399-at-farm-foods-5-day-special-5060335",
+  "https://www.mydealz.de/deals/faschingskostum-mann-mit-grossem-ding-in-der-hose-z-b-fur-karneval-in-koln-2892299",
+  "https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatik18raderanhangerkupplung3-z-klimashzkameralenkradheizungacc33-vorhandeneu-tz-2892298",
+  "https://www.preisjaeger.at/deals/scheppach-tb99-werkzeugkoffer-90-teilig-schraubendreher-ratsche-zangen-hammer-sage-wasserwaage-374201",
+  "https://www.dealabs.com/bons-plans/selection-de-lego-footbal-en-promo-ex-kylian-mbappe-lionel-messi-cristiano-ronaldo-minifigurine-collector-490-pieces-3482028",
+  "https://www.dealabs.com/bons-plans/revlon-professional-style-masters-orbital-activateur-de-boucles-150-ml-pour-820-eur-3482026",
+  "https://www.chollometro.com/ofertas/bangkok-2-noches-de-lujo-en-suite-hotel-5-137-pillars-con-desayuno-2-noches-desde-299eurhabitacion-para-2-diciembre-noviembre-2109309",
+  "https://www.hotukdeals.com/deals/25-off-giggling-squid-gift-cards-5060341"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796824565.473349,
-  "ebay": 1796825619.0423033
+  "geizhals": 1796826547.5406146,
+  "ebay": 1796826547.5406146
  },
  "ebay_seen": {
   "187110721591": 139.1,
