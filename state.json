@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/sennheiser-momentum-true-wireless-5-in-verschiedenen-farben-374208",
-  "https://www.preisjaeger.at/deals/nanoleaf-pegboard-3-in-1-gaming-dock-rgbic-tischlampe-mit-controllerkopfhorer-halter-in-schwarz-oder-weiss-374196",
-  "https://www.dealabs.com/bons-plans/pull-col-roule-uniqlo-en-maille-3d-sans-coutures-gris-bleu-ou-bleu-marine-du-xs-au-3xl-3482130",
-  "https://www.dealabs.com/bons-plans/coffre-fort-en-acier-avec-serrure-a-clavier-numerique-amazon-basics-198l-43-cm-l-x-37-cm-p-x-18-cm-h-3482125",
-  "https://www.dealabs.com/bons-plans/lego-creator-3-en-1-lappareil-photo-retro-3482124",
-  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-2-en-1-eufy-anker-c30-35-000-pa-3482127",
   "https://www.dealabs.com/bons-plans/t-shirt-homme-boss-tegood-jersey-de-coton-avec-detail-logo-tonal-3482123",
   "https://www.chollometro.com/ofertas/vonroc-carretilla-plegable-150-kg-carro-plataforma-con-ruedas-360-2109402",
   "https://www.chollometro.com/ofertas/skin-stories-sun-lotion-spf-50-100-ml-protector-solar-con-tecnologia-inkguard-proteccion-solar-con-pantenol-y-vitamina-e-c-2109405",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/euqvunn-2pcs-potato-peeler-vegetable-peelers-for-kitchen-y-shaped-carrot-peeler-with-non-slip-handle-stainless-steel-fruit-peeler-5060832",
   "https://www.hotukdeals.com/deals/ladies-sherpa-lined-ribbed-fleece-dressing-gown-5060831",
   "https://www.hotukdeals.com/deals/lidl-bakery-demi-baguette-4-for-1ps-lidl-plus-price-5060830",
-  "https://www.hotukdeals.com/deals/maurice-lacroix-aikon-automatic-chronograph-daydate-watch-44mm-black-blue-panda-available-5060829"
+  "https://www.hotukdeals.com/deals/maurice-lacroix-aikon-automatic-chronograph-daydate-watch-44mm-black-blue-panda-available-5060829",
+  "https://www.mydealz.de/gutscheine/schiesser-30-auf-alles-fur-alle-2892665",
+  "https://www.dealabs.com/bons-plans/casque-de-reference-akg-k712pro-haut-de-gamme-circum-aural-ouvert-3482489",
+  "https://www.chollometro.com/ofertas/secador-ghd-helios-profesional-ionico-azul-2109958",
+  "https://www.hotukdeals.com/deals/gucci-guilty-pour-femme-eau-de-parfum-50ml-5060836",
+  "https://www.hotukdeals.com/deals/nomos-glashutte-tangente-35mm-ref-139-white-dial-leather-strap-wcode-5060794",
+  "https://www.hotukdeals.com/deals/24-piece-green-unbreakable-plastic-dinner-set-bpa-free-reusable-plates-bowls-cups-for-8-people-with-voucher-sold-by-yaggu-fba-5060835"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796880497.6895792,
-  "ebay": 1796881422.984907
+  "geizhals": 1796882347.0216455,
+  "ebay": 1796882347.0216455
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1957,8 +1957,8 @@
   "https://www.mydealz.de/deals/bauhaus-designklassiker-wagenfeld-wg-24-mit-klarglasfuss-von-tecnolumen-einmalig-auf-der-expo-real-2026-eingesetzt-wohn-design-2852370"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796882244.7805512,
+  "blocks": 2,
+  "pause_until": 1796889548.041771,
   "blocked_since": 1796878644.7805529
  }
 }
