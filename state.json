@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T14:26:12+00:00"
+   "checked": "2026-12-10T15:00:14+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T14:26:56+00:00"
+   "checked": "2026-12-10T14:59:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T14:25:30+00:00"
+   "checked": "2026-12-10T14:58:41+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T14:25:46+00:00"
+   "checked": "2026-12-10T14:59:56+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T14:25:58+00:00"
+   "checked": "2026-12-10T14:59:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T14:26:25+00:00"
+   "checked": "2026-12-10T14:58:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T14:26:44+00:00"
+   "checked": "2026-12-10T14:59:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/avita-nt19-termometro-a-distancia-por-infrarrojos-2110134",
-  "https://nl.pepper.com/aanbiedingen/ugreen-nexode-powerbank-20000mah-130w-431733",
-  "https://www.hotukdeals.com/deals/minecraft-dungeons-ii-xbox-series-x-s-pc-ww-key-5060912",
-  "https://www.hotukdeals.com/deals/mizuno-mens-neo-lumina-gore-tex-trail-running-shoes-7-135-wave-serene-3-gtx-road-running-7-12-wcode-5060911",
-  "https://www.hotukdeals.com/deals/2-x-sol-de-janeiro-hair-body-perfume-mist-240ml-different-variations-advantage-card-holders-wcode-5060910",
-  "https://www.hotukdeals.com/deals/sunset-overdrive-deluxe-edition-xbox-5060909",
-  "https://www.mydealz.de/deals/sammeldeal-get-trend-kinder-socken-adventskalender-2026-24-paar-teenage-mutant-ninja-turtles-spongebob-paw-patrol-chase-skye-2892727",
-  "https://www.mydealz.de/deals/amazon-long-gone-days-collectors-edition-ps5-2892726",
-  "https://www.mydealz.de/deals/google-fitbit-edge-satin-silver-aluminium-case-fog-active-band-2892725",
-  "https://www.mydealz.de/deals/adidas-galaxy-7-laufschuhe-sneaker-2892721",
-  "https://www.mydealz.de/deals/aioneus-2er-pack-usb-c-schnellladegerate-20w-pd-30-2-stuck-amazon-prime-2892724",
-  "https://www.dealabs.com/bons-plans/meuble-litiere-chat-songmics-home-collection-kadin-pcl013w01-3482569",
-  "https://www.dealabs.com/bons-plans/sac-de-transport-trekking-impermeable-ipx4-simond-duffel-900-extend-wp-80l-a-120l-coutures-soudees-zip-etanche-22kg-3482590",
   "https://www.dealabs.com/bons-plans/t-shirts-a-11-eur-livraison-avant-noel-3482591",
   "https://www.dealabs.com/bons-plans/lot-de-6-marqueurs-acryliques-posca-3482589",
   "https://www.dealabs.com/bons-plans/montant-de-la-tva-rembourse-en-bon-dachat-1667-en-magasin-sur-une-selection-de-micro-ondes-cafetieres-broyeur-ou-dosette-multimarques-3482588",
@@ -1558,7 +1545,20 @@
   "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-flexispot-balanso-dynamic-balance-6-repose-pieds-soutien-lombaire-adaptatif-accoudoirs-3d-vendeur-tiers-3482953",
   "https://www.chollometro.com/ofertas/raton-gaming-inalambrico-steelseries-rival-3-wireless-gen-2-blanco-18000-dpi-24ghzbt-100-ptfe-2110676",
   "https://www.chollometro.com/ofertas/carro-de-munecas-vintage-plegable-con-bolso-decuevas-toys-80044-2110675",
-  "https://www.hotukdeals.com/deals/up-to-70-off-trainers-sale-extra-20-off-with-code-inc-puma-converse-adidas-nike-and-more-5061309"
+  "https://www.hotukdeals.com/deals/up-to-70-off-trainers-sale-extra-20-off-with-code-inc-puma-converse-adidas-nike-and-more-5061309",
+  "https://www.mydealz.de/deals/lego-botanicals-dunkles-blumengesteck-11513-4235-euro-durch-shoop-geschenkkarte-moglich-teilexklusives-set-otto-up-plus-2874096",
+  "https://www.preisjaeger.at/deals/baileys-irish-cream-schokolade-haselnuss-od-lebkuchen-374266",
+  "https://www.dealabs.com/bons-plans/issy-les-moulineaux-92-soiree-gratuite-au-musee-de-la-carte-a-jouer-le-12-decembre-sur-reservation-3482958",
+  "https://www.dealabs.com/bons-plans/switch-zelda-edition-anniversaire-40-ans-3482955",
+  "https://www.chollometro.com/ofertas/1233eur-x-sudadera-jack-jones-jjrush-sweat-crew-neck-3pk-mp-jjrush-sudadera-cuello-redondo-3-unidades-mp-hombre-pack-de-3-2110684",
+  "https://www.chollometro.com/ofertas/xerox-b115-a4-20ppm-impresora-laser-mono-multifuncion-wifi-mfp-blanco-y-negro-fiable-impresion-escaneo-copia-y-fax-wifi-2110683",
+  "https://www.chollometro.com/ofertas/30w-cargador-carga-rapida-2-pack-usb-c-carregador-rapido-2m-cable-unidad-664-2110682",
+  "https://www.chollometro.com/ofertas/converse-zapatillas-de-baloncesto-shai-001-shai-gilgeous-alexander-lace-up-tallas-37-a-50-disponible-en-dos-colores-2110680",
+  "https://www.chollometro.com/ofertas/luz-de-trabajo-led-con-bateria-incluida-18-21v-40ah-foco-recargable-3000-lm-con-usb-3-modos-de-luz-y-base-plegable-2110679",
+  "https://www.chollometro.com/ofertas/mando-gaming-cableado-snakebyte-gamepad-pro-x-negro-efecto-hall-gatillos-ajustables-xbox-y-pc-2110678",
+  "https://www.hotukdeals.com/deals/yves-saint-laurent-black-opium-le-parfum-50ml-5061314",
+  "https://www.hotukdeals.com/deals/pcsteam-football-manager-27-windows-macos-5061313",
+  "https://www.hotukdeals.com/deals/free-ps5-amazon-prime-video-credit-to-rent-or-buy-movies-tv-shows-selected-accounts-5061312"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796912716.923158,
-  "ebay": 1796913755.0494235
+  "geizhals": 1796914680.773393,
+  "ebay": 1796914680.773393
  },
  "ebay_seen": {
   "187110721591": 139.1,
