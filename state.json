@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/asahi-lager-5060406",
-  "https://www.mydealz.de/deals/kobbtan-grosses-deluxe-braunungszelt-pop-up-braunungszelt-tragbar-2892362",
   "https://www.mydealz.de/gutscheine/30-rabatt-auf-babyphones-babymonitore-von-gigaset-2892356",
   "https://www.mydealz.de/deals/vodafone-netz-samsung-galaxy-s26-fe-128gb-mit-allnetsms-flat-20gb-5g-fur-1999eurmonat-49eur-50eur-rnm-125eur-trade-in-bonus-2892361",
   "https://www.mydealz.de/deals/workpro-steckschlusselsatz-108-teilig-mit-umschaltknarren-ratschen-steckschlusseln-bitsatz-und-steckschlusseleinsatzen-prime-2892360",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/computer-bild-ashampoo-color-8-kostenlose-vollversion-fotos-mit-ki-filtern-optimieren-und-kreativ-bearbeiten-2892656",
   "https://www.mydealz.de/deals/blistex-medplus-lippenpflege-stick-cooling-care-425-g-prime-spar-abo-2892655",
   "https://www.mydealz.de/deals/5eur-coupon-am-111226-in-der-lidl-app-2892616",
-  "https://www.hotukdeals.com/deals/2-x-co-op-stonebaked-pizzas-ben-jerrys-ice-cream-465ml-ps6-member-price-ps5-with-app-coupon-ps7-non-members-5060823"
+  "https://www.hotukdeals.com/deals/2-x-co-op-stonebaked-pizzas-ben-jerrys-ice-cream-465ml-ps6-member-price-ps5-with-app-coupon-ps7-non-members-5060823",
+  "https://www.mydealz.de/deals/huawei-pura-80-ultra-2892650",
+  "https://www.hotukdeals.com/deals/ulanzi-lm001-magnetic-mini-led-light-for-dji-osmo-pocket-34-3-brightness-levels-5800k-cri-95-ipx4-5060824"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796878624.3994398,
-  "ebay": 1796879570.743104
+  "geizhals": 1796880497.6895792,
+  "ebay": 1796880497.6895792
  },
  "ebay_seen": {
   "187110721591": 139.1,
