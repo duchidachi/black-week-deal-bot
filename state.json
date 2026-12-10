@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/afeitadora-philips-oneblade-360-qp273431-bateria-60-min-gris-mojado-y-seco-2109368",
-  "https://www.chollometro.com/ofertas/recopilacion-tazas-bonitas-2109367",
   "https://www.chollometro.com/ofertas/bulova-aerojet-automatico-38-mm-movimiento-japones-miyota-y-fondo-visto-2109363",
   "https://www.chollometro.com/ofertas/medicube-jelly-cream-with-hyaluronic-acid-crema-hidratante-de-uso-diario-hidratacion-de-larga-duracion-acido-hialuronico-y-peptidos-50ml-2109362",
   "https://www.chollometro.com/ofertas/lacoste-reloj-con-movimiento-de-cuarzo-de-tres-manecillas-para-hombre-2109366",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/lidl-northern-ireland-brussels-sprouts-15p-honeydew-melon-99p-lemons-99p-parsnips-15p-carrots-15p-browns-onions-15p-white-potatoes-15p-5060797",
   "https://www.hotukdeals.com/deals/becks-blue-0-alcohol-free-german-lager-beer-bottle-24-x-275-ml-5060796",
   "https://www.preisjaeger.at/deals/sky-trails-starter-kit-konstruktionsspielzeug-fur-fantasievolle-strecken-abenteuer-baue-deine-eigene-welt-kinder-ab-7-jahren-71969-374205",
-  "https://www.hotukdeals.com/deals/warrior-protein-shaker-bottle-600ml-5060798"
+  "https://www.hotukdeals.com/deals/warrior-protein-shaker-bottle-600ml-5060798",
+  "https://www.preisjaeger.at/deals/wondering-heart-und-pinlody-midnight-gold-pc-gratis-im-epic-games-store-bis-zum-bis-zum-09012027-374219",
+  "https://www.dealabs.com/bons-plans/stellar-blade-complete-edition-sur-nintendo-switch-2-3482467"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796869366.5019782,
-  "ebay": 1796869366.5019782
+  "ebay": 1796870288.5363712
  },
  "ebay_seen": {
   "187110721591": 139.1,
