@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mobile-reise-router-glinet-gl-be3600-slate-7-2892353",
-  "https://www.dealabs.com/bons-plans/chargeur-secteur-pc-portablesmartphone-65w-ugreen-robot-gan-3-ports-rapide-3482109",
-  "https://www.chollometro.com/ofertas/nevera-portatil-de-doble-zona-foursun-de-21l-con-compresor-control-por-aplicacion-bluetooth-modo-eco-y-portavasos-para-camping-viajes-2109383",
-  "https://www.chollometro.com/ofertas/arctic-p12-pro-a-rgb-pack-3-blanco-a-2637eur-879eurud-2109382",
   "https://nl.pepper.com/aanbiedingen/philips-beard-trimmer-7000-bt766515-baardtrimmer-at-expert-431639",
   "https://nl.pepper.com/aanbiedingen/999-games-saboteur-de-uitbreiding-kaartspel-431636",
   "https://www.hotukdeals.com/deals/armani-testers-diamonds-edt-75ml-giorgio-armani-power-of-you-edp-ps3322-stronger-with-you-amber-ps4722-powerfully-ps4730-wcode-5060415",
@@ -1558,7 +1554,11 @@
   "https://nl.pepper.com/kortingscode/zalando-lounge-10-extra-korting-vanaf-70-431714",
   "https://www.mydealz.de/deals/galeria-adventskalender-bis-30-auf-jacken-mantel-manguun-columbia-globetrotter-bugatti-uvm-zb-galeria-kurzmantel-filialabholung-2892651",
   "https://www.preisjaeger.at/deals/xbox-store-hogwarts-legacy-digitale-deluxe-edition-xbox-play-anywhere-xbox-one-series-xs-pc-374222",
-  "https://www.dealabs.com/codes-promo/10-de-remise-supplementaire-des-70eur-dachat-sur-tout-le-site-hors-exclusions-3482484"
+  "https://www.dealabs.com/codes-promo/10-de-remise-supplementaire-des-70eur-dachat-sur-tout-le-site-hors-exclusions-3482484",
+  "https://www.mydealz.de/deals/lego-city-60488-pommes-truck-60479-gefangenentransporter-je-1139eur-prime-2892654",
+  "https://www.mydealz.de/deals/samsung-corporate-benefits-49-samsung-viewfinity-s9-s95uf-curved-monitor-dqhd-120hz-va-1000r-usb-c-90w-kvm-ab-56180eur-2892652",
+  "https://www.preisjaeger.at/deals/amazon-prime-cooler-master-hyper-h412r-low-profile-cpu-luftkuhler-92-mm-pwm-4-heatpipes-136-mm-374223",
+  "https://www.hotukdeals.com/deals/hogwarts-legacy-digital-deluxe-edition-xbox-series-xs-xbox-one-pc-5060822"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796878624.3994398,
-  "ebay": 1796878624.3994398
+  "ebay": 1796879570.743104
  },
  "ebay_seen": {
   "187110721591": 139.1,
