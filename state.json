@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/sanctuary-spa-spa-day-discovery-gift-set-vegan-gift-for-women-birthday-gift-womens-gift-sets-self-care-gift-5060393",
   "https://www.mydealz.de/deals/ausverkauf-bei-world-of-sweets-nur-1x-vsk-699-eur-nutella-750g-116eur-spekulatius-200-g-027eur-diverse-1kg-haribos-ab-146eur-2892340",
   "https://www.dealabs.com/codes-promo/30-de-reduction-sur-tous-les-produits-saal-digital-3482056",
   "https://www.dealabs.com/bons-plans/smartphone-xiaomi-17t-512gb-3482097",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/fiskars-bypass-pruner-large-p341-for-fresh-branches-and-twigs-5060786",
   "https://www.hotukdeals.com/deals/parkside-rechargeable-light-5060785",
   "https://www.mydealz.de/deals/bioshock-2-remastered-179eur-steam-deck-steam-key-pc-2892629",
-  "https://www.hotukdeals.com/deals/dewalt-18v-4ah-li-ion-battery-dcb182-xj-5060788"
+  "https://www.hotukdeals.com/deals/dewalt-18v-4ah-li-ion-battery-dcb182-xj-5060788",
+  "https://www.dealabs.com/bons-plans/enceinte-bluetooth-soundcore-select-4-go-anker-5w-20h-dautonomie-ip67-flottante-vert-3482456"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796863800.7106338,
-  "ebay": 1796864725.5965946
+  "geizhals": 1796865651.3208966,
+  "ebay": 1796865651.3208966
  },
  "ebay_seen": {
   "187110721591": 139.1,
