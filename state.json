@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T16:04:49+00:00"
+   "checked": "2026-12-10T16:39:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T16:05:05+00:00"
+   "checked": "2026-12-10T16:38:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T16:05:50+00:00"
+   "checked": "2026-12-10T16:38:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T16:06:09+00:00"
+   "checked": "2026-12-10T16:38:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T16:05:26+00:00"
+   "checked": "2026-12-10T16:39:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T16:06:41+00:00"
+   "checked": "2026-12-10T16:38:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T16:05:38+00:00"
+   "checked": "2026-12-10T16:39:12+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/free-delivery-on-everything-including-bulbs-already-75-off-5060976",
-  "https://www.mydealz.de/deals/dying-light-2-reloaded-edition-steam-pc-2892775",
-  "https://www.mydealz.de/deals/twelve-south-hirise-3-deluxe-ladestation-2892774",
-  "https://www.mydealz.de/deals/paypal-wieder-verfugbar-chatgpt-plus-mit-50-cashback-fur-6-monate-effektiv-1150-eur-statt-23-eur-monatlich-bis-zu-69-eur-cashback-2892773",
-  "https://www.mydealz.de/deals/my-mediamarkt-preis-samsung-galaxy-watch9-44-smartwatche-alle-varianten-im-angebot-2892772",
-  "https://www.mydealz.de/deals/cmt-2027-stuttgart-kostenfreies-ticket-fur-den-24011027-ehrenamtstag-2892768",
-  "https://www.dealabs.com/bons-plans/kit-solaire-plug-and-play-2400-wc-bifacial-hoymiles-3482666",
-  "https://www.dealabs.com/bons-plans/clients-sosh-smartphone-69-samsung-galaxy-z-flip-7-256-go-3482670",
-  "https://www.dealabs.com/bons-plans/philips-lumea-serie-9900-epilateur-a-lumiere-pulsee-3482669",
-  "https://www.dealabs.com/bons-plans/thermomaven-p2-thermometre-cuisine-sans-fil2-sondes-cuissonwifi-illimite-3482665",
-  "https://www.dealabs.com/bons-plans/pc-portable-asus-c3-cx3402cva-mw9358-14-fhd-60hz-ecran-tactile-intel-core-3-8-go-ram-128-go-ufs-gris-3482664",
-  "https://www.dealabs.com/bons-plans/lot-de-8-bobines-de-pla-3482663",
-  "https://www.dealabs.com/bons-plans/macbook-neo-512go-couleur-jaune-3482662",
-  "https://www.chollometro.com/ofertas/sneakers-air-jordan-1-low-piel-air-encap-negro-y-crema-2110227",
-  "https://nl.pepper.com/aanbiedingen/lego-grote-minifiguur-van-de-kerstman-40820-431758",
-  "https://www.hotukdeals.com/deals/tommee-tippee-electric-baby-nail-file-six-filing-heads-5060983",
-  "https://www.hotukdeals.com/deals/black-bottle-10-year-old-blended-scotch-whisky-70cl-40-abv-5060982",
-  "https://www.hotukdeals.com/deals/callaway-62-auto-open-vented-golf-umbrella-2-pack-5060981",
-  "https://www.mydealz.de/deals/autoerlebnis-in-stuttgart-inkl-hotel-fruhstuck-fur-59-eur-p-p-statt-82-eur-2892782",
   "https://www.mydealz.de/deals/peugeot-408-allure-hybrid-145-e-dsc6-automatik-eu-neuwagen-ohne-zulassung-fur-eff-27190-eur-inkl-uf-uvp-40970-eur-34-2892780",
   "https://www.mydealz.de/deals/lokal-berlin-prenzlauer-berg-doner-fur-099-eur-bei-hamdi-baba-zur-neueroffnung-am-1212-13-1412-fur-299-eur-2892777",
   "https://www.mydealz.de/deals/deskspace-private-sale-z-b-pro-gestell-fur-15920-eur-move-burostuhl-fur-19920-eur-move-pro-fur-23920-eur-inkl-versand-2892776",
@@ -1558,7 +1539,26 @@
   "https://www.hotukdeals.com/deals/pga-tour-3-piece-golf-pen-gift-set-5061385",
   "https://www.hotukdeals.com/deals/choice-21-ads-b-desktop-live-flight-tracker-real-time-aircraft-tracking-board-for-aviation-enthusiasts-wcode-geekmagic-outlet-store-5061384",
   "https://www.hotukdeals.com/deals/sainsburys-250g-milk-chocolate-lebkuchen-hearts-nectar-prices-5061383",
-  "https://www.hotukdeals.com/deals/forgefix-cable-clips-round-5-6mm-white-plastic-clip-zinc-plated-nail-box-100-5061382"
+  "https://www.hotukdeals.com/deals/forgefix-cable-clips-round-5-6mm-white-plastic-clip-zinc-plated-nail-box-100-5061382",
+  "https://www.mydealz.de/deals/privatleasing-skoda-karoq-sportline-4x4-dsg-inkl-500eur-tankgutschein-fur-199eur-190-ps-24-m10000kmlf-039-glf-051-eff-261eureroberung-2869939",
+  "https://www.mydealz.de/deals/amazon-spongebob-schwammkopf-giganten-der-gezeiten-xbox-series-x-2893048",
+  "https://www.dealabs.com/codes-promo/veste-bomber-gratuite-et-de-150-multibucks-3483037",
+  "https://www.dealabs.com/bons-plans/etiquette-personnalise-pour-fete-anniversaire-3483036",
+  "https://www.dealabs.com/bons-plans/clients-hello-prime-6-mois-dabonnement-a-deezer-premium-offerts-3483035",
+  "https://www.dealabs.com/bons-plans/batterie-externe-rapide-anker-prime-20-100-mah-220-w-3-ports-usb-c-140-w-cable-240-w-3483032",
+  "https://www.dealabs.com/bons-plans/lille-59-entree-gratuite-aux-collections-du-musee-de-lhospice-comtesse-le-12-decembre-3483031",
+  "https://www.dealabs.com/bons-plans/slime-rancher-sur-nintendo-switch-dematerialise-3483030",
+  "https://www.dealabs.com/bons-plans/chargeur-ultra-compact-usb-c-anker-511-nano-3-30-w-technologie-gan-activeshield-20-3483029",
+  "https://www.chollometro.com/ofertas/asics-gel-nyc-tallas-40-a-49-2110813",
+  "https://www.chollometro.com/ofertas/0156eur-x-unidad-huggies-extra-care-panales-para-recien-nacido-con-disenos-disney-talla-2-3-6-kg-160-panales-con-almohadillas-suaves-2110812",
+  "https://www.chollometro.com/ofertas/asmodee-dobble-super-mario-juego-de-cartas-de-observacion-y-velocidad-2110810",
+  "https://www.chollometro.com/ofertas/qdevarsovia-2-noches-con-vueloshotel-4-con-desayunofree-tour-por-la-ciudad-polonia-ene-2110808",
+  "https://www.chollometro.com/ofertas/lexibook-superman-reloj-despertador-luz-nocturna-rl800su-sonidos-y-melodias-pantalla-lcd-retroiluminada-luminoso-2110807",
+  "https://www.chollometro.com/ofertas/cumlaude-lab-clx-gel-hidratante-externo-calmante-30-ml-2110806",
+  "https://www.chollometro.com/ofertas/sony-bravia-xr-85x90l-85-pulgadas-tv-full-array-led-4k-hdr-smart-google-tv-funciones-eco-bravia-core-menu-gaming-para-playstation5-2110805",
+  "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
+  "https://www.hotukdeals.com/deals/duronic-ek17-we-electric-kettle-17l-cordless-fast-boil-bpa-free-white-5061389",
+  "https://www.hotukdeals.com/deals/acer-predator-orion-3000-po3-665-gaming-pc-intel-core-i5-rtx-5060-black-5061386"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796918669.361901,
-  "ebay": 1796919730.5626514
+  "geizhals": 1796920659.3327606,
+  "ebay": 1796920659.3327606
  },
  "ebay_seen": {
   "187110721591": 139.1,
