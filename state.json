@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/spigen-dual-magnet-holder-black-5061291",
-  "https://www.hotukdeals.com/deals/potatoes-2kg-carrots-1kg-parsnips-500g-brussels-sprouts-500g-swede-red-or-white-cabbage-5061290",
-  "https://www.mydealz.de/deals/nur-fur-mcfit-mitglieder-umfrage-beantworten-1-monats-gutschein-bekommen-2892977",
-  "https://www.mydealz.de/deals/aida-verlockung-der-woche-zb-9-nachte-kanaren-andalusien-ab-799eur-pp-auch-karibik-inkl-flug-portugal-barbados-bis-warnemunde-uvm-2892976",
-  "https://www.mydealz.de/deals/weihnachten-im-zaubereulenwald-kostenlos-im-kino-sehen-eintritt-frei-im-cinetower-neunkirchen-13122026-2892975",
-  "https://www.preisjaeger.at/deals/cyberpunk-2077-8eur-ultimate-15eur-dlc-phantom-liberty-7eur-vpn-gog-pc-mac-vr-mod-verfugbar-374262",
-  "https://www.dealabs.com/bons-plans/veste-moto-hiver-alpinestars-stella-t-sps-waterproof-noir-ou-rose-du-xs-au-2xl-3482941",
-  "https://www.dealabs.com/bons-plans/phare-de-velo-ravemen-fr1100-se-jusqua-1100-lumens-usb-c-compatible-garmin-wahoo-bryton-3482940",
-  "https://www.dealabs.com/bons-plans/star-wars-kotor-ii-version-android-3482936",
   "https://www.dealabs.com/bons-plans/gaming-a16-cvhi3fr894sh-16-fhd-165hz-i7-13620h-rtx-5060-16go-1to-w11-3482937",
   "https://www.chollometro.com/ofertas/agfa-photo-colour-400-pelicula-en-color-de-135-mm-24-exposiciones-iso-400-compatible-con-camaras-analogicasexcelente-calidad-de-imagen-2110653",
   "https://www.chollometro.com/ofertas/bicicleta-electrica-youin-dallas-bk1650-fat-plegable-250w-52nm-20-suspension-frenos-hidraulicos-2110652",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/lego-technic-monster-jam-sparkle-smash-42220-2111262",
   "https://www.hotukdeals.com/deals/caxton-pink-white-wafers-6-pack-85g-5061671",
   "https://www.hotukdeals.com/deals/jaffa-cakes-10-box-ps1-sainsburys-nectar-5061670",
-  "https://www.hotukdeals.com/deals/playstation-5-pro-2tb-with-ps70-ee-gamecard-gta5-dualsense-edge-controller-and-disc-drive-bundle-5061669"
+  "https://www.hotukdeals.com/deals/playstation-5-pro-2tb-with-ps70-ee-gamecard-gta5-dualsense-edge-controller-and-disc-drive-bundle-5061669",
+  "https://www.mydealz.de/deals/cleo-a-pirates-tale-steam-2847682",
+  "https://www.mydealz.de/deals/comdirect-150eur-pramie-fur-die-eroffnung-eines-pure-depots-kein-trade-notwendig-2893205",
+  "https://www.mydealz.de/deals/vw-tiguan-15-etsi-r-line-black-style-160-ps-benzin-dsg-0-km-my27-35-2893204",
+  "https://www.mydealz.de/deals/exklusiv-grill-kota-92-m2-mit-schragen-wanden-und-anbau-2-m-2893203",
+  "https://www.mydealz.de/deals/baue-ein-lego-tropischer-papagei-set-und-nimm-es-mit-nach-hause-2893202",
+  "https://www.dealabs.com/bons-plans/abonnement-12-mois-au-magazine-so-foot-3483274",
+  "https://www.dealabs.com/bons-plans/50-en-bon-dachats-sur-les-jeux-et-jouets-leclerc-saint-orens-31-3483273",
+  "https://nl.pepper.com/aanbiedingen/splatoon-raiders-nintendo-switch-2-431910",
+  "https://www.hotukdeals.com/deals/mr-kipling-breakfast-bakes-chocolate-chip-snack-cakes-4-pack-all-varieties-inc-blueberry-honey-nut-clubcard-price-5061672"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796942413.518202,
-  "ebay": 1796942413.518202
+  "ebay": 1796943476.867942
  },
  "ebay_seen": {
   "187110721591": 139.1,
