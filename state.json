@@ -48,7 +48,7 @@
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-09T22:13:50+00:00"
+   "checked": "2026-12-10T04:57:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/honor-pad-10-121-tablet-8gb256gb-snapdragon-7-gen-3-25k-120hz-wcode-at-hontech-store-5060410",
   "https://www.mydealz.de/deals/focusrite-scarlett-solo-3rd-gen-usb-c-audiointerface-24-bit192-khz-xlr-und-instrumenteneingang-2892357",
   "https://www.mydealz.de/deals/ebay-philips-h7-led-ultinon-pro6000-standard-220-5800k-strassenzulassung-2er-set-11972u60sx2-2892358",
   "https://www.mydealz.de/deals/eff-1236-lg-oled65c69lb-oled-tv-65-zoll-165-cm-4k-uhd-hdr-smart-tv-sprachsteuerung-google-assistant-4fach-payback-lokal-2892355",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/2-mois-dabonnement-au-journal-le-monde-sans-engagement-3482478",
   "https://www.dealabs.com/bons-plans/warhammer-40-000-space-marine-2-sur-pc-xbox-series-xs-dematerialise-store-islande-1749eur-sur-le-store-francais-3482477",
   "https://www.hotukdeals.com/deals/batman-arkham-collection-arkham-knight-arkham-asylum-arkham-city-xbox-xs-xbox-one-5060821",
-  "https://www.hotukdeals.com/deals/gucci-guilty-pour-homme-eau-de-toilette-50ml-free-cc-only-5060820"
+  "https://www.hotukdeals.com/deals/gucci-guilty-pour-homme-eau-de-toilette-50ml-free-cc-only-5060820",
+  "https://www.dealabs.com/bons-plans/vinyle-earth-wind-fire-the-best-of-earth-wind-fire-vol-1-3482481"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796876774.0766108,
-  "ebay": 1796877699.8605976
+  "geizhals": 1796878624.3994398,
+  "ebay": 1796878624.3994398
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1957,8 +1957,8 @@
   "https://www.mydealz.de/deals/bauhaus-designklassiker-wagenfeld-wg-24-mit-klarglasfuss-von-tecnolumen-einmalig-auf-der-expo-real-2026-eingesetzt-wohn-design-2852370"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796878410.6947107,
-  "blocked_since": 1796867514.5938644
+  "blocks": 1,
+  "pause_until": 1796882244.7805512,
+  "blocked_since": 1796878644.7805529
  }
 }
