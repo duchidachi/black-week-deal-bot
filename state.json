@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cyberpunk-2077-ultimate-edition-ps1185-cyberpunk-2077-dlc-phantom-liberty-pc-mac-gog-vpn-uzbekistan-5061278",
-  "https://www.hotukdeals.com/deals/lego-star-wars-jango-fetts-starship-75433-the-clone-wars-v-19-torrent-starfighter-75432-5061275",
-  "https://www.mydealz.de/deals/yooka-laylee-and-the-impossible-lair-definitive-edition-kostenloses-switch-2-upgrade-fur-besitzer-des-originals-2892967",
-  "https://www.mydealz.de/deals/finish-ultimate-citrus-spulmaschinen-caps-360-stuck-3x-120-fur-3698-eur-ca-010-cent-pro-tab-joybuy-2892966",
-  "https://www.mydealz.de/deals/doppelpack-digitus-lan-kabel-cat-6-10-m-2892965",
-  "https://www.mydealz.de/deals/samsung-32-odyssey-oled-g8-g80sh-4k-uhd-240hz-gaming-monitor-cb-2892964",
-  "https://www.dealabs.com/bons-plans/eastpak-padded-pakr-sac-a-dos-24l-resistant-a-leau-scolaire-3482926",
-  "https://www.dealabs.com/bons-plans/reconditionne-sonos-era-300-3482925",
-  "https://www.dealabs.com/bons-plans/pack-peluches-yoshi-30-cm-mario-20-cm-3482922",
-  "https://www.dealabs.com/bons-plans/babyliss-air-wand-seche-cheveux-lisseur-et-styler-avec-diffuseur-rose-3482920",
-  "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-sur-xbox-one-xbox-series-xs-pc-dematerialise-3482918",
-  "https://www.dealabs.com/bons-plans/maestro-sur-nintendo-switch-3482919",
-  "https://www.dealabs.com/bons-plans/montre-invicta-pro-diver-3482917",
-  "https://www.dealabs.com/bons-plans/babyliss-air-wand-seche-cheveux-lisseur-et-styler-bleu-3482916",
-  "https://www.dealabs.com/bons-plans/pragmata-sur-ps5-3482915",
   "https://www.dealabs.com/bons-plans/sodastream-duo-machine-a-soda-2-bouteilles-2-verre-cylindre-noire-3482914",
   "https://www.chollometro.com/ofertas/play-doh-mi-jardin-magico-2110627",
   "https://www.chollometro.com/ofertas/adidas-womens-chandal-con-estampado-de-leopardo-3-stripes-2110626",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/coche-de-radiocontrol-escala-124-ferrari-499p-2111234",
   "https://www.chollometro.com/ofertas/neighbors-suburban-warfare-gratis-2111232",
   "https://nl.pepper.com/aanbiedingen/braun-carestyle-1-pro-stoomgenerator-voor-eur5999-meestal-eur124-431907",
-  "https://www.hotukdeals.com/deals/olight-oclip-pro-500-lumens-3-light-sources-clip-on-torch-usb-c-rechargeable-edc-lamp-with-magnetic-base-3-colours-by-olight-gmbh-fba-5061660"
+  "https://www.hotukdeals.com/deals/olight-oclip-pro-500-lumens-3-light-sources-clip-on-torch-usb-c-rechargeable-edc-lamp-with-magnetic-base-3-colours-by-olight-gmbh-fba-5061660",
+  "https://www.preisjaeger.at/deals/lenovo-l24-4r-monitor-238-fhd-165hz-1920-x-1080-fhd-hdmi-21-4ms-99-srgb-amd-freesync-anti-glare-2-x-3w-speakers-374258",
+  "https://www.dealabs.com/bons-plans/t-shirt-alpinisme-pour-homme-fusion-3483266",
+  "https://www.dealabs.com/bons-plans/clawdeen-wolf-monster-high-3483265",
+  "https://www.dealabs.com/bons-plans/aspirateur-de-chantier-eau-et-poussieres-hbm-1000-w-15-l-3483264",
+  "https://www.dealabs.com/bons-plans/stanley-1913-gourde-quencher-h20-flowstate-118l-orange-sherbet-3483263",
+  "https://www.dealabs.com/bons-plans/tournevis-a-cliquet-articule-parkside-avec-jeu-dembouts-et-de-douilles-31-pieces-3483262",
+  "https://www.chollometro.com/ofertas/ichibansho-figura-brook-one-piece-film-red-more-beat-16-cm-2111246",
+  "https://www.chollometro.com/ofertas/vulcan-sable-french-avenue-100ml-edp-2111245",
+  "https://www.chollometro.com/ofertas/luces-solares-recargables-impermeables-para-bicicleta-2111243",
+  "https://www.chollometro.com/ofertas/auriculares-bluetooth-inalambricos-53-con-sonido-hi-fi-estereo-usb-c-2111242",
+  "https://www.chollometro.com/ofertas/frigorifico-combi-infiniton-fgc-253c80wej-no-frost-180-cm-253-l-4-cajones-2111240",
+  "https://www.chollometro.com/ofertas/vuelos-a-hurghada-egipto-mar-rojo-por-146eur-ida-y-vuelta-desde-madrid-2111239",
+  "https://www.chollometro.com/ofertas/ghd-curve-creative-curl-rizador-de-pelo-profesional-ondas-surferas-2111238",
+  "https://www.hotukdeals.com/deals/hello-luigi-ios-android-5061662",
+  "https://www.hotukdeals.com/deals/tetley-mango-passionfruit-green-tea-50-tea-bags-5061661"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796940440.1829762,
-  "ebay": 1796940440.1829762
+  "ebay": 1796941489.585452
  },
  "ebay_seen": {
   "187110721591": 139.1,
