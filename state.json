@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/legendes-pokemon-z-a-nintendo-switch-2-edition-50-cagnottes-3482103",
-  "https://www.chollometro.com/ofertas/rockdove-pantuflas-de-microgamuza-con-plataforma-de-espuma-viscoelastica-para-mujer-2109379",
-  "https://www.chollometro.com/ofertas/video-walkie-talkie-ninos-recargable-con-camara-hd-para-de-3-a-12-anos-rosaazul-2109378",
-  "https://www.chollometro.com/ofertas/opi-holiday-nail-lacquer-4-mini-1ud-estuche-mini-esmaltes-2109375",
   "https://www.chollometro.com/ofertas/succebuy-750w-950w-pulverizador-de-pintura-sin-aire-3000psi-pulverizador-sin-aire-electrico-de-alta-eficiencia-pulverizadores-d-2109374",
   "https://www.chollometro.com/ofertas/vans-sneakers-authentic-azul-y-verde-2109373",
   "https://nl.pepper.com/aanbiedingen/insta360-ace-pro-2-bundel-met-twee-accus-431632",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/maltesers-milk-chocolate-honeycomb-truffles-premium-snacks-gift-box-336g-ps564-ss-ps505-max-ss-5060805",
   "https://www.mydealz.de/deals/msi-force-gc200-kabelgebundener-pc-gamepad-controller-hall-effekt-trigger-doppelt-vibrationsmotoren-usb-30-kabelgebunden-prime-2892644",
   "https://www.mydealz.de/deals/lavazza-caffe-crema-classico-1-kg-packung-2892643",
-  "https://www.hotukdeals.com/deals/90-off-men-performance-trousers-5060806"
+  "https://www.hotukdeals.com/deals/90-off-men-performance-trousers-5060806",
+  "https://www.preisjaeger.at/deals/canon-pixma-ts3752i-tintenstrahldrucker-374206",
+  "https://www.hotukdeals.com/deals/women-shaper-skinny-jean-5060809",
+  "https://www.hotukdeals.com/deals/offer-women-mom-jeans-5060808",
+  "https://www.hotukdeals.com/deals/offers-10w-mini-glue-gun-5060807"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796873056.4551601,
-  "ebay": 1796873981.1431122
+  "geizhals": 1796874922.9537523,
+  "ebay": 1796874922.9537523
  },
  "ebay_seen": {
   "187110721591": 139.1,
