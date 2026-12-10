@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/qlearsoul-one-q-platine-vinyle-tout-en-un-avec-haut-parleurs-bluetooth-54-3482848",
-  "https://www.dealabs.com/bons-plans/vinyle-linkin-park-hybrid-theory-vinyle-jaune-translucide-3482847",
-  "https://www.dealabs.com/bons-plans/selection-de-baskets-adidas-gazelle-indoor-et-handball-spezial-en-promo-ex-handball-spezial-light-blue-du-36-au-48-3482846",
-  "https://www.chollometro.com/ofertas/play-doh-8-botes-varios-modelos-2110551",
-  "https://www.chollometro.com/ofertas/chuleton-a-1295eurkg-2110547",
-  "https://www.chollometro.com/ofertas/nivea-men-protege-cuida-crema-hidratante-intensiva-1-x-50-ml-crema-facial-hidratante-con-aloe-vera-2110548",
-  "https://www.chollometro.com/ofertas/tiny-love-magical-night-carrusel-con-proyector-magical-tales-2110546",
-  "https://www.chollometro.com/ofertas/sigma-cube-2110544",
-  "https://www.chollometro.com/ofertas/delta-cube-2x2-2110542",
-  "https://nl.pepper.com/aanbiedingen/uniqlo-december-aanbiedingen-tot-eur10-korting-op-souffle-warme-gevoerde-broek-en-heattech-ultra-warm-voor-dames-heren-en-kids-431796",
-  "https://nl.pepper.com/aanbiedingen/50-korting-op-kerstkaarten-40-korting-op-kalenders-en-35-korting-op-fotocadeaus-at-albelli-431800",
-  "https://www.hotukdeals.com/deals/russell-hobbs-brushed-stainless-steel-electric-kettle-17l-cordless-5061226",
-  "https://www.hotukdeals.com/deals/30-xbox-special-edition-controllers-ice-breaker-storm-breaker-heart-breaker-via-lg-code-on-lg-tv-5061225",
-  "https://www.hotukdeals.com/deals/nestle-walnut-whip-6x30g-5061223",
   "https://www.hotukdeals.com/deals/7nts-tenerife-sc-ps25191pp-the-harbour-club-los-gigantes-from-leeds-bradford-21-jan-inc-flights-hotel-and-small-cabin-bag-5061222",
   "https://www.hotukdeals.com/deals/maison-louis-despres-rasteau-750-ml-french-red-wine-abv-145-5061221",
   "https://www.hotukdeals.com/deals/pilgrims-choice-extra-maturemature-cheddar-cheese-350g-clubcard-5061219",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/gvs-spm900-ffp3-face-mask-sterilizer-5061599",
   "https://www.hotukdeals.com/deals/murdle-1-sunday-times-bestseller-solve-100-devilishly-devious-murder-mystery-logic-puzzles-book-1-murdle-puzzle-series-5061598",
   "https://www.hotukdeals.com/deals/kobo-clara-colour-at-ps14999-at-argos-also-kobo-bw-at-ps12999-5061597",
-  "https://www.hotukdeals.com/deals/barratt-mini-flumps-150g-ps081-ss-5061596"
+  "https://www.hotukdeals.com/deals/barratt-mini-flumps-150g-ps081-ss-5061596",
+  "https://www.dealabs.com/bons-plans/emetteur-encastre-2-canaux-zigbee-urmet-yokis-e2bp-up-3483202",
+  "https://www.chollometro.com/ofertas/vina-albali-joven-blanco-chardonnay-paquete-de-6-x-750-ml-2111134",
+  "https://www.chollometro.com/ofertas/cepillo-electrico-philips-sonicare-serie-6500-hx741002-con-sensor-de-presion-por-9999-eur-2111133",
+  "https://www.chollometro.com/ofertas/raton-logitech-m330-silent-plus-2111132",
+  "https://www.chollometro.com/ofertas/gianac-100w-cable-usb-c-a-usb-c-2pack-2m-cable-usb-tipo-c-carga-rapida-5a-2111131",
+  "https://www.chollometro.com/ofertas/calentador-de-manos-2111130",
+  "https://www.chollometro.com/ofertas/vuelven-los-roscones-a-dia-2111129",
+  "https://www.chollometro.com/ofertas/bola-de-navidad-playmobil-2111127",
+  "https://www.hotukdeals.com/deals/goliath-games-sequence-five-in-a-row-fun-for-everyone-family-strategy-game-for-2-or-more-players-ages-7-5061608",
+  "https://www.hotukdeals.com/deals/hibiki-japanese-harmony-whisky-70-cl-43-abv-5061607",
+  "https://www.hotukdeals.com/deals/celtic-fc-rc-sports-car-124-scale-remote-control-car-hoops-gift-5061606",
+  "https://www.hotukdeals.com/deals/deeplee-silk-pla-filament-3-x-ps666kg-5061605",
+  "https://www.hotukdeals.com/deals/dji-pocket-4p-5061604",
+  "https://www.hotukdeals.com/deals/lg-ultrawide-monitor-29u511a-uwfhd-1080p-ips-29-inch-100hz-5ms-gtg-hdr10flicker-safe-smart-energy-saving-displayport-hdmi-black-5061603"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796934514.8568842,
-  "ebay": 1796934514.8568842
+  "ebay": 1796935569.75123
  },
  "ebay_seen": {
   "187110721591": 139.1,
