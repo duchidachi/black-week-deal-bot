@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/roborock-rockneo-q2-lidar-mahroboter-q208-bis-800-m2-ohne-begrenzungskabelrtk-3d-lidar-dual-kamera-2892985",
-  "https://www.preisjaeger.at/deals/zte-d1002-industrial-4g-router-wireless-router-80211-bgn-374268",
-  "https://www.preisjaeger.at/deals/logitech-g-powerplay-2-kabelloses-lade-mauspad-fur-logitech-mause-bei-amazon-374267",
-  "https://www.dealabs.com/bons-plans/cmf-by-nothing-buds-pro-2-3482965",
-  "https://www.dealabs.com/bons-plans/tv-qled-4k-65-164-cm-65e7q-hisense-3482964",
-  "https://www.dealabs.com/bons-plans/amazon-basics-lot-de-6-housses-de-rangement-sous-vide-avec-pompe-manuelle-jumbo-transparent-76cm-x-100cm-3482963",
-  "https://www.chollometro.com/ofertas/songmics-armario-ropero-perchero-con-barras-para-colgar-98x40x181-cm-2110693",
   "https://www.chollometro.com/ofertas/delonghi-magnifica-s-cafetera-superautomatica-2-bebidas-negro-cafetera-automatica-espumador-de-leche-manual-espresso-y-cappuccino-2110690",
   "https://www.chollometro.com/ofertas/cajatorre-coolpc-shadow-core-argb-negro-2110689",
   "https://www.chollometro.com/ofertas/david-beckham-db-1213-gafas-unisex-adulto-2110688",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/smartbox-caja-regalo-escapada-rural-en-europa-para-2-2111297",
   "https://www.hotukdeals.com/deals/hugo-analogue-quartz-watch-for-men-collection-5061686",
   "https://www.hotukdeals.com/deals/hello-mario-ios-free-nintendo-game-5061685",
-  "https://www.hotukdeals.com/deals/family-golf-fun-at-50-off-5061684"
+  "https://www.hotukdeals.com/deals/family-golf-fun-at-50-off-5061684",
+  "https://www.mydealz.de/deals/tetris-das-brettspiel-2893225",
+  "https://www.mydealz.de/deals/cb-shark-led-maske-lila-2893224",
+  "https://www.preisjaeger.at/deals/2027-kalender-von-sos-kinderdorf-als-freebie-374285",
+  "https://nl.pepper.com/aanbiedingen/stickerjacht-431914",
+  "https://www.hotukdeals.com/deals/sonoff-zbminil2-zigbee-30-mini-smart-switch-no-neutral-required-5061689",
+  "https://www.hotukdeals.com/deals/thats-nuts-monster-munch-pickled-onion-coated-peanuts-all-varieties-eg-cheesy-salt-vinegar-clubcard-price-instore-highams-park-5061688",
+  "https://www.hotukdeals.com/deals/versace-bright-crystal-perfume-set-50ml-5061687"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796944401.010743,
-  "ebay": 1796944401.010743
+  "ebay": 1796945453.8584301
  },
  "ebay_seen": {
   "187110721591": 139.1,
