@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T17:11:17+00:00"
+   "checked": "2026-12-10T17:43:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T17:12:01+00:00"
+   "checked": "2026-12-10T17:43:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T17:11:39+00:00"
+   "checked": "2026-12-10T17:44:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T17:11:28+00:00"
+   "checked": "2026-12-10T17:44:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T17:10:58+00:00"
+   "checked": "2026-12-10T17:45:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T17:12:16+00:00"
+   "checked": "2026-12-10T17:45:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T17:12:29+00:00"
+   "checked": "2026-12-10T17:45:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/nexcube-cobra-cubo-serpiente-articulado-rompecabezas-flexible-3d-antiestres-2110287",
-  "https://www.hotukdeals.com/deals/xiaomi-15-ultra-silver-chrome-16-gb512gb-with-voucher-5061049",
-  "https://www.hotukdeals.com/deals/funko-k-pop-demon-hunter-mira-toy-5061048",
-  "https://www.hotukdeals.com/deals/nubia-z70-ultra-5g-global-version-12gb256gb-snapdragon-8-elite-5061047",
-  "https://www.hotukdeals.com/deals/good-refurbished-eufy-security-solocam-e30-2k-solar-security-camera-outdoor-wireless-wcode-at-anker-refurbished-shop-5061046",
-  "https://www.hotukdeals.com/deals/philips-electric-shaver-3000-series-wet-dry-electric-shaver-for-men-with-skinprotect-technology-in-dark-moon-pop-up-beard-trimmer-5061045",
-  "https://www.hotukdeals.com/deals/the-chocolate-gift-company-chocolate-mooncakes-5061043",
-  "https://www.hotukdeals.com/deals/logitech-g920-steering-wheel-for-pc-and-mac-5061042",
-  "https://www.mydealz.de/deals/prime-snailax-shiatsu-ruckenmassagegerat-mit-warme-massagekissen-tiefenknetmassage-entspannung-tragbares-massagegerat-fur-ruckennacken-2892809",
-  "https://www.mydealz.de/deals/effektiv-4698-eur-braun-72-n1000s-f1-series-7-trocken-nass-rasierer-mit-50-eur-ticketmaster-gutschein-2892808",
-  "https://www.preisjaeger.at/gutschein/best-secret-20-extra-rabatt-auf-uber-50000-kleidungsstucke-fur-gross-klein-374238",
-  "https://www.dealabs.com/bons-plans/cmf-by-nothing-buds-pro-2-ecouteurs-sans-fil-avec-son-hi-fi-50-db-suppression-active-du-bruit-hybride-3482719",
-  "https://www.dealabs.com/bons-plans/abri-de-jardin-darwin-44-3482718",
-  "https://www.dealabs.com/bons-plans/videoprojecteur-laser-4k-xgimi-horizon-20-pro-triple-laser-rgb-4100-lumens-iso-1-ms-a-240-hz-3482717",
-  "https://www.dealabs.com/bons-plans/lego-icons-11389-projet-derniere-chance-3482716",
   "https://www.dealabs.com/bons-plans/tp-link-routeur-5g-archer-nx600-wifi-6-ax3600mbps-25g-port-ethernet-3482715",
   "https://www.chollometro.com/ofertas/jack-jones-desde-1299-eur-21-modelos-de-vaqueros-sudaderas-jerseys-y-chaquetas-2110300",
   "https://www.chollometro.com/ofertas/disney-store-official-sulley-boo-soft-toy-monsters-inc-2110298",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/weber-master-touch-stainless-steel-gbs-grates-racing-green-c-5755-charcoal-grill-57cm-5061437",
   "https://www.hotukdeals.com/deals/dirk-patton-unleashed-a-post-apocalyptic-survival-thriller-v-plague-book-1-kindle-edition-5061436",
   "https://www.hotukdeals.com/deals/1-year-supply-of-creatine-2kg-5061435",
-  "https://www.hotukdeals.com/deals/1-million-standard-rooms-under-ps49-5061432"
+  "https://www.hotukdeals.com/deals/1-million-standard-rooms-under-ps49-5061432",
+  "https://www.mydealz.de/deals/gmx-webcent-25-eur-cashback-premium-15-eur-freemail-650-eur-goldwert-290-eur-1290-eur-eff-fur-mdm-9k-goldbarren-sternzeichen-2893084",
+  "https://www.mydealz.de/deals/the-plucky-squire-der-kuhne-knappe-deluxe-edition-ps5-usk-6-2893085",
+  "https://www.preisjaeger.at/deals/philips-heissluftfritteuse-na46270-4000-series-stacked-dual-basket-und-10l-kapazitat-55l-2750-w-374280",
+  "https://www.dealabs.com/bons-plans/selection-de-dlc-gratuits-sur-pc-dematerialise-3483088",
+  "https://www.dealabs.com/bons-plans/bowers-wilkins-casque-px7-s3-3483087",
+  "https://www.dealabs.com/bons-plans/veste-the-north-face-nimble-2-lilas-du-s-au-2xl-3483086",
+  "https://www.dealabs.com/bons-plans/pc-portable-lenovo-ideapad-slim-5-16imh10-60-hz-intel-core-ultra-9-185h-32go-ddr5-1to-intel-graphics-3483084",
+  "https://www.dealabs.com/bons-plans/achat-groupe-denergie-prix-bloques-hors-taxes-fixes-pendant-2-ans-et-60-eur-par-energie-souscrite-octopus-energy-3483080",
+  "https://nl.pepper.com/kortingscode/shoeby-party-coupon-tot-wel-40-431864",
+  "https://www.hotukdeals.com/deals/harbour-housewares-2-x-15m-retractable-dual-cord-washing-line-grey-heavy-duty-wall-mounted-sb-rinkit-ltd-fba-5061447",
+  "https://www.hotukdeals.com/deals/clive-barkers-hellraiser-revival-pcsteam-5061446",
+  "https://www.hotukdeals.com/deals/nike-mens-air-max-alpha-trainer-6-training-shoes-grey-with-code-5061445",
+  "https://www.hotukdeals.com/deals/garnier-vitamin-c-skincare-gift-set-for-women-daily-brightening-set-5061444",
+  "https://www.hotukdeals.com/deals/crime-thriller-mike-slavin-spike35-kills-and-smiling-book-1-kindle-edition-5061443",
+  "https://www.hotukdeals.com/deals/star-led-candles-centrepiece-free-cc-5061442"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796922640.770864,
-  "ebay": 1796923678.270729
+  "geizhals": 1796924609.3282669,
+  "ebay": 1796924609.3282669
  },
  "ebay_seen": {
   "187110721591": 139.1,
