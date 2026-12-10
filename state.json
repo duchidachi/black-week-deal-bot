@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/oral-b-pro-series-1-cepillo-de-dientes-electrico-1-cabezal-rosa-con-mango-recargable-y-1-recambio-temporizador-y-sensor-de-presion-2109327",
-  "https://www.chollometro.com/ofertas/x-2-botes-moussel-gel-de-ducha-classique-original-formato-familiar-la-unidad-sale-a-310-e-x-2-de-900ml-2109326",
-  "https://www.chollometro.com/ofertas/mars-gaming-ml-visionii240-refrigeracion-liquida-aio-500w-tdp-pantalla-ips-28-360o-bomba-4a-gen-opti-chamber-con-base-de-cobre-2109324",
-  "https://www.chollometro.com/ofertas/cargador-de-bateria-insta360-fast-charge-hub-para-camara-x4-2109323",
-  "https://www.chollometro.com/ofertas/moft-soporte-cartera-localizable-con-apple-find-my-tarjetero-para-movil-2109322",
-  "https://www.hotukdeals.com/deals/tapo-td21-smart-battery-2k-video-doorbell-ring-chime-included-no-monthly-fee-160-dfov-ultra-wide-ip65-colour-night-vision-wcode-5060362",
-  "https://www.hotukdeals.com/deals/nike-mens-react-vision-runners-5060361",
-  "https://www.preisjaeger.at/deals/asics-outlet-2-produkte-kaufen-und-20-rabatt-auf-den-gesamten-warenkorb-erhalten-payback-punkte-sammeln-uber-de-374203",
-  "https://www.preisjaeger.at/deals/werckmann-werkzeugkoffer-95-teilig-wochenangebot-at-action-374202",
-  "https://www.dealabs.com/bons-plans/folrence-sur-nintendo-switch-dematerialise-3482054",
-  "https://www.dealabs.com/bons-plans/3-jours-au-portugal-dans-un-hotel-4-tout-compris-croisiere-sur-le-douro-et-vols-ar-directs-inclus-a-partir-de-179eur-pp-3482055",
-  "https://www.chollometro.com/ofertas/pepsi-zero-lima-2109330",
-  "https://www.chollometro.com/ofertas/freidora-de-aire-jocel-b2b-jfr011756-1450-w-5-l-plata-2109332",
   "https://www.chollometro.com/ofertas/pack-2-regletas-6-enchufes-schuko-1m-2109331",
   "https://www.chollometro.com/ofertas/ryzen-7-7800x3d-2109333",
   "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/barbacoa-de-carbon-vegetal-con-ventilacion-activa-2109893",
   "https://www.chollometro.com/ofertas/fossil-reloj-de-cuarzo-de-acero-2109892",
   "https://www.hotukdeals.com/deals/newcastle-united-adults-christmas-jumper-5060743",
-  "https://www.hotukdeals.com/deals/3-pairs-mens-non-elastic-diabetic-socks-easy-grip-loose-soft-top-size-6-11-5060742"
+  "https://www.hotukdeals.com/deals/3-pairs-mens-non-elastic-diabetic-socks-easy-grip-loose-soft-top-size-6-11-5060742",
+  "https://www.mydealz.de/deals/hogwarts-legacy-digitale-deluxe-edition-2892608",
+  "https://www.preisjaeger.at/deals/xiaomi-redmi-pad-2-11-in-graphite-gray-2568gb-mit-klarna-zahlung-374184",
+  "https://www.dealabs.com/bons-plans/lindt-boite-champs-elysees-edition-or-assortiment-de-chocolats-au-lait-noirs-et-blancs-pralines-croustillants-et-onctueux-468g-3482429",
+  "https://www.dealabs.com/bons-plans/athlon-tools-10x-boite-de-rangement-plastique-5l-couvercle-clips-empilable-3482428",
+  "https://www.dealabs.com/bons-plans/boule-de-noel-toblerone-3482427",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-pose-libre-candy-cf-6b4f0w-3482426",
+  "https://www.dealabs.com/bons-plans/chaussure-de-running-nike-pegasus-42-gore-tex-2-coloris-du-385-au-495-3482425",
+  "https://www.hotukdeals.com/deals/ps15-bonus-on-ps80-spend-at-charles-tyritt-whisky-exchange-the-fragrance-shop-jd-sports-wickes-goldsmiths-and-buy-a-gift-5060749",
+  "https://www.hotukdeals.com/deals/ps15-bonus-on-ps70-spend-at-new-look-first-1500-opt-ins-5060748",
+  "https://www.hotukdeals.com/deals/ps15-bonus-on-ps60-spend-at-sephora-first-1500-opt-ins-5060747",
+  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps60-spend-at-asda-groceries-first-4000-opt-ins-5060746",
+  "https://www.hotukdeals.com/deals/ps15-bonus-on-ps60-spend-at-sephora-5060745",
+  "https://www.hotukdeals.com/deals/duracell-optimum-aa-batteries-20-pack-5060744"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796860073.3705814,
-  "ebay": 1796860073.3705814
+  "ebay": 1796861000.0499625
  },
  "ebay_seen": {
   "187110721591": 139.1,
