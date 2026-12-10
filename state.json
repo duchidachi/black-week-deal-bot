@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T19:23:05+00:00"
+   "checked": "2026-12-10T19:56:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T19:24:07+00:00"
+   "checked": "2026-12-10T19:56:12+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T19:23:29+00:00"
+   "checked": "2026-12-10T19:57:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T19:23:49+00:00"
+   "checked": "2026-12-10T19:57:27+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T19:24:33+00:00"
+   "checked": "2026-12-10T19:56:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T19:23:18+00:00"
+   "checked": "2026-12-10T19:56:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T19:24:50+00:00"
+   "checked": "2026-12-10T19:56:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/selection-de-velos-pinarello-bmc-trek-et-cube-en-promotion-3482820",
-  "https://www.dealabs.com/bons-plans/lit-banquette-ikea-brimnes-structure-blanc-80x200cm-3482818",
-  "https://www.dealabs.com/bons-plans/barre-de-son-sonos-arc-ultra-avec-dolby-atmos-et-controle-vocal-son-surround-91-3482819",
-  "https://www.dealabs.com/bons-plans/boite-de-chocolats-celebrations-assortiment-de-mini-barres-chocolatees-550g-1453eurkg-3482817",
-  "https://www.dealabs.com/bons-plans/liseuse-numerique-kobo-by-fnac-clara-bw-6-16-go-noir-3482816",
-  "https://www.chollometro.com/ofertas/nike-sportswear-air-force-1-gore-tex-vibram-zapatillas-off-noirblackspeed-yellow-2110465",
-  "https://www.chollometro.com/ofertas/placa-de-induccion-amica-pih6540phtuln-30-592-cm-4-zonas-37-kw-negra-2110463",
-  "https://www.chollometro.com/ofertas/reebok-court-advance-surge-zapatillas-mujer-2110461",
-  "https://www.chollometro.com/ofertas/adidas-galaxy-8-2110472",
-  "https://www.chollometro.com/ofertas/steelcase-gesture-2110470",
   "https://www.chollometro.com/ofertas/hpe-proliant-dl20-gen11-external-ocp-cable-kit-2110459",
   "https://www.chollometro.com/ofertas/superior-juego-de-6-toallas-de-bano-coral-2110468",
   "https://www.chollometro.com/ofertas/amazon-sin-azucar-bebida-de-almendra-6-x-1l-2110466",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/adidas-adilette-aqua-unisex-slides-7uk-5061553",
   "https://www.hotukdeals.com/deals/dan-walsh-keeping-christmas-a-novel-kindle-edition-5061552",
   "https://www.hotukdeals.com/deals/quinn-bed-cream-and-black-double-ps6499-king-ps7499-5061551",
-  "https://www.hotukdeals.com/deals/reebok-mens-3-pack-trunks-size-s-xl-size-l-ps982-5061549"
+  "https://www.hotukdeals.com/deals/reebok-mens-3-pack-trunks-size-s-xl-size-l-ps982-5061549",
+  "https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047",
+  "https://www.dealabs.com/bons-plans/sidamo-tronconneuse-a-metaux-o350mm-star-mca-350-3483179",
+  "https://www.dealabs.com/bons-plans/billet-de-train-tgv-lyria-de-paris-gare-de-lyon-vers-geneve-des-3023eur-plusieurs-dates-ex-13-janvier-2027-3483178",
+  "https://nl.pepper.com/aanbiedingen/razer-huntsman-v3-pro-mini-toetsenbord-wit-431893",
+  "https://www.hotukdeals.com/deals/lego-star-wars-siege-of-mandalore-battle-pack-75449-free-cc-5061567",
+  "https://www.hotukdeals.com/deals/under-armour-womens-surge-5-sneakers-black-5061566",
+  "https://www.hotukdeals.com/deals/nike-mens-downshifter-14-cushioned-mesh-road-running-shoes-blue-5061565",
+  "https://www.hotukdeals.com/deals/bsides-london-2026-5061564",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-slim-fit-short-sleeved-100-cotton-printed-shirt-xs-5061563",
+  "https://www.hotukdeals.com/deals/homedics-essentials-analyser-bathroom-free-cc-5061562"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796930568.6646838,
-  "ebay": 1796931622.3512547
+  "geizhals": 1796932548.1160445,
+  "ebay": 1796932548.1160445
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1974,7 +1974,8 @@
   "https://www.mydealz.de/deals/sammlung-deutscher-kleinroster-regionale-online-angebote-z-b-25-auf-wildkaffee-weitere-1-kg-kaffees-ohne-versandkosten-2883256",
   "https://www.mydealz.de/deals/hd-filme-gratis-als-stream-gratis-videobuster-4-einzelne-codes-fur-10-filme-2893026",
   "https://www.mydealz.de/deals/specialized-tarmac-sl8-expert-carbon-rennrad-ultegra-di2-carbon-lrs-38-72kg-2025-mit-newsletter-3553-eur-2874391",
-  "https://www.mydealz.de/deals/rv-there-yet-467eur-witziges-koop-adventure-steam-2847067"
+  "https://www.mydealz.de/deals/rv-there-yet-467eur-witziges-koop-adventure-steam-2847067",
+  "https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047"
  ],
  "geizhals": {}
 }
