@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796869366.5019782,
-  "ebay": 1796870288.5363712
+  "geizhals": 1796871210.2785733,
+  "ebay": 1796871210.2785733
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1957,8 +1957,8 @@
   "https://www.mydealz.de/deals/bauhaus-designklassiker-wagenfeld-wg-24-mit-klarglasfuss-von-tecnolumen-einmalig-auf-der-expo-real-2026-eingesetzt-wohn-design-2852370"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1796871114.5938628,
+  "blocks": 2,
+  "pause_until": 1796878410.6947107,
   "blocked_since": 1796867514.5938644
  }
 }
