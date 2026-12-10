@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lacoste-reloj-con-movimiento-de-cuarzo-de-tres-manecillas-para-hombre-2109366",
-  "https://www.hotukdeals.com/deals/easy-peelers-600g-better-than-half-price-nectar-price-sainsburys-5060404",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-slim-fit-cotton-pique-polo-shirt-bright-emerald-green-large-5060403",
   "https://www.hotukdeals.com/deals/mario-kart-racing-set-5060402",
   "https://www.hotukdeals.com/deals/lego-star-wars-offworld-sandcrawler-and-mudhorn-wgrogu-5-minifigures-75453-with-voucher-5060401",
@@ -1558,7 +1556,9 @@
   "https://www.preisjaeger.at/deals/wondering-heart-und-pinlody-midnight-gold-pc-gratis-im-epic-games-store-bis-zum-bis-zum-09012027-374219",
   "https://www.dealabs.com/bons-plans/stellar-blade-complete-edition-sur-nintendo-switch-2-3482467",
   "https://www.mydealz.de/deals/aerosmith-greatest-hits-limited-edition-vinyl-prime-2892638",
-  "https://www.hotukdeals.com/deals/swan-14-piece-pan-and-tool-set-black-5-year-warranty-5060800"
+  "https://www.hotukdeals.com/deals/swan-14-piece-pan-and-tool-set-black-5-year-warranty-5060800",
+  "https://www.mydealz.de/deals/dj-dado-x-files-maxi-single-cd-2892639",
+  "https://www.hotukdeals.com/deals/mcvities-jaffa-cakes-original-jaffa-4-x-43-g-amazon-fresh-selected-locations-5060801"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796871210.2785733,
-  "ebay": 1796872133.358902
+  "geizhals": 1796873056.4551601,
+  "ebay": 1796873056.4551601
  },
  "ebay_seen": {
   "187110721591": 139.1,
