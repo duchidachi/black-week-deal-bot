@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T17:43:53+00:00"
+   "checked": "2026-12-10T18:17:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T17:43:40+00:00"
+   "checked": "2026-12-10T18:18:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T17:44:42+00:00"
+   "checked": "2026-12-10T18:17:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,52 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T17:44:28+00:00"
+   "checked": "2026-12-10T18:17:44+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T17:45:14+00:00"
+   "checked": "2026-12-10T18:18:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T17:45:01+00:00"
+   "checked": "2026-12-10T18:16:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T17:45:29+00:00"
+   "checked": "2026-12-10T18:16:59+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/chaussures-running-asics-gel-cumulus-28-3482746",
-  "https://www.dealabs.com/codes-promo/10eur-de-reduction-des-60eur-dachat-sur-une-selection-de-jeux-et-jouets-lego-3482745",
-  "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m2-pcie-40-hdmi-21-dp-y-vga-2110342",
-  "https://www.chollometro.com/ofertas/adidas-terrex-trailm-ld99-tallas-38-387-393-40-413-2110341",
-  "https://www.chollometro.com/ofertas/little-live-pets-mama-surprise-diferentes-variantes-2110339",
-  "https://www.chollometro.com/ofertas/trust-regleta-de-6-tomas-con-proteccion-de-sobretensiones-negro-ladron-con-6-enchufes-protegidas-2110340",
-  "https://www.hotukdeals.com/deals/bundaberg-blood-orange-250ml-can-home-bargains-5061085",
-  "https://www.hotukdeals.com/deals/2x4l-castrol-edge-5w-30-ll-advanced-full-synthetic-engine-oil-8-litre-with-code-by-castrol-official-store-uk-mainland-5061084",
-  "https://www.hotukdeals.com/deals/babyliss-smooth-pro-hair-straighteners-5061083",
-  "https://www.hotukdeals.com/deals/silentnight-airmax-mattress-topper-8cm-deep-double-bed-135x190cm-5061082",
-  "https://www.hotukdeals.com/deals/usb-c-plug-anker-100w-gan-usb-c-charger-736-charger-nano-ii-100w-3-port-charger-using-2-codes-refurbished-5061081",
-  "https://www.hotukdeals.com/deals/ps288-with-code-soundcore-life-q30-white-refurb-anker-ebay-store-5061080",
-  "https://www.hotukdeals.com/deals/ansmann-aa-batteries-pack-of-4-long-lasting-alkaline-5061078",
-  "https://www.mydealz.de/deals/call-of-duty-wwii-gold-edition-2892830",
-  "https://www.dealabs.com/bons-plans/coffret-douilles-facom-r2nano-6-pans-metriques-et-embouts-38-pieces-14-3482753",
-  "https://www.dealabs.com/bons-plans/novablast-6-chaussure-de-running-sur-route-3482752",
-  "https://www.dealabs.com/bons-plans/baseus-spacemate-rd1-mini-10-en-1-docking-station-2-moniteurs-pour-windows-3482751",
-  "https://www.dealabs.com/codes-promo/8eur-de-reduction-pass-marathon-dune-adulte-3482733",
-  "https://www.dealabs.com/bons-plans/adaptateur-playstation-vr2-pour-pc-3482750",
-  "https://www.dealabs.com/bons-plans/panier-linge-songmics-150l-3-compartiments-couvercle-doublures-amovibles-cadre-en-bambou-60x-385-x705-cm-3482736",
-  "https://www.chollometro.com/ofertas/dell-16-portatil-intel-core-5-120u-16gb-ram-512gb-ssd-2110343",
   "https://www.chollometro.com/ofertas/remnant-ii-ultimate-edition-steam-2110344",
   "https://www.hotukdeals.com/deals/soundcore-space-one-pro-by-anker-adaptive-active-noise-cancelling-headphones-refurbished-5061093",
   "https://www.hotukdeals.com/deals/snailax-heated-foot-massager-shiatsu-deep-kneading-compression-with-voucher-remote-sold-by-snailax-fba-5061092",
@@ -1558,7 +1537,28 @@
   "https://www.chollometro.com/ofertas/mosasaurus-de-jurassic-world-mattel-en-fnac-2110862",
   "https://www.hotukdeals.com/deals/butterball-turkey-crown-2-3kgs-ps10-at-heron-foods-5061468",
   "https://www.hotukdeals.com/deals/netac-512gb-micro-sd-memory-card-uhs-i-c10-u3-a1-v30-sold-by-netac-official-store-fba-5061467",
-  "https://www.hotukdeals.com/deals/pc-steam-assassins-creed-valhalla-or-complete-edition-ps1169-pegi-18-5061466"
+  "https://www.hotukdeals.com/deals/pc-steam-assassins-creed-valhalla-or-complete-edition-ps1169-pegi-18-5061466",
+  "https://www.mydealz.de/deals/smart-wallet-tracker-karte-aufladbar-sehr-dunn-extrem-lange-akkulaufzeit-apple-oder-android-2893105",
+  "https://www.mydealz.de/deals/specialized-tarmac-sl8-expert-carbon-rennrad-ultegra-di2-carbon-lrs-38-72kg-2025-mit-newsletter-3553-eur-2874391",
+  "https://www.mydealz.de/deals/mit-geschenkgutscheinen-bei-topcashback-980-2893104",
+  "https://www.mydealz.de/deals/telekom-netz-congstar-nintendo-switch-2-allnet-flat-m-250gb-5g-25eurmonat-995eur-zuzahlung-keine-anschlussgebuhr-2893103",
+  "https://www.mydealz.de/deals/primemediamarkt-toten-hosen-die-ballast-der-republik-re-issue-2022-vinyl-album-im-klappcover-vinyl-lp-2893102",
+  "https://www.dealabs.com/bons-plans/nuit-dans-un-palais-historique-en-pologne-avec-spa-jacuzzi-sauna-et-petit-dejeuner-des-61eurpersonne-3483112",
+  "https://www.dealabs.com/bons-plans/bioshock-legacy-edition-sur-pc-3483111",
+  "https://www.dealabs.com/codes-promo/nouveaux-clients-15eur-de-reduction-des-75eur-dachat-3483110",
+  "https://www.dealabs.com/bons-plans/lego-playstation-72306-3483108",
+  "https://www.chollometro.com/ofertas/reloj-shaghafi-buena-opcion-como-primer-reloj-de-estilo-adulto-2110929",
+  "https://www.chollometro.com/ofertas/hugo-boss-bottled-beyond-eau-de-parfum-para-hombre-50-ml-2110928",
+  "https://www.chollometro.com/ofertas/timex-hombre-cronografo-cuarzo-reloj-q-timex-continental-2110927",
+  "https://www.chollometro.com/ofertas/orient-bambino-ra-ak0705r30b-automatico-japones-con-esfera-burdeos-2110926",
+  "https://www.chollometro.com/ofertas/10-descuento-en-cenas-con-tu-carne-universitario-en-muerde-la-pasta-2110918",
+  "https://www.chollometro.com/ofertas/free-to-play-2064006",
+  "https://www.chollometro.com/ofertas/pioneer-unidad-oculta-navegacion-gps-avic-f260-2-2110906",
+  "https://www.chollometro.com/ofertas/afeitadora-braun-afeitadora-electrica-series-9-pro-9600s-pro-sensoadapt-60-minutos-autonomia-afeitado-en-seco-y-en-mojado-negro-2110920",
+  "https://nl.pepper.com/aanbiedingen/villeroy-boch-s-bestekset-30-delig-taupe-431869",
+  "https://nl.pepper.com/aanbiedingen/999-games-clever-431868",
+  "https://www.hotukdeals.com/deals/adidas-terrex-eastrail-3-shoes-size-65-only-at-this-price-5061470",
+  "https://www.hotukdeals.com/deals/x2-dewalt-xr-18v-battery-40ah-5061469"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796924609.3282669,
-  "ebay": 1796925658.34347
+  "geizhals": 1796926587.2773795,
+  "ebay": 1796926587.2773795
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1972,7 +1972,8 @@
   "https://www.mydealz.de/deals/11-tage-10un-turkei-side-inkl-fluge-transfer-neueroffnung-5-hotel-all-inclusive-ultra-ab-796eur-pp-2865574",
   "https://www.mydealz.de/deals/khao-lak-mai-khao-lak-beach-resort-spa-7-27-nachte-suite-inkl-halbpension-freigetranke-2-massagen-ab-619-eur-fur-2-bis-okt-27-2853816",
   "https://www.mydealz.de/deals/sammlung-deutscher-kleinroster-regionale-online-angebote-z-b-25-auf-wildkaffee-weitere-1-kg-kaffees-ohne-versandkosten-2883256",
-  "https://www.mydealz.de/deals/hd-filme-gratis-als-stream-gratis-videobuster-4-einzelne-codes-fur-10-filme-2893026"
+  "https://www.mydealz.de/deals/hd-filme-gratis-als-stream-gratis-videobuster-4-einzelne-codes-fur-10-filme-2893026",
+  "https://www.mydealz.de/deals/specialized-tarmac-sl8-expert-carbon-rennrad-ultegra-di2-carbon-lrs-38-72kg-2025-mit-newsletter-3553-eur-2874391"
  ],
  "geizhals": {}
 }
