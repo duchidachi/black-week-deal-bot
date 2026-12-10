@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tekken-8-ps5-5061245",
-  "https://www.mydealz.de/deals/gaming-pc-rx-9060-xt-16gb-r5-5500-16gb-ddr4-250gb-ssd-4tb-hdd-a520m-550w-rgb-gehause-win11-home-64bit-rgb-luku-2892932",
-  "https://www.mydealz.de/deals/lokal-marl-vest-puttkultur-2027-super-early-bird-3-abende-comedy-80er90er-live-clubbing-ab-8-eur-2892930",
-  "https://www.dealabs.com/bons-plans/en-magasin-decathlon-herblay-15eur-offerts-en-carte-cadeaux-46-ans-et-parrainage-66-ans-et-3482866",
-  "https://www.dealabs.com/bons-plans/lot-de-2-vannes-deau-connectees-sonoff-swv-zigbee-30-arrosage-automatique-programmable-suivi-de-consommation-ip55-piles-aa-3482876",
-  "https://www.dealabs.com/bons-plans/nothing-ear-a-bluetooth-3482875",
-  "https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-gt-7-pro-46-mm-amoled-147-gps-double-frequence-titane-ecg-5-atm-jusqua-21-jours-dautonomie-3482874",
-  "https://www.chollometro.com/ofertas/canon-eos-r50-v-cuerpo-de-camara-2110582",
-  "https://www.chollometro.com/ofertas/mentos-menta-caramelos-masticables-pack-20-uds-2110580",
-  "https://www.chollometro.com/ofertas/cafetera-superautomatica-con-sistema-de-leche-20-bares-7-bebidas-15-niveles-de-molido-deposito-de-agua-de-15l-2110579",
   "https://www.chollometro.com/ofertas/stanley-grapadora-tipo-martillo-para-grapa-tipo-g-trabajo-pesado-peso-de-golpe-optimo-mango-ergonomico-construccion-metalica-robusta-2110576",
   "https://www.chollometro.com/ofertas/amazon-basics-bolsas-de-vacio-con-cremallera-para-almacenamiento-6-uds-2-extragrandes-2-grandes-2-medianas-2110572",
   "https://nl.pepper.com/aanbiedingen/dell-pro-premium-draadloze-anc-headset-431809",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/bobux-infant-shoes-5061638",
   "https://www.hotukdeals.com/deals/einhell-power-x-change-25ah-cordless-combi-drill-18v7049404-5061637",
   "https://www.hotukdeals.com/deals/beldray-10l-dehunidifier-5061636",
-  "https://www.hotukdeals.com/deals/super-meat-boy-pcgog-5061635"
+  "https://www.hotukdeals.com/deals/super-meat-boy-pcgog-5061635",
+  "https://www.preisjaeger.at/deals/prime-aidea-mikrofasertucher-50-stuck-30-x-30-cm-blau-streifenfrei-fusselfrei-waschbar-374254",
+  "https://www.preisjaeger.at/deals/audible-3-monate-fur-je-099eur-15eur-audible-guthaben-372641",
+  "https://www.dealabs.com/bons-plans/winmau-blade-6-dual-core-cible-de-flechettes-professionnelle-3483221",
+  "https://www.chollometro.com/ofertas/shark-casco-moto-integral-aeron-gp-fim-racing-1-replica-raul-fernandez-blue-white-bbw-s-talla-xs-600eur-2111162",
+  "https://www.chollometro.com/ofertas/silberthal-sartenes-acero-inoxidable-20-24-28-cm-sin-antiadherente-1810-2111161",
+  "https://www.chollometro.com/ofertas/enrutador-portatil-keenetic-kn-5110-01-eu-sim-wi-fi-6-bateria-3000mah-banda-unica-24ghz-2111160",
+  "https://nl.pepper.com/aanbiedingen/httpswwwnintendocomnl-nlgamesnintendo-switch-download-softwareaaa-games-ultimate-collection-3004220html-431903",
+  "https://www.hotukdeals.com/deals/einhell-tc-sd-cordless-screwdriver-36v8770600-free-cc-5061641",
+  "https://www.hotukdeals.com/deals/ninja-foodi-dual-zone-air-fryer-5061640",
+  "https://www.hotukdeals.com/deals/ivor-the-engine-the-colour-series-restored-dvd-5061639"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796936497.1291375,
-  "ebay": 1796936497.1291375
+  "ebay": 1796937544.5719965
  },
  "ebay_seen": {
   "187110721591": 139.1,
