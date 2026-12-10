@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/stellar-blade-complete-edition-sur-nintendo-switch-2-3482173",
-  "https://www.dealabs.com/bons-plans/rowenta-compact-power-chauffage-dappoint-chauffe-rapide-so2212-3482167",
-  "https://www.dealabs.com/bons-plans/menu-colonel-a-5eur-avec-coupon-3482161",
-  "https://www.chollometro.com/ofertas/harry-potter-wizarding-world-pequena-bandeja-decorativa-gryffindor-9-cm-con-caja-de-regalo-2109462",
-  "https://www.chollometro.com/ofertas/acme-united-microban-14756-soporte-para-tijeras-color-azul-rosa-amarillo-y-naranja-2109463",
-  "https://nl.pepper.com/aanbiedingen/myriades-bordspel-431650",
-  "https://www.hotukdeals.com/deals/border-classic-sharing-pack-biscuits-400g-clubcard-price-5060462",
-  "https://www.hotukdeals.com/deals/lego-architecture-tower-bridge-21067-5060461",
-  "https://www.hotukdeals.com/deals/dell-xps-14-laptop-intel-core-ultra-7-255h-nvidia-geforce-rtx-4050-512gb-ssd-32gb-ram-145-32k-120hz-oled-refurbished-grade-a-5060460",
-  "https://www.hotukdeals.com/deals/beard-grooming-kit-for-men-10-in-1-gifts-for-men-care-beard-oil-shampoo-5060459",
-  "https://www.hotukdeals.com/deals/dji-neo-12mp-camera-drone-2-year-guarantee-ps9499-w-signup-code-free-cc-5060458",
-  "https://www.hotukdeals.com/deals/lego-festive-gingerbread-house-40809-5060457",
   "https://www.mydealz.de/deals/mazda-cx-6e-takumi-258ps-78kwh-484km-195kw-dc-panorama-warmepumpe-forderfahig-sofort-verfugbar-dt-neufahrzeug-2892399",
   "https://www.mydealz.de/deals/comdirect-250eur-pramie-kostenloses-girokonto-eroffnen-2892396",
   "https://www.mydealz.de/deals/lokal-preisfehler-stardrink-cola-fur-25-cent-pfand-bei-netto-2892398",
@@ -1558,7 +1546,19 @@
   "https://nl.pepper.com/aanbiedingen/wondering-heart-gratis-voor-pc-in-de-epic-games-store-431712",
   "https://nl.pepper.com/aanbiedingen/wondering-heart-gratis-voor-pc-in-de-epic-games-store-431711",
   "https://www.hotukdeals.com/deals/star-wars-zero-company-deluxe-edition-ps4019-xbox-series-xs-xbox-one-pc-5060855",
-  "https://www.hotukdeals.com/deals/parkside-25l-wet-dry-vacuum-cleaner-5060854"
+  "https://www.hotukdeals.com/deals/parkside-25l-wet-dry-vacuum-cleaner-5060854",
+  "https://www.mydealz.de/deals/aliexpress-anker-solix-solarbank-2-e1600-ac-speicher-1600-wh-lifepo4-800-w-ac-ac-kopplung-mit-code-klarna-2892681",
+  "https://www.mydealz.de/deals/norauto-bermude-500-dachbox-anthrazit-524-l-2892677",
+  "https://www.dealabs.com/bons-plans/legendes-pokemon-z-a-sur-nintendo-switch-2-edition-via-26eur-sur-la-carte-selection-de-magasins-3482516",
+  "https://www.dealabs.com/bons-plans/ordinateur-portable-ninkear-a15-156-pouces-ecran-fhd-ips-amd-ryzen-5-5500u-16go-ram-512go-ssd-via-scalapay-3482515",
+  "https://www.dealabs.com/bons-plans/crepiere-electrique-krampouz-billig-cebpa3ao-35-cm-2-500-w-3482510",
+  "https://www.dealabs.com/bons-plans/15-de-reduction-sur-les-trains-entre-paris-lyon-marseille-sncf-et-trenitalia-3482513",
+  "https://www.chollometro.com/ofertas/final-fantasy-vii-remake-intergrade-digital-deluxe-edition-pc-por-1399-eur-en-microsoft-store-2110034",
+  "https://www.chollometro.com/ofertas/pina-2110033",
+  "https://www.chollometro.com/ofertas/sneakers-nike-metcon-10-foam-cushlon-tallas-365-405-42-2110032",
+  "https://www.chollometro.com/ofertas/reloj-timex-expedition-north-freedive-tw2v40300-carga-solar-caja-46mm-2110031",
+  "https://www.hotukdeals.com/deals/medicube-pdrn-pink-peptide-ampoule-sheet-mask-23ml-x-6ea-5060857",
+  "https://www.hotukdeals.com/deals/sabatier-edgekeeper-stainless-steel-self-sharpening-utility-knife-115cm-5060856"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796884194.7977715,
-  "ebay": 1796884194.7977715
+  "ebay": 1796885117.6205292
  },
  "ebay_seen": {
   "187110721591": 139.1,
