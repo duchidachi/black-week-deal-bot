@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/gorogoa-sur-nintendo-switch-dematerialise-3482075",
-  "https://www.chollometro.com/ofertas/amazon-essentials-chaqueta-acolchada-con-capucha-ligera-e-impermeable-mujer-tallas-xs-y-m-2109346",
-  "https://www.chollometro.com/ofertas/asus-all-in-one-chollete-2109349",
-  "https://www.chollometro.com/ofertas/new-balance-zapatillas-running-fresh-foam-680-v9-negro-y-blanco-2109351",
   "https://www.chollometro.com/ofertas/anker-eufy-window-camera-e10-pack-de-2-2109350",
   "https://www.hotukdeals.com/deals/orgbro-z3-label-maker-bluetooth-thermal-2-3-inch-label-printer-silverred-1-roll-labels-50-off-labels-in-post-sb-organizing-brofba-5060392",
   "https://www.hotukdeals.com/deals/return-flights-london-stansted-to-palermo-28-jan-6-feb-2027-9-nights-non-stop-ryanair-5060391",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/free-ps325-sandwichgift-cardfrom-ms-by-o2-priority-5060774",
   "https://www.hotukdeals.com/deals/silvercrest-fabric-shaver-5060773",
   "https://www.hotukdeals.com/deals/skechers-womens-retro-rush-trainer-size-4-uk-other-sizesstyles-also-available-5060772",
-  "https://www.hotukdeals.com/deals/7-nts-2-adults-2-kids-all-inclusive-may-half-term-5-star-family-suite-jamaica-free-watersports-ps1119pp-incl-tui-direct-manchester-flights-5060771"
+  "https://www.hotukdeals.com/deals/7-nts-2-adults-2-kids-all-inclusive-may-half-term-5-star-family-suite-jamaica-free-watersports-ps1119pp-incl-tui-direct-manchester-flights-5060771",
+  "https://www.hotukdeals.com/deals/tronic-fan-heater-blackwhite-5060778",
+  "https://www.hotukdeals.com/deals/livarno-toilet-night-light-5060777",
+  "https://www.hotukdeals.com/deals/diet-coke-caffeine-free-soft-drink-cans-24-x-330ml-wvoucher-5060776",
+  "https://www.hotukdeals.com/deals/livarno-shower-riser-set-5060775"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796861950.8239672,
-  "ebay": 1796862876.0458753
+  "geizhals": 1796863800.7106338,
+  "ebay": 1796863800.7106338
  },
  "ebay_seen": {
   "187110721591": 139.1,
