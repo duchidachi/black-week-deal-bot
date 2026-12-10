@@ -13,7 +13,7 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-09T22:12:51+00:00"
+   "checked": "2026-12-10T01:51:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796865651.3208966,
-  "ebay": 1796866577.5183697
+  "geizhals": 1796867502.5607793,
+  "ebay": 1796867502.5607793
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1957,8 +1957,8 @@
   "https://www.mydealz.de/deals/bauhaus-designklassiker-wagenfeld-wg-24-mit-klarglasfuss-von-tecnolumen-einmalig-auf-der-expo-real-2026-eingesetzt-wohn-design-2852370"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1796867274.2331774,
-  "blocked_since": 1796856341.9751077
+  "blocks": 1,
+  "pause_until": 1796871114.5938628,
+  "blocked_since": 1796867514.5938644
  }
 }
