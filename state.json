@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T12:47:50+00:00"
+   "checked": "2026-12-10T13:21:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T12:47:37+00:00"
+   "checked": "2026-12-10T13:19:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T12:47:10+00:00"
+   "checked": "2026-12-10T13:20:14+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T12:48:17+00:00"
+   "checked": "2026-12-10T13:20:43+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T12:48:34+00:00"
+   "checked": "2026-12-10T13:19:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T12:47:23+00:00"
+   "checked": "2026-12-10T13:21:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T12:46:51+00:00"
+   "checked": "2026-12-10T13:20:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bioshock-the-collection-666eur-swe-749eur-de-3-spiele-dlcs-xbox-one-xbox-series-xs-xbox-store-2892679",
-  "https://www.dealabs.com/bons-plans/metro-saga-bundle-sur-xbox-one-et-series-store-islande-dematerialise-599eur-sur-le-store-france-3482512",
-  "https://www.dealabs.com/bons-plans/oral-b-brossettes-de-rechange-pro-cross-action-lot-de-10-noires-filaments-pour-eliminer-la-plaque-dentaire-3482504",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-force-1-couleur-noire-ou-grise-tailles-385-au-485-3482511",
-  "https://www.chollometro.com/ofertas/skechers-go-run-consistent-20-silve-zapatillashombre-2110029",
-  "https://www.chollometro.com/ofertas/amazon-basics-perchas-de-terciopelo-para-trajes-paquete-de-30-plateadomarfil-2110030",
-  "https://www.chollometro.com/ofertas/zapatillas-nike-court-lite-4-tallas-de-la-385-a-la-485-en-3-colores-2110028",
-  "https://www.chollometro.com/ofertas/sneakers-nike-pegasus-41-reactx-tallas-355-36-365-2110027",
-  "https://nl.pepper.com/aanbiedingen/wondering-heart-gratis-voor-pc-in-de-epic-games-store-431712",
-  "https://nl.pepper.com/aanbiedingen/wondering-heart-gratis-voor-pc-in-de-epic-games-store-431711",
-  "https://www.hotukdeals.com/deals/star-wars-zero-company-deluxe-edition-ps4019-xbox-series-xs-xbox-one-pc-5060855",
-  "https://www.hotukdeals.com/deals/parkside-25l-wet-dry-vacuum-cleaner-5060854",
   "https://www.mydealz.de/deals/aliexpress-anker-solix-solarbank-2-e1600-ac-speicher-1600-wh-lifepo4-800-w-ac-ac-kopplung-mit-code-klarna-2892681",
   "https://www.mydealz.de/deals/norauto-bermude-500-dachbox-anthrazit-524-l-2892677",
   "https://www.dealabs.com/bons-plans/legendes-pokemon-z-a-sur-nintendo-switch-2-edition-via-26eur-sur-la-carte-selection-de-magasins-3482516",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/luke-littler-dartboard-set-2-sets-of-darts-2-year-warranty-5061244",
   "https://www.hotukdeals.com/deals/pc-epic-games-warhammer-40000-space-marine-master-crafted-edition-free-to-keep-with-amazon-prime-at-amazon-luna-uk-5061243",
   "https://www.hotukdeals.com/deals/majority-bowfell-halo-51-soundbar-with-wired-subwoofer-dolby-audio-bluetooth-53-230w-surround-sound-system-for-tv-with-rear-speakers-5061242",
-  "https://www.hotukdeals.com/deals/exceptional-by-asda-wyke-farms-somerset-extra-mature-cheddar-cheese-300g-5061241"
+  "https://www.hotukdeals.com/deals/exceptional-by-asda-wyke-farms-somerset-extra-mature-cheddar-cheese-300g-5061241",
+  "https://www.mydealz.de/deals/fireball-cinnamon-whisky-liqueur-zimt-33-vol-700ml-amazon-prime-2892929",
+  "https://www.preisjaeger.at/deals/prime-aidea-mikrofasertucher-50-stuck-30-x-30-cm-blau-streifenfrei-fusselfrei-waschbar-374254",
+  "https://www.preisjaeger.at/deals/audible-3-monate-fur-je-099eur-15eur-audible-guthaben-372641",
+  "https://www.dealabs.com/bons-plans/ventirad-cooler-master-hyper-212-black-120mm-brackets-lga1700-am5-3482871",
+  "https://www.dealabs.com/bons-plans/mini-pc-gmktec-g3-pro-8gb-ram-256gb-3482868",
+  "https://www.dealabs.com/bons-plans/3-chemises-ou-polo-de-qualite-charles-tyrwhitt-a-99-eur-3482867",
+  "https://www.chollometro.com/ofertas/bebeconfort-rainbow-silla-de-paseo-ligera-6-22-kg-dos-colores-a-elegir-gris-o-verde-2110577",
+  "https://www.chollometro.com/cupones/20-de-descuento-en-envios-inpost-2110575",
+  "https://www.chollometro.com/cupones/3x2-en-productos-seleccionados-disney-store-2110571",
+  "https://www.hotukdeals.com/deals/pilgrims-choice-extra-maturemature-cheddar-cheese-550g-nectar-5061247",
+  "https://www.hotukdeals.com/deals/braun-series-7-all-in-one-trimmer-18-piece-grey-aio7585-grooming-kit-for-men-5061246",
+  "https://www.hotukdeals.com/deals/tekken-8-ps5-5061245"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796906796.5403323,
-  "ebay": 1796907840.3909209
+  "geizhals": 1796908765.8017004,
+  "ebay": 1796908765.8017004
  },
  "ebay_seen": {
   "187110721591": 139.1,
