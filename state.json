@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/pc-fixe-apple-mac-mini-2026-puce-m6-cpu-12coeursgpu-12coeurs-16-go-ram-256-go-ssd-3482077",
-  "https://www.dealabs.com/bons-plans/scotch-fix-ruban-de-montage-double-face-pour-miroirs-1-rouleau-19-mm-x-5-m-sans-outils-supporte-jusqua-5-kg-prevoyez-et-economiser-3482076",
-  "https://www.dealabs.com/bons-plans/autoradio-android-14-gearelec-2-din-lecteur-multimedia-gps-wifi-carplay-pour-volkswagen-skoda-octavia-golf-5-6-touran-passat-polo-jetta-3482074",
-  "https://www.dealabs.com/bons-plans/kentucky-route-zero-tv-edition-sur-nintendo-switch-dematerialise-3482072",
-  "https://www.dealabs.com/bons-plans/sonos-barre-de-son-compacte-beam-gen-2-avec-dolby-atmos-et-controle-vocal-blanc-3482071",
-  "https://www.chollometro.com/ofertas/the-last-caretaker-pc-steam-por-solo-1674eur-en-driffle-2109348",
-  "https://www.hotukdeals.com/deals/hoto-24-in-1-mini-screwdriver-set-magnetic-torx-bit-set-dark-turquoise-sold-by-hoto-tools-fba-5060390",
-  "https://www.hotukdeals.com/deals/the-ordinary-hyaluronic-acid-2-b5-with-ceramides-multi-depth-hydration-serum-for-plumper-smoother-skin-30ml-5060389",
-  "https://www.hotukdeals.com/deals/the-unofficial-history-of-mario-games-book-5060388",
-  "https://www.hotukdeals.com/deals/tommy-hilfiger-womens-como-skinny-fit-jeans-5060387",
-  "https://www.hotukdeals.com/deals/swann-swifi-active-g2b-active-response-personal-safety-alarm-sms-alerts-via-app-free-click-and-collect-5060386",
   "https://www.hotukdeals.com/deals/foldable-slant-push-up-board-for-home-gym-workout-welcome-deal-at-jinhua-jinaolei-fitness-equipment-factory-logo-jinhua-jinaolei-fitness-5060385",
   "https://www.mydealz.de/deals/nintendo-eshop-neon-white-fur-nintendo-switch-metacritic-88-83-jpn-661eur-zaf-703eur-2845203",
   "https://www.mydealz.de/deals/prime-philips-sonicare-series-3100-schallzahnburste-schwarz-rosa-2er-hx407242-2892335",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/batman-return-to-arkham-xbox-one-series-xs-5060767",
   "https://www.hotukdeals.com/deals/resident-evil-requiem-pcsteam-5060764",
   "https://www.hotukdeals.com/deals/black-decker-18kw-ceramic-desk-heater-5060766",
-  "https://www.hotukdeals.com/deals/parkside-performance-12v-cordless-drill-driver-starter-set-43-pieces-ps3499-lidl-plus-price-5060765"
+  "https://www.hotukdeals.com/deals/parkside-performance-12v-cordless-drill-driver-starter-set-43-pieces-ps3499-lidl-plus-price-5060765",
+  "https://www.mydealz.de/deals/ebay-asus-rog-falchion-ace-hfx-65-hall-effect-gaming-tastatur-rapid-trigger-8000-hz-fur-6829-eur-gebrauchtkundenretoure-2892615",
+  "https://www.mydealz.de/deals/globus-markthalle-1-hefeteigbrezel-110g-gratis-im-adventskalender-in-der-app-2892614",
+  "https://www.dealabs.com/bons-plans/rokr-maquette-3d-en-bois-navette-spatiale-446-pieces-20x25x27-cm-via-coupon-3482449",
+  "https://www.dealabs.com/bons-plans/redmi-15c-5g-violet-4-go-128-go-3482448",
+  "https://www.dealabs.com/bons-plans/uncharted-the-nathan-drake-collection-sur-ps4-vendeur-tiers-3482446",
+  "https://www.chollometro.com/ofertas/schleich-horse-club-caballo-purasangre-ingles-2109914",
+  "https://www.chollometro.com/ofertas/tamagotchi-paradise-neon-planets-mascota-virtual-interactiva-2109913",
+  "https://www.chollometro.com/ofertas/lego-creator-3-en-1-unicornio-magico-31140-2109912",
+  "https://www.chollometro.com/ofertas/schleich-eldrador-lobo-de-hielo-14-piezas-2109911",
+  "https://www.chollometro.com/ofertas/lavado-gratis-por-realizar-una-encuesta-en-la-app-ballenoil-2109909",
+  "https://nl.pepper.com/aanbiedingen/parkside-20v-4a-accu-431709"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796861950.8239672,
-  "ebay": 1796861950.8239672
+  "ebay": 1796862876.0458753
  },
  "ebay_seen": {
   "187110721591": 139.1,
