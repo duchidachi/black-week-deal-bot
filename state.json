@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T22:08:23+00:00"
+   "checked": "2026-12-10T22:42:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T22:08:08+00:00"
+   "checked": "2026-12-10T22:40:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T22:09:03+00:00"
+   "checked": "2026-12-10T22:42:29+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T22:08:34+00:00"
+   "checked": "2026-12-10T22:41:56+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T22:07:33+00:00"
+   "checked": "2026-12-10T22:41:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T22:08:47+00:00"
+   "checked": "2026-12-10T22:41:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T22:09:19+00:00"
+   "checked": "2026-12-10T22:40:34+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/chaussure-adidas-3482928",
-  "https://www.dealabs.com/bons-plans/worx-perceuse-visseuse-a-percussion-sans-fil-85nm-20v-wx356-3482927",
-  "https://www.chollometro.com/ofertas/kylietech-prismaticos-profesionales-largo-alcance-binoculares-pequenos-y-potentes-12x42-prismas-bak-4-y-lentes-fmc-2110629",
-  "https://www.chollometro.com/ofertas/janod-candy-chic-cama-de-madera-para-munecas-2110628",
-  "https://nl.pepper.com/aanbiedingen/apple-watch-series-12-46mm-gps-aluminium-sportbandje-ml-zwart-groen-431827",
-  "https://nl.pepper.com/aanbiedingen/kwekkeboom-oven-en-airfryer-snacks-eur-199-alle-varianten-at-dirk-431826",
   "https://nl.pepper.com/aanbiedingen/parkside-20v-accu-reciprozaag-ex-accu-en-lader-431825",
   "https://www.hotukdeals.com/deals/pokemon-legends-za-receive-a-shiny-yveltal-via-code-redemption-5061289",
   "https://www.hotukdeals.com/deals/elizabeth-arden-splendor-eau-de-parfum-for-women-125ml-5061288",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/gant-easthill-day-date-reloj-para-hombre-2111248",
   "https://nl.pepper.com/aanbiedingen/belkin-boostcharge-45w-usb-c-snellader-met-pd-31-pps-wit-voor-eur1499-bij-amazonnl-431908",
   "https://www.hotukdeals.com/deals/heineken-premium-lager-4-x-440ml-cans-in-store-at-co-op-leeming-road-borehamwood-5061665",
-  "https://www.hotukdeals.com/deals/honor-600-pro-12gb-512gb-in-orange-ships-from-uk-5061664"
+  "https://www.hotukdeals.com/deals/honor-600-pro-12gb-512gb-in-orange-ships-from-uk-5061664",
+  "https://www.dealabs.com/bons-plans/les-areches-beaufort-73-forfait-de-ski-1-jour-pre-ouverture-les-12-et-13-decembre-3483271",
+  "https://www.chollometro.com/ofertas/futbolin-real-madrid-cf-2111258",
+  "https://www.chollometro.com/ofertas/zapatillas-futbol-sala-joma-maxima-azules-2111257",
+  "https://nl.pepper.com/aanbiedingen/lego-grote-minifiguur-van-de-kerstman-431909",
+  "https://www.hotukdeals.com/deals/fiskars-telescopic-hedge-shears-softgrip-handles-steel-blades-5061666",
+  "https://www.hotukdeals.com/deals/nesquik-protein-5061656"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796940440.1829762,
-  "ebay": 1796941489.585452
+  "geizhals": 1796942413.518202,
+  "ebay": 1796942413.518202
  },
  "ebay_seen": {
   "187110721591": 139.1,
