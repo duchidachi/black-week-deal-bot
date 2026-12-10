@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/twinings-organic-pure-camomile-herbal-infusion-5060882",
-  "https://www.mydealz.de/gutscheine/heise-academy-40-beim-essential-pass-sparen-2892699",
-  "https://www.mydealz.de/deals/etrusco-t-modell-base-74-qbc-140ps-automatik-truma-6-eh-markise-el-queensbett-chassis-design-komfort-paket-dt-neufahrzeug-2892698",
-  "https://www.mydealz.de/deals/soundcore-by-anker-boom-2-2870052",
-  "https://www.mydealz.de/deals/mediamarkt-saturn-sonos-era-100-smart-speaker-schwarz-stereo-klang-wlan-bluetooth-50-airplay-2-trueplay-sprachsteuerung-2892697",
-  "https://www.mydealz.de/deals/japanischer-palmfarn-cycas-revoluta-40-60cm-inkl-anzuchttopf-1x-2468eur-2x-3704eur-2888205",
-  "https://www.mydealz.de/deals/bosch-linienlaser-pll-360-1g-gruner-360-laser-selbstnivellierend-30-m-arbeitsbereich-usb-c-akku-2892696",
-  "https://www.preisjaeger.at/deals/hofer-sonnenblumenbrot-374051",
-  "https://www.preisjaeger.at/deals/billa-plus-hagen-dasz-eis-ab-2-stuck-374212",
-  "https://www.dealabs.com/bons-plans/selection-de-baskets-nike-air-max-90-en-promotion-ex-air-max-90-premium-greydark-tailles-385-au-48-3482560",
-  "https://www.dealabs.com/bons-plans/meta-quest-3s-10-sur-le-meta-store-3482559",
-  "https://www.dealabs.com/bons-plans/50-en-bon-dachat-sur-le-rayon-cafe-ex-paquet-d1-kg-de-cafe-en-grains-lor-absolu-autres-varietes-disponibles-via-630eur-en-ba-3482555",
   "https://www.dealabs.com/bons-plans/seb-cocotte-minute-clipsominut-easy-autocuiseur-inox-9-l-3482557",
   "https://www.chollometro.com/ofertas/gafas-ia-meta-oakley-hstn-special-edition-camara-ultra-gran-angular-12mp-negro-transparente-2110083",
   "https://www.chollometro.com/ofertas/manta-90130x150-cm-polar-reversible-piel-sintetica-suave-y-calida-2110082",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/5kg-real-mayonnaise-costco-watford-5061277",
   "https://www.hotukdeals.com/deals/lindt-lindor-blue-assorted-chocolate-truffles-337g-box-approx-26-balls-smooth-filling-gift-birthday-congratulations-5061276",
   "https://www.hotukdeals.com/deals/used-dredd-3d-blu-ray-5061274",
-  "https://www.hotukdeals.com/deals/minthouz-usbc-plug-pd-35w-2-port-gan-charger-sb-minthouz-eudirectfba-5061273"
+  "https://www.hotukdeals.com/deals/minthouz-usbc-plug-pd-35w-2-port-gan-charger-sb-minthouz-eudirectfba-5061273",
+  "https://www.preisjaeger.at/deals/lenovo-l24-4r-monitor-238-fhd-165hz-1920-x-1080-fhd-hdmi-21-4ms-99-srgb-amd-freesync-anti-glare-2-x-3w-speakers-374258",
+  "https://www.dealabs.com/bons-plans/my-hero-academia-alls-justice-ps5-3482913",
+  "https://www.dealabs.com/bons-plans/yankee-candle-bougie-jarre-parfumee-grande-taille-magie-de-noel-jusqua-150-heures-de-combustion-3482912",
+  "https://www.dealabs.com/codes-promo/30-sur-la-meteo-netatmo-3482159",
+  "https://www.dealabs.com/bons-plans/tv-75-xiaomi-f-pro-2026-qled-fire-tv-3482909",
+  "https://www.dealabs.com/bons-plans/set-balai-plat-vileda-ultramax-one-3482910",
+  "https://www.chollometro.com/ofertas/xbox-live-eur100-prepaid-card-eu-2110619",
+  "https://www.chollometro.com/ofertas/dkny-247-set-regalo-mujereau-de-parfum-de-100-ml-formato-viaje-de-15-ml-y-locion-corporal-de-100-ml-2110618",
+  "https://www.hotukdeals.com/vouchers/ps7-off-ps20-spend-with-code-including-kfc-burger-king-five-guys-more-selected-accountsrestaurants-5061280",
+  "https://www.hotukdeals.com/deals/anker-wireless-charger-powerwave-pad-qi-certified-10w-max-no-ac-adapter-used-with-codes-sold-by-anker-refurbished-5061279",
+  "https://www.hotukdeals.com/deals/cyberpunk-2077-ultimate-edition-ps1185-cyberpunk-2077-dlc-phantom-liberty-pc-mac-gog-vpn-uzbekistan-5061278",
+  "https://www.hotukdeals.com/deals/lego-star-wars-jango-fetts-starship-75433-the-clone-wars-v-19-torrent-starfighter-75432-5061275"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796910736.0376155,
-  "ebay": 1796910736.0376155
+  "ebay": 1796911792.5761814
  },
  "ebay_seen": {
   "187110721591": 139.1,
