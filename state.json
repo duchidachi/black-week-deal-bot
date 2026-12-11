@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-10T23:47:04+00:00"
+   "checked": "2026-12-11T00:20:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-10T23:46:51+00:00"
+   "checked": "2026-12-11T00:19:44+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-10T23:47:49+00:00"
+   "checked": "2026-12-11T00:21:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-10T23:47:32+00:00"
+   "checked": "2026-12-11T00:20:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-10T23:46:36+00:00"
+   "checked": "2026-12-11T00:20:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-10T23:47:18+00:00"
+   "checked": "2026-12-11T00:20:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-10T23:48:27+00:00"
+   "checked": "2026-12-11T00:19:32+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/2-unidadesdelantal-de-navidad-delantal-de-cocina-decoracion-de-navidad-con-bolsillos-color-rojo-2110718",
-  "https://www.chollometro.com/ofertas/reloj-de-pared8-pulgadas-reloj-de-pared-movimiento-de-cuarzo-silencioso-2110717",
-  "https://www.hotukdeals.com/deals/resident-evil-7-gold-edition-village-gold-edition-ps4-ps5-5061345",
-  "https://www.hotukdeals.com/deals/now-up-to-50-off-newcastle-united-clothing-merchandise-sale-2627-season-added-new-lines-over-500-lines-5061344",
   "https://www.hotukdeals.com/deals/bill-evans-undercurrent-import-vinyl-lp-5061343",
   "https://www.hotukdeals.com/deals/lebara-mobile-sim-card-30gb-data-sim-only-plan-for-ps5-half-price-for-first-3-months-no-contract-uk-calls-texts-international-minutes-5061342",
   "https://www.hotukdeals.com/deals/pcsteam-dungeons-iii-pc-windows-macos-steamos-linux-5061341",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/free-pick-up-a-free-beaded-xmas-decoration-in-store-5061715",
   "https://www.hotukdeals.com/deals/ferrero-rocher-boxed-chocolates-24-pieces-300g-clubcard-5061335",
   "https://www.hotukdeals.com/deals/path-of-exile-2-free-to-play-from-the-11th-of-dec-4966345",
-  "https://www.hotukdeals.com/deals/2x-solgar-zinc-picolinate-22-mg-high-absorption-supplement-200-tabs-ss-ps664-5061714"
+  "https://www.hotukdeals.com/deals/2x-solgar-zinc-picolinate-22-mg-high-absorption-supplement-200-tabs-ss-ps664-5061714",
+  "https://www.mydealz.de/deals/mallorca-spanien-6-nachte-im-4-ona-aucanada-inkl-direktflug-219eur-pp-strandlage-nov-2868531",
+  "https://www.mydealz.de/deals/parkside-20v-akku-bohrschrauber-set-pabs-20-li-g8-mit-akku-und-ladegerat-und-bits-2893237",
+  "https://www.hotukdeals.com/deals/assassins-creed-black-flag-resynced-pc-ubisoft-connect-key-5061718",
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-oversized-fit-fleece-hoodie-l-ps600-in-medium-as-well-5061717"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796946379.3320825,
-  "ebay": 1796947431.1669703
+  "geizhals": 1796948356.8371892,
+  "ebay": 1796948356.8371892
  },
  "ebay_seen": {
   "187110721591": 139.1,
