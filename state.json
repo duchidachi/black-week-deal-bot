@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ninja-thirsti-water-bottle-and-flask-530-ml-5061366",
-  "https://www.mydealz.de/deals/jayo-easy-abs-3d-druck-filament-blau-11-kg-fur-523-eurkg-viele-weitere-materialien-fur-fdm-3d-drucker-verfugbar-2893033",
-  "https://www.dealabs.com/bons-plans/ecran-pc-lg-ultragear-45gx900a-b-oled-3440-x-1440-pixels-240-hz-003-ms-3483013",
-  "https://www.dealabs.com/bons-plans/haines-a-neige-michelin-easy-grip-evolution-7-3483012",
   "https://www.dealabs.com/bons-plans/cafetiere-filtre-stanley-1913-perfect-brew-pour-over-inox-filtre-reutilisable-jusqua-6-tasses-hammertone-green-3483010",
   "https://www.dealabs.com/bons-plans/amazon-it-chargeur-mural-140-w-avec-cable-usb-c-240-w-blanc-107-76-36-cm-3483009",
   "https://www.dealabs.com/bons-plans/mattel-games-uno-jeu-de-cartes-7-ans-2-10-joueurs-3483008",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/mouse-pi-for-hire-nintendo-switch-2-or-ps5-ps1499-pegi-16-5061785",
   "https://www.hotukdeals.com/deals/aairsk-gt900-black-e-bike-5061784",
   "https://www.mydealz.de/deals/sonos-move-2-weiss-zertifizierte-generaluberholung-2893242",
-  "https://www.mydealz.de/deals/sonos-move-2-schwarz-zertifizierte-generaluberholung-2893241"
+  "https://www.mydealz.de/deals/sonos-move-2-schwarz-zertifizierte-generaluberholung-2893241",
+  "https://www.mydealz.de/deals/lidl-plus-20-auf-alle-parkside-produkte-2893270",
+  "https://www.mydealz.de/deals/lokal-wesel-gigakombi-apple-iphone-17-pro-im-vodafone-allnetsms-flat-unlimited-5g-fur-4499eurmonat-49eur-120eur-ohne-gk-2893262",
+  "https://www.dealabs.com/bons-plans/tablette-tactile-redmi-pad-2-97-128-go-gris-3483338",
+  "https://www.dealabs.com/bons-plans/precommande-spyro-a-realm-beyond-sur-ps5-dematerialise-3483337"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796964292.1196768,
-  "ebay": 1796964292.1196768
+  "ebay": 1796965337.5925343
  },
  "ebay_seen": {
   "187110721591": 139.1,
