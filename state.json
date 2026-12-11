@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T06:58:34+00:00"
+   "checked": "2026-12-11T07:31:52+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T06:59:09+00:00"
+   "checked": "2026-12-11T07:30:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T06:57:44+00:00"
+   "checked": "2026-12-11T07:30:23+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T06:57:07+00:00"
+   "checked": "2026-12-11T07:32:08+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 502.76,
-   "checked": "2026-12-11T06:58:51+00:00"
+   "checked": "2026-12-11T07:31:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T06:58:02+00:00"
+   "checked": "2026-12-11T07:31:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T06:58:15+00:00"
+   "checked": "2026-12-11T07:31:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/star-wars-epic-hero-series-the-mandalorians-n-1-starfighter-figuras-de-accion-nave-estelar-con-mandaloriano-y-grogu-baby-yoda-2110907",
-  "https://nl.pepper.com/aanbiedingen/parfumerie-advent-calendar-12-boxes-for-her-431867",
-  "https://www.hotukdeals.com/deals/return-flights-birmingham-to-barcelona-21-feb-1-mar-2027-8-nights-non-stop-ryanair-out-vueling-back-5061458",
-  "https://www.hotukdeals.com/deals/cadbury-heroes-chocolate-bulk-share-box-2-kg-pack-of-1-5061457",
-  "https://www.mydealz.de/deals/spyro-reignited-trilogy-2893100",
-  "https://www.mydealz.de/deals/amazon-crucial-x9-portable-ssd-1tb-externe-ssd-bis-zu-1050-mbs-usb-c-32-gen-2-ct1000x9ssd902-2893099",
-  "https://www.mydealz.de/deals/ninja-creami-eismaschiene-2893098",
-  "https://www.dealabs.com/bons-plans/assassins-creed-origins-sur-pc-dematerialise-steam-3483106",
-  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-apple-airpods-pro-3-via-15eur-sur-la-carte-et-40eur-de-ba-hypermarches-participants-3483102",
-  "https://www.dealabs.com/bons-plans/spyro-reignited-trilogy-sur-pc-demterialise-3483104",
-  "https://www.dealabs.com/bons-plans/lego-disney-43302-main-street-usa-3899-pieces-16-minifigurines-3483103",
   "https://www.chollometro.com/ofertas/the-north-face-zapatillas-de-running-hedgehog-06-gore-tex-gris-azul-2110919",
   "https://www.chollometro.com/ofertas/reloj-timex-hombre-cuarzo-q-timex-continental-2110917",
   "https://www.chollometro.com/ofertas/casio-ca-53w-1z-el-mitico-reloj-calculadora-de-casio-2110915",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/irn-bru-carbonated-soft-drink-24-pack-330ml-cans-amazon-business-5061849",
   "https://www.hotukdeals.com/deals/integral-512gb-gamers-edge-x-microsd-card-for-the-nintendo-switch-2-5061848",
   "https://www.hotukdeals.com/deals/new-balance-junior-1000-trainers-blackcastlerock-or-black-size-3-55-stonelight-silver-metallic-size-11-2-5061847",
-  "https://www.hotukdeals.com/deals/veetee-broken-everyday-basmati-rice-5kg-bag-5061846"
+  "https://www.hotukdeals.com/deals/veetee-broken-everyday-basmati-rice-5kg-bag-5061846",
+  "https://www.mydealz.de/deals/flaconi-giorgio-armani-code-parfum-geschenkset-50ml-parfum-75ml-duschgel-2893325",
+  "https://www.mydealz.de/deals/idiocracy-dvd-at-thalia-kultklub-2893323",
+  "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-tp-link-archer-be3600-bi-bande-36-gbits-2-ports-25g-usb-30-4-antennes-easymesh-homeshield-vendeur-tiers-3483401",
+  "https://www.dealabs.com/bons-plans/retro-city-rampage-dx-sur-nintendo-switch-dematerialise-3483400",
+  "https://www.chollometro.com/ofertas/panasonic-eh-na63cn825-secador-profesional-nanoe-2000w-hidratacion-brillo-y-aire-frio-con-difusor-2111523",
+  "https://nl.pepper.com/aanbiedingen/makita-b-44432-reciprozaagbladenset-in-plastic-koker-at-amazon-nl-431926",
+  "https://www.hotukdeals.com/deals/vtoman-x5-cross-real-3500a-jump-starter-with-air-compressor-blower-12v-car-battery-booster-sold-by-vtoman-uk-fba-5061853",
+  "https://www.hotukdeals.com/deals/onevan-cordless-leaf-blower-15kg-blowing-force-30mins-battery-life-compact-size-big-power-2x-45ah-batteries-with-voucher-sold-by-onevan-5061852",
+  "https://www.hotukdeals.com/deals/citizen-mens-eco-drive-watch-5061851",
+  "https://www.hotukdeals.com/deals/red-light-therapy-belt-230-leds-660nm-850nm-10-timers-5-brightness-levels-135x34cm-discount-at-checkout-by-toolklub-pty-ltd-fba-5061850",
+  "https://www.hotukdeals.com/deals/fanta-lemon-24-x-330ml-amazon-business-5061845"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796972215.5046418,
-  "ebay": 1796973280.866561
+  "geizhals": 1796974207.6265304,
+  "ebay": 1796974207.6265304
  },
  "ebay_seen": {
   "187110721591": 139.1,
