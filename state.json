@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/logitech-mx-keys-s-plus-mx-palm-rest-374308",
-  "https://www.chollometro.com/ofertas/amazon-essentials-juego-de-4-cubos-para-viaje-organizador-de-equipaje-con-doble-cremallera-2111728",
-  "https://www.chollometro.com/ofertas/kg-kitgarden-caseta-perro-jardin-585x61x68cm-2111725",
-  "https://www.chollometro.com/ofertas/cortina-de-luces-navidad-35m-guirnaldas-luminosas-estrellas-8-modos-a-usbbateria-ip44-luces-de-cortina-estrella-interior-exterior-2111726",
   "https://www.chollometro.com/ofertas/nike-gift-card-50-eur-key-europe-precio-final-de-3995-comisiones-incluidas-2111724",
   "https://www.chollometro.com/ofertas/finoly-libro-colorear-adultos-flores-libro-mandalas-adultos-2111718",
   "https://www.chollometro.com/ofertas/story-of-seasons-grand-bazaar-ps5-2111722",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/kraftwerk-king-biscuit-radio-1975-vinyl-lp-5062407",
   "https://www.hotukdeals.com/deals/hollow-knight-silksong-sea-of-sorrow-dlc-expansion-free-for-all-game-owners-pc-xbox-playstation-switch-switch-2-5049949",
   "https://www.hotukdeals.com/deals/hallmark-christmas-card-national-lampoons-vacation-musical-light-up-3d-paper-wonder-pop-out-blue-accent-multicoloured-red-envelope-5062405",
-  "https://www.hotukdeals.com/deals/garmin-cirqa-5062404"
+  "https://www.hotukdeals.com/deals/garmin-cirqa-5062404",
+  "https://www.dealabs.com/bons-plans/recompenses-special-gran-turismo-3483860",
+  "https://www.dealabs.com/bons-plans/pince-a-rivets-4-en-1-valuemax-avec-200-rivets-4-tetes-24-a-48-mm-3483859",
+  "https://www.hotukdeals.com/deals/geologic-softarchery-archery-set-5062409",
+  "https://www.hotukdeals.com/deals/dobbies-little-seedlings-christmas-party-workshop-for-kids-13-december-participating-uk-stores-5062408"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797007831.4676628,
-  "ebay": 1797007831.4676628
+  "ebay": 1797008891.4494445
  },
  "ebay_seen": {
   "187110721591": 139.1,
