@@ -20,7 +20,7 @@
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T18:30:27+00:00"
+   "checked": "2026-12-11T22:08:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/lenscape-coterie-porto-2-nachten-incl-ontbijt-wijn-upgrade-2-pers-at-luxury-escapes-431972",
-  "https://nl.pepper.com/aanbiedingen/philips-hue-white-ambiance-gu10-400lm-bluetooth-dimbaar-3-pack-432009",
-  "https://www.hotukdeals.com/deals/alvantor-pop-up-mosquito-net-gazebo-12-x-12-with-side-mosquito-net-beige-5062212",
-  "https://www.hotukdeals.com/deals/up-to-50-off-christmas-200-iitems-limited-time-free-delivery-christmas-wrap-tags-gift-bags-chocolate-gifts-more-5062211",
-  "https://www.hotukdeals.com/deals/manowar-triple-cd-album-collection-5062210",
-  "https://www.hotukdeals.com/deals/glen-moray-peated-single-malt-scotch-whisky-70cl-5062209",
-  "https://www.hotukdeals.com/deals/london-theatres-tickets-under-ps20-in-december-2026-5062207",
-  "https://www.mydealz.de/deals/hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582",
   "https://www.mydealz.de/deals/sonos-ray-soundbar-schwarz-refurbished-ebay-9810eur-2893581",
   "https://www.mydealz.de/deals/prime-dio-holy-diver-vinyl-lp-2893579",
   "https://www.mydealz.de/deals/kickbase-6-monate-member-abo-fur-2199-eur-statt-4194-eur-48-rabatt-ruckrunden-angebot-2893578",
@@ -1558,7 +1550,15 @@
   "https://nl.pepper.com/aanbiedingen/albert-heijn-tikkie-2x-bonduelle-mix-meal-gratis-eur051-geld-toe-432065",
   "https://www.hotukdeals.com/deals/kono-hard-shell-suitcase-set-with-tsa-lock-lightweight-abs-luggage-with-beauty-case-in-multiple-sizes-for-all-travel-blue-5061584",
   "https://www.hotukdeals.com/deals/nike-mens-zoogp-challenge-15-hard-court-all-court-tennis-shoes-blue-5062602",
-  "https://www.hotukdeals.com/deals/lego-10371-cosy-plants-5062601"
+  "https://www.hotukdeals.com/deals/lego-10371-cosy-plants-5062601",
+  "https://www.mydealz.de/deals/ebay-dyson-airwrap-origin-multi-haarstyler-trockner-generaluberholt-2893870",
+  "https://www.preisjaeger.at/deals/ugreen-nasync-dh4300-plus-4-bay-system-mit-8gb-ram-1x-rj-45-25gbase-t-374324",
+  "https://www.dealabs.com/bons-plans/amazon-echo-show-8-nouvelle-gen-ring-sonnette-video-sans-fil-nouvelle-gen-3484010",
+  "https://www.chollometro.com/ofertas/muneca-elsa-cantarina-frozen-con-efecto-de-luz-disney-frozen-mattel-2105160",
+  "https://nl.pepper.com/aanbiedingen/hertog-ijs-432066",
+  "https://www.hotukdeals.com/deals/nintendo-switch-2-console-battery-replaceable-5062605",
+  "https://www.hotukdeals.com/deals/nintendo-switch-2-console-pokopia-bundle-using-code-5062604",
+  "https://www.hotukdeals.com/deals/purdeys-natural-energy-apple-grape-330ml-can-pack-of-12-5062603"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797025068.432413,
-  "ebay": 1797025993.951717
+  "geizhals": 1797026917.4798865,
+  "ebay": 1797026917.4798865
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1997,8 +1997,8 @@
   "https://www.mydealz.de/deals/luxemburg-1-nacht-im-4-schlosshotel-chateau-durspelt-inkl-fruhstuck-8250eur-pp-hohlen-spa-60eur-extra-nov-dez-2026-2854521"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1797026725.860162,
-  "blocked_since": 1797015815.850891
+  "blocks": 1,
+  "pause_until": 1797030532.2321398,
+  "blocked_since": 1797026932.2321415
  }
 }
