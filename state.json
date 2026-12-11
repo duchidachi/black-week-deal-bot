@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/reeses-peanut-butter-cup-american-candy-snack-size-5-pack-77g-ps118-ps105-ss-5061968",
-  "https://www.hotukdeals.com/deals/cien-air-intelligence-ionic-hair-dryer-5061967",
-  "https://www.mydealz.de/deals/prime-lisen-90w-zigarettenanzunder-usb-c-pd30-autoladegerat-kfz-ladegerat-schnellladen-auto-12v-2893420",
-  "https://www.mydealz.de/deals/schoffel-pro-winterzeit-wasserdichte-damen-winterjacke-wassersaule-20000-mm-xs-bis-xl-neukunden-fur-5999-2888120",
-  "https://www.mydealz.de/deals/super-mario-kart-red-shell-lampe-mit-sound-offiziell-lizenziertes-nintendo-merchandise-gaming-deko-amazon-prime-2849100",
-  "https://www.mydealz.de/deals/google-play-store-android-fastar-vip-app-rhythm-game-musik-feen-spiel-kostenlos-statt-eur-2893419",
-  "https://www.preisjaeger.at/deals/payback-osterreich-5-rabatt-auf-google-play-gutscheine-bis-15122027-374306",
-  "https://www.dealabs.com/bons-plans/kit-perceuse-visseuse-sans-fil-blackdecker-18v-ref-bdcdc18bafc-qw-2-batteries-15-ah-chargeur-rapide-80-accessoires-mallette-3483511",
-  "https://www.dealabs.com/bons-plans/reapp-antivol-moto-renforce-bloque-disque-alarme-110db-bloc-haute-securite-3483510",
-  "https://www.dealabs.com/bons-plans/transfert-pea-plan-depargne-en-actions-pea-ccf-prime-de-bienvenue-de-150eur-offerts-apres-transfert-effectif-via-bonus-3483509",
-  "https://www.dealabs.com/bons-plans/tout-le-site-hors-tirages-40-des-80eur-dachat-ou-20-des-40eur-fnac-photo-livres-calendriers-tirages-via-code-40d80-3483507",
-  "https://www.chollometro.com/ofertas/educa-puzzle-1000-piezas-orbis-terrarum-puzzle-14-anos-2111702",
   "https://www.chollometro.com/ofertas/lavadora-carga-frontal-bosch-wan24200ep-serie-4-9-kg-1200-rpm-15-programas-speed-perfect-blanco-2111701",
   "https://www.chollometro.com/ofertas/don-algodon-juego-nordico-jabel-23-piezas-100-algodon-150-hilos-multicolor-para-camas-de-90-105-135-cm-2111698",
   "https://www.chollometro.com/ofertas/guess-iconic-eau-de-parfum-para-mujer-100-ml-2111696",
@@ -1558,7 +1546,19 @@
   "https://www.mydealz.de/deals/werner-5-film-konigbox-teil-1-5-blu-ray-beinhart-das-muss-kesseln-volles-rooaaa-gekotzt-wird-spater-eiskalt-brosel-at-prime-2850334",
   "https://www.mydealz.de/deals/sammelthread-ps5-spiele-adventurerpgstrategie-genres-im-angebot-update-11122026-2893716",
   "https://www.dealabs.com/bons-plans/paire-denceintes-elipson-heritage-xls-15-3483840",
-  "https://www.hotukdeals.com/deals/revolution-skin-super-dart-microneedle-salicylic-acid-hydrocolloid-spot-patches-pimple-patches-vegan-cruelty-free-9-patches-5062383"
+  "https://www.hotukdeals.com/deals/revolution-skin-super-dart-microneedle-salicylic-acid-hydrocolloid-spot-patches-pimple-patches-vegan-cruelty-free-9-patches-5062383",
+  "https://www.mydealz.de/deals/bruder-mannesmann-sagen-set-3-tlg-manganstahl-holz-metall-gehartete-zahne-ergonomische-griffe-10-jahre-garantie-m30115-prime-2893719",
+  "https://www.mydealz.de/deals/magenta-moments-runde-2-weihnachtsbaum-bei-obi-fur-telekom-kunden-uber-meinmagenta-app-2893718",
+  "https://www.preisjaeger.at/deals/oneblade-360-mit-app-anbindung-und-gratis-versand-374344",
+  "https://www.preisjaeger.at/deals/anker-soundcore-liberty-4-nc-true-wireless-gerauschunterdruckung-schwarz-374264",
+  "https://www.dealabs.com/bons-plans/eau-de-parfum-mugler-amen-stellar-100ml-3483842",
+  "https://www.dealabs.com/bons-plans/pc-gamer-topachat-vulkarion-edition-limitee-ryzen-5-5500-rtx-5060-ti-8-go-16-go-ssd-1-to-w11-3483841",
+  "https://www.dealabs.com/codes-promo/ldlc-15-eur-offerts-des-100-eur-dachat-3483838",
+  "https://www.chollometro.com/ofertas/recopilacion-dolomite-en-prive-by-zalando-chaquetas-chalecos-sudaderas-y-cortavientos-hasta-78-2112309",
+  "https://www.chollometro.com/ofertas/ornarto-funda-para-iphone-17-pro-max-magnetica-translucida-rosa-sakura-2112308",
+  "https://www.chollometro.com/ofertas/28-anos-despues-el-templo-de-los-huesos-4k-uhd-bd-blu-ray-2112307",
+  "https://www.hotukdeals.com/deals/antec-performance-1-m-aventurine-mini-itx-case-green-aluminium-toolless-upto-350mm-graphics-card-free-postage-5062386",
+  "https://www.hotukdeals.com/deals/casio-g-shock-5000-series-full-metal-gmw-bz5000d-1er-44mm-bluetooth-radio-controlled-tough-solar-5062385"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797005845.0845966,
-  "ebay": 1797005845.0845966
+  "ebay": 1797006906.8238106
  },
  "ebay_seen": {
   "187110721591": 139.1,
