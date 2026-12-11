@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/retro-city-rampage-dx-nintendo-switch-eshop-metacritic-91-auf-switch-2893021",
-  "https://www.mydealz.de/deals/silhouette-cameo-5-alpha-mit-gutschein-2893020",
   "https://www.dealabs.com/bons-plans/panasonic-lumix-tz99-noir-3483000",
   "https://www.chollometro.com/ofertas/mandarina-duck-bolsa-de-maquillaje-logoduck-beauty-case-frosty-lilac-morado-2110767",
   "https://www.chollometro.com/ofertas/kollykolla-botella-agua-deportiva-1l-botella-agua-con-filtro-facil-de-limpiar-2110765",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/boss-mens-boss-bodywear-3-pack-premium-cotton-t-shirts-crew-neck-5061756",
   "https://www.hotukdeals.com/deals/pepsi-max-club-zero-7up-24-pack-cans-5061755",
   "https://www.hotukdeals.com/deals/silent-hill-townfall-ps5-5061754",
-  "https://www.hotukdeals.com/deals/high-on-life-2-ps5-5061758"
+  "https://www.hotukdeals.com/deals/high-on-life-2-ps5-5061758",
+  "https://www.dealabs.com/bons-plans/ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321",
+  "https://www.dealabs.com/bons-plans/lego-technic-42234-voiture-de-sport-dodge-viper-gts-r-3483320"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796952348.4724545,
-  "ebay": 1796952348.4724545
+  "ebay": 1796953422.2900875
  },
  "ebay_seen": {
   "187110721591": 139.1,
