@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/team-netflix-disney-oder-hbo-max-streaming-dienste-monatlich-wechselbar-13-eur-mtl-0-eur-in-den-ersten-6-monaten-2893495",
-  "https://www.mydealz.de/deals/studenten-sparen-bis-zu-40-auf-ihre-hotelbuchung-2893492",
-  "https://www.mydealz.de/deals/steam-hellraid-2893491",
-  "https://www.dealabs.com/bons-plans/farm-tycoon-sur-nintendo-switch-dematerialise-3483597",
-  "https://www.dealabs.com/bons-plans/2024-25-real-madrid-home-shirt-mbappe-9-3483596",
-  "https://www.dealabs.com/bons-plans/10-de-reduction-supplementaire-sur-le-petit-electromenager-de-cuisson-et-de-cuisine-ninja-3482934",
-  "https://www.chollometro.com/ofertas/la-espanola-aceite-de-oliva-virgen-extra-garrafa-3-litros-2111906",
-  "https://www.chollometro.com/ofertas/hellofun-nisu-juegos-de-mesa-juego-de-cartas-rapido-para-2-6-jugadores-8-2111907",
-  "https://www.chollometro.com/ofertas/dreo-calefactor-electrico-1500w-silencioso-y-de-bajo-consumo-portatil-con-mando-y-termostato-2111904",
-  "https://www.chollometro.com/ofertas/mirilla-digital-wifi-imou-vd1-con-pantalla-43-microsd-32-gb-a-6070-eur-minimo-detecta-al-de-las-encuestas-antes-de-que-llame-2111905",
-  "https://www.chollometro.com/ofertas/anillo-inteligente-samsung-galaxy-ring-titanio-oro-5-diametro-interior-157-mm-2111902",
-  "https://www.chollometro.com/ofertas/monster-high-x-wednesday-agnes-demille-muneca-muneca-coleccionable-con-trenzas-rojas-uniforme-purpura-accesorios-y-soporte-jnj92-2111900",
   "https://www.chollometro.com/ofertas/reloj-inteligente-oppo-watch-5-2111898",
   "https://www.chollometro.com/ofertas/playmobil-vacation-on-the-beach-torre-de-rescate-con-buggy-playero-2111892",
   "https://nl.pepper.com/aanbiedingen/xiaomi-redmi-watch-6-active-sunset-oranje-at-joybuy-431956",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/conjunto-altavoces-home-cinema-50-jamo-s-805-hcs-negro-envio-gratis-2112480",
   "https://www.hotukdeals.com/deals/xiaomi-desktop-speaker-5062487",
   "https://www.hotukdeals.com/deals/path-of-exile-2-free-in-steam-5062486",
-  "https://www.hotukdeals.com/vouchers/sainsburys-ps20-off-ps50-festive-offer-via-deliveroo-with-code-5062483"
+  "https://www.hotukdeals.com/vouchers/sainsburys-ps20-off-ps50-festive-offer-via-deliveroo-with-code-5062483",
+  "https://www.mydealz.de/deals/22420eur-eff-dji-flip-drohne-inkl-rc-n3-fb-4k-kamera-249g-3-achsen-stabilisierung-autom-ruckkehr-31-min-flugzeit-3-cashback-2893797",
+  "https://www.preisjaeger.at/deals/darts-wm-gratis-auf-pluto-tv-dazn-darts-mit-elmar-paulke-die-gesamt-wm-374352",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-mario-luigi-turtle-beach-nintendo-switch-2-3483934",
+  "https://www.dealabs.com/bons-plans/maillot-officiel-domicile-as-saint-etienne-2627-hummel-3483933",
+  "https://www.dealabs.com/bons-plans/razer-blackwidow-v4-tkl-hyperspeed-low-profile-clavier-gaming-sans-fil-3483932",
+  "https://www.dealabs.com/bons-plans/meuble-tv-3-portes-omalley-2-190-cm-imitation-chene-sonoma-et-noir-3483931",
+  "https://www.dealabs.com/bons-plans/carte-pass-10-eur-offerts-en-bon-dachat-par-tranche-de-50-eur-depenses-hypermarches-participants-et-hors-exceptions-3483930",
+  "https://www.chollometro.com/ofertas/boss-bottled-elixir-perfume-intenso-para-hombre-100-ml-2112493",
+  "https://www.chollometro.com/ofertas/soporte-portatil-plegable-laptop-stand-7-angulos-elevador-portatil-refrigeracion-2112492",
+  "https://www.chollometro.com/ofertas/libreta-erik-a5-2112490",
+  "https://www.chollometro.com/ofertas/reebok-ashland-cartera-con-monedero-negro-13x8x25-cms-2112489",
+  "https://nl.pepper.com/aanbiedingen/tijdschrift-3-nummers-voor-eur6-donald-duck-flair-libelle-autoweek-margriet-story-en-veronica-superguide-432052"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797015796.7257736,
-  "ebay": 1797015796.7257736
+  "ebay": 1797016741.2109027
  },
  "ebay_seen": {
   "187110721591": 139.1,
