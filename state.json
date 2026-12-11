@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/urban-classics-herren-boxy-zip-hoody-in-dunkelgrau-tb5501-oversize-fit-french-terry-65-baumwolle-kangurutasche-grossen-s-5xl-2888904",
-  "https://www.mydealz.de/deals/prime-bosch-smart-home-tur-fensterkontakt-ii-m-matter-2893009",
-  "https://www.mydealz.de/deals/baden-wurttemberg-schwarzwald-ab-1-nacht-fur-2-personen-im-parkhotel-luise-inkl-fruhstuck-wellness-dez-2026-bis-marz-2027-2893008",
-  "https://www.mydealz.de/deals/bild-der-frau-jahresabo-fur-3990eur-5eur-bestchoice-gutschein-2893006",
-  "https://www.preisjaeger.at/gutschein/soliver-25eur-rabatt-auf-alles-ab-59eur-bestellwert-fur-member-zb-herren-winterjacke-um-3499eur-374269",
   "https://www.dealabs.com/bons-plans/bzzzt-sur-nintendo-switch-dematerialise-3482990",
   "https://www.dealabs.com/bons-plans/offre-21-la-3eme-boite-offerte-profitez-de-loffre-sur-espresso-barista-magnum-et-iced-frappe-2-boites-identiques-achetees-3eme-offerte-3482989",
   "https://www.chollometro.com/ofertas/woomax-cocinita-infantil-de-madera-con-fregadero-con-grifo-extensible-envio-desde-espana-2110748",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/free-christmas-decoration-on-john-lewis-advent-calendar-5061722",
   "https://www.hotukdeals.com/deals/the-famous-grouse-finest-blended-scotch-whisky-1l-5061720",
   "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-key-5061719",
-  "https://www.hotukdeals.com/deals/3-for-2-on-selected-lego-sets-5061713"
+  "https://www.hotukdeals.com/deals/3-for-2-on-selected-lego-sets-5061713",
+  "https://www.mydealz.de/deals/franziskaner-weissbier-perfect-draft-weizenbier-naturtrub-60-l-mehrweg-1189eur-pfand-moglich-spar-abo-prime-2893240",
+  "https://www.mydealz.de/deals/gothic-classic-1715eur-disc-xbox-one-xbox-series-x-amazon-prime-2893239",
+  "https://www.hotukdeals.com/deals/stellar-blade-complete-edition-nintendo-switch-2-5061729",
+  "https://www.hotukdeals.com/deals/sofia-grainge-toddlers-and-baby-girls-cotton-casual-fit-and-flare-dress-sizes-12-24-months-2-4-years-5061728",
+  "https://www.hotukdeals.com/deals/metal-gear-solid-master-collection-volume-2-day-one-edition-ps5-xbox-series-x-nintendo-switch-12-pegi-18-5061726"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796948356.8371892,
-  "ebay": 1796948356.8371892
+  "ebay": 1796949427.4696782
  },
  "ebay_seen": {
   "187110721591": 139.1,
