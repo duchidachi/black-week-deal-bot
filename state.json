@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T13:01:09+00:00"
+   "checked": "2026-12-11T13:34:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T13:00:43+00:00"
+   "checked": "2026-12-11T13:33:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T13:00:30+00:00"
+   "checked": "2026-12-11T13:33:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T13:00:55+00:00"
+   "checked": "2026-12-11T13:33:15+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 502.76,
-   "checked": "2026-12-11T13:01:32+00:00"
+   "checked": "2026-12-11T13:33:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T13:00:12+00:00"
+   "checked": "2026-12-11T13:33:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T13:01:21+00:00"
+   "checked": "2026-12-11T13:34:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/watch-face-catalog-amoled-wijzerplaten-wear-os-6-431925",
-  "https://www.hotukdeals.com/deals/dkny-radde-mens-thick-socks-pack-of-3-one-size-7-11-5061830",
-  "https://www.hotukdeals.com/deals/after-eight-dark-mint-chocolate-box-300g-more-card-price-5061829",
-  "https://www.mydealz.de/deals/direkt-ab-marseille-ab-frankfurt-mit-der-bahn-2893315",
-  "https://www.mydealz.de/deals/automatikuhr-tudor-black-bay-41-mm-manufakturkaliber-mt5602-u-cosc-4hz-70hr-20bar-2893314",
-  "https://www.dealabs.com/bons-plans/perceuse-visseuse-sans-fil-bosch-pro-gsr-12v-15-fc-sans-batterie-ni-chargeur-3483388",
-  "https://www.dealabs.com/bons-plans/pc-portable-14-asus-expertbook-a7-a7406cma-u80508w-oled-120-hz-intel-core-7-16-go-ram-ssd-512-go-3483387",
   "https://www.dealabs.com/bons-plans/20-sur-le-site-footshop-avec-le-code-tontonfs20-ex-jordan-4-bred-a-172-euros-3483386",
   "https://www.dealabs.com/bons-plans/macbook-air-m5-16-go-1-to-3483385",
   "https://www.dealabs.com/bons-plans/lego-editions-scuderia-ferrari-hp-casque-de-charles-leclerc-43014-3483384",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/ps5-ace-combat-8-wings-of-theve-2112112",
   "https://www.hotukdeals.com/deals/spigen-2-pack-floating-waterproof-floating-phone-case-up-to-82-apricot-5062220",
   "https://www.hotukdeals.com/deals/marshall-emberton-iii-portable-bluetooth-speakers-wireless-ip67-rating-dust-water-resistant-32-hours-playtime-quick-charge-5062219",
-  "https://www.hotukdeals.com/deals/ninja-thirsti-travel-bottle-530ml-with-coupon-5062218"
+  "https://www.hotukdeals.com/deals/ninja-thirsti-travel-bottle-530ml-with-coupon-5062218",
+  "https://www.mydealz.de/deals/sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590",
+  "https://www.mydealz.de/deals/penny-reisen-bis-zu-6000-eur-30-bei-reisegutscheinen-sparen-2893589",
+  "https://www.mydealz.de/deals/leasing-jeep-avenger-altitude-12-gse-infotainment-paket-36-mon-10-tkm-0-anz-1399-bereitstlg-lf-037-2893588",
+  "https://www.chollometro.com/ofertas/sony-1000x-the-collexion-auriculares-de-lujo-inalambricos-noise-cancelling-hi-res-calidad-estudio-360-spatial-audio-estuche-resistente-2112116",
+  "https://www.hotukdeals.com/deals/nestle-cornation-condensed-milk-5062223",
+  "https://www.hotukdeals.com/deals/toblerone-100g-5062222",
+  "https://www.hotukdeals.com/deals/its-a-wonderful-life-4k-uhd-blu-ray-5062221"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796993993.5037355,
-  "ebay": 1796995043.814083
+  "geizhals": 1796995969.0824366,
+  "ebay": 1796995969.0824366
  },
  "ebay_seen": {
   "187110721591": 139.1,
