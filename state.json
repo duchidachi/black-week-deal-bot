@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T06:24:35+00:00"
+   "checked": "2026-12-11T06:58:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T06:25:25+00:00"
+   "checked": "2026-12-11T06:59:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T06:26:02+00:00"
+   "checked": "2026-12-11T06:57:44+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T06:24:18+00:00"
+   "checked": "2026-12-11T06:57:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 501.76,
-   "checked": "2026-12-11T06:24:02+00:00"
+   "last": 502.76,
+   "checked": "2026-12-11T06:58:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T06:25:43+00:00"
+   "checked": "2026-12-11T06:58:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T06:24:53+00:00"
+   "checked": "2026-12-11T06:58:15+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-originals-sl-72-rs-j-unisex-2110869",
-  "https://www.chollometro.com/ofertas/perchero-con-5-ganchos-2110867",
-  "https://www.hotukdeals.com/deals/russell-hobbs-easy-store-pro-steam-iron-2400w-ceramic-soleplate-26730-5061434",
-  "https://www.hotukdeals.com/deals/ce-nelson-the-edge-of-winter-danny-carlisle-murder-mystery-book-1-kindle-edition-5061433",
-  "https://www.hotukdeals.com/deals/tokokimo-double-duvet-cover-set-with-love-clover-pattern-avocado-green-5061431",
-  "https://www.mydealz.de/gutscheine/wunschgutschein-club-newsletter-50-eur-gutschein-5-eur-rabattcode-2893078",
-  "https://www.mydealz.de/deals/philips-sonicare-diamondclean-smart-9400-elektrische-zahnburste-inkl-usb-reiseladeetui-2893083",
-  "https://www.mydealz.de/deals/nike-air-max-90-sneaker-weissgrauvolt-gr375-40-48-49-bestsecret-2893082",
   "https://www.mydealz.de/deals/xiaomi-redmi-note-14-pro-5g-mit-gewinn-mediamarkt-tarifwelt-1eur-zuzahlung-und-999eur-im-monat-2893081",
   "https://www.preisjaeger.at/deals/tefal-3er-set-ingenio-natural-force-l3969202-mit-22-cm-bzw-26-cm-durchmesser-374279",
   "https://www.dealabs.com/bons-plans/malette-de-peintures-vallejo-true-metallic-metal-full-collection-80-teintes-3483082",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/estee-lauder-advanced-night-repair-serum-95ml-skincare-gift-set-5061827",
   "https://www.hotukdeals.com/deals/thermomaven-p2-upgraded-wireless-meat-thermometer-with-2-probes-6-sensors-wifi-unlimited-range-with-voucher-sold-by-auros-technology-fba-5061826",
   "https://www.hotukdeals.com/deals/dredd-4k-ultra-hd-import-includes-blu-ray-5061825",
-  "https://www.hotukdeals.com/deals/active-100-protein-shaker-bottle-500ml-with-extra-compartment-red-or-blue-ps284-5061824"
+  "https://www.hotukdeals.com/deals/active-100-protein-shaker-bottle-500ml-with-extra-compartment-red-or-blue-ps284-5061824",
+  "https://www.mydealz.de/deals/mammut-haldigrat-hooded-jacket-women-wintersport-jacke-wassersaule-30000-abnehmbarer-schneefang-unterarm-rv-xs-bis-xl-2893312",
+  "https://www.preisjaeger.at/deals/tefal-ice-force-messerset-3-tlg-k2324s-374277",
+  "https://www.preisjaeger.at/gutschein/graz-gratis-lieferung-bei-velofood-374276",
+  "https://www.dealabs.com/bons-plans/doudoune-sans-manches-inesis-mw500-marine-taille-s-au-3xl-modele-femme-au-meme-prix-3483379",
+  "https://www.dealabs.com/bons-plans/baskets-nike-vomero-18-plusieurs-coloris-tailles-du-40-au-475-3483378",
+  "https://nl.pepper.com/aanbiedingen/watch-face-catalog-amoled-wijzerplaten-wear-os-6-431925",
+  "https://www.hotukdeals.com/deals/dkny-radde-mens-thick-socks-pack-of-3-one-size-7-11-5061830",
+  "https://www.hotukdeals.com/deals/after-eight-dark-mint-chocolate-box-300g-more-card-price-5061829"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796970223.1010048,
-  "ebay": 1796971288.2515988
+  "geizhals": 1796972215.5046418,
+  "ebay": 1796972215.5046418
  },
  "ebay_seen": {
   "187110721591": 139.1,
