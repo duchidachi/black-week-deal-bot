@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/amazon-kindle-fischbrotchen-sind-auch-nur-weihnachten-strandhaus-der-herzen-abgeschlossener-winterroman-ebook-42420-bew-2893034",
-  "https://www.preisjaeger.at/deals/kingroon-petg-3d-drucker-filament-multicolor-10kg-in-zwei-verschiedenen-ausfuhrungen-374274",
-  "https://www.dealabs.com/bons-plans/chargeur-secteur-gan-anker-zolo-140-w-4-ports-pd-31-ecran-couleur-cable-usb-c-15-m-3483023",
-  "https://www.dealabs.com/bons-plans/baskets-basses-new-balance-unisex-timberwolflight-gold-coloured-metallic-3483022",
   "https://www.dealabs.com/bons-plans/ecouteurs-ouverts-sans-fil-soundcore-aerofit-2-anker-bluetooth-54-ldac-42-h-qi-vendeur-tiers-3483020",
   "https://www.dealabs.com/bons-plans/exclusivites-lego-icons-10365-le-bateau-pirate-du-capitaine-jack-sparrow-3483018",
   "https://www.dealabs.com/bons-plans/deshumidificateur-dair-compact-comfee-aqua-dry-12-12-14-lj-20-35-m2-mode-nuit-36-db-3483019",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/inno3d-geforce-rtx-5070-twin-x2-oc-carte-graphique-3483342",
   "https://www.dealabs.com/bons-plans/rtx-5070-3483341",
   "https://www.hotukdeals.com/deals/the-bourne-identity-5-film-collection-uhd-prime-video-to-buy-5061794",
-  "https://www.hotukdeals.com/deals/black-goblin-gsv101b-19-handheld-stick-vacuum-cleaner-free-cc-5061793"
+  "https://www.hotukdeals.com/deals/black-goblin-gsv101b-19-handheld-stick-vacuum-cleaner-free-cc-5061793",
+  "https://www.mydealz.de/deals/red-dawn-die-rote-flut-3-disc-limited-steelbook-uhd-blu-ray-blu-ray-bonus-blu-ray-2893284",
+  "https://www.mydealz.de/deals/amazon-lego-disney-pixar-alien-mit-pizza-planet-raketenfahrt-43307-714-teile-2893283",
+  "https://www.mydealz.de/deals/indiana-jones-4-movie-collection-4-filme-als-set-4k-blu-ray-blu-at-amazon-2893282",
+  "https://www.dealabs.com/bons-plans/polo-ralph-lauren-lot-de-3-maillots-cintres-a-col-rond-4-pack-differents-100-coton-du-s-au-xxl-3483345"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796966261.3878195,
-  "ebay": 1796966261.3878195
+  "ebay": 1796967308.938595
  },
  "ebay_seen": {
   "187110721591": 139.1,
