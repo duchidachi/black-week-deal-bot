@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/50-en-bon-dachat-au-leclerc-de-clichy-92-3483092",
-  "https://www.dealabs.com/bons-plans/hot-wheels-unleashed-2-turbocharged-dematerialise-xbox-seriesone-3483090",
-  "https://www.chollometro.com/ofertas/fisher-price-peluche-monito-morado-para-bebe-2110893",
-  "https://www.chollometro.com/ofertas/saucony-endorphin-elite-2-unisex-diferentes-tallas-y-precio-en-funcion-del-color-2110891",
-  "https://www.chollometro.com/ofertas/steelseries-rival-3-wireless-gen-2-negro-2110889",
-  "https://www.chollometro.com/ofertas/zapatillas-pepe-jeans-nolan-essence-m-tallas-40-a-44-2110887",
-  "https://www.chollometro.com/ofertas/xiaomi-redmi-note-15-5g-8512gb-color-negro-2110883",
-  "https://www.chollometro.com/ofertas/coche-delorean-de-radio-control-vehiculo-teledirigido-con-funcion-turbo-y-luz-hasta-10-kmh-carga-usb-9334627314r00-2110881",
-  "https://www.chollometro.com/ofertas/oporto-vuelos-hotel-4-con-desayuno-spa-diario-y-entrada-a-livraria-lello-desde-145eurpersona-hasta-febrero-2110894",
-  "https://nl.pepper.com/aanbiedingen/dewalt-dce580n-xj-accu-kitspuit-18v-xr-431790",
   "https://www.hotukdeals.com/deals/terrys-chocolate-orange-145g-more-card-price-5061450",
   "https://www.hotukdeals.com/deals/reebok-cross-truck-one-sports-backpack-with-laptop-compartment-5061449",
   "https://www.mydealz.de/deals/vigrue-drehmomentschlussel-14-bitset-fur-fahrrad-motorrad-5-25-nm-4-genauigkeit-verlangerung-universalgelenk-magnetische-zundkerzenh-2893096",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/panasonic-series-800-es-lv97-shaver-with-cleaning-station-5061839",
   "https://www.hotukdeals.com/deals/mens-fleece-lined-insulated-puffer-vest-olive-l-sizes-m-ps1110-navy-black-charcoal-s-xxl-prices-vary-slightly-by-sizecolour-5061838",
   "https://www.hotukdeals.com/deals/estee-lauder-holiday-blockbuster-gift-set-5061837",
-  "https://www.hotukdeals.com/deals/coyote-vs-acme-2026-4k-dolby-vision-to-buy-5061836"
+  "https://www.hotukdeals.com/deals/coyote-vs-acme-2026-4k-dolby-vision-to-buy-5061836",
+  "https://www.mydealz.de/deals/vantrue-nexus-5s-dashcam-bundle-mit-vp03-hardwire-kit-und-lte-modul-4-kanal-aufzeichnung-und-247-parkuberwachung-2893320",
+  "https://www.mydealz.de/deals/wilfa-probaker-kuchenmaschine-timer-nxt-dual-action-knetsystem-700-w-bldc-motor-7-l-edelstahlschussel-fur-bis-zu-5-kg-teig-km4gy-t70-2892770",
+  "https://www.mydealz.de/deals/lokal-iphone-18-pro-256-gb-schwarz-bei-marktkauf-rhein-ruhr-mit-der-marktkauf-app-frsa-2893319",
+  "https://www.mydealz.de/deals/nici-wild-friends-kuscheltier-elefant-el-flora-62741-25-cm-graues-pluschtier-prime-2893318",
+  "https://www.preisjaeger.at/deals/prime-baseus-eli-sport-2-open-ear-kopfhorer-weiss-a0102704-bluetooth-60-ldac-ipx7-45h-akku-374278",
+  "https://www.preisjaeger.at/deals/edustore-12-monate-norton-vpn-gratis-374281",
+  "https://www.dealabs.com/bons-plans/thermomaven-g1-thermometre-cuisine-sans-fil-wi-fi-et-sub-1g-signal-10x-3483395",
+  "https://www.dealabs.com/bons-plans/overcooked-sur-pc-dematerialise-steam-3483394",
+  "https://www.hotukdeals.com/deals/mens-nike-air-force-1-07-trainers-whiteblack-sizes-55-17-5061843",
+  "https://www.hotukdeals.com/deals/emporio-armani-she-for-women-edp-100ml-superdrug-ps3520-5061842"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796972215.5046418,
-  "ebay": 1796972215.5046418
+  "ebay": 1796973280.866561
  },
  "ebay_seen": {
   "187110721591": 139.1,
