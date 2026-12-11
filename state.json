@@ -48,7 +48,7 @@
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T18:31:52+00:00"
+   "checked": "2026-12-11T19:03:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/saga-resident-evil-4-village-remake-trilogy-bloodborne-metro-bioshock-monster-hunter-007-the-last-of-us-spyro-sonic-2111862",
-  "https://www.chollometro.com/ofertas/oporto-2-noches-en-lenscape-coterie-con-desayuno-vino-y-mejora-de-habitacion-para-2-desde-259-eur-2111859",
-  "https://www.chollometro.com/ofertas/daddario-cejilla-pro-para-guitarra-negro-2111856",
-  "https://www.hotukdeals.com/deals/bisto-best-lamb-gravy-granules-230-g-jar-1-pack-5062069",
-  "https://www.hotukdeals.com/deals/nintendo-sports-resort-rayman-legends-retold-ps2969-minecraft-ps2069-nintendo-switch-2-wcode-free-cc-over-ps30-5062067",
-  "https://www.hotukdeals.com/deals/dreo-20-db-standing-fan-for-bedroom-120120-omni-directional-cooling-fans-90-ft-circulator-with-remote-dc-motor-pedestal-fans-5062066",
-  "https://www.hotukdeals.com/deals/milwaukee-m18-bpp2q-402c-18v-2-x-40ah-li-ion-redlithium-cordless-twin-pack-5062065",
-  "https://www.hotukdeals.com/deals/paladone-officially-licensed-nintendo-super-mario-ceramic-mug-300ml-5062064",
-  "https://www.mydealz.de/deals/kuckulino-schwarzwalduhr-exs-line-3006-pq-mit-quarzwerk-und-kuckucksruf-2893488",
   "https://www.dealabs.com/bons-plans/ceinture-homme-levis-alderpoint-taille-80-85-95-100-105-110-3483586",
   "https://www.dealabs.com/bons-plans/ghost-of-yotei-ps5-3483573",
   "https://www.dealabs.com/bons-plans/jusqua-50-de-remise-en-bon-dachat-sur-produits-de-noel-3483578",
@@ -1558,7 +1549,16 @@
   "https://nl.pepper.com/aanbiedingen/eerste-jaar-kpn-gigabit-internet-voor-25-euro-per-maand-432041",
   "https://www.hotukdeals.com/deals/amazon-fire-tv-stick-4k-max-newest-gen-supports-wi-fi-6e-ambient-experience-find-tv-programmes-faster-with-alexa-5062477",
   "https://www.hotukdeals.com/deals/amazon-fire-tv-stick-4k-plus-streaming-device-supports-wi-fi-6-dolby-visionatmos-hdr10-find-tv-programmes-faster-with-alexa-5062476",
-  "https://www.hotukdeals.com/deals/shut-the-box-game-2-6-player-wooden-table-classic-dice-game-sold-by-havnidy-fba-5062474"
+  "https://www.hotukdeals.com/deals/shut-the-box-game-2-6-player-wooden-table-classic-dice-game-sold-by-havnidy-fba-5062474",
+  "https://www.mydealz.de/deals/lidl-carrera-go-track-battle-68m-2893788",
+  "https://www.mydealz.de/deals/haribo-kiddies-big-box-900g-und-weitere-siehe-beschreibung-2893787",
+  "https://www.mydealz.de/deals/bspicksport-adidas-herren-sneaker-run-84-fur-3999eur-auch-bei-picksport-versand-2889007",
+  "https://www.dealabs.com/bons-plans/station-denergie-anker-solix-c2000-gen-2-panneau-solaire-2-x-200-w-3483928",
+  "https://www.dealabs.com/bons-plans/eau-de-parfum-armaf-niche-black-onyx-90ml-3483927",
+  "https://www.chollometro.com/ofertas/apple-iphone-14-starlight-blanco-movil-ios-128-gb-6-gb-ram-61-2112465",
+  "https://www.chollometro.com/ofertas/vasagle-estanteria-de-cocina-con-enchufe-multiple-4-niveles-mueble-cocina-barra-de-cafe-estante-ajustable-8-ganchos-s-80-x-40-x-140-cm-2112463",
+  "https://www.chollometro.com/ofertas/motorola-edge-60-5g-12gb512gb-por-32292-eur-2112461",
+  "https://www.chollometro.com/ofertas/reebok-college-overhead-hoodie-2112459"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797013795.4636924,
-  "ebay": 1797014872.9939582
+  "geizhals": 1797015796.7257736,
+  "ebay": 1797015796.7257736
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1994,5 +1994,9 @@
   "https://www.mydealz.de/deals/metro-saga-bundle-595eur-506eur-mit-choice-abo-moglich-metro-2033-redux-metro-last-light-redux-metro-exodus-dlcs-pc-mac-steam-key-2870716",
   "https://www.mydealz.de/deals/magenta-moments-runde-2-weihnachtsbaum-bei-obi-fur-telekom-kunden-uber-meinmagenta-app-2893718"
  ],
- "geizhals": {}
+ "geizhals": {
+  "blocks": 1,
+  "pause_until": 1797019415.8508892,
+  "blocked_since": 1797015815.850891
+ }
 }
