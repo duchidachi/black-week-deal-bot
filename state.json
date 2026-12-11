@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/maillot-de-foot-paris-saint-germain-adulte-taille-l-3483637",
-  "https://www.chollometro.com/ofertas/lavavajillas-integrable-60-cm-serie-5000-airdry-13-cubiertos-gi5200e1sz-aeg-2112003",
-  "https://www.chollometro.com/ofertas/daddario-afinador-eclipse-con-clip-para-guitarra-negro-2112002",
-  "https://www.chollometro.com/ofertas/supradyn-energy-180-comprimidos-con-13-vitaminas9-minerales-y-coenzima-q10-2111998",
-  "https://www.chollometro.com/ofertas/procesador-intel-core-ultra-5-245kf-box-2111996",
-  "https://www.chollometro.com/ofertas/cadenas-para-nieve-para-coche-ninonly-8pcs-cadenas-de-nieve-universale-de-emergencia-ajustables-para-vehiculos-coche-camioneta-suv-2111999",
-  "https://nl.pepper.com/aanbiedingen/air-wick-elektrische-starterkit-van-eur299-voor-eur0-431995",
-  "https://nl.pepper.com/aanbiedingen/rituals-intuitia-velvety-foaming-shower-gel-eur763-vanaf-3-stuks-nog-eens-10-korting-vanaf-eur60-classic-member-gift-travel-parfum-431994",
-  "https://www.hotukdeals.com/deals/gozney-arc-lite-off-black-outdoor-pizza-oven-for-12-inch-pizzas-5062150",
-  "https://www.hotukdeals.com/deals/niimbot-d110-label-maker-for-custom-waterproof-name-stickers-with-1-roll-using-code-niimbot-eu-fba-5062149",
-  "https://www.hotukdeals.com/deals/viltrox-af-25mm-f17-air-aps-c-prime-lens-nikon-z-fuji-xf-sony-e-mount-with-code-5062148",
-  "https://www.hotukdeals.com/deals/green-day-tshirt-american-idiot-3xl-5062146",
-  "https://www.hotukdeals.com/deals/danish-endurance-winter-scarf-merino-wool-soft-warm-available-in-grey-navy-black-dark-green-sold-by-danishenduranceuk-5062147",
   "https://www.hotukdeals.com/deals/google-pixel-11-pro-xl-256gb-obsidian-refurb-excellent-sold-by-rebxshop-5062144",
   "https://www.mydealz.de/deals/tectake-kamerakoffer-wasserdichter-outdoor-transportkoffer-35-liter-56-42-21-cm-inkl-wurfelschaumstoff-2893535",
   "https://www.mydealz.de/deals/dji-mini-5-pro-fly-more-combo-rc-n3-1-cmos-4k120-fps-3-akkus-fur-73236eur-mit-klarna-aliexpress-2893536",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/tv-qled-80-cm-32-xiaomi-a-pro-2026-hd-con-google-tv-smart-tv-dolby-audio-dts-x-2112574",
   "https://www.hotukdeals.com/deals/moonlight-peaks-nintendo-switch-2-5062554",
   "https://www.hotukdeals.com/deals/blink-outdoor-4-camera-with-free-blink-mini-2k-sync-module-core-included-5062553",
-  "https://www.hotukdeals.com/deals/adidas-liverpool-fc-baseball-cap-whiteactive-maroon-size-m-l-5062552"
+  "https://www.hotukdeals.com/deals/adidas-liverpool-fc-baseball-cap-whiteactive-maroon-size-m-l-5062552",
+  "https://www.mydealz.de/deals/johnnie-walker-blue-label-nur-fur-kurze-zeit-im-angebot-der-premium-blend-von-johnnie-walker-blended-scotch-whisky-40-vol-07l-2893834",
+  "https://www.preisjaeger.at/deals/billa-olz-winterkuchen-gratis-fur-100-os-personalisiert-374329",
+  "https://www.dealabs.com/bons-plans/adherents-confo-barre-de-son-21-philips-tab5309-caisson-de-basses-sans-fil-240-w-hdmi-arc-bluetooth-54-766-cm-3483973",
+  "https://www.dealabs.com/bons-plans/crazy-chic-message-bracelets-kit-creatif-bijoux-a-personnaliser-des-7-ans-3483971",
+  "https://www.chollometro.com/ofertas/smartwatch-garmin-vivoactive-6-verde-amoled-gps-8-gb-2112584",
+  "https://nl.pepper.com/aanbiedingen/gratis-1-maand-discord-nitro-xbox-game-pass-essential-nieuwe-en-terugkerende-gebruikers-432059",
+  "https://nl.pepper.com/aanbiedingen/adidas-mens-terrex-skychaser-ax5-hiking-shoes-shadow-olive-niet-gore-tex-432058",
+  "https://www.hotukdeals.com/deals/blackdecker-18v-cordless-hammer-drill-bcd700s1k-gb-battery-charger-and-kitbox-included-5062561",
+  "https://www.hotukdeals.com/deals/abyssus-descenders-next-palworld-ark-survival-ascended-wizard-with-a-gun-warehouse-catastrophe-pcsteam-free-to-play-weekend-5062560",
+  "https://www.hotukdeals.com/deals/cocoon-nintendo-switch-5062559",
+  "https://www.hotukdeals.com/deals/barbie-in-the-nutcracker-clara-ballerina-doll-with-nutcracker-5062558",
+  "https://www.hotukdeals.com/deals/godzilla-destroy-all-monsters-melee-remastered-ps5-free-cc-only-5062557",
+  "https://www.hotukdeals.com/deals/universal-replacement-samsung-remote-control-for-samsung-tvs-with-teletext-button-5062555"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797019525.040349,
-  "ebay": 1797020450.512053
+  "geizhals": 1797021374.5949204,
+  "ebay": 1797021374.5949204
  },
  "ebay_seen": {
   "187110721591": 139.1,
