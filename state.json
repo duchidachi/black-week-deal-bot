@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ibood-beurer-bm-85-oberarm-blutdruckmessgerat-mit-bluetooth-akku-fur-4590-eur-inkl-versand-statt-7798-eur-41-2893562",
-  "https://www.mydealz.de/deals/sofirn-st10-edc-taschenlampe-1000-lumen-2893561",
-  "https://www.mydealz.de/deals/technisat-digitradio-320-stereo-digitalradio-dab-ukw-cd-player-bluetooth-53-usb-25-w-rms-tft-farbdisplay-wecker-sleeptimer-2893560",
-  "https://www.mydealz.de/deals/ibood-philips-neopix-110-mini-beamer-720p-hdmi-wlan-fur-5590-eur-inkl-versand-statt-12515-eur-55-2893559",
-  "https://www.mydealz.de/deals/midea-mdrb541eia45-kuhl-gefrierkombination-400-l-dark-inox-eek-a-total-no-frost-0-c-zone-smart-home-201-60-cm-2893558",
-  "https://www.preisjaeger.at/deals/jo-app-mastercard-spiel-am-handy-bis-zum-1912-taglich-bis-zu-6-os-sammeln-374334",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-7-rm-mvp-92-du-405-au-475-3483679",
-  "https://www.chollometro.com/ofertas/camara-digital-con-wifi-dual-cameramacro-y-angular-para-selfie-2112058",
   "https://www.chollometro.com/ofertas/mando-horipad-turbo-super-mario-switch-2112056",
   "https://www.chollometro.com/ofertas/vermouth-padro-co-rojo-clasico-750-ml-2112054",
   "https://www.chollometro.com/ofertas/funda-24-juegos-para-nintendo-switch-2112053",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/2-puzzles-de-1000-piezas-cada-uno-san-francisco-2112651",
   "https://nl.pepper.com/aanbiedingen/prima-schoenen-bijzonder-lage-prijs-432063",
   "https://www.hotukdeals.com/deals/unicorn-academy-island-of-magic-special-edition-ps5-5062589",
-  "https://www.hotukdeals.com/deals/spyro-a-realm-beyond-ps5-switch-2-xbox-series-x-physical-pre-order-ps4795-free-delivery-at-the-game-collection-5062588"
+  "https://www.hotukdeals.com/deals/spyro-a-realm-beyond-ps5-switch-2-xbox-series-x-physical-pre-order-ps4795-free-delivery-at-the-game-collection-5062588",
+  "https://www.mydealz.de/deals/vodafone-ipad-2025-11-wifi-128gb-499eur-otelo-unlimited-5g-2499eurmonat-50eur-bonus-15eur-gutschein-eff-478eurmonat-2893859",
+  "https://www.mydealz.de/deals/lokal-coburg-yamaha-rx-v6a-72-av-receiver-4fach-payback-57724eur-effektiv-2893858",
+  "https://www.dealabs.com/bons-plans/coffret-a-douilles-216-pieces-14-38-12-72-dents-3483997",
+  "https://www.chollometro.com/ofertas/2-puzzles-de-1000-piezas-cada-uno-grecia-2112656",
+  "https://www.hotukdeals.com/deals/philips-evnia-27m2n3291pl-27-inch-fhd-gaming-monitor-260hz-fast-ips-panel-1ms-gtg-hdr10-g-sync-compatible-5062593",
+  "https://www.hotukdeals.com/deals/blink-mini-pan-tilt-2k-newest-gen-pan-tilt-indoor-plug-in-smart-security-camera-pet-camera-2k-video-with-auto-tracking-360-view-5062592",
+  "https://www.hotukdeals.com/deals/return-flights-from-london-gatwick-lgw-to-taipei-tpe-taiwan-from-ps367-january-dates-checked-bag-hand-luggage-incl-5062591",
+  "https://www.hotukdeals.com/deals/blink-mini-2k-newest-gen-plug-in-home-security-camera-with-2k-video-resolution-4x-zoom-2-cameras-5062590"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797023220.9938443,
-  "ebay": 1797024144.509039
+  "geizhals": 1797025068.432413,
+  "ebay": 1797025068.432413
  },
  "ebay_seen": {
   "187110721591": 139.1,
