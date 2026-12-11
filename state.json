@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/ratchet-clank-playstation-hits-voor-playstation-4-ps5-update-at-bol-432021",
-  "https://nl.pepper.com/aanbiedingen/55-inch-4k-uhd-qled-smart-tv-55pqs780112-432020",
   "https://www.hotukdeals.com/deals/melitta-1030-11-aromafresh-ii-therm-pro-filter-coffee-machine-ps10999-with-first-order-vipcode-black-free-anti-calc-powder-5062267",
   "https://www.hotukdeals.com/deals/kenwood-kmix-stand-mixer-1000w-5l-stainless-steel-bowl-green-5062266",
   "https://www.hotukdeals.com/deals/soxco-quarter-work-socks-men-black-high-ankle-socks-women-10-pairs-sold-by-moonway-uk-fba-5062265",
@@ -1558,7 +1556,9 @@
   "https://www.chollometro.com/ofertas/delonghi-tostadora-con-pinzas-550w-varios-colores-disponibles-2112785",
   "https://www.chollometro.com/ofertas/2-pack-mando-inalambrico-wireless-bluetooth-controlador-con-doble-vibracion-2112784",
   "https://www.hotukdeals.com/deals/playstation5-dualsense-wireless-controller-good-as-new-white-black-chroma-edition-ps40-5062658",
-  "https://www.hotukdeals.com/deals/the-elf-on-the-shelf-boy-5062657"
+  "https://www.hotukdeals.com/deals/the-elf-on-the-shelf-boy-5062657",
+  "https://www.mydealz.de/deals/kaufland-ab-1712-250g-glas-manuka-honig-mgo-400-2893916",
+  "https://www.mydealz.de/deals/rossmann-cyborg-hand-hydraulisch-gesteuerte-xxl-roboter-hand-2893915"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797032475.8572478,
-  "ebay": 1797032475.8572478
+  "ebay": 1797033400.683695
  },
  "ebay_seen": {
   "187110721591": 139.1,
