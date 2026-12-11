@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/gratis-te-claimen-the-dark-meadow-horn-iosandroid-epic-games-431845",
-  "https://www.hotukdeals.com/deals/pcsteam-dungeons-2-complete-edition-pc-windows-macos-steamos-linux-5061359",
   "https://www.hotukdeals.com/vouchers/httpswwwbluelightcardcoukcompanycidf5c2e9839db000d4889d2cc14262ddd0oidedc55086780c71c8ca0d1e3a6238dc1a-5061358",
   "https://www.dealabs.com/bons-plans/ecran-pc-32-aoc-cq32g4ve-qhd-180hz-fast-va-incurve-05ms-adaptive-sync-3483003",
   "https://www.chollometro.com/ofertas/funko-baraja-de-cartas-2110770",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/24-teiliges-ibiza-steingut-geschirrset-6-personen-schussel-und-teller-set-versch-farben-prime-12tlg-4995eur-black-friday-sale-2893246",
   "https://www.hotukdeals.com/deals/minecraft-xbox-5061762",
   "https://www.hotukdeals.com/deals/vicks-vapopads-menthol-scented-pads-with-essential-oils-5061761",
-  "https://www.hotukdeals.com/deals/mouse-pi-for-hire-ps5-5061763"
+  "https://www.hotukdeals.com/deals/mouse-pi-for-hire-ps5-5061763",
+  "https://www.hotukdeals.com/deals/broccoli-swede-red-cabbage-each-clubcard-price-5061765",
+  "https://www.hotukdeals.com/deals/amazon-basics-tactical-led-torch-140-lumen-3-modes-zoomable-water-resistant-aluminium-lanyard-batteries-included-5061764"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1796954343.9163818,
-  "ebay": 1796954343.9163818
+  "ebay": 1796955426.4226937
  },
  "ebay_seen": {
   "187110721591": 139.1,
