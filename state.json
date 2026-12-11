@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T00:54:59+00:00"
+   "checked": "2026-12-11T01:27:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T00:54:42+00:00"
+   "checked": "2026-12-11T01:26:24+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T00:53:51+00:00"
+   "checked": "2026-12-11T01:27:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T00:53:30+00:00"
+   "checked": "2026-12-11T01:28:16+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 501.76,
-   "checked": "2026-12-11T00:52:57+00:00"
+   "checked": "2026-12-11T01:26:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T00:53:09+00:00"
+   "checked": "2026-12-11T01:26:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T00:54:05+00:00"
+   "checked": "2026-12-11T01:26:04+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/hotel-4-a-salou-espagne-5j4n-pour-2-hotel-olympus-palace-4-chambre-avec-terrasse-demi-pension-avec-eau-et-vin-162eurp-mai-3482921",
-  "https://www.dealabs.com/bons-plans/bauhaus-montre-pour-homme-2064-1-3482999",
-  "https://www.dealabs.com/bons-plans/control-resonant-ps5-3482998",
-  "https://www.dealabs.com/bons-plans/ensemble-3-poeles-inox-202428cm-auchan-4-temps-92-3482997",
   "https://www.dealabs.com/bons-plans/consoles-zelda-switch-2-batterie-remplacable-edition-limitee-40-ieme-anniversaire-3482996",
   "https://www.chollometro.com/ofertas/samsung-9100-pro-ssd-1-tb-pcie-50-2110750",
   "https://www.hotukdeals.com/deals/fullers-london-pride-outstanding-ale-8-x-500ml-47-abv-amber-ale-brewed-in-london-5061357",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/jeu-de-2-disques-de-frein-bosch-bd109-essieu-avant-ventiles-3483318",
   "https://www.hotukdeals.com/deals/belkin-boostcharge-2-in-1-magnetic-foldable-qi2-charger-15w-5ft-cable-36w-brick-sold-by-appliances4u-fba-5061745",
   "https://www.hotukdeals.com/deals/2-x-dewalt-tstak-vi-tool-storage-system-17-w-code-rewards-member-free-cc-5061749",
-  "https://www.hotukdeals.com/deals/bourne-5-film-collection-apple-store-5061747"
+  "https://www.hotukdeals.com/deals/bourne-5-film-collection-apple-store-5061747",
+  "https://www.dealabs.com/bons-plans/bioshock-legacy-collection-bioshock-legacy-edition-bioshock-2-legacy-bioshock-infinite-legacy-sur-nintendo-switch-2-dematerialise-3483319",
+  "https://www.hotukdeals.com/deals/2-x-stanley-fatmax-deep-pro-organiser-14-12-x-18-bogof-further-20-off-w-code-rewards-members-5061753",
+  "https://www.hotukdeals.com/deals/starfield-ps5-5061752",
+  "https://www.hotukdeals.com/deals/dewalt-tstak-3-in-1-rolling-workshop-wcode-free-cc-5061751"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1796950364.1110516,
-  "ebay": 1796951424.1923246
+  "geizhals": 1796952348.4724545,
+  "ebay": 1796952348.4724545
  },
  "ebay_seen": {
   "187110721591": 139.1,
