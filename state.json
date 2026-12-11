@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lego-technic-suv-jeep-wrangler-rubicon-42227-juguetes-para-ninos-de-10-anos-maqueta-de-coche-todoterreno-con-motor-v6-2112096",
-  "https://www.chollometro.com/ofertas/samsonite-roader-bolsa-de-viaje-l-con-ruedas-79-cm-112-l-2112094",
-  "https://www.chollometro.com/ofertas/vichy-dercos-champu-anticaspa-bundle-con-390-ml-y-50-ml-set-de-2-2112097",
-  "https://www.chollometro.com/ofertas/canaan-crema-de-dia-con-aceite-de-oliva-para-piel-seca-50ml-2112095",
-  "https://nl.pepper.com/aanbiedingen/brennenstuhl-premium-line-19-stekkerdoos-8-voudig-ideaal-voor-server-en-netwerkkasten-432011",
-  "https://www.preisjaeger.at/deals/game-of-thrones-die-komplette-serie-blu-ray-374337",
   "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-stanley-sxpw25e-2500-w-170-bars-500-lh-flexible-8-m-enrouleur-kit-canon-a-mousse-3483705",
   "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480-oled-snapdragon-x-8-go-ram-512-go-ssd-windows-11-3483703",
   "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-2e-generation-30eur-cagnotte-3483702",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/dj-set-3484024",
   "https://www.chollometro.com/ofertas/xiaomi-18-pro-12-gb-512-gb-2112711",
   "https://www.chollometro.com/ofertas/ambar-especial-pack-24-latas-x-33-cl-52-volumen-de-alcohol-2112709",
-  "https://www.chollometro.com/ofertas/we-love-katamari-reroll-royal-reverie-nintendo-switch-2112706"
+  "https://www.chollometro.com/ofertas/we-love-katamari-reroll-royal-reverie-nintendo-switch-2112706",
+  "https://www.mydealz.de/deals/amazon-prime-bgs-diy-50867-wasserwaage-120-mm-aluminium-vertikale-und-horizontale-libelle-gefraste-sohle-fur-engen-raum-2893882",
+  "https://www.mydealz.de/deals/amazon-paladone-star-wars-r2-d2-edelstahl-reisebecher-450-ml-fur-1343-eur-2893881",
+  "https://www.dealabs.com/bons-plans/10-des-60eur-dachat-sur-tout-le-site-ex-les-cerisiers-en-fleurs-lego-art-31218-via-remise-au-panier-3484027",
+  "https://www.dealabs.com/bons-plans/tumblin-monkeys-3484026",
+  "https://www.chollometro.com/ofertas/sudadera-de-hombre-regular-fit-con-botones-selected-2112712",
+  "https://www.chollometro.com/ofertas/camisa-manga-larga-para-hombre-estructura-denim-jacquard-easy-wear-indigo-2112708"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797026917.4798865,
-  "ebay": 1797027855.6130323
+  "geizhals": 1797028780.5004995,
+  "ebay": 1797028780.5004995
  },
  "ebay_seen": {
   "187110721591": 139.1,
