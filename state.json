@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T16:19:05+00:00"
+   "checked": "2026-12-11T16:51:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T16:18:53+00:00"
+   "checked": "2026-12-11T16:51:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T16:18:33+00:00"
+   "checked": "2026-12-11T16:52:11+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T16:17:40+00:00"
+   "checked": "2026-12-11T16:52:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 506.76,
-   "checked": "2026-12-11T16:19:40+00:00"
+   "last": 506.75,
+   "checked": "2026-12-11T16:50:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T16:19:25+00:00"
+   "checked": "2026-12-11T16:51:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T16:18:15+00:00"
+   "checked": "2026-12-11T16:51:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/choceur-chocolate-snowballs-80g-5061973",
-  "https://www.mydealz.de/deals/pokemon-upc-30-jahre-box-tag-nacht-ab-sofort-kaufland-neckarsulm-2893424",
-  "https://www.mydealz.de/deals/burgerme-gratis-susskartoffelpommes-mbw-1999-eur-2893425",
-  "https://www.mydealz.de/deals/exodus-pc-xbox-series-xs-xbox-store-is-play-anywhere-vorbestellerbonus-2893423",
-  "https://www.mydealz.de/deals/amazon-kindle-rache-und-ringelblumen-ein-port-danby-krimi-1-cosy-crime-ageschlossener-fall-ebook-42490-bew-2858378",
-  "https://www.dealabs.com/bons-plans/moufles-de-ski-femme-dakine-sequoia-gore-tex-mitt-membrane-gore-tex-plus-warm-sous-gants-amovibles-3483517",
-  "https://www.dealabs.com/bons-plans/clif-bar-barre-au-beurre-de-cacahuete-12x68-g-3483515",
-  "https://www.dealabs.com/bons-plans/tout-le-site-y-compris-soldes-15-supplementaires-sur-sneakers-et-streetwear-foot-district-via-code-gift15-3483514",
-  "https://www.dealabs.com/bons-plans/bus-tudbus-gratuits-les-samedis-12-19-et-26-decembre-a-douarnenez-29-3483513",
-  "https://www.dealabs.com/bons-plans/nouveaux-clients-compte-courant-carte-visa-esprit-libre-reference-bnp-paribas-jusqua-350eur-davantages-offerts-via-bonus-3483512",
-  "https://www.dealabs.com/codes-promo/rosedeal-marc-orian-60eur-3483508",
-  "https://www.chollometro.com/ofertas/emma-giovanni-pullover-top-2-piezas-mujer-2111709",
-  "https://www.chollometro.com/ofertas/ralph-laurent-club-new-york-eau-de-parfum-para-hombre-100-ml-miniatura-60-ml-2111705",
-  "https://nl.pepper.com/aanbiedingen/lego-editions-lionel-messi-viering-43018-voor-eur7499-ipv-eur17999adviesprijs-58-at-intertoys-amazon-431952",
-  "https://nl.pepper.com/aanbiedingen/whirlpool-wam-87w-be-8-kg-capaciteit-1400-rpm-centrifugeren-energiezuinig-wit-431951",
   "https://www.hotukdeals.com/deals/acezuk-l2-9000a-car-jump-starter-with-air-compressor-160-psi-lcd-display-led-light-5061982",
   "https://www.hotukdeals.com/deals/old-india-garlic-granules-500g-ps367-ss-5061981",
   "https://www.hotukdeals.com/deals/35ps-off-on-orders-over-130ps-for-kobo-on-the-shop-app-5061980",
@@ -1558,7 +1543,22 @@
   "https://www.dealabs.com/bons-plans/xiaomi-18-pro-max-12512-gb-red-with-rear-screen-energy-class-a-via-300-euros-coupon-3483843",
   "https://www.chollometro.com/ofertas/reloj-infantil-digital-para-ninos-y-ninas-de-4-16-anos-2112313",
   "https://www.chollometro.com/ofertas/outbound-gioco-per-ps5-2112312",
-  "https://www.hotukdeals.com/deals/the-flaming-lips-brainville-5062388"
+  "https://www.hotukdeals.com/deals/the-flaming-lips-brainville-5062388",
+  "https://www.mydealz.de/deals/mexican-tears-brennt-auch-ohne-kerzen-33-auf-alles-bis-sonntag-2893730",
+  "https://www.mydealz.de/deals/notinoapp-rabanne-1-million-lucky-eau-de-toilette-100ml-fur-50-eur-inkl-versand-2893729",
+  "https://www.mydealz.de/deals/amazon-asus-tuf-gaming-750w-bronze-evo-gaming-netzteil-2893728",
+  "https://www.mydealz.de/deals/3er-set-x-sense-rauchmelder-mit-sprachalarm-17-standortansagen-10-jahre-batterie-testtaste-kein-blinklicht-im-standby-xs0b-sn-prime-2893727",
+  "https://www.mydealz.de/deals/only-sons-langarmshirt-schwarz-gr-s-xxl-fur-1399-eur-prime-2893726",
+  "https://www.dealabs.com/bons-plans/the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-via-1549eur-en-ba-eleclerc-andrezieux-42-3483852",
+  "https://www.dealabs.com/bons-plans/30-de-remise-des-40eur-dachat-sur-une-selection-de-jouets-ex-jeu-de-construction-hot-wheels-aston-martin-vantage-gt3-793pieces-3483851",
+  "https://www.dealabs.com/bons-plans/kronenbourg-canette-50cl-auchan-hypermarche-3483787",
+  "https://www.chollometro.com/ofertas/rinonera-pepe-jeans-2112318",
+  "https://www.chollometro.com/ofertas/lavadora-secadora-haier-i-pro-series-3-106kg-1400rrpm-envio-e-instalacion-incluido-2112317",
+  "https://nl.pepper.com/aanbiedingen/soyo-b850itx-d5-wifi-am5-mini-itx-moederbord-voor-eur8292-432037",
+  "https://www.hotukdeals.com/deals/vital-baby-toddler-cutlery-6m-30-pack-5062394",
+  "https://www.hotukdeals.com/deals/mae-ploy-massaman-curry-paste-400gram-pack-of-2-ss-ps378-5062393",
+  "https://www.hotukdeals.com/deals/shark-blastboss-charcoal-all-in-one-cordless-5062392",
+  "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wcode-5062390"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797005845.0845966,
-  "ebay": 1797006906.8238106
+  "geizhals": 1797007831.4676628,
+  "ebay": 1797007831.4676628
  },
  "ebay_seen": {
   "187110721591": 139.1,
