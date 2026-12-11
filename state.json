@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/budweiser-beer-20-x-300ml-5062173",
-  "https://www.hotukdeals.com/deals/hama-london-memo-slip-in-photo-album-145-x-195cm-for-100-photos-13-x-18-cm-format-bordeaux-5062172",
-  "https://www.hotukdeals.com/deals/shinobi-art-of-vengeance-pc-steam-steam-deck-sold-by-cdkeynogap-w-code-5062171",
-  "https://www.hotukdeals.com/deals/spigen-onetap-pro-3-magfit-2-in-1-qi2-charger-stand-for-iphone-17161514-5062170",
-  "https://www.hotukdeals.com/deals/superdrug-ps5-friday-deals-eg-wilkinson-studio-london-profusion-cosmetics-free-cc-5062169",
-  "https://www.hotukdeals.com/deals/nissin-cup-noodles-soba-wok-style-sukiyaki-beef-flavour-89-g-8-pack-5062168",
-  "https://www.mydealz.de/deals/beryl-7-dual-band-wi-fi-7-reiserouter-glinet-gl-mt3600be-2893550",
-  "https://www.mydealz.de/deals/lenovo-idea-tab-pro-tablet-qira-8gb-128gb-inkl-stift-und-tastatur-prime-2893549",
-  "https://www.mydealz.de/deals/auto-abo-ford-capri-premium-79-kwh-589eur-pm-20000-km-12-m-2893548",
-  "https://www.mydealz.de/deals/ninja-creami-deluxe-10-in-1-eismaschine-corporate-benefits-2893547",
-  "https://www.mydealz.de/deals/telekom-netz-apple-iphone-air-256gb-freenet-allnet-flat-50gb-5g-fur-4499eur-mtl-24eur-zz-180eur-boni-waiputv-comfort-2893546",
-  "https://www.preisjaeger.at/deals/tonies-adventskalender-ein-knuspriges-weihnachtsfest-374333",
   "https://www.dealabs.com/bons-plans/cric-foxter-bouteille-hydraulique-2-tonnes-via-373eur-cagnotte-3483666",
   "https://www.dealabs.com/bons-plans/stanley-1913-stay-hot-camp-mug-029l-rose-quartz-noir-et-blanc-3483665",
   "https://www.dealabs.com/bons-plans/jeu-fc-2026-switch-2-3483663",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/disney-plus-standard-avec-pub-3483984",
   "https://www.chollometro.com/ofertas/janod-puzzle-de-granja-en-madera-fsc-24-piezas-desde-3-anos-para-ninos-concentracion-y-observacion-formato-302-x-226-cm-2-modelos-2112621",
   "https://nl.pepper.com/aanbiedingen/hentai-games-collection-vol-2-nintendo-switch-432061",
-  "https://www.hotukdeals.com/deals/chad-valley-air-fryer-5062573"
+  "https://www.hotukdeals.com/deals/chad-valley-air-fryer-5062573",
+  "https://www.mydealz.de/deals/the-blood-of-dawnwalker-day-1-edition-ps5-2893850",
+  "https://www.mydealz.de/deals/xiaomi-super-slim-magnetic-power-bank-5000-black-2893849",
+  "https://www.mydealz.de/deals/rrossmann-tonies-horspielfiguren-2893848",
+  "https://www.mydealz.de/deals/free-guy-4k-uhd-blu-ray-imdb-71-prime-2893847",
+  "https://www.mydealz.de/deals/aldi-steuer-2026-onlinekauf-aldi-nordsud-2893815",
+  "https://www.dealabs.com/bons-plans/integrale-jason-bourne-3483979",
+  "https://www.dealabs.com/bons-plans/tp-link-archer-nx600-wifi-6-ax3600mbps-5g-router-3483985",
+  "https://www.dealabs.com/bons-plans/chauffage-dappoint-ceramique-dreo-atom-one-1500w-oscillant-70-mode-eco-3483983",
+  "https://www.hotukdeals.com/deals/blink-outdoor-4-camera-with-free-blink-mini-2k-sync-module-core-included-5062577",
+  "https://www.hotukdeals.com/deals/seiko-prospex-samurai-divers-watch-44mm-automatic-ps20-loyalty-credit-5062576",
+  "https://www.hotukdeals.com/deals/nba-2k27-switch-2-5062575",
+  "https://www.hotukdeals.com/deals/wolfang-wd04-front-dash-cam-1440p-f18-parking-monitor-parking-monitor-night-vision-wdr-170-wide-angle-g-sensor-5062574"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797021374.5949204,
-  "ebay": 1797022298.2790725
+  "geizhals": 1797023220.9938443,
+  "ebay": 1797023220.9938443
  },
  "ebay_seen": {
   "187110721591": 139.1,
