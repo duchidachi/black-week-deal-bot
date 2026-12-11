@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T17:25:51+00:00"
+   "checked": "2026-12-11T17:57:22+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T17:24:00+00:00"
+   "checked": "2026-12-11T17:57:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T17:24:57+00:00"
+   "checked": "2026-12-11T17:58:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T17:24:20+00:00"
+   "checked": "2026-12-11T17:59:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-11T17:25:24+00:00"
+   "checked": "2026-12-11T17:58:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T17:25:09+00:00"
+   "checked": "2026-12-11T17:57:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T17:24:39+00:00"
+   "checked": "2026-12-11T17:58:11+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/2027-ikea-meals-mon-to-fri-small-breakfast-falafel-8-pieces-chicken-meatballs-8-pieces-w-mash-or-fries-8-fish-balls-family-member-5062015",
-  "https://www.hotukdeals.com/deals/lidl-harvest-basket-homestyle-chips-free-on-app-5062013",
-  "https://www.hotukdeals.com/deals/chunky-borg-lined-zip-through-hoodies-with-code-4-colours-available-5062011",
-  "https://www.hotukdeals.com/deals/evolution-power-tools-r185ccsx-circular-saw-with-1020-mm-3-piece-track-5062010",
-  "https://www.mydealz.de/deals/alternate-apnx-v2-midi-tower-glas-pc-gehause-4x-argb-lufter-3-glasseiten-4990eur-mesh-3990eur-2893456",
-  "https://www.mydealz.de/deals/prince-of-persia-the-lost-crown-348eur-metroidvania-mit-wero-bezahlen-google-o-apple-pay-383eur-paypal-395eur-steam-key-2893455",
-  "https://www.mydealz.de/deals/google-pixel-11-pro-256gb-obsidian-63-zoll-quad-hd-120-hz-50-mp-12-gb-ram-2893454",
-  "https://www.mydealz.de/deals/20-rabatt-bei-carvertical-2893453",
-  "https://www.mydealz.de/deals/genealogie-reduzierte-drei-monats-bzw-jahres-passe-fur-digitale-kirchenbucher-bei-archion-2893452",
   "https://www.mydealz.de/deals/tefal-fv6846-dampfbugeleisen-mit-kalkkollektor-und-abschaltautomatik-2893451",
   "https://www.dealabs.com/codes-promo/15-de-remise-sur-une-selection-de-produits-connectes-somfy-3483546",
   "https://www.dealabs.com/bons-plans/puzzles-adultes-40000-pieces-pokemon-un-parcours-festif-3483545",
@@ -1558,7 +1549,16 @@
   "https://www.mydealz.de/deals/jayo-rapid-matte-petg-3d-druck-filament-4-11-kg-grau-fur-841-eurkg-high-speed-bis-600-mms-fur-die-meisten-fdm-drucker-geeignet-2893752",
   "https://www.dealabs.com/bons-plans/places-de-cinema-a-5eur-pour-le-festival-best-of-2025-a-kinepolis-selection-de-films-du-6-au-19-janvier-kinepolisfr-3483887",
   "https://www.dealabs.com/bons-plans/outer-wilds-archaeologist-edition-sur-ps5-3483885",
-  "https://www.hotukdeals.com/deals/halloween-the-game-xbox-series-xs-uk-key-5062433"
+  "https://www.hotukdeals.com/deals/halloween-the-game-xbox-series-xs-uk-key-5062433",
+  "https://www.dealabs.com/bons-plans/boite-a-jouets-doll-chaise-haute-doll-doll-umbrella-stroller-sac-de-rangement-et-15-accessoires-transat-de-poupee-3483891",
+  "https://www.dealabs.com/bons-plans/legacy-of-kain-defiance-remastered-sur-ps5-3483890",
+  "https://www.dealabs.com/bons-plans/selection-de-pneus-michelin-en-promotion-via-odr-3483889",
+  "https://www.hotukdeals.com/deals/now-30-off-selected-jellycats-sale-including-new-season-free-delivery-over-ps100-5062439",
+  "https://www.hotukdeals.com/deals/dove-store-restore-balance-hand-care-collection-gift-set-2-piece-5062438",
+  "https://www.hotukdeals.com/deals/disney-christmas-bells-2026-1-mystery-character-inside-12-to-collect-2-for-ps1-with-more-card-5062437",
+  "https://www.hotukdeals.com/deals/angostura-3-year-old-superior-white-premium-caribbean-rum-375-abv-70cl-aged-3-year-5062436",
+  "https://www.hotukdeals.com/deals/aqua-optima-by-laica-evolve-4-water-filters-5062435",
+  "https://www.hotukdeals.com/deals/squeegee-colour-squeeze-art-kit-for-kids-4-8-blooms-bugs-themed-5062434"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797009820.211294,
-  "ebay": 1797010881.0362997
+  "geizhals": 1797011806.2360036,
+  "ebay": 1797011806.2360036
  },
  "ebay_seen": {
   "187110721591": 139.1,
