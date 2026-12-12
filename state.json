@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/chatgpt-astra-63-mit-dreifachen-nutzungslimits-fur-plus-pro-und-business-2894028",
-  "https://www.dealabs.com/bons-plans/amazon-basics-brosse-telescopique-de-lavage-auto-manche-long-extensible-jusqua-1588-cm-gant-en-microfibre-3484206",
-  "https://www.dealabs.com/bons-plans/manchons-gore-wear-arm-warmers-3484205",
-  "https://www.dealabs.com/bons-plans/nouveaux-abonnes-abonnement-canal-la-totale-canal-netflix-hbo-max-bein-sports-eurosport-4-ecrans-engagement-24-mois-3484204",
-  "https://nl.pepper.com/aanbiedingen/columbia-pike-lake-novelty-winterjas-eur8297-eur25-cadeaubontegoed-bij-bever-432098",
-  "https://nl.pepper.com/aanbiedingen/azzaro-the-most-wanted-eau-de-parfum-intense-100ml-432097",
-  "https://www.hotukdeals.com/deals/apple-airpods-5-wireless-earbuds-bluetooth-headphones-active-noise-cancellation-5062821",
-  "https://www.hotukdeals.com/deals/lego-harry-potter-luna-lovegoods-house-5-minifigures-light-brick-76467-wcode-free-cc-5062820",
-  "https://www.hotukdeals.com/deals/lian-li-lancool-217-5062819",
-  "https://www.hotukdeals.com/deals/5-nights-northern-europe-cruise-full-board-i-2-adults-i-from-southampton-i-inside-cabin-i-po-i-8th-13th-feb-2027-wcode-5062818",
-  "https://www.hotukdeals.com/deals/apple-watch-ultra-4-gps-cellular-49mm-smartwatch-natural-titanium-case-wvoucher-translucent-grey-ocean-band-5062817",
-  "https://www.mydealz.de/deals/kaufland-alakrana-thunfisch-250g-in-sashimi-qualitat-saku-und-steak-2894030",
   "https://www.mydealz.de/deals/nike-w-air-force-1-07-sneaker-gr-43-445-fur-5839-eur-2894029",
   "https://www.dealabs.com/bons-plans/300-points-revolut-3484215",
   "https://www.dealabs.com/bons-plans/multicuiseur-cookeo-yy5658fb-moulinex-via-36eur-sur-la-carte-de-fidelite-selection-de-magasins-3484214",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/rayman-legends-retold-xbox-series-xs-key-5063225",
   "https://www.hotukdeals.com/deals/mmnopoly-vintage-bookself-edition-5063224",
   "https://www.hotukdeals.com/deals/under-armour-ua-blitzing-low-stretch-fit-cap-mens-lightweight-breathable-sports-hat-with-sweat-wicking-band-5063223",
-  "https://www.hotukdeals.com/deals/adidas-essentials-small-logo-single-jersey-t-shirt-5063222"
+  "https://www.hotukdeals.com/deals/adidas-essentials-small-logo-single-jersey-t-shirt-5063222",
+  "https://www.mydealz.de/deals/prime-gofunly-kinderkamera-digitalkamera-mit-20-zoll-bildschirm-karte-2894279",
+  "https://www.dealabs.com/bons-plans/jouet-lego-star-wars-75399-le-chasseur-stellaire-u-wing-de-lalliance-rebelle-via-20eur-en-bon-dachat-magasins-participants-3484541",
+  "https://www.dealabs.com/bons-plans/grand-prix-f1-de-monza-2027-pour-2-personnes-et-sejour-en-hotel-4-avec-petit-dej-du-4-au-5-septembre-3484540",
+  "https://www.dealabs.com/bons-plans/tous-les-sapins-a-1290eur-chez-brico-leclerc-saint-amand-les-eaux-59-3484539",
+  "https://www.chollometro.com/ofertas/helly-hansen-hp-fleece-jacket-chaqueta-hombre-2113704",
+  "https://www.chollometro.com/ofertas/juego-i-am-jesus-christ-para-consola-xbox-pc-xbox-play-anywhere-simulador-de-la-vida-de-jesus-en-un-mundo-abierto-2113701",
+  "https://www.hotukdeals.com/deals/lol-surprise-plush-surprise-character-7-items-included-collectable-plush-with-keychain-6-styles-to-collect-suitable-for-ages-4-yr-5063237",
+  "https://www.hotukdeals.com/deals/the-witcher-3-wild-hunt-remastered-xbox-onexbox-series-xspc-uk-key-w-code-5063236",
+  "https://www.hotukdeals.com/deals/daisy-dreamer-womens-shimmer-fleece-pyjamas-fluffy-soft-hooded-twosie-pyjama-set-size-8-22-ln769-5063235",
+  "https://www.hotukdeals.com/deals/rio-mare-insalatissime-tuna-salad-mexican-style-160g-5063234",
+  "https://www.hotukdeals.com/deals/casio-pop-retro-mens-collection-digital-watch-with-world-time-led-light-available-in-blackbluegreenwhite-series-lf-30w-with-code-5063233",
+  "https://www.hotukdeals.com/deals/spigen-tough-armor-magfit-case-for-google-pixel-11-pro-xl-black-green-gunmetal-free-prime-delivery-5063230"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797097342.1764126,
-  "ebay": 1797097342.1764126
+  "ebay": 1797098383.639189
  },
  "ebay_seen": {
   "187110721591": 139.1,
