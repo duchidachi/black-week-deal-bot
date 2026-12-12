@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T17:10:04+00:00"
+   "checked": "2026-12-12T17:43:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T17:09:49+00:00"
+   "checked": "2026-12-12T17:43:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T17:11:35+00:00"
+   "checked": "2026-12-12T17:43:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T17:10:52+00:00"
+   "checked": "2026-12-12T17:43:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T17:10:38+00:00"
+   "checked": "2026-12-12T17:43:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T17:11:03+00:00"
+   "checked": "2026-12-12T17:42:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-12T17:10:18+00:00"
+   "checked": "2026-12-12T17:42:35+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/levis-mens-ss-original-housemark-tee-core-chesthit-logo-t-shirt-5062808",
-  "https://www.hotukdeals.com/deals/7nts-all-inclusive-tenerife-catalonia-punta-del-rey-las-caletillas-fr-gatwick-9th-jan-full-tui-package-ps38164pp-5062807",
-  "https://www.hotukdeals.com/deals/plug-extension-socket-with-4-usb-3-way-multi-plug-adapter-uk-5062806",
-  "https://www.hotukdeals.com/deals/lynx-fine-fragrance-blue-lavender-bodyspray-bodywash-gift-set-5062805",
-  "https://www.hotukdeals.com/deals/lego-botanicals-sunflowers-40524-toys-for-8-year-old-girls-boys-yellow-artificial-flowers-set-diy-desk-or-shelf-decor-191-pieces-5062804",
-  "https://www.hotukdeals.com/deals/halloween-buckets-in-store-morrisons-walsall-5062803",
-  "https://www.hotukdeals.com/deals/philips-hue-smart-plug-type-g-white-5062802",
-  "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-the-canyon-x-m-knit-runner-fm0fm06067low-top-5062801",
   "https://www.hotukdeals.com/deals/lego-creator-3in1-medieval-horse-knight-castle-31168-toys-for-9-transforms-into-a-jousting-tournament-scene-or-town-1371-pieces-5062800",
   "https://www.hotukdeals.com/deals/brewdog-10x-330ml-mix-pack-at-aldi-5062794",
   "https://www.mydealz.de/deals/honor-magic9-pro-max-fruhbucher-aktion-mit-200-eur-rabatt-coupon-100w-netzteil-und-optionalen-geschenk-gutscheinen-2894020",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/refugio-de-playa-high-peak-evia-200x150x130105-cm-2113691",
   "https://www.chollometro.com/ofertas/urvolax-dab-radio-coche-bluetooth-compatible-con-volkswagen-seat-y-skoda-2113690",
   "https://www.hotukdeals.com/deals/ion8-lightweight-steel-water-bottle-600ml20oz-red-5063213",
-  "https://www.hotukdeals.com/deals/dji-osmo-mobile-8-standard-combo-5063212"
+  "https://www.hotukdeals.com/deals/dji-osmo-mobile-8-standard-combo-5063212",
+  "https://www.mydealz.de/deals/opel-corsa-electric-start-136ps-354km-reichweite-deutscher-neuwagen-forderfahig-ab-21980eur-autohaus-meures-2894272",
+  "https://www.mydealz.de/deals/nike-air-max-for-wummen-slip-on-sneaker-air-max-phenomena-365-375-40-475-2894265",
+  "https://www.dealabs.com/bons-plans/hot-wheels-diorama-brian-oconnor-fast-and-furious-3484533",
+  "https://www.dealabs.com/bons-plans/builder-flipper-bundle-house-flipper-2-builder-simulator-sur-pc-dematerialise-steam-3484532",
+  "https://www.dealabs.com/bons-plans/the-king-is-watching-sur-pc-dematerialise-steam-3484531",
+  "https://www.dealabs.com/bons-plans/housse-de-couette-et-oreillers-batman-240x220-et-63x63cm-noir-3484529",
+  "https://www.hotukdeals.com/deals/womens-2-piece-lounge-set-xl-only-5063215",
+  "https://www.hotukdeals.com/deals/seiko-prospex-alpinist-classic-pine-watch-395mm-case-get-ps20-loyalty-credit-5063214"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797095373.8318796,
-  "ebay": 1797096417.9447093
+  "geizhals": 1797097342.1764126,
+  "ebay": 1797097342.1764126
  },
  "ebay_seen": {
   "187110721591": 139.1,
