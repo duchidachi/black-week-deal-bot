@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T01:48:30+00:00"
+   "checked": "2026-12-12T02:20:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T01:49:09+00:00"
+   "checked": "2026-12-12T02:21:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T01:48:05+00:00"
+   "checked": "2026-12-12T02:20:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T01:48:17+00:00"
+   "checked": "2026-12-12T02:21:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T01:47:16+00:00"
+   "checked": "2026-12-12T02:20:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T01:47:32+00:00"
+   "checked": "2026-12-12T02:21:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T01:47:47+00:00"
+   "checked": "2026-12-12T02:21:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lokal-berlin-wellnest-neueroffnung-in-berlin-mitte-am-1212-ab-12-uhr-gratis-drinks-snacks-gratis-premium-goodie-bag-fur-erste-200-2893664",
   "https://www.mydealz.de/deals/lascana-christmas-shopping-20-auf-alles-gratisversand-ab-50eur-bademode-negliges-kimonos-und-vieles-mehr-2893663",
   "https://www.mydealz.de/deals/senseo-kaffeemaschine-kaufland-2893661",
   "https://www.mydealz.de/deals/118-bburago-ferrari-sf23-gp-monza-leclerc-2023-modellauto-formel-1-2893660",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/invincible-vs-ps5-click-collect-only-limited-stock-available-5062714",
   "https://www.mydealz.de/deals/lubzer-naturradler-grapefruit-radler-flasche-20x-05-l-1253eur-san-miguel-especial-premium-lager-flaschenbier-24-x-033-l-kasten-1299eur-2893942",
   "https://www.hotukdeals.com/deals/resident-evil-raccoon-city-edition-re-2-re-3-bundle-xbox-one-xbox-series-xs-sold-by-daykey-w-code-5062716",
-  "https://www.dealabs.com/bons-plans/pantalon-dalpinisme-femme-simond-wilder-prune-3484090"
+  "https://www.dealabs.com/bons-plans/pantalon-dalpinisme-femme-simond-wilder-prune-3484090",
+  "https://www.dealabs.com/bons-plans/machine-a-cafe-a-grain-philips-serie-2300-ep233940-lattego-via-14616eur-sur-la-carte-fidelite-3484091"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797040018.1577175,
-  "ebay": 1797041073.5224228
+  "geizhals": 1797041998.7080448,
+  "ebay": 1797041998.7080448
  },
  "ebay_seen": {
   "187110721591": 139.1,
