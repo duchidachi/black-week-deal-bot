@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/amazon-basics-juego-toallas-bano-100-algodon-absorbente-toalla-lavabo-30x30-cm-gris-pack-12-unidades-2113229",
-  "https://www.chollometro.com/ofertas/tenazas-2113228",
   "https://www.chollometro.com/ofertas/kit-de-construccion-de-motor-v12-moc-technik-10215-de-mould-king-759-piezas-2113227",
   "https://www.chollometro.com/ofertas/zapatillas-de-running-asics-gel-stratus-5-hombre-y-mujer-new-balance-fresh-foam-x-kaiha-v2-y-brooks-revel-max-desde-8999eur-hasta-36-2113225",
   "https://www.chollometro.com/ofertas/barcelo-cabo-de-gata-4-almeria-habitacion-superior-vista-mar-lateral-desayuno-94-eur-para-2-47-eurpers-2113216",
@@ -1558,7 +1556,9 @@
   "https://www.chollometro.com/ofertas/zapatillas-new-balance-740-usuarios-plus-5276eur-normales-6595eur-2113938",
   "https://www.chollometro.com/ofertas/jackson-michael-number-ones-vinilos-de-color-12-vinyl-sleeve-jacket-2113937",
   "https://www.chollometro.com/ofertas/estufa-de-parafina-electronica-toyotomi-lc-132-2113936",
-  "https://www.chollometro.com/ofertas/david-bowie-heroes-lp-remasterizado-vinilo-2113934"
+  "https://www.chollometro.com/ofertas/david-bowie-heroes-lp-remasterizado-vinilo-2113934",
+  "https://www.mydealz.de/deals/govee-eiszapfen-lichterkette-10m-400-led-rgbic-wifi-und-matter-support-2894363",
+  "https://www.dealabs.com/bons-plans/volant-t128-ps5-thrustmaster-3484714"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797111146.6966145,
-  "ebay": 1797111146.6966145
+  "ebay": 1797112182.679165
  },
  "ebay_seen": {
   "187110721591": 139.1,
