@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/metro-2033-redux-gratis-ps5-upgrade-432025",
   "https://www.hotukdeals.com/deals/now-up-to-60-off-fragrance-beauty-clearance-including-mugler-creed-givenchy-jean-paul-gaultier-extra-20-off-with-code-5062317",
   "https://www.hotukdeals.com/deals/thermaltake-ceres-350-mx-snow-mid-tower-tempered-glass-pc-gaming-case-5062315",
   "https://www.hotukdeals.com/deals/corsair-3500x-rs-r-argb-mid-tower-pc-case-black-3x-pre-installed-rs120-r-argb-fans-gpu-anti-sag-arm-fits-up-to-10x-120mm-fans-5062314",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/original-squishmallows-micromallows-plush-4-pack-christmas-wreath-free-cc-5062732",
   "https://www.dealabs.com/bons-plans/chaussures-dentrainement-femme-reebok-nano-x5-edge-blancnoir-tailles-355-a-425-3484100",
   "https://www.hotukdeals.com/deals/sainsburys-500g-brussels-sprouts-8p-nectar-price-5062734",
-  "https://www.hotukdeals.com/deals/sainsburys-1kg-carrots-8p-nectar-price-5062733"
+  "https://www.hotukdeals.com/deals/sainsburys-1kg-carrots-8p-nectar-price-5062733",
+  "https://www.dealabs.com/bons-plans/casque-scorpion-exo-391-clutter-noir-rouge-du-s-au-l-et-2xl-3484101"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797047948.3977783,
-  "ebay": 1797047948.3977783
+  "ebay": 1797048994.6638587
  },
  "ebay_seen": {
   "187110721591": 139.1,
