@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-originals-la-trainer-unisex-2112346",
-  "https://www.hotukdeals.com/deals/apple-ipad-air-m4-2026-11-inch-wi-fi-128gb-4-colours-wcode-5062417",
-  "https://www.mydealz.de/deals/making-it-so-a-memoir-patrick-stewart-picard-aus-star-trek-tb-englisch-at-thalia-kultklub-2893741",
-  "https://www.mydealz.de/deals/bplatz-viele-parfums-reduziert-zb-rayhaan-1428eurhawas-ice-1749eurhawas-nautilus-2237eur-o-hawas-chrome-2354eur-safari-breeze-22eur-2893740",
-  "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-white-triple-fan-gaming-edition-with-16gb-gddr6-3483871",
-  "https://www.dealabs.com/bons-plans/selection-gigamic-kids-50-sur-le-2eme-jeu-de-societe-enfant-gigamic-ludum-port-offert-des-40eur-en-mondial-relay-3483870",
-  "https://www.chollometro.com/ofertas/digitus-usb-a-adaptador-serie-conversor-rs232-usb-20-tipo-a-a-dsub-9m-chipset-ftdi-ft232rl-incluye-cable-de-80-cm-2112358",
-  "https://www.chollometro.com/ofertas/moldeador-cecotec-airglisse-19in1-platinum-motor-brushless-de-110000-rpm-1400-w-plasma-19-accesorios-placas-calefactoras-negro-2112356",
-  "https://www.chollometro.com/ofertas/aspirador-sin-cable-taurus-homeland-ideal-touch-2-en-1-por-52-eur-5795-eur-con-envio-peninsular-2112355",
-  "https://www.chollometro.com/ofertas/marshall-altavoz-marshall-woburn-iii-bluetooth-negro-2112354",
-  "https://www.chollometro.com/ofertas/enjuague-bucal-listerine-mentol-sabor-menta-intensa-pack-2-x-1-l-2000-ml-aliento-fresco-24h-y-proteccion-encias-2112353",
-  "https://www.chollometro.com/ofertas/robot-de-cocina-y-procesador-bosch-multitalent-3-mcm3631m-800-w-con-bol-de-23-l-jarra-de-125-l-amasador-ralladores-y-50-funciones-2112352",
   "https://www.chollometro.com/ofertas/altavoz-bluetooth-marshall-stanmore-iv-110w-1-woofer-clase-d-de-60w-y-2-tweeters-clase-d-de-25w-bt-aux-y-rca-negro-2112351",
   "https://www.chollometro.com/ofertas/monitor-samsung-essential-s3-s30gd-de-27-full-hd-ips-a-100-hz-ls27d300-2112350",
   "https://www.chollometro.com/ofertas/attract-reloj-pulsera-de-metal-2112348",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/oral-b-io-6s-5-modos-seguimiento-con-app-pantalla-interactiva-sensor-de-presion-negro-reembolso-50-cuponera-2112961",
   "https://www.chollometro.com/ofertas/vinilo-platero-y-tu-7-precio-minimo-30-dias-en-amazon-2112959",
   "https://www.chollometro.com/ofertas/vinilo-deep-purple-machine-head-precio-minimo-30-dias-en-amazon-2112956",
-  "https://www.hotukdeals.com/deals/connie-glaze-slow-sand-filtered-vodka-40-abv-70cl-5062783"
+  "https://www.hotukdeals.com/deals/connie-glaze-slow-sand-filtered-vodka-40-abv-70cl-5062783",
+  "https://www.mydealz.de/deals/adac-starter-mitgliedschaft-fur-16-bis-18-jahrige-mit-mofa-rollerfuhrerschein-oder-begleitetem-fahren-2894001",
+  "https://www.mydealz.de/deals/amazon-kids-tablet-11-neueste-gen-ab-6-jahren-11-zoll-display-inkl-6-monate-music-unlimited-1-jahr-kids-videos-apps-inkl-hulle-2894005",
+  "https://www.mydealz.de/deals/paladone-super-mario-bros-green-shell-gruner-koopa-panzer-at-prime-nintendo-merchandise-2894004",
+  "https://www.preisjaeger.at/deals/samsung-s26-ultra-512gb-in-verschiedenen-farben-373611",
+  "https://www.preisjaeger.at/deals/canon-eos-r50-systemkamera-rf-s-18-45-is-stm-objektiv-374315",
+  "https://www.dealabs.com/bons-plans/set-de-2-lampes-govee-rgbicw-smart-floor-lamp-basic-3484172",
+  "https://www.dealabs.com/bons-plans/lot-de-2-coffres-forts-electroniques-yale-3484171",
+  "https://nl.pepper.com/aanbiedingen/ns-wintercity-verstuur-een-gratis-kaart-inclusief-postzegel-bij-kaartje2go-432094",
+  "https://www.hotukdeals.com/deals/beko-caffeexperto-cep5302b-15-bar-espresso-coffee-machine-black-ps74-in-clearance-code-clear10-shown-on-product-page-5062787",
+  "https://www.hotukdeals.com/deals/hyundai-1600w-14-electric-chainsaw-3m-cable-hyundai-2400w-16-ps8369-sold-shipped-by-hyundai-power-products-direct-5062785",
+  "https://www.hotukdeals.com/deals/adidas-vl-court-base-mens-casual-retro-trainers-free-delivery-with-code-5062200",
+  "https://www.hotukdeals.com/deals/twin-fin-barrel-aged-rum-40-vol-70cl-5062784"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797061801.4031126,
-  "ebay": 1797061801.4031126
+  "ebay": 1797062866.9141161
  },
  "ebay_seen": {
   "187110721591": 139.1,
