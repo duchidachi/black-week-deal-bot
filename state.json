@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/eight2nine-winterjacke-in-schwarz-2893780",
-  "https://www.mydealz.de/deals/almighurt-fruchtjoghurt-lokal-2893779",
-  "https://www.mydealz.de/deals/steuersparer-2027-2893778",
-  "https://www.mydealz.de/deals/bplatzeasycosmetic-afnan-9-pm-eau-de-parfum-100ml-26eur-bzw-2622eur-parfumo-herrendufte-topliste-platz-73-2893777",
-  "https://www.dealabs.com/bons-plans/godzilla-destroy-all-monsters-melee-remastered-sur-ps5-3483920",
-  "https://www.chollometro.com/ofertas/dark-souls-trilogy-ps4-2112457",
-  "https://www.chollometro.com/ofertas/plumifero-the-north-face-diablo-down-20-de-hombre-700-cuins-dwr-tallas-s-a-xxl-2112456",
-  "https://www.chollometro.com/ofertas/michael-kors-sm-conv-pouchette-bag-mujer-2112455",
-  "https://www.chollometro.com/ofertas/zapatillas-kaporal-severine-blancas-para-mujer-por-2750-eur-en-spartoo-2112454",
-  "https://www.chollometro.com/ofertas/winzz-guitarra-clasica-44-starter-kit-39-para-principiantes-con-reposapies-soporte-con-ganchos-de-pared-diapason-afinador-funda-2112453",
-  "https://www.chollometro.com/ofertas/colgante-logo-con-perla-lauren-ralph-lauren-2112451",
-  "https://www.chollometro.com/ofertas/winzz-40-pulgadas-guitarra-acustica-con-cuerdas-de-acero-para-principiantes-adultos-y-estudiantes-2112449",
-  "https://www.chollometro.com/ofertas/zapatillas-skechers-go-run-elevate-mujer-20-2112447",
-  "https://www.chollometro.com/ofertas/chaqueta-polar-de-montana-y-trekking-con-capucha-hombre-altus-seneca-i30-2112446",
   "https://www.chollometro.com/ofertas/victorinox-navaja-podadera-cuchillo-jardineria-profesionales-hoja-curva-rojo-2112445",
   "https://www.chollometro.com/ofertas/sigg-botella-infantil-de-acero-inoxidable-shield-one-atlantis-05-l-2112444",
   "https://www.chollometro.com/ofertas/adidas-tiro-essentials-3-stripes-joggers-2112443",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/lego-technic-mclaren-mcl39-f1-car-42228-5062834",
   "https://www.hotukdeals.com/deals/amazon-basics-ceramic-safety-cutter-box-cutter-adjustable-blade-comfort-grip-19-x-19-x-140-cm-1-pack-green-5062833",
   "https://www.hotukdeals.com/deals/nina-ottosson-treat-puzzle-toy-choose-from-dog-worker-brick-or-hide-n-slide-5062832",
-  "https://www.hotukdeals.com/deals/lego-icons-williams-racing-fw14b-nigel-mansell-10353-wcode-free-cc-5062831"
+  "https://www.hotukdeals.com/deals/lego-icons-williams-racing-fw14b-nigel-mansell-10353-wcode-free-cc-5062831",
+  "https://www.dealabs.com/bons-plans/logitech-sans-fil-mx-master-4-tapis-de-souris-logitech-mouse-pad-studio-via-15eur-dodr-3484212",
+  "https://www.dealabs.com/bons-plans/lot-de-2x-hoto-tournevis-sans-fil-36-v-12-embouts-3484221",
+  "https://www.dealabs.com/bons-plans/assassins-creed-unity-sur-pc-dematerialise-steam-3484224",
+  "https://www.chollometro.com/ofertas/under-armour-hg-mallas-hombre-2113054",
+  "https://www.chollometro.com/ofertas/azzaro-the-most-wanted-intense-eau-de-parfum-para-hombre-100-ml-miniatura-10-ml-desodorante-stick-75-g-2113053",
+  "https://www.chollometro.com/ofertas/panales-dodot-sensitive-tallas-1-2-y-3-2112850",
+  "https://www.chollometro.com/ofertas/12-de-diciembre-12-donuts-por-12-eur-en-dunkin-donuts-2106603",
+  "https://www.chollometro.com/ofertas/zapatillas-puma-truco-iv-jr-tallas-de-33-a-38-recogida-en-tienda-gratuita-2113052",
+  "https://nl.pepper.com/aanbiedingen/oral-b-io5-duo-432057",
+  "https://nl.pepper.com/aanbiedingen/apple-watch-ultra-3-cellular-49mm-natural-titanium-case-with-light-blue-alpine-loop-small-432069",
+  "https://nl.pepper.com/aanbiedingen/google-play-earthlings-beware-85korting-432090",
+  "https://nl.pepper.com/aanbiedingen/ggatis-wijko-satesaus-bij-deka-432088",
+  "https://www.hotukdeals.com/deals/007-first-light-pc-steam-steam-deck-w-code-5062837",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-s26-ai-phone-customised-ap-processor-50-mp-camera-12-gb-memory-256-gb-ps46720-wtrade-in-and-cashback-via-gocertify-epp-5062836"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797065761.6366692,
-  "ebay": 1797065761.6366692
+  "ebay": 1797066809.958614
  },
  "ebay_seen": {
   "187110721591": 139.1,
