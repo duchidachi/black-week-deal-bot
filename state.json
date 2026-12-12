@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T05:39:56+00:00"
+   "checked": "2026-12-12T06:11:52+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T05:38:09+00:00"
+   "checked": "2026-12-12T06:11:18+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T05:39:01+00:00"
+   "checked": "2026-12-12T06:12:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T05:38:42+00:00"
+   "checked": "2026-12-12T06:12:21+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T05:39:44+00:00"
+   "checked": "2026-12-12T06:12:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T05:39:13+00:00"
+   "checked": "2026-12-12T06:11:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T05:38:24+00:00"
+   "checked": "2026-12-12T06:13:11+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/govee-rgbicw-smart-floor-lamp-basic-wcode-5062331",
-  "https://www.hotukdeals.com/deals/castrol-magnatec-5w-30-c3-full-synthetic-engine-oil-4ltr-ps2438-with-sub-save-5062330",
-  "https://www.hotukdeals.com/deals/morphy-richards-signature-matte-jug-kettle-15l-5062329",
-  "https://www.hotukdeals.com/deals/aeg-500ml-portable-blender-smoothie-maker-leak-proof-compact-pb4-1-2cg-5062328",
-  "https://www.mydealz.de/deals/marklin-72223-marklin-my-world-frachtschiff-und-hafenkran-abholung-filiale-spur-h0-187-2893695",
-  "https://www.mydealz.de/deals/e-bike-sattel-prologo-proxim-w400-sport-153-255gr2026-2893694",
-  "https://www.mydealz.de/deals/uno-show-em-no-mercy-extreme-kartenspiel-mit-kartenwerfer-2893693",
   "https://www.mydealz.de/deals/home-deluxe-wpc-sichtschutzzaun-callado-4-x-element-5-x-pfosten-2893686",
   "https://www.mydealz.de/deals/ritfit-mustang-pro-beinbeuger-beinstrecker-neue-version-mit-besserem-und-verstellbarem-ubersetzungsverhaltnis-2893692",
   "https://www.mydealz.de/deals/philips-sonicare-diamondclean-9000-schallzahnburste-2893691",
@@ -1558,7 +1551,14 @@
   "https://www.mydealz.de/deals/affenzahn-freezy-winterstiefel-und-barfussschuhe-fur-kinder-in-gr-21-32-family-exklusiv-bei-limango-2893631",
   "https://www.dealabs.com/bons-plans/untitled-goose-game-sur-nintendo-switch-dematerialise-3484102",
   "https://www.chollometro.com/ofertas/comprensor-aire-coche-cc-ac-12v-2112859",
-  "https://www.chollometro.com/ofertas/amoladora-angular-con-bateria-tc-ag-18115-li-1x40-ah-einhell-2112858"
+  "https://www.chollometro.com/ofertas/amoladora-angular-con-bateria-tc-ag-18115-li-1x40-ah-einhell-2112858",
+  "https://www.mydealz.de/deals/nesquik-original-kakaohaltiges-getrankepulver-1er-pack-1-x-350g-prime-spar-abo-2893960",
+  "https://www.dealabs.com/bons-plans/velo-de-route-carbone-bianchi-sprint-icr-shimano-105-12-vitesses-3484128",
+  "https://www.dealabs.com/bons-plans/garage-hot-wheels-city-ultimate-t-rex-avec-2-voitures-3484127",
+  "https://www.dealabs.com/bons-plans/path-of-exile-2-pc-ps5-xbox-gratuit-free-to-play-depuis-111220226-3484126",
+  "https://www.chollometro.com/ofertas/4x-garnier-mascara-de-tela-de-carbon-puro-hidratante-para-pieles-normales-o-mixtas-2112863",
+  "https://nl.pepper.com/aanbiedingen/samsung-256-gb-bar-plus-champagne-silver-usb-drive-432085",
+  "https://www.hotukdeals.com/deals/by-amazon-3-pack-toilet-rim-block-ocean-blue-85p-76p-ss-or-get-12-pack-for-ps320-prime-members-5062749"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797053872.8338299,
-  "ebay": 1797054934.4163926
+  "geizhals": 1797055858.197783,
+  "ebay": 1797055858.197783
  },
  "ebay_seen": {
   "187110721591": 139.1,
