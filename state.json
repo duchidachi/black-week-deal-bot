@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T06:45:55+00:00"
+   "checked": "2026-12-12T07:18:05+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T06:45:40+00:00"
+   "checked": "2026-12-12T07:18:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T06:45:08+00:00"
+   "checked": "2026-12-12T07:18:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T06:44:34+00:00"
+   "checked": "2026-12-12T07:18:23+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T06:44:49+00:00"
+   "checked": "2026-12-12T07:17:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T06:45:29+00:00"
+   "checked": "2026-12-12T07:17:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T06:46:13+00:00"
+   "checked": "2026-12-12T07:17:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ledlenser-h7r-core-rechargeable-head-torch-led-1000lm-250m-beam-ip68-5062370",
-  "https://www.mydealz.de/deals/amazon-prime-sancho-und-pancho-1969-72-die-komplette-zeichentrick-serie-dvd-imdb-72-2854136",
-  "https://www.mydealz.de/deals/vw-passat-variant-20-tdi-r-line-4motion-dsg-mit-193-ps-0eur-uf-ahk-matrix-hud-massage-acc-keyless-navi-eu-neuwagen-2893689",
-  "https://www.mydealz.de/deals/agu-shelter-large-rucksack-schwarz-21-liter-2893684",
-  "https://www.mydealz.de/deals/hyperx-pulsifre-haste-2-s-pc-maus-kabellos-2893715",
-  "https://www.mydealz.de/deals/2er-pack-brennenstuhl-co2-messgerat-c2m-l-4050-co2-ampel-mit-anzeige-und-alarm-schwarz-2893714",
-  "https://www.mydealz.de/deals/sammelthread-ps5-spiele-rennkampfsport-plattformer-genres-im-angebot-update-11122026-2893712",
-  "https://www.mydealz.de/deals/lego-speed-champions-ferrari-sf-24-f1-rennauto-77242-fur-1470-euro-eol-122026-amazon-prime-2893711",
-  "https://www.dealabs.com/bons-plans/tunisie-tout-inclus-hotel-4-5j4n-2-adultes-et-1-enfant-depart-nantes-arrivee-mahdia-du-16-au-20-janvier-3483836",
-  "https://www.dealabs.com/bons-plans/mattel-games-liars-uno-jeu-de-cartes-en-boite-7-2-6-joueurs-via-coupon-3483834",
-  "https://www.chollometro.com/ofertas/encodya-para-pc-en-steam-por-149-eur-aventura-grafica-con-subtitulos-en-espanol-2112303",
-  "https://www.chollometro.com/ofertas/juego-fisico-xbox-series-x-star-wars-jedi-survivor-deluxe-edition-caratula-aleman-juego-en-espanol-extras-2112302",
-  "https://www.chollometro.com/ofertas/ugears-book-of-secrets-caja-de-rompecabezas-3d-rompecabezas-de-madera-3d-para-adultos-divertidos-kits-de-bricolaje-para-adultos-2112301",
-  "https://www.chollometro.com/ofertas/dreamzie-edredon-cama-150-y-135-relleno-nordico-4-estaciones-220x240cm-2112299",
-  "https://www.hotukdeals.com/deals/fractal-refine-adjustable-gaming-chair-mesh-light-ps22499-alcantara-dark-ps29999-5062382",
   "https://www.hotukdeals.com/deals/dead-mans-fingers-1l-golden-spiced-rum-5062381",
   "https://www.hotukdeals.com/deals/x-sense-carbon-monoxide-detector-10-year-sensor-life-xc0c-sr-1-pack-wvoucher-5062380",
   "https://www.hotukdeals.com/deals/ps133-sony-wh-1000xm4c-over-ear-headphones-wireless-active-noise-cancellation-black-5062379",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/llave-inglesa-tenaza-rusa-tenaza-de-carpintero-llave-ajustable-2112896",
   "https://www.hotukdeals.com/deals/puma-damen-sneaker-socks-3-pack-5062766",
   "https://www.hotukdeals.com/deals/co-op-via-uber-eats-foxs-classic-selection-95-off-5062746",
-  "https://www.hotukdeals.com/deals/lego-super-mario-72046-game-boy-used-like-new-sold-by-amazon-resale-5062765"
+  "https://www.hotukdeals.com/deals/lego-super-mario-72046-game-boy-used-like-new-sold-by-amazon-resale-5062765",
+  "https://www.mydealz.de/deals/prime-wahl-home-pro-haarschneidemaschine-mit-kabel-und-einstellbarem-taper-hebel-inkl-zubehor-und-aufsatzen-3-25mm-2893978",
+  "https://www.mydealz.de/deals/clementoni-one-piece-puzzle-1000-teile-otto-up-plus-2873594",
+  "https://www.mydealz.de/deals/wenn-es-blutet-predator-1-4k-ultra-hd-blu-ray-2d-arnold-schwarzenegger-amazon-prime-2893977",
+  "https://www.mydealz.de/deals/gzg-ab-1412-juuz-protein-limo-gratis-testen-bis-zu-3x-dosen-pro-person-2893976",
+  "https://www.mydealz.de/deals/rogue-one-a-star-wars-story-der-marsianer-braveheart-je-1707eur-4k-blu-ray-sammeldeal-prime-2893975",
+  "https://www.preisjaeger.at/deals/p-b-karussellwippe-my-first-indoor-bei-xxxlutz-fur-kinder-ab-3-jahren-374359",
+  "https://www.dealabs.com/bons-plans/confo-machine-a-cafe-grain-krups-yy3957fd-15-bar-1450-w-carte-confo-gratuite-au-panier-3484148",
+  "https://www.dealabs.com/bons-plans/housse-donkey-kong-pour-switch-2-3484147",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-trio-via-237eur-sur-carte-fidelite-3484137",
+  "https://www.dealabs.com/bons-plans/velora-music-application-video-player-sur-android-dematerialise-3484146",
+  "https://www.dealabs.com/bons-plans/tapis-de-souris-razer-gentlemates-3484143",
+  "https://nl.pepper.com/aanbiedingen/jurassic-park-collectie-432089",
+  "https://www.hotukdeals.com/deals/braun-multiquick-1-hand-mixer-mq10201mwh-lightweight-mixer-with-easytwist-technology-one-speed-350ml-chopper-and-600ml-beaker-5062769",
+  "https://www.hotukdeals.com/deals/save-5p-per-litre-on-any-shell-fuel-until-28-february-2027-5062768",
+  "https://www.hotukdeals.com/deals/zefal-unisexs-z-box-tool-bottle-black-medium-5062767"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797057840.5343342,
-  "ebay": 1797058899.2288766
+  "geizhals": 1797059822.7763343,
+  "ebay": 1797059822.7763343
  },
  "ebay_seen": {
   "187110721591": 139.1,
