@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T19:55:53+00:00"
+   "checked": "2026-12-12T20:27:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T19:55:38+00:00"
+   "checked": "2026-12-12T20:27:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T19:55:02+00:00"
+   "checked": "2026-12-12T20:28:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T19:54:17+00:00"
+   "checked": "2026-12-12T20:28:25+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T19:54:48+00:00"
+   "checked": "2026-12-12T20:27:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T19:54:00+00:00"
+   "checked": "2026-12-12T20:28:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-12T19:54:36+00:00"
+   "checked": "2026-12-12T20:28:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/hugo-boss-boss-bottled-unlimited-eau-de-toilette-100ml-3484273",
-  "https://www.chollometro.com/ofertas/juego-de-cartas-exploding-kittens-coyote-edicion-en-espanol-2113180",
-  "https://www.chollometro.com/ofertas/juego-de-mesa-unicorn-fever-espanol-nuevo-2113179",
-  "https://www.chollometro.com/ofertas/steelseries-aerox-3-2022-raton-gaming-con-cable-rgb-8500-dpi-59g-ip54-blanco-2113178",
-  "https://www.chollometro.com/ofertas/resident-evil-4-75-en-steam-hasta-el-17-dic-2113177",
-  "https://www.chollometro.com/ofertas/campana-extractora-elica-fold-blk-60-recirculacioncanalizado-60cm-led-negra-2113176",
-  "https://www.chollometro.com/ofertas/navaja-victorinox-para-jardineria-y-floristeria-fabricada-en-suiza-2113175",
-  "https://www.hotukdeals.com/deals/up-to-70-off-coats-jackets-eg-donnay-mens-windbreaker-adidas-down-jacket-ps33-the-north-face-dryvent-ps6350-under-armour-nike-more-5062901",
-  "https://www.hotukdeals.com/deals/final-fantasy-12-the-zodiac-age-xbox-one-series-s-x-5062900",
   "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-w-code-5062899",
   "https://www.hotukdeals.com/deals/montblanc-legend-eau-de-parfum-100ml-5062897",
   "https://www.hotukdeals.com/deals/lenovo-tab-plus-gen-2-121-inch-256gb-5062896",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/screwfix-christmas-jumper-blue-various-sizes-sales-support-the-screwfix-foundation-free-cc-5063302",
   "https://www.hotukdeals.com/deals/leak-mate-emergency-pipe-repair-tool-stop-a-leak-in-seconds-leak-sealer-5063301",
   "https://www.hotukdeals.com/deals/adidas-originals-86-low-trainers-whitegreen-sizes-55-115-wcode-5063300",
-  "https://www.hotukdeals.com/deals/lego-playstation-72306-5063299"
+  "https://www.hotukdeals.com/deals/lego-playstation-72306-5063299",
+  "https://www.mydealz.de/deals/ninja-autobarist-pro-fur-nur-409eur-statt-699eur-2894338",
+  "https://www.dealabs.com/bons-plans/somfy-1875326-outdoor-camera-2-grise-cameras-avec-detection-de-mouvement-intelligente-sirene-integree-de-110-db-3484638",
+  "https://www.dealabs.com/bons-plans/chargeur-newdery-life-pour-nintendo-manette-portable-a-poignee-magnetique-possibilite-de-jouer-pendant-la-recharge-vendeur-tiers-3484632",
+  "https://www.chollometro.com/ofertas/set-de-construccion-lego-speed-champions-1974-porsche-911-turbo-30-75895-180-piezas-piloto-y-3-conos-2113858",
+  "https://www.chollometro.com/ofertas/3-pizzas-refrigeradas-por-570-2113853",
+  "https://www.chollometro.com/ofertas/lego-pokemon-pikachu-y-poke-ball-72152-2050-piezas-9449-eur-desde-la-app-con-cupon-canjeable-2113856",
+  "https://www.chollometro.com/ofertas/powerowl-paquete-de-8-pilas-recargables-aa-2800-mah-de-alta-capacidad-nimh-doble-a-para-dispositivos-domesticos-y-de-oficina-2113855",
+  "https://www.chollometro.com/ofertas/stabilo-boligrafo-retractil-pointball-2113854",
+  "https://www.hotukdeals.com/deals/120-black-crossbar-electric-motorized-projector-screen-with-remote-5063303"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797105228.8449717,
-  "ebay": 1797106276.2820458
+  "geizhals": 1797107202.2634242,
+  "ebay": 1797107202.2634242
  },
  "ebay_seen": {
   "187110721591": 139.1,
