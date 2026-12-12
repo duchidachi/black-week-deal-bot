@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/asics-gel-cumulus-16-mujer-zapatillas-tallas-405-415-42-425-recogida-en-tienda-2113279",
   "https://www.chollometro.com/ofertas/pandora-charm-colgante-doble-corazon-plata-de-primera-ley-colgante-doble-corazon-diseno-dividido-corazon-de-esmalte-rosa-2113278",
   "https://www.chollometro.com/ofertas/rayman-legends-retold-nintendo-switch-2-2113276",
   "https://www.chollometro.com/ofertas/livarno-set-de-arbol-de-navidad-led-con-32-adornos-2113275",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/lego-batman-batmobile-batman-forever-76304-via-20eur-en-bon-dachat-3484731",
   "https://www.dealabs.com/bons-plans/vtt-rockrider-expl-100-semi-rigide-29-edition-50e-anniversaire-noir-taille-xl-40eur-en-bon-dachat-3484738",
   "https://www.chollometro.com/ofertas/reloj-fossil-everett-chronograph-2113987",
-  "https://www.chollometro.com/ofertas/the-last-dinner-party-from-the-pyre-amazon-exclusive-edition-vinilos-de-color-2113986"
+  "https://www.chollometro.com/ofertas/the-last-dinner-party-from-the-pyre-amazon-exclusive-edition-vinilos-de-color-2113986",
+  "https://www.dealabs.com/bons-plans/tv-65-tcl-65p61k-65-165-cm-4k-uhd-google-tv-hdr10-hdmi-21-3484740"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797115113.0892565,
-  "ebay": 1797115113.0892565
+  "ebay": 1797116151.8905497
  },
  "ebay_seen": {
   "187110721591": 139.1,
