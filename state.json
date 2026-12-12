@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T03:26:38+00:00"
+   "checked": "2026-12-12T04:00:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T03:26:22+00:00"
+   "checked": "2026-12-12T03:59:45+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T03:27:32+00:00"
+   "checked": "2026-12-12T03:59:26+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T03:27:15+00:00"
+   "checked": "2026-12-12T04:00:40+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T03:27:42+00:00"
+   "checked": "2026-12-12T04:01:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T03:27:55+00:00"
+   "checked": "2026-12-12T04:01:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T03:28:09+00:00"
+   "checked": "2026-12-12T04:00:11+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/camera-surveillance-sans-fil-eufy-security-eufycam-c35-purecolor-ia-ip67-sans-abo-vendeur-tiers-3483796",
-  "https://www.chollometro.com/ofertas/guadalupe-caceres-escapada-navidena-de-1-a-4-noches-en-hostal-centrico-desde-27eurpersona-2112237",
   "https://www.chollometro.com/ofertas/tensiometro-de-brazo-medisana-bu-512-2112232",
   "https://www.chollometro.com/ofertas/lost-in-adventure-el-laberinto-juego-de-mesa-de-dv-giochi-1-6-jugadores-10-anos-2112231",
   "https://www.chollometro.com/ofertas/white-boy-rick-blu-ray-sony-matthew-mcconaughey-2112230",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/christmas-toy-sale-extra-10-off-select-toys-wcode-eg-pokemon-mew-24-inch-soft-toy-ps2249pop-4-pack-toy-story-ps1799-free-cc-over-ps30-5062729",
   "https://www.hotukdeals.com/deals/blenderbottle-strada-stainless-steel-shaker-bottle-740ml-2-pack-in-2-colour-sets-37-item-2738416-5062728",
   "https://www.hotukdeals.com/deals/choice-gamesir-x5-lite-mobile-gaming-controller-phone-gamepads-for-ios-android-black-player-choice-store-5062730",
-  "https://www.hotukdeals.com/deals/chad-valley-wooden-toy-petcare-set-wcode-free-cc-5062731"
+  "https://www.hotukdeals.com/deals/chad-valley-wooden-toy-petcare-set-wcode-free-cc-5062731",
+  "https://nl.pepper.com/aanbiedingen/gratis-bureaukalender-2027-432081",
+  "https://www.hotukdeals.com/deals/original-squishmallows-micromallows-plush-4-pack-christmas-wreath-free-cc-5062732"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797045966.3311713,
-  "ebay": 1797047025.01491
+  "geizhals": 1797047948.3977783,
+  "ebay": 1797047948.3977783
  },
  "ebay_seen": {
   "187110721591": 139.1,
