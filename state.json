@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T05:05:11+00:00"
+   "checked": "2026-12-12T05:39:56+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T05:06:01+00:00"
+   "checked": "2026-12-12T05:38:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T05:05:32+00:00"
+   "checked": "2026-12-12T05:39:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T05:07:02+00:00"
+   "checked": "2026-12-12T05:38:42+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T05:05:47+00:00"
+   "checked": "2026-12-12T05:39:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T05:06:43+00:00"
+   "checked": "2026-12-12T05:39:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T05:06:28+00:00"
+   "checked": "2026-12-12T05:38:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/15-extra-rabatt-auf-ausgewahlte-bereits-reduzierte-gesichtspflege-produkte-von-medicube-k-beauty-zb-triple-collagen-creme-50g-prime-2893682",
   "https://www.mydealz.de/deals/der-la360-argb-sync-aio-flussigkeitskuhler-von-thermaltake-2893681",
   "https://www.mydealz.de/deals/nintendo-eshop-thank-goodness-youre-here-fur-switch-metacritic-84-76-jpn-587eur-zaf-712eur-2893680",
   "https://www.mydealz.de/deals/philips-hue-scenova-outdoor-led-wandleuchte-quadratisch-white-colour-ambiance-schwarz-ip44-2893678",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/decathlon-quechua-bollerwagen-faltbar-2893951",
   "https://www.dealabs.com/bons-plans/robot-tondeuse-mova-lidax-ultra-800-sans-fil-peripherique-3484118",
   "https://www.dealabs.com/bons-plans/lego-speed-champions-77246-voiture-f1-visa-cash-app-rb-vcarb-01-3484117",
-  "https://nl.pepper.com/aanbiedingen/victorinox-dunschiller-ypso-en-lota-voor-een-prikkie-amazon-432082"
+  "https://nl.pepper.com/aanbiedingen/victorinox-dunschiller-ypso-en-lota-voor-een-prikkie-amazon-432082",
+  "https://www.mydealz.de/deals/rosle-salatschleuder-edelstahl-1810-24-cm-spulmaschinengeeignet-2893952"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797051896.8809896,
-  "ebay": 1797052948.9947689
+  "geizhals": 1797053872.8338299,
+  "ebay": 1797053872.8338299
  },
  "ebay_seen": {
   "187110721591": 139.1,
