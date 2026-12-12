@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-11T18:31:04+00:00"
+   "checked": "2026-12-12T01:15:06+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-11T18:30:46+00:00"
+   "checked": "2026-12-12T01:15:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-11T22:08:51+00:00"
+   "checked": "2026-12-12T01:14:31+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,28 +34,28 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-11T18:32:08+00:00"
+   "checked": "2026-12-12T01:14:47+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-11T18:30:09+00:00"
+   "checked": "2026-12-12T01:16:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-11T19:03:35+00:00"
+   "checked": "2026-12-12T01:15:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-11T18:31:22+00:00"
+   "checked": "2026-12-12T01:14:12+00:00"
   }
  },
  "mydealz_seen": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797036187.5937247,
-  "ebay": 1797037113.003337
+  "geizhals": 1797038037.523373,
+  "ebay": 1797038037.523373
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1997,9 +1997,5 @@
   "https://www.mydealz.de/deals/luxemburg-1-nacht-im-4-schlosshotel-chateau-durspelt-inkl-fruhstuck-8250eur-pp-hohlen-spa-60eur-extra-nov-dez-2026-2854521",
   "https://www.mydealz.de/deals/galaxus-x-shoop-6-cashback-auf-fast-alles-auch-apple-produkte-inkl-iphone-nur-2-tage-2861780"
  ],
- "geizhals": {
-  "blocks": 2,
-  "pause_until": 1797037828.5126698,
-  "blocked_since": 1797026932.2321415
- }
+ "geizhals": {}
 }
