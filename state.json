@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/usa-pro-seamless-3-inch-shorts-womens-pistacho-talla-10-38-2112866",
-  "https://nl.pepper.com/aanbiedingen/glinet-flint-4-gl-be14000-wi-fi-7-tri-band-router-10g-sfp-10gbe-25gbe-6ghz-mlo-vpn-432086",
-  "https://www.mydealz.de/deals/meta-x-shoop-51268eur-effektiv-meta-quest-3-mit-erhohten-cashback-und-50eur-shoop-gutschein-30eur-store-guthaben-2893963",
-  "https://www.mydealz.de/deals/bosch-diamant-trennscheibe-eco-for-universal-turbo-230x2223mm-7mm-segment-2893948",
   "https://www.dealabs.com/bons-plans/integrale-jurassic-park-7-films-dematerialise-3484085",
   "https://www.dealabs.com/bons-plans/nettoyeur-bissel-spotclean-pro-1558n-rouge-et-noir-1558n-via-5625eur-cagnottes-3484084",
   "https://www.chollometro.com/ofertas/gdh-movie-figuras-de-2-piezas-asst-2112869",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/recopilatorio-ofertas-flash-gillette-en-amazon-maquinillas-recambios-desechables-y-desodorantes-52-2113517",
   "https://www.hotukdeals.com/deals/lego-city-yellow-backhoe-loader-60480-301-pieces-5063114",
   "https://www.hotukdeals.com/deals/cream-boo-crew-applique-sweatshirt-5063113",
-  "https://www.hotukdeals.com/vouchers/ck-in2u-150mls-amazon-ps7-or-ps10-5063112"
+  "https://www.hotukdeals.com/vouchers/ck-in2u-150mls-amazon-ps7-or-ps10-5063112",
+  "https://www.mydealz.de/deals/pf-rothenberger-fittingslot-3-2894214",
+  "https://www.dealabs.com/bons-plans/10-de-cashback-sur-les-bons-dachat-intermarche-joko-3484467",
+  "https://www.hotukdeals.com/deals/lego-city-police-prisoner-transport-van-60479-198-pieces-w-voucher-5063116",
+  "https://www.hotukdeals.com/deals/funny-biography-john-lawrence-playing-doctor-part-two-residency-blundering-along-with-imposter-syndrome-kindle-edition-5063115"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797087443.933406,
-  "ebay": 1797087443.933406
+  "ebay": 1797088486.6202354
  },
  "ebay_seen": {
   "187110721591": 139.1,
