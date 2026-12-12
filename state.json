@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/argos-home-3ft-small-christmas-tree-rainbow-free-cc-5062953",
-  "https://www.mydealz.de/deals/nbb-asus-vivobook-18-m1807ha-s8027-18-wuxga-ips-amd-ryzen-7-260-16gb-ram-512gb-ssd-freedos-2894124",
-  "https://www.dealabs.com/bons-plans/hotte-aspirante-klarstein-alina-90-cm-classe-a-eclairage-led-54-db-mode-evacuation-recirculation-noir-3484333",
-  "https://www.dealabs.com/bons-plans/asus-rog-strix-b850-g-gaming-wifi-amd-matx-1421-etages-dalimentation-fente-ddr5-pcie-50-wifi-7-80211be-et-ethernet-25-gb-3484332",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-earbuds-white-5062960",
   "https://www.hotukdeals.com/deals/mens-boss-bodywear-3-pack-premium-cotton-t-shirts-crew-neck-5062959",
   "https://www.hotukdeals.com/deals/halfords-essentials-oryx-r129-wcode-blue-light-code-5062958",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/salomon-gorra-plana-logo-2113967",
   "https://www.chollometro.com/ofertas/altavoz-bluetooth-jvc-xs-e423b-de-24-w-rms-14-horas-de-autonomia-ipx5-e-iluminacion-led-2113966",
   "https://www.chollometro.com/ofertas/venom-empunadura-de-carga-y-reproduccion-para-joy-con-de-switch-2-nintendo-switch-2-2113965",
-  "https://www.hotukdeals.com/deals/cookworks-hb951h6-hand-blender-black-wcode-free-cc-5063347"
+  "https://www.hotukdeals.com/deals/cookworks-hb951h6-hand-blender-black-wcode-free-cc-5063347",
+  "https://www.mydealz.de/deals/obsbot-vox-2-kabellose-ansteckmikrofone-mit-usb-c-empfanger-und-ladecase-2886207",
+  "https://www.dealabs.com/bons-plans/album-cd-hard-metal-system-of-a-down-toxicity-edition-controversial-14-titres-3484725",
+  "https://www.dealabs.com/bons-plans/selection-de-montres-citizen-en-promotion-3484724",
+  "https://www.dealabs.com/bons-plans/machine-a-cafe-expresso-cecotec-power-espresso-20-matic-20-bars-15-l-bras-a-double-sortie-buse-vapeur-chauffe-tasses-commande-a-distance-3484723"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797113105.5750446,
-  "ebay": 1797113105.5750446
+  "ebay": 1797114180.2587168
  },
  "ebay_seen": {
   "187110721591": 139.1,
