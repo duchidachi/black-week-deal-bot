@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/geepas-digital-electric-kettle-17l-auto-shut-off-cool-touch-2200w-white-5062327",
-  "https://www.hotukdeals.com/deals/citizen-promaster-eco-drive-300m-divers-watch-5062326",
   "https://www.hotukdeals.com/deals/ohs-pixel-print-duvet-cover-set-green-double-5062325",
   "https://www.hotukdeals.com/deals/minky-premium-extra-large-universal-145-x-54cm-ironing-board-cover-uk-made-5062324",
   "https://www.hotukdeals.com/deals/meatmeet-pro-2026-wireless-meat-and-oven-thermometer-bluetooth-54-6-sensors-rechargeable-aaa-ipx8-at-meatmeetfba-5062323",
@@ -1558,7 +1556,9 @@
   "https://www.preisjaeger.at/deals/mediamarkt-98-zoll-mini-led-fernseher-tcl-98c7l-2026-sqd-mini-led-144-hz-audio-by-bang-olufsen-374358",
   "https://www.dealabs.com/bons-plans/10-gousses-de-vanille-noire-bourbon-madagascar-18-20-cm-gourmet-grand-cru-gousses-premium-souples-et-charnues-la-vanillerie-3484124",
   "https://www.dealabs.com/bons-plans/friteuse-sans-huile-philips-na23000-airfryer-serie-2000-62l-noir-selection-de-magasins-3484123",
-  "https://www.hotukdeals.com/deals/foxs-biscuit-selection-co-op-via-uber-5062748"
+  "https://www.hotukdeals.com/deals/foxs-biscuit-selection-co-op-via-uber-5062748",
+  "https://www.preisjaeger.at/deals/bluebrixx-kristall-konflikt-bundle-374349",
+  "https://www.dealabs.com/bons-plans/cartouche-filtrante-anticalcaire-delonghi-dlsc002-pour-machines-ecam-via-285eur-sur-la-carte-fidelite-3484125"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797053872.8338299,
-  "ebay": 1797053872.8338299
+  "ebay": 1797054934.4163926
  },
  "ebay_seen": {
   "187110721591": 139.1,
