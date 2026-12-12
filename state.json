@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/nike-pegasus-42-corail-bleu-enfant-du-36-au-40-3483802",
-  "https://www.dealabs.com/bons-plans/robot-lave-vitre-mova-n1-kit-8-000-pa-brumisation-double-reservoir-120-ml-13-kg-telecommande-vendeur-darty-3483800",
   "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
   "https://www.dealabs.com/bons-plans/selection-de-pantalons-et-jean-en-promotion-ex-pantalon-large-beige-clair-100-coton-3483797",
   "https://www.dealabs.com/bons-plans/camera-surveillance-sans-fil-eufy-security-eufycam-c35-purecolor-ia-ip67-sans-abo-vendeur-tiers-3483796",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/christmas-gift-set-sale-free-next-day-delivery-with-code-nivea-dove-yankee-candle-bubble-t-lynx-more-5062725",
   "https://www.dealabs.com/bons-plans/veste-en-duvet-nike-windrunner-pour-homme-noir-tailles-s-et-m-3484099",
   "https://www.hotukdeals.com/vouchers/free-standard-delivery-wcode-exclusions-apply-tcs-apply-5062727",
-  "https://www.hotukdeals.com/deals/free-click-and-collect-no-min-spend-5062726"
+  "https://www.hotukdeals.com/deals/free-click-and-collect-no-min-spend-5062726",
+  "https://www.hotukdeals.com/deals/christmas-toy-sale-extra-10-off-select-toys-wcode-eg-pokemon-mew-24-inch-soft-toy-ps2249pop-4-pack-toy-story-ps1799-free-cc-over-ps30-5062729",
+  "https://www.hotukdeals.com/deals/blenderbottle-strada-stainless-steel-shaker-bottle-740ml-2-pack-in-2-colour-sets-37-item-2738416-5062728"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797045966.3311713,
-  "ebay": 1797045966.3311713
+  "ebay": 1797047025.01491
  },
  "ebay_seen": {
   "187110721591": 139.1,
