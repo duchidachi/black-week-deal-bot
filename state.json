@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/kaufland-nestle-cerealien-fur-nur-100-eur-durch-coupon-2894055",
-  "https://www.mydealz.de/deals/dehner-abholung-krinner-christbaumstander-ultra-grip-xxl-2894051",
-  "https://www.mydealz.de/deals/nintendo-switch-2-inkl-the-legend-of-zelda-ocarina-of-time-2894054",
   "https://www.mydealz.de/deals/4-monate-spotify-premium-mit-joyplus-2894053",
   "https://www.mydealz.de/deals/2-in-1-technic-klemmbaustein-set-bagger-oder-bulldozer-399-klemmbausteine-2894052",
   "https://www.dealabs.com/bons-plans/jeu-pc-resident-evil-requiem-cle-steam-officielle-3484243",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/m-wave-helios-usb-bateria-portaequipaje-luz-trasera-unisex-rojo-2113797",
   "https://www.chollometro.com/ofertas/benks-funda-para-iphone-18-pro-max-con-magsafe-funda-iphone-17-pro-max-2113796",
   "https://www.hotukdeals.com/deals/foam-masters-memory-foam-ear-tips-for-airpods-pro-1st-2nd-gen-3-pairs-new-version-40-5063272",
-  "https://www.hotukdeals.com/deals/spirograph-electronic-spirograph-machine-easy-to-use-automatic-drawing-fun-creative-arts-crafts-activity-for-ages-8-5063271"
+  "https://www.hotukdeals.com/deals/spirograph-electronic-spirograph-machine-easy-to-use-automatic-drawing-fun-creative-arts-crafts-activity-for-ages-8-5063271",
+  "https://www.dealabs.com/bons-plans/amazon-essentials-culotte-bikini-en-coton-et-elasthanne-disponible-en-grandes-tailles-femme-packs-multiples-taille-40-3484585",
+  "https://www.dealabs.com/bons-plans/montre-femme-citizen-eco-drive-em0990-81e-solaire-27-mm-cadran-noir-saphir-bracelet-acier-5-atm-3484584",
+  "https://www.hotukdeals.com/deals/after-eight-mints-300g-various-flavours-at-this-price-5063273"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797101280.6777902,
-  "ebay": 1797101280.6777902
+  "ebay": 1797102333.343585
  },
  "ebay_seen": {
   "187110721591": 139.1,
