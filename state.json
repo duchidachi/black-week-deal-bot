@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/the-rock-n-roots-of-motorhead-vinilo-2113319",
-  "https://www.chollometro.com/ofertas/epoch-games-7522-juego-de-mesa-minions-avl-blast-multicolor-2-jugadores-infantil-2113318",
-  "https://www.chollometro.com/ofertas/super-mario-route-n-go-juego-de-mesa-super-mario-bros-1-2-jugadores-2113316",
-  "https://www.hotukdeals.com/deals/charles-tyrwhitt-jumpers-for-men-merino-wool-14-zip-jumper-machine-washable-temperature-regulating-knitwear-for-smart-casual-wear-5062983",
-  "https://www.mydealz.de/deals/bedsure-bettwasche-135x200-baumwolle-4teilig-anthrazit-2-kissen-80x80-cm-50-rabatt-coupon-an-kasse-prime-2894154",
-  "https://www.mydealz.de/deals/head-bike-e-i-peak-10-2894153",
-  "https://www.mydealz.de/deals/blukar-led-taschenlampe-zoombar-aufladbar-5-lichtmodi-ip67-wasserdicht-2894152",
-  "https://www.mydealz.de/deals/60-x-berner-bremsenreiniger-je-500ml-2894151",
   "https://www.mydealz.de/deals/edeka-sudwest-beat-that-partyspiel-mit-160-geschicklichkeits-challenges-2894148",
   "https://www.dealabs.com/bons-plans/arrow-classic-sur-android-dematerialise-3484368",
   "https://www.dealabs.com/bons-plans/coffret-toniebox-2-rouge-avec-casque-bluetooth-et-figurine-rubie-3484366",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/puma-unisex-quarter-plain-calcetines-unisex-adulto-pack-de-5-2114009",
   "https://www.chollometro.com/ofertas/adidas-samoa-blanco-negro-2114007",
   "https://www.hotukdeals.com/deals/atari-recharged-collection-3-4-dual-pack-edition-limited-run-223-224-nintendo-switch-5063374",
-  "https://www.hotukdeals.com/deals/logitech-g-g735-wireless-gaming-headset-limited-time-deal-5063373"
+  "https://www.hotukdeals.com/deals/logitech-g-g735-wireless-gaming-headset-limited-time-deal-5063373",
+  "https://www.mydealz.de/deals/lidl-plus-15-auf-das-gesamte-cien-sortiment-drogerie-und-kosmetik-ab-23-dezember-im-markt-2894409",
+  "https://www.mydealz.de/deals/lidl-pepsi-cola-zero-47ct-pro-liter-59ct-pro-125l-flasche-movenpick-eis-verschiedene-sorten-fur-149eur-2894408",
+  "https://www.mydealz.de/deals/coporate-benefits-2894405",
+  "https://www.mydealz.de/deals/lidl-plus-nixe-thunfisch-filets-in-verschiedenen-sorten-ab-23-dezember-im-markt-2894404",
+  "https://www.dealabs.com/bons-plans/lego-icons-10350-la-batisse-tudor-3266-pieces-lanterne-festive-en-pain-depices-40904-offerte-3484760",
+  "https://www.dealabs.com/bons-plans/scie-circulaire-dewalt-1500-w-190-mm-dwe5615-3484759",
+  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-dreame-mova-p70-pro-ultra-30000-pa-avec-station-jetspray-100c-pression-12n-3484758",
+  "https://www.chollometro.com/ofertas/fisura-bolsa-de-playa-original-con-mensaje-bolsa-de-playa-grande-reversible-azul-de-rayas-tote-bag-mujer-xxl-algodon-2114006"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797117075.8707328,
-  "ebay": 1797117075.8707328
+  "ebay": 1797118115.1470454
  },
  "ebay_seen": {
   "187110721591": 139.1,
