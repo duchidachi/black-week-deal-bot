@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T11:09:30+00:00"
+   "checked": "2026-12-12T11:40:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T11:09:16+00:00"
+   "checked": "2026-12-12T11:41:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T11:08:16+00:00"
+   "checked": "2026-12-12T11:41:09+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T11:08:28+00:00"
+   "checked": "2026-12-12T11:41:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T11:08:04+00:00"
+   "checked": "2026-12-12T11:42:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T11:07:45+00:00"
+   "checked": "2026-12-12T11:42:08+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T11:08:43+00:00"
+   "checked": "2026-12-12T11:41:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/dolce-gabbana-light-blue-summer-vibes-eau-de-toilette-para-hombre-125-ml-2112660",
-  "https://www.chollometro.com/ofertas/noblechairs-hero-silla-gaming-ergonomica-cuero-pu-negrorojo-2112659",
-  "https://www.hotukdeals.com/deals/bowers-wilkins-px7-s3-noise-cancelling-wireless-over-ear-headphones-vintage-maroon-5062595",
-  "https://www.mydealz.de/deals/toom-tageszeitschaltuhr-mechanisch-48-schaltprogramme-mit-kindersicherung-2893865",
-  "https://www.mydealz.de/deals/asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864",
-  "https://www.dealabs.com/codes-promo/nba-store-30-sur-une-selection-darticles-3484003",
-  "https://www.dealabs.com/bons-plans/maquette-3d-bois-mecanique-rokr-fortune-quest-jeu-de-societe-strategique-a-construire-lumiere-son-egm01-via-coupon-vendeur-tiers-3484002",
-  "https://www.chollometro.com/ofertas/path-of-exile-2-ps5-2112673",
-  "https://www.chollometro.com/ofertas/colgate-max-white-instant-pasta-dientes-blanqueante-pack-4x75ml-2112671",
-  "https://www.chollometro.com/ofertas/dell-latitude-3440-i5-1335u-8-gb-ram-14-full-hd-y-windows-11-pro-2112670",
-  "https://www.chollometro.com/ofertas/juego-de-4-diademas-de-plastico-zig-zag-para-maquillaje-2112669",
-  "https://www.chollometro.com/ofertas/fossil-reloj-harlow-para-mujer-movimiento-de-cuarzo-a-tres-agujas-con-correa-de-acero-o-piel-2112668",
   "https://www.chollometro.com/ofertas/bach-then-ps5-2112667",
   "https://www.chollometro.com/ofertas/travelite-mochila-para-equipaje-de-mano-para-portatil-de-156-pulgadas-con-funcion-enrollable-60-cm-35-litros-burdeos-2679eur-2112666",
   "https://www.chollometro.com/ofertas/skagen-mellem-reloj-para-hombre-movimiento-de-cuarzo-a-tres-agujas-con-correa-de-acero-inoxidable-2112665",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/sony-hts60cek-51-ch-1000w-bravia-theatre-system-6-soundbar-with-rear-speakers-and-subwoofer-5062964",
   "https://www.hotukdeals.com/deals/forza-horizon-5-xbox-one-xbox-series-xs-pc-eu-uk-key-w-code-5062963",
   "https://www.hotukdeals.com/deals/christmas-tree-lights-2m-x8-strands-280-led-multicoloured-or-ww-plug-in-led-lights-8-modesmemory-ip44-waterproof-sb-tianxuanxing-fba-5062962",
-  "https://www.hotukdeals.com/deals/all-sale-now-50-off-900-items-gift-set-ps7-candle-ps10-sports-bra-ps1750-leggings-ps26-more-5062961"
+  "https://www.hotukdeals.com/deals/all-sale-now-50-off-900-items-gift-set-ps7-candle-ps10-sports-bra-ps1750-leggings-ps26-more-5062961",
+  "https://www.mydealz.de/deals/magentatv-smart-6-monate-kostenlos-danach-13-eurmonat-inklusive-hd-sender-und-rtl-2894126",
+  "https://www.mydealz.de/deals/eff-355eur-samsung-hw-qs95gh-712-all-in-one-soundbar-2026-3d-klang-dolby-atmos-dtsx-bei-zahlung-mit-wero-inkl-10-und-4-shoop-2894125",
+  "https://www.dealabs.com/bons-plans/garmin-venu-3-3484341",
+  "https://www.dealabs.com/bons-plans/lego-star-wars-75399-le-chasseur-stellaire-u-wing-de-lalliance-rebelle-3484340",
+  "https://www.dealabs.com/bons-plans/toutes-les-seances-de-cinema-gratuites-pour-tous-les-24-25-et-31-decembre-et-le-1er-janvier-dont-disney-billie-riberac-24-3484339",
+  "https://www.chollometro.com/ofertas/fairy-platinum-plus-capsulas-lavavajillas-para-maquina-limon-6x19-capsulas-con-recurrente-1899eur-2113272",
+  "https://www.chollometro.com/ofertas/jaracena-jamon-de-cebo-iberico-50-raza-iberica-jaracena-pieza-de-7-kilos-2113270",
+  "https://www.chollometro.com/ofertas/brigandine-abyss-deluxe-edition-nintendo-switch-2-game-key-card-sin-espanol-2113269",
+  "https://www.hotukdeals.com/deals/michael-kors-gorgeous-edp-50ml-5062968",
+  "https://www.hotukdeals.com/deals/arc-raiders-standard-edition-xbox-series-xspc-uk-key-w-code-5062967",
+  "https://www.hotukdeals.com/deals/workpro-108-piece-socket-set-14-12-drive-ratchet-kit-cr-v-steel-quick-release-ratchet-5062966",
+  "https://www.hotukdeals.com/deals/sodastream-fizz-go-stainless-steel-insulated-metal-bottle-09l-mint-5062965"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797073645.024041,
-  "ebay": 1797074705.6427011
+  "geizhals": 1797075631.496635,
+  "ebay": 1797075631.496635
  },
  "ebay_seen": {
   "187110721591": 139.1,
