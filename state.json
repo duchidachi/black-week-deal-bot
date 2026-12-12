@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/darkest-dungeon-sur-nintendo-switch-dematerialise-3483792",
   "https://www.dealabs.com/bons-plans/dragons-dogma-dark-arisen-sur-nintendo-switch-dematerialise-3483791",
   "https://www.dealabs.com/bons-plans/appareil-photo-instantane-pour-enfants-himont-impression-noir-et-blanc-video-1080p-carte-32-go-et-3-rouleaux-de-papier-3483790",
   "https://www.dealabs.com/bons-plans/videoprojecteur-philips-neopix-360-smart-full-hd-1080p-350-lumens-google-tv-autofocus-trapeze-auto-base-rotative-90-vendeur-darty-3483789",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/ionic-hair-dryer-with-powerful-ac-motor-fast-drying-hairdryer-grey-5062698",
   "https://www.hotukdeals.com/deals/the-jelly-bean-factory-huge-flavours-jar-14kg-ss-ps1121-sold-by-the-jelly-bean-factory-fba-5062697",
   "https://www.hotukdeals.com/deals/mattel-games-uno-card-game-ages-7-players-2-10-5062696",
-  "https://www.hotukdeals.com/deals/jimmy-choo-i-want-choo-midnight-edp-40ml-5062709"
+  "https://www.hotukdeals.com/deals/jimmy-choo-i-want-choo-midnight-edp-40ml-5062709",
+  "https://www.mydealz.de/deals/apple-airpods-pro-3-black-week-angebot-bestpreis-2893938"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797038037.523373,
-  "ebay": 1797038037.523373
+  "ebay": 1797039095.4253552
  },
  "ebay_seen": {
   "187110721591": 139.1,
