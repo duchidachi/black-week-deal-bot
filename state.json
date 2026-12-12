@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lokal-dresden-philips-senseo-original-kaffeemaschine-fur-3999-eur-bei-kaufland-2893755",
-  "https://www.dealabs.com/bons-plans/mickael-kors-basket-raina-3483902",
-  "https://www.dealabs.com/bons-plans/victorinox-pioneer-x-alox-3483901",
-  "https://www.chollometro.com/ofertas/altavoz-bluetooth-marshall-acton-iii-30-w-bluetooth-52-negro-2112400",
-  "https://www.chollometro.com/ofertas/amazon-basics-caja-de-seguridad-en-forma-de-libro-cerradura-con-combinacion-grande-negro-2112398",
-  "https://www.chollometro.com/ofertas/auriculares-gaming-edifier-gm3-plus-true-wireless-morados-por-1999-eur-pvp-3999-eur-en-mediamarkt-2112397",
-  "https://www.chollometro.com/ofertas/creatina-crehytine-en-polvo-con-magnesio-y-vitamina-b6-sabor-neutro-2112396",
-  "https://nl.pepper.com/aanbiedingen/danish-endurance-merino-beanie-432043",
-  "https://nl.pepper.com/aanbiedingen/nooit-meer-botte-messen-tefal-eversharp-pro-messenset-met-slijpblok-voor-eur8999-432042",
-  "https://www.hotukdeals.com/deals/outer-wilds-echoes-of-the-eye-dlc-5062445",
   "https://www.hotukdeals.com/deals/timex-mens-marlin-chronograph-40-mm-watch-brown-leather-two-piece-quick-release-strap-blue-dial-stainless-steel-case-tw2w10200-5062444",
   "https://www.hotukdeals.com/deals/stanley-1913-quencher-h20-flowstate-tumbler-118l-shale-5062443",
   "https://www.hotukdeals.com/deals/corgi-diecast-model-vehicles-cc96308-captain-scarlet-classic-spectrum-collectible-5062442",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/mv-agusta-brutale-1000-rr-2113011",
   "https://www.chollometro.com/ofertas/coronel-tapiocca-neceser-viaje-para-hombre-bolsa-de-aseo-compacta-con-3-compartimentos-envio-desde-espana-2113010",
   "https://www.hotukdeals.com/deals/jurassic-world-7-movie-collection-to-buy-5062811",
-  "https://www.hotukdeals.com/deals/lego-star-wars-75455-boba-fett-set-for-adults-free-cc-5062810"
+  "https://www.hotukdeals.com/deals/lego-star-wars-75455-boba-fett-set-for-adults-free-cc-5062810",
+  "https://www.mydealz.de/deals/2eur-rabatt-beim-kauf-von-1-x-persil-1620wl-und-1x-vernel-weichspuler-4650-wlbei-rewe-2894023",
+  "https://www.mydealz.de/deals/gratis-weihnachtskarten-verschicken-bei-dm-2894022",
+  "https://www.mydealz.de/deals/bosch-expert-akku-starter-set-exba-18v-80-2894021",
+  "https://www.dealabs.com/bons-plans/lot-de-12-paires-de-chaussettes-de-sport-fila-multicolore-taille-43-46-3942-a-1610eur-3484198",
+  "https://www.dealabs.com/bons-plans/scholl-lot-de-2-coupe-ongles-pedicure-pour-les-ongles-durs-et-epais-des-orteils-3484197",
+  "https://www.dealabs.com/bons-plans/local-cernay-68700-20-en-bon-dachat-des-50eur-dachat-3484196",
+  "https://www.dealabs.com/bons-plans/edenredboursothe-cornerulysmacif-ecran-pc-49-samsung-odyssey-oled-g9-g95sd-anti-reflets-240hz-dwqhd-5120x1440-003ms-1800r-3484194",
+  "https://www.hotukdeals.com/deals/thatchers-gold-apple-cider-10-x-440ml-ps686-ss-5062814",
+  "https://www.hotukdeals.com/deals/physical-gift-cards-for-redemption-in-uk-for-uber-vuejust-eat-meta-netflix-5062813",
+  "https://www.hotukdeals.com/deals/14nts-5-star-all-inclusive-castival-hotel-manavgat-antalya-region-turkey-fr-gatwick-29-jan-flight-hotel-and-cabin-bag-inc-ps46056-5062812"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797063790.6926627,
-  "ebay": 1797063790.6926627
+  "ebay": 1797064836.8250108
  },
  "ebay_seen": {
   "187110721591": 139.1,
