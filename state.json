@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T14:25:58+00:00"
+   "checked": "2026-12-12T14:59:22+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T14:25:18+00:00"
+   "checked": "2026-12-12T14:57:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T14:24:58+00:00"
+   "checked": "2026-12-12T14:58:18+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T14:24:41+00:00"
+   "checked": "2026-12-12T14:58:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T14:26:11+00:00"
+   "checked": "2026-12-12T14:59:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T14:26:36+00:00"
+   "checked": "2026-12-12T14:58:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-12T14:26:22+00:00"
+   "checked": "2026-12-12T14:57:37+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/rosle-salatschleuder-edelstahl-1810-24-cm-spulmaschinengeeignet-2893952",
-  "https://www.dealabs.com/codes-promo/30-sur-les-sapins-et-decorations-de-noel-avec-le-code-xmas30-3484121",
-  "https://www.dealabs.com/bons-plans/delonghi-dinamica-plus-via-odr-30-euros-3484120",
-  "https://www.hotukdeals.com/deals/mcvities-victoria-biscuit-selection-5062747",
-  "https://www.mydealz.de/deals/wellensteyn-brasilera-lady-wasserdichte-3in1-daunenjacke-s-und-m-2893954",
-  "https://www.mydealz.de/deals/motorola-edge-50-neo-256gb-beige-2893953",
-  "https://www.preisjaeger.at/deals/mediamarkt-98-zoll-mini-led-fernseher-tcl-98c7l-2026-sqd-mini-led-144-hz-audio-by-bang-olufsen-374358",
-  "https://www.dealabs.com/bons-plans/10-gousses-de-vanille-noire-bourbon-madagascar-18-20-cm-gourmet-grand-cru-gousses-premium-souples-et-charnues-la-vanillerie-3484124",
-  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-philips-na23000-airfryer-serie-2000-62l-noir-selection-de-magasins-3484123",
-  "https://www.hotukdeals.com/deals/foxs-biscuit-selection-co-op-via-uber-5062748",
-  "https://www.preisjaeger.at/deals/bluebrixx-kristall-konflikt-bundle-374349",
-  "https://www.dealabs.com/bons-plans/cartouche-filtrante-anticalcaire-delonghi-dlsc002-pour-machines-ecam-via-285eur-sur-la-carte-fidelite-3484125",
-  "https://www.mydealz.de/deals/gourmetmaxx-fryup3-vertikale-heissluftfritteuse-17-liter-2893958",
-  "https://www.mydealz.de/deals/amazon-prime-tamiya-14068-ducati-916-desmo-1993-112-modellbausatz-motorrad-2893957",
-  "https://www.mydealz.de/deals/amazon-prime-tamiya-24281-subaru-impreza-wrc-monte-carlo-2005-124-modellbausatz-2893956",
   "https://www.mydealz.de/deals/tom-tailor-denim-t-shirts-im-doppelpack-m-und-l-1030692-2893955",
   "https://nl.pepper.com/aanbiedingen/xfx-swift-amd-radeon-rx-9070-gre-triple-fan-12gb-gddr6-432084",
   "https://www.mydealz.de/deals/amazon-prime-lena-65828-hammerspiel-baustelle-nagelspiel-64-teile-korkplatte-ab-3-jahren-2893959",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/lego-speed-champions-visa-cash-app-rb-vcarb-01-f1-race-car-77246-5063103",
   "https://www.hotukdeals.com/deals/amflow-pl-carbon-pro-800wh-2026-electric-mountain-bike-cosmic-black-5063102",
   "https://www.hotukdeals.com/deals/mammut-mens-aenergy-hike-low-gtx-hiking-shoes-marinedark-glacier-blue-5063101",
-  "https://www.hotukdeals.com/deals/stanley-inspection-camera-with-2-13-black-white-screen-5063095"
+  "https://www.hotukdeals.com/deals/stanley-inspection-camera-with-2-13-black-white-screen-5063095",
+  "https://www.mydealz.de/deals/ibood-2-yale-mini-mobeltresor-ysv170db2-mit-zahlencode-und-schlussel-fur-4890-eur-inkl-versand-2894210",
+  "https://www.mydealz.de/deals/brettspiel-cat-and-the-tower-en-fur-1990-eur-inkl-versand-bei-spieletastisch-koop-geschicklichkeitsspiel-fur-1-5-2894209",
+  "https://www.mydealz.de/deals/wieder-da-esstisch-echt-akazie160x86x76-fur-100eur-2894208",
+  "https://www.mydealz.de/deals/cb-samsung-q-serie-soundbar-hw-q810gh-512-kanal-subwoofer-2026-zahlung-mit-wero-2894207",
+  "https://www.mydealz.de/deals/ibood-3-satechi-dual-smart-outlet-wlan-doppelsteckdose-fur-apple-homekit-verbrauchsmessung-2590-eur-inkl-versand-2894206",
+  "https://www.chollometro.com/ofertas/cdc-dlgl-66lcaja-fuerte-anti-robo-electronica-con-2-llaves-caja-fuerte-empotrable-digital-para-el-hogarla-oficina-caja-de-seguridad-2113509",
+  "https://www.chollometro.com/ofertas/amichi-neceser-mujer-neceser-maquillaje-organizador-de-maquillaje-2113506",
+  "https://www.chollometro.com/ofertas/hmf-caja-fuerte-para-hogar-hotel-u-oficina-caja-fuerte-para-muebles-con-cerradura-de-combinacion-para-documentos-din-a5-31-x-20-x-20-cm-2113505",
+  "https://www.chollometro.com/ofertas/gillette-proglide-maquinilla-de-afeitar-con-8-recambios-1-mango-con-tecnologia-flexball-y-8-cuchillas-con-doble-lubricacion-precio-con-sya-2113504",
+  "https://www.chollometro.com/ofertas/aire-acondicionado-split-inverter-frio-calor-cecotec-airclima-9000-smartfresh-2113503",
+  "https://nl.pepper.com/aanbiedingen/farming-simulator-25-ps5-432127",
+  "https://nl.pepper.com/aanbiedingen/elite-trainer-box-delta-reign-432124",
+  "https://www.hotukdeals.com/deals/lego-icons-11380-road-bike-1015-pieces-5063108",
+  "https://www.hotukdeals.com/deals/death-stranding-directors-cut-xbox-series-xs-pc-w-code-5063107",
+  "https://www.hotukdeals.com/deals/logitech-mx-master-4-pale-grey-5063106"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797085461.8339562,
-  "ebay": 1797086519.8817105
+  "geizhals": 1797087443.933406,
+  "ebay": 1797087443.933406
  },
  "ebay_seen": {
   "187110721591": 139.1,
