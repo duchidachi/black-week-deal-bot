@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T19:22:00+00:00"
+   "checked": "2026-12-12T19:55:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T19:22:50+00:00"
+   "checked": "2026-12-12T19:55:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T19:22:13+00:00"
+   "checked": "2026-12-12T19:55:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T19:23:03+00:00"
+   "checked": "2026-12-12T19:54:17+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T19:21:44+00:00"
+   "checked": "2026-12-12T19:54:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T19:22:27+00:00"
+   "checked": "2026-12-12T19:54:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-12T19:21:28+00:00"
+   "checked": "2026-12-12T19:54:36+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/black-decker-dustbuster-12v-car-vacuum-free-cc-5062869",
-  "https://www.hotukdeals.com/deals/eko-50-4k-ultra-hd-smart-tv-powered-by-samsung-tizen-os-5062860",
-  "https://www.mydealz.de/deals/jack-links-beef-jerky-mischkarton-mrbeast-variety-pack-12-x-25-g-300-g-original-teriyaki-sweet-hot-prime-2894063",
-  "https://www.mydealz.de/deals/fundeal-6tlg-gaming-zimmer-typ-gluckliche-kindheit-2894061",
-  "https://www.preisjaeger.at/deals/xbox-store-nintendo-eshop-shooter-trilogie-bioshock-legacy-collection-bioshock-1-2-infinite-inkl-aller-dlcs-374353",
-  "https://www.dealabs.com/bons-plans/coffret-4k-blu-ray-novocaine-3484255",
-  "https://www.chollometro.com/ofertas/songmics-reposapies-taburete-pequeno-acolchado-grueso-terciopelo-carga-hasta-150-kg-varios-colores-2113151",
-  "https://www.chollometro.com/ofertas/hisense-bim320g52wg-microondas-integrable-20l-fondo-35cm-autolimpieza-hidrolitica-programas-automaticos-coccion-2113148",
   "https://nl.pepper.com/aanbiedingen/little-dutch-loopfiets-met-50-korting-roze-groene-variant-432107",
   "https://www.hotukdeals.com/deals/lepro-le-led-torch-battery-powered-camping-flashlight-adjustable-focus-le1000-5062877",
   "https://www.hotukdeals.com/deals/adidas-squadra-25-jersey-5062876",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/invincible-vs-collectors-edition-playstation-5-amazon-exclusive-5063289",
   "https://www.hotukdeals.com/deals/grand-marnier-50cl-5063288",
   "https://www.hotukdeals.com/deals/ardbeg-10-year-old-islay-single-malt-scotch-whisky-70cl-nectar-price-5063287",
-  "https://www.hotukdeals.com/deals/boss-bottled-infinite-eau-de-parfum-for-him-aromatic-fragrance-with-notes-of-apple-mandarin-and-sandalwood-high-longevity-5063286"
+  "https://www.hotukdeals.com/deals/boss-bottled-infinite-eau-de-parfum-for-him-aromatic-fragrance-with-notes-of-apple-mandarin-and-sandalwood-high-longevity-5063286",
+  "https://www.mydealz.de/deals/amazon-kindle-ein-letzter-schritt-sarah-sutton-e-book-buch-1-von-3-uber-1100-bewertungen-42-sterne-prime-2894323",
+  "https://www.mydealz.de/deals/diska-pokemon-tcg-karmesin-purpur-maskerade-im-zwielicht-top-trainer-box-2894321",
+  "https://www.mydealz.de/deals/prime-nickelback-get-rollin-transparent-orange-vinyl-lp-2894322",
+  "https://www.mydealz.de/deals/amazon-kindle-die-tochter-des-uhrmachers-cj-archer-e-book-buch-1-von-13-uber-5700-bewertungen-42-sterne-prime-2894319",
+  "https://www.chollometro.com/ofertas/tefal-olla-clipso-minut-perfect-6l-2113825",
+  "https://www.hotukdeals.com/deals/stecei-wireless-earbuds-75h-bluetooth-54-headphones-sport-with-4-enc-noise-cancelling-mic-5063292",
+  "https://www.hotukdeals.com/deals/lego-ideas-floating-sea-otters-21366-5063291",
+  "https://www.hotukdeals.com/deals/under-armour-mens-woven-tracksuit-bottoms-khaki-5063290"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797103256.0156791,
-  "ebay": 1797104305.4136853
+  "geizhals": 1797105228.8449717,
+  "ebay": 1797105228.8449717
  },
  "ebay_seen": {
   "187110721591": 139.1,
