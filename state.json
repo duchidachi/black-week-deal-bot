@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-12T07:51:49+00:00"
+   "checked": "2026-12-12T08:23:22+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-12T07:50:41+00:00"
+   "checked": "2026-12-12T08:23:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-12T07:52:18+00:00"
+   "checked": "2026-12-12T08:24:24+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,62 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-12T07:50:22+00:00"
+   "checked": "2026-12-12T08:23:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-12T07:51:34+00:00"
+   "checked": "2026-12-12T08:24:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-12T07:52:03+00:00"
+   "checked": "2026-12-12T08:24:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 524.67,
-   "checked": "2026-12-12T07:50:59+00:00"
+   "checked": "2026-12-12T08:24:59+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/edifier-t5s-subwoofer-activo-con-alimentacion-de-70-w-rms-woofer-de-largo-recorrido-de-8-altavoz-de-graves-profundos-35-hz-2112360",
-  "https://www.chollometro.com/ofertas/pendientes-guess-radiosa-set-dorados-por-5395-eur-en-zalando-2112359",
-  "https://www.chollometro.com/ofertas/reebok-zig-dynamica-6-zapatillas-hombre-varias-tallas-y-colores-2112357",
-  "https://www.hotukdeals.com/deals/blink-arc-2k-wired-floodlight-camera-5062426",
-  "https://www.hotukdeals.com/deals/blink-outdoor-4-camera-with-free-blink-wired-doorbell-2k-newest-gen-sync-module-core-included-5062425",
-  "https://www.hotukdeals.com/deals/tower-t10052gry-empire-17-litre-kettle-with-rapid-boil-removable-filter-3000w-grey-blue-5062424",
-  "https://www.mydealz.de/deals/skiurlaubratgeber-spartipps-tricks-aktuelle-aktionen-sammeldeal-zb-kostenloses-skigebiet-in-der-schweiz-sammel-ratgeberdeal-2704558",
-  "https://www.preisjaeger.at/deals/hyperx-pulsefire-haste-2-s-kabellose-gaming-maus-374350",
-  "https://www.dealabs.com/bons-plans/sid-meiers-civilization-iv-complete-edition-sur-pc-dematerialise-drm-free-civ-iii-complete-a-099eur-3483878",
-  "https://www.dealabs.com/bons-plans/red-dead-redemption-undead-nightmare-sur-pc-dematerialise-steam-3483877",
-  "https://www.dealabs.com/bons-plans/pack-4-philips-hue-ampoules-a60-e27-3483876",
-  "https://www.hotukdeals.com/deals/levis-mens-levis-hm-polo-polo-shirt-pack-of-1-5062431",
-  "https://www.hotukdeals.com/deals/baileys-90g-milk-chocolates-with-a-hint-of-baileys-advent-calendar-at-sainsburys-cromwell-road-london-5062430",
-  "https://www.hotukdeals.com/deals/sukmoden-fluffy-socks-womens-fuzzy-warm-cosy-bed-socks-christmas-gift-5062429",
-  "https://www.hotukdeals.com/deals/border-milk-chocolate-ginger-and-dark-chocolate-biscuits-150g-at-asda-5062428",
-  "https://www.mydealz.de/deals/bioshock-2-remastered-199eur-inkl-bioshock-2-classic-gog-metacritic-88-2893751",
-  "https://www.mydealz.de/deals/hotel-2024-familienspiel-im-retro-design-brettspiel-gesellschaftsspiel-at-smyths-2893750",
-  "https://www.mydealz.de/deals/lokal-schwalbach-am-taunus-eschborn-gratis-premium-autowasche-bei-imo-car-wash-registrierung-bis-1212-2893749",
-  "https://www.dealabs.com/bons-plans/sony-manette-ps5-sans-fil-dualsense-4899eur-via-app-nouveau-client-3483872",
-  "https://www.dealabs.com/bons-plans/the-crew-motorfest-sur-nintendo-switch-2-3483884",
-  "https://www.dealabs.com/bons-plans/selection-doutils-parkside-en-promotion-3483881",
-  "https://www.dealabs.com/bons-plans/precommandeconsole-nintendo-switch-2-the-duskbloods-edition-limitee-3483880",
-  "https://www.dealabs.com/bons-plans/le-grinch-2-a-la-rescousse-de-noel-sur-ps5-3483879",
-  "https://www.chollometro.com/ofertas/roborock-q10-s5-robot-aspirador-y-friegasuelos-con-base-de-autovaciado-199-eur-2112374",
-  "https://www.chollometro.com/ofertas/casaria-escritorio-electrico-regulable-altura-160x70cm-mesa-elevable-80kg-lcd-funcion-memoria-temporizador-usb-ca-home-office-oficina-2112379",
-  "https://www.chollometro.com/ofertas/citizen-eco-drive-aw0100-86b-elegancia-clasica-con-esfera-crema-y-tecnologia-solar-2112377",
-  "https://www.chollometro.com/ofertas/swarovski-ariana-grande-x-swarovski-coleccion-2112376",
-  "https://www.chollometro.com/ofertas/chicago-ix-greatest-hits-expanded-2-lp-vinilo-2112375",
-  "https://www.chollometro.com/ofertas/dr-scholls-pedi-perfect-luxe-lima-electrica-para-pies-con-crema-nutritiva-2112373",
-  "https://www.chollometro.com/ofertas/aspiradora-dyson-cyclone-v10-sin-cable-kit-de-limpieza-a-fondo-2112372",
-  "https://www.chollometro.com/ofertas/ibergrif-m11103-grifo-lavabo-monomando-grifo-bano-de-sus304-73-mm-2112371",
   "https://www.chollometro.com/ofertas/educa-lago-en-alberta-puzzle-de-500-piezas-incluye-pegamento-fix-puzzle-medidas-48-x-34-cm-2112370",
   "https://www.chollometro.com/ofertas/tablet-honor-pad-x9a-con-qualcomm-snapdragon-685-version-global-2112378",
   "https://www.hotukdeals.com/deals/tefal-stone-force-frying-pan-30cm-costco-5062432",
@@ -1558,7 +1527,38 @@
   "https://www.chollometro.com/ofertas/barra-de-sonido-hisense-ax3120q-312-440w-con-subwoofer-2112966",
   "https://www.chollometro.com/ofertas/fila-fiamlowx12-calcetines-de-deporte-hombre-pack-de-12-2112964",
   "https://www.chollometro.com/ofertas/reloj-orient-bambino-classic-ra-ac0030l30b-mov-automatico-f6724-caja-40mm-2112963",
-  "https://www.hotukdeals.com/deals/layla-sofa-bed-light-grey-free-delivery-5062793"
+  "https://www.hotukdeals.com/deals/layla-sofa-bed-light-grey-free-delivery-5062793",
+  "https://www.mydealz.de/deals/wmf-lono-2-in-1-raclette-fur-8-personen-direkt-bei-wmf-ohne-cb-2894011",
+  "https://www.dealabs.com/bons-plans/ninja-air-fryer-dual-zone-max-numerique-friteuse-a-air-chaud-gris-metal-3484181",
+  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-ninja-dual-zone-max-dz400eu-95-l-2-tiroirs-6-en-1-gris-3484180",
+  "https://www.chollometro.com/ofertas/eko-madison-cubo-de-basura-cocina-50l-con-pedal-2112997",
+  "https://www.chollometro.com/ofertas/milano-abrigo-acolchado-2112996",
+  "https://www.chollometro.com/ofertas/1-million-paco-rabanne-edt-100ml-2112995",
+  "https://www.chollometro.com/ofertas/bref-power-activ-lavanda-cesta-para-inodoro-limpiador-bano-antical-10-ud-con-formula-4-en-1-24-h-de-proteccion-accion-antical-2112994",
+  "https://www.chollometro.com/ofertas/kipling-curtis-xl-mochila-grande-black-lite-negro-2112993",
+  "https://www.chollometro.com/ofertas/ck-be-unisex-negra-edt-200ml-regular-2112992",
+  "https://www.chollometro.com/ofertas/milano-chaqueta-de-algodon-2112991",
+  "https://www.chollometro.com/ofertas/flexfit-retro-trucker-unisex-gorra-60-algodon-40-poliester-azul-y-gris-casi-al-mismo-precio-2112990",
+  "https://www.chollometro.com/ofertas/recopilacion-timberland-en-prive-by-zalando-chaquetas-sudaderas-pantalones-y-camisas-hasta-80-2112988",
+  "https://www.chollometro.com/ofertas/auriculares-gaming-con-cable-para-ninos-hyperx-cloud-mini-multicolor-limite-85-db-microfono-35-mm-2112986",
+  "https://www.chollometro.com/ofertas/don-algodon-maleta-cabina-55x40x20-maletas-de-viaje-cabina-resistente-ryannair-2112985",
+  "https://www.chollometro.com/ofertas/auriculares-diadema-powera-mario-kart-para-nintendo-switch-2112984",
+  "https://www.chollometro.com/ofertas/varta-pilas-aaa-recargables-paquete-de-4-2112982",
+  "https://www.chollometro.com/ofertas/fischer-fis-v-zero-taco-quimico-resina-de-inyeccion-universal-300-ml-2112981",
+  "https://www.chollometro.com/ofertas/columbia-crestwood-mid-waterproof-botas-montana-de-senderismo-y-trekking-para-hombre-tallas-40-42-425-44-445-47-2112979",
+  "https://www.chollometro.com/ofertas/lupilu-calcetines-para-bebe-5-pares-2112978",
+  "https://www.chollometro.com/ofertas/skechers-skech-air-dynamight-tallas-de-40-a-45-2112977",
+  "https://www.chollometro.com/ofertas/winthome-manta-calida-sin-agobiar-doble-capa-suave-esponjosa-oeko-tex-220x240-2112975",
+  "https://www.chollometro.com/ofertas/teclado-gaming-inalambrico-mecanico-60-newskill-pyros-v2-blanco-hotswap-outemu-red-rgb-24gbt-2112974",
+  "https://www.chollometro.com/ofertas/skechers-lite-pro-faregrove-tallas-de-40-a-45-en-ambos-2112973",
+  "https://www.chollometro.com/ofertas/impresora-multifuncion-3-en-1-canon-pixma-ts4150i-blanca-wifi-doble-banda-duplex-automatico-14-ipm-2112972",
+  "https://www.chollometro.com/ofertas/tocadiscos-inalambrico-bluetooth-sony-ps-lx5bt-con-cupon-descuento-en-amazon-2112971",
+  "https://www.chollometro.com/ofertas/calcetines-navidenos-para-hombre-pack-5-2112970",
+  "https://www.hotukdeals.com/deals/pokemon-tcg-prismatic-evolutions-super-premium-collection-costco-gloucester-instore-5062799",
+  "https://www.hotukdeals.com/deals/morrisons-lemonade-2lt-includes-diet-x2-morrisons-5062798",
+  "https://www.hotukdeals.com/deals/7nts-4-all-inclusive-tui-suneo-royal-kenz-port-el-kantaoui-tunisia-fr-manchester-8-jan-full-tui-package-ps35242-5062797",
+  "https://www.hotukdeals.com/deals/jack-daniels-tennessee-whiskey-no-27-gold-70-cl-5062796",
+  "https://www.hotukdeals.com/deals/brita-sports-water-filter-bottle-model-600ml-dark-blue-5062795"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797061801.4031126,
-  "ebay": 1797062866.9141161
+  "geizhals": 1797063790.6926627,
+  "ebay": 1797063790.6926627
  },
  "ebay_seen": {
   "187110721591": 139.1,
