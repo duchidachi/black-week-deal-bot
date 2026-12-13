@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T14:01:30+00:00"
+   "checked": "2026-12-13T14:35:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T14:02:41+00:00"
+   "checked": "2026-12-13T14:34:40+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T14:03:03+00:00"
+   "checked": "2026-12-13T14:35:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T14:01:50+00:00"
+   "checked": "2026-12-13T14:35:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-13T14:02:52+00:00"
+   "checked": "2026-12-13T14:35:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T14:02:23+00:00"
+   "checked": "2026-12-13T14:35:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-13T14:02:03+00:00"
+   "checked": "2026-12-13T14:34:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/expert-esc-bis-zu-25-gestaffelte-rabatte-fur-geschenkgutscheine-zb-500eur-fur-375eur-2894458",
-  "https://www.mydealz.de/deals/balatro-fur-599eur-im-google-play-store-android-und-699eur-im-apple-app-store-ios-2894457",
-  "https://www.mydealz.de/deals/amazon-google-fitbit-air-lavender-bestpreis-2894456",
-  "https://www.dealabs.com/bons-plans/ficerd-lot-de-3-t-shirts-a-col-montant-pour-femme-3484809",
-  "https://www.hotukdeals.com/deals/lakeland-frosted-woodland-advent-calendar-5063482",
-  "https://www.hotukdeals.com/deals/bonangel-kids-thermal-merino-wool-socks-thick-walking-cosy-socks-boys-girls-5063481",
-  "https://www.mydealz.de/deals/francois-montand-ice-rose-sekt-traditionelle-methode-ice-rose-halb-trocken-frankreich-1-x-075l-spar-abo-prime-2894459",
-  "https://www.dealabs.com/bons-plans/cabane-de-jardin-pour-exterieur-remise-a-outils-3484810",
-  "https://www.mydealz.de/deals/google-pixel-watch-5-45-mm-2894460",
-  "https://www.dealabs.com/bons-plans/seagate-4to-ironwolf-disque-dur-interne-nas-sata-6-gbs-st4000vnz06-3484811",
   "https://www.hotukdeals.com/deals/kids-halkner-padded-jacket-black-members-free-delivery-5063484",
   "https://www.hotukdeals.com/deals/mens-classic-full-zip-lightweight-microfleece-black-wcode-members-free-delivery-5063483",
   "https://www.dealabs.com/bons-plans/adidas-mixte-starlancer-club-ball-taille-4-3484814",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/15-off-entire-purchase-4-items-including-sale-items-members30-off-on-gifts-5063888",
   "https://www.hotukdeals.com/deals/azzaro-the-most-wanted-parfum-5063887",
   "https://www.hotukdeals.com/deals/uno-no-mercy-uno-flip-uno-zero-uno-teams-aldi-specialbuy-5063886",
-  "https://www.hotukdeals.com/deals/livarno-led-light-strip-5063885"
+  "https://www.hotukdeals.com/deals/livarno-led-light-strip-5063885",
+  "https://www.mydealz.de/deals/tink-2x-amazon-echo-spot-2024-2-gen-smart-clock-mit-alexa-touchdisplay-wlan-bluetooth-fur-7995eur-3998eurstuck-pvg-8990eur-2894727",
+  "https://www.mydealz.de/deals/prime-sparabo-amazon-basics-12er-pack-wiederaufladbare-aa-nimh-batterien-2400-mah-12-v-2894726",
+  "https://www.mydealz.de/deals/coravin-timeless-six-rotwein-und-weisswein-glasweise-ausschenken-und-reste-mit-argon-gas-konservieren-2894725",
+  "https://www.mydealz.de/deals/emsa-oneclick-vorratsdose-5-tlg-12l-2894724",
+  "https://www.mydealz.de/deals/tefal-ingenio-comfort-max-8-teiliges-kochgeschirr-mit-2-abnehmbaren-griffen-fur-induktion-2852842",
+  "https://www.dealabs.com/bons-plans/ssd-externe-verbatim-1to-vx500-3485064",
+  "https://www.dealabs.com/bons-plans/robot-multifonction-retro-1973-5-l-rouge-3485063",
+  "https://www.dealabs.com/bons-plans/montre-automatique-citizen-series-8-nb6080-51w-40-mm-cadran-vert-saphir-fond-transparent-10-atm-3485061",
+  "https://nl.pepper.com/aanbiedingen/apple-13-inch-ipad-air-m4-wi-fi-128-gb-paars-2026-432197",
+  "https://www.hotukdeals.com/deals/50-off-first-month-and-zero-joining-fees-at-pure-gym-5063891"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797170464.33121,
-  "ebay": 1797171511.241959
+  "geizhals": 1797172440.8191457,
+  "ebay": 1797172440.8191457
  },
  "ebay_seen": {
   "187110721591": 139.1,
