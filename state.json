@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/carte-de-fidelite-eau-de-parfum-chanel-coco-mademoiselle-100-ml-3484388",
-  "https://www.dealabs.com/bons-plans/karma-hunger-games-lever-de-soleil-sur-la-moisson-et-le-mystere-lucy-lost-gratuit-villemur-sur-tarn-31-3484384",
-  "https://www.hotukdeals.com/deals/bunnahabhain-12-year-old-whisky-463-5063023",
-  "https://www.hotukdeals.com/deals/lego-icons-transformers-soundwave-10358-set-for-adults-convertible-laserbeak-ravage-figures-sound-brick-1505-pieces-5063022",
-  "https://www.hotukdeals.com/deals/all-in-one-trimmer-9000-series-15-in-1-trimmer-5063021",
   "https://www.hotukdeals.com/deals/fogarty-pack-of-2-kew-scented-pillow-protectors-5063020",
   "https://www.hotukdeals.com/deals/oral-b-io3-electric-toothbrush-1-handle-black-5063019",
   "https://www.hotukdeals.com/deals/star-wars-galactic-racer-deluxe-ps3324-pc-steam-xbox-series-xs-ps3039-w-code-5063018",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/disco-elysium-the-final-cut-steam-deck-verified-pcsteam-wcode-5063430",
   "https://www.hotukdeals.com/deals/baldi-aprons-for-men-sold-by-sc-products-fba-5063429",
   "https://www.preisjaeger.at/deals/thrustmaster-t128-p-simtask-farming-pack-fur-ps5-und-pc-kommt-eventuell-nach-weihnachten-374370",
-  "https://www.hotukdeals.com/deals/uber-eats-enjoy-3-for-2-on-festive-nibbles-5063431"
+  "https://www.hotukdeals.com/deals/uber-eats-enjoy-3-for-2-on-festive-nibbles-5063431",
+  "https://www.preisjaeger.at/deals/naturtreu-magnesium-komplex-hochdosiert-mit-400mg-magnesium-180-kapseln-374356",
+  "https://www.dealabs.com/bons-plans/litiere-autonettoyante-connectee-petsafe-smartspin-blanc-retrait-en-magasin-3484777",
+  "https://www.hotukdeals.com/deals/glasx-liquid-glass-launcher-5063434",
+  "https://www.hotukdeals.com/deals/uber-eats-save-50-on-everything-from-dinner-to-dessert-selected-accounts-only-5063433",
+  "https://www.hotukdeals.com/deals/oral-b-io3-electric-toothbrush-black-with-travel-case-and-spare-head-5063432"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797122986.2090845,
-  "ebay": 1797122986.2090845
+  "ebay": 1797124022.682354
  },
  "ebay_seen": {
   "187110721591": 139.1,
