@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T22:49:49+00:00"
+   "checked": "2026-12-13T23:23:06+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T22:50:02+00:00"
+   "checked": "2026-12-13T23:22:17+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T22:49:09+00:00"
+   "checked": "2026-12-13T23:21:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T22:49:29+00:00"
+   "checked": "2026-12-13T23:21:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-13T22:48:51+00:00"
+   "checked": "2026-12-13T23:22:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T22:48:20+00:00"
+   "checked": "2026-12-13T23:21:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-13T22:48:40+00:00"
+   "checked": "2026-12-13T23:21:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/rossmann-offline-pets-alive-mommy-capybara-and-baby-surprise-2894720",
-  "https://www.dealabs.com/bons-plans/tours-de-carrousel-gratuits-pour-tous-du-18-decembre-au-3-janvier-briare-45-3485046",
-  "https://www.dealabs.com/bons-plans/polo-amazon-essentials-3485053",
-  "https://www.dealabs.com/bons-plans/paillasson-chats-40-x-70-cm-3485052",
-  "https://www.chollometro.com/ofertas/delonghi-cafetera-de-bomba-tradicional-con-molinillo-electrico-plateado-2114712",
-  "https://nl.pepper.com/aanbiedingen/20-v-accu-gereedschapsset-12-delig-8-apparaten-incl-1x2a-2x45-a-snellader-en-gereedscahpstrolleyr-432196",
-  "https://www.hotukdeals.com/deals/morrisons-elephant-atta-medium-10kg-5063879",
-  "https://www.hotukdeals.com/deals/deva-pendle-kitchen-pull-out-sink-mixer-tap-in-chrome-model-pen104-5063878",
-  "https://www.hotukdeals.com/deals/lego-star-wars-the-skywalker-saga-galactic-edition-or-standard-ps499-nintendo-switch-game-5063876",
-  "https://www.mydealz.de/deals/balkonkraftwerk-760watt-tsun-wechselrichter-inkl-lieferung-2885334",
-  "https://www.preisjaeger.at/deals/lidl-plus-monster-verschiedene-sorten-05l-374394",
-  "https://www.dealabs.com/bons-plans/stage-gratuit-de-self-defense-100-feminin-des-12-ans-2h30-dinitiation-ustaritz-64-3485050",
-  "https://www.chollometro.com/ofertas/queen-bohemian-rhapsody-banda-sonora-original-cd-2114716",
-  "https://www.chollometro.com/ofertas/resident-evil-4-remake-xbox-series-x-ed-francesa-2114715",
-  "https://www.hotukdeals.com/deals/silvercrest-2-in-1-vacuum-cleaner-5063884",
-  "https://www.hotukdeals.com/deals/snackles-easter-chicken-14-inch-plush-5063882",
-  "https://www.hotukdeals.com/deals/175l-of-kraken-asda-aintree-ps35-normally-ps45-5063877",
-  "https://www.hotukdeals.com/deals/hug-a-lumps-axolotl-medium-ally-by-zuru-cuddly-squishy-weighted-plush-5063881",
-  "https://www.hotukdeals.com/deals/silvercrest-wet-dry-cordless-handheld-vacuum-5063880",
   "https://www.mydealz.de/deals/dualsense-wireless-controller-icon-blue-special-edition-fur-ps5-pc-mac-mobile-2894723",
   "https://www.dealabs.com/bons-plans/5p-sur-loffre-residentiel-3485059",
   "https://www.dealabs.com/bons-plans/jeu-de-societe-capitaine-silver-lile-de-la-revanche-3485058",
@@ -1558,7 +1539,26 @@
   "https://www.chollometro.com/ofertas/galp-7-de-descuento-con-lidl-plus-2106875",
   "https://www.chollometro.com/ofertas/pina-2110033",
   "https://nl.pepper.com/aanbiedingen/philips-broodrooster-hd258190-zwartwit-432195",
-  "https://nl.pepper.com/aanbiedingen/lulla-baby-sleep-white-noise-gratis-play-store-432193"
+  "https://nl.pepper.com/aanbiedingen/lulla-baby-sleep-white-noise-gratis-play-store-432193",
+  "https://www.mydealz.de/deals/aldi-talk-prepaid-starterset-nur-099eur-10eur-startguthaben-10eur-wechselbonus-fur-rufnummermitnahme-2894958",
+  "https://www.mydealz.de/deals/gzg-bens-original-express-reis-oder-street-food-gratis-testen-2894957",
+  "https://www.mydealz.de/deals/playstation-5-ghost-of-yotei-blu-ray-disc-otto-flat-2894956",
+  "https://www.preisjaeger.at/deals/hogwarts-legacy-599eur-nintendo-switch-per-upgrade-nintendo-switch-2-version-nur-1599eur-374393",
+  "https://www.dealabs.com/bons-plans/screamer-sur-ps5-3485372",
+  "https://www.dealabs.com/bons-plans/cliquet-sans-fil-20v-parkside-par-20-li-a1-tete-orientable-4-positions-250-trmin-adaptateur-38-12-rallonge-100mm-coffret-3485365",
+  "https://www.dealabs.com/bons-plans/crimson-desert-day-one-edition-ps5-3485364",
+  "https://www.dealabs.com/bons-plans/bracelet-silicone-blanc-pour-apple-watch-via-coupon-3485366",
+  "https://www.dealabs.com/bons-plans/blu-rau-4k-gladiator-3485363",
+  "https://www.chollometro.com/ofertas/kit-de-luces-led-interior-para-bmw-x5-e53-1999-2006-bombilla-led-interior-para-coches-y-camiones-blanco-brillante-6000k-2115513",
+  "https://www.chollometro.com/ofertas/zapatillas-de-futbol-sala-hombre-joma-dribling-s2608in-naranja-2115512",
+  "https://www.chollometro.com/ofertas/granblue-fantasy-relink-endless-ragnarok-day-one-ps5-2115511",
+  "https://www.chollometro.com/ofertas/minecraft-nintendo-switch-edition-2115510",
+  "https://www.chollometro.com/ofertas/everlast-powerlock-og-pro-fight-guantes-de-boxeo-mujer-y-hombre-2115509",
+  "https://nl.pepper.com/aanbiedingen/trekpleister-robijn-wasmiddel-11-gratis-gratis-verzending-vanaf-24-stuks-eur799-eur1099-432226",
+  "https://nl.pepper.com/aanbiedingen/apple-iphone-18-pro-1tb-432225",
+  "https://nl.pepper.com/aanbiedingen/kpn-gratis-limited-edition-de-rijksmuseum-x-kpn-puzzel-2026-432224",
+  "https://www.hotukdeals.com/deals/tough-master-10-piece-utility-trim-knife-trapezoidal-blade-strong-sk2-steel-spare-blades-19x60x06mm-packed-in-blister-card-tm-usb10-5064236",
+  "https://www.hotukdeals.com/deals/masterclass-6-hole-non-stick-muffin-tin-35-x-26cm-voucher-5064235"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797202071.3933947,
-  "ebay": 1797203133.5702882
+  "geizhals": 1797204063.2472668,
+  "ebay": 1797204063.2472668
  },
  "ebay_seen": {
   "187110721591": 139.1,
