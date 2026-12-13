@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T01:24:37+00:00"
+   "checked": "2026-12-13T01:55:42+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T01:23:40+00:00"
+   "checked": "2026-12-13T01:56:16+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T01:24:20+00:00"
+   "checked": "2026-12-13T01:56:27+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T01:23:59+00:00"
+   "checked": "2026-12-13T01:56:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-13T01:22:44+00:00"
+   "checked": "2026-12-13T01:57:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T01:23:28+00:00"
+   "checked": "2026-12-13T01:56:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 514.99,
-   "checked": "2026-12-13T01:23:09+00:00"
+   "checked": "2026-12-13T01:57:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/oral-b-io-2-cepillo-de-dientes-electrico-con-1-cabezal-azul-mar-50-reembolso-cuponera-2113386",
-  "https://www.chollometro.com/ofertas/pack-royal-kludge-m30-raton-gaming-inalambrico-alfombrilla-rgb-p834-de-800-300-mm-2113385",
   "https://www.chollometro.com/ofertas/citizen-reloj-automatico-nj0234-58x-tsuyosa-shore-correa-de-acero-inoxidable-y-cristal-de-zafiro-10-atm-2113384",
   "https://www.chollometro.com/ofertas/zwilling-accesorios-colador-de-acero-inoxidable-157-cm-2113383",
   "https://www.chollometro.com/ofertas/xmenha-auriculares-ear-clip-abierto-haga-clic-en-orejas-auriculares-bluetooth-inalambrico-deportesauriculares-bluetooth-color-lila-18eur-2113380",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/perceuse-visseuse-sans-fil-bosch-professional-gsr-12v-15-2-batteries-20-ah-chargeur-3484784",
   "https://www.hotukdeals.com/deals/amazon-basics-portable-tyre-inflator-air-compressor-with-digital-gauge-auto-shut-off-universal-valve-connector-integrated-storage-3m-5063439",
   "https://www.mydealz.de/deals/apple-airpods-pro-3-bestpreis-2894436",
-  "https://www.dealabs.com/bons-plans/20-en-tickets-eleclerc-sur-une-selection-de-produits-apple-3484785"
+  "https://www.dealabs.com/bons-plans/20-en-tickets-eleclerc-sur-une-selection-de-produits-apple-3484785",
+  "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-ready-amd-ryzen-7-5700x-32gb-1tb-ssd-rx-9060-xt-16gb-windows-11-3484787",
+  "https://www.dealabs.com/bons-plans/dying-light-2-stay-human-reloaded-edition-sur-pc-dematerialise-steam-3484786"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797124947.274472,
-  "ebay": 1797126000.4935167
+  "geizhals": 1797126923.4242961,
+  "ebay": 1797126923.4242961
  },
  "ebay_seen": {
   "187110721591": 139.1,
