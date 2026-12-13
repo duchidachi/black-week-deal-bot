@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T10:44:52+00:00"
+   "checked": "2026-12-13T11:17:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T10:44:32+00:00"
+   "checked": "2026-12-13T11:16:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T10:43:34+00:00"
+   "checked": "2026-12-13T11:17:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,55 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T10:43:19+00:00"
+   "checked": "2026-12-13T11:16:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-13T10:44:13+00:00"
+   "checked": "2026-12-13T11:17:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T10:43:46+00:00"
+   "checked": "2026-12-13T11:17:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 514.99,
-   "checked": "2026-12-13T10:43:03+00:00"
+   "checked": "2026-12-13T11:15:59+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/fuerteventura-spain-7-nights-in-3-bluesea-club-caleta-dorada-incl-flights-all-inclusive-2-travelers-ps370-pp-jan-21-28-5063304",
-  "https://www.preisjaeger.at/deals/9eur-darts-freebet-bei-bet-at-home-374354",
-  "https://www.dealabs.com/bons-plans/bodum-canteen-lot-de-6-verres-a-double-paroi-100-ml-3484643",
-  "https://www.dealabs.com/bons-plans/pack-de-3-figurines-de-combat-pokemon-pikachu-solochi-herbizarre-3484642",
-  "https://www.chollometro.com/ofertas/poncho-de-lluvia-para-scooter-de-movilidad-2113882",
-  "https://www.chollometro.com/ofertas/mini-camara-deportiva-26g-thumb-magnetico-action-cam-2113881",
-  "https://www.chollometro.com/ofertas/the-legend-of-zelda-ocarina-of-time-remake-para-nintendo-switch-2-en-stock-enviado-desde-espana-2113880",
-  "https://www.chollometro.com/ofertas/radiador-convector-electrico-aire-caliente-regulador-de-temperatura-termostato-para-bajo-consumo-2113879",
-  "https://www.chollometro.com/ofertas/smart-glasses-gafas-de-sol-android-e-ios-2113878",
-  "https://www.hotukdeals.com/deals/bioshock-remastered-nintendo-switch-switch-2-compatible-ps489-at-nintendo-eshop-5063305",
-  "https://www.mydealz.de/deals/12724eur-eff-amd-ryzen7-8700f-cpu-tray-8c16t-410-500-ghz-4565w-tdp-am5-6-cashback-2894342",
-  "https://www.preisjaeger.at/deals/tomb-raider-definitive-survivor-trilogy-xbox-374365",
-  "https://www.dealabs.com/bons-plans/poupee-monster-high-monstre-plante-et-accessoires-3484648",
-  "https://www.dealabs.com/bons-plans/the-king-of-fighters-xv-day-one-edition-sur-ps4-3484647",
-  "https://www.dealabs.com/bons-plans/skin-brawl-stars-gray-gigantophis-250-blings-250-pts-id-dematerialise-a-599eur-chez-supercell-store-3484644",
-  "https://www.dealabs.com/bons-plans/switch-2-manette-afterglow-wave-wireless-black-3484646",
-  "https://www.dealabs.com/bons-plans/casque-atlas-200-headset-blanc-ps5-pegi-7-3484620",
-  "https://www.hotukdeals.com/deals/amazon-uk-echo-dot-5th-generation-2022-release-charcoal-amazon-music-unlimited-4-months-free-with-auto-renew-5063308",
-  "https://www.hotukdeals.com/deals/juliet-pear-necklace-warren-james-down-from-ps79-5063307",
-  "https://www.hotukdeals.com/deals/street-fighter-6-nintendo-switch-2-ps1749-at-nintendo-eshop-5063306",
-  "https://www.mydealz.de/deals/tepro-kaminholzregal-2894346",
-  "https://www.mydealz.de/deals/palado-rodmir-halbschuhe-2894345",
-  "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-ultra-premium-kollektion-30-jahre-tag-2-holografische-promokarten-30-boosterpacks-premiumzubehor-einladung-2894343",
-  "https://www.dealabs.com/bons-plans/montre-automatique-tissot-seastar-1000-powermatic-80-t1204071109101-43-mm-acier-316l-saphir-lunette-ceramique-etanche-300-m-3484657",
   "https://www.dealabs.com/bons-plans/little-nightmares-iii-switch-2-edition-game-key-card-switch-2-pegi-16-3484655",
   "https://www.dealabs.com/bons-plans/assassins-creed-shadows-game-key-card-switch-2-pegi-18-3484654",
   "https://www.dealabs.com/bons-plans/console-nintendo-switch-oled-mario-rouge-auchan-monthieu-saint-etienne-42-3484653",
@@ -1558,7 +1534,31 @@
   "https://www.hotukdeals.com/deals/minecraft-creeper-44cm-soft-toy-ps14-was-ps30-ps399-delivery-free-click-collect-at-the-entertainer-5063717",
   "https://www.hotukdeals.com/deals/addis-faux-hessian-round-swing-lid-plastic-bathroom-bedroom-home-office-bin-5-litre-white-or-linen-price-at-checkout-5063716",
   "https://www.hotukdeals.com/deals/womens-lightweight-water-resistant-packable-hooded-puffer-jacket-xl-cream-burgundy-dk-green-poppy-colours-in-xs-size-also-5063715",
-  "https://www.hotukdeals.com/vouchers/10-off-big-tall-products-2xl-10xl-2xlt-10xlt-5063698"
+  "https://www.hotukdeals.com/vouchers/10-off-big-tall-products-2xl-10xl-2xlt-10xlt-5063698",
+  "https://www.mydealz.de/deals/amazon-prime-the-cat-in-the-hat-regentagwahnsinn-ps5-2894624",
+  "https://www.mydealz.de/deals/prag-4-boho-hotel-small-luxury-hotels-2-nachte-inkl-fruhstuck-weinprobe-spa-349-eur-fur-2-87-eur-ppnacht-jan-mar-2894623",
+  "https://www.mydealz.de/deals/apple-airpods-5-mit-kabellosem-ladecase-anc-ip57-h2-chip-2894622",
+  "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-pulse-amd-radeon-rx-7600-gaming-8gb-gddr6-hdmitriple-dp-3484963",
+  "https://www.dealabs.com/bons-plans/disney-coffret-journal-intime-3484962",
+  "https://www.dealabs.com/bons-plans/ooni-karu-12-four-a-pizza-multicombustible-30cm-3484961",
+  "https://www.chollometro.com/ofertas/calefactor-electrico-orbegozo-fh-5041-de-2000-w-con-termostato-regulable-y-funcion-ventilador-2114517",
+  "https://www.chollometro.com/ofertas/gillette-fusion5-cuchillas-de-afeitar-hombre-pack-de-12-unidades-226eurud-suscribete-y-ahorra-envio-gratis-con-amazon-prime-2114515",
+  "https://www.chollometro.com/ofertas/nivea-body-milk-locion-hidratante-625ml-locion-corporal-hidratante-y-ligera-con-aceite-de-almendra-y-acido-hialuronico-2114514",
+  "https://www.chollometro.com/ofertas/unicornio-eau-my-unicorn-colonia-infantil-200ml-2114513",
+  "https://www.chollometro.com/ofertas/air-jordan-4-rm-marron-2114512",
+  "https://www.chollometro.com/ofertas/centro-de-planchado-polti-vaporella-glide-vg4020-2800-v-140-gmin-8-bar-base-de-titanio-2114511",
+  "https://www.chollometro.com/ofertas/ses-creative-bluey-mega-set-de-creaciones-de-pintura-de-dedo-para-colorear-tarjetas-incluye-15-tarjetas-y-6-colores-2-anos-2114510",
+  "https://www.chollometro.com/ofertas/juego-digital-metro-exodus-gold-edition-ps4-y-ps5-2114509",
+  "https://www.chollometro.com/ofertas/orient-kamasu-iii-automatico-esfera-burdeos-cristal-de-zafiro-calibre-japones-y-200-m-2114508",
+  "https://www.chollometro.com/ofertas/bismark-rotuladores-punta-redonda-pastel-15-unidades-para-lettering-y-manualidades-2114506",
+  "https://www.chollometro.com/ofertas/senexis-nad-resveratrol-puro-1000-mg-60-capsulas-veganas-026eurud-minimo-30-dias-envio-gratis-con-amazon-prime-2114505",
+  "https://www.chollometro.com/ofertas/alvarez-gomez-cuero-homme-estuche-cofre-de-regalo-para-hombre-2114504",
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-regular-fit-lightweight-long-sleeve-mock-neck-jumper-l-5063726",
+  "https://www.hotukdeals.com/deals/midea-glass-electric-kettle-17-liters-3000w-fast-boil-bpa-free-blue-led-auto-shut-off-boil-dry-protection-cordless-360-base-5063725",
+  "https://www.hotukdeals.com/deals/laphroaig-10-yr-old-single-malt-whisky-with-glass-set-70cl-40-5063724",
+  "https://www.hotukdeals.com/deals/gran-turismo-7-gifts-holiday-season-login-campaign-new-year-login-campaigns-5063723",
+  "https://www.hotukdeals.com/deals/hillington-car-dehumidifier-bags-reusable-450g-2-pack-with-anti-slip-pads-ps854-max-ss-5063722",
+  "https://www.hotukdeals.com/deals/maybelline-lip-oil-lifter-glaze-hydrating-lip-balm-shade-latte-crush-5063721"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797158566.3692126,
-  "ebay": 1797159620.3267438
+  "geizhals": 1797160548.7376606,
+  "ebay": 1797160548.7376606
  },
  "ebay_seen": {
   "187110721591": 139.1,
