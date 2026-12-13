@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T21:09:25+00:00"
+   "checked": "2026-12-13T21:42:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T21:10:25+00:00"
+   "checked": "2026-12-13T21:42:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T21:10:14+00:00"
+   "checked": "2026-12-13T21:43:00+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,48 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T21:08:50+00:00"
+   "checked": "2026-12-13T21:41:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-13T21:09:58+00:00"
+   "checked": "2026-12-13T21:43:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T21:09:39+00:00"
+   "checked": "2026-12-13T21:43:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-13T21:10:39+00:00"
+   "checked": "2026-12-13T21:43:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/thrustmaster-simtask-farmstick-multifunction-farming-joystick-pc-5063801",
-  "https://www.mydealz.de/deals/rotkappchen-sekt-versch-sorten-2894677",
-  "https://www.mydealz.de/deals/kaffeevollautomat-ninja-autobarista-pro-419eur-statt-699eur-2894676",
-  "https://www.chollometro.com/ofertas/renpho-bascula-wifi-y-bluetooth-con-app-13-mediciones-composicion-corporal-2114621",
-  "https://www.chollometro.com/ofertas/outcast-a-new-beginning-para-ps5-tambien-para-xbox-y-pc-2114619",
-  "https://www.chollometro.com/ofertas/15-maquinillas-de-afeitar-wilkinson-maq-extra-2-sensitive-2114618",
-  "https://www.chollometro.com/ofertas/bering-16433-reloj-solar-para-hombre-con-caja-de-acero-inoxidable-de-33-mm-y-esfera-correa-milanesa-cristal-de-zafiro-2114617",
-  "https://www.hotukdeals.com/deals/apple-tv-subscription-60pmonth-or-ps752year-no-vpn-required-via-apple-india-gift-cards-5063810",
-  "https://www.hotukdeals.com/deals/songmics-uf-plastic-toilet-seat-d-shaped-quick-release-soft-close-5063809",
-  "https://www.hotukdeals.com/deals/argon-18-equation-105-di2-12-speed-carbon-wheelset-5063808",
-  "https://www.hotukdeals.com/deals/pegler-terrier-3-trv-angled-15mm-with-lockshield-5063807",
-  "https://www.hotukdeals.com/deals/10-pack-glass-containers-with-lids-glass-meal-prep-containers-5063806",
-  "https://www.hotukdeals.com/deals/kleenex-mansize-tissues-12-box-pack-1080-tissues-total-5063805",
-  "https://www.mydealz.de/deals/oo-diskimage-22-premium-2894679",
-  "https://www.mydealz.de/deals/columbia-puffect-iii-steppjacke-herren-schwarz-fur-6649eur-inkl-versand-gr-l-xxl-at-sportscheck-2894678",
-  "https://www.dealabs.com/bons-plans/veste-softshell-pour-homme-kirkjubour-alvik-colonne-deau-de-10-000-mm-differents-coloris-3485008",
-  "https://www.dealabs.com/bons-plans/kit-memoire-kingston-fury-renegade-ddr5-rgb-64go-2x32go-6400mts-argentblanc-xmp-vendeur-tiers-3485006",
   "https://www.dealabs.com/bons-plans/bons-dachat-10-immediats-sur-les-cartesbons-carrefour-auchan-et-intermarche-3485005",
   "https://www.dealabs.com/bons-plans/etabli-en-bois-jouet-lupilu-au-design-parkside-avec-outils-et-boite-a-outils-des-3-ans-lidl-plus-3485004",
   "https://www.chollometro.com/ofertas/calefactor-ceramico-de-bano-rowenta-intense-comfort-aqua-so9350f0-de-2000-w-por-5999-eur-con-envio-2114637",
@@ -1558,7 +1541,24 @@
   "https://www.chollometro.com/ofertas/bolso-bandolera-valentino-flap-bag-2115389",
   "https://www.chollometro.com/ofertas/grabadora-laser-atomstack-a5-pro-v2-con-envio-desde-alemania-2115388",
   "https://www.chollometro.com/ofertas/digimon-story-time-stranger-ps5-2115387",
-  "https://nl.pepper.com/aanbiedingen/hasbro-gaming-monopoly-go-bordspel-nederlandse-versie-at-smyths-toys-432190"
+  "https://nl.pepper.com/aanbiedingen/hasbro-gaming-monopoly-go-bordspel-nederlandse-versie-at-smyths-toys-432190",
+  "https://www.dealabs.com/bons-plans/punta-cana-7-nuits-en-hotel-4-pour-2-ex-du-16-au-23-janvier-2027-346eur-par-personne-3485308",
+  "https://www.dealabs.com/bons-plans/corde-a-sauter-standard-amazon-basics-3485307",
+  "https://www.dealabs.com/bons-plans/lego-technic-42211-vehicule-lunaire-lunar-outpost-1082-pieces-3485306",
+  "https://www.dealabs.com/bons-plans/billet-de-train-ouigo-de-paris-pour-nantes-des-10eur-plusieurs-dates-ex-5-janvier-2027-3485305",
+  "https://www.dealabs.com/bons-plans/montre-connectee-garmin-fenix-9-gps-multisports-47mm-amoled-gris-bracelet-silicone-3485304",
+  "https://www.dealabs.com/bons-plans/precommande-gta-vi-le-guide-de-jeu-non-officiel-stephane-pilet-relie-via-retrait-3485303",
+  "https://www.chollometro.com/ofertas/nintendo-switch-online-paquete-de-expansion-suscripcion-familiar-standard-nintendo-switch-codigo-de-descarga-2115405",
+  "https://www.chollometro.com/ofertas/reproductor-portatil-sony-playstation-portal-para-ps5-8-full-hd-wifi-midnight-black-2115404",
+  "https://www.chollometro.com/ofertas/adaptador-wi-fi-usb-asus-rog-usb-be92-wifi-7-tri-banda-6500-mbits-mu-mimo-2115403",
+  "https://www.chollometro.com/ofertas/calvin-klein-euphoria-magnetic-elixir-parfum-intense-para-mujer-30-ml-2115402",
+  "https://www.chollometro.com/ofertas/la-casa-de-papel-roles-ocultos-en-castellano-por-575-eur-con-envio-peninsular-2115400",
+  "https://www.chollometro.com/ofertas/ps5-onimusha-way-of-the-sword-2115399",
+  "https://www.chollometro.com/ofertas/ps5-the-last-of-us-parte-i-2115398",
+  "https://www.chollometro.com/ofertas/fire-tv-stick-4k-plus-2115397",
+  "https://www.chollometro.com/ofertas/frigorifico-americano-haier-rise-hcr58s18cwmm-no-frost-185-cm-523-l-active-fresh-zone-h-deo-dispensador-de-agua-inox-2115396",
+  "https://nl.pepper.com/aanbiedingen/tessa-raamisolatie-432221",
+  "https://www.hotukdeals.com/deals/ribbed-throwblanket-130-x150-ps5-5064178"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797196116.4197872,
-  "ebay": 1797197168.8010933
+  "geizhals": 1797198098.0122578,
+  "ebay": 1797198098.0122578
  },
  "ebay_seen": {
   "187110721591": 139.1,
