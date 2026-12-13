@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/vinyle-bashung-osez-josephine-3484763",
-  "https://www.chollometro.com/ofertas/haier-fd-70-series-7-hfw7720ewmp-frigorifico-con-dispensador-de-agua-conectividad-wifi-puerta-francesa-2114019",
-  "https://www.chollometro.com/ofertas/1kg-nueces-sin-cascara-2114018",
-  "https://www.chollometro.com/ofertas/samsonite-litebeam-maleta-trolley-de-cabina-77-cm-hiedra-maleta-blanda-ampliable-103111-l-28-kg-2114017",
-  "https://www.chollometro.com/ofertas/relleno-nordico-4-estaciones-saukampen-155-220-cm-dos-nordicos-combinables-por-20-eur-2114016",
-  "https://www.chollometro.com/ofertas/montech-x2-plus-caja-pc-atx-blanco-o-negro-2114014",
-  "https://nl.pepper.com/aanbiedingen/kruidvat-belgie-one4all-cadeau-a-la-carte-20-korting-432151",
-  "https://www.hotukdeals.com/deals/homcom-sideboard-soft-close-doors-wood-legs-walnut-sold-shipped-by-mh-star-uk-ltd-5063382",
-  "https://www.hotukdeals.com/deals/diplomatico-mantuano-venezuelan-rum-70cl-5063381",
-  "https://www.mydealz.de/deals/nike-air-jordan-4-retro-light-army-2894413",
-  "https://www.mydealz.de/deals/global-gs-28-kuchen-pinzette-30-cm-2894412",
-  "https://www.preisjaeger.at/deals/mediamarkt-marvels-wolverine-ps5-versandkostenfrei-fur-mitglieder-374367",
   "https://www.dealabs.com/bons-plans/logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-6-boutons-programmables-capteur-niveau-gaming-8-000-pppnoire-3483402",
   "https://www.dealabs.com/bons-plans/blu-ray-le-tombeau-des-lucioles-edition-speciale-fnac-3484765",
   "https://www.dealabs.com/bons-plans/anker-solix-c2000-gen-2-station-electrique-portable-panneau-solaire-400-w-3484768",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/terrys-chocolate-orange-bar-330g-clubcard-price-5063829",
   "https://www.hotukdeals.com/deals/comfee-20lday-dehumidifier-for-home-with-5l-water-tank-5063828",
   "https://www.hotukdeals.com/deals/eufy-x10-pro-omni-robot-vacuum-mop-refurbished-12-month-guarantee-ps18320-at-anker-outlet-ebay-with-code-5063827",
-  "https://www.hotukdeals.com/deals/blueswan-for-macbook-neo-case-13-inch-2026-a18-pro-chip-frost-indigo-wvoucher-sold-by-blueswan-uk-fba-5063825"
+  "https://www.hotukdeals.com/deals/blueswan-for-macbook-neo-case-13-inch-2026-a18-pro-chip-frost-indigo-wvoucher-sold-by-blueswan-uk-fba-5063825",
+  "https://www.mydealz.de/deals/lidl-plus-ouzo-12-07l-2894685",
+  "https://www.mydealz.de/deals/edeka-bundesweit-pepsi-079-barilla-pasta-sauce-269-pesto-169-meggle-butter-099-barilla-069-coca-cola-mischkiste-999-melitta-2894684",
+  "https://www.dealabs.com/bons-plans/gilet-de-course-3485016",
+  "https://www.dealabs.com/bons-plans/fire-emblem-fortunes-weave-sur-nintendo-switch-2-3454213",
+  "https://www.chollometro.com/ofertas/orbegozo-kt-5002-hervidor-de-agua-electrico-1-litro-750-900-w-2114651",
+  "https://www.chollometro.com/ofertas/canon-eos-r100-camara-mirrorless-objetivo-rf-s-18-45-mm-f45-63-is-stm-bolsa-para-camara-tarjeta-sd-de-64gb-2114649",
+  "https://www.hotukdeals.com/deals/miles-davis-ascenseur-pour-lechafaud-yellow-vinyl-5063834",
+  "https://www.hotukdeals.com/deals/dobbies-little-seedlings-christmas-party-workshop-for-kids-13-december-participating-uk-stores-5062408",
+  "https://www.hotukdeals.com/deals/sonic-electric-toothbrush-for-adults-kids-8-brush-heads-blue-green-pink-whitegreen-sold-by-jepson-uk-fba-5063833",
+  "https://www.hotukdeals.com/deals/bgs-diy-50835-garden-tool-sharpener-5063832",
+  "https://www.hotukdeals.com/deals/sky-ultimate-tv-900mbps-full-fibre-broadband-netflix-disney-hbo-max-ps300-switching-credit-ps90-topcashback-ps3825pm24m-5063831",
+  "https://www.hotukdeals.com/deals/loreal-paris-youre-worth-it-lip-gift-set-lipstick-lip-liner-lip-oil-nectar-price-5063830"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797166483.7456968,
-  "ebay": 1797166483.7456968
+  "ebay": 1797167559.0676665
  },
  "ebay_seen": {
   "187110721591": 139.1,
