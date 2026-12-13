@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T01:55:42+00:00"
+   "checked": "2026-12-13T02:29:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T01:56:16+00:00"
+   "checked": "2026-12-13T02:29:18+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T01:56:27+00:00"
+   "checked": "2026-12-13T02:28:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T01:56:54+00:00"
+   "checked": "2026-12-13T02:29:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-13T01:57:13+00:00"
+   "checked": "2026-12-13T02:28:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T01:56:40+00:00"
+   "checked": "2026-12-13T02:29:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 514.99,
-   "checked": "2026-12-13T01:57:33+00:00"
+   "checked": "2026-12-13T02:29:56+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/dr-seuss-the-grinch-collectible-figure-set-6-teilig-5-figuren-weihnachtsbaum-fur-2789eur-inkl-versand-at-proshop-2894174",
-  "https://www.mydealz.de/deals/ikea-10-extra-gutschein-beim-kauf-von-ikea-geschenkkarten-ikea-family-2894173",
-  "https://www.mydealz.de/deals/30-auf-alles-in-wertheim-village-bei-art-of-chocolate-2894172",
   "https://www.mydealz.de/deals/brawl-stars-8-jahre-gratis-brawler-ruby-oder-rhea-2894171",
   "https://www.mydealz.de/deals/mckinley-herren-mount-bona-softshelljacke-4101771-schwarzanthrazit-fur-2398eur-inkl-versand-gr-l-3xl-at-picksport-2894169",
   "https://www.dealabs.com/bons-plans/50-offerts-en-bon-dachat-sur-les-jouets-clichy-92-ex-lego-f1-redbull-42206-prix-final-11445-3484400",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/hisense-50-inch-50e6stuk-smart-4k-uhd-hdr-ai-freely-tv-5063444",
   "https://www.hotukdeals.com/deals/asda-george-christmas-clothing-sale-5063443",
   "https://www.hotukdeals.com/deals/panasonic-es-ey90-a511-wet-and-dry-epilator-double-disc-with-60-tweezers-5063442",
-  "https://www.hotukdeals.com/deals/panasonic-er-gb42-wet-dry-electric-beard-trimmer-for-men-with-20-cutting-lengths-standard-uk-3-pin-plug-black-50-min-usage-5063441"
+  "https://www.hotukdeals.com/deals/panasonic-er-gb42-wet-dry-electric-beard-trimmer-for-men-with-20-cutting-lengths-standard-uk-3-pin-plug-black-50-min-usage-5063441",
+  "https://www.mydealz.de/deals/hisense-65u79s-pro-mini-led-tv-va-65-4k-hdr-165hz-vidaa-soundbar-sub-hs3100-31-dolby-digital-dts-x-kostenlose-lieferung-2894443",
+  "https://www.hotukdeals.com/deals/game-controller-pyjamas-7-pack-5063446",
+  "https://www.hotukdeals.com/deals/bunnahabhain-12-year-old-islay-single-malt-scotch-whisky-70cl-463-abv-only-ps2473-ss-5063445"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797126923.4242961,
-  "ebay": 1797127976.875121
+  "geizhals": 1797128900.3073096,
+  "ebay": 1797128900.3073096
  },
  "ebay_seen": {
   "187110721591": 139.1,
