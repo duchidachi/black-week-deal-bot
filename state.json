@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/libreta-squishy-harry-potter-con-pegatinas-a5-2113989",
-  "https://www.hotukdeals.com/deals/6-x-18-pack-108-cans-carling-440ml-for-ps45-morrisons-amazon-ps15-voucher-glitch-free-delivery-5063346",
-  "https://www.mydealz.de/deals/timecop-jean-claude-van-damme-digital-2894391",
-  "https://www.mydealz.de/deals/zalando-15-extra-rabatt-auf-ausgewahlte-styles-geschenke-mit-dem-code-xmas26-2894389",
-  "https://www.mydealz.de/deals/lidl-plus-10eur-ab-100eur-adventskalender-app-2894388",
-  "https://www.mydealz.de/deals/mc-donalds-adventskalender-tag-12-100-extra-punkte-personalisiert-2894387",
-  "https://www.mydealz.de/deals/lego-super-mario-72051-donkey-kong-arcade-bausatz-mit-1367-teilen-mehrfarbig-2894386",
-  "https://www.mydealz.de/deals/zalando-15-extra-rabatt-auf-styles-geschenke-ausgewahlte-artikel-2894385",
-  "https://www.mydealz.de/deals/adventskalender-mcdonalds-turchen-13-2894384",
-  "https://www.dealabs.com/bons-plans/lidl-20-de-remise-sur-une-selection-darticles-bricolage-3484745",
   "https://www.dealabs.com/bons-plans/coffret-doutils-de-precision-66-pieces-3484744",
   "https://www.chollometro.com/ofertas/endgame-gear-xm2-8k-v2-30000-dpi-515g-6-botones-raton-gaming-2113997",
   "https://www.chollometro.com/ofertas/mini-hidrolavadora-parkside-2113996",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/supradyn-memory-50-90-comprimidos-con-ginseny-sin-gluten-sin-lactosa-2114615",
   "https://nl.pepper.com/aanbiedingen/hasbro-gaming-monopoly-go-bordspel-nederlandse-versie-at-smyths-toys-432190",
   "https://www.hotukdeals.com/deals/lee-kum-kee-ramen-noodles-360g-or-egg-noodles-360g-delayed-dispatch-5063800",
-  "https://www.hotukdeals.com/deals/7-night-all-inclusive-cruise-7-night-stay-marella-explorer-flights-from-bristol-2-adults-inside-cabin-5-january-2027-5063799"
+  "https://www.hotukdeals.com/deals/7-night-all-inclusive-cruise-7-night-stay-marella-explorer-flights-from-bristol-2-adults-inside-cabin-5-january-2027-5063799",
+  "https://www.mydealz.de/deals/radisson-hotel-suites-inkl-fruhstuck-parkplatz-ab-49eur-pp-2894675",
+  "https://www.mydealz.de/deals/google-play-store-android-lulla-baby-sleep-white-noise-einschlaf-gerausch-app-kostenlos-statt-209eur-calm-2894674",
+  "https://www.mydealz.de/deals/ryobi-akku-ratschenschrauber-usb-lithium-14-4-v-8-nm-led-ohne-akkuladegerat-toom-2894673",
+  "https://www.mydealz.de/deals/westworld-hbo-season-i-iv-complete-blu-ray-2894672",
+  "https://www.mydealz.de/deals/haier-haf3afw-011-heissluftfritteuse-air-fryer-7l-mit-360-glas-sichtfenster-2894671",
+  "https://www.dealabs.com/bons-plans/ayn-thor-clamshell-avec-double-ecran-oled-snapdragon-8-gen2-android-console-de-jeu-retro-portable-avec-refroidissement-actif-3485003",
+  "https://www.hotukdeals.com/deals/jbl-tune-760-nc-wired-and-wireless-over-ear-headphones-with-built-in-microphone-5063804",
+  "https://www.hotukdeals.com/deals/at-all-terrain-traverse-mens-outdoor-shoes-678-5063803",
+  "https://www.hotukdeals.com/deals/culinare-magican-grey-manual-tin-opener-w-voucher-5063802",
+  "https://www.hotukdeals.com/deals/thrustmaster-simtask-farmstick-multifunction-farming-joystick-pc-5063801"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797164503.788408,
-  "ebay": 1797164503.788408
+  "ebay": 1797165557.1415017
  },
  "ebay_seen": {
   "187110721591": 139.1,
