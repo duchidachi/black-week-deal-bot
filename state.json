@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/jada-disney-sobre-sorpresa-nano-figura-metal-4-cm-1-de-12-3-anos-2113379",
   "https://www.chollometro.com/ofertas/sofa-de-diseno-amure-4-plazas-boucle-2113378",
   "https://nl.pepper.com/aanbiedingen/hp-all-in-one-24-cr0050nd-238-all-in-one-pc-ryzen-5-7520u-8-gb-werkgeheugen-512-gb-ssd-opslag-432119",
   "https://nl.pepper.com/aanbiedingen/hisense-wf5i1045bwq-105-kg-432118",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/dying-light-2-stay-human-reloaded-edition-sur-pc-dematerialise-steam-3484786",
   "https://www.dealabs.com/bons-plans/dying-light-2-stay-human-reloaded-edition-pc-steam-3484789",
   "https://www.dealabs.com/bons-plans/aspirateur-laveur-tineco-floor-one-s5-max-3484788",
-  "https://www.dealabs.com/bons-plans/rust-sur-pc-dematerialise-steam-3484790"
+  "https://www.dealabs.com/bons-plans/rust-sur-pc-dematerialise-steam-3484790",
+  "https://www.mydealz.de/deals/ebay-refurbished-reolink-12mp-poe-set-rlk8-1200v4-8ch-nvr-2tb-4-ik10-kamera-fur-422-euro-2894439"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797126923.4242961,
-  "ebay": 1797126923.4242961
+  "ebay": 1797127976.875121
  },
  "ebay_seen": {
   "187110721591": 139.1,
