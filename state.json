@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T21:55:36+00:00"
+   "checked": "2026-12-14T22:27:58+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T21:55:11+00:00"
+   "checked": "2026-12-14T22:29:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T21:54:53+00:00"
+   "checked": "2026-12-14T22:28:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T21:55:22+00:00"
+   "checked": "2026-12-14T22:27:43+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-14T21:55:59+00:00"
+   "checked": "2026-12-14T22:29:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T21:56:16+00:00"
+   "checked": "2026-12-14T22:28:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-14T21:54:29+00:00"
+   "checked": "2026-12-14T22:28:53+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/muller-filialabholung-jada-toys-back-to-the-future-delorean-zeitmaschine-frost-124-modellauto-aus-metall-mit-funktionierendem-licht-2895374",
-  "https://www.dealabs.com/bons-plans/machine-a-glacons-klarstein-eiszeit-crush-15-kg24-h-glace-pilee-18-l-argent-3485796",
-  "https://www.dealabs.com/bons-plans/tortues-ninja-buggy-deluxe-avec-figurine-leonardo-12-cm-t02002-3485795",
-  "https://www.dealabs.com/bons-plans/grille-pain-kitchencook-toasteo-2-fentes-700-w-noir-3485794",
-  "https://www.dealabs.com/bons-plans/eau-de-toilette-mixte-calvin-klein-ck-be-200-ml-3485793",
-  "https://www.dealabs.com/bons-plans/kit-renovation-de-phare-par-polymerisation-autobest-3485792",
-  "https://www.chollometro.com/ofertas/teenage-mutant-ninja-turtles-layers-of-fear-the-final-masterpiece-edition-momento-blair-witch-bridge-constructor-2116379",
   "https://www.chollometro.com/ofertas/catan-the-medium-call-of-juarez-gunslinger-2116380",
   "https://www.chollometro.com/ofertas/mayonesa-casera-calve-frasco-430-ml-2116377",
   "https://www.chollometro.com/ofertas/videojuego-dragon-ball-sparking-zero-nintendo-switch-2-game-key-card-180-luchadores-espanol-2116376",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/barre-de-son-samsung-hw-qs90h-3486113",
   "https://www.dealabs.com/bons-plans/the-rogue-prince-of-persia-immortal-edition-sur-ps5-switch-switch-2-3486112",
   "https://www.chollometro.com/ofertas/tea-shop-envios-gratis-en-toda-la-web-tiempo-limitado-2117024",
-  "https://www.chollometro.com/ofertas/set-clinique-black-honey-x-scalpers-labial-aceite-labialmejillas-bandana-2990-eur-en-primor-envio-gratis-2117021"
+  "https://www.chollometro.com/ofertas/set-clinique-black-honey-x-scalpers-labial-aceite-labialmejillas-bandana-2990-eur-en-primor-envio-gratis-2117021",
+  "https://www.dealabs.com/bons-plans/multicuiseur-moulinex-cookeo-agility-connecte-6l-couvercle-extra-crisp-yy5449fb-3486116",
+  "https://www.dealabs.com/bons-plans/tensiometre-bras-professionnel-aile-2x99-memoire-brassard-87-165-3486115",
+  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-philips-na55500-double-panier-9l-36l-vapeur-metal-via-30eur-dodr-3486114",
+  "https://www.chollometro.com/ofertas/cecotec-aspiradora-escoba-conga-rockstar-r60-x-treme-265w-80-aw-50-min-led-verde-envio-y-devolucion-gratis-con-amazon-2117029",
+  "https://www.chollometro.com/ofertas/camiseta-nike-core-marron-hombre-xs-xxl-12-eur-en-jd-sports-52-recogida-gratis-en-tienda-2117028",
+  "https://www.chollometro.com/ofertas/colchoneta-hinchable-intex-58894eu-con-almohada-18871-cm-2117027",
+  "https://www.chollometro.com/ofertas/illy-cafe-en-grano-classico-500g-100-arabica-con-notas-de-azahar-y-jazmin-sabor-suave-y-sabor-final-dulce-2117025"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797285249.722766,
-  "ebay": 1797286319.5622709
+  "geizhals": 1797287246.3487527,
+  "ebay": 1797287246.3487527
  },
  "ebay_seen": {
   "187110721591": 139.1,
