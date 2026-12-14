@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sniper-elite-5-3485140",
   "https://www.chollometro.com/ofertas/tefal-uno-tt1408-tostadora-de-doble-ranura-con-accesorio-para-panecillos-3-funciones-de-descongelacion-parada-de-calentamiento-2114810",
   "https://www.chollometro.com/ofertas/tefal-ingenio-comfort-max-juego-de-8-piezas-11-acc-sin-antiadherente-2114809",
   "https://www.chollometro.com/ofertas/ravensburger-oh-my-pigeons-juego-de-fiesta-desde-8-anos-2-jugadores-2114808",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/top-gun-maverick-blu-ray-4k-3485449",
   "https://www.chollometro.com/ofertas/alex-kidd-in-miracle-world-dx-2115630",
   "https://www.mydealz.de/deals/mediamarkt-avm-fritzbox-7690-wi-fi-7-dsl-router-bis-7200-mbits-supervectoring-300-mbits-2x-25-gbit-port-zigbee-dect-smart-home-2895024",
-  "https://www.dealabs.com/bons-plans/lego-animal-crossing-promenade-avec-meli-et-melo-77059-3485450"
+  "https://www.dealabs.com/bons-plans/lego-animal-crossing-promenade-avec-meli-et-melo-77059-3485450",
+  "https://www.dealabs.com/codes-promo/15-sur-les-livres-doccasion-des-35eur-dachat-et-livraison-gratuite-via-appli-3485451"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797219923.2642417,
-  "ebay": 1797219923.2642417
+  "ebay": 1797220957.9004009
  },
  "ebay_seen": {
   "187110721591": 139.1,
