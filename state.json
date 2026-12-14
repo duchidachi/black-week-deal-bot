@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lego-sony-playstation-1-console-5064830",
-  "https://www.hotukdeals.com/deals/plusnet-full-fibre-150-ps2199month-ps175-reward-card-ps1953month-effective-24-months-ends-1712-5064809",
-  "https://www.hotukdeals.com/deals/the-dining-out-egift-card-20-off-ps50-for-ps40-ect-physical-card-free-delivery-with-prime-5064827",
-  "https://www.hotukdeals.com/deals/karcher-k7-wcm-flex-ecobooster-25-discount-with-code-5064829",
-  "https://www.mydealz.de/deals/shark-cryoglow-led-gesichtsmaske-augenpartie-kuhlung-kuhles-lila-2895396",
-  "https://www.mydealz.de/deals/cloer-6150-waffelkucheneisen-waffeleisen-fur-255cm-hohedicke-gefullte-waffeln-115cm-durchmesser-pfas-frei-800w-prime-2895397",
-  "https://www.mydealz.de/deals/gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394",
-  "https://www.preisjaeger.at/deals/mediamarkt-cyberpunk-2077-ultimate-edition-ps5-blu-ray-usk-18-hauptspiel-phantom-liberty-dlc-374417",
-  "https://www.preisjaeger.at/deals/wmf-quality-one-kochtopfset-9-teilig-cromargan-edelstahl-1810-5-topfe-4-glasdeckel-induktionsgeeignet-374016",
-  "https://www.dealabs.com/bons-plans/silver-pines-sur-nintendo-switch-2-dematerialise-3485818",
   "https://www.dealabs.com/bons-plans/kit-ram-ddr5-corsair-vengeance-32-go-2x16-go-6000-mts-vendeurs-tiers-3485820",
   "https://www.dealabs.com/bons-plans/les-tortues-ninja-le-destin-de-splinter-sur-nintendo-switch-dematerialise-3485819",
   "https://www.chollometro.com/ofertas/la-sagra-cerveza-lager-estilo-pilsner-alc-52-vol-caja-de-24-latas-de-330-ml-total-7920-ml-2116411",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/stanley-fatmax-pro-cantilever-toolbox-26-product-code-56341-collection-free-from-local-store-5065213",
   "https://www.hotukdeals.com/deals/pc-007-first-light-free-to-stream-via-luna-gaming-5065212",
   "https://www.hotukdeals.com/deals/samsung-galaxy-book5-pro-business-ai-laptop-14-screen-intel-core-ultra-7-32gb-memory-512gb-storage-wi-fi-7-windows-11-pro-grey-5065211",
-  "https://www.hotukdeals.com/deals/stanley-fatmax-2-in-1-heavy-duty-staple-gun-product-code-ab454-free-collection-from-local-store-5065210"
+  "https://www.hotukdeals.com/deals/stanley-fatmax-2-in-1-heavy-duty-staple-gun-product-code-ab454-free-collection-from-local-store-5065210",
+  "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-touch-laptop-intel-core-ultra-x7-358h-selbes-display-wie-macbook-proled-2895649",
+  "https://www.mydealz.de/deals/mcdonalds-app-coca-cola-christmas-magic-coca-cola-zero-christmas-magic-oder-coca-cola-zero-04-l-gratis-kein-mindestbestellwert-2895648",
+  "https://www.mydealz.de/deals/007-first-light-pc-kostenlos-streamen-uber-luna-gaming-2895647",
+  "https://www.mydealz.de/deals/prime-amazon-basics-pour-over-kaffeebereiter-1l-borosilikatglas-edelstahlfilter-fur-1450-eur-kaffeemaschine-alternative-2895646",
+  "https://www.mydealz.de/deals/falke-herren-tk2-wool-wandersocken-in-blau-jeans-akteull-in-allen-grossen-fur-1330eur-2895645",
+  "https://www.dealabs.com/bons-plans/selection-dair-fryers-des-3590eur-ex-moulinex-easy-fry-ultra-3486138",
+  "https://www.dealabs.com/bons-plans/007-first-rejoint-le-catalogue-luna-3486137",
+  "https://www.dealabs.com/bons-plans/elden-ring-edition-standard-sur-ps4-mise-a-niveau-ps5-gratuite-3486136",
+  "https://www.dealabs.com/bons-plans/boules-de-petanque-de-competition-obut-match-demi-tendre-3486135",
+  "https://nl.pepper.com/aanbiedingen/joseph-joseph-folio-medium-4-snijplanken-met-houder-multikleur-eur3649-432401"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797289215.1759942,
-  "ebay": 1797289215.1759942
+  "ebay": 1797290267.6303895
  },
  "ebay_seen": {
   "187110721591": 139.1,
