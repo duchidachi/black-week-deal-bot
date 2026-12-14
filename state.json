@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/metro-kimbo-aroma-gold-100-arabica-1kg-kaffeebohnen-2894918",
-  "https://www.dealabs.com/bons-plans/lego-technic-42173-hypercar-koenigsegg-jesko-absolut-grise-3485301",
-  "https://www.dealabs.com/bons-plans/selection-de-lot-de-3-boxers-lacoste-en-coton-en-promotion-tailles-xs-a-xxl-3485278",
-  "https://www.chollometro.com/ofertas/bolso-bandolera-cuero-mandarina-duck-2115384",
-  "https://www.chollometro.com/ofertas/masajeador-de-tobillos-3-en-1-2115382",
-  "https://www.chollometro.com/ofertas/quechua-prenda-interior-termica-esqui-calida-transpirable-mujer-500-seamless-negro-2115381",
-  "https://www.chollometro.com/ofertas/auriculares-sony-pulse-elite-inalambricos-midnight-black-ps5-pc-mac-y-movil-micro-con-cancelacion-de-ruido-por-ia-2115378",
-  "https://www.chollometro.com/ofertas/cama-para-perros-y-gatos-65x40x8cm-2115377",
-  "https://www.chollometro.com/ofertas/mini-brands-mini-kawaii-bouquet-capsule-series-1-2-pack-de-zuru-crea-tu-ramo-de-osos-kawaii-6-personajes-animales-para-coleccionar-2115376",
-  "https://nl.pepper.com/aanbiedingen/patagonia-isthmus-deck-gevoerde-herenjas-zwart-eur11746-met-cadeaukaartactie-432220",
-  "https://nl.pepper.com/aanbiedingen/ninja-foodi-flexdrawer-xxl-104l-2-kookzones-of-een-megazone-marineblauw-432189",
-  "https://www.mydealz.de/deals/penny-app-red-bull-energy-drink-250-ml-2894922",
   "https://www.chollometro.com/ofertas/245-eur-nuez-california-cascara-el-nogal-bolsa-400-g-2115395",
   "https://www.chollometro.com/ofertas/life-is-strange-reunion-2115394",
   "https://www.chollometro.com/ofertas/adaptador-inalambrico-2-en-1-compasj-smartlink-para-carplay-y-android-auto-wifi-5-ghz-bluetooth-54-usb-a-y-usb-c-2115393",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/10x-pares-calcetines-blancos-tallas-36-a-42-2115964",
   "https://www.hotukdeals.com/deals/sea-of-thieves-2026-edition-5064555",
   "https://www.hotukdeals.com/deals/michael-jackson-bad-vinyl-album-5064557",
-  "https://www.hotukdeals.com/deals/hy-pro-newcastle-united-fc-750ml-metal-uv-sports-water-bottle-5064556"
+  "https://www.hotukdeals.com/deals/hy-pro-newcastle-united-fc-750ml-metal-uv-sports-water-bottle-5064556",
+  "https://www.mydealz.de/deals/poco-echtholz-akustikpaneele-244-60-cm-fur-3999-eur-2732-eurm2-104-52-cm-fur-1599-eur-2895193",
+  "https://www.mydealz.de/deals/capcom-classics-pack-steam-2895192",
+  "https://www.mydealz.de/deals/nintendo-switch-2-sports-resort-joy-con-2er-set-2895191",
+  "https://www.mydealz.de/deals/flexispot-tulip-cb10-vitrinen-schrank-in-blassrosa-mit-glasturen-verstellbaren-fachern-und-kleeblattgriff-2895190",
+  "https://www.mydealz.de/deals/nordsee-coupons-2fur1-backfisch-baguettes-fish-chips-alaska-seelachsfilets-gebacken-beilage-uvm-bis-050127-2895189",
+  "https://www.dealabs.com/bons-plans/parka-a-capuche-doublee-k-way-le-vrai-40-eiffel-east-homme-bleu-du-xs-au-xxl-3485622",
+  "https://www.dealabs.com/bons-plans/liseuse-amazon-kindle-colorsoft-16-go-ecran-couleur-7-eclairage-reglable-autonomie-jusqua-8-semaines-3485619",
+  "https://www.dealabs.com/bons-plans/machine-a-glaces-et-glaces-a-litalienne-13-en-1-ninja-creami-scoop-swirl-3485617",
+  "https://nl.pepper.com/aanbiedingen/pme-legend-sale-tot-40-korting-op-oa-overhemden-truien-en-jassen-432277",
+  "https://nl.pepper.com/aanbiedingen/blackroll-standard-foamroller-30-cm-at-amazon-432266",
+  "https://www.hotukdeals.com/deals/vaysunic-800w-microinverter-dual-mppt-integrated-wi-fi-5064560",
+  "https://www.hotukdeals.com/deals/ramon-bilbao-rioja-rose-75cl-at-co-op-edgeley-stockport-in-store-5064559"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797241693.158912,
-  "ebay": 1797241693.158912
+  "ebay": 1797242740.0421405
  },
  "ebay_seen": {
   "187110721591": 139.1,
