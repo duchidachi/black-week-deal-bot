@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T20:49:46+00:00"
+   "checked": "2026-12-14T21:23:18+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T20:49:18+00:00"
+   "checked": "2026-12-14T21:21:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T20:49:32+00:00"
+   "checked": "2026-12-14T21:21:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T20:48:35+00:00"
+   "checked": "2026-12-14T21:22:27+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-14T20:49:08+00:00"
+   "checked": "2026-12-14T21:23:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T20:50:19+00:00"
+   "checked": "2026-12-14T21:22:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-14T20:50:01+00:00"
+   "checked": "2026-12-14T21:22:16+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pragmata-ps5-2116313",
-  "https://nl.pepper.com/aanbiedingen/zendure-solarflow-1600-ac-432328",
-  "https://www.hotukdeals.com/deals/bluey-big-shopping-day-supermarket-playset-bundle-ps3750-with-code-toys50-free-click-collect-at-argos-5064779",
-  "https://www.hotukdeals.com/deals/comfee-60-cm-chimney-cooker-hood-stainless-steel-extractor-hood-with-led-and-recirculating-ducting-system-wall-mounted-range-hood-5064778",
-  "https://www.hotukdeals.com/deals/free-treats-every-week-with-ole-steen-on-the-app-5064777",
-  "https://www.hotukdeals.com/deals/tapo-c510w-twin-pack-outdoor-wifi-camera-5064776",
-  "https://www.mydealz.de/gutscheine/20-auf-vieles-von-adidas-2895354",
-  "https://www.mydealz.de/deals/caffe-corsini-in-grani-espresso-1kg-2895353",
-  "https://www.mydealz.de/deals/prime-in-flames-clayman-lp-blaues-vinyl-2895352",
-  "https://www.mydealz.de/deals/freenet-telekom-magenta-young-allnetsms-flat-100gb-5g-300mbits-ch-roaming-fur-eff-078eurmonat-durch-500eur-bonus-2895351",
-  "https://www.mydealz.de/deals/joybuy-jean-paul-gaultier-le-male-eau-de-toilette-75ml-fur-nur-3399-eur-inkl-versand-2895350",
-  "https://www.mydealz.de/deals/zte-f40-mu3650-5g-redcap-hotspot-router-wifi-6-usb-tethering-2895349",
-  "https://www.dealabs.com/bons-plans/garmin-instinct-3-montre-gps-connectee-robuste-amoled-noir-45mm-3485767",
-  "https://www.dealabs.com/bons-plans/lego-speed-champions-77264-la-jaguar-project-7-le-land-rover-defender-3485766",
-  "https://www.dealabs.com/bons-plans/ecran-pc-24-samsung-odyssey-g3-ls24hg302eu-full-hd-dalle-ips-1-ms-200hz-hdmi-dp-hdr10-amd-freesync-premium-3485765",
-  "https://www.dealabs.com/bons-plans/lot-de-3-couteaux-victorinox-3485762",
   "https://www.chollometro.com/ofertas/blackdecker-kit-de-taladro-atornillador-sin-cable-18-v-bdcdc18bafc-qw-2-baterias-cargador-rapido-accesorios-80-piezas-maletin-2116320",
   "https://nl.pepper.com/aanbiedingen/asus-usb-c2500-v2-usb-c-ethernet-dongle-bij-nbb-en-caps-432329",
   "https://www.hotukdeals.com/deals/control-resonant-xbox-5064785",
@@ -1558,7 +1542,23 @@
   "https://www.hotukdeals.com/deals/google-pixel-11-android-smartphone-256gb-free-pair-of-pixel-buds-pro-2-5065151",
   "https://www.hotukdeals.com/deals/champion-mens-crewneck-sweatshirt-crewneck-sweatshirt-pack-of-1-5065150",
   "https://www.hotukdeals.com/deals/marvels-wolverine-ps5-5065148",
-  "https://www.hotukdeals.com/deals/tommy-jeans-mens-austin-slim-tprd-cj1254-dm0dm23395-tapered-5065146"
+  "https://www.hotukdeals.com/deals/tommy-jeans-mens-austin-slim-tprd-cj1254-dm0dm23395-tapered-5065146",
+  "https://www.mydealz.de/deals/gratis-datingcurves-weihnachtsaktion-kostenlose-direktnachrichten-bis-zum-31122026-2895600",
+  "https://www.mydealz.de/deals/corporate-benefits-kitchenaid-classic-5k45ss-kuchenmaschine-43-l-ganzmetall-gehause-direktantrieb-porcelain-white-onyx-black-2895601",
+  "https://www.dealabs.com/bons-plans/legging-new-balance-achiever-78-femme-noir-taille-xs-3486082",
+  "https://www.dealabs.com/bons-plans/columbia-puffect-ii-full-zip-jacket-veste-isolante-pour-femme-taille-xs-au-xl-3486081",
+  "https://www.dealabs.com/bons-plans/runescape-dragonwilds-sur-ps5-3486080",
+  "https://www.dealabs.com/bons-plans/alimentation-fsp-hydro-ptm-pro-850w-80-plus-platinum-modulaire-3486078",
+  "https://www.dealabs.com/bons-plans/of-lies-and-rain-3486077",
+  "https://www.dealabs.com/bons-plans/sac-a-dos-millet-seneca-lt-22-l-randonnee-confort-respirant-ergonomique-outdoor-3486076",
+  "https://www.chollometro.com/ofertas/altavoz-portatil-bluetooth-loewe-we-hear-pro-by-kylian-mbappe-negro-2116961",
+  "https://www.chollometro.com/ofertas/cockpit-playseat-challenge-actifit-negro-dia-sin-iva-2116959",
+  "https://www.chollometro.com/ofertas/pack-de-2-almohadas-80x80-blanco-almohada-suave-calidad-hotel-soporte-ergonomicoconfort-de-hotel-suave-2116957",
+  "https://www.chollometro.com/ofertas/haier-h65c95eux-smart-tv-oled-65-4k-uhd-120hz-dolby-vision-hdr10-harman-kardon-44w-dolby-atmos-google-tv-vrr-allm-wifi-6-bt-52-2116958",
+  "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-flex-poplin-tartan-btd-rf-sht-mw0mw44595-ls-shirt-pack-of-1-5065156",
+  "https://www.hotukdeals.com/deals/geat-diyer-worx-drilldriver-5065154",
+  "https://www.hotukdeals.com/deals/calvin-klein-mens-sweaters-5065153",
+  "https://www.hotukdeals.com/deals/ps15-quidco-bonus-on-tonies-5065149"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797281304.1460354,
-  "ebay": 1797282355.1436803
+  "geizhals": 1797283281.4047258,
+  "ebay": 1797283281.4047258
  },
  "ebay_seen": {
   "187110721591": 139.1,
