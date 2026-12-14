@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-13T23:54:58+00:00"
+   "checked": "2026-12-14T00:27:13+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-13T23:54:19+00:00"
+   "checked": "2026-12-14T00:27:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-13T23:56:00+00:00"
+   "checked": "2026-12-14T00:28:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-13T23:54:33+00:00"
+   "checked": "2026-12-14T00:29:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-13T23:55:19+00:00"
+   "checked": "2026-12-14T00:28:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-13T23:55:31+00:00"
+   "checked": "2026-12-14T00:27:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-13T23:55:45+00:00"
+   "checked": "2026-12-14T00:28:37+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/graco-turn2me-dlx-i-size-r129-silla-de-coche-giratoria-360-con-isofix-135-euros-con-lista-de-nacimiento-2114763",
-  "https://nl.pepper.com/aanbiedingen/google-pixel-watch-5-45-mm-bluetooth-mist-432201",
-  "https://www.hotukdeals.com/deals/yale-outdoor-usb-cable-usb-c-to-usb-c-weatherproof-3m-cable-power-from-an-indoor-or-outdoor-socket-5063914",
-  "https://www.hotukdeals.com/deals/lego-city-f1-display-truck-with-audi-f1-race-car-60493-508-pieces-5063912",
-  "https://www.hotukdeals.com/deals/jack-daniels-single-barrel-select-tennessee-whiskey-70-cl-5063911",
-  "https://www.mydealz.de/deals/edding-330-permanentmarker-pink-10-stifte-prime-2894756",
-  "https://www.preisjaeger.at/deals/logitech-slim-solar-business-tastatur-qwertz-layout-graphit-373689",
   "https://www.dealabs.com/bons-plans/batterie-externe-170-w-ecoflow-rapid-25-000-mah-usb-c-140-w-max-ecran-led-avion-3485108",
   "https://www.dealabs.com/bons-plans/panasonic-lumix-s5d-noir-objectif-18-40-mm-f45-63-kit-accessoires-lumix-grand-angle-26mm-s-r26e-lumix-s-50mm-f18m-3485111",
   "https://www.dealabs.com/bons-plans/velo-cannondale-emtb-habit-neo-carbon-3-noir-3485109",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/eufy-security-video-doorbell-c31-2k-fhd-battery-or-hardwire-powered-5064269",
   "https://www.hotukdeals.com/deals/25-off-cooked-or-sliced-meats-in-store-deli-counter-morecard-walsall-5064268",
   "https://www.hotukdeals.com/deals/star-wars-galactic-racer-standard-edition-ps5-xbox-series-x-pegi-16-free-cc-5064267",
-  "https://www.hotukdeals.com/deals/buy-a-playstation-gift-card-at-face-value-5064266"
+  "https://www.hotukdeals.com/deals/buy-a-playstation-gift-card-at-face-value-5064266",
+  "https://www.dealabs.com/bons-plans/blu-ray-4k-shutter-island-3485403",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-edition-limitee-forza-horizon-6-series-xs-one-pc-3485402",
+  "https://www.dealabs.com/bons-plans/blu-ray-4k-ultra-hd-the-big-lebowski-117-minutes-3485401",
+  "https://nl.pepper.com/aanbiedingen/parkside-performance-krachtdoppen-en-bitset-in-metalen-opbergbox-21-delig-432235",
+  "https://www.hotukdeals.com/deals/adidas-womens-adimules-beige-gum-size-4-6-7-olive-strata-gum-size-4-7-wcode-blc-free-cc-5064273",
+  "https://www.hotukdeals.com/deals/lebara-sim-only-50gb-9-months-5064274",
+  "https://www.hotukdeals.com/deals/silent-hill-townfall-deluxe-edition-pc-steam-key-5064272"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797206041.744612,
-  "ebay": 1797207087.477242
+  "geizhals": 1797208020.4391303,
+  "ebay": 1797208020.4391303
  },
  "ebay_seen": {
   "187110721591": 139.1,
