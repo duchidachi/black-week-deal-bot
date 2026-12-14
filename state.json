@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T04:52:21+00:00"
+   "checked": "2026-12-14T05:25:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T04:52:49+00:00"
+   "checked": "2026-12-14T05:26:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T04:51:36+00:00"
+   "checked": "2026-12-14T05:25:48+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T04:52:07+00:00"
+   "checked": "2026-12-14T05:26:17+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-14T04:51:49+00:00"
+   "checked": "2026-12-14T05:24:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T04:52:36+00:00"
+   "checked": "2026-12-14T05:25:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T04:51:23+00:00"
+   "checked": "2026-12-14T05:24:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/he-man-and-the-masters-of-the-universe-a-character-guide-and-world-512-paage-hardcover-compendium-5063962",
-  "https://www.mydealz.de/deals/grundig-ecb28-e-bike-2026er-neuauflage-2894795",
-  "https://www.preisjaeger.at/deals/schokoladenfondue-set-indulge-schwarzrot-bei-pagrolibro-reduziert-374382",
   "https://www.dealabs.com/bons-plans/avengers-doomsday-15-eur-la-place-popcorn-et-boisson-offerts-3485151",
   "https://www.dealabs.com/bons-plans/maillot-domicile-toulouse-fc-tailles-s-ou-l-3485150",
   "https://www.chollometro.com/ofertas/the-north-face-terra-peak-chaqueta-mujer-2114821",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/bonnet-de-ski-quechua-timeless-blanc-3485460",
   "https://www.dealabs.com/bons-plans/liseuse-ebook-amazon-kindle-paperwhite-se-2026-vert-32gb-3485459",
   "https://www.dealabs.com/bons-plans/pantalon-de-golf-chino-coton-inesis-mw500-kaki-taille-38-au-52-3485458",
-  "https://www.hotukdeals.com/deals/resident-evil-2026-uhd-extras-prime-video-to-buy-5064340"
+  "https://www.hotukdeals.com/deals/resident-evil-2026-uhd-extras-prime-video-to-buy-5064340",
+  "https://www.mydealz.de/deals/hp-elitebook-850-g8-156-laptop-ab-369eur-1000-nits-lte-ready-backlit-intel-i5-1145g7-16gb-ram-m2-ssd-2x-usb-c-tb-4-refurbished-2895044",
+  "https://www.dealabs.com/bons-plans/selection-de-tee-shirt-the-north-face-ex-tee-shirt-manches-courtes-evolution-simple-dome-homme-noir-du-xs-au-2xl-3485461",
+  "https://www.hotukdeals.com/deals/titan-ttb874csw-1200w-165mm-electric-circular-saw-240v-wcode-free-cc-5064341"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797223867.799658,
-  "ebay": 1797224921.93205
+  "geizhals": 1797225848.417165,
+  "ebay": 1797225848.417165
  },
  "ebay_seen": {
   "187110721591": 139.1,
