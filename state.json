@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/mon-grand-cahier-dactivites-football-3485802",
-  "https://www.dealabs.com/bons-plans/seche-cheveux-de-voyage-remington-on-the-go-pliable-1166-eur-3485799",
-  "https://www.dealabs.com/bons-plans/systeme-de-refroidissement-liquide-tout-en-un-thermaltake-th240-s-v3-argb-ecran-lcd-3485801",
-  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-apple-airpods-4-anc-reduction-de-bruit-audio-adaptatif-usb-c-3485800",
-  "https://www.dealabs.com/bons-plans/habitants-places-offertes-pour-le-cirque-du-nouvel-an-sans-animaux-maubeuge-59-3485798",
-  "https://www.chollometro.com/ofertas/need-for-speed-unbound-ps5-disco-2116390",
   "https://www.chollometro.com/ofertas/balay-lavavajillas-integrable-14-servicios-silencioso-3vf6360sa-2116389",
   "https://www.chollometro.com/ofertas/raton-gaming-usb-steelseries-prime-mini-negro-61-g-sensor-truemove-pro-18000-cpi-switches-prestige-om-2116388",
   "https://www.chollometro.com/ofertas/x-4-milka-mmmax-choco-swing-tableta-grande-chocolate-leche-galleta-cacao-x-4-de-300g-2116387",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/playmobil-mylife-71536-jugueteria-78-piezas-5-anos-oferta-flash-amazon-envio-y-devolucion-gratis-con-prime-2117035",
   "https://nl.pepper.com/aanbiedingen/logitech-mx-keys-mini-for-business-qwerty-us-inclusief-logi-bolt-usb-ontvanger-432395",
   "https://www.hotukdeals.com/deals/jet2holiday-3-nights-lanzarote-from-bhx-self-catering-2-people-5065200",
-  "https://www.hotukdeals.com/deals/habitat-480-bright-white-led-christmas-tree-lights-5065199"
+  "https://www.hotukdeals.com/deals/habitat-480-bright-white-led-christmas-tree-lights-5065199",
+  "https://www.mydealz.de/deals/wolverine-ps5-amazon-2895628",
+  "https://www.mydealz.de/deals/junghans-max-bill-chronoscope-juwelier-bohnlein-mit-25-auf-junghans-2895626",
+  "https://www.preisjaeger.at/deals/letter-quest-grimms-journey-remastered-pc-als-steamkey-gratis-bei-fanatical-holen-und-behalten-374446",
+  "https://www.dealabs.com/bons-plans/decatflash-selection-darticles-en-promotion-3486121",
+  "https://www.dealabs.com/bons-plans/club-framissima-globales-samoa-3-baleares-majorque-calas-de-mallorca-3486120",
+  "https://www.dealabs.com/bons-plans/maillot-swingman-nike-icon-edition-memphis-grizzlies-ja-morant-unisexe-taille-s-au-xl-3486119"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797287246.3487527,
-  "ebay": 1797287246.3487527
+  "ebay": 1797288288.9535027
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2051,7 +2051,8 @@
   "https://www.mydealz.de/deals/jugend-bahncard-25-fur-0-euro-exklusiv-fur-6-bis-18-jahrige-1-jahr-lang-gultig-bis-1212-buchbar-2891668",
   "https://www.mydealz.de/deals/kopenhagen-danemark-2-nachte-im-saga-hotel-go-am-hauptbahnhof-2-personen-fur-133eur-67eur-pp-light-festival-feb-2857735",
   "https://www.mydealz.de/deals/apple-watch-ultra-4-2895548",
-  "https://www.mydealz.de/deals/wc-frisch-toilettenreiniger-gel-lemon-750-ml-prime-spar-abo-2863275"
+  "https://www.mydealz.de/deals/wc-frisch-toilettenreiniger-gel-lemon-750-ml-prime-spar-abo-2863275",
+  "https://www.mydealz.de/deals/samsung-galaxy-s10-fe-grau-ai-tablet-android-tablet-128-gb-speicher-8-gb-ram-3328-cm131-display-inkl-s-pen-wi-fi-2895603"
  ],
  "geizhals": {}
 }
