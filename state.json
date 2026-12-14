@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/porte-monnaie-tommy-hilfiger-femme-3485545",
-  "https://www.dealabs.com/bons-plans/appareil-de-soin-du-visage-hydrofacial-a-domicile-shark-facialpro-glow-depuffi-3485544",
-  "https://www.dealabs.com/bons-plans/traceur-bluetooth-ugreen-finetrack-pro-compatible-localiser-dapple-ios-uniquement-recharge-solaire-ip68-110-db-vendeur-tiers-3485543",
-  "https://www.dealabs.com/bons-plans/sonnette-video-sans-fil-ring-battery-video-doorbell-2k-nouvelle-generation-3485542",
-  "https://www.dealabs.com/bons-plans/tablier-personnalise-brode-100-coton-hommefemme-broderie-au-choix-3485541",
-  "https://www.dealabs.com/bons-plans/amazon-kindle-paperwhite-modele-2024-ecran-antireflets-de-7-et-autonomie-de-plusieurs-semaines-16-go-sans-publicites-noir-3485539",
-  "https://www.chollometro.com/ofertas/marshall-major-v-auriculares-inalambricos-bluetooth-100-horas-de-reproduccion-negro-2115846",
-  "https://www.chollometro.com/ofertas/chaqueta-termica-con-capucha-para-hombre-ecoon-ecoactive-insulated-hooded-jacket-2-colores-2115845",
   "https://www.chollometro.com/ofertas/proyector-navidad-interior-proyector-navideno-usb-con-6-diapositivas-2115844",
   "https://www.chollometro.com/ofertas/zapatillas-de-skate-es-sophisto-negras-y-grises-2115843",
   "https://www.chollometro.com/ofertas/forro-polar-columbia-granite-point-con-capucha-tallas-s-m-l-2115842",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/weekend-22-24-jan-return-flights-from-london-from-ps2752-barcelona-rome-paris-naples-prague-dublin-23-more-5064837",
   "https://www.hotukdeals.com/deals/star-wars-galactic-racer-standard-edition-xbox-series-x-5064836",
   "https://www.hotukdeals.com/deals/crime-thriller-stephen-l-bruneau-the-mit-murders-the-dimase-augustin-detective-thrillers-book-1-kindle-edition-5064835",
-  "https://www.hotukdeals.com/deals/1500-led-indoor-outdoor-very-warm-white-compact-string-christmas-lights-272lf-collection-free-5064834"
+  "https://www.hotukdeals.com/deals/1500-led-indoor-outdoor-very-warm-white-compact-string-christmas-lights-272lf-collection-free-5064834",
+  "https://www.mydealz.de/deals/play-doh-back-to-school-5er-pack-knete-5-farben-425-g-amazon-prime-2895399",
+  "https://www.mydealz.de/deals/lego-icons-der-herr-der-ringe-minas-tirith-11377-2895398",
+  "https://www.preisjaeger.at/deals/jamara-rc-traktor-lindner-geotrac-mit-frontlader-mit-licht-und-sound-bei-otto-374418",
+  "https://www.dealabs.com/bons-plans/romancing-saga-3-destinies-united-nintendo-switch-2-3485821",
+  "https://www.chollometro.com/ofertas/cama-elastica-redonda-240-cm-con-red-de-proteccion-corength-por-14999-eur-en-decathlon-2116416",
+  "https://www.chollometro.com/ofertas/martin-millers-gin-pack-edicion-especial-ginebra-botella-700ml-reloj-ooto-by-andres-velencoso-2116415",
+  "https://www.chollometro.com/ofertas/raqueta-de-tenis-wilson-six-lv-por-8299-eur-en-amazon-2116414",
+  "https://www.chollometro.com/ofertas/starbites-deluxe-edition-ps5-2116413"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797259500.895321,
-  "ebay": 1797259500.895321
+  "ebay": 1797260539.958974
  },
  "ebay_seen": {
   "187110721591": 139.1,
