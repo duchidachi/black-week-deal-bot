@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/acer-nitro-xz320qus3-315-zoll-curved-wqhd-monitor-mit-180-hz-hohenverstellbar-2857993",
-  "https://www.mydealz.de/deals/nischendeal-cannondale-topstone-eq-2026-gravelbike-mit-vollausstattung-tungsten-blue-max-150-kg-systemgewicht-2894792",
-  "https://www.mydealz.de/deals/amazon-prime-bic-marking-2000-permanent-marker-in-4-farben-17mm-spitze-2894793",
-  "https://www.dealabs.com/bons-plans/lego-disney-princess-belle-et-tiana-miniatures-avec-un-chateau-43291-3485145",
-  "https://www.dealabs.com/bons-plans/bohemian-rhapsody-3485143",
   "https://www.hotukdeals.com/deals/cotoe-100h-wireless-earbuds-bluetooth-60-ear-buds-air-pro-4-enc-noise-cancellation-black-or-white-sold-by-nancygg-fba-5063960",
   "https://www.hotukdeals.com/deals/eastpak-the-one-messenger-bag-21-cm-25-l-5063959",
   "https://www.mydealz.de/deals/linelock-bilder-nachzeichnen-lifetime-gratis-ios-2894794",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/scribblenauts-mega-pack-299eur-nintendo-switch-eshop-metacritic-79-80-2895030",
   "https://nl.pepper.com/aanbiedingen/premium-carwash-bij-250-locaties-voor-eur650-432243",
   "https://www.mydealz.de/deals/twilight-imperium-4-edition-thunders-edge-brettspiel-erweiterung-2894999",
-  "https://www.mydealz.de/deals/lowenzahn-gesamtedition-mit-peter-lustig-73-folgen-der-kult-reihe-mit-peter-lustig-incl-postkarte-dvd-at-prime-2895034"
+  "https://www.mydealz.de/deals/lowenzahn-gesamtedition-mit-peter-lustig-73-folgen-der-kult-reihe-mit-peter-lustig-incl-postkarte-dvd-at-prime-2895034",
+  "https://www.mydealz.de/deals/eintritt-affen-und-vogelpark-eckenhagen-fur-999-eur-statt-1730-eur-bei-social-deal-2895036",
+  "https://www.mydealz.de/deals/decathlon-simond-mt900-daunenschlafsack-komforttemperatur-0c-m-l-xl-2895035",
+  "https://www.mydealz.de/deals/6-monate-popvpn-premium-kostenlos-5-gerate-60-lander-ohne-kreditkarte-mit-code-free6m-2895022",
+  "https://nl.pepper.com/aanbiedingen/altrex-telescoopladder-smart-up-go-11-treden-ook-andere-varianten-met-40-korting-karwei-432244",
+  "https://www.hotukdeals.com/deals/christmas-sale-uno-card-game-one-piece-ps599-spice-girls-ps499-lego-technic-42201-deep-sea-submarine-pokemon-mew-plush-24-inch-ps2124-5064339"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797223867.799658,
-  "ebay": 1797223867.799658
+  "ebay": 1797224921.93205
  },
  "ebay_seen": {
   "187110721591": 139.1,
