@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/videojuego-mio-memories-in-orbit-nintendo-switch-2-edicion-fisica-en-cartucho-metroidvania-espanol-2116350",
-  "https://www.chollometro.com/ofertas/corsair-frame-4000x-rs-argb-negro-2116348",
-  "https://nl.pepper.com/aanbiedingen/claim-een-gratis-steam-key-voor-letter-quest-grimms-journey-remastered-at-fanatical-425217",
-  "https://www.hotukdeals.com/deals/nescafe-nescafe-original-instant-coffee-300g-5064806",
-  "https://www.hotukdeals.com/deals/lndu-v100-2k-dash-cam-wifi-24h-parking-mode-car-dvr-with-loop-recording-5064805",
-  "https://www.hotukdeals.com/vouchers/funky-pigeon-cashback-via-topcashback-5064804",
-  "https://www.hotukdeals.com/deals/cosori-air-fryer-accessories-set-fit-all-of-brands-35-l-pack-of-6-including-cake-panpizza-panmetal-holdermulti-purpose-rack-5064803",
-  "https://www.mydealz.de/deals/scheppach-elektrischer-seilzug-hrs400-flaschenzug-kettenzug-mit-umlenkrolle-maximale-tragkraft-400200-kg-leistung-780-hubhohe-126-m-2895373",
   "https://www.mydealz.de/deals/prime-amazon-fire-tv-soundbar-20-lautsprecher-mit-dts-virtualx-und-dolby-audio-sowie-bluetooth-unterstutzung-2875486",
   "https://www.mydealz.de/deals/orient-bambino-herrenuhr-automatik-ra-ac0m03s30b-armbanduhr-2895372",
   "https://www.preisjaeger.at/deals/nintendo-eshop-lego-jurassic-world-nintendo-switch-switch-2-digital-koop-pegi-7-usk-6-nur-bis-3112-374445",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/alien-isolation-pc-key-5065190",
   "https://www.hotukdeals.com/deals/samsun-galaxy-tab-1112-ultra-pro-keyboard-5065189",
   "https://www.hotukdeals.com/deals/arlo-essential-3-hd-wireless-security-camera-outdoor-x2-5065188",
-  "https://www.hotukdeals.com/deals/acer-aspire-go-15-snapdragon-c-8gb-ram-128gb-ufs-156-inch-laptop-nxw3jek002-discount-at-checkout-5065186"
+  "https://www.hotukdeals.com/deals/acer-aspire-go-15-snapdragon-c-8gb-ram-128gb-ufs-156-inch-laptop-nxw3jek002-discount-at-checkout-5065186",
+  "https://www.dealabs.com/bons-plans/bosch-lave-vaisselle-60-cm-sms8tci04e-3486108",
+  "https://www.dealabs.com/bons-plans/helldivers-ii-sur-ps5-3486107",
+  "https://www.dealabs.com/bons-plans/boite-alimentaire-verre-avec-couvercle-hermetique-lot-de-12-lunch-box-verre-3486106",
+  "https://www.dealabs.com/bons-plans/samsung-galaxy-watch-ultra2-4g-lte-47mm-titane-gris-ceinture-noire-3486105",
+  "https://www.dealabs.com/bons-plans/lunettes-connectees-meta-glasses-fury-3486083",
+  "https://www.chollometro.com/ofertas/the-witcher-3-wild-hunt-nintendo-switch-edicion-fisica-2117014",
+  "https://www.chollometro.com/ofertas/pack-ring-videotimbre-2k-con-bateria-y-camara-interior-plus-gris-moteadobronce-envio-y-devolucion-gratis-con-amazon-prime-2117013",
+  "https://www.hotukdeals.com/deals/call-of-duty-4-ps5-5065192"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797285249.722766,
-  "ebay": 1797285249.722766
+  "ebay": 1797286319.5622709
  },
  "ebay_seen": {
   "187110721591": 139.1,
