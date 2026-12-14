@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T16:24:22+00:00"
+   "checked": "2026-12-14T16:57:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T16:25:05+00:00"
+   "checked": "2026-12-14T16:58:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T16:24:51+00:00"
+   "checked": "2026-12-14T16:58:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T16:24:11+00:00"
+   "checked": "2026-12-14T16:57:25+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 505.76,
-   "checked": "2026-12-14T16:25:35+00:00"
+   "last": 505.75,
+   "checked": "2026-12-14T16:57:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T16:24:40+00:00"
+   "checked": "2026-12-14T16:58:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.99,
-   "checked": "2026-12-14T16:25:21+00:00"
+   "checked": "2026-12-14T16:59:01+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/vinoteca-teka-rvf-10051-gbk-51-botellas-doble-cristal-tintado-2115984",
-  "https://www.chollometro.com/ofertas/parka-acolchada-de-invierno-superdry-expedition-puffer-tallas-s-a-xxl-disponible-en-color-negro-y-verde-2115982",
-  "https://www.chollometro.com/ofertas/afeitadora-braun-afeitadora-electrica-serie-3-300s-2-laminas-flex-de-afeitado-resistente-al-agua-300s-gris-2115978",
-  "https://www.chollometro.com/ofertas/hyperx-quadcast-2-s-microfono-gaming-rgb-para-streaming-condensador-usb-c-negro-2115972",
-  "https://www.chollometro.com/ofertas/the-walking-dead-the-telltale-definitive-series-en-steam-por-489-eur-2115974",
-  "https://nl.pepper.com/aanbiedingen/gratis-ov-voor-kinderen-van-4-tm-11-jaar-in-heel-nederland-vanaf-1-januari-2027-at-gvb-430505",
-  "https://www.hotukdeals.com/deals/eating-out-offers-for-the-family-5064568",
-  "https://www.hotukdeals.com/deals/burnout-paradise-remastered-xbox-europe-uk-key-5064567",
-  "https://www.hotukdeals.com/deals/sony-ult-field-1-wireless-portable-bluetooth-speaker-bass-boost-ip67-waterproof-dustproof-shockproof-12hr-battery-outdoor-travel-5064566",
-  "https://www.hotukdeals.com/deals/hyperx-pulsefire-haste-2-s-wireless-gaming-mouse-enhanced-battery-life-high-speed-24ghz-usb-dongle-nvidia-reflex-validated-5064565",
   "https://www.hotukdeals.com/deals/httpswwwamazoncoukgpproductb0f3jr79yysmida3p5rokl5a1oleth1-5064564",
   "https://www.hotukdeals.com/deals/invincible-vs-ps5-argos-exclusive-box-art-free-click-collect-5064563",
   "https://www.hotukdeals.com/deals/shark-speedstyle-pro-flex-hair-dryer-lightweight-lilac-frost-hd543pluk-ps13999-5064562",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/kruidvatverzamelpost-lego-sets-uitverkoop-hierdoor-sets-laagste-prijs-ooit-woensdag-16-december-extra-20-korting-mogelijk-432356",
   "https://nl.pepper.com/aanbiedingen/waterdrop-m6sl-mineraal-omgekeerde-osmose-waterfilter-voor-op-het-aanrecht-432355",
   "https://www.hotukdeals.com/deals/mens-6-pairs-work-socks-black-size-9-12-grey-in-6-9-or-9-12-5064930",
-  "https://www.hotukdeals.com/deals/morrisons-melon-berry-4-toilet-roll-binley-5064928"
+  "https://www.hotukdeals.com/deals/morrisons-melon-berry-4-toilet-roll-binley-5064928",
+  "https://www.mydealz.de/deals/bubchen-shampoo-duschgel-fur-kinder-pokemon-schiggy-edition-230-ml-spar-abo-prime-2895477",
+  "https://www.mydealz.de/deals/anycubic-3d-drucker-filament-petg-8-kg-blau-oder-transparent-fur-3694eur-461eur-pro-kg-joybuy-2895474",
+  "https://www.dealabs.com/bons-plans/dream-matrix-10-ultra-3485898",
+  "https://www.dealabs.com/bons-plans/75399-lego-star-wars-le-chasseur-stellaire-u-wing-de-lalliance-rebelle-3485896",
+  "https://www.chollometro.com/ofertas/escritorio-l-esquina-estante-gaming-120-80cm-negro-fibra-carbono-2116607",
+  "https://www.chollometro.com/ofertas/wolfang-camara-vigilancia-wifi-interior-1080p-lente-fijo24g-wifi-4-unidades-2116606",
+  "https://www.chollometro.com/ofertas/jbl-go-5-altavoz-ultraportatil-bluetooth-resistente-al-agua-morado-2116603",
+  "https://nl.pepper.com/aanbiedingen/jumbo-runderbiefstuk-11-gratis-ca-600-gram-4-stuks-voor-eur999-eur1665-per-kg-432359",
+  "https://nl.pepper.com/aanbiedingen/hp-24-cr0770nd-all-in-one-432358",
+  "https://www.hotukdeals.com/deals/the-office-season-3-sd-to-buy-amazon-prime-video-5064932"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797265437.3325133,
-  "ebay": 1797266478.9157426
+  "geizhals": 1797267409.0146909,
+  "ebay": 1797267409.0146909
  },
  "ebay_seen": {
   "187110721591": 139.1,
