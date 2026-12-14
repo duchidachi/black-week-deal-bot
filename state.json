@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/25-off-virgin-experience-days-wcode-via-unidays-5064473",
-  "https://www.hotukdeals.com/deals/bench-gaudino-mens-signature-puffer-jacket-with-code-free-delivery-with-code-5064472",
-  "https://www.hotukdeals.com/vouchers/coop-1gbp-coupon-5064471",
-  "https://www.mydealz.de/deals/franzis-67247-porsche-911-build-your-legend-modellbausatz-massstab-124-signalrot-inkl-soundmodul-begleitbuch-2895132",
-  "https://www.mydealz.de/deals/klarstein-steelpresso-siebtragermaschine-20-bar-1350-w-15-l-tank-dampffunktion-edelstahl-2895131",
-  "https://www.preisjaeger.at/deals/ugreen-20gbps-festplatten-dockingstationnvme-dual-bay-und-offline-klonen-374422",
-  "https://www.preisjaeger.at/deals/lego-city-waschstrasse-60497-374383",
-  "https://www.dealabs.com/bons-plans/50-offerts-en-bon-dachat-pour-40eur-de-carburant-intermarche-dolus-doleron-17-3485569",
-  "https://www.dealabs.com/bons-plans/workpro-set-of-3-professional-retractable-utility-cutters-18-mm-3485568",
-  "https://www.chollometro.com/ofertas/corsair-void-v2-max-wireless-auriculares-inalambricos-sonido-71-dolby-atmos-y-micro-bateria-70h130h-multiplataforma-icue-negro-2115874",
-  "https://www.chollometro.com/ofertas/reloj-bulova-lunar-pilot-2115873",
-  "https://www.chollometro.com/ofertas/jack-daniels-tennessee-whiskey-old-no7-40-vol-alcohol-incluye-estuche-guitarra-para-regalar-700-ml-2115872",
   "https://www.chollometro.com/ofertas/mjamjam-comida-humeda-premium-para-gatos-quetschie-jugosa-carne-de-cerdo-con-sabrosas-zanahorias-pack-de-12-12-x-125g-2115871",
   "https://www.chollometro.com/ofertas/camara-exterior-2k-blink-ultima-generacion-camara-de-seguridad-inteligente-inalambrica-2115868",
   "https://www.chollometro.com/ofertas/mini-ventilador-de-refrigeracion-con-clip-mini-ventilador-de-refrigeracion-de-alimentos-2115867",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/eden-genesis-ps5-2116468",
   "https://nl.pepper.com/aanbiedingen/jamin-lokaal-sint-artikelen-12-gratis-432345",
   "https://www.hotukdeals.com/deals/coldplay-a-rush-of-blood-to-the-head-clear-ecorecord-vinyl-lp-5064852",
-  "https://www.hotukdeals.com/deals/100-pure-merino-wool-jumpers-free-delivery-using-code-5064850"
+  "https://www.hotukdeals.com/deals/100-pure-merino-wool-jumpers-free-delivery-using-code-5064850",
+  "https://www.mydealz.de/deals/kilian-sacred-wood-100ml-2895420",
+  "https://www.mydealz.de/deals/mcdonalds-gratis-pommes-frites-mitel-am-2412-2895421",
+  "https://www.preisjaeger.at/deals/bissell-crosswave-hydroscrub-select-akku-nass-trockensauger-4284n-374421",
+  "https://www.preisjaeger.at/deals/muller-haribo-sale-374420",
+  "https://www.dealabs.com/codes-promo/100eur-de-reduction-des-1000eur-dachat-sur-une-selection-de-produits-3485847",
+  "https://www.dealabs.com/bons-plans/pc-portable-16-samsung-galaxy-book-6-wuxga-ips-1920-x-1200-core-ultra-5-325-16go-ram-512go-ssd-612-wh-win-11-via-odr-100eur-3485846",
+  "https://nl.pepper.com/aanbiedingen/paulas-choice-40-korting-op-geselecteerde-producten-mini-gloss-balm-trio-voor-eur25-432341",
+  "https://www.hotukdeals.com/deals/nothing-headphone-1-hybrid-active-noise-cancelling-headphones-wireless-over-ear-headphones-with-6-mics-80hrs-playtime-hi-res-audio-5064856",
+  "https://www.hotukdeals.com/deals/acer-nitro-kg272w3-27-inch-240hz-fhd-ips-gaming-monitor-ps99-delivered-with-nl-code-5064855",
+  "https://www.hotukdeals.com/deals/4-lake-district-two-nt-stay-kotel-windermere-2-people-bottle-of-prosecco-chocs-two-nts-family-studio-up-to-4-people-ps167-w-code-5064854",
+  "https://www.hotukdeals.com/deals/vtech-bc8113-baby-sleep-soothernoise-machine-with-40-storiessongssounds-5064853",
+  "https://www.hotukdeals.com/deals/free-1-month-discord-nitro-holiday-packs-at-epic-games-store-extras-claim-by-71-5064844"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797261470.0082042,
-  "ebay": 1797261470.0082042
+  "ebay": 1797262520.2595003
  },
  "ebay_seen": {
   "187110721591": 139.1,
