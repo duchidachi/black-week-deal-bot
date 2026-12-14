@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T19:11:15+00:00"
+   "checked": "2026-12-14T19:44:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T19:10:40+00:00"
+   "checked": "2026-12-14T19:42:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T19:09:26+00:00"
+   "checked": "2026-12-14T19:42:31+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T19:09:54+00:00"
+   "checked": "2026-12-14T19:44:17+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-14T19:10:56+00:00"
+   "checked": "2026-12-14T19:43:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T19:10:11+00:00"
+   "checked": "2026-12-14T19:43:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
-   "last": 521.99,
-   "checked": "2026-12-14T19:10:27+00:00"
+   "last": 529.99,
+   "checked": "2026-12-14T19:43:46+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/will-glow-the-wisp-gratuit-sur-pc-windows-dematerialise-itchio-3485717",
-  "https://www.dealabs.com/bons-plans/habitants-distribution-gratuite-de-sel-de-deneigement-sac-de-10-kg-a-mandres-les-roses-94-3485713",
-  "https://www.chollometro.com/ofertas/experiencias-gratis-por-comprar-un-pack-de-burgo-de-arias-regalo-seguro-sin-sorteos-2116190",
-  "https://www.chollometro.com/ofertas/3x-calvo-atun-claro-en-aceite-de-oliva-la-espanola-pack3-x-100g-419eur-unidad-2116188",
-  "https://www.chollometro.com/ofertas/tv-xiaomi-f-pro-65-qled-4k-a-376-eur-dia-sin-iva-65-pulgadas-por-menos-que-el-movil-de-tu-cunado-2116186",
-  "https://www.chollometro.com/ofertas/google-pixel-watch-5-45-mm-smartwatch-wi-fi-con-pantalla-abombada-monitorizacion-completa-de-la-salud-y-la-actividad-fisica-2116187",
-  "https://www.chollometro.com/ofertas/2x1-gafas-hawkers-50-en-varios-modelos-2116185",
-  "https://www.chollometro.com/ofertas/3x-dona-jimena-estuche-de-roscos-de-anis-elaborados-de-forma-tradicional-tipico-dulce-navideno-333eur-unidad-2116183",
-  "https://www.chollometro.com/ofertas/puma-shuffle-downtown-mid-zapatillasunisex-adulto-2116184",
-  "https://www.chollometro.com/ofertas/thrustmaster-raceline-pedals-iii-lc-pedal-load-cell-ps5-xbox-y-pc-2116182",
-  "https://www.hotukdeals.com/deals/tefal-easy-fry-pop-max-5l-air-fryer-10-auto-programs-5064716",
-  "https://www.hotukdeals.com/deals/ecoflow-rapid-pro-100w-gan-usb-c-charger-with-x-guard-protection-3-port-ecoflow-europe-fba-5064715",
-  "https://www.mydealz.de/deals/granblue-fantasy-relink-endless-ragnarok-playstation-5-switch-2-gkc-fur-3999eur-media-markt-abholung-2895298",
-  "https://www.mydealz.de/deals/mg-cyberster-xpower-77kwh-510ps-wltp-443-km-awd-acc-bose-360-shz-20z-keyless-led-dt-neufahrzeug-mit-tz-2895296",
-  "https://www.dealabs.com/bons-plans/huawei-freebuds-se-5-max-ecouteurs-sans-fil-jusqua-80-heures-dautonomie-ecouteurs-intra-auriculaires-anc-52-db-son-hi-res-3485722",
   "https://www.dealabs.com/bons-plans/amazon-essentials-pantalon-chino-extensible-a-devant-plat-antiplis-et-coupe-classique-homme-3485721",
   "https://www.chollometro.com/ofertas/auriculares-logitech-g321-lightspeed-inalambricos-bluetooth-para-gaming-pcps4ps5switch-2116203",
   "https://www.chollometro.com/ofertas/dahtec-calefactor-de-gas-auxiliar-30-kw-2116206",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/apple-ipad-a16-11-inch-wifi-128gb-5065063",
   "https://www.hotukdeals.com/deals/iconic-london-the-golden-hour-glam-collection-exclusive-5065062",
   "https://www.hotukdeals.com/deals/planescape-torment-enhanced-edition-pcsteam-5065060",
-  "https://www.hotukdeals.com/deals/ghost-of-tsushima-directors-cut-pc-key-5065059"
+  "https://www.hotukdeals.com/deals/ghost-of-tsushima-directors-cut-pc-key-5065059",
+  "https://www.dealabs.com/bons-plans/teenage-mutant-ninja-turtles-wrath-of-the-mutants-3486009",
+  "https://www.dealabs.com/bons-plans/planet-zoo-2-jeu-xbox-series-x-3486014",
+  "https://www.dealabs.com/bons-plans/diablo-iv-switch-2-3486013",
+  "https://www.dealabs.com/bons-plans/lot-6-gel-douche-fa-fresh-sport-6-x-250-ml-via-prevoyez-economisez-3486012",
+  "https://www.dealabs.com/bons-plans/selection-de-liseuses-amazon-kindle-en-promotion-3486006",
+  "https://www.dealabs.com/bons-plans/radiateur-convecteur-connecte-dreo-2000-w-silencieux-mode-eco-ip24-telecommande-3486005",
+  "https://www.dealabs.com/bons-plans/visions-of-mana-xbox-series-3486010",
+  "https://www.dealabs.com/bons-plans/liseuse-amazon-kindle-paperwhite-16-go-version-2026-graphite-3486007",
+  "https://www.dealabs.com/bons-plans/primadonna-soul-metal-noir-ecam61075mb-machine-a-cafe-a-grains-delonghi-3485993",
+  "https://www.chollometro.com/ofertas/kwb-juego-de-3-cuchillos-de-corte-de-9-18-mm-funcion-de-bloqueo-para-cuchillas-cortables-cuchillo-multiusos-2116842",
+  "https://www.chollometro.com/ofertas/kvbabby-zapatillas-de-estar-por-casa-para-ninas-ninos-2116840",
+  "https://www.chollometro.com/ofertas/scottex-el-original-papel-higienico-120-rollos-2116834",
+  "https://nl.pepper.com/aanbiedingen/hoge-korting-op-uggs-bij-scapino-432380",
+  "https://www.hotukdeals.com/deals/chorus-pc-key-5065065",
+  "https://www.hotukdeals.com/deals/sealskinz-bodham-waterproof-all-weather-cycle-glove-5065064"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797275348.3906603,
-  "ebay": 1797276402.4332118
+  "geizhals": 1797277330.6697552,
+  "ebay": 1797277330.6697552
  },
  "ebay_seen": {
   "187110721591": 139.1,
