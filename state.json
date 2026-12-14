@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T06:30:59+00:00"
+   "checked": "2026-12-14T07:03:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T06:32:02+00:00"
+   "checked": "2026-12-14T07:05:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,55 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T06:31:12+00:00"
+   "checked": "2026-12-14T07:04:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 506.76,
-   "checked": "2026-12-14T06:31:31+00:00"
+   "last": 506.75,
+   "checked": "2026-12-14T07:05:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T06:32:17+00:00"
+   "checked": "2026-12-14T07:04:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T06:31:48+00:00"
+   "checked": "2026-12-14T07:03:52+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-yoshi-y-el-libro-misterioso-2114927",
-  "https://www.chollometro.com/ofertas/ps5-lego-batman-el-legado-del-caballero-oscuro-2114926",
-  "https://www.chollometro.com/ofertas/sea-of-stars-switch-minimo-historico-2114923",
-  "https://www.chollometro.com/ofertas/patinete-electrico-xiaomi-electric-scooter-6-lite-tipo-1-vpl-potencia-nominal-300w-carga-max-100kg-10000-mah-25kmh-negrogris-2114924",
-  "https://www.chollometro.com/ofertas/nintendo-switch-super-mario-3d-world-bowsers-fury-2114922",
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-mario-kart-world-2114918",
-  "https://www.chollometro.com/ofertas/monitor-gaming-gigabyte-g27q20t-27-qhd-200-hz-05-ms-ips-g-sync-compatible-amd-freesync-premium-negro-2114921",
-  "https://www.chollometro.com/ofertas/panel-solar-plegable-logilink-pa0340-con-potencia-maxima-de-15-w-incluye-2-salidas-usb-clase-de-proteccion-ip65-2114920",
-  "https://www.chollometro.com/ofertas/patinete-electrico-xiaomi-electric-scooter-6-pro-tipo-1-vpl-potencia-nominal-400-w-carga-max-120-kg-10000-mah-25-kmhnegro-y-gris-2114919",
-  "https://www.chollometro.com/ofertas/accesorio-ps5-sony-unidad-de-disco-para-la-version-digital-de-ps5-blanco-2114916",
-  "https://www.chollometro.com/ofertas/camara-nintendo-switch-2-nintendo-switch-2-usb-c-lente-gran-angular-sensor-imagen-alta-sensibilidad-negro-2114917",
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-metroid-prime-4-beyond-2114915",
-  "https://www.chollometro.com/ofertas/impresora-multifuncion-tinta-hp-smart-tank-5115-color-wi-fi-gris-2114914",
-  "https://www.chollometro.com/ofertas/2x-royal-flan-preparado-en-polvo-con-caramelo-8-raciones-pack-186-g-001eur-unidad-2114913",
-  "https://www.chollometro.com/ofertas/ps5-elden-ring-2114911",
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-sports-resort-2114910",
-  "https://www.chollometro.com/ofertas/xiaomi-electric-scooter-6-ultra-negroamarillo-25-kmh-12-2114909",
-  "https://www.chollometro.com/ofertas/asus-rog-strix-g16-g614fr-ts365-16-wqxga-amd-ryzen-9-9955hx-16gb-ram-1tb-ssd-geforce-rtx-5070-ti-sin-sistema-operativo-2114908",
-  "https://www.chollometro.com/ofertas/ps5-marvel-lobezno-2114907",
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-final-fantasy-vii-remake-integrade-game-key-card-2114906",
-  "https://www.chollometro.com/ofertas/ps5-marvels-spiderman-2-2114904",
-  "https://www.chollometro.com/ofertas/vasagle-libreria-estanteria-de-cubos-4-compartimentos-24-x-30-x-106-cm-mueble-de-almacenaje-2114903",
-  "https://www.chollometro.com/ofertas/ps5-alan-wake-ii-edicion-deluxe-2114902",
-  "https://www.chollometro.com/ofertas/nintendo-switch-2-donkey-kong-bananza-2114901",
   "https://www.hotukdeals.com/deals/gillette-fusion5-blades-pack-of-11-5064049",
   "https://www.hotukdeals.com/deals/dove-scalp-hair-therapy-density-growth-conditioner-400-ml-5064048",
   "https://www.hotukdeals.com/deals/tapo-p110m-smart-plug-matter-energy-monitoring-wifi-plug-5064047",
@@ -1558,9 +1534,35 @@
   "https://www.hotukdeals.com/deals/stanley-tools-sta175540-multi-level-organiser-sort-master-5064372",
   "https://www.hotukdeals.com/deals/dreo-20-db-silent-standing-fan-42-fan-with-remote-wvoucher-5064371",
   "https://www.hotukdeals.com/deals/ghost-orb-of-night-eau-de-parfum-perfumes-for-women-90ml-ss-ps2736-5064370",
-  "https://www.hotukdeals.com/deals/caught-stealing-4k-uhd-blu-ray-5064369"
+  "https://www.hotukdeals.com/deals/caught-stealing-4k-uhd-blu-ray-5064369",
+  "https://www.mydealz.de/deals/rommelsbacher-es-250-slow-juicer-2895079",
+  "https://www.mydealz.de/deals/cb-douglas-geschenkgutschein-11-2895078",
+  "https://www.preisjaeger.at/deals/baseus-vc2-flex-ultra-magnetische-kfz-handyhalterung-374407",
+  "https://www.preisjaeger.at/deals/ski-rabatte-202627-ogb-tageskarten-ab-2750eur-und-rund-35-rabatt-in-eben-374400",
+  "https://www.dealabs.com/bons-plans/en-magasin-toulouse-liquidation-avant-fermeture-50-sur-tout-le-magasin-maisons-du-monde-rue-dalsace-lorraine-3485493",
+  "https://www.dealabs.com/bons-plans/valise-cabine-eastpak-transverz-s-42l-souple-a-roulettes-3485483",
+  "https://www.dealabs.com/bons-plans/disney-epic-mickey-rebrushed-nintendo-switch-2-3485492",
+  "https://www.dealabs.com/bons-plans/paquet-d1-kg-de-cafe-en-grains-meo-excellence-via-745eur-en-bon-dachat-3485480",
+  "https://www.chollometro.com/ofertas/encendedor-zippo-original-stormtrooper-moon-black-matte-a-prueba-de-viento-recargable-caja-regalo-2115720",
+  "https://www.chollometro.com/ofertas/logitech-g-g413-se-full-size-teclado-mecanico-para-gaming-gen-2-2115719",
+  "https://www.chollometro.com/ofertas/mando-oficial-nintendo-joy-con-derecho-rojo-btr-nintendo-switch-vibracion-hd-ir-nfc-amiibo-2115718",
+  "https://www.chollometro.com/ofertas/levis-original-housemark-v-neck-camiseta-hombre-algunas-tallas-mas-en-negro-y-azul-2115717",
+  "https://www.chollometro.com/ofertas/rayman-30th-anniversary-edition-switch-2115716",
+  "https://www.chollometro.com/ofertas/bote-inflable-2115715",
+  "https://www.chollometro.com/ofertas/smartwatch-garmin-venu-4-41mm-dorado-amoled-12-acero-inoxidable-linterna-led-llamadas-10-dias-2115714",
+  "https://www.chollometro.com/ofertas/smartphone-google-pixel-10a-5g-128gb-lavanda-oled-63-120hz-5100-mah-30h-gemini-live-ip68-2115712",
+  "https://www.chollometro.com/ofertas/x2-amazon-basics-abrazadera-metalica-de-11-inch-paquete-de-1-negroplateado-2115710",
+  "https://www.chollometro.com/ofertas/expansion-star-wars-shatterpoint-fearless-and-inventive-luke-jedi-leia-lando-y-r2-d2-espanol-2115709",
+  "https://www.chollometro.com/ofertas/rockbros-gafas-de-sol-polarizadas-con-5-lentes-intercambiables-para-ciclismo-bicicleta-running-deportes-proteccion-uv-400-anti-viento-2115707",
+  "https://www.hotukdeals.com/deals/4ft-orelle-wrapped-full-artificial-christmas-tree-white-pink-blue-free-cc-5064379",
+  "https://www.hotukdeals.com/deals/free-in-store-sweet-bakery-treat-with-lidl-plus-app-selected-accounts-5064377",
+  "https://www.hotukdeals.com/deals/xiaomi-tv-f-pro-65-65-inch-140-cm-4k-uhd-qled-smart-tv-fire-tv-hdr10-60hz-with-120hz-game-boost-mode-5064376",
+  "https://www.hotukdeals.com/deals/triumph-leith-premium-3-layer-waterproof-adventure-motorcycle-jacket-full-d30-armour-included-black-khaki-size-xs-5064375",
+  "https://www.hotukdeals.com/deals/the-abyss-4k-uhd-blu-ray-bonus-disc-theatrical-extended-special-edition-5064374"
  ],
- "errors": {},
+ "errors": {
+  "https://geizhals.eu/wise-advanced-cfx-b-series-r1700-w1550-cfexpress-1-0-type-b-1tb-cfx-b1024-a2358469.html": 1
+ },
  "feeds_bootstrapped": [
   "https://www.mydealz.de/rss/alles",
   "https://www.preisjaeger.at/rss/alle",
@@ -1570,8 +1572,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797229817.6834168,
-  "ebay": 1797230863.2640314
+  "geizhals": 1797231797.8938034,
+  "ebay": 1797231797.8938034
  },
  "ebay_seen": {
   "187110721591": 139.1,
