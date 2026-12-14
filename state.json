@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T22:27:58+00:00"
+   "checked": "2026-12-14T23:01:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T22:29:05+00:00"
+   "checked": "2026-12-14T23:00:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T22:28:33+00:00"
+   "checked": "2026-12-14T23:00:29+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T22:27:43+00:00"
+   "checked": "2026-12-14T23:01:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-14T22:29:22+00:00"
+   "checked": "2026-12-14T23:01:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T22:28:21+00:00"
+   "checked": "2026-12-14T23:01:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-14T22:28:53+00:00"
+   "checked": "2026-12-14T23:02:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/metal-gear-solid-master-collection-volume-2-day-1-edition-xbox-series-x-free-cc-5064817",
-  "https://www.hotukdeals.com/deals/strongbow-original-cider-18-x-440ml-cans-clubcard-price-5064816",
-  "https://www.mydealz.de/deals/asus-rog-strix-xg27acmes-gaming-monitor-27-zoll-2895385",
-  "https://www.mydealz.de/deals/motorola-edge-70-pro-8256gb-smartphone-mit-guter-triple-kamera-ohne-vertrag-2895384",
-  "https://www.mydealz.de/deals/doppelpack-2x-trust-gaming-gxt-590-bosi-wireless-bt-gamepad-controller-fur-pc-handy-laden-via-micro-usb-13-tasten-2-joysticks-2852770",
-  "https://www.mydealz.de/deals/tommy-hilfiger-chino-denton-slim-straight-35x20-ivory-petal-2895383",
-  "https://www.mydealz.de/deals/corsair-galleon-100-sd-mechanische-gaming-tastatur-de-layout-mlx-pulse-stream-deck-8000hz-gaming-tastatur-2895382",
   "https://www.mydealz.de/deals/symphonia-799eur-musikalisches-jump-n-run-nintendo-switch-nintendo-eshop-2854857",
   "https://www.dealabs.com/bons-plans/12-paires-de-chaussettes-lacoste-unisexes-mi-mollet-coton-3942-ou-4346-plusieurs-coloris-3485809",
   "https://www.dealabs.com/bons-plans/aspirateur-laveur-ecovacs-deebot-t80s-omni-robot-24-800-pa-triple-lift-vendeur-tiers-3485806",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/750-led-indoor-outdoor-multi-colour-string-christmas-lights-5065203",
   "https://www.hotukdeals.com/deals/gritin-under-cabinet-kitchen-lights-rechargeable-2-pack-3-color-temps-sold-by-flying-store-fba-5065202",
   "https://www.dealabs.com/bons-plans/vols-ar-paris-orly-ory-ibiza-ibz-directs-avec-vueling-a-5698-eur-ex-9-au-12-mars-3486125",
-  "https://nl.pepper.com/aanbiedingen/fc27-432396"
+  "https://nl.pepper.com/aanbiedingen/fc27-432396",
+  "https://www.chollometro.com/ofertas/jean-paul-gaultier-le-parfum-eau-de-parfum-intense-for-him-estuche-100-ml-gel-de-bano-75-ml-2117051",
+  "https://www.chollometro.com/ofertas/amazon-basics-pelacables-autoajustable-negro-rojo-opcion-amazon-2117047",
+  "https://www.chollometro.com/ofertas/telescopio-astronomico-gaterda-ga-de-80400-80400-mm-16x-120x-tripode-envio-y-devolucion-gratis-con-amazon-prime-2117045",
+  "https://www.chollometro.com/ofertas/parkside-hacha-universal-y-de-hendir-2117044",
+  "https://nl.pepper.com/aanbiedingen/hitster-flying-mic-432397",
+  "https://www.hotukdeals.com/deals/columbia-boys-glennaker-rain-jacket-ps3896-at-amazon-was-ps5950-5065208",
+  "https://www.hotukdeals.com/deals/levis-boys-batwing-crewneck-sweatshirt-5065206"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797287246.3487527,
-  "ebay": 1797288288.9535027
+  "geizhals": 1797289215.1759942,
+  "ebay": 1797289215.1759942
  },
  "ebay_seen": {
   "187110721591": 139.1,
