@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T09:16:36+00:00"
+   "checked": "2026-12-14T09:49:02+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T09:17:21+00:00"
+   "checked": "2026-12-14T09:48:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T09:16:07+00:00"
+   "checked": "2026-12-14T09:50:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T09:16:52+00:00"
+   "checked": "2026-12-14T09:49:31+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 506.75,
-   "checked": "2026-12-14T09:15:35+00:00"
+   "checked": "2026-12-14T09:49:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T09:17:02+00:00"
+   "checked": "2026-12-14T09:50:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T09:15:48+00:00"
+   "checked": "2026-12-14T09:49:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pokeme-water-drink-reminder-5064155",
-  "https://www.hotukdeals.com/deals/moomintroll-winters-warmth-ps5-5064154",
-  "https://www.hotukdeals.com/deals/last-chance-sale-900-items-extra-10-off-with-code-free-delivery-no-minimum-spend-tee-ps1575-leggings-ps18-more-5064153",
-  "https://www.hotukdeals.com/deals/lego-art-japanese-cherry-blossom-landscape-wall-art-31218-ps75-w-marketing-code-free-cc-5064151",
-  "https://www.dealabs.com/bons-plans/ecouteurs-de-sport-sans-fil-jbl-endurance-pace-noir-ou-blanc-3485289",
-  "https://nl.pepper.com/aanbiedingen/sultan-9-edp-50ml-collection-prestige-nieuw-2026-model-432215",
-  "https://www.hotukdeals.com/deals/pepsi-max-cola-330ml-can-24-pack-ps702-ss-5064160",
-  "https://www.mydealz.de/gutscheine/feierabend-parken-1-nacht-gratis-2894915",
-  "https://www.dealabs.com/bons-plans/amazon-essentials-chemises-de-corps-a-col-rond-slim-fit-homme-lot-de-6-taille-m-via-prevoyez-et-economisez-3485292",
-  "https://www.dealabs.com/bons-plans/robot-tondeuse-mova-biax-ultra-800-abri-de-protection-3485291",
-  "https://www.dealabs.com/bons-plans/tondeuse-a-barbe-braun-series-9-3485290",
-  "https://www.chollometro.com/ofertas/the-legend-of-heroes-trails-from-zero-the-legend-of-heroes-trails-to-azure-deluxe-edition-2115361",
-  "https://www.chollometro.com/ofertas/malfy-naranja-ginebra-premium-700-ml-2115360",
-  "https://www.chollometro.com/ofertas/cullmann-primax-380-tripode-cremallera-cabezal-3-direcciones-2115358",
-  "https://www.chollometro.com/ofertas/sony-bravia-6-k65a65pb-65-4k-smart-tv-2115357",
   "https://www.chollometro.com/ofertas/the-adventures-of-elliot-the-millennium-tales-ps5-2115356",
   "https://www.chollometro.com/ofertas/tv-dled-40-peaq-ptv-40af-5025c-hm-full-hd-msd9216-smart-tv-android-tv-modo-hotel-tv-negro-2115354",
   "https://www.chollometro.com/ofertas/ps5-tomb-raider-legacy-of-atlantis-2115353",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/xiaomi-poco-m8-pro-8256gb-silver-6500mah-683amoled-sd-7s-gen-4-50mp-light-fusion-800-with-ois-ip68-with-coupon-5064543",
   "https://www.hotukdeals.com/deals/schott-lambskin-bomber-jacket-5064542",
   "https://www.hotukdeals.com/deals/cadbury-boost-milk-chocolate-bars-4-bar-multipack-126g-ss-ps132ps118-5064541",
-  "https://www.hotukdeals.com/deals/cyberpunk-2077-ultimate-edition-xbox-series-xs-xbox-one-5064540"
+  "https://www.hotukdeals.com/deals/cyberpunk-2077-ultimate-edition-xbox-series-xs-xbox-one-5064540",
+  "https://www.mydealz.de/deals/paw-patrol-dinowelt-switch-2-prime-2895178",
+  "https://www.mydealz.de/deals/lidl-smartwares-rauchwarnmelder-2895176",
+  "https://www.mydealz.de/deals/songmics-ergonomischer-burostuhl-obn066bh01-tintenschwarz-netzrucken-verstellbare-kopf-lendenstutze-klappbare-armlehnen-bis-150-kg-2895175",
+  "https://www.mydealz.de/deals/adidas-runfalcon-5-laufschuhe-herrenschuhe-bis-gr-49-13-2895173",
+  "https://www.dealabs.com/bons-plans/ecran-pc-gigabyte-g27q2-20vm0-g27q2bk-1ekr-27-qhd-200hz-ips-super-speed-1ms-freesync-premium-g-sync-3485607",
+  "https://www.chollometro.com/ofertas/suscripcion-anual-amigo-de-el-pais-regalo-100-euros-tarjeta-el-corte-ingles-2115952",
+  "https://www.chollometro.com/ofertas/monix-fuego-set-3-sartenes-18-22-26-cm-aluminio-forjado-antiadherente-bicapa-sin-pfoa-2115949",
+  "https://www.chollometro.com/ofertas/puma-xmas-sale-66-nuevos-articulos-desde-399-eur-descuentos-de-hasta-el-83-2115951",
+  "https://www.chollometro.com/ofertas/secador-philips-aqua-edition-9000-bhd95610-1400w-con-aqua-senseiq-difusor-y-concentrador-2115950",
+  "https://nl.pepper.com/aanbiedingen/call-of-duty-modern-warfare-4-xbox-series-x-432289",
+  "https://www.hotukdeals.com/deals/applied-nutrition-koreon-style-bbq-chicken-400g-morrisons-walsall-5064549",
+  "https://www.hotukdeals.com/deals/kingdom-come-deliverance-ii-royal-edition-xbox-series-xs-europe-uk-key-5064548",
+  "https://www.hotukdeals.com/deals/philips-oneblade-original-360-blade-heads-compatible-with-all-oneblade-and-pro-electric-shaver-trimmers-original-from-philips-5064547",
+  "https://www.hotukdeals.com/deals/yaheetech-set-of-2-ergonomic-mid-back-office-chairs-adjustable-swivel-desk-chairs-with-lumbar-support-5064546",
+  "https://www.hotukdeals.com/deals/apple-tv-weekly-movie-sale-list-14th-december-2026-5064545"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797239722.8606706,
-  "ebay": 1797240766.4524362
+  "geizhals": 1797241693.158912,
+  "ebay": 1797241693.158912
  },
  "ebay_seen": {
   "187110721591": 139.1,
