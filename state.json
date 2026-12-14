@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/10-auf-alle-weiterbildungen-von-the-wachstum-bis-3101-2894910",
-  "https://www.mydealz.de/deals/schott-nyc-lc1259-b3-lammfell-fliegerjacke-echtleder-shearling-in-braun-oder-schwarz-fur-355eur-pvg-ab-539eur-3xl-und-andere-grossen-2894909",
-  "https://www.dealabs.com/bons-plans/pack-enceinte-sans-fil-bluetooth-marshall-acton-iii-casque-supra-auriculaire-sans-fil-marshall-major-v-3485282",
-  "https://www.dealabs.com/bons-plans/billet-de-train-ouigo-grande-vitesse-de-paris-vers-aix-en-provence-tgv-des-16eur-plusieurs-dates-ex-6-janvier-2027-3485279",
-  "https://www.dealabs.com/bons-plans/films-4k-jurassic-world-coffret-7-films-dolby-vision-dolby-atmos-apple-tv-dematerialise-3485280",
-  "https://www.chollometro.com/ofertas/nintendo-switch-mario-vs-donkey-kong-2115309",
-  "https://www.chollometro.com/ofertas/hisense-75u7s-pro-miniled-smart-tv-75-pulgadas-hi-qled-modo-juego-165-hz-2115308",
-  "https://www.chollometro.com/ofertas/ps5-dune-awakening-2115305",
-  "https://www.chollometro.com/ofertas/garmin-vivoactive-5-smartwatch-con-gps-2115304",
-  "https://www.chollometro.com/ofertas/auriculares-conduccion-de-aire-baseus-bowie-mc1-pro-open-ear-hasta-40-h-autonomia-llamadas-4-mic-enc-audio-hi-res-ldac-res-ip67-2115303",
-  "https://www.chollometro.com/ofertas/rayman-legends-retold-switch-2-2115302",
-  "https://www.hotukdeals.com/deals/lego-batman-legacy-of-the-dark-knight-deluxe-edition-pc-steam-instant-delivery-5064148",
-  "https://www.hotukdeals.com/deals/wiha-softfinish-341k5-nut-driver-set-5-piece-5064147",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-tracksuit-bottoms-size-xs-cream-size-xxl-ps505-light-grey-ps633-5064146",
   "https://www.mydealz.de/deals/itchio-its-not-human-pc-kostenlos-statt-2-survival-horror-im-vhs-stil-445-sterne-2894913",
   "https://www.mydealz.de/deals/wilfa-probaker-v2-km1bs-70-wilfa-stabmixer-prostick-im4b-1000fp-wilfa-kuchenwaage-base-ks4s-5-2894912",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/sharkninja-20-kortingsvoucher-ook-geldig-op-de-sale-ing-rentepunten-432280",
   "https://www.hotukdeals.com/deals/autumn-teddy-bear-reversible-duvet-set-single-double-ps550-and-king-ps650-free-cc-5064528",
   "https://www.hotukdeals.com/deals/return-flights-liverpool-to-budapest-23-30-jan-2027-7-nights-non-stop-ryanair-5064527",
-  "https://www.hotukdeals.com/deals/apple-macbook-air-m5-2026-13-inch-with-10-core-cpu-and-8-core-gpu-16gb-unified-memory-512gb-ssd-midnightstarlightsky-blue-wcode-5064525"
+  "https://www.hotukdeals.com/deals/apple-macbook-air-m5-2026-13-inch-with-10-core-cpu-and-8-core-gpu-16gb-unified-memory-512gb-ssd-midnightstarlightsky-blue-wcode-5064525",
+  "https://www.dealabs.com/bons-plans/call-of-duty-modern-warfare-4-ps5-3485599",
+  "https://www.dealabs.com/bons-plans/pack-de-3-ventilateurs-corsair-rs120-r-argb-120-mm-pwm-blanc-ou-noir-flux-inverse-3485598",
+  "https://www.dealabs.com/bons-plans/souris-sans-fil-rechargeable-asus-proart-md300-3485595",
+  "https://www.chollometro.com/ofertas/philips-oneblade-intimate-recorta-y-afeita-con-mayor-proteccion-de-la-piel-modelo-qp193034-2115927",
+  "https://www.chollometro.com/ofertas/mega-recopilacion-productos-reacondicionados-amazon-2115925",
+  "https://www.chollometro.com/ofertas/blink-outdoor-4-camara-de-seguridad-inteligente-hd-sin-cables-2115923",
+  "https://www.chollometro.com/ofertas/chaqueta-hibrida-superdry-hooded-storm-hybrid-tallas-s-a-xxl-2115922",
+  "https://www.chollometro.com/ofertas/scalextric-vehiculo-de-carreras-advance-coche-slot-escala-132-audi-rs3-lms-tcr-z-soutar-the-bend-24-2115920",
+  "https://www.hotukdeals.com/deals/resident-evil-requiem-xbox-series-xs-wcode-5064533",
+  "https://www.hotukdeals.com/deals/final-fantasy-vii-rebirth-deluxe-edition-xbox-series-sx-5064532",
+  "https://www.hotukdeals.com/deals/mcvities-seriously-chocolatey-digestives-250g-at-co-op-edgeley-stockport-in-store-5064531",
+  "https://www.hotukdeals.com/deals/cunard-solo-miami-to-southampton-7th-jan-12-nights-ps749-inside-ps824-balcony-5064530",
+  "https://www.hotukdeals.com/deals/under-armour-mens-ua-blitzing-baseball-cap-greyblack-size-xl-xxl-5064529"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797239722.8606706,
-  "ebay": 1797239722.8606706
+  "ebay": 1797240766.4524362
  },
  "ebay_seen": {
   "187110721591": 139.1,
