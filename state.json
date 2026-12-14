@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T23:01:07+00:00"
+   "checked": "2026-12-14T23:34:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T23:00:47+00:00"
+   "checked": "2026-12-14T23:35:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T23:00:29+00:00"
+   "checked": "2026-12-14T23:33:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T23:01:49+00:00"
+   "checked": "2026-12-14T23:34:34+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-14T23:01:21+00:00"
+   "checked": "2026-12-14T23:33:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T23:01:38+00:00"
+   "checked": "2026-12-14T23:34:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-14T23:02:00+00:00"
+   "checked": "2026-12-14T23:34:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/1500-led-indoor-outdoor-very-warm-white-compact-string-christmas-lights-272lf-collection-free-5064834",
-  "https://www.mydealz.de/deals/play-doh-back-to-school-5er-pack-knete-5-farben-425-g-amazon-prime-2895399",
-  "https://www.mydealz.de/deals/lego-icons-der-herr-der-ringe-minas-tirith-11377-2895398",
-  "https://www.preisjaeger.at/deals/jamara-rc-traktor-lindner-geotrac-mit-frontlader-mit-licht-und-sound-bei-otto-374418",
-  "https://www.dealabs.com/bons-plans/romancing-saga-3-destinies-united-nintendo-switch-2-3485821",
-  "https://www.chollometro.com/ofertas/cama-elastica-redonda-240-cm-con-red-de-proteccion-corength-por-14999-eur-en-decathlon-2116416",
-  "https://www.chollometro.com/ofertas/martin-millers-gin-pack-edicion-especial-ginebra-botella-700ml-reloj-ooto-by-andres-velencoso-2116415",
-  "https://www.chollometro.com/ofertas/raqueta-de-tenis-wilson-six-lv-por-8299-eur-en-amazon-2116414",
-  "https://www.chollometro.com/ofertas/starbites-deluxe-edition-ps5-2116413",
-  "https://www.mydealz.de/deals/lidl-ridder-rollator-2895402",
   "https://www.mydealz.de/deals/6-paar-adidas-cushioned-crew-socken-31-51-primeottoup-2895401",
   "https://www.mydealz.de/deals/mckinley-skeena-iii-fleecejacke-mit-stehkragen-kinnschutz-und-3-reissverschlusstaschen-in-gr-s-4xl-fur-1299-eurvsk-2895400",
   "https://www.preisjaeger.at/deals/apple-iphone-18-pro-1-tb-bei-ibood-374440",
@@ -1558,7 +1548,17 @@
   "https://www.mydealz.de/deals/amazon-prime-video-apple-tv-anora-in-uhd4k-als-kaufstream-2895652",
   "https://www.mydealz.de/deals/coca-cola-zero-fanta-mezzo-mix-usw-gratis-testen-vorankundigung-vom-01012027-bis-14022027-1500-teilnahmen-am-tag-flasche-dose-4free-2895644",
   "https://www.mydealz.de/deals/pokemon-center-flinke-fauste-booster-bundle-vorbestellung-2895650",
-  "https://www.chollometro.com/ofertas/marvel-maximum-collection-xsx-2117074"
+  "https://www.chollometro.com/ofertas/marvel-maximum-collection-xsx-2117074",
+  "https://www.mydealz.de/deals/rewe-lieferservice-abholservice-shoop-bis-zu-6-cashback-und-10eur-shoop-gutschein-auch-fur-bestandskunden-ab-100eur-2895657",
+  "https://www.dealabs.com/bons-plans/pantalon-cargo-resistant-steppe-500-noir-divers-coloris-plusieurs-tailles-disponibles-3486142",
+  "https://www.dealabs.com/bons-plans/europa-universalis-v-sur-pc-dematerialise-steam-3486141",
+  "https://www.chollometro.com/ofertas/consigue-10-eur-de-descuento-extra-en-compras-superiores-a-99-eur-en-aliexpress-2117079",
+  "https://www.chollometro.com/ofertas/marvel-villainous-infinite-power-2117077",
+  "https://www.chollometro.com/ofertas/ubisoft-assassins-creed-valhalla-playstation-4-2117076",
+  "https://www.chollometro.com/ofertas/oral-b-io-2-cepillos-de-dientes-electricos-negros-pack-de-2-2117075",
+  "https://nl.pepper.com/aanbiedingen/lg-55qned82a3b-4k-smart-tv-2025-432405",
+  "https://www.hotukdeals.com/deals/lumix-s1iie-24-60-f28-5065217",
+  "https://www.hotukdeals.com/deals/2-x-ring-floodlight-cam-wired-pro-outdoor-security-camera-with-2k-video-with-ring-vision-3d-motion-detection-5065216"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797289215.1759942,
-  "ebay": 1797290267.6303895
+  "geizhals": 1797291192.9461973,
+  "ebay": 1797291192.9461973
  },
  "ebay_seen": {
   "187110721591": 139.1,
