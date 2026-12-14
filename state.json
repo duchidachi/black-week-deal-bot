@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T04:19:38+00:00"
+   "checked": "2026-12-14T04:52:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T04:18:36+00:00"
+   "checked": "2026-12-14T04:52:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T04:19:08+00:00"
+   "checked": "2026-12-14T04:51:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T04:18:55+00:00"
+   "checked": "2026-12-14T04:52:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-14T04:19:51+00:00"
+   "checked": "2026-12-14T04:51:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T04:20:09+00:00"
+   "checked": "2026-12-14T04:52:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T04:19:25+00:00"
+   "checked": "2026-12-14T04:51:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pepsi-max-lime-125l-19p-farmfoods-5063952",
-  "https://www.hotukdeals.com/deals/spyro-reignited-trilogy-nintendo-switch-5063951",
-  "https://www.hotukdeals.com/deals/tomb-raider-legacy-of-atlantis-deluxe-edition-ps5xbox-preorder-5063949",
   "https://www.mydealz.de/deals/tp-link-tapo-tc72-2k-wlan-kamera-bei-lidl-fur-2799-eur-statt-4999-eur-uvp-2894791",
   "https://www.dealabs.com/bons-plans/barre-de-son-lg-sc9s-dolby-atmos-313-caisson-sans-fil-3485144",
   "https://www.hotukdeals.com/deals/george-home-white-17l-microwave-asda-pill-newport-5063958",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/sodastream-ultimate-multi-drink-3485453",
   "https://nl.pepper.com/aanbiedingen/ikea-sale-tijdelijke-aanbiedingen-432242",
   "https://www.hotukdeals.com/deals/uno-card-game-ps490-liars-uno-card-game-ps560-show-em-no-mercy-card-game-ps560-w-code-free-cc-5064336",
-  "https://www.hotukdeals.com/deals/a-good-condenser-dryer-10kg-5064337"
+  "https://www.hotukdeals.com/deals/a-good-condenser-dryer-10kg-5064337",
+  "https://www.mydealz.de/deals/top-gun-1986-top-gun-maverick-2-filme-als-set-4k-hdr-digital-tom-cruise-at-amazon-video-2895029",
+  "https://www.mydealz.de/deals/die-unfassbaren-3-now-you-see-me-2025-hd-digital-at-apple-tv-amazon-videoweihnachtskalender-tag-14-2895028",
+  "https://www.hotukdeals.com/deals/titan-ttb774vac-1300w-16ltr-wet-dry-vacuum-220-240v-new-2-yr-guarantee-refurb-version-ps2553-w-code-5064338"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797221886.8078856,
-  "ebay": 1797222943.5536773
+  "geizhals": 1797223867.799658,
+  "ebay": 1797223867.799658
  },
  "ebay_seen": {
   "187110721591": 139.1,
