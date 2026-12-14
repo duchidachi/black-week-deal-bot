@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T01:34:19+00:00"
+   "checked": "2026-12-14T02:07:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T01:33:42+00:00"
+   "checked": "2026-12-14T02:07:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T01:33:15+00:00"
+   "checked": "2026-12-14T02:07:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T01:34:35+00:00"
+   "checked": "2026-12-14T02:06:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-14T01:34:00+00:00"
+   "checked": "2026-12-14T02:07:42+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T01:35:03+00:00"
+   "checked": "2026-12-14T02:08:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T01:34:46+00:00"
+   "checked": "2026-12-14T02:06:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/lego-city-airport-fire-engine-60499-691-pieces-5063933",
-  "https://www.dealabs.com/bons-plans/lave-linge-frontal-cecotec-9kg-bolero-dresscode-9970-direct-drive-steel-classe-energetique-a-3485129",
-  "https://www.dealabs.com/bons-plans/chapon-a-la-piece-3485121",
-  "https://www.hotukdeals.com/deals/melissa-doug-sort-stock-select-wooden-vending-machine-play-set-learning-toy-for-kids-age-3-5063937",
-  "https://www.mydealz.de/deals/ps-plus-extra-essential-premium-playstation-abo-35-rabatt-fur-12-monate-2894779",
   "https://www.mydealz.de/deals/lego-city-60485-hot-rod-spielzeug-mit-minifigur-fur-kinder-5-jahren-at-thalia-kultklub-2894777",
   "https://www.mydealz.de/deals/100-euro-google-play-guthaben-um-90-euro-de-account-2894776",
   "https://www.mydealz.de/deals/prime-tp-link-tl-sg108-8-port-gigabit-switch-mit-lufterlosem-metallgehause-2894775",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/kneipp-wirkduschepflegedusche-sammeldeal-gute-nacht-kleine-auszeit-lieblingsmensch-je-209eur-du-bist-wunderbar-goodbye-stress-198-2895015",
   "https://www.mydealz.de/deals/shaun-of-the-dead-399eur-hd-digital-apple-tv-2895014",
   "https://www.hotukdeals.com/deals/amazon-echo-dot-newest-gen-compact-smart-speaker-with-brilliant-sound-and-smart-home-hub-graphite-with-alexa-early-access-5064320",
-  "https://www.hotukdeals.com/deals/amazon-echo-dot-max-newest-gen-bluetooth-speaker-with-room-filling-sound-and-built-in-smart-home-hub-graphite-with-alexa-early-access-5064319"
+  "https://www.hotukdeals.com/deals/amazon-echo-dot-max-newest-gen-bluetooth-speaker-with-room-filling-sound-and-built-in-smart-home-hub-graphite-with-alexa-early-access-5064319",
+  "https://www.dealabs.com/bons-plans/montre-gps-amazfit-balance-3-stainless-steel-3485421",
+  "https://www.dealabs.com/bons-plans/foie-gras-entier-de-canard-au-sauternes-maison-montfort-300g-3485420",
+  "https://nl.pepper.com/aanbiedingen/lg-24ba850-b-1080p-100hz-ips-usb-c-ingebouwde-webcam-432203",
+  "https://www.hotukdeals.com/deals/ugreen-hard-drive-enclosure-sata-to-usb-30-caddy-for-2535-inch-hdd-ssd-supports-up-to-32tb-hard-drives-5064322",
+  "https://www.hotukdeals.com/deals/niofind-mens-trainer-socks-cotton-ankle-socks-for-men-women-breathable-sports-sock-for-running-walking-gym-multipack-6-pairs-9-11-5064321"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797211977.1234076,
-  "ebay": 1797213031.4610233
+  "geizhals": 1797213959.572697,
+  "ebay": 1797213959.572697
  },
  "ebay_seen": {
   "187110721591": 139.1,
