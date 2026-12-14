@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T05:58:02+00:00"
+   "checked": "2026-12-14T06:30:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T05:58:57+00:00"
+   "checked": "2026-12-14T06:30:59+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T05:59:09+00:00"
+   "checked": "2026-12-14T06:32:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T05:57:43+00:00"
+   "checked": "2026-12-14T06:31:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.67,
-   "checked": "2026-12-14T05:57:28+00:00"
+   "last": 506.76,
+   "checked": "2026-12-14T06:31:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T05:58:40+00:00"
+   "checked": "2026-12-14T06:32:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T05:59:25+00:00"
+   "checked": "2026-12-14T06:31:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/dw40-a-399-les-200ml-3485193",
-  "https://www.chollometro.com/ofertas/invicta-pro-diver-stainless-steel-quartz-watch-reloj-37mm-2114874",
-  "https://www.chollometro.com/ofertas/villeroy-boch-vivo-group-voice-basic-cuberteria-de-30-piezas-para-6-personas-apto-para-lavavajillas-set-cubiertos-acero-inoxidable-2114872",
-  "https://www.chollometro.com/ofertas/swarovski-sublima-coleccion-octagon-cut-acabado-oro-18k-2114871",
-  "https://www.chollometro.com/ofertas/ventilador-arctic-p12-pro-pwm-pst-low-noise-120mm-2114870",
-  "https://www.hotukdeals.com/deals/adidas-sweat-set-infant-size-0-18months-free-delivery-with-adiclub-5064034",
-  "https://www.hotukdeals.com/deals/12-monkeys-complete-series-blu-ray-wcode-5064033",
-  "https://www.mydealz.de/deals/lokal-hannover-bratwurst-glockle-feiert-80-jahriges-bratwurst-199eur-currywurst-mit-pommes-399eur-gluhwein-199eur-bis-3112027-2894831",
-  "https://www.mydealz.de/deals/lego-editions-ayrton-senna-helm-43024-fur-4999-euro-joybuy-2894830",
-  "https://www.dealabs.com/bons-plans/10-des-60-euros-dachat-sur-le-site-king-jouet-3485203",
-  "https://www.dealabs.com/bons-plans/15-de-remise-sur-les-cartes-cadeaux-uber-et-uber-eats-212525-25530-42550-85100-3485199",
-  "https://www.dealabs.com/bons-plans/lampadaire-connecte-govee-tree-rgbic-3-lampes-orientables-compatible-alexa-google-assistant-et-matter-3485202",
-  "https://www.dealabs.com/bons-plans/montre-connectee-apple-watch-series-11-gps-cellular-46-mm-3485201",
   "https://www.dealabs.com/bons-plans/siege-pivotant-dyvlinge-3485194",
   "https://www.dealabs.com/bons-plans/rubiks-cube-3x3-classique-sans-autocollants-3485192",
   "https://www.dealabs.com/bons-plans/tacos-offerts-pour-linauguration-chamas-tacos-a-clichy-le-16-decembre-3485200",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/the-twilight-zone-hd-seasons-1235-available-each-season-to-buy-prime-video-5064360",
   "https://www.hotukdeals.com/deals/nivea-men-black-white-original-anti-perspirant-roll-on-50ml-72hr-anti-sweat-roll-on-wvoucher-ss-ps119-ps111-5064359",
   "https://www.hotukdeals.com/deals/bgs-8451-hook-set-4-pcs-straight-piercing-hook-90-angled-round-hook-double-angled-5064358",
-  "https://www.hotukdeals.com/deals/workpro-folding-utility-knife-aluminium-box-cutter-includes-10-sk5-blades-5064357"
+  "https://www.hotukdeals.com/deals/workpro-folding-utility-knife-aluminium-box-cutter-includes-10-sk5-blades-5064357",
+  "https://www.mydealz.de/deals/amazon-govee-outdoor-neon-led-strip-10m-h61a8-rgbic-ip67-matter-alexa-google-assistant-fur-11999eur-pvg-14999eur-2895067",
+  "https://www.mydealz.de/deals/tchibo-der-profi-elektrische-kaffeemuhle-mit-integrierter-waage-edelstahl-kegelmahlwerk-26-mahlgradstufen-400-g-bohnenbehalter-2895066",
+  "https://www.dealabs.com/bons-plans/barre-de-son-intelligente-bose-ultra-dolby-atmos-et-alexa-noir-3485479",
+  "https://www.dealabs.com/bons-plans/selection-montre-connectee-withings-scanwatch-nova-ex-montre-connectee-scanwatch-nova-42-mm-bleu-3485478",
+  "https://www.chollometro.com/ofertas/ugg-bota-de-mujer-de-piel-essential-short-2115682",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-polo-de-manga-corta-hombre-1985-slim-fit-tallas-xs-m-l-xxl-2115679",
+  "https://www.chollometro.com/ofertas/playmobil-vespa-vespa-80o-aniversario-estilo-original-2115677",
+  "https://www.chollometro.com/ofertas/aspirador-dreame-z30-2115676",
+  "https://www.chollometro.com/ofertas/mouse-pi-for-hire-switch-2-2115675",
+  "https://www.chollometro.com/ofertas/octopath-traveler-0-nintendo-switch-2115674",
+  "https://www.hotukdeals.com/deals/200-warm-white-led-string-lights-with-timer-function-green-cable-free-cc-5064363",
+  "https://www.hotukdeals.com/deals/reolink-wired-video-doorbell-2k-5mp-smart-doorbell-camera-with-chime-5064362",
+  "https://www.hotukdeals.com/deals/spend-ps14-on-asda-fish-products-get-ps310-back-in-your-cash-pot-tcs-apply-5064361"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797227828.6678407,
-  "ebay": 1797228890.995067
+  "geizhals": 1797229817.6834168,
+  "ebay": 1797229817.6834168
  },
  "ebay_seen": {
   "187110721591": 139.1,
