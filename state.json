@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lincplus-lincstation-s1-6-bay-nas-8-gb-ram-128-gb-rom-bis-zu-112-tb-festplattenlos-2895404",
-  "https://www.mydealz.de/deals/dell-optiplex-3070-micro-mff-core-i3-9100t-310-ghz-8gb-128gb-win11-refurbished-hervorragend-2895403",
-  "https://www.dealabs.com/bons-plans/resident-evil-requiem-xbox-series-sx-dematerialise-cle-europe-3485832",
-  "https://www.dealabs.com/bons-plans/tomb-raider-iv-v-vi-remastered-sur-ps5-3485831",
-  "https://www.dealabs.com/bons-plans/creatine-monohydrate-en-poudre-634g-3485830",
-  "https://www.dealabs.com/bons-plans/voiture-electrique-omoda-5-ev-premium-211cv-609kwh-3485823",
-  "https://www.chollometro.com/ofertas/auriculares-corsair-hs65-wireless-71-2116434",
-  "https://www.chollometro.com/ofertas/juego-de-mesa-cartaventuras-2116431",
-  "https://www.chollometro.com/ofertas/bandolera-calvin-klein-ck-top-handle-crossbody-mujer-por-3460-eur-en-amazon-2116430",
   "https://www.chollometro.com/ofertas/keyroad-pack-de-10-boligrafos-soft-jet-07-mm-2116428",
   "https://www.chollometro.com/ofertas/monitor-gaming-lenovo-legion-24-10-238-full-hd-240-hz-ips-05-ms-por-9008-eur-en-amazon-2116427",
   "https://www.chollometro.com/ofertas/philips-recortadora-all-in-one-series-5000-mg594115-11-en-1-por-3465-eur-en-aliexpress-2116426",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/tekken-7-standard-edition-2117095",
   "https://www.chollometro.com/ofertas/carioca-joy-estuche-50-rotuladores-punta-fina-superlavables-2117094",
   "https://www.chollometro.com/ofertas/nintendo-switch-grand-theft-auto-the-trilogy-the-definitive-edition-2117092",
-  "https://www.hotukdeals.com/deals/ring-floodlight-cam-plus-black-product-code-93126-collection-free-from-local-store-5065219"
+  "https://www.hotukdeals.com/deals/ring-floodlight-cam-plus-black-product-code-93126-collection-free-from-local-store-5065219",
+  "https://www.mydealz.de/deals/drivermax-18-jahreslizenz-kostenlos-2895653",
+  "https://www.mydealz.de/deals/more-nutrition-milkshake-bundle-4x360g-vanilla-ice-cream-1971eurkg-2895661",
+  "https://www.dealabs.com/bons-plans/magic-star-trek-display-30-boosters-fr-jcc-3486146",
+  "https://www.chollometro.com/ofertas/bizak-fizzy-pets-tako-mascota-interactiva-2117108",
+  "https://www.chollometro.com/ofertas/jbl-live-beam-4-auriculares-true-wireless-con-cancelacion-de-ruido-2117106",
+  "https://www.chollometro.com/ofertas/ps5-black-myth-wukong-2117102",
+  "https://www.chollometro.com/ofertas/pack-estandar-dji-osmo-action-5-pro-camara-de-accion-4k-para-uso-diario-2117101",
+  "https://www.chollometro.com/ofertas/gillettelabs-maquinilla-de-afeitar-hombre-con-5-cuchillas-de-recambio-estuche-de-viaje-y-colgador-de-pared-2117098",
+  "https://nl.pepper.com/aanbiedingen/philips-b35-led-vlamvormig-lampen-e14-fitting-set-van-6-wit-energieklasse-f-at-amazonnl-432407"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797291192.9461973,
-  "ebay": 1797291192.9461973
+  "ebay": 1797292242.5651011
  },
  "ebay_seen": {
   "187110721591": 139.1,
