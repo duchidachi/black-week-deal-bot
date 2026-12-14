@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-14T02:41:17+00:00"
+   "checked": "2026-12-14T03:13:18+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-14T02:39:33+00:00"
+   "checked": "2026-12-14T03:13:29+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-14T02:40:09+00:00"
+   "checked": "2026-12-14T03:12:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-14T02:41:28+00:00"
+   "checked": "2026-12-14T03:12:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.67,
-   "checked": "2026-12-14T02:40:38+00:00"
+   "checked": "2026-12-14T03:14:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-14T02:40:21+00:00"
+   "checked": "2026-12-14T03:12:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 516.99,
-   "checked": "2026-12-14T02:39:48+00:00"
+   "checked": "2026-12-14T03:13:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-light-blue-jeans-size-29w-34l-5063946",
   "https://www.mydealz.de/deals/15-rabatt-auf-sky-wow-gutscheincodes-uber-benefitbuddy-app-2894787",
   "https://www.mydealz.de/deals/jbl-quantum-910p-console-wireless-gaming-headset-aktives-anc-bis-zu-39-std-akku-24-ghz-funk-bluetooth-ps5pcswitch-vsk-frei-2894786",
   "https://www.mydealz.de/deals/zaubertopf-club-weihnachts-buchpaket-2894785",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/carmex-lip-balm-set-pack-of-4-marshmallow-vanilla-candy-cane-sugar-plum-24h-hydration-ps630-ss-5064329",
   "https://www.preisjaeger.at/deals/xbox-series-x-1tb-schwarz-374381",
   "https://www.dealabs.com/bons-plans/flexispot-ergox-ergonomic-office-chair-3485443",
-  "https://www.dealabs.com/bons-plans/diffusion-gratuite-pour-tous-des-2-matchs-du-nba-paris-game-2027-3485442"
+  "https://www.dealabs.com/bons-plans/diffusion-gratuite-pour-tous-des-2-matchs-du-nba-paris-game-2027-3485442",
+  "https://www.dealabs.com/bons-plans/selection-de-blu-ray-4k-en-promotion-a-1127eur-et-1147eur-ex-blade-runner-2049-3485444"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797215952.5110457,
-  "ebay": 1797217011.9730465
+  "geizhals": 1797217939.2618856,
+  "ebay": 1797217939.2618856
  },
  "ebay_seen": {
   "187110721591": 139.1,
