@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T19:26:04+00:00"
+   "checked": "2026-12-15T19:57:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T19:24:43+00:00"
+   "checked": "2026-12-15T19:58:14+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T19:25:12+00:00"
+   "checked": "2026-12-15T19:57:32+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-15T19:24:54+00:00"
+   "checked": "2026-12-15T19:59:02+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-15T19:24:24+00:00"
+   "checked": "2026-12-15T19:58:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T19:24:05+00:00"
+   "checked": "2026-12-15T19:57:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-15T19:25:47+00:00"
+   "checked": "2026-12-15T19:57:22+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/cupones/tennis-point-15-extra-con-xmas15-5-adicional-acumulable-2117812",
-  "https://www.chollometro.com/ofertas/yaheetech-silla-de-oficina-ergonomica-con-soporte-lumbar-blanco-gris-2117808",
-  "https://www.chollometro.com/ofertas/chaqueta-carhartt-detroit-relaxed-fit-negra-varias-tallas-2117806",
-  "https://www.chollometro.com/ofertas/lg-mh6535gdh-microondas-smart-inverter-con-grill-2-en-1-25-l-1000w-2117804",
-  "https://www.chollometro.com/ofertas/almohada-de-lactancia-momcozy-maxsupport-2117809",
-  "https://www.chollometro.com/ofertas/bevigor-pilas-recargables-aa-ni-mh-8-unidades-de-pilas-aa-con-cargador-de-8-posiciones-para-carga-rapida-2117802",
-  "https://www.hotukdeals.com/deals/raw-jumbo-black-tiger-prawns-per-kg-raw-headless-black-tiger-prawns-ps1250-kg-jumbo-black-tiger-prawns-ps16-per-kg-instore-tamworth-5065609",
-  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-xbox-series-xs-xbox-live-key-global-with-code-sold-by-lordofstroms-5065608",
-  "https://www.mydealz.de/deals/philips-senseo-maestro-csa26010-kaffeepadmaschine-weiss-12-l-wassertank-coffee-boost-intense-plus-prime-2895928",
-  "https://www.mydealz.de/deals/wiltec-schmutzwasserpumpe-7000-lh-400-w-75-m-forderhohe-mit-schwimmerschalter-fur-fremdkorper-bis-o-5-mm-ipx8-10-m-kabel-2895927",
-  "https://www.chollometro.com/ofertas/mattel-games-uno-show-em-no-mercy-juego-de-cartas-7-2117818",
-  "https://www.chollometro.com/ofertas/bicicleta-sin-pedales-infantil-de-equilibrio-varios-personajes-regalo-mini-pelota-2117814",
-  "https://www.chollometro.com/ofertas/samsung-tv-75-pulgadas-crystal-uhd-u8075h-4k-smart-tv-con-vision-ai-companion-processor-dynamic-sound-pack-tv-plus-cine-y-series-2026-2117816",
-  "https://nl.pepper.com/aanbiedingen/inventum-luchtontvochtiger-16-l-lo161w-432480",
-  "https://nl.pepper.com/aanbiedingen/calvin-klein-jeans-heren-broek-slim-taper-432479",
-  "https://www.hotukdeals.com/deals/kinder-16-milk-and-hazelnut-schoko-bons-100g-online-instore-5065615",
-  "https://www.hotukdeals.com/deals/morrisons-the-best-crisps-125g-12-varieties-included-5065613",
-  "https://www.hotukdeals.com/deals/2-x-masterplug-fast-usb-charging-plug-with-single-type-c-charging-port-20w-white-with-discount-at-checkout-amazon-haul-5065612",
   "https://www.hotukdeals.com/deals/monopoly-junior-board-game-2026-edition-2-games-in-1-for-younger-kids-5065611",
   "https://www.hotukdeals.com/deals/free-floradix-neuro-balance-5065610",
   "https://www.mydealz.de/deals/marke-poco-pad-m1-121-tablet-8gb256gb-120hz-snapdragon-7s-gen-4-12000mah-33w-laden-2895930",
@@ -1558,7 +1540,25 @@
   "https://www.chollometro.com/ofertas/sillin-selle-san-marco-aspide-full-fit-dynamic-wide-negro-2118514",
   "https://www.hotukdeals.com/deals/1800-silver-tequila-38-abv-70cl-5065999",
   "https://www.hotukdeals.com/deals/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction-ps5-pre-order-5065998",
-  "https://www.hotukdeals.com/deals/mattel-dc-superman-12-inch-action-figure-7-points-of-articulation-5065997"
+  "https://www.hotukdeals.com/deals/mattel-dc-superman-12-inch-action-figure-7-points-of-articulation-5065997",
+  "https://www.mydealz.de/deals/parkside-handleuchte-led-pwlf-2200-c1-onoffline-bei-lidl-2896166",
+  "https://www.dealabs.com/bons-plans/afnan-9-pm-100ml-3486790",
+  "https://www.dealabs.com/bons-plans/combinaison-moto-alpinestars-gp-plus-v4-1pc-plusieurs-tailles-disponibles-3486787",
+  "https://www.chollometro.com/ofertas/raclette-gourmet-tristar-400-w-a-partir-del-1612-2118536",
+  "https://www.chollometro.com/ofertas/quiksilver-cartera-hombre-2118537",
+  "https://www.chollometro.com/ofertas/27m-9ft-guirnalda-navidad-guirnaldas-navidenas-con-luces-y-220-puntas-de-ramas-con-30-led-luces-para-escaleras-chimenea-puerta-2118535",
+  "https://www.chollometro.com/ofertas/beurer-bc-28-tensiometro-de-muneca-con-deteccion-de-arritmias-medicion-totalmente-automatica-de-la-tension-arterial-y-el-pulso-2118533",
+  "https://www.chollometro.com/ofertas/nintendo-switch-team-sonic-racing-codigo-en-la-caja-2118534",
+  "https://www.chollometro.com/ofertas/muestra-gratis-del-nuevo-perfume-emporio-armani-power-of-you-el-corte-ingles-2118532",
+  "https://www.chollometro.com/ofertas/inibsa-pack-2-geles-dermatologicos-1l-champu-200ml-hidratacion-familiar-2118529",
+  "https://www.chollometro.com/ofertas/hot-wheels-city-transportador-t-rex-y-2-coches-de-metal-camion-se-transforma-en-dinosaurio-con-pista-de-la-serie-de-netflix-a-correr-2118525",
+  "https://www.chollometro.com/ofertas/auriculares-soundcore-space-one-pro-negros-con-anc-hasta-40-h-con-cancelacion-activa-2118523",
+  "https://www.chollometro.com/ofertas/purificador-de-aire-levoit-everestair-70w-con-sensor-pm25-y-control-por-app-2118519",
+  "https://www.chollometro.com/ofertas/cuberteria-jysk-ove-marron-16-piezas-2118517",
+  "https://www.chollometro.com/ofertas/athlyt-par-de-mancuernas-de-neopreno-10-kg-2118515",
+  "https://www.chollometro.com/ofertas/calcetines-kappa-2118513",
+  "https://www.hotukdeals.com/deals/octopath-traveler-ii-pc-key-5066002",
+  "https://www.hotukdeals.com/deals/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction-pre-order-ps5xbox-series-x-nintendo-switch-wcode-5066000"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797362626.4878697,
-  "ebay": 1797363693.5140698
+  "geizhals": 1797364622.5936937,
+  "ebay": 1797364622.5936937
  },
  "ebay_seen": {
   "187110721591": 139.1,
