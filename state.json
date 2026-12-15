@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/teamgroup-vulcana-expo-32gb-2x16gb-ddr5-6000mhz-5065655",
-  "https://www.hotukdeals.com/deals/aliens-fireteam-elite-xbox-series-x-5065654",
-  "https://www.mydealz.de/deals/naturidylle-westallgau-ab-1-un-sontheims-naturhotel-spa-inkl-verwohnpension-nutzung-des-wellnessbereichs-ab-200eur-fur-2-personen-2895954",
-  "https://www.mydealz.de/deals/cb-christ-biss-zu-23-rabatt-2895953",
-  "https://www.mydealz.de/deals/klarstein-dryfy-grand-smart-70l-luftentfeuchter-70-ltag-8-liter-tank-wlan-app-24h-timer-bis-90-m2-2895951",
-  "https://www.mydealz.de/deals/alle-nordmann-tannen-fur-1199eur-at-thomas-philipps-lokal-do-derne-2895950",
-  "https://www.dealabs.com/codes-promo/aniimo-saison-2-code-a-entrer-dans-le-jeu-3486511",
-  "https://www.dealabs.com/bons-plans/isolat-de-proteine-de-soja-20-hsn-2-kg-84-de-proteine-a-1649-eur-3486509",
-  "https://www.dealabs.com/bons-plans/cagoule-de-ski-dhiver-cagoule-moto-polaire-coupe-vent-pour-homme-et-femme-3486510",
-  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-ultimate-gta-6-sur-xbox-series-xs-dematerialise-3486505",
   "https://www.chollometro.com/ofertas/bob-esponja-maletin-de-cuentos-actividades-y-pegatinas-2117875",
   "https://www.chollometro.com/ofertas/prima-mayonesa-receta-tradicional-con-huevos-100-origen-espana-400-ml-cr-2117873",
   "https://www.chollometro.com/ofertas/triciclo-evolutivo-smoby-be-move-confort-3-en-1-rosa-de-10-meses-a-3-anos-2117871",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/mens-leather-rachet-belt-ps850-from-ps1999-various-colours-available-5066050",
   "https://www.hotukdeals.com/deals/strongbow-original-cider-18-x-440ml-5066049",
   "https://www.hotukdeals.com/deals/lindt-lindor-assorted-chocolate-truffles-200g-ps495-5066048",
-  "https://www.hotukdeals.com/deals/tommy-hilfiger-womens-new-danny-leather-belt-5066047"
+  "https://www.hotukdeals.com/deals/tommy-hilfiger-womens-new-danny-leather-belt-5066047",
+  "https://www.mydealz.de/deals/kabeldirekt-8k-10k-hdmi-21-kabel-2m-zertifiziert-48g-flexcore-technik-2896186",
+  "https://www.dealabs.com/bons-plans/chaussures-de-randonnee-homme-salewa-alp-trainer-mid-gore-tex-tige-en-daim-3486834",
+  "https://www.dealabs.com/bons-plans/5eur-le-menu-whopper-ou-veggie-whopper-3486833",
+  "https://www.dealabs.com/bons-plans/jouet-malette-a-outils-3486832",
+  "https://www.chollometro.com/ofertas/stabilo-rotulador-trio-a-z-30-unidad-2118579",
+  "https://www.chollometro.com/ofertas/lego-11375-icons-ferrari-f2004-y-michael-schumacher-modelo-en-kit-coche-de-carreras-de-f1-con-minifigura-y-base-de-exposicion-2118577",
+  "https://www.chollometro.com/ofertas/libros-bebe-juguetes-bebe-2-libros-de-tela-blanco-y-negro-de-alto-contraste-libro-sensorial-de-actividades-2118575",
+  "https://www.chollometro.com/ofertas/amazon-pizarra-blanca-magnetica-con-marco-de-aluminio-120cm-x-90cm-6-imanes-1-borrador-y-2-rotuladores-montaje-en-pared-reaco-como-nuevo-2118576",
+  "https://www.chollometro.com/ofertas/monster-energy-ultra-strawberry-bebida-energetica-sin-azucar-12-x-500-ml-2118578",
+  "https://www.hotukdeals.com/deals/jack-daniels-bonded-5066055"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797366599.8921132,
-  "ebay": 1797366599.8921132
+  "ebay": 1797367639.2013397
  },
  "ebay_seen": {
   "187110721591": 139.1,
