@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ventilador-arctic-p12-slim-pwm-pst-120mm-triple-pack-negro-2116518",
   "https://www.hotukdeals.com/deals/airfix-aircraft-model-building-kits-battle-of-britain-memorial-flight-miniature-craft-kit-172-scale-5064888",
   "https://www.hotukdeals.com/deals/bruno-marc-mens-dress-shoes-monk-strap-slip-on-loafers-5064887",
   "https://www.hotukdeals.com/deals/pro-breeze-20l-dehumidifier-with-max-extraction-laundry-mode-ps108-smart-app-control-version-ps114-wcode-5064886",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/apple-airpods-pro-3-black-week-angebot-bestpreis-2895693",
   "https://www.mydealz.de/deals/lego-editions-fussball-43019-3d-modellbau-mit-interaktivem-miniaturstadion-1498-teile-2895692",
   "https://www.dealabs.com/bons-plans/lego-jurassic-world-77985-les-fossiles-de-dinosaure-le-triceratops-3486179",
-  "https://www.hotukdeals.com/deals/experience-hendrix-the-best-of-jimi-hendrix-vinyl-5065305"
+  "https://www.hotukdeals.com/deals/experience-hendrix-the-best-of-jimi-hendrix-vinyl-5065305",
+  "https://www.dealabs.com/bons-plans/lego-icons-10356-star-trek-uss-enterprise-ncc-1701-d-set-pour-adulte-fonction-separation-2-mini-navettes-3600-pieces-3486180"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797305018.6284971,
-  "ebay": 1797305018.6284971
+  "ebay": 1797306079.5423818
  },
  "ebay_seen": {
   "187110721591": 139.1,
