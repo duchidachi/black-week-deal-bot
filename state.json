@@ -59,22 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-streettalk-zapatos-mujer-2117925",
-  "https://www.chollometro.com/ofertas/google-fitbit-air-pulsera-de-actividad-lavanda-frequencia-cardiaca-e-sono-personalizado-baseado-em-ia-bateria-de-ate-7-dias-2117924",
-  "https://www.chollometro.com/ofertas/shokz-openrun-pro-2-auriculares-conduccion-osea-desde-espana-2117926",
-  "https://www.hotukdeals.com/deals/national-history-museum-pocket-microscope-5065709",
-  "https://www.hotukdeals.com/deals/spyder-wood-jigsaw-blade-set-8-pieces-5065708",
-  "https://www.hotukdeals.com/deals/thlevel-retractable-car-charger-3-in-1-cigarette-lighter-adapter-by-pairier-trading-fba-5065707",
-  "https://www.mydealz.de/deals/naga-earn-zinssatz-auf-26-pa-in-eur-erhoht-keine-obergrenze-2895973",
-  "https://www.mydealz.de/deals/citti-markte-coca-cola-kasten-24x02l-glasflasche-fur-1099eur-auch-fantaspritemezzo-mix-etc-2895972",
-  "https://www.preisjaeger.at/deals/lego-ninjago-kais-sturmreiter-mech-71830-374491",
-  "https://www.preisjaeger.at/deals/ett-solaruhr-armbanduhr-unisex-lederarmband-analog-374490",
-  "https://www.dealabs.com/bons-plans/platine-jvc-3486536",
-  "https://www.dealabs.com/bons-plans/ventirad-thermalright-assassin-king-120-se-blanc-5-caloducs-rgb-vendeur-tiers-3486535",
-  "https://www.dealabs.com/bons-plans/croisiere-dune-heure-en-bateau-mouche-paris-billet-adulte-1290eur-billet-enfant-750eur-3486534",
-  "https://www.dealabs.com/bons-plans/boitier-pc-empire-gaming-atxitx-4-ventilateurs-120-mm-blanc-vendeur-tiers-3486533",
-  "https://www.dealabs.com/bons-plans/neptunia-game-maker-revolution-day-one-edition-nintendo-switch-3486532",
-  "https://www.dealabs.com/bons-plans/restaurants-envies-et-sorsi-bar-au-sofitel-paris-arc-de-triomphe-5-3486526",
   "https://www.chollometro.com/ofertas/nike-acg-nike-acg-pegasus-trail-goretex-zapatillas-de-trail-running-2117933",
   "https://www.chollometro.com/ofertas/playmobil-naruto-itachi-akatsuki-2117931",
   "https://nl.pepper.com/aanbiedingen/cherry-dw-9000-slim-bluetooth-toestenbord-en-muis-set-us-engels-qwerty-voor-eur1999-at-amazon-nl-432492",
@@ -1558,7 +1542,23 @@
   "https://www.chollometro.com/ofertas/aftershokz-openswim-pro-grey-s711-2118643",
   "https://nl.pepper.com/aanbiedingen/kuidvat-kerst-artikelen-22-gratis-432549",
   "https://www.hotukdeals.com/deals/nyx-professional-makeup-smushy-matte-lip-balm-shade-smudge-fudge-8ml-5066097",
-  "https://www.hotukdeals.com/deals/aldi-5p-veg-price-cur-5066096"
+  "https://www.hotukdeals.com/deals/aldi-5p-veg-price-cur-5066096",
+  "https://www.mydealz.de/deals/lokal-netto-ginsheim-gustavsburg-teflon-heissluftfriteuse-ey1458-easy-fry-compaxt-3-liter-2896211",
+  "https://www.mydealz.de/deals/teufel-ikonio-multiroom-boxen-set-2896210",
+  "https://www.mydealz.de/deals/amazon-philips-taa6709-true-wireless-open-ear-sport-kopfhorer-mit-bluetooth-2896209",
+  "https://www.dealabs.com/bons-plans/caberg-duke-evo-casque-modulable-mat-bleu-du-xs-au-xl-3486880",
+  "https://www.chollometro.com/ofertas/nintendo-kirby-and-the-forgotten-land-switch-2-edition-2118654",
+  "https://www.chollometro.com/ofertas/recambios-cepillo-electrico-oral-b-io-gentle-care-negro-pack-8-uds-4000-filamentos-encias-sensibles-2118651",
+  "https://www.chollometro.com/ofertas/blanco-linus-s-512402-griferia-de-cocina-2118652",
+  "https://www.chollometro.com/ofertas/seiko-prospex-monster-save-the-ocean-edicion-especial-2118650",
+  "https://www.chollometro.com/ofertas/mattel-games-uno-show-em-no-mercy-juego-de-cartas-7-2-6-2118648",
+  "https://www.chollometro.com/ofertas/adidas-performance-climacool-xs-a-xl-2118644",
+  "https://www.chollometro.com/ofertas/carillon-de-viento-de-gato-para-exteriores-2118638",
+  "https://www.chollometro.com/ofertas/botella-sherwood-super-mario-780-ml-acero-inoxidable-2118636",
+  "https://www.chollometro.com/ofertas/cesta-ropa-sucia-con-tapa-plegable-3-compartimentos-con-bolsas-extraibles-150l-2118634",
+  "https://www.chollometro.com/ofertas/victrola-automatic-tocadiscos-bluetooth-inalambrico-2118632",
+  "https://www.chollometro.com/ofertas/puma-zapatillas-de-running-pounce-lite-2-unisex-2118628",
+  "https://www.hotukdeals.com/deals/utterly-butterly-lightly-spread-alternative-to-butter-500g-nectar-price-5066098"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797370563.035895,
-  "ebay": 1797370563.035895
+  "ebay": 1797371618.9076736
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2061,7 +2061,8 @@
   "https://www.mydealz.de/deals/trek-madone-sl-7-gen-8-carbon-rennrad-ultegra-di2-carbon-lrs-79kg-modell-2026-2887836",
   "https://www.mydealz.de/deals/elden-ring-tarnished-edition-nintendo-switch-2-gkc-fur-4866eur-amazones-2887770",
   "https://www.mydealz.de/deals/familien-kurzurlaub-in-bayern-2-nachte-mit-halbpension-kinder-bis-6-jahre-reisen-kostenfrei-erhalten-mittagessen-getranke-2881008",
-  "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271"
+  "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271",
+  "https://www.mydealz.de/deals/sika-epoxidharz-bodenbeschichtung-sikafloor-garage-kieselgrau-6kg-prime-2889101"
  ],
  "geizhals": {}
 }
