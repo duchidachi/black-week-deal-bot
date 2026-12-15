@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T02:51:06+00:00"
+   "checked": "2026-12-15T03:25:56+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T02:52:19+00:00"
+   "checked": "2026-12-15T03:25:20+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T02:52:50+00:00"
+   "checked": "2026-12-15T03:24:26+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-15T02:51:52+00:00"
+   "checked": "2026-12-15T03:25:00+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-15T02:51:18+00:00"
+   "checked": "2026-12-15T03:24:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T02:51:35+00:00"
+   "checked": "2026-12-15T03:24:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-15T02:52:38+00:00"
+   "checked": "2026-12-15T03:25:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/google-pixel-11-unlocked-android-smartphone-obsidian-black-256gb-2116524",
   "https://www.chollometro.com/ofertas/reebok-viva-speed-zapatillashombre-2116523",
   "https://www.chollometro.com/ofertas/roland-gopodcast-sistema-integrado-de-podcasting-y-livestreaming-movil-2116522",
   "https://www.chollometro.com/ofertas/adidas-unisex-adulto-tiro-05-litre-bottle-team-greenwhite-one-size-2116521",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/2-liter-healthy-boy-sojasauce-hell-fur-602eur-535eur-moglich-spar-abo-primejoybuy-2895686",
   "https://www.mydealz.de/deals/apple-airpods-pro-3-black-week-angebot-bestpreis-2895689",
   "https://www.hotukdeals.com/deals/kickers-mens-kick-hi-classic-ankle-boots-ps4750-at-amazon-was-ps7799-5065303",
-  "https://www.hotukdeals.com/deals/trixie-leadnwalk-soft-trainer-harness-size-m-l-55-90cm-black-5065302"
+  "https://www.hotukdeals.com/deals/trixie-leadnwalk-soft-trainer-harness-size-m-l-55-90cm-black-5065302",
+  "https://www.mydealz.de/deals/sony-playstation-5-dualsense-controller-schwarzweiss-bestpreis-2895690"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797303050.4768538,
-  "ebay": 1797304096.4231894
+  "geizhals": 1797305018.6284971,
+  "ebay": 1797305018.6284971
  },
  "ebay_seen": {
   "187110721591": 139.1,
