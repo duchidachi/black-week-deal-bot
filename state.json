@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T05:03:32+00:00"
+   "checked": "2026-12-15T05:35:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T05:02:28+00:00"
+   "checked": "2026-12-15T05:36:16+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T05:03:59+00:00"
+   "checked": "2026-12-15T05:35:48+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-15T05:03:44+00:00"
+   "checked": "2026-12-15T05:36:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-15T05:02:45+00:00"
+   "checked": "2026-12-15T05:35:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T05:02:15+00:00"
+   "checked": "2026-12-15T05:36:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-15T05:03:15+00:00"
+   "checked": "2026-12-15T05:36:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/teclado-gaming-lenovo-legion-k310-rgb-negro-gy41n91862-membrana-anti-ghosting-24-teclas-cable-trenzado-18-m-2116537",
-  "https://www.chollometro.com/ofertas/the-glenrothes-12-anos-whisky-single-malt-escoces-70cl-2116536",
-  "https://www.chollometro.com/ofertas/motogp-26-2116535",
   "https://www.chollometro.com/ofertas/evanescence-synthesis-cd-2116533",
   "https://www.chollometro.com/ofertas/playmobil-knights-entrenamiento-de-combate-caballeros-del-dragon-zona-de-entrenamiento-con-canon-dianas-muneco-de-paja-y-armas-2116532",
   "https://nl.pepper.com/aanbiedingen/strife-veteran-edition-steam-432348",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/jouet-lego-city-lambulance-de-secours-aerienne-60465-via-10eur-sur-la-carte-selection-de-magasins-3486188",
   "https://nl.pepper.com/aanbiedingen/takkie-siepie-monopoly-afgeprijsd-432415",
   "https://nl.pepper.com/aanbiedingen/lidl-gratis-lays-gourmet-truffel-432414",
-  "https://www.hotukdeals.com/deals/our-festive-fix-offer-is-now-live-5065309"
+  "https://www.hotukdeals.com/deals/our-festive-fix-offer-is-now-live-5065309",
+  "https://www.mydealz.de/deals/the-bourne-ultimate-collection-5-filme-als-set-4k-hdr-digital-at-amazon-video-2895712",
+  "https://www.mydealz.de/deals/bbva-tagesgeld-425-pa-inkl-girokonto-mit-124eur-bonus-ab-5000eur-anlage-2895711",
+  "https://www.mydealz.de/deals/hellmanns-tomato-ketchup-500-ml-prime-spar-abo-2895709"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797310921.2374082,
-  "ebay": 1797311965.946741
+  "geizhals": 1797312887.66455,
+  "ebay": 1797312887.66455
  },
  "ebay_seen": {
   "187110721591": 139.1,
