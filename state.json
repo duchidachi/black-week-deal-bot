@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T21:36:54+00:00"
+   "checked": "2026-12-15T22:11:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T21:37:11+00:00"
+   "checked": "2026-12-15T22:10:13+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T21:36:22+00:00"
+   "checked": "2026-12-15T22:09:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-15T21:37:39+00:00"
+   "checked": "2026-12-15T22:10:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-15T21:37:58+00:00"
+   "checked": "2026-12-15T22:09:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T21:38:12+00:00"
+   "checked": "2026-12-15T22:11:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-15T21:36:42+00:00"
+   "checked": "2026-12-15T22:10:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/skechers-go-run-consistent-3-zapatillas-hombre-2117928",
-  "https://www.chollometro.com/ofertas/rimmel-london-scandaleyes-reloaded-mascara-de-pestanas-001-black-12-ml-2117943",
-  "https://www.chollometro.com/ofertas/aprendo-en-positivo-cuerpo-humano-2117941",
-  "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
-  "https://www.chollometro.com/ofertas/nneva-promo-6-meses-gratis-de-google-ai-pro-gemini-pro-con-samsung-tambien-codigos-de-descuento-2117935",
-  "https://nl.pepper.com/aanbiedingen/ugreen-aluminum-m2-nvme-10gbps-ssd-behuizing-432493",
-  "https://www.hotukdeals.com/deals/dji-osmo-pocket-4-standard-combo-with-battery-handle-discount-at-checkout-5065714",
-  "https://www.hotukdeals.com/deals/calvin-klein-mens-warmth-buckle-35mm-lv04d7047g-belts-pack-of-1-5065713",
-  "https://www.hotukdeals.com/deals/pepe-jeans-tshirt-size-m-xl-5065712",
-  "https://www.hotukdeals.com/deals/acer-aspire-copilot-pc-amd-ryzen-ai-7-radeon-860m-16gb-ram-512gb-ssd-16-inch-oled-laptop-discount-at-checkout-claim-free-gifts-5065711",
-  "https://www.mydealz.de/deals/nortiv-8-herren-lederstiefel-taktische-stiefel-militarstil-wasserdichte-membran-gummispitze-arch-support-4-farben-gr-39-48-prime-2895984",
-  "https://www.mydealz.de/deals/trigema-troyer-waffeloptik-saphir-2895983",
-  "https://www.mydealz.de/deals/sherlock-mit-bcumberbatch-staffel-12-2895982",
-  "https://www.mydealz.de/deals/metroid-prime-4-beyond-nintendo-switch-2-edition-physisch-amazon-prime-2895980",
   "https://www.dealabs.com/bons-plans/the-duskbloods-nintendo-switch-2-3486550",
   "https://www.dealabs.com/bons-plans/pack-ps5-standard-avec-lecteur-cd-console-playstation-5-2eme-manette-dualsense-icon-blue-3486548",
   "https://www.dealabs.com/bons-plans/pack-ps5-standard-avec-lecteur-cd-console-playstation-5-modele-slim-astro-bot-3486546",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/adidas-camiseta-primera-equipacion-alemania-26-2118657",
   "https://www.chollometro.com/ofertas/auriculares-profesionales-epos-impact-sc-660-usb-con-microfono-con-cancelacion-de-ruido-y-controles-de-llamada-2118655",
   "https://www.hotukdeals.com/deals/jlab-go-party-portable-bluetooth-speaker-10w-rgb-lights-16hr-playtime-ip56-water-resistant-black-wvoucher-sold-jlab-audio-fba-5066105",
-  "https://www.hotukdeals.com/deals/operation-hasbro-game-5066104"
+  "https://www.hotukdeals.com/deals/operation-hasbro-game-5066104",
+  "https://www.mydealz.de/gutscheine/trading-212-gratisaktie-2896219",
+  "https://www.mydealz.de/deals/skechers-slip-ins-mokassinshausschuhe-murette-scofield-warm-gefuttert-relaxed-fit-primeeschuhemodivi-2889437",
+  "https://www.dealabs.com/bons-plans/machine-a-cafe-vertuo-nespresso-krups-next-gris-claire-52-capsules-offertes-3486885",
+  "https://www.dealabs.com/bons-plans/prince-of-persia-les-sables-du-temps-sur-pc-dematerialise-gog-3486890",
+  "https://www.dealabs.com/bons-plans/maillot-adidas-allemagne-exterieur-coupe-du-monde-2026-homme-27eur-via-newsletter-3486889",
+  "https://www.dealabs.com/bons-plans/sac-a-dos-cabine-american-tourister-take2cabin-s-underseater-24-l-25-x-20-x-40-cm-noir-bleu-fonce-ou-jaune-3486887",
+  "https://www.dealabs.com/bons-plans/systeme-de-douche-complet-avec-thermostat-noir-mat-3486886",
+  "https://www.chollometro.com/ofertas/tostadora-krups-control-line-kh442d10-2-ranuras-inox-por-3260-eur-en-amazon-antes-6999-eur-2118666",
+  "https://www.chollometro.com/ofertas/rodillo-de-masaje-portatil-de-doble-pie-2118665",
+  "https://www.chollometro.com/ofertas/nestle-cheerios-cereales-de-avena-300g-2118663",
+  "https://www.hotukdeals.com/deals/free-smartwater-forensic-tool-marking-kits-at-all-wickes-stores-11-12th-january-5066110",
+  "https://www.hotukdeals.com/deals/130g-bags-of-candy-kittens-smittens-the-blueberry-edit-sweets-grimsby-5066108",
+  "https://www.hotukdeals.com/deals/yorkie-raisin-biscuit-24-x-44g-ps917-with-voucher-and-max-s-s-5066107",
+  "https://www.hotukdeals.com/deals/hotel-chocolat-50-off-10-wcode-notably-nutty-chocolate-box-18-piece-serious-dark-fix-box-29-piece-ps1530-bb-dec-26-95p-cc-5066106"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797370563.035895,
-  "ebay": 1797371618.9076736
+  "geizhals": 1797372544.345219,
+  "ebay": 1797372544.345219
  },
  "ebay_seen": {
   "187110721591": 139.1,
