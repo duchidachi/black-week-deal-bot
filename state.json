@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T21:03:27+00:00"
+   "checked": "2026-12-15T21:36:54+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T21:03:54+00:00"
+   "checked": "2026-12-15T21:37:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T21:03:07+00:00"
+   "checked": "2026-12-15T21:36:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-15T21:04:44+00:00"
+   "checked": "2026-12-15T21:37:39+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-15T21:04:12+00:00"
+   "checked": "2026-12-15T21:37:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T21:03:39+00:00"
+   "checked": "2026-12-15T21:38:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-15T21:05:05+00:00"
+   "checked": "2026-12-15T21:36:42+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/crimson-desert-ps5-5065697",
-  "https://www.mydealz.de/deals/everlast-1910-classic-boxhandschuhe-leder-trainingshandschuhe-fur-sandsack-pratzen-14-oz-klettverschluss-dreifache-schaumpolsterung-2895968",
-  "https://www.mydealz.de/deals/242239eur-eff-lenovo-15-yoga-pro-7-laptop-2560x1600-165hz-oled-ryzen-ai-max-388-64gb-ram-1-tb-ssd-win11-4-cashback-2895967",
-  "https://www.preisjaeger.at/deals/prime-ea-sports-fc-27-standard-edition-nintendo-switch-spielkarte-374489",
-  "https://www.dealabs.com/codes-promo/200eur-de-remise-sur-un-vol-en-avion-de-chasse-3486525",
-  "https://www.dealabs.com/bons-plans/jeu-de-8-boules-de-petanque-loisir-100-3486524",
-  "https://www.dealabs.com/bons-plans/refrigerateur-americain-xiaomi-mijia-side-by-side-621-l-no-frost-35-db-inverter-ag-fresh-connecte-xiaomi-home-3486523",
-  "https://www.chollometro.com/ofertas/hawkers-gafas-2117922",
-  "https://www.chollometro.com/ofertas/puma-club-ii-era-negro-bketgd-2117920",
   "https://www.chollometro.com/ofertas/mesa-escritorio-gaming-oversteel-vitallium-120x60-cm-acabado-fibra-de-carbono-2117918",
   "https://www.chollometro.com/ofertas/lacoste-pulsera-de-cadena-para-mujer-coleccion-crocodile-disponible-en-version-plateada-dorada-o-oro-rosado-2117916",
   "https://www.chollometro.com/ofertas/yaheetech-arbol-de-navidad-estrecho-de-183-cm-con-390-puntas-verde-2117923",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/samsung-galaxy-buds3-fe-negro-auriculares-inalambricos-audio-360-cancelacion-de-ruido-y-llamadas-claras-funcion-gemini-reaco-como-nuevo-2118626",
   "https://nl.pepper.com/aanbiedingen/free-garmin-hrm-200-heart-rate-monitor-with-the-purchase-of-an-eligible-garmin-watch-432548",
   "https://www.hotukdeals.com/deals/thorntons-caramel-shortcake-bites-x10-nectar-card-5066085",
-  "https://www.hotukdeals.com/deals/jameson-crested-triple-distilled-irish-whiskey-40-abv-70cl-5066084"
+  "https://www.hotukdeals.com/deals/jameson-crested-triple-distilled-irish-whiskey-40-abv-70cl-5066084",
+  "https://www.mydealz.de/deals/lokal-netto-ginsheim-gustavsburgsenseo-eco-hd780637-kaffeepadmaschine-2896207",
+  "https://www.mydealz.de/deals/lubbe-audio-baumhausbande-weihnachten-mit-juli-komplettes-horbuch-in-4-teilen-ab-8-jahren-links-im-text-2896206",
+  "https://www.mydealz.de/deals/hp-cc360-mini-beamer-mit-nativem-full-hd-220-ansi-lumen-und-autofokus-optional-mit-120-zoll-leinwand-2896205",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-dixit-kids-via-coupon-3486859",
+  "https://www.chollometro.com/ofertas/pata-negra-ribera-del-duero-vino-tinto-750ml-2118633",
+  "https://www.chollometro.com/ofertas/casco-de-esqui-snowboard-y-skate-quiksilver-lawson-mips-2118627",
+  "https://www.hotukdeals.com/deals/google-pixel-9-pro-xl-128gb-unlocked-various-colours-used-average-256gb-ps300-sold-by-next-day-mobiles-5066090",
+  "https://www.hotukdeals.com/deals/thorntons-chocolate-fudge-brownie-mini-cake-bites-x10-nectar-price-5066087",
+  "https://www.hotukdeals.com/deals/sainsburys-6-x-pink-lady-apples-nectar-price-5066086"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797368570.6026998,
-  "ebay": 1797369634.0365953
+  "geizhals": 1797370563.035895,
+  "ebay": 1797370563.035895
  },
  "ebay_seen": {
   "187110721591": 139.1,
