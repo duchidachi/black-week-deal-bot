@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T23:16:45+00:00"
+   "checked": "2026-12-15T23:49:10+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T23:15:17+00:00"
+   "checked": "2026-12-15T23:48:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T23:16:55+00:00"
+   "checked": "2026-12-15T23:48:20+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-15T23:15:32+00:00"
+   "checked": "2026-12-15T23:48:39+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-15T23:15:46+00:00"
+   "checked": "2026-12-15T23:49:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T23:16:14+00:00"
+   "checked": "2026-12-15T23:49:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-15T23:16:32+00:00"
+   "checked": "2026-12-15T23:48:02+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/screamer-ps5-2118013",
-  "https://www.chollometro.com/ofertas/screamer-ps5-2118012",
-  "https://www.chollometro.com/ofertas/mrwonderful-taza-aqui-el-cafe-de-las-mananas-sabe-a-mojito-en-las-bahamas-12-x-155-x-185-2118011",
-  "https://www.chollometro.com/ofertas/mr-wonderful-set-de-libreta-a5-de-borreguito-boli-multicolor-reno-2118009",
-  "https://www.hotukdeals.com/deals/adidas-mens-street-talk-shoes-75-5065749",
-  "https://www.hotukdeals.com/deals/voxon-shower-head-high-pressure-shower-head-5-spray-chrome-handheld-showerhead-5065748",
-  "https://www.mydealz.de/deals/amazon-wmf-nuova-tee-kaffeeloffel-set-6-teilig-135-cm-2896009",
-  "https://www.mydealz.de/deals/hyundai-inster-smart42-kwh327-km-wltp5-jahre-garantiegratis-lieferungruckfahrkamerasitzheizungnavigationeu-bestellfahrzeug-mit-tz-2896008",
-  "https://www.mydealz.de/deals/avatar-frontiers-of-pandora-complete-edition-pc-fur-1999eur-ubisoft-2896007",
-  "https://www.mydealz.de/deals/trading212-kwk-aktie-im-wert-von-bis-zu-100-euro-fur-werber-und-geworbenen-2896006",
-  "https://www.mydealz.de/deals/rossmann-lego-botanicals-sonneblumen-11502-2896004",
-  "https://www.preisjaeger.at/deals/gorenje-rk-4182-ps4-kuhl-gefrier-kombination-372791",
   "https://www.dealabs.com/bons-plans/cadeaux-dans-la-boutique-de-fall-guys-dematerialises-3486591",
   "https://www.dealabs.com/codes-promo/livraison-gratuite-chez-missegle-3486587",
   "https://www.dealabs.com/bons-plans/book-nook-boutique-jouets-teddy-ou-parfumerie-florale-3486590",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/couverture-lestee-140x200-cm-7kg-3486915",
   "https://www.dealabs.com/bons-plans/ssaker-cocktail-et-4-accessoires-3486914",
   "https://www.chollometro.com/ofertas/obsbot-meet-2-4k-webcam-for-pc-with-12-sensor-ai-framing-autofocus-2118734",
-  "https://www.chollometro.com/ofertas/escritorio-elevable-en-altura-140x60cm-puertos-usb-y-bolsillo-lateral-2118733"
+  "https://www.chollometro.com/ofertas/escritorio-elevable-en-altura-140x60cm-puertos-usb-y-bolsillo-lateral-2118733",
+  "https://www.mydealz.de/deals/lidl-silvercrest-monsieur-cuisine-compact-smcc-1100-a1-fur-18098eur-inkl-versand-durch-fullartikel-2896242",
+  "https://www.mydealz.de/deals/flaconi-viktor-rolf-spicebomb-extreme-eau-de-parfum-90ml-fur-57-eur-platz-7-in-parfumo-herrendufte-winterduft-2896241",
+  "https://www.mydealz.de/deals/amazon-prime-logitech-g-g502-x-lightspeed-kabellose-gaming-maus-2896240",
+  "https://www.mydealz.de/deals/sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350",
+  "https://www.preisjaeger.at/deals/dm-purina-gourmet-katzenfutter-nach-abzug-cashback-payback-personalisiert-374512",
+  "https://www.dealabs.com/bons-plans/chaise-gaming-amstrad-ams-led-nexus-noir-3486920",
+  "https://www.dealabs.com/bons-plans/booknook-rolife-parc-dattractions-feerique-avec-led-via-coupon-3486919",
+  "https://www.dealabs.com/bons-plans/appareil-croque-monsieur-tefal-ultracompact-3486918",
+  "https://www.dealabs.com/bons-plans/diable-werckmann-trois-roues-max-80kg-3486917",
+  "https://www.hotukdeals.com/deals/peter-storm-kids-blisco-insulated-gilet-members-price-5066150",
+  "https://www.hotukdeals.com/deals/lor-espresso-variety-pack-nespresso-compatible-coffee-pods-pack-of-10-total-100-coffee-capsules-ss-ps2253-5066149",
+  "https://www.hotukdeals.com/deals/baylis-harding-vanilla-frosting-festive-edition-1-hand-wash-500ml-clubcard-price-5066148"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797376505.1462734,
-  "ebay": 1797377542.1663618
+  "geizhals": 1797378465.1549976,
+  "ebay": 1797378465.1549976
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2062,7 +2062,8 @@
   "https://www.mydealz.de/deals/elden-ring-tarnished-edition-nintendo-switch-2-gkc-fur-4866eur-amazones-2887770",
   "https://www.mydealz.de/deals/familien-kurzurlaub-in-bayern-2-nachte-mit-halbpension-kinder-bis-6-jahre-reisen-kostenfrei-erhalten-mittagessen-getranke-2881008",
   "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271",
-  "https://www.mydealz.de/deals/sika-epoxidharz-bodenbeschichtung-sikafloor-garage-kieselgrau-6kg-prime-2889101"
+  "https://www.mydealz.de/deals/sika-epoxidharz-bodenbeschichtung-sikafloor-garage-kieselgrau-6kg-prime-2889101",
+  "https://www.mydealz.de/deals/sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350"
  ],
  "geizhals": {}
 }
