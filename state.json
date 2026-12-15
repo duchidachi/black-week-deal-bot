@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/logitech-g203-lightsync-gaming-maus-kabelgebunden-8000-dpi-6-programmierbare-tasten-rgb-schwarz-prime-2895547",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-uhd-la-nuit-du-chasseur-edition-remasterisee-noir-et-blanc-3485980",
-  "https://www.dealabs.com/bons-plans/grilliance-lot-de-30-ustensiles-de-barbecue-en-acier-inoxydable-de-qualite-superieure-pince-a-barbecue-avec-mallette-et-tapis-de-barbecue-3485979",
-  "https://www.dealabs.com/bons-plans/petit-island-sur-nintendo-switch-3485976",
-  "https://www.dealabs.com/bons-plans/the-cat-in-the-hat-pagaille-sous-la-pluie-sur-nintendo-switch-3485975",
-  "https://www.dealabs.com/bons-plans/souris-gamer-logitech-g-g203-filaire-noir-3485974",
-  "https://www.dealabs.com/bons-plans/burton-petite-valise-liverpool-black-575-x-395-x-24-cm-3485977",
-  "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-hd-nouvelle-generation-3485971",
-  "https://www.dealabs.com/bons-plans/rune-factory-guardians-of-azuma-sur-nintendo-switch-3485972",
-  "https://www.dealabs.com/bons-plans/worx-tronconneuse-sans-fil-20v-wg322e9-guide-25-cm-3485973",
-  "https://www.dealabs.com/bons-plans/selection-de-jeux-dematerialises-en-promotion-sur-meta-quest-23-et-3s-ex-assassins-creed-nexus-vr-3485954",
-  "https://www.chollometro.com/ofertas/mms-cacahuetes-con-chocolate-caja-regalo-youre-awesome-2x150g-2116811",
   "https://www.chollometro.com/ofertas/kontrolfreek-fps-freek-galaxy-black-para-playstation-4-ps4-y-playstation-5-ps5-2116809",
   "https://www.chollometro.com/ofertas/playseat-formula-instinct-f1-edition-2116807",
   "https://www.chollometro.com/ofertas/final-fantasy-resonance-edicion-fisica-playstation-5-envio-y-devolucion-gratis-con-amazon-prime-2116805",
@@ -1558,7 +1546,19 @@
   "https://nl.pepper.com/aanbiedingen/homey-pro-mini-smart-home-hub-zigbee-matter-thread-ethernet-at-coolblue-432442",
   "https://www.hotukdeals.com/deals/cableguys-rainbow-stitch-controller-holder-phone-stand-5065420",
   "https://www.hotukdeals.com/deals/mafia-the-old-country-standard-edition-ps5-5065419",
-  "https://www.hotukdeals.com/deals/reduced-to-clear-hiking-shoes-merrell-moab-gtx-salomon-x-ultra-360-gore-tex-low-shoes-ps70-mid-boots-ps75-5065418"
+  "https://www.hotukdeals.com/deals/reduced-to-clear-hiking-shoes-merrell-moab-gtx-salomon-x-ultra-360-gore-tex-low-shoes-ps70-mid-boots-ps75-5065418",
+  "https://www.mydealz.de/deals/mammut-womens-ultimate-comfort-softshell-hooded-jacket-xs-bis-xl-neukunden-10-euro-2895810",
+  "https://www.dealabs.com/bons-plans/reanimal-sur-ps5-3486318",
+  "https://www.dealabs.com/bons-plans/velo-cyclocross-carbone-van-rysel-rcx-ii-force-axs-12s-violet-805kg-sram-force-12v-elec-roues-reynolds-ar41-s-a-xl-3486307",
+  "https://www.dealabs.com/bons-plans/cable-usb-c-vers-usb-c-aferiy-charge-rapide-60w-1m-vendeur-tiers-3486316",
+  "https://www.dealabs.com/bons-plans/lot-de-2-packets-de-1kg-cafe-en-grain-meo-excellence-3486315",
+  "https://www.dealabs.com/bons-plans/asus-proart-pa401-wood-edition-atx-mid-tower-case-3486314",
+  "https://www.dealabs.com/bons-plans/malette-dessin-et-kit-peinture-complet-en-bois-xxl-malette-150-pieces-3486312",
+  "https://www.dealabs.com/bons-plans/bmc-teammachine-slr-four-t58-3486304",
+  "https://www.chollometro.com/ofertas/2-noches-3-dias-en-oporto-desayunos-crucero-por-los-6-puentes-visita-bodega-quinta-da-boeira-enero-febrero-2117481",
+  "https://www.chollometro.com/ofertas/brands-magnetico-46-x-19-cm-borrado-en-secode-corcho-calendario-semanal-2117480",
+  "https://www.hotukdeals.com/deals/usb-a-to-c-charging-cable-66w-2-pack-5065422",
+  "https://www.hotukdeals.com/deals/lenovo-14m8911-14-chromebook-kompanio-540-4gb64gb-ps159-was-ps349-at-currys-5065421"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797322298.3970616,
-  "ebay": 1797323230.5487764
+  "geizhals": 1797324156.966222,
+  "ebay": 1797324156.966222
  },
  "ebay_seen": {
   "187110721591": 139.1,
