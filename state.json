@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/hot-wheels-monster-trucks-rageasaur-rc-vehiculo-2116543",
-  "https://www.chollometro.com/ofertas/adata-lancer-rgb-module-de-memoire-16-go-1-x-16-go-ddr5-6000-mhz-2116542",
-  "https://www.hotukdeals.com/deals/abus-slide-bolt-lock-sr30-keyless-reversible-for-doors-windows-white-5064905",
   "https://www.hotukdeals.com/deals/marathon-5064904",
   "https://www.hotukdeals.com/deals/too-faced-better-than-sex-mascara-5064903",
   "https://www.hotukdeals.com/deals/fawlty-towers-seasons-1-2-available-sd-to-buy-prime-video-5064902",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/forrest-gump-4k-blu-ray-dt-ton-tom-hanks-at-amazon-france-2895718",
   "https://www.mydealz.de/deals/samsung-galaxy-book6-16-np760vjg-kg1de-2895716",
   "https://www.mydealz.de/deals/cyberpunk-2077-ultimate-edition-ps5-inkl-phantom-liberty-erweiterung-usk-18-2895717",
-  "https://www.hotukdeals.com/deals/nintendo-switch-online-additions-snes-mr-nutz-dragon-view-umihara-kawase-5065314"
+  "https://www.hotukdeals.com/deals/nintendo-switch-online-additions-snes-mr-nutz-dragon-view-umihara-kawase-5065314",
+  "https://www.preisjaeger.at/deals/marktguru-muller-frosch-waschmittel-11-gratis-250-pro-stuck-374451",
+  "https://www.dealabs.com/bons-plans/perceuse-visseuse-brushless-parkside-performance-pbspa-12-e4-12v-2-batteries-2-ah-chargeur-rapide-sacoche-et-accessoires-3486194",
+  "https://www.hotukdeals.com/deals/titan-ttb949mlt-130w-electric-multi-tool-accessories-230-240v-16-piece-set-wcode-free-cc-5065315"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797312887.66455,
-  "ebay": 1797312887.66455
+  "ebay": 1797313936.1888676
  },
  "ebay_seen": {
   "187110721591": 139.1,
