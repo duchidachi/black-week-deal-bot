@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/airfix-a05144-supermarine-spitfire-mkixe-148-5064890",
-  "https://www.hotukdeals.com/deals/wireless-earbuds-with-touchscreen-anc-noise-cancelling-bluetooth-ear-buds-5064889",
-  "https://www.hotukdeals.com/deals/anovia-magnesium-sleep-spray-200ml-5064863",
-  "https://www.mydealz.de/deals/gls-international-10-rabatt-beim-internationalen-versand-in-ausgewahlte-lander-paketgrosse-s-l-2895449",
   "https://www.dealabs.com/bons-plans/set-de-4-valises-rigides-burton-manchester-beige-19232731-pouces-3485862",
   "https://www.dealabs.com/bons-plans/doom-the-dark-ages-edition-premium-sur-ps5-3485861",
   "https://www.dealabs.com/bons-plans/suunto-race-3s-heart-rate-belt-2-3485860",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/wordquest-the-doors-2117218",
   "https://www.hotukdeals.com/deals/cmj-rc-cars-road-rebels-118-radio-controlled-car-free-cc-5065308",
   "https://www.mydealz.de/deals/cb-deal-adidas-terrex-skychaser-ax5-gore-tex-wanderschuhe-cardboard-38-13-49-13-eff-4452eur-mit-payback-2893361",
-  "https://www.mydealz.de/deals/lenovo-240w-usb-c-einziehbares-ladekabel-fur-975eur-cb-870eur-lenovo-2884795"
+  "https://www.mydealz.de/deals/lenovo-240w-usb-c-einziehbares-ladekabel-fur-975eur-cb-870eur-lenovo-2884795",
+  "https://www.mydealz.de/deals/stellantis-40-pa-tagesgeld-4-monate-garantiert-bis-100000eur-neukunden-eid-moglich-2895708",
+  "https://www.mydealz.de/deals/amazon-bosch-smart-home-controller-generation-ii-8750002101-steuerzentrale-mit-matter-unterstutzung-fur-6485eur-statt-9284-2895707",
+  "https://www.mydealz.de/deals/heise-basis-8-wochen-fur-099-eur-statt-2392-eur-adventskalender-2895679",
+  "https://www.dealabs.com/bons-plans/manette-xbox-gears-of-war-3486187"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797310921.2374082,
-  "ebay": 1797310921.2374082
+  "ebay": 1797311965.946741
  },
  "ebay_seen": {
   "187110721591": 139.1,
