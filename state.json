@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T17:13:37+00:00"
+   "checked": "2026-12-15T17:45:23+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T17:12:55+00:00"
+   "checked": "2026-12-15T17:44:45+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T17:11:58+00:00"
+   "checked": "2026-12-15T17:45:53+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-15T17:12:14+00:00"
+   "checked": "2026-12-15T17:46:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-15T17:12:39+00:00"
+   "checked": "2026-12-15T17:46:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T17:13:10+00:00"
+   "checked": "2026-12-15T17:45:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 526.99,
-   "checked": "2026-12-15T17:12:26+00:00"
+   "checked": "2026-12-15T17:45:41+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-harry-potter-71043-schloss-hogwarts-6020-teile-fur-353-eur-inkl-versand-bei-cs-megastore-2895874",
-  "https://www.preisjaeger.at/deals/joy-con-2-l-und-joy-con-2-r-controller-set-374481",
-  "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-a17-4g-4-go-de-ram-128-go-de-stockage-noir-3486401",
-  "https://www.chollometro.com/ofertas/roma-vuelos-directos-3-noches-hotel-4-con-desayuno-135eurp-enero-2117661",
-  "https://www.chollometro.com/ofertas/dia-sin-iva-por-nueva-apertura-de-mediamarkt-en-figueres-girona-incluidas-consolas-y-apple-dia-17-de-diciembre-2117659",
-  "https://www.chollometro.com/ofertas/juego-de-cartas-hanamikoji-de-kosmos-bgg-74-ed-alemana-que-no-importa-juego-totalmente-independiente-de-idioma-2117657",
-  "https://www.chollometro.com/ofertas/logitech-g-saitek-pro-flight-yoke-system-yugo-cuadrante-de-aceleracion-para-pc-2117655",
-  "https://www.chollometro.com/ofertas/hansgrohe-pulsify-select-s-ducha-de-mano-105-3-tipos-de-chorro-activation-cromo-24100000-2117653",
-  "https://www.chollometro.com/ofertas/cave-of-treats-gratis-en-steam-se-retira-el-15-de-febrero-2117651",
   "https://www.chollometro.com/ofertas/starfield-edicion-estandar-playstation-5-2117649",
   "https://nl.pepper.com/aanbiedingen/philips-oneblade-360-mesjes-5-pack-432463",
   "https://nl.pepper.com/aanbiedingen/tour-de-france-2025-voor-xbox-series-x-at-bol-430945",
@@ -1558,7 +1549,16 @@
   "https://nl.pepper.com/aanbiedingen/action-tristar-friteuse-3-liter-eur1795-432521",
   "https://www.hotukdeals.com/deals/wago-221-412-compact-splicing-connector-for-all-conductor-types-max-4-mm2-2-way-with-levers-transparent-housing-pack-of-100-5065910",
   "https://www.hotukdeals.com/deals/the-north-face-mens-mens-easy-short-sleeved-t-shirt-pack-of-1-available-in-multiple-sizes-5065909",
-  "https://www.hotukdeals.com/deals/nfl-weekly-game-pass-for-just-ps099p-with-dazn-via-vodafone-very-me-rewards-app-5065908"
+  "https://www.hotukdeals.com/deals/nfl-weekly-game-pass-for-just-ps099p-with-dazn-via-vodafone-very-me-rewards-app-5065908",
+  "https://www.mydealz.de/deals/primesparabo-weightworld-vitamin-d3-k2-365-tabletten-mit-2000-ie-d3-200-g-k2mk7-2896111",
+  "https://www.mydealz.de/deals/prime-mustang-herren-shorts-style-trenton-grosse-xl-100-baumwolle-2896110",
+  "https://www.preisjaeger.at/deals/hammerpreise-bei-oppo-find-x10-256-gb-um-999-euro-512gb-um-1099-x10-pro-max-ab-1359-euro-374480",
+  "https://www.dealabs.com/bons-plans/adidas-mixte-enfant-advantage-base-20-chaussures-junio-3486715",
+  "https://www.chollometro.com/ofertas/gran-turismo-7-ps5-2118325",
+  "https://www.chollometro.com/ofertas/rascador-para-gatos-en-forma-de-flor-costway-arbol-para-gatos-114cm-con-percha-acolchada-2118334",
+  "https://www.hotukdeals.com/deals/get-any-baristamade-drink-for-ps2-at-caffe-nero-via-vodafone-very-me-rewards-app-includes-premium-options-5065913",
+  "https://www.hotukdeals.com/deals/givenchy-gentleman-reserve-privee-eau-de-parfum-200ml-5065912",
+  "https://www.hotukdeals.com/deals/bells-original-blended-scotch-whisky-40-1l-ps17-clubcard-price-was-ps2525-at-tesco-5065911"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797354702.5784998,
-  "ebay": 1797355743.368939
+  "geizhals": 1797356669.457877,
+  "ebay": 1797356669.457877
  },
  "ebay_seen": {
   "187110721591": 139.1,
