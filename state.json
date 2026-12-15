@@ -41,7 +41,7 @@
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-15T05:35:18+00:00"
+   "checked": "2026-12-15T07:09:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/50-eur-cashback-gmx-premium-25-eur-freemail-openbank-tagesgeld-4-p-a-fur-4-mon-bis-100000-eur-webcent-2895488",
-  "https://www.preisjaeger.at/deals/wochenend-fluge-22-241-ab-2998-eur-hin-retour-zb-venedig-neapel-rom-malta-zypern-malaga-ab-wien-bratislava-374454",
-  "https://www.dealabs.com/bons-plans/lampe-de-plongee-wurkkos-d70-3485913",
-  "https://www.chollometro.com/ofertas/adidas-mens-camiseta-squadra-25-bastantes-tallas-2116641",
-  "https://www.chollometro.com/ofertas/jupesa-cubo-mirror-3x3x3-2116556",
-  "https://www.chollometro.com/ofertas/pincel-magico-con-luz-color-wonder-magic-light-brush-2116643",
-  "https://www.chollometro.com/ofertas/battlefield-waltz-standard-edition-nintendo-switch-2116640",
-  "https://www.chollometro.com/ofertas/mesa-multijuego-4-en-1-toplife-30-en-cupon-2116639",
-  "https://www.hotukdeals.com/deals/echo-dot-5th-gen-5064963",
-  "https://www.hotukdeals.com/deals/elizabeth-arden-eight-hour-lip-protectant-stick-spf-15-5064962",
-  "https://www.hotukdeals.com/deals/knowing-me-knowing-you-alan-partridge-series-1-sd-to-buy-prime-video-5064961",
-  "https://www.hotukdeals.com/deals/knorr-stock-cubes-8pks-various-flavours-morrisons-5064960",
   "https://www.hotukdeals.com/deals/duracell-1600-lumen-led-rechargeable-3-pack-flashlight-5064959",
   "https://www.hotukdeals.com/deals/large-eucalyptus-candle-with-eucalyptus-amber-mint-pine-5064958",
   "https://www.hotukdeals.com/deals/pcepic-metro-last-light-redux-windows-free-next-gen-update-5064957",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/bryant-hallway-console-table-with-shoe-storage-ps14950-ps1295-delivery-at-dunelm-was-ps299-5065349",
   "https://www.hotukdeals.com/deals/boursin-cheese-trio-5065348",
   "https://www.hotukdeals.com/deals/calpol-blocked-nose-spray-for-natural-congestion-relief-ps280-ss-5065347",
-  "https://www.hotukdeals.com/deals/jlab-jbuds-air-sport-anc-4-noise-cancelling-earbuds-bluetooth-teal-or-pink-5065346"
+  "https://www.hotukdeals.com/deals/jlab-jbuds-air-sport-anc-4-noise-cancelling-earbuds-bluetooth-teal-or-pink-5065346",
+  "https://www.dealabs.com/bons-plans/70-davantage-fidelite-sur-skip-des-25eur-dachat-ex-lot-de-3-bidons-de-39-lavages-peaux-sensible-skip-via-252eur-sur-carte-fidelite-3486230",
+  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-roborock-qrevo-edge-2x-avec-station-tout-en-1-vidage-et-nettoyage-des-serpillieres-3486231",
+  "https://www.chollometro.com/ofertas/parka-plumas-sin-costuras-uniqlo-para-hombre-negra-tallas-xs-y-s-2117343",
+  "https://www.chollometro.com/ofertas/bosch-home-and-garden-bosch-2607017063-set-unidades-para-atornillar-set-de-32-piezas-2117342",
+  "https://www.chollometro.com/ofertas/chaqueta-plumas-volumen-uniqlo-para-hombre-varios-colores-2117340",
+  "https://www.chollometro.com/ofertas/ea-sports-fc-27-edicion-estandar-nintendo-switch-videojuegos-castellano-2117339",
+  "https://www.chollometro.com/ofertas/vehiculos-de-construccion-teledirigidos-164-juego-de-3-excavadora-carretilla-elevadora-y-volquete-3-mandos-independientes-2117338",
+  "https://www.chollometro.com/ofertas/chaqueta-de-plumas-the-north-face-para-hombre-caraway-seedmarron-tallas-xs-a-xxl-2117337",
+  "https://www.chollometro.com/ofertas/camiseta-versace-medusa-moneta-print-estampada-para-hombre-en-crema-y-negro-2117336",
+  "https://www.chollometro.com/ofertas/picadora-de-carne-2l-300w-2-velocidades-y-4-cuchillas-de-acero-inoxidable-2117335",
+  "https://www.hotukdeals.com/deals/holts-tyreweld-puncture-sealant-500ml-emergency-tyre-repair-foam-car-puncture-repair-kit-sealant-5065354",
+  "https://www.hotukdeals.com/deals/hollow-knight-silksong-pcsteam-5065353"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797316729.9158907,
-  "ebay": 1797317653.966149
+  "geizhals": 1797318577.4653647,
+  "ebay": 1797318577.4653647
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2059,7 +2059,7 @@
  ],
  "geizhals": {
   "blocks": 1,
-  "pause_until": 1797318480.4419184,
-  "blocked_since": 1797314880.44192
+  "pause_until": 1797322194.7317069,
+  "blocked_since": 1797318594.7317085
  }
 }
