@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/villeroy-boch-adventskranz-aus-metall-schwarz-o-36-cm-mit-vier-weissen-stumpenkerzen-und-goldfarbenen-streifen-2895910",
-  "https://www.mydealz.de/deals/sony-dualsense-wireless-controller-midnight-black-fur-4999eur-joybuy-2895909",
-  "https://www.preisjaeger.at/deals/lego-harry-potter-76419-schloss-hogwarts-mit-schlossgelande-374093",
-  "https://www.dealabs.com/bons-plans/lot-de-3-kits-mousse-mains-900care-3486458",
-  "https://www.dealabs.com/bons-plans/logitech-g-pro-x-superlight-2-souris-gaming-sans-fil-noir-3486457",
-  "https://www.chollometro.com/ofertas/schleich-eldrador-lemur-de-sombra-2117760",
-  "https://www.chollometro.com/ofertas/aoc-27g4zre-monitor-27-pulgadas-full-hd-fast-ips-260hz-1ms-2117758",
-  "https://www.chollometro.com/ofertas/neumatico-michelin-pilot-sport-5-22540-r18-92-y-xl-2117756",
-  "https://www.chollometro.com/ofertas/monitor-gaming-dahua-technology-245-pulgadas-200hz-fhd-ips-05ms-negro-lm25-2117754",
   "https://www.chollometro.com/ofertas/paladone-luz-tomatohead-de-fortnite-con-licencia-oficial-fortnite-2117746",
   "https://www.hotukdeals.com/deals/tado-wireless-smart-thermostat-multi-room-starter-kit-2x-smart-thermostatic-radiator-valves-5065589",
   "https://www.hotukdeals.com/deals/free-cc-tesco-grocery-all-customers-15-18-dec-min-ps25-spend-free-1-month-trial-anytime-delivery-saver-new-customers-5065588",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/alfombra-navidena-con-luces-y-sonido-2118457",
   "https://www.chollometro.com/ofertas/nike-sneakers-court-vision-low-next-nature-tallas-385-40-43-2118456",
   "https://nl.pepper.com/aanbiedingen/lego-creator-schattige-hamster-met-bloem-31376-432536",
-  "https://www.hotukdeals.com/deals/digital-tyre-inflator-portable-air-compressor-car-tyre-pump-5065965"
+  "https://www.hotukdeals.com/deals/digital-tyre-inflator-portable-air-compressor-car-tyre-pump-5065965",
+  "https://www.mydealz.de/deals/renault-scenic-e-tech-elektro-220-ps-techno-67-kwh-lfp-459km-wltp-neuwagen-2896149",
+  "https://www.mydealz.de/deals/xiaomi-18pro-mit-o2-unlimited-tarif-5g300mbits-2896148",
+  "https://www.mydealz.de/deals/amazon-prime-proxxon-23349-drehmomentschlussel-mc30-6-30nm-antrieb-63mm-14-2896147",
+  "https://www.mydealz.de/deals/lego-botanicals-11511-seerosen-2896146",
+  "https://www.dealabs.com/bons-plans/pack-de-3-calecons-calvin-klein-tailles-s-et-m-disponibles-3486756",
+  "https://nl.pepper.com/aanbiedingen/mova-s70-ultra-roller-robotstofzuiger-wit-32000-pa-zuigkracht-en-hydroforce-dweilfunctie-autoshield-tech-alles-in-een-basisstation-432537",
+  "https://www.hotukdeals.com/deals/phomemo-label-maker-d30-bluetooth-5065967",
+  "https://www.hotukdeals.com/deals/active-100-protein-shaker-bottle-500ml-with-extra-compartment-gym-shaker-bottle-for-men-women-5065966",
+  "https://www.hotukdeals.com/deals/over-the-hill-pc-key-5065964"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797360637.1785774,
-  "ebay": 1797360637.1785774
+  "ebay": 1797361695.928694
  },
  "ebay_seen": {
   "187110721591": 139.1,
