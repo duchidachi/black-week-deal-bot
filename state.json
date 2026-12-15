@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T03:25:56+00:00"
+   "checked": "2026-12-15T03:58:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T03:25:20+00:00"
+   "checked": "2026-12-15T03:57:39+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T03:24:26+00:00"
+   "checked": "2026-12-15T03:57:24+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-15T03:25:00+00:00"
+   "checked": "2026-12-15T03:57:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 505.75,
-   "checked": "2026-12-15T03:24:07+00:00"
+   "checked": "2026-12-15T03:57:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T03:24:44+00:00"
+   "checked": "2026-12-15T03:58:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-15T03:25:40+00:00"
+   "checked": "2026-12-15T03:56:56+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/corsair-vengeance-rgb-ddr5-ram-32gb-2x16gb-up-to-6400mhz-5064883",
   "https://www.hotukdeals.com/deals/pack-of-5-bg-2-way-1-gang-brushed-steelsatin-chrome-10a-light-switches-5064882",
   "https://www.hotukdeals.com/deals/carrier-truck-toys-for-kids-65inch-foldabletransporter-truck-toy-5064881",
   "https://www.hotukdeals.com/deals/magnusson-152mm-deep-hole-construction-pencils-hb-free-cc-wcode-5064880",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/baskets-femme-adidas-breaknet-sleek-ice-lavendercream-whitegum-3-tailles-36-36-23-38-40-ou-42-3486181",
   "https://www.mydealz.de/deals/apple-airpods-pro-3-black-week-angebot-bestpreis-2895698",
   "https://www.dealabs.com/bons-plans/battlefield-6-xbox-3486182",
-  "https://www.hotukdeals.com/deals/lotmos-remote-solar-pir-security-lights-motion-sensor-3-modes-5m-cable-waterproof-2-x-ps2279-sold-by-lotmos-uk-fba-5065306"
+  "https://www.hotukdeals.com/deals/lotmos-remote-solar-pir-security-lights-motion-sensor-3-modes-5m-cable-waterproof-2-x-ps2279-sold-by-lotmos-uk-fba-5065306",
+  "https://www.hotukdeals.com/deals/elbow-grease-washing-up-liquid-power-degreaser-eucalyptus-600ml-5065307"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797305018.6284971,
-  "ebay": 1797306079.5423818
+  "geizhals": 1797307001.308995,
+  "ebay": 1797307001.308995
  },
  "ebay_seen": {
   "187110721591": 139.1,
