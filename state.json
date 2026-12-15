@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/star-wars-the-high-republic-into-the-light-kindle-edition-5064871",
-  "https://www.mydealz.de/deals/tudor-black-bay-chrono-m79360n-0014-2895446",
   "https://www.mydealz.de/deals/con-air-uncut-707eur-the-rock-807eur-blu-ray-highlander-4k-blu-ray-2007eur-at-amazon-prime-2895445",
   "https://www.mydealz.de/deals/death-note-gesamtausgabe-komplette-anime-serie-relight-1-2-blu-ray-bundle-8-discs-ca-18-std-20-min-deutsch-japanisch-fsk-16-2895443",
   "https://www.mydealz.de/deals/kino-die-kleine-hexe-21122026-der-flug-der-rentiere-22122026-kudamm-berlin-winterjacke-als-spende-2895441",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/jeu-palworld-sur-pc-dematerialise-steam-3486176",
   "https://www.hotukdeals.com/deals/foxs-biscuits-classic-biscuit-selection-275g-5065297",
   "https://nl.pepper.com/aanbiedingen/wissel-je-adiclub-punten-in-voor-gratis-1-maand-apple-tv-plus-adidas-adiclub-432410",
-  "https://nl.pepper.com/aanbiedingen/gran-turismo-7-gratis-items-bij-holiday-season-new-year-inlogcampagnes-ps4-ps5-432411"
+  "https://nl.pepper.com/aanbiedingen/gran-turismo-7-gratis-items-bij-holiday-season-new-year-inlogcampagnes-ps4-ps5-432411",
+  "https://www.mydealz.de/deals/wmf-gourmet-schusselset-4-teilig-edelstahl-schusseln-fur-die-kuche-075l-275l-ruhrschussel-edelstahl-servierschussel-cromarganprime-2895685",
+  "https://www.hotukdeals.com/deals/thermocafe-stainless-steel-500ml-flask-5065298"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797301070.962873,
-  "ebay": 1797301070.962873
+  "ebay": 1797302127.3790984
  },
  "ebay_seen": {
   "187110721591": 139.1,
