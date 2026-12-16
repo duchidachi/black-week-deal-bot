@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gog-shadow-tactics-blades-of-the-shogun-fur-399-eur-pc-drm-frei-90-2896576",
-  "https://www.mydealz.de/deals/dune-krieg-um-arrakis-deutsches-grundspiel-fur-8999-eur-inkl-versand-bei-fantasywelt-bgg-85-2896575",
-  "https://www.mydealz.de/deals/steam-assassins-creed-valhalla-pc-fur-599eur-statt-5999eur-90-deluxe-799eur-ragnarok-999eur-complete-1399eur-bis-1712-2896574",
-  "https://www.dealabs.com/bons-plans/svs-sb-1000-bois-noir-3487353",
-  "https://www.dealabs.com/bons-plans/airfryer-philips-na34200-3487352",
-  "https://www.dealabs.com/bons-plans/sanytol-lingettes-desinfectantes-multi-usages-eucalyptus-x72via-prevoyez-et-economisez-3487349",
   "https://www.dealabs.com/bons-plans/manette-super-nintendo-entertainment-system-snes-pour-nintendo-switch-3487350",
   "https://www.dealabs.com/bons-plans/insta360-toast-3487348",
   "https://www.dealabs.com/bons-plans/promo-iphone-orange-3487346",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/boite-de-24-boosters-yu-gi-oh-imph-le-phenix-eternel-3487669",
   "https://www.chollometro.com/ofertas/mini-consola-my-arcade-pixel-pocket-tetris-2120117",
   "https://www.chollometro.com/ofertas/ofertas-xbox-juegazos-con-hasta-un-90-de-descuento-desde-399-eur-2120116",
-  "https://www.hotukdeals.com/deals/jacques-of-london-wooden-toys-extra-30-off-5067085"
+  "https://www.hotukdeals.com/deals/jacques-of-london-wooden-toys-extra-30-off-5067085",
+  "https://www.mydealz.de/deals/mortal-shell-ii-xbox-series-xs-xbox-store-is-metascore-82-2896827",
+  "https://www.mydealz.de/deals/cb-nike-air-max-alpha-trainer-6-prm-6-farben-38-495-ab-4898eur-4983eur-2896826",
+  "https://www.dealabs.com/codes-promo/code-promo-blablacar-10-eur-sur-le-prochain-covoiturage-en-2026-3487672",
+  "https://www.chollometro.com/ofertas/gembird-filamento-pla-plus-175-mm-1kg-2120120",
+  "https://www.chollometro.com/ofertas/pack-de-motociclismo-y-mountain-bike-dji-osmo-action-4-2120119",
+  "https://www.hotukdeals.com/deals/ferrero-raffaello-coconut-and-almond-pralines-gift-box-23-pieces-230g-ps550-more-card-price-5067086"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797463402.4862835,
-  "ebay": 1797463402.4862835
+  "ebay": 1797464455.362849
  },
  "ebay_seen": {
   "187110721591": 139.1,
