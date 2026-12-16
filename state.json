@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gewerbeleasing-cupra-terramar-dsg-inkl-gjr-fur-99eur-150-ps-24-monate-10000km-lagerfahrzeuge-lf-023-gf-035eff-152eurloyalitat-2896554",
-  "https://www.dealabs.com/bons-plans/wuchang-fallen-feathers-day-one-edition-sur-ps5-3487309",
-  "https://www.dealabs.com/bons-plans/iphone-18-pro-256-go-noir-3487294",
-  "https://www.dealabs.com/bons-plans/aspirateur-irobot-roomba-max-875-robot-aspirateur-2en1-base-autowash-3487308",
-  "https://www.dealabs.com/bons-plans/ps5-pro-3487307",
-  "https://www.chollometro.com/ofertas/soporte-plegable-multiangulo-amazon-basics-para-tablets-e-readers-y-moviles-2119385",
-  "https://www.chollometro.com/ofertas/brennenstuhl-eco-line-comfort-switch-adapter-el-csa-1-toma-de-corriente-con-interruptor-de-manopie-cable-de-15-m-2119387",
-  "https://www.chollometro.com/ofertas/juego-de-cuencos-de-ceramica-para-perros-con-soporte-de-diseno-de-hierba-de-cinco-hojas-y-panal-2119383",
-  "https://www.chollometro.com/ofertas/pack-de-2-camaras-de-vigilancia-ring-spotlight-cam-plus-con-enchufe-blancas-o-negras-2119381",
-  "https://www.chollometro.com/ofertas/foreo-supercharged-serum-reafirmante-triple-accion-gel-conductor-2119386",
   "https://nl.pepper.com/aanbiedingen/klarna-10-korting-op-uber-google-play-zalando-primark-tegoed-432621",
   "https://nl.pepper.com/aanbiedingen/dji-osmo-pocket-3-gimbal-actioncam-at-aliexpress-432611",
   "https://www.hotukdeals.com/deals/ford-mustang-striped-design-5066652",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/abridor-de-vino-y-cerveza-2-en-1-ototo-vino-spooky-bat-silicona-y-acero-inoxidable-estilo-vino-2120046",
   "https://www.hotukdeals.com/deals/diablo-iv-age-of-hatred-collection-nintendo-switch-2-code-in-a-box-5067051",
   "https://www.hotukdeals.com/deals/nutcracker-wheel-christmas-countdown-free-cc-5067050",
-  "https://www.hotukdeals.com/deals/bear-17l-electric-temp-kettle-12-presets-40-100c-1800w-led-304-stainless-steel-bpa-free-sold-by-bear-official-store-fba-5067049"
+  "https://www.hotukdeals.com/deals/bear-17l-electric-temp-kettle-12-presets-40-100c-1800w-led-304-stainless-steel-bpa-free-sold-by-bear-official-store-fba-5067049",
+  "https://www.mydealz.de/deals/steam-airsoft-online-early-access-rabatt-2896811",
+  "https://www.dealabs.com/bons-plans/ghost-of-yotei-ps5-3487644",
+  "https://www.chollometro.com/ofertas/altavoces-bosch-empotrables-de-techo-2120057",
+  "https://www.chollometro.com/ofertas/camisa-a-cuadros-varias-tallas-2120056",
+  "https://www.chollometro.com/ofertas/reloj-invicta-speedway-para-hombre-cuarzo-acero-inoxidable-39-mm-cronografo-200-m-dos-tono-oro-rosa-2120053",
+  "https://www.chollometro.com/ofertas/altavoces-de-pc-21-logitech-z533-2120052",
+  "https://www.hotukdeals.com/deals/warrior-raw-protein-bar-12-pack-variety-box-ps12-ps1080-ss-5067055",
+  "https://www.hotukdeals.com/deals/coca-cola-original-taste-soft-drink-bottle-3-litre-instore-highams-park-likely-national-in-superstore-5067054",
+  "https://www.hotukdeals.com/deals/craghoppers-jacket-5067052",
+  "https://www.hotukdeals.com/deals/slazenger-tennis-balls-wimbledon-the-official-wimbledon-balls-5067053"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797459453.2050388,
-  "ebay": 1797459453.2050388
+  "ebay": 1797460498.0034957
  },
  "ebay_seen": {
   "187110721591": 139.1,
