@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T12:58:24+00:00"
+   "checked": "2026-12-16T13:30:35+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T12:59:26+00:00"
+   "checked": "2026-12-16T13:32:24+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T12:57:57+00:00"
+   "checked": "2026-12-16T13:31:09+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-16T12:59:07+00:00"
+   "checked": "2026-12-16T13:32:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T12:58:08+00:00"
+   "checked": "2026-12-16T13:31:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T12:58:53+00:00"
+   "checked": "2026-12-16T13:30:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T12:58:38+00:00"
+   "checked": "2026-12-16T13:31:38+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/dungeon-of-the-endless-apogee-rogue-like-dungeon-defense-spiel-google-playstore-2896308",
-  "https://www.mydealz.de/deals/cb-new-balance-574-nimbus-cloud-white-36-475-2896307",
-  "https://www.mydealz.de/deals/new-joe-mac-caveman-ninja-t-rex-edition-switch-prime-2896306",
-  "https://www.dealabs.com/bons-plans/cible-de-flechettes-electronique-canaveral-ed310-3486964",
-  "https://www.hotukdeals.com/deals/sky-vip-sainsburys-milk-chocolate-twists-5066245",
-  "https://www.mydealz.de/deals/gex-1996-at-gog-2896312",
-  "https://www.mydealz.de/deals/lidl-adventskalender-erlebnisdeal-2896310",
-  "https://www.dealabs.com/bons-plans/carte-recharge-electra-offerte-3486967",
-  "https://www.dealabs.com/bons-plans/dragon-ball-z-kakarot-sur-nintendo-switch-via-1425eur-sur-la-carte-selection-de-magasins-3486966",
-  "https://www.dealabs.com/bons-plans/chaussures-de-tennis-asics-gel-challenger-15-homme-noirrouge-3486965",
-  "https://www.hotukdeals.com/deals/strata-heavy-duty-storage-trunk-with-lid-75l-60l-ps1120-145l-ps1680-42l-ps8-free-cc-5066246",
-  "https://www.mydealz.de/deals/carmen-sandiego-40th-anniversary-edition-nintendo-switch-2896313",
-  "https://nl.pepper.com/aanbiedingen/nespresso-essenza-mini-432560",
-  "https://www.hotukdeals.com/deals/duracell-2032-lithium-coin-batteries-8-pack-3v-cr2032-ss-from-ps759-5066250",
   "https://www.hotukdeals.com/deals/lanson-black-label-brut-nv-75cl-5066249",
   "https://www.hotukdeals.com/deals/strata-curve-storage-boxes-with-lid-clear-3-x-24l-1-x-100l-ps933-3-x-42l-ps1399-4-x-30l-ps15-3-x-80l-ps2199-free-cc-5066248",
   "https://www.hotukdeals.com/deals/tapo-c230-3k-5mp-pantilt-indoor-security-cctv-camera-sound-light-alarm-smart-ai-detection-360-view-night-vision-no-monthly-fee-5066247",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/masterplug-four-socket-extension-lead-2m-surge-protection-individual-switches-2-for-ps1330-free-delivery-wdiscount-via-amazon-haul-5066643",
   "https://www.hotukdeals.com/deals/asus-prime-b850-plus-wifi-amd-atx-motherboard-5066642",
   "https://www.hotukdeals.com/deals/samsung-jet-85s-pet-stick-vacuum-250w-suction-60-min-runtime-hepa-pet-tool-2-year-warranty-5066640",
-  "https://www.hotukdeals.com/deals/dreo-dr-hsh006-atom-416-15kw-fan-heater-5066639"
+  "https://www.hotukdeals.com/deals/dreo-dr-hsh006-atom-416-15kw-fan-heater-5066639",
+  "https://www.mydealz.de/deals/voelkner-xiaomi-cme003-halbautomatische-espressomaschine-bhr9798eu-2896552",
+  "https://www.mydealz.de/deals/tiktok-shop-roborock-qrevo-edget-ggf-personalisiert-2896551",
+  "https://www.dealabs.com/bons-plans/housse-de-pare-brise-thermique-avec-fermeture-eclair-exterieure-pour-fiat-ducato-citroen-relay-x250290-peugeot-boxer-2006-2024-avec-sac-3487306",
+  "https://www.dealabs.com/bons-plans/lego-star-wars-75405-le-starcruiser-home-one-3487305",
+  "https://www.dealabs.com/bons-plans/couteau-pliant-opinel-n7-bout-rond-mon-premier-opinel-lame-inox-7-cm-manche-hetre-virobloc-fabrique-en-france-via-coupon-3487304",
+  "https://www.dealabs.com/bons-plans/dark-hill-museum-of-death-sur-pc-devient-free-to-play-dematerialise-steam-3487301",
+  "https://www.dealabs.com/bons-plans/pikmin-4-nintendo-switch-2-edition-academie-dandori-sur-nintendo-switch-2-3487302",
+  "https://www.chollometro.com/ofertas/nueva-seleccion-de-ofertas-en-amazon-segunda-mano-electronica-juguetes-bricolaje-y-mas-en-estado-como-nuevo-y-muy-bueno-2119384",
+  "https://www.chollometro.com/ofertas/carolina-herrera-ch-mujer-estuche-regalo-2119380",
+  "https://www.hotukdeals.com/deals/currys-egift-card-all-10-off-face-value-5066649",
+  "https://www.hotukdeals.com/deals/kia-xceed-10t-gdi-isg-113-gt-line-5dr-petrol-hatchback-mild-hybrid-pre-reg-inc-car-tax-collection-from-kia-bradford-5066646",
+  "https://www.hotukdeals.com/deals/phil-collins-no-jacket-required-vinyl-album-5066648",
+  "https://www.hotukdeals.com/deals/einhell-grass-strimmer-23cm-300w-corded-trimmer-gc-et-3023-refurb-5066647",
+  "https://www.hotukdeals.com/deals/cherry-and-vanilla-pepsi-max-330mls-24-cans-5066645"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797425850.6082795,
-  "ebay": 1797426898.5952833
+  "geizhals": 1797427823.6431355,
+  "ebay": 1797427823.6431355
  },
  "ebay_seen": {
   "187110721591": 139.1,
