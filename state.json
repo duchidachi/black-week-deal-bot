@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T01:27:19+00:00"
+   "checked": "2026-12-16T02:01:17+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T01:28:21+00:00"
+   "checked": "2026-12-16T02:00:50+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T01:27:09+00:00"
+   "checked": "2026-12-16T02:00:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T01:26:57+00:00"
+   "checked": "2026-12-16T01:59:51+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-16T01:26:43+00:00"
+   "checked": "2026-12-16T01:59:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T01:27:34+00:00"
+   "checked": "2026-12-16T02:01:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 490.8,
-   "checked": "2026-12-16T01:27:48+00:00",
+   "checked": "2026-12-16T02:00:22+00:00",
    "alerted_at": 490.8
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/puzzle-3d-ravensburger-casa-embrujada-night-edition-con-luz-led-216-piezas-2118084",
-  "https://www.chollometro.com/ofertas/grupo-erik-archivador-4-anillas-snoopy-a4-carpeta-anillas-a4-con-separadores-tapa-dura-banda-elastica-carpetas-archivadoras-2118083",
   "https://nl.pepper.com/aanbiedingen/vaude-coreway-pack-17-rugzak-zwart-17-l-133-inch-laptopvak-432500",
   "https://www.hotukdeals.com/deals/johnnie-walker-black-label-12-year-old-blended-scotch-whisky-70cl-nectar-price-from-16-dec-5065794",
   "https://www.hotukdeals.com/deals/patersons-classic-shortbread-fingers-300g-5065793",
@@ -1559,7 +1557,9 @@
   "https://www.hotukdeals.com/deals/assassins-creed-shadows-deluxe-ps21-avatar-frontiers-pandora-from-ashes-ps849-complete-ps1599-star-wars-outlaws-gold-ps10-pc-ubi-5066217",
   "https://www.mydealz.de/deals/lego-star-wars-millennium-falke-75375-2896272",
   "https://www.hotukdeals.com/deals/cat-footwear-mens-instruct-trainers-ps4516-at-amazon-was-ps7599-5066220",
-  "https://www.hotukdeals.com/deals/adidas-2627-shirts-all-sizes-villa-away-liverpool-away-man-united-third-wcode-free-cc-5066219"
+  "https://www.hotukdeals.com/deals/adidas-2627-shirts-all-sizes-villa-away-liverpool-away-man-united-third-wcode-free-cc-5066219",
+  "https://www.mydealz.de/deals/lego-40806-star-wars-lebkuchen-at-at-konstruktionsspielzeug-2896273",
+  "https://www.hotukdeals.com/deals/lidl-win-1-of-1000-bakery-gold-cards-and-guaranteed-100-points-5066221"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,8 +1571,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797384386.6251953,
-  "ebay": 1797385426.1064527
+  "geizhals": 1797386356.9631443,
+  "ebay": 1797386356.9631443
  },
  "ebay_seen": {
   "187110721591": 139.1,
