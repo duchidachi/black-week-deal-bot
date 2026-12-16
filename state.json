@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T10:46:12+00:00"
+   "checked": "2026-12-16T11:20:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T10:47:32+00:00"
+   "checked": "2026-12-16T11:20:55+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T10:47:17+00:00"
+   "checked": "2026-12-16T11:19:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -33,42 +33,32 @@
    "baseline": 348.56,
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
-   "last": 358.99,
-   "checked": "2026-12-16T10:47:01+00:00"
+   "last": 358.76,
+   "checked": "2026-12-16T11:20:25+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T10:46:24+00:00"
+   "checked": "2026-12-16T11:19:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T10:47:59+00:00"
+   "checked": "2026-12-16T11:19:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T10:46:44+00:00"
+   "checked": "2026-12-16T11:20:38+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/duschdas-2-in-1-duschgel-shampoo-ice-kick-6x-225-ml-prime-spar-abo-2895039",
-  "https://www.preisjaeger.at/deals/lego-ninjago-kais-sturmreiter-mech-71830-374491",
-  "https://www.preisjaeger.at/deals/ett-solaruhr-armbanduhr-unisex-lederarmband-analog-374490",
-  "https://www.dealabs.com/bons-plans/jeux-de-flechette-oneconcept-27-jeux-150-variantes-8-joueurs-max-9-touches-affichage-led-12-flechettes-3486881",
-  "https://www.dealabs.com/bons-plans/ratz-instagib-sur-pc-et-mac-cle-steam-3486869",
-  "https://www.hotukdeals.com/deals/actimel-original-immune-support-yogurt-drink-family-pack-14x100g-grimsby-5066103",
-  "https://www.hotukdeals.com/deals/sainsburys-pomegranate-single-nectar-price-5066102",
-  "https://www.hotukdeals.com/deals/nnnja-warrior-fun-for-all-5066101",
-  "https://www.mydealz.de/deals/knorr-bouillon-pur-gemuse-vegane-gemusebouillon-ohne-geschmacksverstarkende-zusatzstoffe-6x-05-liter-prime-2896215",
-  "https://www.mydealz.de/deals/heizkorperventilatoren-2-stuck-2896218",
   "https://www.mydealz.de/deals/mullercbfiliallieferung-versace-eros-najim-parfum-100ml-fur-6011-eur-oder-110ml-set-tasche-bei-notino-7190-eur-2896217",
   "https://www.mydealz.de/deals/50-zipdj-record-pool-jahresabo-2896216",
   "https://www.mydealz.de/deals/multivitamin-tabletten-alle-a-z-nahrstoffe-im-komplex-vorrat-14-monate-450-leicht-zu-schluckende-tabletten-2896214",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/star-wars-galactic-racer-deluxe-edition-met-steelbook-voor-playstation-5-at-bol-432603",
   "https://www.hotukdeals.com/deals/george-home-10l-dehumidifier-free-click-collect-5066532",
   "https://www.hotukdeals.com/deals/samsung-all-in-one-soundbar-50ch-lifestyle-with-alexa-built-in-and-dolby-atmos-black-s60d-5066531",
-  "https://www.hotukdeals.com/vouchers/ps5-off-ps40-spend-on-argos-marketing-sign-up-5066222"
+  "https://www.hotukdeals.com/vouchers/ps5-off-ps40-spend-on-argos-marketing-sign-up-5066222",
+  "https://www.mydealz.de/deals/guacamelee-super-turbo-championship-edition-metroidvania-action-jump-n-run-switch-metacritic-86-eshop-2896487",
+  "https://www.mydealz.de/deals/zypern-7-nachte-in-paphos-65-m2-apartment-booking-86-inkl-direktflug-ab-memmingen-kolnbonn-berlin-ab-210-eur-pp-januar-2896485",
+  "https://www.mydealz.de/deals/gta-6-key-fur-xbox-series-x-s-unter-50-eur-2896483",
+  "https://www.dealabs.com/bons-plans/lego-10300-exclu-cdiscount-la-machine-a-remonter-le-temps-de-retour-vers-le-futur-3487213",
+  "https://www.chollometro.com/ofertas/viyisi-power-bank-30000mah-bateria-externa-gran-capacidad-usb-c-2119238",
+  "https://www.chollometro.com/ofertas/budapest-vuelos-directos-3-noches-hotel-4-con-desayuno-por-159-eurpersona-en-febrero-2119234",
+  "https://www.chollometro.com/ofertas/patinete-electrico-red-bull-racing-race-ten-turbo-10-500w-2119230",
+  "https://www.hotukdeals.com/vouchers/camden-town-brewery-buy-1-get-1-free-on-core-beer-12-can-packs-5066536",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-a57-256gb-ps449-ps349-after-cashback-5066535",
+  "https://www.hotukdeals.com/deals/staedtler-4320-mc10-stick-rainbow-ballpoint-pen-assorted-colours-pack-of-20-5066533"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797417957.8219004,
-  "ebay": 1797419004.2363987
+  "geizhals": 1797419929.0594962,
+  "ebay": 1797419929.0594962
  },
  "ebay_seen": {
   "187110721591": 139.1,
