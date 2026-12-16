@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T05:50:03+00:00"
+   "checked": "2026-12-16T06:22:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T05:51:29+00:00"
+   "checked": "2026-12-16T06:24:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T05:49:51+00:00"
+   "checked": "2026-12-16T06:23:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T05:50:24+00:00"
+   "checked": "2026-12-16T06:23:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-16T05:50:40+00:00"
+   "checked": "2026-12-16T06:22:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T05:50:54+00:00"
+   "checked": "2026-12-16T06:23:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T05:49:39+00:00"
+   "checked": "2026-12-16T06:24:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lotes-assassins-creed-valhalla-assassins-creed-mirage-watch-dogs-legion-immortals-fenyx-rising-2118172",
-  "https://nl.pepper.com/aanbiedingen/tot-67-korting-op-oa-timberland-en-vans-in-de-opruiming-at-schuurman-schoenen-432465",
-  "https://www.hotukdeals.com/deals/delonghi-magnifica-evo-bean-to-cup-coffee-machine-ecam29031sb-2-year-warranty-wcode-5065833",
-  "https://www.hotukdeals.com/deals/castello-pineapple-almond-cream-cheese-ring-125g-morrisons-5065832",
-  "https://www.hotukdeals.com/deals/poly-bridge-2-5065830",
   "https://www.mydealz.de/deals/mallorca-1-woche-im-renovierten-3-hotel-inkl-flug-transfer-fruhstuck-ab-592eur-pp-halbpension-nur-76-eur-pp-apr-2887428",
   "https://www.mydealz.de/deals/klarna-app-vergunstigte-geschenkkarten-zb-google-play-10-2896062",
   "https://www.mydealz.de/deals/sammeldeal-4k-blu-rays-zu-1147eur-vsk-pulp-fiction-oppenheimer-braveheart-ua-45-filme-at-amazon-france-2896061",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/peluche-avance-marvel-10-cm-1-unidad-modelo-aleatorio-2118862",
   "https://www.chollometro.com/ofertas/skechers-run-consistent-20-para-hombre-2118854",
   "https://www.chollometro.com/ofertas/cockpit-de-simracing-plegable-next-level-racing-gtlite-air-asiento-de-malla-simaero-compatible-con-direct-drive-de-entrada-2118853",
-  "https://www.chollometro.com/ofertas/libreta-sherwood-lilo-stitch-a5-tapa-dura-de-peluche-con-figura-de-angel-2118857"
+  "https://www.chollometro.com/ofertas/libreta-sherwood-lilo-stitch-a5-tapa-dura-de-peluche-con-figura-de-angel-2118857",
+  "https://www.mydealz.de/deals/patagonia-trail-craft-jacket-women-xs-bis-xl-neukunden-fur-6239-2896328",
+  "https://www.dealabs.com/bons-plans/sonoff-zigbeethread-poe-dongle-max-dongle-m-3486931",
+  "https://www.chollometro.com/ofertas/caja-pc-micro-atx-corsair-2800x-rs-r-argb-blanca-3-ventiladores-inversos-argb-cristal-panoramico-gpu-410mm-2118865",
+  "https://www.chollometro.com/ofertas/converse-chuck-taylor-all-star-malden-street-unisex-marron-oscuro-tallas-de-la-38-a-la-43-2118863",
+  "https://www.chollometro.com/ofertas/taza-sherwood-angel-peluche-440-ml-ceramica-tejido-de-felpa-con-cierre-de-velcro-2118864"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797400165.6211288,
-  "ebay": 1797401216.453763
+  "geizhals": 1797402141.0572877,
+  "ebay": 1797402141.0572877
  },
  "ebay_seen": {
   "187110721591": 139.1,
