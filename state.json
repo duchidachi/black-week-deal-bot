@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T14:04:21+00:00"
+   "checked": "2026-12-16T14:37:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T14:03:58+00:00"
+   "checked": "2026-12-16T14:37:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T14:04:09+00:00"
+   "checked": "2026-12-16T14:37:28+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -33,41 +33,32 @@
    "baseline": 348.56,
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
-   "last": 358.76,
-   "checked": "2026-12-16T14:04:52+00:00"
+   "last": 351.62,
+   "checked": "2026-12-16T14:36:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T14:05:29+00:00"
+   "checked": "2026-12-16T14:38:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T14:04:40+00:00"
+   "checked": "2026-12-16T14:37:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T14:05:09+00:00"
+   "checked": "2026-12-16T14:37:17+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/color-projects-7-professional-kostenlos-heisede-2896338",
-  "https://www.mydealz.de/deals/xbox-pc-final-fantasy-vii-rebirth-fur-899-eur-und-digital-deluxe-edition-fur-1199-eur-xbox-play-anywhere-jeweils-85-rabatt-2896337",
-  "https://www.dealabs.com/bons-plans/resonance-a-plague-tale-legacy-jeux-playstation-5-3487004",
-  "https://www.dealabs.com/bons-plans/plaque-induction-portable-1-feu-4-cm-design-fin-fonctionnement-silencieux-42db-3487003",
-  "https://www.dealabs.com/bons-plans/10-des-60eur-dachat-king-jouet-3487002",
-  "https://www.dealabs.com/bons-plans/xiaomi-18-pro-12go-256go-3487000",
-  "https://www.chollometro.com/ofertas/mesita-de-noche-jysk-oplev-2-cajones-blancopino-recogida-gratis-en-tienda-2118909",
-  "https://www.chollometro.com/ofertas/hoka-clifton-11-zapatillas-running-asfalto-2118907",
-  "https://www.chollometro.com/ofertas/teclado-corsair-k65-pro-mini-rgb-65-distribucion-us-reacondicionado-2118906",
   "https://nl.pepper.com/kortingscode/eur750-shopgegoed-bij-notbranded-432561",
   "https://www.hotukdeals.com/deals/carte-dor-madagascan-vanilla-ice-cream-tub-900-ml-5066273",
   "https://www.hotukdeals.com/deals/ktc-pure-sunflower-extended-life-vegetable-oil-5-litres-5066272",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/el-caso-bourne-blu-ray-2119449",
   "https://www.chollometro.com/ofertas/gta-6-ps5-2119448",
   "https://www.chollometro.com/ofertas/auriculares-bluetooth-sennheiser-accentum-clip-true-wireless-negro-2119447",
-  "https://www.hotukdeals.com/deals/two-nights-berlin-2-people-janfeb-2027-select-dates-premier-inn-berlin-city-centre-rtn-flights-to-berlin-from-various-airports-ps97pp-5066653"
+  "https://www.hotukdeals.com/deals/two-nights-berlin-2-people-janfeb-2027-select-dates-premier-inn-berlin-city-centre-rtn-flights-to-berlin-from-various-airports-ps97pp-5066653",
+  "https://www.mydealz.de/deals/theme-park-095eur-klassik-simulationen-nur-auf-gog-pc-macos-2896590",
+  "https://www.mydealz.de/deals/lapierre-xelius-drs-90-carbon-rennrad-shimano-dura-ace-di2-carbon-carbon-dtswiss-erc1400-73-kg-grxxl-2896589",
+  "https://www.dealabs.com/bons-plans/cd-lady-gaga-mayhem-3487362",
+  "https://nl.pepper.com/aanbiedingen/cars-jeans-polo-maat-l-xl-432625",
+  "https://www.hotukdeals.com/deals/jibbers-5066692",
+  "https://www.hotukdeals.com/deals/mike-oldfield-hergest-ridge-vinyl-lp-5066691",
+  "https://www.hotukdeals.com/deals/church-tycoon-5066689",
+  "https://www.hotukdeals.com/deals/drink-the-ocean-5066688",
+  "https://www.hotukdeals.com/deals/lenovo-thinkstation-p7-tower-desktop-pc-intel-xeon-w5-32gb-ram-1tb-rtx-a4000-5066687"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797429798.1032183,
-  "ebay": 1797430858.9380944
+  "geizhals": 1797431788.4069855,
+  "ebay": 1797431788.4069855
  },
  "ebay_seen": {
   "187110721591": 139.1,
