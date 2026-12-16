@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/272-l-sacs-a-dechets-de-jardin-reutilisables-lot-de-3-3486679",
-  "https://www.chollometro.com/ofertas/antiladridos-para-perros-ultrasonidos-con-5-frecuencias-3-modos-ahuyentador-de-perros-con-alcance-15m-auto-detencion-para-pequenos-2118224",
-  "https://www.chollometro.com/ofertas/arcade1up-pinball-haunted-house-2118223",
-  "https://www.chollometro.com/ofertas/reloj-timex-marlin-jet-quartz-de-38-mm-2118222",
-  "https://www.chollometro.com/ofertas/nike-sportswear-zapatillas-field-general-2118221",
-  "https://www.chollometro.com/ofertas/stabilo-24-rotuladores-trio-a-z-2118220",
-  "https://www.chollometro.com/ofertas/stabilo-rotulador-trio-a-z-pack-de-24-2118219",
-  "https://www.chollometro.com/ofertas/braun-cortacesped-para-el-cuerpo-body-groomer-series-3-3-herramientas-de-afeitado-con-proteccion-skinguard-autonomia-de-80-min-2118218",
-  "https://www.chollometro.com/ofertas/recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217",
-  "https://www.chollometro.com/ofertas/reloj-timex-expedition-north-ridge-2118215",
-  "https://www.chollometro.com/ofertas/adidas-unisex-adulto-essentials-back-to-campus-bars-backpack-2118214",
-  "https://nl.pepper.com/aanbiedingen/25-korting-op-alle-moersleutel-bieren-432513",
   "https://www.hotukdeals.com/deals/deliciously-ella-chocolate-orange-dipped-almonds-8-x-75g-5065853",
   "https://www.hotukdeals.com/deals/buffalo-trace-white-dog-mash-1-spirit-625-abv-375cl-ps1853-with-max-subscription-5065854",
   "https://www.mydealz.de/deals/der-pschorr-restaurant-munchen-2896087",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/juego-steam-i-am-jesus-christ-treasure-royale-2118913",
   "https://nl.pepper.com/aanbiedingen/oral-b-io-6-holiday-edition-zwart-met-4-opzetborstels-en-reisetui-eur99-incl-verzending-432563",
   "https://nl.pepper.com/aanbiedingen/anker-powerbank-20000mah-87w-met-usb-c-kabel-432562",
-  "https://www.hotukdeals.com/deals/echo-dot-kids-2022-model-wi-fi-bluetooth-smart-speaker-with-1-year-of-amazon-kids-content-stardust-rainbow-swirl-owl-dragon-5066275"
+  "https://www.hotukdeals.com/deals/echo-dot-kids-2022-model-wi-fi-bluetooth-smart-speaker-with-1-year-of-amazon-kids-content-stardust-rainbow-swirl-owl-dragon-5066275",
+  "https://www.mydealz.de/deals/samsung-galaxy-a57-5g-128-gb-awesome-gray-sm-a576bds-2896342",
+  "https://www.mydealz.de/deals/hikmicro-t16-4g-wildkamera-24-mp-1080p-940-nm-64-gb-intern-app-gps-fur-10430-eur-versand-2896341",
+  "https://www.dealabs.com/bons-plans/ezu-de-parfum-armani-3487006",
+  "https://www.dealabs.com/bons-plans/lot-equipement-equitation-3487005",
+  "https://www.chollometro.com/ofertas/olla-electrica-multifuncional-de-800w-olla-inteligente-de-35l-con-revestimiento-antiadherente-2118917",
+  "https://www.chollometro.com/ofertas/wmf-diadem-plus-olla-baja-de-45-l-o-24-cm-con-tapa-de-cristal-de-acero-inoxidable-pulido-apta-para-todo-tipo-de-cocinas-2118916",
+  "https://www.chollometro.com/ofertas/nacon-hell-is-us-nintendo-switch-2-version-subtitulada-espanola-2118915",
+  "https://www.hotukdeals.com/deals/holts-tyreweld-emergency-puncture-repair-kit-5066282",
+  "https://www.hotukdeals.com/deals/goodyear-2pc-100g-reusable-car-dehumidifier-bags-heavy-duty-moisture-absorbers-for-vehicles-boats-small-confined-spaces-ss-ps628-5066281",
+  "https://www.hotukdeals.com/deals/tomb-raider-legacy-of-atlantis-ps5-5066280",
+  "https://www.hotukdeals.com/deals/ferrero-rocher-christmas-chocolate-box-24-chocolates-300g-ss-ps617ps552-5066277",
+  "https://www.hotukdeals.com/deals/hama-th-130-thermometer-hygrometer-black-5066276"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797404108.7792523,
-  "ebay": 1797404108.7792523
+  "ebay": 1797405157.7440865
  },
  "ebay_seen": {
   "187110721591": 139.1,
