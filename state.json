@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/mochila-newskill-mercury-para-portatil-156-con-puerto-usb-y-resistente-a-salpicaduras-2118098",
-  "https://www.chollometro.com/ofertas/moldeador-cecotec-bamba-ceramiccare-airglam-black-8-en-1-bombilla-inteligente-wifi-por-6490-eur-2118095",
   "https://www.chollometro.com/ofertas/bbida-dysney-sqrups-alcala-de-henares-2118094",
   "https://www.chollometro.com/ofertas/pack-4-ugreen-finetrack-mini-duo-2-finder-ios-find-my-et-android-find-hub-2118093",
   "https://www.chollometro.com/ofertas/mr-wonderful-carpeta-con-anillas-y-folios-urban-do-it-your-way-every-day-carpeta-con-4-anillas-goma-elastica-y-proteccion-antirayaduras-2118092",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/starrupture-sur-pc-dematerialise-steam-3486956",
   "https://www.hotukdeals.com/deals/tomb-raider-goty-edition-steam-pc-5066236",
   "https://www.hotukdeals.com/deals/ravensburger-horrified-dungeons-dragons-board-game-5066237",
-  "https://www.hotukdeals.com/deals/argos-christmas-soft-toys-yeti-gingerbread-man-animated-capybara-animated-kitten-animated-christmas-tree-dinosaur-more-free-cc-5066238"
+  "https://www.hotukdeals.com/deals/argos-christmas-soft-toys-yeti-gingerbread-man-animated-capybara-animated-kitten-animated-christmas-tree-dinosaur-more-free-cc-5066238",
+  "https://www.mydealz.de/deals/play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290",
+  "https://www.hotukdeals.com/deals/haier-h65s80guf-65-inch-qled-4k-ultra-hd-hdr-smart-freely-tv-6-year-warranty-with-code-5066239"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797396219.9634063,
-  "ebay": 1797396219.9634063
+  "ebay": 1797397260.362712
  },
  "ebay_seen": {
   "187110721591": 139.1,
