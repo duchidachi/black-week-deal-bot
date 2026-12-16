@@ -60,8 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/scalable-tagegeld-285-pa-auf-unbegrenztes-guthaben-ab-01012027-2896023",
-  "https://www.mydealz.de/deals/kniffel-spieleklassiker-in-der-metalldose-prime-2896024",
   "https://www.dealabs.com/bons-plans/samsung-odyssey-oled-g61sh-3486621",
   "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620",
   "https://www.dealabs.com/bons-plans/bouteille-de-vin-rouge-chateau-larrivet-haut-brion-rouge-2022-pessac-leognan-75cl-3486619",
@@ -1559,7 +1557,9 @@
   "https://www.hotukdeals.com/deals/oppo-enco-air5-pro-wireless-earbuds-bluetooth-60-55db-anc-matte-black-5066214",
   "https://www.hotukdeals.com/deals/screwfix-christmas-fleece-navy-various-sizes-available-5066213",
   "https://www.hotukdeals.com/deals/site-screwfix-christmas-jumper-blue-various-sizes-available-5066212",
-  "https://www.hotukdeals.com/deals/site-screwfix-christmas-bobble-hat-multi-colour-5066211"
+  "https://www.hotukdeals.com/deals/site-screwfix-christmas-bobble-hat-multi-colour-5066211",
+  "https://www.hotukdeals.com/deals/free-10-25-50-or-100-lidl-points-chance-to-win-1-of-1000-free-bakery-item-daily-for-1-year-via-lidl-wrapped-on-lidl-plus-app-5066218",
+  "https://www.hotukdeals.com/deals/assassins-creed-shadows-deluxe-ps21-avatar-frontiers-pandora-from-ashes-ps849-complete-ps1599-star-wars-outlaws-gold-ps10-pc-ubi-5066217"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1797384386.6251953,
-  "ebay": 1797384386.6251953
+  "ebay": 1797385426.1064527
  },
  "ebay_seen": {
   "187110721591": 139.1,
