@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/aspirador-escoba-sin-cable-eureka-stylus-elite-con-base-autovaciado-3l-24000-pa-60-min-cepillo-antienredos-led-2118101",
   "https://www.chollometro.com/ofertas/calculadora-sharp-el520xyr-naranja-2118099",
   "https://www.chollometro.com/ofertas/lampara-de-pie-rgb-newskill-atmosphere-con-mando-16-millones-de-colores-y-358-efectos-2118096",
   "https://www.chollometro.com/ofertas/mochila-newskill-mercury-para-portatil-156-con-puerto-usb-y-resistente-a-salpicaduras-2118098",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/schwiegermutter-sammeldeal-knipex-zangen-bei-amazon-im-angebot-2896289",
   "https://www.hotukdeals.com/deals/guinness-draught-stout-beer-15-x-440ml-cans-delayed-dispatch-5066235",
   "https://www.dealabs.com/bons-plans/ikea-family-couette-chaude-fjallarnika-duvet-et-plumes-240x220-cm-3486957",
-  "https://www.dealabs.com/bons-plans/starrupture-sur-pc-dematerialise-steam-3486956"
+  "https://www.dealabs.com/bons-plans/starrupture-sur-pc-dematerialise-steam-3486956",
+  "https://www.hotukdeals.com/deals/tomb-raider-goty-edition-steam-pc-5066236"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797394234.2375596,
-  "ebay": 1797394234.2375596
+  "ebay": 1797395293.5478313
  },
  "ebay_seen": {
   "187110721591": 139.1,
