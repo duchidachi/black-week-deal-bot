@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T21:12:32+00:00"
+   "checked": "2026-12-16T21:46:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T21:13:36+00:00"
+   "checked": "2026-12-16T21:45:28+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T21:13:47+00:00"
+   "checked": "2026-12-16T21:45:14+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-16T21:12:20+00:00"
+   "checked": "2026-12-16T21:46:25+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T21:13:07+00:00"
+   "checked": "2026-12-16T21:46:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T21:12:48+00:00"
+   "checked": "2026-12-16T21:45:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T21:13:18+00:00"
+   "checked": "2026-12-16T21:45:42+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/mousse-expansive-polyurethane-bostik-500-ml-3487278",
-  "https://www.chollometro.com/ofertas/entradas-de-cine-joven-para-golem-pamplona-a-1eur-campana-navidades-de-cine-menores-de-30-2119339",
-  "https://www.chollometro.com/ofertas/chaqueta-de-esqui-quechua-500-long-de-mujer-por-4499-eur-y-dos-modelos-mas-de-nieve-en-decathlon-2119342",
-  "https://nl.pepper.com/aanbiedingen/prenatal-eur15-korting-bij-besteding-vanaf-eur60-432613",
-  "https://www.hotukdeals.com/deals/the-rolling-stones-foreign-tongues-amazon-exclusive-alt-sleeve-pink-180g-vinyl-lp-5066620",
-  "https://www.hotukdeals.com/deals/versace-oud-noir-eau-de-parfum-100ml-5066619",
-  "https://www.hotukdeals.com/deals/starbucks-colombia-single-origin-medium-ground-100-arabica-coffee-200g-5066617",
-  "https://www.hotukdeals.com/vouchers/the-north-face-25-student-discount-on-selected-items-5066616",
-  "https://www.mydealz.de/deals/bplatz-riiffs-momento-extrait-de-parfum-100ml-fur-2066-eur-inkl-versand-2896537",
-  "https://www.dealabs.com/bons-plans/machine-a-granita-ninja-slushi-max-fs605-5-programmes-44l-3487283",
   "https://www.dealabs.com/bons-plans/mova-e50-pro-ultra-robot-aspirateur-laveur-30-000-pa-3487281",
   "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-z890-a-xtreme-ai-top-3487282",
   "https://www.dealabs.com/bons-plans/20-de-reduction-des-2-articles-achetes-parmi-une-selection-30-des-3-40-des-4-et-50-des-5-articles-3487276",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/walt-disney-princess-colour-pop-make-and-colour-your-own-pop-ups-5067014",
   "https://www.hotukdeals.com/deals/ryan-cahill-of-blood-and-fire-the-bound-and-the-broken-book-1-kindle-edition-5067013",
   "https://www.hotukdeals.com/deals/lindt-lindor-70-dark-chocolate-truffles-bag-1kg-ss-ps2185-5067012",
-  "https://www.hotukdeals.com/deals/fnatic-streak65-ultra-compact-mechanical-gaming-keyboard-uk-layout-low-profile-speed-ps2999-was-ps6720-at-overclockers-5067011"
+  "https://www.hotukdeals.com/deals/fnatic-streak65-ultra-compact-mechanical-gaming-keyboard-uk-layout-low-profile-speed-ps2999-was-ps6720-at-overclockers-5067011",
+  "https://www.mydealz.de/deals/gzg-bens-original-express-reis-inkl-xxl-450g-oder-street-food-gratis-testen-bis-399-eur-zuruck-taglich-1000-teilnahmen-ab-9-uhr-2896799",
+  "https://www.mydealz.de/deals/le-creuset-bbq-outdoor-grillpfanne-quadratisch26-cm-schwarz-m-2896798",
+  "https://www.mydealz.de/gutscheine/netto-online-30-eur-filialgutschein-geschenkt-ab-200-eur-bestellwert-ohne-mindesteinkaufswert-in-der-filiale-einlosbar-2896797",
+  "https://www.dealabs.com/bons-plans/hell-is-us-deluxe-edition-sur-xbox-series-dematerialise-store-islandais-3487620",
+  "https://www.dealabs.com/bons-plans/final-fantasy-xvi-sur-xbox-series-xs-dematerialise-3487618",
+  "https://www.chollometro.com/ofertas/cecotec-microondas-de-20l-proclean-3120-flatbed-potencia-de-700w-y-grill-de-800w-interior-ceramicomodo-descongelaciontecnologia-3dwave-2119995",
+  "https://www.chollometro.com/ofertas/netatmo-detector-de-monoxido-de-carbono-inteligente-wi-fi-autonomia-de-10-anos-alarma-de-85-db-certificaciones-en-50291-e-nf-2119993",
+  "https://nl.pepper.com/aanbiedingen/fanatical-pragmata-steam-key-gratis-mystery-game-of-coupon-voor-eur3449-432671",
+  "https://www.hotukdeals.com/deals/ryan-cahill-of-darkness-and-light-the-bound-and-the-broken-book-2-kindle-edition-5067016",
+  "https://www.hotukdeals.com/deals/gorewear-gore-tex-waterproof-caps-sm-lxl-in-3-styles-links-in-description-5067015"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797455523.765506,
-  "ebay": 1797456564.032097
+  "geizhals": 1797457487.3829086,
+  "ebay": 1797457487.3829086
  },
  "ebay_seen": {
   "187110721591": 139.1,
