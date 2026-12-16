@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/nnthing-phone-3a-pro-2896450",
-  "https://www.preisjaeger.at/deals/nintendo-switch-2-pro-controller-resident-evil-requiem-edition-kostenloser-versand-fur-nso-mitglieder-374507",
-  "https://www.dealabs.com/bons-plans/peluche-grogu-de-28-cm-3487164",
-  "https://www.dealabs.com/bons-plans/gyossait-deluxe-edition-gratuit-sur-pc-windows-itchio-sans-drm-3487163",
-  "https://www.dealabs.com/bons-plans/disney-premium-4k-1199-eurmois-pendant-6-mois-puis-1599-eur-sans-pub-4-ecrans-3487160",
-  "https://www.chollometro.com/ofertas/televisor-haier-smart-tv-s90-series-h65s900ux-qled-tamano-de-pantalla-65-google-tv-resolucion-4k-2119174",
-  "https://www.chollometro.com/ofertas/reebok-zignition-black-zapatillas-running-asfalto-2119172",
-  "https://www.chollometro.com/ofertas/gratis-plugin-vst3-lyricline-teleprompter-sincronizado-en-tu-daw-windows-mac-2119170",
-  "https://www.chollometro.com/ofertas/san-sebastian-hotel-4-estrellas-junto-a-la-concha-desde-16-euros-por-persona-noches-en-enero-y-febrero-de-2027-2119173",
-  "https://www.chollometro.com/ofertas/gafas-de-sol-de-hombre-carrera-coleccion-ducati-2119169",
-  "https://www.chollometro.com/ofertas/zapatillas-brooks-revel-9-medium-azul-marino-blanco-naranja-2119167",
-  "https://www.hotukdeals.com/deals/scenticles-sticks-x6-instore-bq-5066487",
-  "https://www.hotukdeals.com/deals/hasbro-nano-mals-cowbert-the-highland-cow-electronic-fidget-pet-brown-5066486",
-  "https://www.preisjaeger.at/deals/xbox-series-s-512gb-374530",
-  "https://www.preisjaeger.at/deals/yesss-special-xl-374529",
   "https://www.dealabs.com/bons-plans/selection-de-vestes-et-coupe-vents-nike-homme-en-promotion-chez-veepee-tech-windrunner-acg-3487169",
   "https://www.dealabs.com/bons-plans/simond-gants-moufle-de-ski-de-randonnee-2-en-1-3487168",
   "https://www.dealabs.com/bons-plans/assassins-creed-valhalla-complete-edition-sur-pc-en-dematerialise-ubisoft-connect-3487166",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/mini-olliebuho-asistente-del-sueno-de-viaje-2119803",
   "https://www.chollometro.com/ofertas/funda-para-movil-cellularline-sensation-para-apple-iphone-17-soft-touch-silicona-microfibra-rosa-2119802",
   "https://www.chollometro.com/ofertas/marvel-cosmic-invasion-xbox-2119801",
-  "https://www.hotukdeals.com/deals/elbow-grease-concentrated-floor-cleaner-orange-1l-ss-ps135-5066863"
+  "https://www.hotukdeals.com/deals/elbow-grease-concentrated-floor-cleaner-orange-1l-ss-ps135-5066863",
+  "https://www.mydealz.de/deals/vodafone-happy-lindt-schokolade-komplett-gratis-inklusive-kostenlosem-versand-uber-das-glucksrad-2896717",
+  "https://www.mydealz.de/deals/amazon-braun-series-7-elektrorasierer-72-n1200si-360-skinflex-prazisionstrimmer-wet-dry-verfugbar-ab-20012027-2896716",
+  "https://www.dealabs.com/bons-plans/polo-ami-taille-xxs-3487512",
+  "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-noir-80eur-offerts-3487510",
+  "https://www.dealabs.com/bons-plans/kiko-make-up-set-all-you-need-3487509",
+  "https://www.dealabs.com/bons-plans/ecran-pc-27-tcl-27p1ad-full-hd-fast-ips-amd-freesync-premium-3487508",
+  "https://www.dealabs.com/bons-plans/adherents-fnac-console-nintendo-switch-2-batterie-remplacable-jeu-nintendo-switch-sports-resort-80eur-sur-le-compte-fidelite-3487507",
+  "https://www.dealabs.com/bons-plans/fable-ps5-3487506",
+  "https://www.dealabs.com/bons-plans/robot-multifonction-lexpert-cuisine-bol-en-inox-de-3-l-800-recettes-via-50eur-sur-la-carte-3487505",
+  "https://www.dealabs.com/bons-plans/lego-art-31222-vincent-van-gogh-amandier-en-fleurs-decoration-murale-2903-pieces-3487504",
+  "https://www.dealabs.com/bons-plans/kenshi-3487503",
+  "https://www.chollometro.com/ofertas/lattafa-niche-emarati-mughal-fort-eau-de-parfum-100-ml-2119806",
+  "https://www.hotukdeals.com/deals/new-york-bagels-cinamon-sesame-plain-ps1-for-5-5066866",
+  "https://www.hotukdeals.com/deals/davidoff-hot-water-eau-de-toilette-110ml-5066865",
+  "https://www.hotukdeals.com/deals/nescafe-azero-decaf-americano-135g-bigger-tin-5066864"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797445629.5242589,
-  "ebay": 1797445629.5242589
+  "ebay": 1797446676.8845038
  },
  "ebay_seen": {
   "187110721591": 139.1,
