@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T05:16:46+00:00"
+   "checked": "2026-12-16T05:50:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T05:17:43+00:00"
+   "checked": "2026-12-16T05:51:29+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T05:17:26+00:00"
+   "checked": "2026-12-16T05:49:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T05:18:34+00:00"
+   "checked": "2026-12-16T05:50:24+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-16T05:17:11+00:00"
+   "checked": "2026-12-16T05:50:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T05:18:02+00:00"
+   "checked": "2026-12-16T05:50:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T05:18:20+00:00"
+   "checked": "2026-12-16T05:49:39+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mtb-ghost-riot-trail-cf-carbonlyriksuper-deluxedeore-2026-xl-2896038",
-  "https://www.mydealz.de/deals/bluebrixx-stores-10-auf-das-gesamte-brickbar-angebot-klemmbausteine-fur-mocs-2896037",
-  "https://www.dealabs.com/bons-plans/nintendo-switch-2-console-ea-sports-fc-27-standard-edition-fc27-3486637",
-  "https://www.chollometro.com/ofertas/lavadora-aeg-serie-6000-prosense-de-8kg-lfa6i8275a-2118156",
-  "https://www.chollometro.com/ofertas/macna-rancher-chaqueta-textil-impermeable-para-motocicletas-negrogris-2118153",
-  "https://www.chollometro.com/ofertas/prince-diamonds-and-pearls-bluray-2118152",
   "https://www.chollometro.com/ofertas/timbre-inalambrico-30-m-de-alcance-alerta-acustica-y-luminosa-2118151",
   "https://www.chollometro.com/ofertas/ngs-fog-pro-blue-raton-inalambrico-optico-silencioso-1000-dpi-2118150",
   "https://www.chollometro.com/ofertas/barberboss-afeitadora-electrica-5-en-1-para-mujer-2118149",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/carte-recharge-electra-offerte-3486967",
   "https://www.dealabs.com/bons-plans/dragon-ball-z-kakarot-sur-nintendo-switch-via-1425eur-sur-la-carte-selection-de-magasins-3486966",
   "https://www.dealabs.com/bons-plans/chaussures-de-tennis-asics-gel-challenger-15-homme-noirrouge-3486965",
-  "https://www.hotukdeals.com/deals/strata-heavy-duty-storage-trunk-with-lid-75l-60l-ps1120-145l-ps1680-42l-ps8-free-cc-5066246"
+  "https://www.hotukdeals.com/deals/strata-heavy-duty-storage-trunk-with-lid-75l-60l-ps1120-145l-ps1680-42l-ps8-free-cc-5066246",
+  "https://www.mydealz.de/deals/carmen-sandiego-40th-anniversary-edition-nintendo-switch-2896313",
+  "https://nl.pepper.com/aanbiedingen/nespresso-essenza-mini-432560",
+  "https://www.hotukdeals.com/deals/duracell-2032-lithium-coin-batteries-8-pack-3v-cr2032-ss-from-ps759-5066250",
+  "https://www.hotukdeals.com/deals/lanson-black-label-brut-nv-75cl-5066249",
+  "https://www.hotukdeals.com/deals/strata-curve-storage-boxes-with-lid-clear-3-x-24l-1-x-100l-ps933-3-x-42l-ps1399-4-x-30l-ps15-3-x-80l-ps2199-free-cc-5066248",
+  "https://www.hotukdeals.com/deals/tapo-c230-3k-5mp-pantilt-indoor-security-cctv-camera-sound-light-alarm-smart-ai-detection-360-view-night-vision-no-monthly-fee-5066247"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797398187.2670972,
-  "ebay": 1797399238.542198
+  "geizhals": 1797400165.6211288,
+  "ebay": 1797400165.6211288
  },
  "ebay_seen": {
   "187110721591": 139.1,
