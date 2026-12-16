@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T06:22:36+00:00"
+   "checked": "2026-12-16T06:56:22+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T06:24:03+00:00"
+   "checked": "2026-12-16T06:55:23+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T06:23:33+00:00"
+   "checked": "2026-12-16T06:55:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T06:23:04+00:00"
+   "checked": "2026-12-16T06:57:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 500.76,
-   "checked": "2026-12-16T06:22:52+00:00"
+   "last": 513.76,
+   "checked": "2026-12-16T06:56:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T06:23:46+00:00"
+   "checked": "2026-12-16T06:56:42+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T06:24:18+00:00"
+   "checked": "2026-12-16T06:55:55+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/jbl-pulse-6-432510",
-  "https://www.hotukdeals.com/deals/philips-oneblade-pro-360-authentic-face-body-electric-beard-trimmer-5065848",
-  "https://www.hotukdeals.com/deals/adidas-mens-street-talk-shoes-9-5065847",
-  "https://www.mydealz.de/deals/star-wars-outlaws-gold-wdition-inkl-season-pass-ubisoft-connect-pc-2896079",
-  "https://www.mydealz.de/gutscheine/tedi-30-auf-alle-weihnachtsartikel-2896076",
-  "https://www.mydealz.de/deals/little-nightmares-iii-mirror-edition-nintendo-switch-2-gkc-fur-4299eur-media-markt-abholung-2896075",
-  "https://www.dealabs.com/bons-plans/set-de-tennis-de-table-tibhar-pack-lebrun-avec-raquette-housse-3-balles-et-2-cartes-3486676",
-  "https://www.chollometro.com/ofertas/blokees-caja-sorpresa-precool-barrio-sesamo-serie-01-kit-de-construccion-aleatorio-pccomponentescom-2118208",
   "https://www.chollometro.com/ofertas/wenger-reloj-de-hombre-seaforce-2118207",
   "https://www.chollometro.com/ofertas/mesa-de-billar-blanca-diseno-premium-con-todo-incluido-2118206",
   "https://www.hotukdeals.com/deals/ron-dos-mares-medusa-de-cristal-xo-10-year-old-10-year-old-panamanian-rum-40-abv-70cl-5065849",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/casco-de-moto-hjc-rpha-12-kos-fibra-pim-evo-ece2206-2-pantallas-pinlock-solo-en-talla-s-2118895",
   "https://www.chollometro.com/ofertas/inhalador-sih-13-para-el-tratamiento-de-las-vias-respiratorias-2118894",
   "https://www.chollometro.com/ofertas/casco-de-moto-hjc-rpha-12-keres-carbono-ece2206-2pantallaspinlock-tallas-m-y-l-2118893",
-  "https://www.chollometro.com/ofertas/neptunia-sisters-vs-sisters-limited-edition-ps5-2118892"
+  "https://www.chollometro.com/ofertas/neptunia-sisters-vs-sisters-limited-edition-ps5-2118892",
+  "https://www.mydealz.de/deals/leonardo-roma-geschirr-set-fur-4995eur-595eur-vsk-16-teilig-6x-teller-6x-schale-6x-tasse-2855680",
+  "https://www.mydealz.de/deals/prime-spax-universalschraube-50-x-50-mm-100-stuck-t-star-plus-halbrundkopf-vollgewinde-4cut-wirox-a9j-0201010500503-2896336",
+  "https://www.dealabs.com/bons-plans/jumelles-astronomie-et-observation-longue-portee-celestron-skymaster-25x70-3486998",
+  "https://www.dealabs.com/bons-plans/aspirateur-traineau-sans-sac-dyson-big-ball-turbine-180-aw-via-20eur-sur-carte-fidelite-3486973",
+  "https://www.chollometro.com/ofertas/bolsa-tote-bag-thermica-super-mario-2118904",
+  "https://www.chollometro.com/ofertas/juego-de-llaves-de-tuerca-de-grifo-de-8-a-17-mm-llave-de-grifo-con-7-llaves-intercambiables-llave-de-grifo-2118903",
+  "https://www.chollometro.com/ofertas/bandai-mano-interactiva-la-cosa-de-miercoles-addams-efectos-especiales-con-movimiento-y-sonido-replica-realista-del-personaje-2118900",
+  "https://www.chollometro.com/ofertas/casco-de-moto-integral-shoei-nxr2-sheen-fibra-aim-ece2206-dd-azul-en-s-m-y-l-rojo-en-s-y-l-2118899"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797402141.0572877,
-  "ebay": 1797403184.2397661
+  "geizhals": 1797404108.7792523,
+  "ebay": 1797404108.7792523
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2064,7 +2064,8 @@
   "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271",
   "https://www.mydealz.de/deals/sika-epoxidharz-bodenbeschichtung-sikafloor-garage-kieselgrau-6kg-prime-2889101",
   "https://www.mydealz.de/deals/sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350",
-  "https://www.mydealz.de/deals/ao-hostels-hotels-1un-ab-59eur-69eur-inkl-fruhstuck-2-erw-bis-zu-2-kinder-twin-oder-familienzimmer-europaweit-an-42-standorten-2846084"
+  "https://www.mydealz.de/deals/ao-hostels-hotels-1un-ab-59eur-69eur-inkl-fruhstuck-2-erw-bis-zu-2-kinder-twin-oder-familienzimmer-europaweit-an-42-standorten-2846084",
+  "https://www.mydealz.de/deals/leonardo-roma-geschirr-set-fur-4995eur-595eur-vsk-16-teilig-6x-teller-6x-schale-6x-tasse-2855680"
  ],
  "geizhals": {}
 }
