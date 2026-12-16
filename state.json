@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T20:39:09+00:00"
+   "checked": "2026-12-16T21:12:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T20:40:15+00:00"
+   "checked": "2026-12-16T21:13:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T20:39:45+00:00"
+   "checked": "2026-12-16T21:13:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-16T20:41:06+00:00"
+   "checked": "2026-12-16T21:12:20+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T20:40:48+00:00"
+   "checked": "2026-12-16T21:13:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T20:40:04+00:00"
+   "checked": "2026-12-16T21:12:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T20:40:33+00:00"
+   "checked": "2026-12-16T21:13:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/de-buyer-crepe-pfanne-carbone-plus-aus-schwerem-eisenstahl-30-cm-mit-prime-ohne-versandkosten-2896530",
-  "https://www.mydealz.de/deals/4x-nedis-high-speed-hdmi-kabel-3m-fur-389eurstk-1560eur-oder-5m-fur-420eurstk-1680eur-4k-60hz-ethernet-vergoldet-3d-weiss-2852849",
-  "https://www.mydealz.de/deals/lego-technic-42241-gruner-bugatti-chiron-pur-sport-hypersportwagen-corp-b-2896529",
-  "https://www.preisjaeger.at/deals/sage-the-barista-touch-impress-espressomaschine-in-weiss-374539",
-  "https://www.preisjaeger.at/deals/schleich-farm-world-grosse-farm-mit-bauernhaus-42605-92-teile-kommt-nach-weihnachten-374538",
-  "https://www.dealabs.com/bons-plans/cool-maker-go-glam-nail-studio-machine-manucure-3487262",
-  "https://www.dealabs.com/bons-plans/fluffyfly-papillon-a-gonfler-30-cm-3487261",
-  "https://www.dealabs.com/bons-plans/brosse-soufflante-calor-activ-ub9520c0-3487260",
-  "https://www.dealabs.com/bons-plans/stanley-1913-quencher-h20-flowstate-trinkbecher-118l-coastal-teal-motion-3487258",
-  "https://www.dealabs.com/bons-plans/hendi-pate-combustible-pour-chafing-dish-bouteille-de-1l-3487256",
   "https://www.chollometro.com/ofertas/amstel-radler-cerveza-limon-pack-lata-12-x-33cl-2119310",
   "https://www.chollometro.com/ofertas/monitor-gaming-lg-ultragear-27g640a-b-27-ips-qhd2560-x-1440-300-hz-1-ms-nvidia-g-sync-freesync-premium-ajuste-altura-2119314",
   "https://www.chollometro.com/ofertas/essie-original-esmalte-de-unas-gel-couture-484-matter-of-fiction-2119312",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/007-first-light-xbox-series-xs-pc-game-iceland-xbox-store-no-vpn-required-5066992",
   "https://www.hotukdeals.com/deals/powerbank-225w-20000mah-pd20w-plus-usb-c-cable-sold-by-jaview-limited-fba-5066991",
   "https://www.hotukdeals.com/deals/harry-potter-1-6-blu-ray-used-very-good-with-code-5066990",
-  "https://www.hotukdeals.com/deals/reanimal-playstation-5-5066989"
+  "https://www.hotukdeals.com/deals/reanimal-playstation-5-5066989",
+  "https://www.mydealz.de/deals/zusatzlich-10eur-oder-5eur-bekommen-mit-code-rild-2896786",
+  "https://www.dealabs.com/bons-plans/souris-logitech-g5-series-g502-x-3487601",
+  "https://www.dealabs.com/bons-plans/dead-space-edition-digitale-deluxe-sur-xbox-series-xs-dematerialise-3487600",
+  "https://www.chollometro.com/ofertas/jersey-hombre-springfield-0064953-cuello-redondo-100-algodon-organico-varias-tallas-y-colores-1349eur-en-app-2119957",
+  "https://www.chollometro.com/ofertas/mattel-games-uno-flip-extreme-7-anos-2-6-jugadores-cartas-doble-cara-para-ninos-y-adultos-2119958",
+  "https://www.chollometro.com/ofertas/guns-of-eschaton-xbox-key-2119956",
+  "https://www.hotukdeals.com/deals/beastie-boys-pauls-boutique-vinyl-5066998",
+  "https://www.hotukdeals.com/deals/pet-grooming-20v-floof-pet-shaver-nail-grinder-kit-20ah-battery-control-hub-5066994",
+  "https://www.hotukdeals.com/deals/iniu-car-charger-cigarette-lighter-usb-charger-total-60w-usb-c-30wusb-a-30w-sold-by-simplelife-llc-fba-5066997",
+  "https://www.hotukdeals.com/deals/dewalt-brushless-hammer-drill-driver-kit-includes-2-x-2-ah-batteries-with-kit-bag-charger-in-store-5066996"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797453535.0944488,
-  "ebay": 1797454589.8431919
+  "geizhals": 1797455523.765506,
+  "ebay": 1797455523.765506
  },
  "ebay_seen": {
   "187110721591": 139.1,
