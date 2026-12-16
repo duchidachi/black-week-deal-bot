@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/decarnation-gog-pc-5066368",
-  "https://www.hotukdeals.com/deals/arvo-soft-close-toilet-seat-white-oval-lightweight-adjustable-hinges-sold-shipped-by-ansio-direct-5066367",
-  "https://www.hotukdeals.com/deals/cadbury-roses-tub-475g-ps150-cadbury-heroes-tub-475g-ps150-morrisons-half-price-wednesdays-justeat-5066366",
-  "https://www.hotukdeals.com/deals/apricot-up-to-60-off-sale-eg-cream-coat-5066351",
-  "https://www.mydealz.de/deals/xiaomi-tv-fx-43-4k-qd-mini-led-36-dimming-zonen-550-nits-fire-tv-fur-279eur-2896398",
-  "https://www.mydealz.de/deals/asus-prime-750w-gold-black-edition-gaming-pc-netzteil-750w-80-plus-gold-atx-31-pcie-51-vollmodular-semi-passiv-8-jahre-garantie-2896397",
-  "https://www.preisjaeger.at/deals/the-north-face-phantom-38-kletterrucksack-grosse-s-m-374523",
-  "https://www.dealabs.com/bons-plans/montre-mido-multifort-m0256271606100-3487095",
-  "https://www.dealabs.com/bons-plans/jeu-de-cartes-siggil-vf-capsicum-games-3487094",
-  "https://www.dealabs.com/bons-plans/tondeuse-a-barbe-pour-hommes-panasonic-er-sb60s-803-3487093",
-  "https://www.dealabs.com/bons-plans/montre-multifort-m0256273606100-3487092",
-  "https://www.dealabs.com/bons-plans/ikea-family-jusqua-20-sur-une-selection-de-linge-de-lit-matelas-surmatelas-et-peignoirs-3487090",
   "https://www.chollometro.com/ofertas/adaptador-retro-receiver-8bitdo-snes-2119070",
   "https://www.chollometro.com/ofertas/roll-road-flex-maleta-de-cabina-morado-35x55x20-cms-rigida-abs-cierre-de-combinacion-lateral-33l-278-kgs-4-ruedas-dobles-equipaje-mano-2119069",
   "https://www.chollometro.com/ofertas/reebok-zapatillas-dmx-run-6-azul-2119068",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/zapatillas-dc-shoes-cure-tallas-38-a-405-2119646",
   "https://www.hotukdeals.com/deals/rgb-led-christmas-cone-tree-silhouette-18m-free-cc-5066771",
   "https://www.hotukdeals.com/deals/lego-creator-3in1-fierce-dinosaur-31379-5066770",
-  "https://www.hotukdeals.com/deals/helly-hansen-mens-seven-j-jacket-5066769"
+  "https://www.hotukdeals.com/deals/helly-hansen-mens-seven-j-jacket-5066769",
+  "https://www.mydealz.de/deals/my-mmsaturn-15-auf-ausgewahlte-lego-artikel-zb-ego-super-mario-72051-donkey-kong-arcade-bausatz-mehrfarbig-fur-11049eur-2896654",
+  "https://www.dealabs.com/bons-plans/columbia-bonnet-whirlibird-junior-3-coloris-3487441",
+  "https://www.dealabs.com/bons-plans/puzzles-1000-500-pieces-jc-pieri-monument-valley-et-antelope-canyon-a-999-eur-chez-king-jouet-3487439",
+  "https://www.dealabs.com/bons-plans/matelas-avec-drap-housse-gitmex-140-x-200-x-25-cm-3487438",
+  "https://www.chollometro.com/ofertas/munich-break-54-zapatillas-hombre-2119654",
+  "https://www.chollometro.com/ofertas/zapatillas-de-running-nike-vaporfly-4-eliud-kipchoge-beigemulticolor-hombre-2119653",
+  "https://www.hotukdeals.com/deals/lego-creator-3in1-wild-animals-surprising-spider-31159-153-pieces-5066777",
+  "https://www.hotukdeals.com/deals/gorilla-gaming-killer-core-gaming-pc-amd-radeon-rx9070gre-ryzen-5-5500f-32gb-1tb-b550m-wi-fi-850w-gold-5066776",
+  "https://www.hotukdeals.com/deals/tonys-chocolonely-90g-bars-5066775",
+  "https://www.hotukdeals.com/deals/lego-creator-3in1-haunted-mansion-31167-736-pieces-5066774",
+  "https://www.hotukdeals.com/deals/pro-standard-mens-mens-nfl-classic-chenille-cotton-double-knit-full-zip-hoodie-5066773",
+  "https://www.hotukdeals.com/deals/vonhaus-small-double-electric-blanket-5066772"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797437728.7897186,
-  "ebay": 1797437728.7897186
+  "ebay": 1797438765.111751
  },
  "ebay_seen": {
   "187110721591": 139.1,
