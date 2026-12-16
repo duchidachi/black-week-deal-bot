@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T06:56:22+00:00"
+   "checked": "2026-12-16T07:29:28+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T06:55:23+00:00"
+   "checked": "2026-12-16T07:29:18+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T06:55:37+00:00"
+   "checked": "2026-12-16T07:28:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T06:57:11+00:00"
+   "checked": "2026-12-16T07:29:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.76,
-   "checked": "2026-12-16T06:56:54+00:00"
+   "last": 513.75,
+   "checked": "2026-12-16T07:29:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T06:56:42+00:00"
+   "checked": "2026-12-16T07:28:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T06:55:55+00:00"
+   "checked": "2026-12-16T07:28:15+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/puressentiel-roller-sinus-express-aux-6-huiles-essentielles-bio-5-ml-3486686",
-  "https://www.hotukdeals.com/deals/lattafa-asad-eau-de-parfum-100ml-spray-for-him-5065871",
-  "https://www.hotukdeals.com/deals/ks-tools-3000209-square-75mm-ps442-at-amazon-5065869",
-  "https://www.mydealz.de/deals/elektrische-kartenmischmaschine-mit-10-in-app-2896098",
-  "https://www.mydealz.de/deals/antonio-rossi-12er-pack-boxershorts-herren-baumwolle-stretch-bund-240eurstuck-s-bis-xl-2896097",
-  "https://www.mydealz.de/deals/joybuy-givenchy-gentleman-eau-de-parfum-100ml-fur-nur-4099-eur-inkl-versand-2896096",
-  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-cosori-turbo-tower-pro-smart-108-l-panier-ceramique-3486694",
-  "https://www.dealabs.com/bons-plans/ray-ban-meta-gen-2-headliner-lunettes-connectees-ia-camera-12-mp-video-3k-ultra-hd-commande-vocale-batterie-8h-3486692",
-  "https://www.dealabs.com/bons-plans/assassins-creed-valhalla-watch-dogs-legion-3486690",
-  "https://www.dealabs.com/bons-plans/selection-de-veste-polaire-glacier-north-face-tailles-s-a-3xl-3486687",
-  "https://www.chollometro.com/ofertas/viktor-rolf-spicebomb-eau-de-toilette-para-hombre-150-ml-2118260",
-  "https://www.chollometro.com/ofertas/hudora-columpio-colgante-nido-110cm-de-diametro-hasta-100kg-2118259",
-  "https://www.chollometro.com/ofertas/gran-turismo-7-playstation-5-2118258",
-  "https://www.chollometro.com/ofertas/ryobi-pulidoralijadora-inalambrica-one-de-18-v-rdp18-0-herramienta-desnuda-2118257",
-  "https://www.chollometro.com/ofertas/viktor-rolf-spicebomb-extreme-eau-de-parfum-para-hombre-90-ml-2118256",
   "https://www.chollometro.com/ofertas/2-cadenas-textiles-para-nieve-norauto-access-homologadas-tallas-m-l-y-xl-2118255",
   "https://www.chollometro.com/ofertas/soxco-10-pares-calcetines-tobilleros-mujer-hombre-verano-calcetines-cortos-bajos-paquete-de-10-2118254",
   "https://www.chollometro.com/ofertas/joumma-bags-mickey-studs-mochila-escolar-fabricada-en-poliester-2118253",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/ecoalf-alcudia-zapatillas-de-mujer-blancas-con-cordones-tallas-36-41-2118927",
   "https://www.chollometro.com/ofertas/wmf-provence-plus-bateria-de-cocina-acero-inoxidable-cromargan-tapas-de-cristal-profi-plus-2118926",
   "https://www.hotukdeals.com/deals/blueys-happy-snaps-deluxe-edition-switch-ps5-xbox-series-x-ps1599-at-smyths-toys-was-ps2999-free-click-collect-5066287",
-  "https://www.hotukdeals.com/deals/amazon-basics-256gb-micro-sd-card-with-adapter-a2-v30-read-speed-up-to-200mbs-5066286"
+  "https://www.hotukdeals.com/deals/amazon-basics-256gb-micro-sd-card-with-adapter-a2-v30-read-speed-up-to-200mbs-5066286",
+  "https://www.mydealz.de/deals/prime-spin-master-games-perplexus-epic-3d-kugellabyrinth-ab-8-jahren-2896348",
+  "https://www.mydealz.de/deals/mulheim-pokemon-30-jahre-ordner-kollektion-2896345",
+  "https://www.mydealz.de/deals/xiaomi-pad-8-pro-tablet-112-zoll-256gb-snapdragon-2896347",
+  "https://www.dealabs.com/bons-plans/prestige-collection-xl-edition-bundle-a-composer-avec-2-jeux-pc-sur-steam-au-choix-3487019",
+  "https://www.dealabs.com/bons-plans/sac-tote-bag-thermique-super-mario-3487018",
+  "https://www.dealabs.com/bons-plans/ea-sports-fc-27-switch-3487017",
+  "https://www.dealabs.com/bons-plans/sandisk-256-go-ultra-slider-cle-usb-type-c-usb-32-gen-1-avec-connecteur-retractable-jusqua-400-mbs-noire-3486999",
+  "https://www.dealabs.com/bons-plans/blu-ray-4k-les-aventures-de-rabbi-jacob-3487001",
+  "https://www.chollometro.com/ofertas/lululemon-define-cropped-nulu-chaqueta-de-entrenamiento-beige-de-mujer-tallas-xs-m-l-xl-y-xxl-2118940",
+  "https://www.chollometro.com/ofertas/severin-raclette-grill-con-piedra-natural-para-8-personas-1300-w-2118939",
+  "https://nl.pepper.com/aanbiedingen/death-note-boxset-all-in-one-edition-1-12-432567",
+  "https://www.hotukdeals.com/deals/chatgpt-plus-1-month-free-trial-selected-accounts-5066291",
+  "https://www.hotukdeals.com/deals/silentnight-ultrabounce-135-tog-duvet-king-bed-5066290",
+  "https://www.hotukdeals.com/deals/logitech-g305-lightspeed-wireless-gaming-mouse-black-w-app-code-free-cc-5066289",
+  "https://www.hotukdeals.com/deals/acer-predator-helios-18-ai-intel-core-ultra-9-275hx-32gb-ram-1tb-ssd-nvidia-geforce-rtx-5080-18-gaming-laptop-claim-game-controller-5066288"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797404108.7792523,
-  "ebay": 1797405157.7440865
+  "geizhals": 1797406083.0674489,
+  "ebay": 1797406083.0674489
  },
  "ebay_seen": {
   "187110721591": 139.1,
