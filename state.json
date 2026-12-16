@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/dlc-the-talos-principle-2-road-to-elysium-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5066188",
-  "https://www.dealabs.com/bons-plans/veste-adidas-entrada26-multi-du-xs-au-l-3486928",
-  "https://www.chollometro.com/ofertas/breville-freidora-de-aire-halo-flexi-horno-con-freidora-de-aire-doble-digital-11-l-air-fryer-10-raciones-2118762",
-  "https://www.hotukdeals.com/deals/2-x-ribena-summer-fruits-squash-850ml-ss-ps278ps233-or-4-on-ss-ps511ps421-5066194",
-  "https://www.hotukdeals.com/deals/my-hero-academia-alls-justice-nintendo-switch-2-5066193",
-  "https://www.hotukdeals.com/deals/wicked-2-movie-collection-2026-4k-to-buy-5066192",
-  "https://www.hotukdeals.com/deals/lorus-mens-chronograph-sunray-blue-dial-with-brown-leather-strap-watch-2-year-warranty-free-cc-5066197",
-  "https://www.hotukdeals.com/deals/nespresso-vertuo-pop-coffee-machine-free-2-travel-mugs-50-pods-discovery-12-pod-box-5066196",
-  "https://www.hotukdeals.com/deals/wicked-2-movie-bundle-uhd-prime-video-to-buy-5066195",
-  "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930",
-  "https://www.dealabs.com/bons-plans/chauffe-mains-electrique-lot-de-2-rechargeable-usb-3-niveaux-de-chaleur-455055-c-batterie-4000-mah-3486929",
-  "https://www.chollometro.com/ofertas/gillettelabs-body-intimate-maquinilla-corporal-hombre-4-recambios-2118772",
-  "https://www.chollometro.com/ofertas/cafeteria-mini-supermercado-play-toyz-2118771",
-  "https://www.chollometro.com/ofertas/ispensador-automatico-de-comida-para-gatos-3-litros-2118770",
   "https://www.chollometro.com/ofertas/porteria-de-futbol-acolchada-hudora-pro-tect-advanced-180-x-120-cm-acero-con-espuma-impermeable-red-cremallera-2118769",
   "https://www.chollometro.com/ofertas/pgm-juego-de-palos-de-golf-juego-completo-de-palos-de-golf-de-9-piezas-para-ninos-2118768",
   "https://www.chollometro.com/ofertas/fisher-price-telefono-parlanchin-con-ruedas-2118766",
@@ -1558,7 +1544,21 @@
   "https://nl.pepper.com/aanbiedingen/gratis-25-euro-laden-buiten-de-spits-voor-nieuwe-klanten-bij-fastned-432609",
   "https://www.hotukdeals.com/deals/segway-e3-pro-e-electric-scooter-silver-grey-5066602",
   "https://www.hotukdeals.com/deals/3048m-govee-christmas-string-lights-2s-5066601",
-  "https://www.hotukdeals.com/deals/bush-nt20-25ade-2kw-ceramic-portable-fan-heater-free-click-and-collect-5066600"
+  "https://www.hotukdeals.com/deals/bush-nt20-25ade-2kw-ceramic-portable-fan-heater-free-click-and-collect-5066600",
+  "https://www.dealabs.com/bons-plans/saumon-entier-3487271",
+  "https://www.dealabs.com/bons-plans/wordquest-vr-gratuit-sur-meta-quest-dematerialise-3487268",
+  "https://www.chollometro.com/ofertas/renova-rollos-de-cocina-maxi-absorption-extra-xxl-26-rollos-xxl-2-rollos-xxl-doble-capa-1-rollo-equivale-a-3-estandar-extra-absorcion-cr-2119332",
+  "https://www.chollometro.com/ofertas/d-link-eagle-pro-ai-ax1500-wifi-6-smart-router-2119326",
+  "https://www.chollometro.com/ofertas/fairy-ultra-poder-original-liquido-lavavajillas-4-x-1050ml-formula-efectiva-que-deja-los-platos-relucientes-impresionante-poder-antigrasa-2119322",
+  "https://www.chollometro.com/ofertas/ravensburger-puzzle-2000-piezas-el-senor-de-los-anillos-adultos-14-2119324",
+  "https://nl.pepper.com/aanbiedingen/insta360-x4-air-standard-bundle-at-aliexpress-432610",
+  "https://www.hotukdeals.com/deals/charles-montaine-champagne-75cl-ps1250-with-more-card-was-ps25-at-morrisons-5066609",
+  "https://www.hotukdeals.com/deals/uraqt-2pcs-led-number-plate-lamp-12v-24v-dc-waterproof-6-smd-taillight-universal-by-happysaller-fba-5066608",
+  "https://www.hotukdeals.com/deals/north-ridge-mens-tech-down-ii-jacket-black-red-grey-blue-various-sizes-5066607",
+  "https://www.hotukdeals.com/deals/adidas-mens-arsenal-goalkeeper-202526-short-sleeve-slim-fit-football-shirt-size-m-xl-5066606",
+  "https://www.hotukdeals.com/deals/mcvities-family-circle-biscuits-assortment-400g-clubcard-price-5066605",
+  "https://www.hotukdeals.com/deals/sistema-to-go-small-bento-lunch-165l-ps5-at-asda-5066604",
+  "https://www.hotukdeals.com/deals/google-pixel-watch-5-41-mm-wifi-all-colours-ps23005-wany-trade-selected-brands-paw-code-45mm-ps25905-10-credit-google-one-5066603"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797423872.3151813,
-  "ebay": 1797423872.3151813
+  "ebay": 1797424925.571168
  },
  "ebay_seen": {
   "187110721591": 139.1,
