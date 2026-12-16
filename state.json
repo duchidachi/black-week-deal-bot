@@ -60,11 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/now-up-to-50-off-christmas-clothing-including-jumpers-pyjamas-free-cc-over-ps40-free-delivery-over-ps50-5065766",
-  "https://www.mydealz.de/deals/messerblockset-zum-halben-preis-2896016",
-  "https://www.dealabs.com/bons-plans/nintendo-console-switch-2-batterie-remplacable-par-lutilisateur-3486611",
-  "https://www.dealabs.com/bons-plans/apple-macbook-pro-16-liquid-retina-xdr-m5-pro-cpu-18-coeurs-gpu-20-coeurs-48-go-ram-ssd-1-to-argent-3486608",
-  "https://www.dealabs.com/bons-plans/final-fantasy-vii-rebirth-carte-promotionnelle-exclusive-magic-the-gathering-sur-nintendo-switch-2-3486607",
   "https://www.chollometro.com/ofertas/escritorio-de-madera-para-oficina-y-casa-moderno-2118058",
   "https://www.chollometro.com/ofertas/princess-plancha-de-asar-28-x-28-cm-1900-w-2118056",
   "https://www.chollometro.com/ofertas/panorama-lampara-infantil-personalizada-con-la-huella-del-pie-de-tu-bebe-2118055",
@@ -1559,7 +1554,12 @@
   "https://www.hotukdeals.com/deals/now-up-to-50-argos-winter-sale-now-live-1000-lines-free-cc-5066191",
   "https://www.hotukdeals.com/deals/2-in-1-board-games-chess-set-and-draughts-board-games-5066190",
   "https://www.hotukdeals.com/deals/xel-nintendo-switch-5066189",
-  "https://www.hotukdeals.com/deals/dlc-the-talos-principle-2-road-to-elysium-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5066188"
+  "https://www.hotukdeals.com/deals/dlc-the-talos-principle-2-road-to-elysium-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5066188",
+  "https://www.dealabs.com/bons-plans/veste-adidas-entrada26-multi-du-xs-au-l-3486928",
+  "https://www.chollometro.com/ofertas/breville-freidora-de-aire-halo-flexi-horno-con-freidora-de-aire-doble-digital-11-l-air-fryer-10-raciones-2118762",
+  "https://www.hotukdeals.com/deals/2-x-ribena-summer-fruits-squash-850ml-ss-ps278ps233-or-4-on-ss-ps511ps421-5066194",
+  "https://www.hotukdeals.com/deals/my-hero-academia-alls-justice-nintendo-switch-2-5066193",
+  "https://www.hotukdeals.com/deals/wicked-2-movie-collection-2026-4k-to-buy-5066192"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1797380445.1332047,
-  "ebay": 1797380445.1332047
+  "ebay": 1797381493.0235784
  },
  "ebay_seen": {
   "187110721591": 139.1,
