@@ -60,8 +60,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pepsi-max-no-sugar-cans-24x330ml-5065800",
-  "https://www.hotukdeals.com/deals/oral-b-io3-electric-toothbrush-black-with-travel-case-and-spare-head-5065799",
   "https://www.hotukdeals.com/deals/peppermint-candy-canes-12-pack-or-mini-30-pack-5065797",
   "https://www.hotukdeals.com/deals/lego-star-wars-boba-fett-75455-discount-at-checkout-5065796",
   "https://www.hotukdeals.com/deals/hdmi-extender-47-inches-male-to-female-adapter-compatible-with-fire-tv-sticks-and-more-5065795",
@@ -1559,7 +1557,9 @@
   "https://www.dealabs.com/bons-plans/beeper-gants-chauffants-avec-batterie-2x5000-mah-3486950",
   "https://www.mydealz.de/deals/amazon-prime-abo-balisto-korn-mix-schokoriegel-getreide-musliriegel-grosspackung-20x37g-2896284",
   "https://www.mydealz.de/deals/muller-cb-silit-achat-topfset-4teilig-2896285",
-  "https://www.hotukdeals.com/deals/select-lego-sets-reduced-code-eg-city-60480-yellow-backhoe-loader-60492-passenger-jet-ps16-40807-birthday-numbers-ps1280-free-cc-5066228"
+  "https://www.hotukdeals.com/deals/select-lego-sets-reduced-code-eg-city-60480-yellow-backhoe-loader-60492-passenger-jet-ps16-40807-birthday-numbers-ps1280-free-cc-5066228",
+  "https://www.dealabs.com/bons-plans/selection-de-jeux-de-societe-version-kids-en-promotion-ex-mon-premier-unlock-histoires-de-canard-a-734eur-via-coupon-3486952",
+  "https://www.dealabs.com/bons-plans/oneshot-pc-dematerialise-sur-steam-3486951"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1572,7 +1572,7 @@
  ],
  "last_run": {
   "geizhals": 1797390299.0487518,
-  "ebay": 1797390299.0487518
+  "ebay": 1797391343.2872772
  },
  "ebay_seen": {
   "187110721591": 139.1,
