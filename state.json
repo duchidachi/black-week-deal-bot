@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T13:30:35+00:00"
+   "checked": "2026-12-16T14:04:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T13:32:24+00:00"
+   "checked": "2026-12-16T14:03:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T13:31:09+00:00"
+   "checked": "2026-12-16T14:04:09+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.76,
-   "checked": "2026-12-16T13:32:07+00:00"
+   "checked": "2026-12-16T14:04:52+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T13:31:54+00:00"
+   "checked": "2026-12-16T14:05:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T13:30:55+00:00"
+   "checked": "2026-12-16T14:04:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T13:31:38+00:00"
+   "checked": "2026-12-16T14:05:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/slips-reebok-2118826",
-  "https://www.chollometro.com/ofertas/mattel-brick-shop-masters-del-universo-busto-de-skeletor-2118825",
-  "https://www.chollometro.com/ofertas/lego-architecture-paris-ciudad-del-amor-2118824",
-  "https://www.chollometro.com/ofertas/sonoff-zigbee-sensor-de-temperatura-y-humedad-snzb-02p-requiere-zigbee-hub-2118822",
-  "https://www.chollometro.com/ofertas/carioca-maletin-escolar-color-set-37-lapices-y-rotuladores-2118851",
-  "https://www.hotukdeals.com/deals/motorola-rokr-600-bluetooth-speaker-5066206",
-  "https://www.mydealz.de/deals/bambulab-p2s-combo-100eur-preisnachlass-2896317",
-  "https://www.dealabs.com/bons-plans/remnant-2-ultimate-edition-sur-pc-steam-3486979",
-  "https://www.dealabs.com/bons-plans/jbl-charge-6-3486978",
-  "https://www.dealabs.com/bons-plans/friteuse-a-air-chaud-airfryer-nutribullet-8-l-double-bac-nba081b-3486977",
   "https://www.chollometro.com/ofertas/hoka-clifton-11-blanco-naranja-gris-y-negro-tallas-de-la-40-23-a-la-46-2118861",
   "https://www.chollometro.com/ofertas/skechers-sportmens-archfit20-tallas-39-a-46-2118860",
   "https://www.chollometro.com/ofertas/peluche-avance-marvel-10-cm-1-unidad-modelo-aleatorio-2118862",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/marvel-cosmic-invasion-para-switch-2119413",
   "https://www.chollometro.com/ofertas/marvel-cosmic-invasion-para-switch-2119412",
   "https://www.chollometro.com/ofertas/logitech-g29-driving-force-para-ps5ps4ps3pc-ea-sports-f1-25-ps5-2119411",
-  "https://www.hotukdeals.com/deals/james-bond-the-daniel-craig-collection-4k-blu-ray-5066666"
+  "https://www.hotukdeals.com/deals/james-bond-the-daniel-craig-collection-4k-blu-ray-5066666",
+  "https://www.mydealz.de/deals/amazon-prime-sparabo-kneipp-men-3-in-1-pflegedusche-dynamisch-200ml-mit-extrakten-aus-tonkabohne-und-bio-chia-fur-haut-haar-gesicht-2896565",
+  "https://www.mydealz.de/deals/gratis-elberadweg-handbuch-2027-radreisen-an-der-elbe-mainradweg-radelparadies-franken-guide-fur-fahrradtour-2896564",
+  "https://www.dealabs.com/bons-plans/gran-turismo-7-pour-playstation-5-3487333",
+  "https://www.dealabs.com/bons-plans/gran-turismo-7-pour-playstation-5-3487329",
+  "https://www.dealabs.com/bons-plans/lego-pokemon-poke-ball-moment-culte-pour-dresseur-72154-3487334",
+  "https://www.dealabs.com/bons-plans/dead-cells-return-to-castelvania-nintendo-switch-3487324",
+  "https://www.dealabs.com/bons-plans/volant-fanatec-gran-turismo-dd-pro-5-nm-pcps4ps5-3487331",
+  "https://www.dealabs.com/bons-plans/presse-a-chaud-cricut-easypress-se-12x10-30-x-25-cm-tapis-30-x-30-cm-cadeau-offert-a-10499eur-3487330",
+  "https://www.chollometro.com/ofertas/arcos-cuchillo-jamonero-con-alveolos-acero-inoxidable-240mm-2119417",
+  "https://www.hotukdeals.com/deals/a-quiet-place-part-2-4k-blu-ray-used-free-cc-5066667"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797427823.6431355,
-  "ebay": 1797428871.5795288
+  "geizhals": 1797429798.1032183,
+  "ebay": 1797429798.1032183
  },
  "ebay_seen": {
   "187110721591": 139.1,
