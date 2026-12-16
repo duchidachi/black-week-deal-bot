@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tomb-raider-goty-edition-steam-pc-5066236",
-  "https://www.hotukdeals.com/deals/ravensburger-horrified-dungeons-dragons-board-game-5066237",
-  "https://www.hotukdeals.com/deals/argos-christmas-soft-toys-yeti-gingerbread-man-animated-capybara-animated-kitten-animated-christmas-tree-dinosaur-more-free-cc-5066238",
-  "https://www.mydealz.de/deals/play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290",
-  "https://www.hotukdeals.com/deals/haier-h65s80guf-65-inch-qled-4k-ultra-hd-hdr-smart-freely-tv-6-year-warranty-with-code-5066239",
-  "https://www.mydealz.de/deals/fossil-raquel-es5306-damenuhr-aus-edelstahl-26-mm-silberfarben-mit-perlmuttzifferblatt-und-datum-2896281",
-  "https://www.mydealz.de/deals/lacoste-sammedeal-lacoste-trainingsjacke-sweatjacke-jacket-hooded-classic-strickpullover-cb-2896291",
-  "https://www.mydealz.de/deals/pokemon-ordner-kollektion-30-jahre-ohne-einladung-und-zum-uvp-7eur-versand-oder-abholung-leipzig-auf-cardmarket-zb-von-citycomics-2896288",
-  "https://www.mydealz.de/deals/ao-hostels-hotels-1un-ab-59eur-69eur-inkl-fruhstuck-2-erw-bis-zu-2-kinder-twin-oder-familienzimmer-europaweit-an-42-standorten-2846084",
-  "https://www.mydealz.de/gutscheine/sammeldeal-lokal-wuppertal-blauscoot-20-rabatt-auf-e-scooter-zb-segway-zt-3-pro-navee-rcb-joyor-2896261",
-  "https://www.mydealz.de/deals/lidl-plus-app-wrapped-20-punkte-geschenkt-2896295",
-  "https://www.mydealz.de/deals/inbus-flow-schraubendreher-inkl-12-bits-made-in-germany-id-73424-prime-2896293",
   "https://www.dealabs.com/bons-plans/cuissard-long-de-velo-a-bretelles-homme-perf-20-3486960",
   "https://www.dealabs.com/bons-plans/volant-de-course-logitech-g-pro-racing-wheel-trueforce-11-nm-xbox-pc-3486959",
   "https://www.dealabs.com/bons-plans/maillot-de-bain-1-piece-natation-loisirs-aquagym-decathlon-femme-rosy-marron-taille-40-au-56-3486958",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/mochila-rivacase-tegel-8465-para-portatiles-de-hasta-175-pulgadas-y-viajes-2119347",
   "https://nl.pepper.com/aanbiedingen/skechers-street-glitz-schoenen-voor-meisjes-432618",
   "https://www.hotukdeals.com/deals/carmex-lip-balm-peach-mango-burst-tube-for-dry-parched-lips-5066631",
-  "https://www.hotukdeals.com/deals/rey-del-istmo-25-year-old-premium-panamanian-golden-rum-70cl-44-abv-5066630"
+  "https://www.hotukdeals.com/deals/rey-del-istmo-25-year-old-premium-panamanian-golden-rum-70cl-44-abv-5066630",
+  "https://www.mydealz.de/deals/enbw-autostrom-mobile-fur-yello-kunden-46-cent-kwh-2896546",
+  "https://www.mydealz.de/deals/bplatz-afnan-turathi-blue-platz-7-in-parfumo-herrendufte-frische-zitrusaromen-wurzige-holzer-ambra-90ml-fur-2947eur-inkl-versand-2896545",
+  "https://www.mydealz.de/deals/famivac-saugroboter-mit-wischfunktion-absaugstation-20000-pa-350-min-2896544",
+  "https://www.preisjaeger.at/deals/beko-einbaubackofen-bbie12000x-im-angebot-bei-amazon-374544",
+  "https://www.dealabs.com/bons-plans/chargeur-intelligent-de-batterie-eafc-charge-automatique-ecran-lcd-reparation-par-impulsions-3487293",
+  "https://www.dealabs.com/bons-plans/15-de-remise-supplementaire-web-100-crayons-black-edition-faber-castell-3487292",
+  "https://www.dealabs.com/bons-plans/clavier-mecanique-en-bois-mu01-mountain-seclusion-usinage-cnc-du-noyer-3487291",
+  "https://www.chollometro.com/ofertas/recopilacion-mercado-circular-ikea-almacenaje-camas-griferiaelectrodomesticos-y-fundas-de-sofa-descuentos-entre-34-y-el-66-5-2119372",
+  "https://www.chollometro.com/ofertas/goodyear-calcetines-de-nieve-star-gripper-homologados-2119363",
+  "https://www.hotukdeals.com/deals/budapest-3-nights-bo33-hotel-family-suites-w-daily-breakfast-spa-access-wine-2-people-ps69-per-night-jan-feb-hotel-only-5066634",
+  "https://www.hotukdeals.com/deals/saucony-endorphin-azura-running-shoes-whitemulti-8-11-5066633",
+  "https://www.hotukdeals.com/deals/free-rspb-big-garden-birdwatch-printed-guide-by-post-20-off-free-delivery-on-foodfeeders-on-registering-29-31-jan-2027-at-rspb-5066632"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797425850.6082795,
-  "ebay": 1797425850.6082795
+  "ebay": 1797426898.5952833
  },
  "ebay_seen": {
   "187110721591": 139.1,
