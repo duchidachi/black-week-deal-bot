@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T03:05:44+00:00"
+   "checked": "2026-12-16T03:39:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T03:06:23+00:00"
+   "checked": "2026-12-16T03:38:10+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T03:05:59+00:00"
+   "checked": "2026-12-16T03:39:23+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T03:06:12+00:00"
+   "checked": "2026-12-16T03:39:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-16T03:05:13+00:00"
+   "checked": "2026-12-16T03:38:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T03:05:24+00:00"
+   "checked": "2026-12-16T03:37:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 490.8,
-   "checked": "2026-12-16T03:06:39+00:00",
+   "checked": "2026-12-16T03:39:34+00:00",
    "alerted_at": 490.8
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/baskets-homme-adidas-crazychaos-2000-blanc-et-orange-tailles-40-a-47-13-3486625",
   "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-jusqua-52-ghz-socket-am5-sans-ventirad-3486624",
   "https://www.chollometro.com/ofertas/star-wars-outlaws-gold-edition-ultimate-2118107",
   "https://www.chollometro.com/ofertas/bel-air-home-ventilador-de-techo-ares-motor-dc-led-36w-y-control-remoto-3-aspas-plegables-dormitorios-y-comedores-2118104",
@@ -1559,7 +1558,8 @@
   "https://www.hotukdeals.com/deals/argos-home-neon-effect-gingerbread-shaped-christmas-lights-5066231",
   "https://www.hotukdeals.com/deals/argos-home-neon-effect-rudolf-reindeer-shaped-christmas-lights-5066230",
   "https://www.hotukdeals.com/deals/acrylic-snowman-xmas-decoration-4-xmas-candy-canes-path-finder-lights-habitat-pack-of-4-xmas-spiral-tree-path-finder-lights-free-cc-5066229",
-  "https://www.mydealz.de/deals/quelleabverkauf-15-extra-rabatt-auf-kaffeevollautomaten-32-modelle-z-b-siemens-eq900-plus-fur-162010-eur-vgp-1849-eur-2896287"
+  "https://www.mydealz.de/deals/quelleabverkauf-15-extra-rabatt-auf-kaffeevollautomaten-32-modelle-z-b-siemens-eq900-plus-fur-162010-eur-vgp-1849-eur-2896287",
+  "https://www.hotukdeals.com/deals/monster-high-x-universal-monsters-frankenstein-doll-free-cc-5066234"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,8 +1571,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797390299.0487518,
-  "ebay": 1797391343.2872772
+  "geizhals": 1797392266.1487305,
+  "ebay": 1797392266.1487305
  },
  "ebay_seen": {
   "187110721591": 139.1,
