@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T19:01:17+00:00"
+   "checked": "2026-12-16T19:34:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T19:00:15+00:00"
+   "checked": "2026-12-16T19:33:18+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T19:02:05+00:00"
+   "checked": "2026-12-16T19:33:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-16T19:01:00+00:00"
+   "checked": "2026-12-16T19:34:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-16T19:00:48+00:00"
+   "checked": "2026-12-16T19:34:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T19:01:52+00:00"
+   "checked": "2026-12-16T19:35:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-16T19:00:28+00:00"
+   "checked": "2026-12-16T19:34:21+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/dji-osmo-360-standard-combo-4k-action-kamera-190-min-aufnahmezeit-105-gb-interner-speicher-2896478",
-  "https://www.mydealz.de/deals/beurer-ft-90-infrarot-fieberthermometer-kontaktlos-fur-babys-kinder-erwachsene-digitales-display-inkl-batterie-prime-2896477",
-  "https://www.mydealz.de/deals/tsun-dcu2000lite-2-kwh-balkonkraftwerk-speicher-2400w-pv-eingang-2-mppt-ip65-keine-mwst-versand-aus-deutschland-2896476",
-  "https://www.dealabs.com/bons-plans/barre-de-traction-gartistgo-power-tower-reglable-183-220-cm-entrepot-allemagne-3487212",
-  "https://www.dealabs.com/bons-plans/1-photo-sur-toile-30-x-20cm-3487211",
-  "https://www.dealabs.com/bons-plans/boitier-hummer-glock-wh-3487210",
-  "https://www.dealabs.com/bons-plans/lego-batman-lheritage-du-chevalier-noir-ps5-3487204",
-  "https://www.dealabs.com/bons-plans/les-fossiles-de-dinosaures-le-tyrannosaurus-rex-lego-jurassic-world-76968-3487208",
-  "https://www.dealabs.com/bons-plans/azul-kids-3487207",
-  "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edition-limitee-marathon-pour-ps5pciosandroid-vendeur-micromania-3487203",
-  "https://www.dealabs.com/bons-plans/coussin-photo-satin-ou-peluche-3487206",
-  "https://www.chollometro.com/ofertas/adidas-unisex-kids-chaqueta-impermeable-terrex-multi-2-layer-climaproof-ninos-2119228",
-  "https://www.chollometro.com/ofertas/mova-p50-ultra-robot-aspirador-con-fregado-navegacion-inteligente-y-base-multifuncion-2119226",
-  "https://www.chollometro.com/cupones/10002000-yums-2119224",
-  "https://www.chollometro.com/ofertas/coca-cola-zero-azucar-pack-10-x-200-ml-bebida-de-cola-sin-azucar-bajo-en-calorias-excelente-para-casa-fiestas-y-reuniones-2119221",
-  "https://www.chollometro.com/ofertas/dolce-gabbana-pour-homme-eau-de-toilette-para-hombre-200-ml-2119219",
-  "https://www.chollometro.com/ofertas/2-en-1-microscopio-portatil-1080p-1000x-20-ips-8-luces-led-con-grabacion-de-fotos-y-videos-2119217",
-  "https://www.chollometro.com/ofertas/ultenic-u19pro-aspiradora-sin-cable-90min-65kpa-doble-filtracion-hepa-2119222",
   "https://www.hotukdeals.com/deals/amazon-ember-43-4-series-with-fire-tv-newest-gen-4k-uhd-smart-tv-with-alexa-remote-hdr10-fast-processor-dolby-audio-5066530",
   "https://www.mydealz.de/deals/craft-beer-20-rabatt-schwarze-rose-2896482",
   "https://www.mydealz.de/deals/memoiren-einer-schnecke-2025-4k-hdr-digital-imdb-78-at-apple-tv-2896481",
@@ -1558,7 +1540,25 @@
   "https://www.chollometro.com/ofertas/eastrock-21-pulgadas-sapeli-ukelele-soprano-para-adultos-kit-de-ukulele-2119851",
   "https://www.chollometro.com/ofertas/arbol-de-navidad-estrecho-225-cm-nevado-con-luces-led-bicolores-11-modos-de-iluminacion-temporizador-2119854",
   "https://www.hotukdeals.com/deals/harbour-salmon-co-750g-salmon-joint-5066916",
-  "https://www.hotukdeals.com/deals/jbl-tune-680nc-wireless-on-ear-headphones-bt-60-adaptive-anc-smart-ambient-76hr-playtime-google-fast-pair-blue-5066915"
+  "https://www.hotukdeals.com/deals/jbl-tune-680nc-wireless-on-ear-headphones-bt-60-adaptive-anc-smart-ambient-76hr-playtime-google-fast-pair-blue-5066915",
+  "https://www.mydealz.de/deals/ikea-guthaben-10-2896745",
+  "https://www.mydealz.de/deals/fluge-nach-bali-indonesien-mit-qatar-airways-inkl-gepack-ruckflug-von-munchen-frankfurt-dusseldorf-jan-feb-2896744",
+  "https://www.mydealz.de/deals/connex-torx-schrauben-zb-6x120-2896742",
+  "https://www.mydealz.de/deals/prime-jack-jones-jeans-herren-tim-original-blue-denim-slim-fit-viele-grossen-jjitim-jos-519-noos-2896741",
+  "https://www.preisjaeger.at/deals/gratis-cent-fur-memeber-bitpanda-airdrop-371798",
+  "https://www.preisjaeger.at/deals/ab-1712-gratis-socken-in-der-mcdonalds-app-374534",
+  "https://www.dealabs.com/bons-plans/echelle-pro-a-prix-reduit-3487546",
+  "https://www.dealabs.com/bons-plans/temtem-sur-pc-steam-dematerialise-3487544",
+  "https://www.dealabs.com/codes-promo/carte-fidelite-30-des-99-eur-dachat-avec-le-code-xmascrazy-chez-nocibe-crazy-night-jusquau-1712-a-10-h-3487542",
+  "https://www.chollometro.com/ofertas/steelbook-malefica-maestra-del-mal-blu-ray-disney-2119859",
+  "https://nl.pepper.com/aanbiedingen/bosch-professional-103-delige-accessoireset-432662",
+  "https://nl.pepper.com/kortingscode/klm-geeft-tijdelijk-eur60-korting-op-vluchten-vanuit-belgie-en-luxemburg-incl-eurostar-432661",
+  "https://www.hotukdeals.com/deals/paladone-marvel-x-men-wolverine-ceramic-coffee-mug-5066923",
+  "https://www.hotukdeals.com/deals/merrell-tempo-mens-gore-tex-hiking-shoes-sizes-8-12-talus-wcode-5066922",
+  "https://www.hotukdeals.com/deals/puresport-creatine-monohydrate-powder-30-sachets-5g-micronised-unflavoured-creatine-supplement-for-women-men-5066921",
+  "https://www.hotukdeals.com/deals/victorinox-waiter-army-knife-5066920",
+  "https://www.hotukdeals.com/deals/3-pairs-sockwaddles-merino-wool-thermal-hiking-socks-cushioned-breathable-ps999-ps333-a-pair-at-amazon-5066918",
+  "https://www.hotukdeals.com/deals/huffy-pro-thunder-10-inch-balance-bike-ion-blue-5066917"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797447600.8036911,
-  "ebay": 1797448657.3994982
+  "geizhals": 1797449582.5905402,
+  "ebay": 1797449582.5905402
  },
  "ebay_seen": {
   "187110721591": 139.1,
