@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-16T00:21:48+00:00"
+   "checked": "2026-12-16T00:55:28+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-16T00:21:16+00:00"
+   "checked": "2026-12-16T00:55:41+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-16T00:21:36+00:00"
+   "checked": "2026-12-16T00:54:40+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-16T00:22:37+00:00"
+   "checked": "2026-12-16T00:54:58+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-16T00:22:06+00:00"
+   "checked": "2026-12-16T00:54:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-16T00:22:26+00:00"
+   "checked": "2026-12-16T00:53:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 490.8,
-   "checked": "2026-12-16T00:21:01+00:00",
+   "checked": "2026-12-16T00:54:05+00:00",
    "alerted_at": 490.8
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/elektromotorrad-fur-kinder-evercross-tech-ev13m-2896018",
-  "https://www.preisjaeger.at/deals/libropagro-skip-bo-kartenspiel-374499",
-  "https://www.dealabs.com/bons-plans/casque-sans-fil-pliable-fresh-n-rebel-clam-blaze-2-bt-53-autonomie-80-h-charge-rapide-app-my-sound-microphone-boutons-cliquables-3486613",
-  "https://www.dealabs.com/bons-plans/mizuno-sac-de-sport-unisexe-mizuno-team-holdall-medium-k3ey6a07-90-3486612",
-  "https://www.dealabs.com/bons-plans/cocotte-minute-seb-6l-clipsominut-3486599",
   "https://www.chollometro.com/ofertas/poco-f7-ultra-5g-version-global-12gb256gb-amarillo-nuevopoco-f7-ultra-5g-version-global-12gb256gb-amarillo-nuevo-2118067",
   "https://www.chollometro.com/ofertas/skechers-mujer-dlite-max-zapatillas-deportivas-2118066",
   "https://www.chollometro.com/ofertas/echo-dot-modelo-de-2022-altavoz-inteligente-wifi-y-bluetooth-2118065",
@@ -1559,7 +1554,12 @@
   "https://www.chollometro.com/ofertas/fisher-price-telefono-parlanchin-con-ruedas-2118766",
   "https://www.hotukdeals.com/deals/no7-pure-retinol-vitamin-c-spf-30-day-cream-duo-2x50ml-ps10-at-boots-ps10-tuesday-5066200",
   "https://www.hotukdeals.com/deals/saucony-triumph-24-mens-running-shoes-whitetranquil-sizes-8-10-11-ps6749-at-john-lewis-5066199",
-  "https://www.hotukdeals.com/deals/usb-c-extension-cable1m-usb-c-male-to-female-100w-usb-32-gen-2-10gbps-5066198"
+  "https://www.hotukdeals.com/deals/usb-c-extension-cable1m-usb-c-male-to-female-100w-usb-32-gen-2-10gbps-5066198",
+  "https://www.mydealz.de/deals/magic-the-gathering-geheimnisse-von-strixhaven-play-booster-display-2896250",
+  "https://www.dealabs.com/bons-plans/god-of-war-playstation-hits-ps4-quizz-fnac-generation-gamer-offert-3486934",
+  "https://www.dealabs.com/bons-plans/souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-25-600-ppp-rvb-poids-ajustable-11-boutons-programmables-3486932",
+  "https://nl.pepper.com/aanbiedingen/crispy-chicken-432557",
+  "https://www.hotukdeals.com/deals/dlc-high-on-life-high-on-knife-xbox-one-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5066201"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,8 +1571,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797380445.1332047,
-  "ebay": 1797381493.0235784
+  "geizhals": 1797382415.1660323,
+  "ebay": 1797382415.1660323
  },
  "ebay_seen": {
   "187110721591": 139.1,
