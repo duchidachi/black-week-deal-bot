@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-15T23:49:10+00:00"
+   "checked": "2026-12-16T00:21:48+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-15T23:48:53+00:00"
+   "checked": "2026-12-16T00:21:16+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-15T23:48:20+00:00"
+   "checked": "2026-12-16T00:21:36+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,32 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 358.99,
-   "checked": "2026-12-15T23:48:39+00:00"
+   "checked": "2026-12-16T00:22:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 500.76,
-   "checked": "2026-12-15T23:49:38+00:00"
+   "checked": "2026-12-16T00:22:06+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-15T23:49:58+00:00"
+   "checked": "2026-12-16T00:22:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
-   "last": 526.99,
-   "checked": "2026-12-15T23:48:02+00:00"
+   "last": 490.8,
+   "checked": "2026-12-16T00:21:01+00:00",
+   "alerted_at": 490.8
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ezilif-heavy-duty-uv-waterproof-barbecue-cover-rip-proof-oxford-120-x-60-x-120cm-147-x-61-x-117cm-ps1197-sold-by-izer-fba-5065765",
-  "https://www.hotukdeals.com/deals/lego-technic-custom-garage-ford-mustang-gt-car-42236-973-pieces-5065764",
-  "https://www.mydealz.de/deals/belkin-ultracharge-70-w-usb-c-ladegerat-einziehbares-usb-c-kabel-2896014",
-  "https://www.mydealz.de/deals/prime-abus-kettenschloss-steel-o-chain-880-fahrradschloss-aus-gehartetem-stahl-abus-sicherheitslevel-8-110cm-4349eur-2896013",
   "https://www.mydealz.de/deals/bmw-318i-touring-m-sport-mit-156-ps-und-8-gang-automatik-ahk-18-m-felgen-parking-assistant-3-zonen-klima-dt-neuwagen-2896003",
   "https://www.preisjaeger.at/deals/google-pixel-11-pro-xl-256gb-oliva-amazones-mit-amazon-student-374498",
   "https://www.preisjaeger.at/deals/mobelix-monatssparer-zb-silva-fondueset-29eur-fackelmann-pfannenset-ecolution-grau-10eur-gourmetmaxx-schokoladenbrunnen-fur-15eur-374497",
@@ -1558,7 +1555,11 @@
   "https://www.hotukdeals.com/deals/diet-coke-cola-coke-zero-24-x-330ml-cans-5059826",
   "https://www.hotukdeals.com/deals/sainsburys-00-alcohol-free-blackcurrant-spritz-taste-the-difference-75cl-nectar-price-5059606",
   "https://www.hotukdeals.com/deals/berghaus-kids-kirkhale-baffle-jacket-members-price-ps2897-save-52-5066170",
-  "https://www.hotukdeals.com/deals/ingenious-sports-lover-golf-putting-cup-5066167"
+  "https://www.hotukdeals.com/deals/ingenious-sports-lover-golf-putting-cup-5066167",
+  "https://www.hotukdeals.com/deals/gillettelabs-i7-body-intimate-hair-trimmer-for-men-with-3-combs-5066181",
+  "https://www.hotukdeals.com/deals/interstellar-4k-uhd-hdr-dolby-vision-to-buy-prime-video-5066179",
+  "https://www.hotukdeals.com/deals/ea-sports-fc-27-standard-edition-xbox-one-xbox-series-xs-5066178",
+  "https://www.hotukdeals.com/deals/interstellar-4k-dolby-vision-extras-to-buy-5066177"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1571,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797378465.1549976,
-  "ebay": 1797379522.1936803
+  "geizhals": 1797380445.1332047,
+  "ebay": 1797380445.1332047
  },
  "ebay_seen": {
   "187110721591": 139.1,
