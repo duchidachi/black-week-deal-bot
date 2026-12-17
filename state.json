@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-the-vintage-vice-city-pack-ps5-5067693",
-  "https://www.hotukdeals.com/deals/fiio-tt11-bluetooth-automatic-turntable-black-audio-technica-at3600l-aluminium-aptx-hd-low-latency-sbc-phono-5-year-warranty-5067692",
-  "https://www.mydealz.de/deals/lg-oled65g58lw-164-cm-65-oled-tv-fernseher-2897204",
-  "https://www.mydealz.de/deals/sammeldeal-ios-appstore-android-google-play-saga-spiele-2897205",
-  "https://www.mydealz.de/deals/ryanair-memmingen-weeze-nach-tirana-hinzuruck-3398eur-im-jan-2027-zb-15-1801-ab-memmingen-nur-kleine-tasche-2897203",
-  "https://www.mydealz.de/deals/chromagun-2-dye-hard-nintendo-switch-2-fur-1870eur-inkl-versand-amazones-2897202",
-  "https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271",
-  "https://www.mydealz.de/deals/prime-sonoya-mizuno-und-2-weitere-10-film-sci-fi-collection-dvd-2020-2897197",
-  "https://www.dealabs.com/bons-plans/batterie-externe-ugreen-300w-48000-mah-portable-charge-rapide-3488115",
-  "https://www.dealabs.com/bons-plans/enceinte-portable-soundcore-par-anker-boom-3i-3488118",
-  "https://www.dealabs.com/bons-plans/razer-quick-charging-stand-pour-manette-ps5-charge-rapide-alimentation-par-usb-navigation-a-une-main-noir-minuit-3488117",
-  "https://www.dealabs.com/bons-plans/immortals-fenyx-rising-sur-nintendo-switch-dematerialise-3488116",
   "https://www.dealabs.com/bons-plans/machine-de-boxe-musicale-pour-enfants-3488112",
   "https://www.chollometro.com/ofertas/ttamagotchi-paradise-neon-planets-en-tienda-oficial-bandai-2120869",
   "https://www.chollometro.com/ofertas/o-boticario-nativa-spa-orquidea-noire-set-regalo-crema-y-aceite-corporal-locion-hidratante-corporal-400-ml-y-aceite-corporal-perfumado-200ml-2120868",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/lidl-5eur-de-remise-des-50eur-dachat-3488412",
   "https://www.chollometro.com/ofertas/kiko-milano-twist-n-twinkle-holiday-set-de-regalo-de-maquillaje-2121478",
   "https://www.chollometro.com/ofertas/juegos-de-construccion-pokemon-mega-desde-499eur-factori-discount-viernes-1812-2117776",
-  "https://www.chollometro.com/ofertas/panettone-gotas-cacao-500-gramos-carrefour-compras-50eur-con-cupon-2111914"
+  "https://www.chollometro.com/ofertas/panettone-gotas-cacao-500-gramos-carrefour-compras-50eur-con-cupon-2111914",
+  "https://www.mydealz.de/deals/ikea-family-grunka-kuchenhelfer-set-aus-edelstahl-mit-bratenwender-loffel-und-zwei-kellen-4-teilig-vor-ort-2897479",
+  "https://www.mydealz.de/deals/tomb-raider-legacy-of-atlantis-gkc-fur-nintendo-switch-2-vorbestellung-2897478",
+  "https://www.mydealz.de/deals/bestsecret-adidas-ultraboost-5-schwarz-weiss-ab-8025eur-8175eur-2897477",
+  "https://www.mydealz.de/deals/immortals-fenyx-rising-399eur-gold-edition-599eur-nur-fur-pc-adventure-xbox-nintendo-switch-steam-epic-games-ubisoft-ab-352eur-2897476",
+  "https://www.mydealz.de/deals/jbl-jbl-partybox-stage-320-effektiv-246eur-2897475",
+  "https://www.dealabs.com/bons-plans/ratchet-clank-rift-apart-pc-steam-3488415",
+  "https://www.dealabs.com/bons-plans/veste-matelassee-columbia-powder-lite-ii-hooded-homme-3488414",
+  "https://www.dealabs.com/bons-plans/via-app-recharge-ve-a-001eurkwh-sur-une-selection-de-nouvelles-stations-atlante-3488411",
+  "https://www.chollometro.com/ofertas/logitech-mx-keys-s-teclado-inalambrico-us-intl-qwerty-perfil-bajo-escritura-silenciosa-programable-iluminado-bluetooth-usb-c-recarga-2121479",
+  "https://www.hotukdeals.com/deals/squirrel-with-a-gun-nintendo-switch-2-5068116",
+  "https://www.hotukdeals.com/deals/daewoo-dehumidifier-12l-5068115",
+  "https://www.hotukdeals.com/deals/minecraft-java-bedrock-edition-pc-key-ww-5068114"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797548506.866153,
-  "ebay": 1797548506.866153
+  "ebay": 1797549554.6964526
  },
  "ebay_seen": {
   "187110721591": 139.1,
