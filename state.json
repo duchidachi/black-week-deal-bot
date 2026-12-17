@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T07:41:45+00:00"
+   "checked": "2026-12-17T08:14:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T07:40:01+00:00"
+   "checked": "2026-12-17T08:15:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T07:42:01+00:00"
+   "checked": "2026-12-17T08:14:56+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T07:40:48+00:00"
+   "checked": "2026-12-17T08:14:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.72,
-   "checked": "2026-12-17T07:40:17+00:00"
+   "last": 513.74,
+   "checked": "2026-12-17T08:13:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T07:40:36+00:00"
+   "checked": "2026-12-17T08:13:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-17T07:41:09+00:00"
+   "checked": "2026-12-17T08:14:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/soundcore-anker-q20i-hybrid-active-noise-cancelling-foldable-wireless-headphones-5066839",
-  "https://www.mydealz.de/deals/vodafone-happy-google-ai-pro-inkl-5-tb-cloud-speicher-gemini-31-pro-2-monate-gratis-statt-4398-eur-2896696",
-  "https://www.preisjaeger.at/deals/dm-live-gratis-artdeco-mascara-amazing-effect-01-black-6-ml-374553",
-  "https://www.preisjaeger.at/deals/akko-5075-v5-tmr-iso-magnetic-gaming-tastatur-75-8k-0005mm-rt-magmech-10000mah-iso-us-nur-bis-2012-374528",
-  "https://www.dealabs.com/bons-plans/magnesium-bisglycinate-1500-mg-vitamine-b6-pharmazen-120-gelules-via-coupon-3487484",
-  "https://www.dealabs.com/bons-plans/sihoo-b100-se-chaise-de-bureau-avec-support-lombaire-dynamique-noir-3487483",
-  "https://www.dealabs.com/bons-plans/35-des-2-coffrets-achetes-chez-marionnaud-3487482",
-  "https://www.dealabs.com/bons-plans/champagne-brut-vranken-fondateur-aop-via-3eur-cagnottes-3487481",
-  "https://www.chollometro.com/ofertas/logitech-m196-bluetooth-mouse-off-white-2119771",
-  "https://www.chollometro.com/ofertas/zapatillas-nike-force-1-lv8-utility-ps-tallas-41-42-425-44-2119770",
-  "https://www.chollometro.com/ofertas/arbol-de-navidad-artificial-180-cm-estructura-desmontable-ramas-abatibles-soporte-metalico-plegable-tbs038-2119772",
-  "https://www.chollometro.com/ofertas/chaqueta-de-entretiempo-gap-field-jacket-verde-para-hombre-2119769",
-  "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
   "https://nl.pepper.com/aanbiedingen/insta360-x4-air-starter-bundle-at-joybuy-432615",
   "https://www.hotukdeals.com/deals/philips-shaver-series-5000-wet-dry-electric-mens-shaver-in-metallic-blue-with-precision-trimmer-and-soft-pouch-model-s546518-5066843",
   "https://www.hotukdeals.com/deals/reserve-a-free-spot-at-the-salvation-army-christmas-dinner-pentre-wales-5003261",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/ninja-woodfire-grill-bbq-cleaning-brush-5067304",
   "https://www.hotukdeals.com/deals/alien-1979-4k-uhd-blu-ray-5067303",
   "https://www.hotukdeals.com/deals/lego-icons-holiday-express-train-set-10361-wcode-5067302",
-  "https://www.hotukdeals.com/deals/yaheetech-36cm-king-metal-bed-frame-5ft-heavy-duty-steel-slat-support-150-x-200-cm-5067301"
+  "https://www.hotukdeals.com/deals/yaheetech-36cm-king-metal-bed-frame-5ft-heavy-duty-steel-slat-support-150-x-200-cm-5067301",
+  "https://www.mydealz.de/deals/nbb-end-of-year-sale-zb-hyperx-cloudx-stinger-2-core-headset-fur-xbox-3098eur-weiteres-von-acer-razer-msi-2896900",
+  "https://www.mydealz.de/deals/levis-unisex-socken-mit-batwing-logo-crew-cut-6er-pack-prime-2896950",
+  "https://www.dealabs.com/bons-plans/temple-of-the-wumpus-gratuit-sur-pc-dematerialise-3487826",
+  "https://www.dealabs.com/bons-plans/magnesium-bisglycinate-1500-mg-avec-vitamine-b6-90-gelules-vegan-3487824",
+  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-jeu-xbox-series-x-et-xbox-series-s-3487823",
+  "https://www.dealabs.com/bons-plans/distribution-gratuite-de-sapins-de-noel-nordmann-ikea-mennecy-91-3487822",
+  "https://www.dealabs.com/bons-plans/bracelet-femme-en-argent-925-avec-coeur-reglable-a-799eur-au-lieu-de-1799eur-3487820",
+  "https://www.chollometro.com/ofertas/dia-sin-iva-por-nueva-apertura-de-mediamarkt-en-figueres-girona-incluidas-consolas-y-apple-dia-17-de-diciembre-2117659",
+  "https://nl.pepper.com/aanbiedingen/actie-tot-365-rente-op-nieuw-spaargeld-met-een-spaardeposito-en-10-keer-kans-op-eur5000-432697",
+  "https://www.hotukdeals.com/deals/kangaroo-poo-mens-jersey-shorts-camo-5067307",
+  "https://www.hotukdeals.com/deals/livarno-led-wallceiling-light-3-styles-3-year-warranty-5060988",
+  "https://www.hotukdeals.com/deals/lidl-bakery-demi-baguette-4-for-1ps-lidl-plus-price-5060830",
+  "https://www.hotukdeals.com/deals/remington-almond-allure-d4807-hair-dryer-lilac-with-code-free-click-collect-5067306"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797493184.968299,
-  "ebay": 1797494248.4841206
+  "geizhals": 1797495181.095061,
+  "ebay": 1797495181.095061
  },
  "ebay_seen": {
   "187110721591": 139.1,
