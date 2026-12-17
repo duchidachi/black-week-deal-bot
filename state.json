@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T09:20:26+00:00"
+   "checked": "2026-12-17T09:52:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T09:19:31+00:00"
+   "checked": "2026-12-17T09:53:14+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T09:20:02+00:00"
+   "checked": "2026-12-17T09:51:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T09:19:17+00:00"
+   "checked": "2026-12-17T09:52:32+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T09:18:59+00:00"
+   "checked": "2026-12-17T09:52:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T09:20:15+00:00"
+   "checked": "2026-12-17T09:52:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-17T09:20:40+00:00"
+   "checked": "2026-12-17T09:53:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/stanley-1913-quencher-h20-flowstate-trinkbecher-089l-azure-spulmaschinenfest-bpa-frei-prime-2889048",
-  "https://www.mydealz.de/deals/mckinley-damen-roto-iii-w-fleecejacke-437588-901-melangeblue-aqua-fur-1898-eur-inkl-versand-bei-picksport-2896772",
-  "https://www.mydealz.de/deals/lloyd-pulse-77-sneaker-2896771",
-  "https://www.mydealz.de/deals/adidas-herren-tiro-25-essentials-trainingsoberteil-jd0433-blackwhite-fur-1898-eur-inkl-versand-bei-picksport-2896770",
-  "https://www.chollometro.com/ofertas/londres-en-navidad-vuelos-3-noches-de-hotel-2119911",
-  "https://www.hotukdeals.com/deals/dewalt-wet-dry-corded-vacuum-cleaner-38-litre-with-21m-hose-warehouse-price-5066963",
-  "https://www.hotukdeals.com/deals/immortals-fenyx-rising-xbox-oneseries-xs-5066962",
-  "https://www.hotukdeals.com/deals/salomon-mens-alphaglide-gore-tex-trail-running-shoes-size-12-5066961",
   "https://www.hotukdeals.com/deals/xbox-the-lord-of-the-rings-war-in-the-north-legacy-edition-5066960",
   "https://www.hotukdeals.com/deals/skate-3-xbox-one-series-xs-5066959",
   "https://www.mydealz.de/deals/kaufland-xtra-personalisiert-telekom-prepaid-jahrestarif-mit-360gb-5g-fur-8995eur-2896776",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/lidl-stollen-cake-5067395",
   "https://www.hotukdeals.com/deals/get-2-travel-mugs-50-coffee-pods-free-with-selected-nespresso-coffee-machines-includes-sale-items-23-lines-included-5067394",
   "https://www.hotukdeals.com/deals/iceland-luxury-beef-wellington-108kg-5067392",
-  "https://www.hotukdeals.com/deals/spanx-womens-assets-high-waist-thong-thong-brand-assets-5067391"
+  "https://www.hotukdeals.com/deals/spanx-womens-assets-high-waist-thong-thong-brand-assets-5067391",
+  "https://www.mydealz.de/deals/sammeldeal-ubersicht-zu-rabattaktionen-von-escape-rooms-in-ganz-deutschland-sortiert-nach-plz-bereich-2893400",
+  "https://www.mydealz.de/deals/hugo-boss-winter-sale-mit-bis-zu-40-rabatt-extra-10-ab-2-sale-artikeln-zb-regular-fit-sakko-aus-stretch-wolle-95-schurwolle-2897006",
+  "https://www.dealabs.com/bons-plans/roomba-875-combobase-3487906",
+  "https://www.dealabs.com/bons-plans/montre-connectee-google-pixel-watch-acier-argbracelet-galet-4g-3487905",
+  "https://www.dealabs.com/bons-plans/lor-espresso-capsules-de-cafe-splendente-intensite-7-compatibles-nespresso-50-capsules-260g-soit-100-3487904",
+  "https://www.dealabs.com/bons-plans/chaussure-de-trail-nike-pegasus-acg-trail-du-40-au-485-3487903",
+  "https://nl.pepper.com/aanbiedingen/android-google-play-store-wreckfest-chicken-police-voor-eur010-in-plaats-van-999eur-spongebob-the-cosmic-shake-voor-eur1-432721",
+  "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-grey-chino-trousers-5067397"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797499118.5522237,
-  "ebay": 1797500162.7737198
+  "geizhals": 1797501086.7087557,
+  "ebay": 1797501086.7087557
  },
  "ebay_seen": {
   "187110721591": 139.1,
