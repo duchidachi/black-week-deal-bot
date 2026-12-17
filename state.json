@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/joybuy-ecovacs-deebot-x9-pro-omni-saug-wischroboter-16600-pa-ozmo-roller-wischwalze-truedge-zerotangle-30-omni-station-2896604",
-  "https://www.mydealz.de/deals/arc-raiders-xbox-key-multiplayer-koop-extraktionsadventure-pc-xbox-serie-sx-xbox-play-anywhere-metacritic-88-68-2896603",
-  "https://www.dealabs.com/bons-plans/80-sur-le-compte-fidelite-des-25eur-sur-la-lessive-liquide-ariel-3487376",
-  "https://www.chollometro.com/ofertas/invicta-mochila-act-fold-slim-negra-20-l-2119513",
-  "https://www.chollometro.com/ofertas/2-noches-viena-imperial-vueloshotel-4-con-desayuno-junto-al-metro-y-cerca-del-centro-austria-feb-2119512",
   "https://www.chollometro.com/ofertas/hama-maletin-para-portatil-de-hasta-41-cm-162-2119511",
   "https://www.chollometro.com/ofertas/mediarange-adaptador-de-carga-rapida-gan-de-30-w-2119509",
   "https://www.chollometro.com/ofertas/amazon-basics-lapices-escolares-de-madera-con-borradores-preafilados-mina-suave-y-resistente-naranja-30-und-025-und-2119508",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/sienna-medium-signature-logo-convertible-crossbody-bag-5067133",
   "https://www.hotukdeals.com/deals/lluminations-despicable-me-minions-7-movie-collection-prime-video-to-buy-5067132",
   "https://www.hotukdeals.com/deals/karcher-window-vacuum-cleaner-5067131",
-  "https://www.hotukdeals.com/deals/parkside-circular-saw-5067130"
+  "https://www.hotukdeals.com/deals/parkside-circular-saw-5067130",
+  "https://www.mydealz.de/deals/teeling-small-batch-irish-whiskey-rum-cask-finish-07-l-46-vol-fur-2254-eur-prime-2653-eur-ohne-prime-amazon-2896837",
+  "https://www.dealabs.com/bons-plans/pokemon-coffret-dresseur-delite-30-anniversaire-du-jcc-pokemon-1-carte-promo-entierement-illustree-9-boosters-et-des-accessoires-3487694",
+  "https://www.chollometro.com/ofertas/oura-ring-5-silver-2120148",
+  "https://www.chollometro.com/ofertas/wreckfest-o-titan-quest-android-2120147",
+  "https://www.chollometro.com/ofertas/absolum-xbox-store-2120146"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797467358.0287943,
-  "ebay": 1797467358.0287943
+  "ebay": 1797468465.8751025
  },
  "ebay_seen": {
   "187110721591": 139.1,
