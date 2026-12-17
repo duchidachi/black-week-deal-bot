@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/virgin-atlantic-worldwide-flight-sale-rtn-partner-airlines-eg-manchester-or-lhr-to-new-york-ps400-lhr-to-seattle-ps386-more-5067594",
-  "https://www.mydealz.de/deals/depeche-mode-m-2cd-2dvd-2897134",
-  "https://www.dealabs.com/bons-plans/jean-levis-513-slim-straight-homme-w29-l32-coloris-tree-topper-adv-stretch-coupe-taille-basse-3488041",
-  "https://www.dealabs.com/bons-plans/elden-ring-shadow-of-the-erdtree-sur-ps5-3488040",
-  "https://www.dealabs.com/bons-plans/panier-pour-chat-2-en-1-pet-dreamteam-40-x-40-cm-3488039",
-  "https://www.dealabs.com/bons-plans/coque-spigen-slim-armor-cs-compatible-samsung-galaxy-s25-ultra-vendeur-tiers-3488038",
-  "https://www.chollometro.com/ofertas/mantecados-selectos-la-estepena-280-gr-2120784",
-  "https://www.chollometro.com/ofertas/comfee-pyra17b-60-campana-extractora-de-pared-400-m3h-60cm-negro-iluminacion-led-recirculacion-o-canalizacion-3-velocidades-2120783",
-  "https://www.chollometro.com/ofertas/fuze-tea-original-sabor-limon-zero-azucar-pack-24-latas-de-330-ml-068eurlata-2120782",
-  "https://www.chollometro.com/ofertas/seagate-skyhawk-ai-st8000ve001-8tb-35-pulgadas-7200rpm-2120781",
-  "https://www.chollometro.com/ofertas/fossil-cadena-de-acero-inoxidable-para-hombre-2120780",
-  "https://nl.pepper.com/aanbiedingen/brandweerman-sam-helikopter-en-politiequad-432753",
   "https://nl.pepper.com/aanbiedingen/new-balance-sale-432752",
   "https://www.hotukdeals.com/deals/samsung-galaxy-s26-ultra-silicone-magnet-case-black-5067605",
   "https://www.hotukdeals.com/deals/7-nights-northern-europe-cruise-inside-cabin-full-board-i-no-fly-2-adults-20-27-feb-2027-from-southampton-i-po-iona-i-wcode-5067604",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/hyperx-cloud-ii-pro-71-gaming-headset-black-red-5068011",
   "https://www.hotukdeals.com/deals/baldurs-gate-3-deluxe-dlc-ps552-pc-steam-steam-deck-5068010",
   "https://www.hotukdeals.com/deals/lg-75qned70b6a-75-inch-qned-4k-ultra-hd-smart-tv-5yr-warranty-in-store-online-5068009",
-  "https://www.hotukdeals.com/deals/saxa-table-salt-750g-5068008"
+  "https://www.hotukdeals.com/deals/saxa-table-salt-750g-5068008",
+  "https://www.preisjaeger.at/deals/xgimi-elfin-flip-4k-rgb-triple-laser-google-tv-heimkino-projektor-mit-bis-zu-200-zoll-bei-mediamarkt-374575",
+  "https://www.preisjaeger.at/deals/samsung-s26-ultra-512gb-in-verschiedenen-farben-373611",
+  "https://www.dealabs.com/bons-plans/jurassic-world-evolution-3-sur-xbox-series-x-3488350",
+  "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-beauvais-bva-venise-trevise-tsf-italie-du-24-au-27-janvier-2027-bagage-inclus-3488347",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-stack-5-3488340",
+  "https://www.dealabs.com/bons-plans/chaise-haute-bebe-roba-evolutive-en-bois-3-coloris-disponibles-3488342",
+  "https://www.hotukdeals.com/deals/daewoo-denver-4-slice-retro-toaster-wide-slots-smoked-grey-sda2748ge-5068022",
+  "https://www.hotukdeals.com/deals/two-point-hospital-pc-steam-5068021",
+  "https://www.hotukdeals.com/deals/3-x-jumbo-sponge-5068020",
+  "https://www.hotukdeals.com/deals/it-takes-two-pc-steam-steam-deck-5068018",
+  "https://www.hotukdeals.com/deals/milwaukee-4932500397-10-pieces-shockwave-impact-duty-screwdriver-bit-carabiner-set-5068017",
+  "https://www.hotukdeals.com/deals/draper-venom-handsaw-350mm-second-fix-double-ground-hand-tool-high-carbon-steel-blade-5068016"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797540588.5141873,
-  "ebay": 1797540588.5141873
+  "ebay": 1797541650.1589377
  },
  "ebay_seen": {
   "187110721591": 139.1,
