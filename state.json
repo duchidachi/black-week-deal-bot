@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cortina-luces-navidad-exterior-3x2m-200-led-blanco-calido-luzes-natal-2120888",
-  "https://www.chollometro.com/ofertas/auriculares-behringer-hpm1000-con-cable-conectividad-alambrica-para-musica-negro-y-plata-2120887",
   "https://www.chollometro.com/ofertas/playmobil-wwe-multipack-attitude-era-set-de-figuras-con-undertaker-stone-cold-steve-austin-y-triple-h-2120886",
   "https://www.chollometro.com/ofertas/soundcore-select-4-go-altavoz-bluetooth-portatil-ipx7-con-20-horas-de-autonomia-y-carga-rapida-2120885",
   "https://www.chollometro.com/ofertas/jocca-plancha-de-pelo-profesional-con-placas-ceramicas-2120884",
@@ -1558,7 +1556,9 @@
   "https://www.chollometro.com/ofertas/ea-sports-fc-27-ultimate-edition-xbox-series-xs-and-xbox-one-codigo-de-descarga-2121494",
   "https://www.hotukdeals.com/deals/sonic-racing-crossworlds-nintendo-switch-2-edition-5068128",
   "https://www.hotukdeals.com/deals/rv-there-yet-nintendo-switch-2-5068127",
-  "https://www.hotukdeals.com/deals/hush-puppies-naomi-mary-jane-shoes-silver-size-8-ps1999-delivered-prime-ps35-spend-at-amazon-5068125"
+  "https://www.hotukdeals.com/deals/hush-puppies-naomi-mary-jane-shoes-silver-size-8-ps1999-delivered-prime-ps35-spend-at-amazon-5068125",
+  "https://www.dealabs.com/bons-plans/lego-ideas-21367-la-fusee-de-tintin-3488424",
+  "https://www.hotukdeals.com/deals/kena-bridge-of-spirits-nintendo-switch-2-5068130"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797550480.1040132,
-  "ebay": 1797550480.1040132
+  "ebay": 1797551530.9797547
  },
  "ebay_seen": {
   "187110721591": 139.1,
