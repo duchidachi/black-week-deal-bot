@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T01:03:28+00:00"
+   "checked": "2026-12-17T01:38:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T01:03:47+00:00"
+   "checked": "2026-12-17T01:36:41+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T01:05:13+00:00"
+   "checked": "2026-12-17T01:36:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T01:05:32+00:00"
+   "checked": "2026-12-17T01:38:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T01:04:53+00:00"
+   "checked": "2026-12-17T01:37:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T01:04:21+00:00"
+   "checked": "2026-12-17T01:37:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-17T01:04:40+00:00"
+   "checked": "2026-12-17T01:38:17+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-mujer-galaxy-8-running-shoes-2119546",
-  "https://www.chollometro.com/ofertas/muneca-nancy-aitana-alphahouse-2119545",
-  "https://www.chollometro.com/ofertas/joola-entrenamiento-avanzado-de-3-estrellas-bolas-40-mm-de-diametro-pelotas-de-tenis-de-mesa-2119543",
-  "https://www.chollometro.com/ofertas/razer-blackshark-v2-x-auriculares-gaming-71-blancos-2119542",
   "https://www.chollometro.com/ofertas/tv-haier-qled-75-4k-google-tv-2119541",
   "https://www.chollometro.com/ofertas/pack-de-2-mandos-inalambricos-indeca-raptor-para-ps4-20eurud-2119540",
   "https://www.chollometro.com/ofertas/fuji-x-half-con-casback-150eur-fuji-60eur-vale-alimentacion-2119538",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/streets-of-rage-4-xbox-series-xsonepc-5067171",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-knit-pyjama-trouser-small-5067170",
   "https://www.hotukdeals.com/deals/nothing-phone-4b-8gb-unlocked-android-smartphone-50mp-ois-camera-677-120hz-amoled-display-5200mah-battery-33w-black-or-white-5067169",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-blend-jumper-xl-5067177"
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-blend-jumper-xl-5067177",
+  "https://www.dealabs.com/bons-plans/montre-digitale-casio-vintage-iconic-a168wa-3ayes-avec-alarme-unisexe-3487713",
+  "https://www.hotukdeals.com/deals/lepro-solar-security-flood-lights-with-motion-sensor-1200lm-separate-solar-panel-48m-cable-rc-ip65-wp-sold-by-lepro-ukfba-5067180",
+  "https://www.hotukdeals.com/deals/ea-sports-fc-27-pc-5067179",
+  "https://www.hotukdeals.com/deals/red-dead-redemption-2-pc-rockstar-xbox-one-xbox-series-xs-ps1044-w-code-5067178"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797469391.1022096,
-  "ebay": 1797470456.894901
+  "geizhals": 1797471383.9507802,
+  "ebay": 1797471383.9507802
  },
  "ebay_seen": {
   "187110721591": 139.1,
