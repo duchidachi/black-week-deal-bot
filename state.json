@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T23:01:58+00:00"
+   "checked": "2026-12-17T23:35:31+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T23:03:14+00:00"
+   "checked": "2026-12-17T23:35:15+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T23:02:26+00:00"
+   "checked": "2026-12-17T23:34:57+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T23:03:30+00:00"
+   "checked": "2026-12-17T23:36:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T23:02:44+00:00"
+   "checked": "2026-12-17T23:35:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T23:02:08+00:00"
+   "checked": "2026-12-17T23:36:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-17T23:02:56+00:00"
+   "checked": "2026-12-17T23:36:13+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/lego-star-wars-peperkoek-at-at-walker-kerst-bouwpakket-40806-432769",
-  "https://nl.pepper.com/aanbiedingen/unho-draagbare-houtkachel-voor-oa-tenten-camping-432768",
   "https://www.mydealz.de/deals/fluge-abu-dhabi-vae-ab-dortmund-nurnberg-berlin-koln-dusseldorf-mit-pegasus-ab-149eur-hin-zuruck-jan-marz-2027-2897207",
   "https://www.preisjaeger.at/deals/1000-extra-p-auf-den-online-einkauf-ab-20eur-uber-payback-374562",
   "https://www.dealabs.com/bons-plans/star-wars-battlefront-ii-sur-xbox-one-series-xs-dematerialise-3488125",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/eurythmics-annie-lennox-dave-stewart-greatest-hits-3488417",
   "https://www.dealabs.com/bons-plans/gilet-de-sauvetage-gonflable-automatique-170n-4-coloris-3488416",
   "https://nl.pepper.com/aanbiedingen/32-smart-monitor-m5-m50f-fhd-samsung-ing-rentepunten-432826",
-  "https://nl.pepper.com/aanbiedingen/shark-powerdetect-let-op-gratis-bezorging-zondag-27-juni-2027-voor-prime-leden-432822"
+  "https://nl.pepper.com/aanbiedingen/shark-powerdetect-let-op-gratis-bezorging-zondag-27-juni-2027-voor-prime-leden-432822",
+  "https://www.mydealz.de/deals/control-resonant-playstation-5-fur-4598eur-cdiscount-2897485",
+  "https://www.dealabs.com/bons-plans/siege-auto-cybex-pallas-g2-i-size-3488420"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797548506.866153,
-  "ebay": 1797549554.6964526
+  "geizhals": 1797550480.1040132,
+  "ebay": 1797550480.1040132
  },
  "ebay_seen": {
   "187110721591": 139.1,
