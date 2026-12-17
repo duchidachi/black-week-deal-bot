@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/camisa-pepe-jeans-solid-oxford-shirt-blanca-para-hombre-2120844",
-  "https://www.chollometro.com/ofertas/mochila-urbana-american-tourister-urban-groove-ug16-de-36-cm-y-17-l-2120843",
-  "https://www.chollometro.com/ofertas/prince-of-persia-the-lost-crown-ps5-2120842",
-  "https://www.chollometro.com/ofertas/nike-mens-pegasus-42-running-shoes-tallas-41-44-445-455-475-485-2120841",
   "https://www.chollometro.com/ofertas/nivea-soft-crema-hidratante-para-rostro-cuerpo-y-manos-500-ml-48-h-de-hidratacion-hidratante-multiusos-con-vitamina-e-y-aceite-de-jojoba-2120840",
   "https://www.hotukdeals.com/deals/govee-tv-backlight-3-lite-with-fish-eye-correction-function-5067681",
   "https://www.hotukdeals.com/deals/apple-iphone-17-blacksage-63-256gb-5g-refurbished-excellent-like-new-unlocked-sim-free-lavinder-ps61127-5067680",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/ghd-wave-triple-barrel-185c-ondulador-de-pelo-2121443",
   "https://www.hotukdeals.com/deals/return-flights-from-london-gatwick-lgw-to-hong-kong-hkg-from-ps324-april-may-dates-checked-bag-hand-luggage-incl-5068098",
   "https://www.hotukdeals.com/deals/maribel-conserve-assorted-450g-choose-from-cherry-raspberry-strawberry-apricot-5068097",
-  "https://www.hotukdeals.com/deals/on-running-on-cloudspike-amplius-running-spikes-5068096"
+  "https://www.hotukdeals.com/deals/on-running-on-cloudspike-amplius-running-spikes-5068096",
+  "https://www.dealabs.com/bons-plans/rokr-puzzle-3d-en-bois-harpe-3488402",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-spin-master-games-pat-patrouille-tour-infernale-3488401",
+  "https://www.chollometro.com/ofertas/eurythmics-annie-lennox-dave-stewart-greatest-hits-2121449",
+  "https://www.hotukdeals.com/deals/shock-absorber-activewear-womens-leggings-x-small-5068099"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797546531.944806,
-  "ebay": 1797546531.944806
+  "ebay": 1797547578.5077598
  },
  "ebay_seen": {
   "187110721591": 139.1,
