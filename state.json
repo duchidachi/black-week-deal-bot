@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/staedtler-185-m24-noris-colour-colouring-pencils-24-assorted-colours-tin-of-24-pencils-5067368",
-  "https://www.hotukdeals.com/deals/spyro-a-realm-beyond-ps5-xbox-series-x-nintendo-switch-2-pre-order-5067366",
-  "https://www.mydealz.de/deals/zwilling-enfinigy-standmixer-silber-1600-watt-18-l-mediamarkt-2896989",
-  "https://www.mydealz.de/gutscheine/rm-time-20-auf-nicht-reduzierte-und-10-auf-reduzierte-uhren-2896988",
-  "https://www.mydealz.de/deals/lassig-kindergartenrucksack-rolltop-verschiedene-modelle-im-angebot-amazon-prime-zb-lilac-2832eur-andere-farben-bis-3343eur-2896987",
-  "https://www.mydealz.de/deals/fritzpowerline-1260-wlan-set-mesh-wi-fi-5-bis-zu-12-gbits-dualband-wlan-245-ghz-powerline-stromnetz-bis-12-gbits-fritz-avm-lan-2849607",
-  "https://www.mydealz.de/deals/timberland-6-inch-premium-waterproof-boots-wheat-gr-41-46-primaloft-fur-12594-eur-inkl-versand-lidl-2896986",
-  "https://www.preisjaeger.at/deals/zooplus-gratis-regenschirm-ab-39eur-bestellung-bis-2112-374570",
-  "https://www.dealabs.com/bons-plans/support-moteur-hbm-500-kg-3487890",
-  "https://www.dealabs.com/bons-plans/montre-hamilton-khaki-field-quartz-40-mm-h68551833-3487889",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-force-1-01-cuir-light-armyblack-sail-du-40-au-485-3487888",
-  "https://www.dealabs.com/bons-plans/bureau-dangle-sanodesk-147-x-127-cm-avec-support-decran-pour-etudier-jouer-et-travailler-via-coupon-vendeur-tiers-3487887",
-  "https://www.dealabs.com/bons-plans/chaussette-sukmoden-lot-de-2-paire-thermiques-extra-epaisses-pour-homme-et-femme-vendeur-tiers-via-coupon-3487886",
   "https://www.chollometro.com/ofertas/taurus-clima-boost-2000-convector-electrico-con-turbo-2000w-termostato-convector-y-termoventilador-2-en-1-2120477",
   "https://www.chollometro.com/ofertas/escapada-de-3-dias-en-marzo-a-milan-desde-117eur-con-vuelo-y-hotel-incluidos-desde-madrid-2120474",
   "https://www.chollometro.com/ofertas/scotch-cinta-adhesiva-transparente-8-rollos-19mm-x-33m-cinta-adhesiva-para-uso-general-para-el-colegio-el-hogar-y-la-oficina-2120472",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/hellmanns-garlic-mayonnaise-sauce-850ml-ss-ps279-5067811",
   "https://www.hotukdeals.com/deals/stanley-fatmax-straight-cut-compound-action-aviation-snips-2-14-563-5067810",
   "https://www.hotukdeals.com/deals/magnum-12-x-17ml-bonbon-gold-caramel-billionaire-ice-cream-frozen-snack-nectar-price-5067809",
-  "https://www.hotukdeals.com/deals/lego-fortnite-durrr-burger-restaurant-set-77076-546-pieces-5067807"
+  "https://www.hotukdeals.com/deals/lego-fortnite-durrr-burger-restaurant-set-77076-546-pieces-5067807",
+  "https://www.mydealz.de/deals/schoffel-herren-parka-style-froda-mns-schwarz-wasserdicht-10000-mm-ab-11990-eur-in-verschiedenen-grossen-prime-2897293",
+  "https://www.mydealz.de/deals/lidl-kostenlose-cevape-croissants-energy-drinks-softdrinks-uvm-2012-ab-1630-uhr-frankfurt-am-main-lokal-2897292",
+  "https://www.preisjaeger.at/deals/haribo-at-hofer-374588",
+  "https://www.dealabs.com/bons-plans/nba-2k27-sur-pc-steam-dematerialise-3488189",
+  "https://www.dealabs.com/bons-plans/my-time-at-sandrock-offert-sur-pc-3488186",
+  "https://www.chollometro.com/ofertas/timex-q-chronograph-tw2y36100-cronografo-azul-de-40-mm-con-correa-de-piel-2121032",
+  "https://www.hotukdeals.com/deals/metaphor-refantazio-pc-steam-w-code-5067821",
+  "https://www.hotukdeals.com/deals/wella-silvikrin-power-extreme-hold-hairspray-400ml-5067820",
+  "https://www.hotukdeals.com/deals/morrison-1p-veg-5067819",
+  "https://www.hotukdeals.com/deals/dji-pocket-4p-ps315-5067818",
+  "https://www.hotukdeals.com/deals/lynx-africa-mens-fragrance-200ml-discount-at-checkout-ss-ps263-5067817",
+  "https://www.hotukdeals.com/deals/hot-wheels-premium-formula-1-scuderia-ferrari-hp-diecast-cars-2-pack-164-scale-5067816",
+  "https://www.hotukdeals.com/deals/official-atari-retro-glass-with-handle-stein-type-ps899-sb-you-tec-fba-5067806"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797526772.5664728,
-  "ebay": 1797526772.5664728
+  "ebay": 1797527818.235339
  },
  "ebay_seen": {
   "187110721591": 139.1,
