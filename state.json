@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/gutscheine/ryanair-15-rabatt-auf-fluge-2896658",
-  "https://www.mydealz.de/deals/obernai-frankreich-ubernachtung-im-4-yona-hotel-ex-le-parc-inkl-spa-zugang-ab-173eur-pp-3000m2-spa-elsass-jan-2896657",
-  "https://www.dealabs.com/bons-plans/pack-volant-et-pedalier-logitech-g29-driving-force-jeu-gran-turismo-7-sur-ps5-3487445",
-  "https://nl.pepper.com/aanbiedingen/robotime-rokr-3d-puzzel-houten-schip-432645",
   "https://www.hotukdeals.com/deals/zavetti-canada-beanie-plus-30-percent-off-sale-website-wide-5066783",
   "https://www.hotukdeals.com/deals/the-adventures-of-elliot-the-millenium-tales-ps5-5066782",
   "https://www.hotukdeals.com/deals/rgb-led-baby-deer-silhouette-h-450mm-free-cc-5066781",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/litchi-le-kg-origine-madagascar-categorie-1-via-139eur-sur-la-carte-de-fidelite-3487735",
   "https://www.hotukdeals.com/deals/red-hot-chili-peppers-stadium-arcadium-8-x-vinyl-boxset-5067240",
   "https://www.hotukdeals.com/deals/parkside-mens-thermal-long-sleeve-top-5067239",
-  "https://www.hotukdeals.com/deals/remington-almond-allure-hair-dryer-ps20-with-code-save60-was-ps4999-free-click-collect-at-argos-5067238"
+  "https://www.hotukdeals.com/deals/remington-almond-allure-hair-dryer-ps20-with-code-save60-was-ps4999-free-click-collect-at-argos-5067238",
+  "https://www.dealabs.com/bons-plans/bon-de-10-eur-tous-les-30-eur-dachat-sur-le-champagne-hors-promotion-maxi-3-bons-3487777",
+  "https://www.hotukdeals.com/deals/vera-wang-princess-eau-de-toilette-30ml-5067243",
+  "https://www.hotukdeals.com/deals/beats-solo-buds-true-wireless-earbuds-ps4049-was-ps79-free-click-collect-at-very-5067242",
+  "https://www.hotukdeals.com/deals/star-wars-battlefront-ii-celebration-edition-epicgames-5067241"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797489238.1655684,
-  "ebay": 1797489238.1655684
+  "ebay": 1797490292.6439257
  },
  "ebay_seen": {
   "187110721591": 139.1,
