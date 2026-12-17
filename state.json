@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/libro-infantil-con-sonidos-a-volar-marvel-capitan-america-tapa-dura-de-carton-7-botones-sonoros-castellano-2119524",
-  "https://www.chollometro.com/ofertas/cargador-usb-c-de-25-w-con-power-delivery-2119523",
-  "https://www.chollometro.com/ofertas/30-productos-navidad-en-tedi-2119522",
   "https://www.chollometro.com/ofertas/robo-toys-koala-luz-nocturna-para-bebe-regulable-y-linterna-para-ninos-2119521",
   "https://www.chollometro.com/ofertas/cult-of-the-lamb-definitive-edition-2119520",
   "https://www.chollometro.com/ofertas/ocarina-de-tiempo-the-legend-of-zelda-hori-2119519",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/mens-slim-fit-quick-dry-stretch-trousers-5067164",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-long-sleeve-casual-poplin-shirt-xl-5067163",
   "https://www.hotukdeals.com/deals/various-ted-baker-prescription-specs-free-delivery-wcode-5067162",
-  "https://www.hotukdeals.com/deals/titan-quest-chicken-police-paint-it-red-android-game-apps-10p-each-5067161"
+  "https://www.hotukdeals.com/deals/titan-quest-chicken-police-paint-it-red-android-game-apps-10p-each-5067161",
+  "https://www.dealabs.com/bons-plans/pokemon-coffret-dresseur-delite-30-anniversaire-du-jcc-pokemon-1-carte-promo-entierement-illustree-9-boosters-et-des-accessoires-3487707",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-trousers-for-casual-wear-w36-l32-other-sizes-also-available-at-the-same-price-5067168",
+  "https://www.hotukdeals.com/deals/womens-slim-fit-sleeveless-high-neck-top-black-burgundy-size-s-l-ps275-xlxxl-ps319-5067167"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797469391.1022096,
-  "ebay": 1797469391.1022096
+  "ebay": 1797470456.894901
  },
  "ebay_seen": {
   "187110721591": 139.1,
