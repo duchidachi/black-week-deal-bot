@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/micro-ondas-hisense-h23mobs5h4-23l-800w-preto-2119552",
   "https://www.chollometro.com/cupones/reduce-tu-cesta-3eur-al-canjear-un-codigo-promocional-atmosfera-sport-2119551",
   "https://www.chollometro.com/ofertas/logitech-g-g321-lightspeed-wireless-bluetooth-gaming-headset-2119550",
   "https://www.chollometro.com/ofertas/by-amazon-cafe-molido-natural-caffe-intenso-tueste-medio-1-kg-4-paquetes-de-250-g-certificado-por-rainforest-alliance-2119549",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/300-payback-extra-punkte-3-eur-fur-neuanmeldungen-uber-edeka-1-einkauf-2896855",
   "https://www.mydealz.de/deals/playstation-sony-ps5-dualsense-wireless-controller-weiss-2896854",
   "https://www.hotukdeals.com/deals/batman-arkham-collection-xbox-one-xbox-series-xs-w-code-5067200",
-  "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-xbox-series-xs-xbox-one-5067199"
+  "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-xbox-series-xs-xbox-one-5067199",
+  "https://www.hotukdeals.com/deals/star-wars-zero-company-xbox-series-xs-w-code-5067201"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797475346.1827774,
-  "ebay": 1797475346.1827774
+  "ebay": 1797476403.86495
  },
  "ebay_seen": {
   "187110721591": 139.1,
