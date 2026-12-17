@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/canon-eos-r8-gehause-615eur-mit-corporate-benefits-gutschein-2897150",
-  "https://www.mydealz.de/deals/itchio6-spiele-vom-entwickler-zoobreak-fur-gameboy-und-color-und-nes-und-snes-gibt-es-auf-itchio-bis-zum-01012027-kostenlos-danach-5-2897151",
-  "https://www.mydealz.de/deals/fluge-baku-aserbaidschan-ab-dortmund-nurnberg-berlin-koln-hamburg-dusseldorf-mit-pegasus-ab-174eur-hin-zuruck-jan-marz-2027-2897149",
-  "https://www.dealabs.com/bons-plans/alimentation-pc-msi-mpg-a1000g-pcie5-1000w-80-gold-entierement-modulaire-atx-30-et-pcie-50-3488059",
-  "https://www.dealabs.com/bons-plans/programmateur-mecanique-pro-max-3488058",
-  "https://www.dealabs.com/bons-plans/sejour-a-las-vegas-au-virgin-hotels-curio-collection-by-hilton-a-partir-de-15eur-la-nuitpers-sans-transport-3488050",
-  "https://www.chollometro.com/ofertas/bolso-replay-2120805",
-  "https://www.chollometro.com/ofertas/monitor-gaming-samsung-odyssey-g9-ls49cg954euxen-49-2120804",
-  "https://www.chollometro.com/ofertas/energizer-cia10-auriculares-con-cable-jack-35-mm-micro-mando-de-volumen-2120803",
-  "https://www.hotukdeals.com/deals/free-chicago-town-pizza-slice-hot-food-to-go-asda-rewards-5067637",
-  "https://www.hotukdeals.com/deals/66-piece-tool-storage-set-with-wall-plates-5067636",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-knit-pyjama-trouser-s-also-blue-ps514-5067635",
-  "https://www.hotukdeals.com/deals/lego-at-at-gingerbread-40806-costco-5067634",
-  "https://www.hotukdeals.com/deals/xbox-series-xs-pc-death-stranding-directors-cut-pegi-18-via-xbox-iceland-store-no-vpn-required-or-ps874-via-uk-store-5067633",
-  "https://www.hotukdeals.com/deals/amazon-echo-time-newest-gen-graphite-tapo-smart-bulb-b22-wake-up-to-light-hands-free-alexa-early-access-included-5067632",
   "https://www.hotukdeals.com/deals/adidas-unisex-kids-3-stripes-linear-half-crew-cushioned-socks-3-pairs-whiteblack-7-8-years-5067631",
   "https://www.mydealz.de/deals/1eur-zeus-scooter-guthaben-2897156",
   "https://www.dealabs.com/bons-plans/pack-marshall-enceinte-bluetooth-stanmore-iii-80-w-rca-jack-35-mm-casque-major-v-bluetooth-53-autonomie-100-h-noir-3488061",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/tomb-raider-i-iii-remastered-starring-lara-croft-5068047",
   "https://www.hotukdeals.com/deals/sparrow-insulated-water-bottle-wstraw-metal-water-bottle-750ml-5068046",
   "https://www.hotukdeals.com/deals/steam-crypt-of-the-necrodancer-pc-90-ps127-5068045",
-  "https://www.hotukdeals.com/deals/adrian-mole-the-complete-collection-box-set-5068044"
+  "https://www.hotukdeals.com/deals/adrian-mole-the-complete-collection-box-set-5068044",
+  "https://www.mydealz.de/deals/commander-keen-complete-pack-199eur-oder-commander-keen-in-keen-dreams-definitive-edition-079eur-steam-2879865",
+  "https://www.mydealz.de/deals/terminator-resistance-799eur-shooter-steam-2882724",
+  "https://www.mydealz.de/deals/ios-formwerk-pro-1-monat-gratis-statt-499-eur-code-kalorienzahler-lauf-tracker-gym-app-ohne-werbung-2897442",
+  "https://www.dealabs.com/bons-plans/montre-casio-edifice-efk-200d-2aer-automatique-pour-homme-3488374",
+  "https://www.dealabs.com/bons-plans/apple-ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-space-black-3488373",
+  "https://www.dealabs.com/bons-plans/moonlighter-sur-xbox-one-series-xs-pc-dematerialise-3488372",
+  "https://www.chollometro.com/ofertas/camara-ring-spotlight-cam-plus-battery-blanca-con-focos-led-2121390",
+  "https://www.chollometro.com/ofertas/tarjeta-regalo-ikea-200-eur-key-spain-2121389",
+  "https://www.chollometro.com/ofertas/parker-meridian-boligrafo-laca-azul-con-ribetes-negros-punta-media-tinta-azul-caja-de-regalo-de-lujo-2121387",
+  "https://www.hotukdeals.com/deals/guacamelee-one-two-punch-collection-switch-5068054",
+  "https://www.hotukdeals.com/deals/steam-call-of-juarez-gunslinger-pc-90-ps109-5068053",
+  "https://www.hotukdeals.com/deals/morrisons-british-the-best-roasting-potatoes-15kg-5068052",
+  "https://www.hotukdeals.com/deals/crivit-mini-massage-gun-5068051",
+  "https://www.hotukdeals.com/deals/steam-the-last-campfire-pc-90-ps127-5068050",
+  "https://www.hotukdeals.com/deals/lego-marvels-avengers-season-pass-dlc-pc-key-5068049"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797542576.3214967,
-  "ebay": 1797542576.3214967
+  "ebay": 1797543620.6913018
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2094,7 +2094,8 @@
   "https://www.mydealz.de/deals/black-mesa-half-life-remake-steam-2873107",
   "https://www.mydealz.de/deals/stronghold-collection-374eur-enthalt-5-spiele-auch-einzeln-kaufbar-echtzeit-strategie-steam-2886510",
   "https://www.mydealz.de/deals/shift-5x-goldene-schlussel-fur-borderlands-1-2-3-4-pre-sequel-sammelcodes-kostenlos-pc-xbox-playstation-epic-steam-2881956",
-  "https://www.mydealz.de/deals/cyberpunk-2077-ultimate-edition-4299eur-inkl-vsk-modul-nintendo-switch-2-amazon-2895344"
+  "https://www.mydealz.de/deals/cyberpunk-2077-ultimate-edition-4299eur-inkl-vsk-modul-nintendo-switch-2-amazon-2895344",
+  "https://www.mydealz.de/deals/80s-overdrive-je-099eur-fur-steam-rennspiel-im-80er-outrun-stil-2889258"
  ],
  "geizhals": {}
 }
