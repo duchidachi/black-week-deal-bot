@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T05:29:33+00:00"
+   "checked": "2026-12-17T06:01:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T05:29:01+00:00"
+   "checked": "2026-12-17T06:01:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T05:27:54+00:00"
+   "checked": "2026-12-17T06:02:50+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T05:29:21+00:00"
+   "checked": "2026-12-17T06:02:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.73,
-   "checked": "2026-12-17T05:28:25+00:00"
+   "last": 513.72,
+   "checked": "2026-12-17T06:01:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T05:29:49+00:00"
+   "checked": "2026-12-17T06:03:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-17T05:28:13+00:00"
+   "checked": "2026-12-17T06:02:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/20-extra-rabatt-auf-alles-im-kangaroos-onlineshop-herrenschuhe-sneaker-damenschuhe-kinderschuhe-2896634",
-  "https://www.dealabs.com/bons-plans/hudora-pop-up-but-de-foot-set-de-2-i-buts-de-foot-pliables-3487415",
-  "https://www.dealabs.com/bons-plans/tineco-ifloor-y2-lite-carrefour-collegien-77-3487414",
-  "https://www.dealabs.com/bons-plans/phyto-paris-shampooing-anti-demangeaisons-dermo-apaisant-cuir-chevelu-sensible-et-irrite-3487413",
-  "https://www.dealabs.com/bons-plans/rasoir-electrique-braun-series-9-sport-9150cce-noir-3487412",
-  "https://www.dealabs.com/bons-plans/de-4-000-eur-a-5-005-eur-de-remise-sur-une-selection-de-voitures-mg-neuves-electriques-et-hybrides-3487411",
-  "https://www.dealabs.com/bons-plans/precommande-forza-horizon-6-jeu-ps5-3487410",
-  "https://www.dealabs.com/bons-plans/scie-a-onglet-radiale-scheppach-hm216spx-2000w-210mm-laser-2-lames-incluses-vendeur-tiers-3487405",
-  "https://www.chollometro.com/ofertas/vinoteca-wine-bank-50-series-7-libre-instalacion-2-areas-42-botellas-luz-led-clase-g-a-x-p-x-a-mm-497x585x820-2119598",
   "https://www.chollometro.com/ofertas/cascos-logitech-g733-y-raton-logitech-g502-2119597",
   "https://www.chollometro.com/ofertas/plancha-de-vapor-vertical-cecotec-fastfurious-4050-x-treme-1960-w-vapor-continuo-35-gmin-calentamiento-20s-deposito-2-l-gris-2119596",
   "https://www.chollometro.com/ofertas/amazon-basics-6-unidads-abrazaderas-de-barra-2-unidades-de-1016-cm-y-4-unidades-de-1524-cm-negro-gris-2119595",
@@ -1558,7 +1549,16 @@
   "https://www.mydealz.de/deals/jack-wolfskin-northern-lite-winterjacke-gr-m-l-xl-2896883",
   "https://www.mydealz.de/deals/prime-anker-zolo-10000mah-30w-laden-magnetische-powerbank-magsafe-schnellladen-apple-iphone-airpods-samsung-uber-kabel-2863893",
   "https://www.dealabs.com/bons-plans/des-25eur-dachats-70-deconomies-sur-tout-skip-et-toute-la-lessive-liquide-le-chat-3487753",
-  "https://www.hotukdeals.com/deals/lego-one-piece-the-going-merry-pirate-ship-75639-5067224"
+  "https://www.hotukdeals.com/deals/lego-one-piece-the-going-merry-pirate-ship-75639-5067224",
+  "https://www.mydealz.de/deals/hachiko-eine-wunderbare-freundschaft-imdb-81-prime-mm-abholung-2896889",
+  "https://www.mydealz.de/deals/amazon-echo-dot-5-gen-weiss-2896888",
+  "https://www.mydealz.de/deals/amazon-prime-rotwild-gluhwild-alkoholfreier-gluhwein-rot-6-x-075l-2896887",
+  "https://www.dealabs.com/bons-plans/kit-de-pieds-de-biche-et-leviers-de-demolition-en-acier-parkside-3487757",
+  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-apple-airpods-pro-3-via-5eur-sur-la-carte-de-fidelite-3487756",
+  "https://www.chollometro.com/ofertas/zapatillas-asics-jog-100s-tallas-38-425-435-44-y-45-2120225",
+  "https://www.chollometro.com/ofertas/zapatillas-asics-gel-sonoma-15-50-tallas-39-395-44-y-445-2120224",
+  "https://www.chollometro.com/ofertas/zapatillas-asics-fujispeed-4-tallas-355-36-44-y-465-2120223",
+  "https://www.hotukdeals.com/deals/mattel-brick-shop-masters-of-the-universe-skeletor-bust-503-pieces-3-face-plates-light-up-eyes-5067225"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797485256.4453876,
-  "ebay": 1797486318.7860355
+  "geizhals": 1797487243.7262845,
+  "ebay": 1797487243.7262845
  },
  "ebay_seen": {
   "187110721591": 139.1,
