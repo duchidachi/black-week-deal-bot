@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T16:27:19+00:00"
+   "checked": "2026-12-17T17:00:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T16:28:07+00:00"
+   "checked": "2026-12-17T17:00:43+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T16:26:34+00:00"
+   "checked": "2026-12-17T17:00:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T16:27:33+00:00"
+   "checked": "2026-12-17T17:00:32+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T16:26:23+00:00"
+   "checked": "2026-12-17T17:01:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T16:26:49+00:00"
+   "checked": "2026-12-17T17:01:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-17T16:27:01+00:00"
+   "checked": "2026-12-17T16:59:45+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bormioli-juego-de-tarros-de-cristal-quattro-stagioni-formas-y-tamanos-variados-2120443",
-  "https://nl.pepper.com/kortingscode/250-korting-bij-social-deal-432708",
-  "https://www.hotukdeals.com/deals/majority-p100-portable-bluetooth-party-speaker-5067359",
-  "https://www.hotukdeals.com/deals/lego-mario-kart-mario-standard-kart-72037-5067358",
-  "https://www.hotukdeals.com/deals/womens-dlites1-classic-low-top-trainers-5067357",
-  "https://www.hotukdeals.com/deals/fallout-76-xbox-one-ps4-ps450-ps4-special-edition-ps520-ps4-tricentennial-edition-ps602-used-sold-by-musicmagpie-5067356",
-  "https://www.hotukdeals.com/deals/boys-girls-green-puffa-quilted-jacket-tu-argos-5067355",
-  "https://www.hotukdeals.com/deals/toy-story-retro-roundup-ps5-5067354",
-  "https://www.mydealz.de/deals/fahre-danemark-norwegen-mit-auto-hirtshals-kristiansand-hin-zuruck-ab-156eur-fur-2-color-line-fjord-line-jan-okt-2027-2896981",
-  "https://www.preisjaeger.at/deals/mattel-hot-wheels-geschenkset-3-stuck-sortiert-bei-pagrolibro-374569",
-  "https://www.dealabs.com/bons-plans/gt-racing-pro-sur-nintendo-switch-dematerialise-3487882",
-  "https://www.dealabs.com/bons-plans/jouet-lego-city-60434-la-station-spatiale-et-la-base-de-lancement-de-fusees-3487881",
   "https://www.dealabs.com/bons-plans/harvest-moon-echoes-of-teradea-sur-nintendo-switch-2-3487878",
   "https://www.dealabs.com/bons-plans/air-wick-spray-neutralisateur-dodeurs-aux-huiles-essentielles-douceur-de-coton-blanc-lot-de-2-via-prevoyez-et-economisez-3487876",
   "https://www.dealabs.com/bons-plans/bioshock-legacy-collection-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3487877",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/deepcool-mystique-240-kit-de-refrigeracion-liquida-240mm-negro-2121013",
   "https://nl.pepper.com/aanbiedingen/parkside-performance-zelfinstellende-steeksleutels-3-delig-432788",
   "https://www.hotukdeals.com/deals/the-dark-meadow-free-to-keep-iosandroid-5067791",
-  "https://www.hotukdeals.com/deals/diablo-volcanic-cabernet-sauvignon-red-750ml-motherwell-asda-ps683-5067790"
+  "https://www.hotukdeals.com/deals/diablo-volcanic-cabernet-sauvignon-red-750ml-motherwell-asda-ps683-5067790",
+  "https://www.mydealz.de/deals/philips-evnia-27m2n3200nf-27-zoll-monitor-ips-full-hd-144-hz-amazon-mm-saturn-2889585",
+  "https://www.mydealz.de/deals/nintendo-eshop-lego-bricktales-nintendo-switch-arg-023eur-pol-268eur-2897289",
+  "https://www.mydealz.de/deals/ams-auto-motor-sport-epaper-8-wochen-gratis-inkl-archiv-2014-2026-als-pdf-ams-professional-kostenlos-exklusive-artikel-podcast-videos-2897288",
+  "https://www.preisjaeger.at/deals/aktuelle-info-datenleak-jo-club-374586",
+  "https://www.dealabs.com/bons-plans/blu-ray-4k-2-blu-ray-lodyssee-3488178",
+  "https://www.hotukdeals.com/deals/hot-wheels-silver-series-164-ferrari-diecast-cars-5-pack-5067798",
+  "https://www.hotukdeals.com/deals/bush-2kw-oil-filled-radiator-grey-5067797",
+  "https://www.hotukdeals.com/deals/carrots-1kg-parsnips-500g-brussels-sprouts-500g-swede-more-card-5067796",
+  "https://www.hotukdeals.com/deals/diary-of-a-wimpy-kid-x12-book-boxset-jeff-kinney-9-years-5067795",
+  "https://www.hotukdeals.com/deals/yoton-y2-smart-projector-with-vidaa-native-1080p-home-cinema-projector-5067794",
+  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-gta-6-ultimate-edition-xbox-series-xs-5067793",
+  "https://www.hotukdeals.com/deals/bench-original-mens-signature-puffa-jacket-with-code-5067792"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797524771.5075603,
-  "ebay": 1797525840.429748
+  "geizhals": 1797526772.5664728,
+  "ebay": 1797526772.5664728
  },
  "ebay_seen": {
   "187110721591": 139.1,
