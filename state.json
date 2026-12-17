@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T03:50:19+00:00"
+   "checked": "2026-12-17T04:21:54+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T03:49:51+00:00"
+   "checked": "2026-12-17T04:21:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T03:49:36+00:00"
+   "checked": "2026-12-17T04:23:32+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T03:50:05+00:00"
+   "checked": "2026-12-17T04:23:18+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T03:49:18+00:00"
+   "checked": "2026-12-17T04:22:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T03:50:30+00:00"
+   "checked": "2026-12-17T04:22:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-17T03:49:06+00:00"
+   "checked": "2026-12-17T04:22:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/casco-bicicleta-ligero-unisex-adultos-cierre-magnetico-16-entradas-aire-2119570",
-  "https://www.chollometro.com/ofertas/coway-purificador-de-aire-hogar-alergias-hepa-mighty-ap-1512hh-beige-2119569",
   "https://www.chollometro.com/ofertas/domyos-cama-elastica-redonda-300-red-proteccion-2119568",
   "https://www.chollometro.com/ofertas/bolsa-seca-osprey-wildwater-15-2119566",
   "https://www.chollometro.com/ofertas/asics-zapatillas-de-tenis-speed-ff-2-10-de-descuento-con-codigo-tallas-355-36-37-2119565",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/7-films-de-la-saga-les-minions-moi-moche-et-mechant-3487736",
   "https://www.hotukdeals.com/deals/chad-valley-musical-guitar-microphone-and-amplifier-toy-wcode-free-cc-5067216",
   "https://www.dealabs.com/bons-plans/jeu-pc-against-the-storm-steam-3487737",
-  "https://www.hotukdeals.com/deals/ladies-striped-bathrobe-pink-or-natural-free-click-and-collect-5067217"
+  "https://www.hotukdeals.com/deals/ladies-striped-bathrobe-pink-or-natural-free-click-and-collect-5067217",
+  "https://www.dealabs.com/bons-plans/figurine-amiibo-nintendo-ganondorf-super-smash-bros-compatible-wii-u-3ds-switch-3487738",
+  "https://www.hotukdeals.com/deals/the-hong-kong-massacre-xbox-series-xs-xbox-one-5067218"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797479309.6574533,
-  "ebay": 1797480358.649888
+  "geizhals": 1797481284.9621181,
+  "ebay": 1797481284.9621181
  },
  "ebay_seen": {
   "187110721591": 139.1,
