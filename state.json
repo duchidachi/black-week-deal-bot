@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T18:39:32+00:00"
+   "checked": "2026-12-17T19:12:17+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T18:39:43+00:00"
+   "checked": "2026-12-17T19:12:04+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T18:38:42+00:00"
+   "checked": "2026-12-17T19:12:28+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T18:40:00+00:00"
+   "checked": "2026-12-17T19:12:41+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T18:38:57+00:00"
+   "checked": "2026-12-17T19:11:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T18:39:10+00:00"
+   "checked": "2026-12-17T19:12:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-17T18:38:31+00:00"
+   "checked": "2026-12-17T19:11:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sejour-a-chatel-haute-savoie-6j5n-pour-6-les-chalets-dangele-4-3-pieces-piscine-chauffee-et-spa-12717eurp-janv-3487963",
-  "https://www.chollometro.com/ofertas/recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633",
-  "https://www.chollometro.com/ofertas/adidas-boston-13-2120635",
-  "https://nl.pepper.com/aanbiedingen/samsung-20-korting-met-code-xmas26-op-galaxy-book6-pro-book5-360-en-tab-s12-ultra-gratis-pro-keyboard-432732",
-  "https://www.hotukdeals.com/deals/halloween-party-rings-10-mini-bags-dated-july-27-heron-walsall-5067475",
-  "https://www.hotukdeals.com/deals/prs-se-nf3-electric-guitar-in-metallic-orange-maple-fingerboard-2026-5067474",
-  "https://www.hotukdeals.com/deals/khaadi-50-off-everything-in-the-winter-collection-online-in-store-from-18th-december-5067473",
-  "https://www.hotukdeals.com/deals/squier-by-fender-debut-stratocaster-beginner-electric-guitar-sunburst-5067471",
-  "https://www.hotukdeals.com/deals/cadburys-dairy-milk-smash-bauble-90g-heron-walsall-5067470",
-  "https://www.hotukdeals.com/deals/amazon-ember-55-qled-series-with-fire-tv-newest-gen-4k-ultra-hd-smart-tv-hdr10-dolby-vision-dolby-audio-quad-core-processor-5067469",
-  "https://www.hotukdeals.com/deals/xiaomi-speaker-essential-dual-driver-acoustic-setup-stereo-pairing-with-code-2-colours-5067468",
-  "https://www.hotukdeals.com/deals/lenovo-chromebook-plus-14-mediatek-kompanio-ultra-910-128-gb-5067467",
-  "https://www.mydealz.de/deals/koro-adventskalender-abverkauf-2897067",
-  "https://www.mydealz.de/deals/sony-linkbuds-clip-open-ear-kopfhorer-grun-fur-9490-eur-clip-design-multipoint-ipx4-bis-37-h-akku-amazon-2897066",
   "https://www.mydealz.de/deals/levis-kapuzen-sweatshirt-oversize-batwing-patch-auch-in-rosa-von-2-16-jahren-primezalando-2897065",
   "https://www.mydealz.de/deals/monopoly-sehenswurdigkeiten-deutschlands-fur-999-eur-bei-thomas-philipps-2897064",
   "https://www.dealabs.com/bons-plans/montre-analogique-casio-collection-mw-240-1e2vef-etanche-5-atm-boitier-et-bracelet-resine-noire-3487973",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/mr-wonderfulseparadores-para-archivadores-que-triunfan-hasta-los-lunes-multicolor-2121189",
   "https://www.chollometro.com/ofertas/train-sim-world-7-metrolink-holiday-train-pack-dlc-2121190",
   "https://nl.pepper.com/aanbiedingen/inesis-mw500-golfbroek-heren-kaki-s-tm-3xl-432751",
-  "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920"
+  "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920",
+  "https://www.mydealz.de/deals/brettspiel-dorfromantik-sakura-1939-euro-durch-corporate-benefits-moglich-1-6-spieler-bgg-80-muller-filialabholung-2897355",
+  "https://www.mydealz.de/deals/tommy-hilfiger-herren-lederarmband-2790262s-schwarz-magnetverschluss-fur-2849-eur-bei-amazon-2897354",
+  "https://www.mydealz.de/deals/borderlands-legendary-collection-999eur-bioshock-the-collection-999eur-nintendo-switch-at-eshop-2857333",
+  "https://www.mydealz.de/deals/nintendo-switch-eshop-teenage-mutant-ninja-turtles-shredders-revenge-2865065",
+  "https://www.mydealz.de/deals/acer-nitro-kg272ug-gaming-monitor-27-zoll-686-cm-wqhd-120hz-prime-2897353",
+  "https://www.preisjaeger.at/deals/magenta-18-rabatt-auf-smartphone-tarife-1-gratis-monat-374572",
+  "https://www.dealabs.com/bons-plans/planet-of-lana-sur-xbox-xs-3488281",
+  "https://www.dealabs.com/bons-plans/jack-jones-tee-shirt-3488280",
+  "https://www.dealabs.com/bons-plans/jeu-atomfall-sur-steam-3488279",
+  "https://www.chollometro.com/ofertas/caja-torre-pc-einarex-pulse-p100-rgb-negra-excs-pl-100r-b-atxmatxmini-itx-vidrio-templado-gpu-330mm-rl-360mm-2121200",
+  "https://www.chollometro.com/ofertas/cooler-master-masterbox-600-blanco-2121199",
+  "https://www.chollometro.com/ofertas/classic-survival-horror-bundle-2121198",
+  "https://www.hotukdeals.com/deals/mens-dkny-giants-5067922",
+  "https://www.hotukdeals.com/deals/bakery-delights-all-butter-cinnamon-knots-150g-clubcard-price-5067921"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797532696.5870612,
-  "ebay": 1797533728.1119406
+  "geizhals": 1797534668.094093,
+  "ebay": 1797534668.094093
  },
  "ebay_seen": {
   "187110721591": 139.1,
