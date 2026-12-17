@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T14:15:09+00:00"
+   "checked": "2026-12-17T14:49:13+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T14:14:40+00:00"
+   "checked": "2026-12-17T14:48:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T14:15:59+00:00"
+   "checked": "2026-12-17T14:47:50+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T14:16:11+00:00"
+   "checked": "2026-12-17T14:48:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T14:15:28+00:00"
+   "checked": "2026-12-17T14:48:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T14:14:21+00:00"
+   "checked": "2026-12-17T14:47:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-17T14:15:42+00:00"
+   "checked": "2026-12-17T14:47:26+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/rune-factory-4-special-windows-edition-5067249",
-  "https://www.mydealz.de/deals/ibood-2-hoto-elektrisches-prazisionsschraubendreher-set-25-in-1-qwlsd010-usb-c-s2-bits-1795-eur-pro-set-vgp-einzelset-3712-eur-2896914",
-  "https://www.mydealz.de/deals/8-tage-7un-turkei-alacati-im-5-hotel-inkl-fluge-transfer-all-inclusive-premium-ab-599eur-pp-2896913",
-  "https://www.dealabs.com/bons-plans/batterie-externe-philips-10-000-mah-3487786",
-  "https://www.dealabs.com/bons-plans/combinaison-professionnelle-double-fermeture-3487676",
-  "https://www.dealabs.com/bons-plans/puzzle-harry-potter-1000-pieces-schmidt-3487785",
-  "https://www.dealabs.com/bons-plans/manette-sans-fil-xbox-edition-speciale-heart-breaker-series-xs-one-pc-via-117eur-sur-la-carte-selection-de-magasins-3487784",
-  "https://www.dealabs.com/bons-plans/veste-de-pluie-professionnelle-leaf-3487678",
-  "https://www.chollometro.com/ofertas/diy-book-nook-tienda-navidena-con-caja-de-musica-y-luz-led-2120278",
-  "https://www.chollometro.com/ofertas/jersey-de-punto-selected-slwsia-ras-high-neck-delicioso-melange-para-mujer-2120276",
   "https://www.chollometro.com/ofertas/nerthus-fih-715-botella-termo-doble-pared-para-frios-y-calientes-diseno-rosa-pastel-de-acero-inoxidable-500-ml-libre-de-bpa-188-2120275",
   "https://nl.pepper.com/aanbiedingen/anker-100w-charging-base-for-prime-power-bank-black-100w-2x-usb-c-usb-a-draadloos-laden-432690",
   "https://nl.pepper.com/aanbiedingen/ikea-besteed-eur100-en-krijg-eur20-tegoed-vanaf-18-december-431651",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/3-x-pato-discos-activos-wc-edicion-limitada-mint-matrix-limpia-refresca-y-perfuma-el-inodoro-1-aparato-1-recambio-6-discos-2120852",
   "https://www.chollometro.com/ofertas/polti-vaporella-vertical-styler-gsm50b-plancha-de-vapor-vertical-portatil-2120850",
   "https://www.chollometro.com/ofertas/ninco-legend-racers-grand-prix-circuito-de-coches-slot-187-con-peralte-2120854",
-  "https://www.hotukdeals.com/deals/citizen-eco-drive-navy-dial-leather-strap-bm8479-09l-5067683"
+  "https://www.hotukdeals.com/deals/citizen-eco-drive-navy-dial-leather-strap-bm8479-09l-5067683",
+  "https://www.mydealz.de/deals/technics-sa-c600-silber-schwarz-in-weiss-2897196",
+  "https://www.mydealz.de/deals/forthiq-knie-massagegerat-mit-infrarot-fur-knieschmerzen-arthrose-gelenkschmerzen-und-massage-mit-vibration-und-tiefen-warme-2897198",
+  "https://www.mydealz.de/deals/nintendo-eshop-kena-bridge-of-spirits-1599eur-nintendo-switch-2-2897195",
+  "https://www.mydealz.de/deals/gillette-fusion-5-rasierer-herren-nassrasierer-metall-schwarz-1-11-klingen-inkl-versand-2298eur-2897194",
+  "https://www.dealabs.com/bons-plans/kena-bridge-of-spirits-sur-nintendo-switch-2-dematerialise-3488098",
+  "https://www.hotukdeals.com/deals/elac-debut-f52-floorstanding-140w-speakers-pair-black-ash-6-year-warranty-5067688",
+  "https://www.hotukdeals.com/deals/felix-tasty-shreds-farm-selection-5067687",
+  "https://www.hotukdeals.com/deals/vodafone-sim-only-new-customer-200gb-5g-data-unlimited-min-text-veryme-reward-ps120-gift-card-ps16pm12m-5067685",
+  "https://www.hotukdeals.com/deals/boyt-arctic-pro-12000-btu-portable-air-conditioner-with-remote-control-5067684",
+  "https://www.hotukdeals.com/deals/berghaus-multiway-chute-extra-15-off-when-signing-up-for-newsletter-or-10-studentnhs-discount-5067671"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797516842.0492046,
-  "ebay": 1797517900.7144608
+  "geizhals": 1797518829.8908603,
+  "ebay": 1797518829.8908603
  },
  "ebay_seen": {
   "187110721591": 139.1,
