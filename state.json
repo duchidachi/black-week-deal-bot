@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T14:55:26+00:00"
+   "checked": "2026-12-18T15:28:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T14:55:37+00:00"
+   "checked": "2026-12-18T15:28:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T14:56:23+00:00"
+   "checked": "2026-12-18T15:28:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T14:56:50+00:00"
+   "checked": "2026-12-18T15:28:15+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T14:56:36+00:00"
+   "checked": "2026-12-18T15:29:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T14:55:51+00:00"
+   "checked": "2026-12-18T15:29:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
-   "last": 529.99,
-   "checked": "2026-12-18T14:56:09+00:00"
+   "last": 529.94,
+   "checked": "2026-12-18T15:29:41+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lot-de-3-ampoules-connectees-philips-hue-essential-e27-lumiere-blanche-et-coloree-3488528",
-  "https://www.dealabs.com/bons-plans/broforce-sur-nintendo-switch-dematerialise-3488472",
-  "https://www.dealabs.com/bons-plans/selection-de-radiateur-et-radiateur-seche-serviette-thermor-en-promotion-3488527",
-  "https://www.dealabs.com/bons-plans/altered-whispers-from-the-maze-36-boosters-display-3488526",
-  "https://www.dealabs.com/bons-plans/lego-icons-11383-le-manoir-du-maire-3488525",
-  "https://www.chollometro.com/ofertas/asus-rog-strix-impact-iii-wireless-white-raton-gaming-inalambrico-2121626",
-  "https://www.chollometro.com/ofertas/50-perchas-amazon-basic-2121627",
-  "https://www.chollometro.com/ofertas/movil-para-mayores-spc-harmony-2-4g-doble-pantalla-teclas-xl-y-boton-sos-negro-2121625",
-  "https://www.chollometro.com/ofertas/2-x-pets-alive-swimming-axolotls-de-zuru-natacion-robotica-axolotl-mascota-electronica-2121624",
-  "https://www.chollometro.com/ofertas/zapatillas-skechers-uno-shimmer-away-para-mujer-11-tallas-del-35-a-40-eu-color-black-durabuck-2121623",
   "https://www.chollometro.com/ofertas/grupo-erik-estuche-stitch-estuche-escolar-3-compartimentos-para-ninos-cremallera-resistente-2121622",
   "https://www.chollometro.com/ofertas/pulsar-gaming-gears-x2h-raton-gaming-inalambrico-mini-rrq-2121621",
   "https://www.hotukdeals.com/deals/serenelife-heavy-duty-snow-tube-inflatable-snow-sledge-for-kids-adults-5068251",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/156-inch-2026-business-laptop-i5-7y54-up-to-32ghz-16gb-ram-512gb-ssd-5068642",
   "https://www.hotukdeals.com/deals/2-x-boss-bottled-infinite-eau-de-parfum-200ml-5068641",
   "https://www.hotukdeals.com/deals/tapo-c465-4k-8mp-solar-outdoor-security-camera-wireless-uhd-cctv-camera-5068640",
-  "https://www.hotukdeals.com/deals/avatar-trilogy-4k-5068636"
+  "https://www.hotukdeals.com/deals/avatar-trilogy-4k-5068636",
+  "https://www.mydealz.de/deals/doppelpack-kopp-cee-caravan-adapterleitung-80-cm-cee-auf-schuko-oder-schuko-auf-cee-3x25-mm2-16a-ip44-camping-wohnmobil-2897836",
+  "https://www.mydealz.de/deals/petite-fleur-gold-body-aus-transparentem-netz-material-verschiedene-grossen-vsk-frei-mit-otto-up-plus-sonst-495eur-vsk-2897897",
+  "https://www.mydealz.de/deals/sharkninja-sammeldeal-20-extra-auf-saugroboter-powerdetect-self-empty-15999-eur-navigator-23999-eur-thermacharged-36799-eur-2897896",
+  "https://www.chollometro.com/ofertas/bismark-animals-portatodo-con-divertidas-imagenes-de-animales-2-compartimentos-4-disenos-8-uds-2122173",
+  "https://www.chollometro.com/ofertas/set-de-2-mesas-auxiliares-de-madera-38-34-cm-ambition-runa-2122172",
+  "https://www.chollometro.com/ofertas/la-pelicula-super-mario-galaxy-peluche-articulado-de-38-cm-fire-mario-2122171",
+  "https://www.chollometro.com/ofertas/8x-calve-salsa-en-tarro-sabor-casero-sin-conservantes-30-menos-sal-210-ml-2122168",
+  "https://www.chollometro.com/ofertas/chaqueta-de-entrenamiento-para-mujer-mizuno-team-nagasaki-2122167",
+  "https://www.hotukdeals.com/deals/venom-rog-xbox-ally-carry-case-screen-protector-starter-pack-smyths-5068648",
+  "https://www.hotukdeals.com/deals/bose-certified-refurbished-quietcomfort-ultra-headphones-white-smoke-black-diamond-50th-5068647"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797605698.9937406,
-  "ebay": 1797606740.8258266
+  "geizhals": 1797607670.2291982,
+  "ebay": 1797607670.2291982
  },
  "ebay_seen": {
   "187110721591": 139.1,
