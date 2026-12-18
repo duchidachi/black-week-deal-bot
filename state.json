@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T08:23:09+00:00"
+   "checked": "2026-12-18T08:55:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T08:21:40+00:00"
+   "checked": "2026-12-18T08:55:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T08:22:14+00:00"
+   "checked": "2026-12-18T08:54:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T08:22:43+00:00"
+   "checked": "2026-12-18T08:56:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T08:21:55+00:00"
+   "checked": "2026-12-18T08:55:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T08:22:29+00:00"
+   "checked": "2026-12-18T08:55:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 520.0,
-   "checked": "2026-12-18T08:22:57+00:00"
+   "checked": "2026-12-18T08:54:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/tommy-hilfiger-herren-lederarmband-2790262s-schwarz-magnetverschluss-fur-2849-eur-bei-amazon-2897354",
-  "https://www.mydealz.de/deals/borderlands-legendary-collection-999eur-bioshock-the-collection-999eur-nintendo-switch-at-eshop-2857333",
-  "https://www.mydealz.de/deals/nintendo-switch-eshop-teenage-mutant-ninja-turtles-shredders-revenge-2865065",
-  "https://www.mydealz.de/deals/acer-nitro-kg272ug-gaming-monitor-27-zoll-686-cm-wqhd-120hz-prime-2897353",
-  "https://www.preisjaeger.at/deals/magenta-18-rabatt-auf-smartphone-tarife-1-gratis-monat-374572",
-  "https://www.dealabs.com/bons-plans/planet-of-lana-sur-xbox-xs-3488281",
-  "https://www.dealabs.com/bons-plans/jack-jones-tee-shirt-3488280",
-  "https://www.dealabs.com/bons-plans/jeu-atomfall-sur-steam-3488279",
-  "https://www.chollometro.com/ofertas/caja-torre-pc-einarex-pulse-p100-rgb-negra-excs-pl-100r-b-atxmatxmini-itx-vidrio-templado-gpu-330mm-rl-360mm-2121200",
-  "https://www.chollometro.com/ofertas/cooler-master-masterbox-600-blanco-2121199",
-  "https://www.chollometro.com/ofertas/classic-survival-horror-bundle-2121198",
-  "https://www.hotukdeals.com/deals/mens-dkny-giants-5067922",
-  "https://www.hotukdeals.com/deals/bakery-delights-all-butter-cinnamon-knots-150g-clubcard-price-5067921",
-  "https://www.mydealz.de/deals/assassins-creed-mirage-playstation-5-deluxe-version-2897361",
-  "https://www.mydealz.de/deals/go-grow-reserve-p2p-mit-ruckversicherung-aktion-6-monate-55-zinsen-2897359",
-  "https://www.mydealz.de/deals/nur-heute-om-system-om-3-body-20-mp-stacked-sensor-ai-af-4k-fur-effektiv-150910-eur-gratis-akku-5-jahre-garantie-foto-koch-2897358",
-  "https://www.mydealz.de/deals/galeria-adventskalender-30-auf-wasche-lascana-manguun-s-oliver-puma-schiesser-odlo-uvm-zb-schlafhose-vei-filialabholung-2897357",
-  "https://www.preisjaeger.at/deals/fruhstuck-um-nur-eur1-im-ikea-einrichtungshaus-374594",
   "https://www.dealabs.com/bons-plans/grand-theft-auto-v-version-amelioree-3488247",
   "https://www.dealabs.com/bons-plans/eleclerc-34-en-tickets-sur-une-selection-de-spiritueux-ex-connemara-peated-70cl-3534eur-payes-et-1202eur-en-tickets-3488285",
   "https://www.dealabs.com/bons-plans/besiege-sur-pc-dematerialise-3488284",
@@ -1558,7 +1540,25 @@
   "https://www.hotukdeals.com/deals/pc-steam-hitman-collection-5-games-codename-47-silent-assassin-contracts-blood-money-absolution-pegi-18-5068334",
   "https://www.hotukdeals.com/deals/6ft-christmas-tree-reduced-to-ps5-and-ps20-voucher-5068333",
   "https://www.hotukdeals.com/deals/jbl-xtreme-4-portable-bluetooth-speaker-blue-refurbished-5068332",
-  "https://www.hotukdeals.com/deals/nike-mens-fc-barcelona-strike-training-top-away-202526-smoke-grey-size-s-l-5068331"
+  "https://www.hotukdeals.com/deals/nike-mens-fc-barcelona-strike-training-top-away-202526-smoke-grey-size-s-l-5068331",
+  "https://www.mydealz.de/deals/1822direkt-tagesgeld-35-pa-6-monate-pramie-eur-200-neukunden-bei-miteroffnung-girokonto-kwk-eur-100-moglich-2897646",
+  "https://www.mydealz.de/deals/ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301",
+  "https://www.dealabs.com/bons-plans/veste-softshell-coupe-vent-deperlante-polaire-homme-decathlon-500-3-poches-capuche-col-s-xxxl-2-coloris-3488618",
+  "https://www.dealabs.com/bons-plans/selection-de-sacs-a-dos-quechua-en-promotion-escape-500-23l-arpenaz-500-20l-escape-500-32l-3488620",
+  "https://www.dealabs.com/bons-plans/ocarina-hori-3488609",
+  "https://www.dealabs.com/bons-plans/hell-is-us-playstation-5-jeu-action-aventure-3488619",
+  "https://www.chollometro.com/ofertas/spc-boost-clip-auriculares-inalambricos-con-clip-open-ear-enc-para-llamadas-nitidas-26h-de-bateria-bluetooth-y-google-fast-pair-2121729",
+  "https://www.chollometro.com/ofertas/licuadora-calentador-y-maquina-para-hacer-sopa-senya-cook-heat-16-l-1150-w-acero-inoxidable-2121728",
+  "https://www.chollometro.com/ofertas/reloj-casio-2121727",
+  "https://www.chollometro.com/ofertas/aeg-al51c2sw-serie-5000-aspiradora-sin-bolsa-850-w-deposito-2-l-filtro-hepa-78-db-2121726",
+  "https://www.chollometro.com/ofertas/wmf-classic-line-bloque-de-cuchillos-con-juego-de-cuchillos-de-7-piezas-2121725",
+  "https://www.chollometro.com/ofertas/lego-disney-stitch-y-scrump-43296-2121724",
+  "https://www.chollometro.com/ofertas/kit-de-musculacion-ksix-40-kg-mancuernas-barra-pesa-rusa-kettlebell-2121723",
+  "https://www.hotukdeals.com/deals/lg-43nu800b6lc-nano-uhd-ai-nu80-4k-smart-tv-a7-processor-gen9-60hz-hdr10-with-code-members-ps199-non-members-5068341",
+  "https://www.hotukdeals.com/deals/14nts-5-all-inclusive-egypt-gravity-sahl-hasheesh-hurghada-red-sea-gatwick-18th-jan-inc-flight-hotel-and-small-bag-ps699pp-5068320",
+  "https://www.hotukdeals.com/vouchers/exclusive-20-off-full-price-plus-up-to-50-off-sale-this-weekend-only-using-this-goldsmiths-discount-code-5068339",
+  "https://www.hotukdeals.com/deals/antler-icon-backpack-20l-khaki-green-5068338",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-regular-fit-short-sleeve-cotton-pique-polo-shirt-size-l-lilac-ps285-apricot-ps263-peach-ps282-hazel-ps359-5068337"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797582066.5141351,
-  "ebay": 1797583111.5602016
+  "geizhals": 1797584033.5221934,
+  "ebay": 1797584033.5221934
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2106,7 +2106,8 @@
   "https://www.mydealz.de/deals/infraworld-sauna-panorama-complete-multifunktionssauna-210-x-208-cm-inkl-infrarotstrahler-saunaset-50mm-b-ware-2889326",
   "https://www.mydealz.de/deals/maniac-mansion-1987-at-gog-2862006",
   "https://www.mydealz.de/deals/ecoflow-stream-5000-solar-speicher-set-mit-2000-w-solar-kit-502-kwh-lifepo4-4-500-w-paneele-5000-w-solareingang-bis-3000-w-ac-ausgang-2880414",
-  "https://www.mydealz.de/deals/marstek-venus-e-30-512-kwh-plug-in-balkonkraftwerk-akku-mit-lifepo4-2876076"
+  "https://www.mydealz.de/deals/marstek-venus-e-30-512-kwh-plug-in-balkonkraftwerk-akku-mit-lifepo4-2876076",
+  "https://www.mydealz.de/deals/ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301"
  ],
  "geizhals": {}
 }
