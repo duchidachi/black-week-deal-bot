@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/songmics-bellah-bedside-table-with-charging-station-app-controlled-adjustable-led-lights-ink-black-and-ebony-black-2-x-ps3999-5067708",
-  "https://www.hotukdeals.com/deals/nintendo-eshop-holiday-deals-sale-over-900-games-5067686",
   "https://www.mydealz.de/deals/ios-app-samorost-3-2897220",
   "https://www.mydealz.de/deals/lacoste-herren-sport-colorblock-hoddie-classic-fit-grauschwarz-optional-cashback-2897219",
   "https://www.mydealz.de/deals/rewe-barilla-pesto-verschiedene-sorten-2897218",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/rage-swarm-free-ps4-game-5068146",
   "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432",
   "https://www.dealabs.com/bons-plans/lego-icons-72423-skrek-lane-et-le-chat-potte-3488431",
-  "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps5-5068152"
+  "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps5-5068152",
+  "https://www.hotukdeals.com/deals/ps7-off-ps20-spend-with-code-including-kfc-burger-king-five-guys-more-selected-accountsrestaurants-5068154",
+  "https://www.hotukdeals.com/deals/hotel-chocolat-50-off-10-wcode-everything-6pc-or-serious-dark-6pc-9pc-ps630-notably-nutty-18pc-ps1080-white-advent-ps628-95p-cc-5068153"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797552455.7060983,
-  "ebay": 1797552455.7060983
+  "ebay": 1797553509.7869768
  },
  "ebay_seen": {
   "187110721591": 139.1,
