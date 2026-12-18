@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pack-vinos-ribera-del-duero-envio-24h-vinos-regalo-finca-resalso-melior-de-matarromera-protos-roble-cosecha-privada-2120935",
-  "https://www.chollometro.com/ofertas/grifo-lavabo-gedy-negro-mate-2120934",
   "https://www.chollometro.com/ofertas/pack-regalo-vino-tinto-prix-plaisir-vino-de-bordeaux-cru-la-maqueline-chateau-hourtou-chateau-malbec-3-x-75cl-2120933",
   "https://www.chollometro.com/ofertas/bolsa-de-herramientas-universales-xl-rollbag-con-carrito-telescopico-2120931",
   "https://www.chollometro.com/ofertas/bostik-silicona-acida-s305-gris-cartucho-280-ml-2120929",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/kena-bridge-of-spirits-pc-5068189",
   "https://www.hotukdeals.com/deals/tesco-any-3-for-ps3-clubcard-price-selected-drinks-5068188",
   "https://www.mydealz.de/deals/ashampoo-burning-studio-27-kostenlose-vollversion-windows-2897511",
-  "https://www.dealabs.com/bons-plans/carte-memoire-microsd-t7-128-go-3488451"
+  "https://www.dealabs.com/bons-plans/carte-memoire-microsd-t7-128-go-3488451",
+  "https://www.dealabs.com/bons-plans/cyberpunk-2077-3488452",
+  "https://www.hotukdeals.com/deals/half-life-complete-bundle-steam-half-life-1-2-blue-shift-opposing-force-half-life-1-source-team-fortress-classic-5068190"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797562356.4149647,
-  "ebay": 1797562356.4149647
+  "ebay": 1797563396.6504939
  },
  "ebay_seen": {
   "187110721591": 139.1,
