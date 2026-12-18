@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T19:19:08+00:00"
+   "checked": "2026-12-18T19:53:35+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T19:20:24+00:00"
+   "checked": "2026-12-18T19:53:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T19:19:55+00:00"
+   "checked": "2026-12-18T19:53:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T19:19:39+00:00"
+   "checked": "2026-12-18T19:52:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T19:20:41+00:00"
+   "checked": "2026-12-18T19:52:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T19:19:27+00:00"
+   "checked": "2026-12-18T19:52:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.94,
-   "checked": "2026-12-18T19:20:08+00:00"
+   "checked": "2026-12-18T19:51:55+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/steam-outlast-por-147-eur-2121882",
-  "https://www.chollometro.com/ofertas/2x-pantene-pro-v-suave-y-liso-champu-sin-siliconas-para-pelo-encrespado-2121881",
-  "https://www.chollometro.com/ofertas/via-t-al-50-2121880",
-  "https://www.chollometro.com/ofertas/steam-this-war-of-mine-por-189-eur-2121879",
-  "https://www.chollometro.com/ofertas/steam-slime-rancher-por-189-eur-2121877",
-  "https://www.chollometro.com/ofertas/springfield-sudaderas-tallas-s-a-xxl-2121876",
-  "https://nl.pepper.com/aanbiedingen/de-beste-amazon-deals-gereedschap-430381",
-  "https://nl.pepper.com/aanbiedingen/2x-nordlux-landon-14-led-opbouwspot-zwart-600-lm-3-standen-eur2590-incl-verzending-432896",
-  "https://www.hotukdeals.com/deals/metal-gear-solid-master-collection-vol-2-ps5-switch-5068424",
-  "https://www.hotukdeals.com/deals/hisense-4k-mini-led-tv-sale-upto-ps400-off-plus-an-additional-20-off-selected-models-in-app-65e8stuk-ps83920-75e8stuk-ps87920-5068427",
   "https://www.hotukdeals.com/deals/amazon-basics-rubber-hangers-for-clothes-pack-of-50-grey-5068426",
   "https://www.hotukdeals.com/deals/3-x-really-useful-box-335-litres-nestable-box-with-lid-instore-5068425",
   "https://www.mydealz.de/deals/victorinox-6x-fruhstucksmesser-11-cm-wellenschliff-tomatenmesser-amazon-prime-2880810",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/pandora-timeless-anillo-con-diseno-flotante-2104934",
   "https://www.hotukdeals.com/deals/ninja-multipot-xl-12-in-1-multi-cooker-stone-gold-mz1002uksd1-5068866",
   "https://www.hotukdeals.com/deals/steampc-stronghold-collection-5-games-bundle-ps299-5068865",
-  "https://www.hotukdeals.com/deals/google-pixel-11-pro-256gb-sim-free-mobile-5068864"
+  "https://www.hotukdeals.com/deals/google-pixel-11-pro-256gb-sim-free-mobile-5068864",
+  "https://www.mydealz.de/deals/steam-half-life-1-anthology-pc-fur-265eur-statt-2436eur-89-2898017",
+  "https://www.mydealz.de/deals/jurassic-world-steelbook-trilogy-3x-4k-uhd-3x-blu-ray-prime-2898016",
+  "https://www.mydealz.de/deals/steam-heavy-rain-beyond-two-souls-pc-je-099eur-statt-1999eur-95-2898015",
+  "https://www.mydealz.de/deals/bgs-vde-schraubendreher-satz-3-tlg-2898014",
+  "https://www.chollometro.com/ofertas/aire-acondicionado-split-hisense-qh35xv0a-1x1-bomba-de-calor-inverter-a-2119959",
+  "https://www.chollometro.com/ofertas/3-piezas-luces-arbol-navidad-con-75-leds-65cm-luces-navidad-arbol-ramas-2122488",
+  "https://www.chollometro.com/ofertas/freidora-de-aire-mellerware-crunchy-glass-con-45l-y-9-programas-1450w-negro-2122487",
+  "https://www.chollometro.com/ofertas/under-armour-ua-m-challenger-chandal-2122486",
+  "https://www.hotukdeals.com/deals/google-pixel-11-pro-xl-256gb-sim-free-mobile-4-colours-discount-at-checkout-5068868",
+  "https://www.hotukdeals.com/deals/google-wifi-pro-ps6397-currys-cc-5068867"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797621524.1427596,
-  "ebay": 1797622570.2678735
+  "geizhals": 1797623499.5215926,
+  "ebay": 1797623499.5215926
  },
  "ebay_seen": {
   "187110721591": 139.1,
