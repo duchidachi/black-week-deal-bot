@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/5-de-remise-sur-vol-lufthansa-en-coupon-3-coupons-max-par-achat-3488354",
-  "https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-5-46mm-titane-3488351",
-  "https://www.dealabs.com/bons-plans/yakuza-kiwami-3-dark-ties-pc-steam-dematerialise-3488353",
-  "https://www.dealabs.com/bons-plans/trousse-eastpak-double-benchmark-sunday-grey-gris-3488352",
-  "https://www.chollometro.com/ofertas/msi-mpg-velox-100p-airflow-caja-pc-mid-tower-capacidad-para-placa-base-puerta-de-vidrio-templado-optimizado-para-flujo-de-aire-2121356",
-  "https://www.chollometro.com/cupones/descuento-directo-en-toysrus-2121355",
-  "https://www.chollometro.com/ofertas/mochila-osprey-transporter-panel-loader-2121354",
-  "https://www.chollometro.com/ofertas/juego-de-ceramica-para-ninos-mini-rueda-electrica-de-ceramica-con-arcilla-colores-herramientas-y-delantal-2121350",
-  "https://www.chollometro.com/ofertas/purificador-de-aire-teesa-pure-life-p500-136-m3h-hepa-11-4-modos-2121349",
-  "https://www.chollometro.com/ofertas/amd-ryzen-7-9800x3d-procesador-47-ghz-104-mb-l2-l3-caja-2121348",
-  "https://www.hotukdeals.com/deals/braun-ipl-silk-expert-pro-5-at-home-hair-removal-2-attachment-heads-pl5221-5068028",
-  "https://www.hotukdeals.com/deals/sanitas-upper-arm-blood-pressure-monitor-5068027",
-  "https://www.hotukdeals.com/deals/sensiplast-wrist-blood-pressure-monitor-5068026",
-  "https://www.hotukdeals.com/deals/god-of-war-pc-key-wcode-5068025",
-  "https://www.hotukdeals.com/deals/ecoflow-stream-ultra-x-home-solar-battery-384kwh-in-store-online-5068024",
   "https://www.hotukdeals.com/deals/milwaukee-empty-case-for-m12bd-0-screw-driver-5068023",
   "https://www.mydealz.de/deals/boxautomat-simple-one-gewerblich-kauf-2897433",
   "https://www.mydealz.de/deals/magnesium-bisglycinat-mit-vitamin-b6-hochdosiert-1500-mg-120-kapseln-sparabo-prime-2897432",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/metal-gear-solid-master-collection-vol-2-ps5-switch-5068424",
   "https://www.hotukdeals.com/deals/hisense-4k-mini-led-tv-sale-upto-ps400-off-plus-an-additional-20-off-selected-models-in-app-65e8stuk-ps83920-75e8stuk-ps87920-5068427",
   "https://www.hotukdeals.com/deals/amazon-basics-rubber-hangers-for-clothes-pack-of-50-grey-5068426",
-  "https://www.hotukdeals.com/deals/3-x-really-useful-box-335-litres-nestable-box-with-lid-instore-5068425"
+  "https://www.hotukdeals.com/deals/3-x-really-useful-box-335-litres-nestable-box-with-lid-instore-5068425",
+  "https://www.mydealz.de/deals/victorinox-6x-fruhstucksmesser-11-cm-wellenschliff-tomatenmesser-amazon-prime-2880810",
+  "https://www.mydealz.de/deals/hsn-evocasein-20-micellar-casein-4-kg-zb-karibische-vanille-fur-3112-eur-1556-eurkg-inkl-versand-2897732",
+  "https://www.dealabs.com/bons-plans/booster-compresseur-dair-integre-3488687",
+  "https://www.dealabs.com/bons-plans/meuleuse-o125mm-18v-dewalt-dcg405n-xj-brushless-3488686",
+  "https://www.dealabs.com/bons-plans/sejour-a-peniscola-espagne-5j4n-pour-2-gran-hotel-peniscola-4-front-de-mer-pension-complete-hotel-seul-190eurp-mars-a-mai-3488685",
+  "https://www.chollometro.com/ofertas/furinno-midcentury-gabinete-de-almacenamiento-de-3-niveles-con-estantes-abiertos-armario-cerrado-patas-de-madera-2121889",
+  "https://www.chollometro.com/ofertas/sevilla-2-noches-en-apartamentos-3-spa-crucero-por-el-guadalquivir-69eurp-diciembre-2121888",
+  "https://www.chollometro.com/ofertas/champu-de-reparacion-intensa-wella-professionals-fusion-2121886",
+  "https://nl.pepper.com/aanbiedingen/xbox-countdown-sale-uitverkoop-2026-at-xbox-store-432898",
+  "https://nl.pepper.com/aanbiedingen/dell-pro-plus-p2425d-zwart-24-qhd-100hz-432897",
+  "https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434",
+  "https://www.hotukdeals.com/deals/perfect-christmas-mincemeat-822g-5068432",
+  "https://www.hotukdeals.com/deals/dreo-dr-hsh010-9-fins-oil-filled-2000w-radiator-with-led-display-5068431",
+  "https://www.hotukdeals.com/deals/baylis-harding-wild-cherry-vanilla-travel-wash-bag-gift-set-5068430",
+  "https://www.hotukdeals.com/deals/fiskars-heavy-duty-scissors-length-21-cm-3-for-ps2170-3-for-2-offer-5068429"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797589931.343018,
-  "ebay": 1797589931.343018
+  "ebay": 1797590976.194666
  },
  "ebay_seen": {
   "187110721591": 139.1,
