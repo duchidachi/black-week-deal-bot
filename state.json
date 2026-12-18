@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/jack-jones-male-knitted-pullover-regular-fit-regular-fit-plain-long-sleeves-casual-maximum-temperature-5067752",
-  "https://www.mydealz.de/deals/jan-kurtz-sammeldeal-fur-drinnen-und-draussen-z-b-live-stapelsessel-von-alberto-turolo-in-weiss-und-schwarz-raum-blick-2897258",
-  "https://www.mydealz.de/deals/oral-b-io-series-10-2897257",
-  "https://www.mydealz.de/deals/unifi-ubiquiti-holiday-offer-sale-2897256",
   "https://www.mydealz.de/deals/babymarkt-maxi-cosi-leona-2-buggy-twillic-truffle-kompakt-faltbar-weitere-maxi-cosi-angebote-mit-15-extra-rabatt-2897255",
   "https://www.preisjaeger.at/deals/epic-myster-game-2-my-time-at-sandrock-374585",
   "https://www.preisjaeger.at/deals/dm-app-adventkalender-2026-mit-payback-coupons-gratis-produkte-372695",
@@ -1558,7 +1554,11 @@
   "https://nl.pepper.com/aanbiedingen/glinet-gl-be9300-flint-3-tri-band-wi-fi-7-router-5-25gbe-6ghz-9gbps-vpn-router-432840",
   "https://www.hotukdeals.com/deals/cathedral-city-our-9-mini-quiches-189g-5068206",
   "https://www.hotukdeals.com/deals/mccain-potato-hash-browns-625g-5068205",
-  "https://www.hotukdeals.com/deals/baylis-harding-wash-bag-5068204"
+  "https://www.hotukdeals.com/deals/baylis-harding-wash-bag-5068204",
+  "https://www.mydealz.de/deals/amazon-music-0-euro-fur-3-monate-2897531",
+  "https://nl.pepper.com/aanbiedingen/tripper-eur250-extra-korting-bv-ticket-kerstmarkt-fluweelengrot-in-valkenburg-slechts-eur495-432842",
+  "https://nl.pepper.com/aanbiedingen/sukmoden-thermosokken-voor-heren-en-dames-2-paar-extra-dikke-wintersokken-432841",
+  "https://www.hotukdeals.com/deals/cathedral-city-our-pigs-in-blankets-mac-cheese-400g-5068207"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797572197.0739005,
-  "ebay": 1797572197.0739005
+  "ebay": 1797573254.865187
  },
  "ebay_seen": {
   "187110721591": 139.1,
