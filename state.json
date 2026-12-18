@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T20:26:51+00:00"
+   "checked": "2026-12-18T20:58:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T20:26:37+00:00"
+   "checked": "2026-12-18T20:58:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T20:24:53+00:00"
+   "checked": "2026-12-18T20:59:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T20:25:09+00:00"
+   "checked": "2026-12-18T20:57:58+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T20:25:48+00:00"
+   "checked": "2026-12-18T20:59:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T20:26:07+00:00"
+   "checked": "2026-12-18T20:58:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.94,
-   "checked": "2026-12-18T20:25:29+00:00"
+   "checked": "2026-12-18T20:58:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/mochila-under-armour-hustle-lite-backpack-castlerocksteel-para-portatil-2121935",
-  "https://www.chollometro.com/ofertas/lampara-de-pie-led-regulable-rgb-para-sala-de-estar-160-cm-con-control-por-aplicacion-y-mando-a-distancia-sincronizacion-de-musica-2121934",
-  "https://www.chollometro.com/ofertas/bitzee-harry-potter-2121931",
-  "https://www.chollometro.com/ofertas/aspiradora-sin-cable-dyson-v10-konical-525w-60-min-cepillo-motorizado-antienredos-negrocobre-2121930",
-  "https://nl.pepper.com/aanbiedingen/inkbird-ibs-th3-wifi-thermometer-en-hygrometer-binnenthermometer-met-app-at-amazon-nl-432904",
-  "https://nl.pepper.com/aanbiedingen/viaplay-50-korting-432903",
-  "https://www.hotukdeals.com/deals/asus-tuf-fx607vu-gaming-laptop-intel-core-5-210h-nvidia-geforce-rtx-4050-16gb-ram-512gb-ssd-160-144hz-wuxga-screen-windows-11-5068465",
-  "https://www.hotukdeals.com/deals/tu-half-price-5-pack-baby-bodysuits-4-sets-to-choose-from-various-sizes-up-to-18-mths-free-cc-5068464",
-  "https://www.hotukdeals.com/deals/msi-mag-z890-tomahawk-wifi-lga-1851-ddr5-atx-motherboard-5068463",
-  "https://www.hotukdeals.com/vouchers/4-off-asda-egift-cards-with-lebara-rewards-for-lebara-mobile-customers-5068444",
   "https://www.mydealz.de/deals/flying-goose-sriracha-chilisauce-mit-extra-chili-sehr-scharf-rote-kappe-aus-thailand-455-ml-spar-abo-prime-2897750",
   "https://www.mydealz.de/deals/skoda-elroq-essence-tz-60-58kwh-190ps-kameraaccklimaledsmartlink-forderfahig-ab-30999eur-automobile-voit-2897749",
   "https://www.preisjaeger.at/deals/geschenkidee-deinshooting-einzelshooting-fur-990eur-paar-shooting-fur-1490eur-familien-shooting-fur-1990eur-alle-mit-styling-und-a4-foto-374618",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/clem-gratis-con-tu-cuenta-amazon-prime-reclamalo-gratis-para-tu-biblioteca-de-epic-games-2122534",
   "https://www.hotukdeals.com/deals/philips-lm801260-lor-barista-capsule-coffee-machine-with-9-assorted-coffee-pod-capsules-5068906",
   "https://www.hotukdeals.com/deals/lindt-santa-christmas-milk-chocolate-minis-large-drum-of-67-670g-5068905",
-  "https://www.hotukdeals.com/deals/paladone-thors-hammer-bottle-opener-keyring-5068904"
+  "https://www.hotukdeals.com/deals/paladone-thors-hammer-bottle-opener-keyring-5068904",
+  "https://www.mydealz.de/deals/nintendo-switch-turrican-flashback-2898042",
+  "https://www.preisjaeger.at/deals/fairphone-fairbuds-2-grun-tws-kopfhorer-akku-austauschbar-bei-gomibo-374616",
+  "https://www.dealabs.com/bons-plans/tails-of-iron-sur-nintendo-switch-dematerialise-3489088",
+  "https://www.dealabs.com/bons-plans/bandai-namco-elden-ring-nightreign-seekers-edition-ps5-version-francaise-3489087",
+  "https://www.dealabs.com/bons-plans/10-eur-de-remise-immediate-pour-2-jeux-asmodee-achetes-sur-une-selection-3489086",
+  "https://www.chollometro.com/ofertas/zeppelin-series-lz127-graf-7666-5-76665-automatic-2122545",
+  "https://www.chollometro.com/ofertas/orbegozo-ho-995-horno-electrico-de-sobremesa-800w-10l-2122543",
+  "https://www.hotukdeals.com/deals/airfix-standard-model-set-a01086-fokker-eii-eindecker-model-building-kit-5068909",
+  "https://www.hotukdeals.com/deals/tom-ford-black-orchid-eau-de-parfum-spray-100ml-unboxed-5068908",
+  "https://www.hotukdeals.com/deals/persil-xxl-48-washing-pods-at-farmfoods-instore-5068907"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797625477.118904,
-  "ebay": 1797626536.7437127
+  "geizhals": 1797627464.764867,
+  "ebay": 1797627464.764867
  },
  "ebay_seen": {
   "187110721591": 139.1,
