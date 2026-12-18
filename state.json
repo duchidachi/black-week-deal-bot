@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/official-xbox-series-xs-wireless-controller-black-or-white-ps3999-with-nl-code-free-cc-5068402",
-  "https://www.mydealz.de/deals/waiputv-perfect-plus-12-monate-prepaid-2892197",
-  "https://www.mydealz.de/deals/metroid-prime-4-beyond-modul-nintendo-switch-amazon-prime-2897711",
   "https://www.mydealz.de/deals/amazon-echo-show-15-neueste-generation-156-zoll-full-hd-smart-display-evtl-personalisiert-2897710",
   "https://www.mydealz.de/deals/edeka-berlin-honigpomelos-fur-49-cent-weiss-oder-rose-klasse-i-2897709",
   "https://www.mydealz.de/deals/amazon-prime-sparabo-elmex-zahnpasta-sensitive-bei-zahnfleischproblemen-75-ml-565eur-2897708",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/24cm-4l-round-enamelled-cast-iron-casserole-dish-with-lid-charcoal-5068830",
   "https://www.hotukdeals.com/deals/loreal-paris-men-expert-under-eye-roller-with-caffeine-vitamin-c-10ml-ps617-ss-same-price-at-boots-and-superdrug-5068829",
   "https://www.hotukdeals.com/deals/john-coltraine-blue-train-vinyl-album-5068828",
-  "https://www.hotukdeals.com/deals/honor-600-256gb-orange-unlocked-sim-free-smartphone-opened-never-used-ps26999-with-code-5068827"
+  "https://www.hotukdeals.com/deals/honor-600-256gb-orange-unlocked-sim-free-smartphone-opened-never-used-ps26999-with-code-5068827",
+  "https://www.mydealz.de/deals/steam-hitman-absolution-pc-fur-199-eur-90-im-winter-sale-2897998",
+  "https://www.mydealz.de/deals/toogoodtogo-1eur-gutschein-bis-31-dezember-2897997",
+  "https://www.preisjaeger.at/deals/annke-intelligente-warme-erkennungskamera-ki-brandmeldung-temperaturalarm-4-farb-anzeige-4mp-auflosung-zwei-wege-audio-ip67-374615"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797619538.916981,
-  "ebay": 1797619538.916981
+  "ebay": 1797620596.6403031
  },
  "ebay_seen": {
   "187110721591": 139.1,
