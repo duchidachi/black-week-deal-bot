@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T16:34:10+00:00"
+   "checked": "2026-12-18T17:07:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T16:33:57+00:00"
+   "checked": "2026-12-18T17:07:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T16:35:39+00:00"
+   "checked": "2026-12-18T17:07:13+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T16:35:07+00:00"
+   "checked": "2026-12-18T17:08:20+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T16:35:27+00:00"
+   "checked": "2026-12-18T17:06:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T16:34:21+00:00"
+   "checked": "2026-12-18T17:08:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.94,
-   "checked": "2026-12-18T16:34:50+00:00"
+   "checked": "2026-12-18T17:07:01+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/roues-velo-route-carbone-campagnolo-bora-ultra-wto-33-c21-circular-project-3488611",
-  "https://www.chollometro.com/ofertas/crash-team-racing-nitro-fueled-2121714",
-  "https://www.chollometro.com/ofertas/smint-flat-dispenser-berry-mix-caramelos-comprimidos-sin-azucar-12-uds-2121713",
-  "https://www.chollometro.com/ofertas/mesa-de-jardin-de-acero-ratan-y-cristal-naterial-noa-80x80-cm-con-recogida-en-tienda-2121711",
-  "https://www.chollometro.com/ofertas/como-entrenar-a-tu-dragon-desdentao-interactivo-doma-y-entrena-2121710",
-  "https://www.chollometro.com/ofertas/monitor-gaming-curvo-asus-tuf-gaming-vg27vq3b-27-fhd-180hz-va-1500r-1ms-gtg-freesync-elmb-sync-hdr-2121709",
-  "https://nl.pepper.com/aanbiedingen/zendure-solarflow-800-pro-2-432867",
-  "https://nl.pepper.com/aanbiedingen/lippischer-hof-bad-salzuflen-1-nacht-incl-halfpension-wellness-welkomstcocktail-2-pers-at-vakantiepiraten-432868",
-  "https://www.hotukdeals.com/deals/hilltop-honey-organic-blossom-honey-squeezy-bottle-720g-5068326",
-  "https://www.hotukdeals.com/deals/jean-paul-gaultier-les-males-le-male-eau-de-toilette-spray-75ml-le-male-elixir-parfum-spray-75ml-ps4561-wcode-5068325",
-  "https://www.hotukdeals.com/deals/deep-rock-galactic-survivor-switch-and-switch-2-eshop-5068324",
-  "https://www.hotukdeals.com/deals/brussel-sprouts-500g-5068323",
-  "https://www.hotukdeals.com/deals/capitalism-on-wheels-android-games-5068322",
   "https://www.hotukdeals.com/deals/up-to-50-gap-sale-early-access-now-live-womens-mens-kids-5068321",
   "https://www.hotukdeals.com/deals/flow-2025-uhd-prime-video-to-buy-5068319",
   "https://www.hotukdeals.com/deals/7x-points-when-you-fuel-at-esso-5068318",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/opop-deal-samsung-galaxy-book6-edge-16-laptop-snapdragon-x2-elite-16gb1tb-amoled-120hz-touch-mx-master-4-mx-keys-s-at-mediamarkt-432496",
   "https://nl.pepper.com/aanbiedingen/999games-alleen-vandaag-korting-op-alle-wingspan-varianten-en-uitbreidingen-gratis-speelmat-432949",
   "https://www.hotukdeals.com/deals/steampc-vampire-party-free-to-keep-5068733",
-  "https://www.hotukdeals.com/deals/lap-13a-2-gang-sp-switched-socket-24a-12w-2-outlet-type-a-usb-charger-brushed-steel-with-black-inserts-free-cc-5068732"
+  "https://www.hotukdeals.com/deals/lap-13a-2-gang-sp-switched-socket-24a-12w-2-outlet-type-a-usb-charger-brushed-steel-with-black-inserts-free-cc-5068732",
+  "https://www.mydealz.de/deals/urban-classics-urban-classics-herren-steppjacke-winterjacke-gr-s-xxl-keine-xl-fur-999-eur-vsk-2897928",
+  "https://www.mydealz.de/deals/rennrad-pinarello-x7-carbonultegra-di2-2x12v-fulcrum-racing-800-2026-2-farbenrot-53cm-blau-46cm-2897951",
+  "https://www.mydealz.de/deals/knipex-zangenschlussel-xl-400mm-2897949",
+  "https://www.preisjaeger.at/deals/alpina-heissluftfritteuse-double-stack-bei-momax-374610",
+  "https://www.preisjaeger.at/deals/hardware-shop-dell-latitude-5520-mit-touchscreen-16-gb-ram-und-w11-pro-fur-279-euro-refurbished-374609",
+  "https://www.dealabs.com/bons-plans/little-nightmares-enhanced-edition-complete-edition-sur-nintendo-switch-2-dematerialise-3488954",
+  "https://www.dealabs.com/bons-plans/jeu-ps5-dead-rising-dlx-remaster-se-3461156",
+  "https://www.dealabs.com/bons-plans/marvels-midnight-suns-edition-legendaire-sur-ps5-3488951",
+  "https://www.dealabs.com/codes-promo/12-de-reduction-supplementaire-sur-une-selection-de-jeux-pc-ex-dying-light-the-beast-dematerialise-cle-steam-3488952",
+  "https://www.hotukdeals.com/deals/2-x-boss-bottled-night-eau-de-toilette-200ml-ps6250-with-student-discount-discount-at-checkout-5068737",
+  "https://www.hotukdeals.com/deals/whirlpool-6th-sense-w8i-hp42-l-uk-integrated-dishwasher-with-spaceclean-3rd-rack-5068736",
+  "https://www.hotukdeals.com/deals/hisense-58-inch-smart-4k-hdr-freely-ai-tv-game-mode-plus-dolby-vision-voice-control-2-year-warranty-free-cc-5068735",
+  "https://www.hotukdeals.com/deals/tornado-4k-uhd-blu-ray-5068734"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797611624.172347,
-  "ebay": 1797612664.8478134
+  "geizhals": 1797613591.1742096,
+  "ebay": 1797613591.1742096
  },
  "ebay_seen": {
   "187110721591": 139.1,
