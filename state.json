@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T00:09:25+00:00"
+   "checked": "2026-12-18T00:42:05+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T00:09:42+00:00"
+   "checked": "2026-12-18T00:41:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T00:07:56+00:00"
+   "checked": "2026-12-18T00:42:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T00:08:57+00:00"
+   "checked": "2026-12-18T00:41:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T00:08:38+00:00"
+   "checked": "2026-12-18T00:42:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T00:09:09+00:00"
+   "checked": "2026-12-18T00:42:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-18T00:08:25+00:00"
+   "checked": "2026-12-18T00:41:52+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/vahdam-blush-set-de-te-edicion-navidad-3-tes-a-granel-en-latas-90-g-2120909",
-  "https://www.chollometro.com/ofertas/seiko-prospex-special-save-the-ocean-edition-445eur-de-descuento-para-proximas-compras-2120908",
-  "https://www.chollometro.com/ofertas/hugo-x-hugo-eau-de-parfum-para-hombre-fragancia-fougere-y-afrutada-con-platano-azul-geranio-rojo-y-jara-rosa-fresca-y-amaderada-125-ml-2120907",
-  "https://www.chollometro.com/ofertas/ksix-auriculares-inalambricos-odissey-2120906",
-  "https://nl.pepper.com/aanbiedingen/omeser-w07-handstofzuiger-voor-tapijt-600-w-15kpa-met-snoer-natte-stofreiniging-voor-bank-huisdieren-en-auto-432773",
-  "https://www.hotukdeals.com/deals/lebara-50gb-data-unlimited-textmessages-for-4-months-ps238-at-lebara-uswitch-5067717",
   "https://www.hotukdeals.com/deals/ralph-lauren-ralphs-club-new-york-eau-de-parfum-110ml-with-code-5067716",
   "https://www.hotukdeals.com/deals/tron-4k-ultra-hd-blu-ray-5067715",
   "https://www.hotukdeals.com/deals/kilner-glass-butter-dish-250g-capacity-durable-bpa-free-keeps-butter-fresh-longer-dishwasher-safe-sustainable-glass-storage-solution-5067714",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/poly-auriculares-mission-425-con-microfono-y-conexion-usb-cusb-a-para-teletrabajo-2121510",
   "https://www.chollometro.com/ofertas/no7-lift-luminate-anti-age-set-de-regalo-skincare-5-productos-2121509",
   "https://www.chollometro.com/ofertas/mini-proyector-xiaomi-smart-projector-l1-pro-1920-x-1080-400-lumens-full-hd-negro-2121508",
-  "https://www.chollometro.com/ofertas/ea-sports-fc27-para-switch-2-2121507"
+  "https://www.chollometro.com/ofertas/ea-sports-fc27-para-switch-2-2121507",
+  "https://www.mydealz.de/deals/bs-brooks-ghost-max-3-laufschuhe-von-5849eur-bis-765eur-verschiedene-farben-2897496",
+  "https://www.preisjaeger.at/deals/lego-icons-eckhaus-im-tudorstil-miniatur-haus-10350-374581",
+  "https://www.hotukdeals.com/deals/world-football-stars-quiz-game-500-questions-5068158",
+  "https://www.hotukdeals.com/deals/domyos-run500-folding-running-treadmill-16kmh-5068157",
+  "https://www.hotukdeals.com/deals/free-bet-on-pl-5068156",
+  "https://www.hotukdeals.com/deals/xxl-boneless-dry-aged-british-beef-rib-joint-5068155"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797552455.7060983,
-  "ebay": 1797553509.7869768
+  "geizhals": 1797554452.7162275,
+  "ebay": 1797554452.7162275
  },
  "ebay_seen": {
   "187110721591": 139.1,
