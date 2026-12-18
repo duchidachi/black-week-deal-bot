@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T16:00:57+00:00"
+   "checked": "2026-12-18T16:34:10+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T16:01:09+00:00"
+   "checked": "2026-12-18T16:33:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T16:02:10+00:00"
+   "checked": "2026-12-18T16:35:39+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T16:01:40+00:00"
+   "checked": "2026-12-18T16:35:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T16:01:21+00:00"
+   "checked": "2026-12-18T16:35:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T16:02:28+00:00"
+   "checked": "2026-12-18T16:34:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.94,
-   "checked": "2026-12-18T16:02:47+00:00"
+   "checked": "2026-12-18T16:34:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/13-off-almost-everything-wcode-5068287",
-  "https://www.hotukdeals.com/deals/casamigos-blanco-tequila-hand-selected-blue-weber-agave-40-vol-70cl-5068286",
-  "https://www.hotukdeals.com/deals/amazon-basics-rubber-plastic-hangers-non-slip-heavy-duty-pack-of-30-grey-5068285",
-  "https://www.mydealz.de/deals/ecoflow-stream-5000-solar-speicher-set-mit-2000-w-solar-kit-502-kwh-lifepo4-4-500-w-paneele-5000-w-solareingang-bis-3000-w-ac-ausgang-2880414",
-  "https://www.dealabs.com/bons-plans/banniere-offerte-sur-clash-royale-dematerialise-3488582",
-  "https://www.dealabs.com/bons-plans/slitterhead-pc-steam-3488581",
-  "https://www.dealabs.com/bons-plans/abonnement-vpn-2-ans-2-mois-offerts-26-mois-cyberghost-vpn-engagement-24-mois-7-appareils-garantie-45-jours-a-6833-eur-ttc-3488580",
-  "https://www.dealabs.com/bons-plans/vinyle-linkin-park-meteora-lp-splatter-dore-et-rouge-3488552",
-  "https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579",
-  "https://www.dealabs.com/bons-plans/coffret-5-cd-korn-3488549",
-  "https://www.dealabs.com/bons-plans/selection-doutils-parkside-en-promotion-perceuse-visseuse-meuleuse-dangle-compresseur-decoupeur-plasma-3488578",
   "https://www.dealabs.com/bons-plans/20eur-depense-sur-la-franchise-altered-chez-philibertnet-un3-boite-36-boosters-offerte-3488554",
   "https://www.chollometro.com/ofertas/heel-traumeel-spray-frio-a-base-de-plantas-150-ml-para-golpes-y-muscular-no-te-pares-compra-recurrente-2121687",
   "https://www.chollometro.com/ofertas/puma-deviate-nitro-elite-trail-placa-carbono39-a-48-2121686",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/nintendo-switch-2-console-mario-kart-world-3-month-individual-membership-wcode-5068702",
   "https://www.hotukdeals.com/deals/33l-car-boot-organiser-2-compartment-collapsible-600d-with-straps-50l-car-boot-organiser-3-comp-ps1139-by-maxtonne-fba-5068701",
   "https://www.hotukdeals.com/deals/coca-cola-zero-sugar-24-x-330ml-5068700",
-  "https://www.hotukdeals.com/deals/ivy-smoak-scarlett-and-the-kiss-thief-stolen-kisses-and-bad-decisions-book-1-kindle-edition-5068697"
+  "https://www.hotukdeals.com/deals/ivy-smoak-scarlett-and-the-kiss-thief-stolen-kisses-and-bad-decisions-book-1-kindle-edition-5068697",
+  "https://www.mydealz.de/deals/le-havre-deutsche-neuauflage-von-lookout-fur-3180-eur-inkl-versand-bei-milan-spiele-brettspiel-bgg-78-2897923",
+  "https://www.mydealz.de/deals/vounot-5-stuck-pflanzsack-20l-aus-vliesstoff-pflanztasche-mit-pflanzenschilder-zum-beschriften-prime-2897922",
+  "https://www.mydealz.de/deals/hayes-d-series-bremsscheibe-6-loch-ohne-schrauben-180-und-203mm-verfugbar-2897920",
+  "https://www.mydealz.de/deals/steam-spiele-aus-2026-sammeldeal-indies-hits-und-unbekannte-neuheiten-2897919",
+  "https://www.dealabs.com/bons-plans/40eur-offerts-des-40eur-dachats-u-express-de-allauch-13190-3488933",
+  "https://www.dealabs.com/bons-plans/maitre-savon-de-marseille-savon-noir-liquide-a-lhuile-lin-1l-via-prevoyez-et-economisez-3488931",
+  "https://www.chollometro.com/ofertas/listerine-zero-alcohol-500-ml-cool-mint-sin-alcohol-con-sabor-a-menta-a-base-de-aceites-esenciales-antibacterianos-para-una-higiene-completa-2122251",
+  "https://www.hotukdeals.com/deals/vasagle-single-mattress-hybrid-pocket-spring-90-x-190-x-25-cm-gel-memory-foam-double-35-x-190-x-25-cm-ps9349-5068707",
+  "https://www.hotukdeals.com/deals/erbauer-mixed-vde-screwdriver-set-6-pieces-5068706",
+  "https://www.hotukdeals.com/deals/huawei-freeclip-2-color-play-ps13999-with-coupon-code-at-huawei-store-5068705",
+  "https://www.hotukdeals.com/deals/johnie-walker-black-70cl-5068704"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797609641.9311676,
-  "ebay": 1797610696.6842952
+  "geizhals": 1797611624.172347,
+  "ebay": 1797611624.172347
  },
  "ebay_seen": {
   "187110721591": 139.1,
