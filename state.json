@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T10:01:27+00:00"
+   "checked": "2026-12-18T10:32:46+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T10:00:55+00:00"
+   "checked": "2026-12-18T10:33:19+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T10:00:20+00:00"
+   "checked": "2026-12-18T10:33:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,49 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T09:59:47+00:00"
+   "checked": "2026-12-18T10:33:00+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T10:00:44+00:00"
+   "checked": "2026-12-18T10:33:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T10:00:07+00:00"
+   "checked": "2026-12-18T10:32:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 520.0,
-   "checked": "2026-12-18T10:01:14+00:00"
+   "checked": "2026-12-18T10:33:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sony-alpha-7-iii-mit-fe-24-240mm-f35-63-oss-2897419",
-  "https://www.mydealz.de/deals/tomtoc-slim-tasche-fur-nintendo-switch-2-g05-hartschalenetui-mit-12-spielekartenfachern-2897418",
-  "https://www.dealabs.com/bons-plans/smartphone-63-apple-iphone-18-pro-256-go-12-go-ram-puce-a20-pro-bordeaux-via-80eur-de-bonus-rachat-3488341",
-  "https://www.dealabs.com/bons-plans/scie-sur-table-o210mm-1850w-dewalt-dwe7485-qs-3488339",
-  "https://www.dealabs.com/bons-plans/machine-a-cafe-en-grain-3488338",
-  "https://www.dealabs.com/bons-plans/enceinte-harman-kardon-aura-studio-5-noire-150-watts-rms-15eur-offerts-des-200eur-avec-le-coupon-3488332",
-  "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-radeon-rx-9070-gaming-oc-16g-3488334",
-  "https://www.dealabs.com/bons-plans/nioh-3-sur-pc-dematerialise-steam-3488333",
-  "https://www.dealabs.com/bons-plans/joyplus-canape-dangle-joyic-272-x-175-x-60-cm-noir-3488331",
-  "https://www.chollometro.com/ofertas/x-universe-soundtrack-collection-pc-steam-lote-flac-y-mp3-por-1267eur-90-sobre-12987eur-2121332",
-  "https://www.chollometro.com/ofertas/legami-botella-de-agua-para-ninos-hotcold-bff-2121333",
-  "https://www.chollometro.com/ofertas/lego-pokemon-rayquaza-2121331",
-  "https://www.chollometro.com/ofertas/presch-mazo-de-goma-negroblanco-450g-martillo-de-goma-dura-con-mango-de-fibra-de-vidrio-55mm-mazo-de-caucho-polivalente-muchos-usos-2121329",
-  "https://www.chollometro.com/ofertas/transportin-plegable-vounot-para-perros-y-gatos-talla-l-70-52-52-cm-con-alfombrilla-extraible-2121330",
-  "https://www.hotukdeals.com/deals/star-wars-zero-company-deluxe-edition-ps3499-pc-steam-5068007",
-  "https://www.hotukdeals.com/deals/lego-city-airport-fire-engine-60499-5068006",
-  "https://www.mydealz.de/deals/prime-hot-wheels-premium-mclaren-mastercard-formel-1-team-rennwagen-2897426",
-  "https://www.mydealz.de/deals/lokal-hamburg-gardena-rollsammler-mit-stiel-2897425",
   "https://www.mydealz.de/deals/steam-store-mobile-guild-wars-reforged-fur-1199-eur-statt-1999-eur-40-rabatt-bei-den-winterangeboten-2897424",
   "https://www.dealabs.com/bons-plans/bose-casque-quietcomfort-2e-generation-3488345",
   "https://www.dealabs.com/bons-plans/lot-de-voitures-hot-wheels-3488344",
@@ -1558,7 +1540,25 @@
   "https://nl.pepper.com/aanbiedingen/lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893",
   "https://nl.pepper.com/aanbiedingen/be-edifier-m90-laagste-prijs-ooit-volgens-tweakers-432891",
   "https://www.hotukdeals.com/deals/now-up-to-50-off-accessories-sale-extra-10-off-with-code-over-1700-lines-including-nike-adidas-under-armour-stanley-on-free-cc-5068408",
-  "https://www.hotukdeals.com/deals/kef-lsx-ii-lt-wireless-hi-fi-speakers-vip-price-sage-green-6-year-warranty-airplay-2-chromecast-usb-c-ethernet-5068407"
+  "https://www.hotukdeals.com/deals/kef-lsx-ii-lt-wireless-hi-fi-speakers-vip-price-sage-green-6-year-warranty-airplay-2-chromecast-usb-c-ethernet-5068407",
+  "https://www.mydealz.de/deals/wd-red-6tb-wd60efpx-r-2897718",
+  "https://www.mydealz.de/deals/ibood-2-nordlux-landon-batilda-long-bath-deckenspot-schwarz-ip44-o125-cm-600-lm-2700-k-3-stufig-dimmbar-2897717",
+  "https://www.mydealz.de/deals/steam-alles-von-tomb-raider-12-spiele-fur-1616eur-adventure-bundle-legend-anniversary-underworld-complete-your-collection-2897716",
+  "https://www.dealabs.com/bons-plans/jeu-vr-dungeons-of-eternity-sur-meta-quest-233spro-dematerialise-495-3488676",
+  "https://www.dealabs.com/codes-promo/30-de-reduction-sur-une-selection-produits-hyperx-valable-uniquement-en-france-3488672",
+  "https://www.dealabs.com/bons-plans/casque-sans-fil-jbl-tune-680nc-bluetooth-avec-reduction-active-du-bruit-3488673",
+  "https://www.dealabs.com/bons-plans/double-vinyle-playboi-carti-whola-lotta-red-limited-edt-3488670",
+  "https://www.chollometro.com/ofertas/sobremesa-asus-expertcenter-d9-sff-d901sdres-514500055x-intel-core-i5-14500-16-gb-ram-512-gb-ssd-windows-11-pro-2121006",
+  "https://www.chollometro.com/ofertas/vtech-patrulla-canina-mision-piloto-2-en-1-simulador-de-conduccion-con-tablero-de-instrumentos-2121871",
+  "https://www.chollometro.com/ofertas/huepar-3-x-360-nivel-laser-autonivelante-verde-3d-2-baterias-de-litio-con-cable-de-type-c-y-soporte-magnetico-estuche-rigido-ls03cg-2121870",
+  "https://www.chollometro.com/ofertas/kfc-2x1-menu-burger-doom-2121869",
+  "https://nl.pepper.com/aanbiedingen/eastpak-padded-pakr-rugzak-24-l-432894",
+  "https://www.hotukdeals.com/deals/control-resonant-digital-deluxe-edition-pc-steam-w-code-5068415",
+  "https://www.hotukdeals.com/deals/belmont-all-butter-shortbread-petticoat-tails-tin-450g-5068414",
+  "https://www.hotukdeals.com/deals/control-resonant-xbox-series-xs-pc-w-code-5068413",
+  "https://www.hotukdeals.com/deals/logitech-g502-hero-wired-gaming-mouse-5068412",
+  "https://www.hotukdeals.com/deals/shark-wand-handheld-vacuum-extra-15-off-5068411",
+  "https://www.hotukdeals.com/deals/colage-triple-action-xtra-white-mouthwash-500ml-5068410"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797587967.9837296,
-  "ebay": 1797589009.0362122
+  "geizhals": 1797589931.343018,
+  "ebay": 1797589931.343018
  },
  "ebay_seen": {
   "187110721591": 139.1,
