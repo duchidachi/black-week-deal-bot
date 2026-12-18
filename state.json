@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pcsteam-batman-arkham-asylum-game-of-the-year-edition-wcode-5068256",
-  "https://www.hotukdeals.com/deals/vacuum-insulated-flask-450ml152oz-stainless-steel-thermo-water-flasks-for-coffee-water-hot-and-cold-drink-flasksblue-or-red-5068255",
-  "https://www.hotukdeals.com/deals/samsung-ue75u8020hkxxu-75-inch-led-4k-ultra-hd-smart-tv-with-checkout-discount-5-year-warranty-5068254",
-  "https://www.mydealz.de/deals/ortovox-westalpen-swisswool-jacket-women-xs-bis-l-2897586",
-  "https://www.mydealz.de/deals/the-witcher-3-wild-hunt-complete-edition-1999eur-disc-remastered-durch-upgrade-playstation-5-ps5-amazon-prime-2897585",
-  "https://www.mydealz.de/deals/workpro-teppichmesser-faltbares-cuttermesser-universalmesser-incl-5-ersatzklingen-prime-2897584",
-  "https://www.mydealz.de/deals/ikea-10-extra-coupon-auf-geschenkkarten-nur-vor-ort-einlosung-vom-28122026-bis-31012027-2897583",
-  "https://www.mydealz.de/deals/unold-spirella-spiralkneter-800-watt-motor-5-liter-2897582",
-  "https://www.preisjaeger.at/deals/toniebox-2-starter-set-mondgrau-mit-kreativ-tonie-usb-c-bluetooth-kopfhorer-nachtlicht-tonieplay-noch-vor-weihnachten-lieferbar-374602",
-  "https://www.dealabs.com/bons-plans/lot-de-10-rouleaux-de-ruban-adhesif-transparent-scotch-15mm-x-10m-3488497",
-  "https://www.dealabs.com/bons-plans/le-2eme-lego-a-50-deconomies-le-moins-cher-des-2-3488542",
   "https://www.dealabs.com/bons-plans/tv-tcl-98c7l-247cm-4k-ssd-miniled-2176-zones-hdr-3000-nits-via-odr-200eur-3488540",
   "https://www.dealabs.com/bons-plans/horizon-zero-dawn-remastered-steam-3488539",
   "https://www.chollometro.com/ofertas/impresora-de-inyeccion-de-tinta-3-en-1-en-color-canon-pixma-mg2551s-2121638",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/1000-led-indoor-outdoor-very-warm-white-string-christmas-lights-5495m-free-click-collect-5068661",
   "https://www.hotukdeals.com/deals/finish-powerball-quantum-100-pack-5068659",
   "https://www.hotukdeals.com/deals/t2-infiltrator-ebook-99p-kindle-play-books-5068657",
-  "https://www.hotukdeals.com/deals/ladies-burgundy-bow-moccasins-slippers-free-click-and-collect-5068656"
+  "https://www.hotukdeals.com/deals/ladies-burgundy-bow-moccasins-slippers-free-click-and-collect-5068656",
+  "https://www.mydealz.de/deals/anker-powerexpand-usb-c-auf-gigabit-ethernet-adapter-2897903",
+  "https://www.mydealz.de/deals/miles-more-airbnb-1-meile-pro-1-eur-auf-unterkunfte-erlebnisse-services-2897902",
+  "https://www.mydealz.de/deals/vodafone-netz-allmobil-basic-45-45gb-5g-50-mbits-allnet-flat-fur-699eur-mtl-50eur-rnm-0eur-ag-flex-mtl-kundbar-699eur-2897816",
+  "https://www.preisjaeger.at/deals/petronas-syntium-prime-av-5w-30-5liter-374633",
+  "https://www.preisjaeger.at/deals/bluey-tonies-horfiguren-374632",
+  "https://www.dealabs.com/bons-plans/chaussures-de-trail-impermeables-homme-kiprun-kipsummit-wp-jaunenoir-du-41-au-46-3488884",
+  "https://www.dealabs.com/bons-plans/machine-a-glacons-dreame-aura-bullet-glace-en-6-min-2-tailles-ecran-led-autonettoyage-3488885",
+  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-xbox-series-xs-xbox-live-cle-europe-3488881",
+  "https://www.dealabs.com/bons-plans/camera-action-4k-dji-osmo-action-4-adventure-combo-fov-155-wi-fi-5-microsd-512-go-3488882",
+  "https://www.dealabs.com/bons-plans/vol-decouverte-en-biplan-de-legende-avec-white-bird-de-20-minutes-groupon-3488883",
+  "https://nl.pepper.com/aanbiedingen/20-korting-op-zalando-cadeaubonnen-432941"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797607670.2291982,
-  "ebay": 1797607670.2291982
+  "ebay": 1797608713.4224799
  },
  "ebay_seen": {
   "187110721591": 139.1,
