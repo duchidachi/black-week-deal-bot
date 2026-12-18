@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T18:14:06+00:00"
+   "checked": "2026-12-18T18:45:58+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T18:13:13+00:00"
+   "checked": "2026-12-18T18:47:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T18:12:59+00:00"
+   "checked": "2026-12-18T18:46:13+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T18:14:41+00:00"
+   "checked": "2026-12-18T18:46:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T18:13:24+00:00"
+   "checked": "2026-12-18T18:46:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T18:14:22+00:00"
+   "checked": "2026-12-18T18:47:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.94,
-   "checked": "2026-12-18T18:13:39+00:00"
+   "checked": "2026-12-18T18:46:53+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/velo-route-carbone-bianchi-specialissima-comp-2026-ultegra-di2-2x12v-cockpit-carbone-integre-tailles-50-et-57cm-3488657",
-  "https://www.dealabs.com/bons-plans/hamilton-khaki-field-khaki-king-h64455533-3488659",
-  "https://www.dealabs.com/bons-plans/chaussures-de-running-mizuno-wave-rider-30-du-365-au-43-3488658",
-  "https://www.chollometro.com/ofertas/keylocker-turn-based-cyberpunk-action-ps5-2121831",
-  "https://www.chollometro.com/ofertas/4-puzzle-de-60-piezas-ninos-4-6-anos-2121830",
-  "https://www.chollometro.com/ofertas/goliath-fiercelings-dolly-whimsy-2121829",
-  "https://www.chollometro.com/ofertas/taburete-alto-superstool-soru-giratorio-360-respaldo-de-madera-polipiel-negra-y-altura-regulable-de-60-a-80-cm-2121828",
-  "https://www.chollometro.com/ofertas/tramas-pijama-hombre-de-coralina-2121827",
-  "https://www.chollometro.com/ofertas/mimosin-suavizante-concentrado-frescor-floral-105-lavados-cr-2121826",
-  "https://www.chollometro.com/ofertas/3x-illy-cafe-en-grano-classico-500g-15kg-total-863eurud-2121825",
-  "https://www.chollometro.com/ofertas/pantalones-nieve-trekking-nino-nina-impermeables-forro-polar-2121824",
   "https://www.chollometro.com/ofertas/oral-b-cabezales-de-repuesto-pro-sensitive-clean-blancos-5-recambios-2121823",
   "https://www.chollometro.com/ofertas/melena-de-leon-para-ninos-30-gominolas-sin-azucar-novomins-2121822",
   "https://www.chollometro.com/ofertas/sandberg-base-de-carga-usb-c-10-en-1-2121821",
@@ -1558,7 +1547,18 @@
   "https://nl.pepper.com/aanbiedingen/schoenen-jordan-air-jordan-1-mid-witgrijs-heren-45-432958",
   "https://www.hotukdeals.com/deals/shadow-warrior-3-definitive-edition-ps5-5068813",
   "https://www.hotukdeals.com/deals/pcsteam-terminator-2d-no-fate-windows-macos-steamos-linux-steam-deck-verified-5068812",
-  "https://www.hotukdeals.com/deals/dolce-gusto-by-delonghi-genio-s-edg226w-pod-coffee-machine-white-5068789"
+  "https://www.hotukdeals.com/deals/dolce-gusto-by-delonghi-genio-s-edg226w-pod-coffee-machine-white-5068789",
+  "https://www.mydealz.de/deals/japanischer-palmfarn-cycas-revoluta-40-60cm-inkl-anzuchttopf-1x-2468eur-2x-3704eur-2888205",
+  "https://www.preisjaeger.at/gutschein/ninjashark-15-rabatt-auf-den-einkauf-zb-ninja-dualzone-xl-heissluftfritteuse-dz901-in-versch-farben-fur-je-12749eur-374614",
+  "https://www.dealabs.com/bons-plans/5p-en-bon-dachat-sur-les-jouets-de-noel-3489015",
+  "https://www.dealabs.com/bons-plans/pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014",
+  "https://www.dealabs.com/bons-plans/logitech-brio-500-webcam-streaming-hd-pc-usb-c-camera-web-graphite-3489012",
+  "https://www.hotukdeals.com/deals/water2-pod-20-starter-kit-including-2-filters-5068819",
+  "https://www.hotukdeals.com/deals/7-night-solo-western-mediterranean-cruise-inside-cabin-full-board-costa-toscana-23-30-jan-27-from-savona-wcode-5068818",
+  "https://www.hotukdeals.com/deals/uber-physical-gift-card-ps50-5068817",
+  "https://www.hotukdeals.com/deals/wwe-2k24-ps5-standard-edition-5068816",
+  "https://www.hotukdeals.com/deals/pcsteam-happy-wheels-windows-steamos-linux-5068815",
+  "https://www.hotukdeals.com/deals/sword-art-online-alicization-5068814"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797617567.521882,
-  "ebay": 1797618611.128923
+  "geizhals": 1797619538.916981,
+  "ebay": 1797619538.916981
  },
  "ebay_seen": {
   "187110721591": 139.1,
