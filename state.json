@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T22:37:53+00:00"
+   "checked": "2026-12-18T23:11:35+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T22:38:34+00:00"
+   "checked": "2026-12-18T23:10:26+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T22:37:04+00:00"
+   "checked": "2026-12-18T23:11:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T22:38:09+00:00"
+   "checked": "2026-12-18T23:10:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T22:37:22+00:00"
+   "checked": "2026-12-18T23:10:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T22:38:46+00:00"
+   "checked": "2026-12-18T23:11:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.94,
-   "checked": "2026-12-18T22:37:36+00:00"
+   "checked": "2026-12-18T23:11:46+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/freidora-de-aire-tefal-easy-fry-grill-ey501a-42-l-con-parrilla-2122049",
-  "https://nl.pepper.com/aanbiedingen/the-blood-of-dawnwalker-ps5-432917",
-  "https://www.hotukdeals.com/deals/pringles-paprika-crisps-185g-pack-of-4-ps617-ss-5068539",
-  "https://www.hotukdeals.com/deals/grab-10-off-vehicle-essentials-save-on-parts-5068538",
   "https://www.hotukdeals.com/deals/segway-c2-pro-b-5068537",
   "https://www.mydealz.de/deals/prime-rosle-deckeloffner-fur-schraubglaser-flaschen-edelstahl-1810-hochwertiger-glaseroffner-mit-kapselheber-und-aufhangeose-silbern-2897806",
   "https://www.mydealz.de/deals/ergonomisches-memory-foam-kissen-fur-damen-2897805",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/nintendo-switch-infinity-strash-dragon-quest-the-adventure-of-dai-2122629",
   "https://nl.pepper.com/aanbiedingen/kenwood-khc40050bk-smart-touch-keukenmachine-voor-eur229-na-cashback-at-expert-432875",
   "https://nl.pepper.com/aanbiedingen/33-korting-op-lindt-chocolade-bij-3-stuks-21-gratis-oa-lindor-1-kg-at-bol-432871",
-  "https://nl.pepper.com/aanbiedingen/haal-gratis-cosmic-dealer-chocolate-op-in-de-winkel-holland-barrett-432974"
+  "https://nl.pepper.com/aanbiedingen/haal-gratis-cosmic-dealer-chocolate-op-in-de-winkel-holland-barrett-432974",
+  "https://www.mydealz.de/deals/amazon-kindle-eine-hochzeit-und-ein-todesfall-nosey-parker-ermittelt-reihe-1-cornwall-cosy-crime-abgeschl-fall-ebook-431260-2898094",
+  "https://www.mydealz.de/deals/amazon-prime-leibniz-choco-edelherb-12er-pack-12-x-125-g-15-kg-fur-2268eur-189eur-packung-1512eurkg-2898099",
+  "https://www.chollometro.com/ofertas/visiones-de-mana-juego-de-ps4-2122632",
+  "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-xbox-eu-uk-key-w-code-5069014"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797633410.2143252,
-  "ebay": 1797634451.7877636
+  "geizhals": 1797635396.1032078,
+  "ebay": 1797635396.1032078
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -1636,7 +1636,8 @@
   "801039147782": 300.0,
   "198868511161": 199.0,
   "198868514525": 199.0,
-  "801051964442": 275.0
+  "801051964442": 275.0,
+  "168936362276": 329.0
  },
  "hot_alerted": [
   "https://www.mydealz.de/deals/qatar-airways-bis-zu-20-rabatt-auf-fluge-zb-bangkok-brisbane-kapstadt-hanoi-amman-manila-uvm-10000-bonus-avios-sep-mai-2837622",
