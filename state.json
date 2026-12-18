@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T13:51:11+00:00"
+   "checked": "2026-12-18T14:22:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T13:49:31+00:00"
+   "checked": "2026-12-18T14:23:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T13:50:18+00:00"
+   "checked": "2026-12-18T14:23:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T13:49:48+00:00"
+   "checked": "2026-12-18T14:23:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T13:50:47+00:00"
+   "checked": "2026-12-18T14:22:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T13:51:00+00:00"
+   "checked": "2026-12-18T14:22:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-18T13:50:05+00:00"
+   "checked": "2026-12-18T14:24:01+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/steam-rise-of-the-tomb-raider-20-year-celebration-90-fur-299-eur-pc-2897540",
-  "https://www.mydealz.de/deals/steam-disco-elysium-the-final-cut-90-fur-379-eur-pc-2897539",
-  "https://www.mydealz.de/deals/steam-slime-rancher-90-fur-189-eur-pc-2897538",
-  "https://www.preisjaeger.at/deals/jsyk-esszimmerstuhl-adslev-stoff-beige-10-on-top-fur-neue-jysk-clubmitglieder-374600",
-  "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
-  "https://www.preisjaeger.at/deals/final-fantasy-vii-rebirth-899eur-final-fantasy-vii-remake-intergrade-999eur-nintendo-switch-2-demos-verfugbare-371740",
-  "https://www.dealabs.com/bons-plans/latine-vinyle-thomson-tt-301-blanche-et-bois-compatible-33-et-45-tours-entrainement-par-courroie-3488433",
-  "https://www.dealabs.com/bons-plans/steam-dematerialise-stray-sur-pc-3488499",
-  "https://www.dealabs.com/bons-plans/star-wars-jedi-fallen-order-sur-pc-dematerialise-steam-3488498",
-  "https://www.dealabs.com/bons-plans/steam-dematerialise-cult-of-the-lamb-3488496",
-  "https://www.dealabs.com/bons-plans/lidl-plus-batterie-parkside-pap-204-a1-4-ah-20v-3488430",
-  "https://www.dealabs.com/bons-plans/steam-dematerialise-hollow-knight-3488495",
   "https://www.dealabs.com/bons-plans/steam-dematerialise-hollow-knight-silksong-3488494",
   "https://www.chollometro.com/ofertas/mizuno-wave-rider-30-zapatillas-running-hombre-tallas-de-la-40-a-la-46-2121573",
   "https://www.chollometro.com/ofertas/recopilacion-juegos-y-apps-2121572",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/azzaro-sport-eau-de-toilette-spray-100ml-tester-5068591",
   "https://www.hotukdeals.com/deals/mini-brands-mini-vinyls-capsule-series-1-2-pack-by-zuru-5068590",
   "https://www.hotukdeals.com/deals/indiana-jones-and-the-great-circle-pc-steam-steam-deck-w-code-5068589",
-  "https://www.hotukdeals.com/deals/shark-freestyle-max-vacuum-sv2000ukbl-blue-free-cc-5068588"
+  "https://www.hotukdeals.com/deals/shark-freestyle-max-vacuum-sv2000ukbl-blue-free-cc-5068588",
+  "https://www.mydealz.de/deals/nintendo-eshop-dave-the-diver-1099eur-nintendo-switch-1-2-dlcs-auch-im-angebot-gratis-switch-2-upgrade-nzl-873eur-2897850",
+  "https://www.mydealz.de/deals/wera-adventskalender-lokal-in-64625-2897849",
+  "https://www.chollometro.com/ofertas/reebok-zapatillas-de-piel-club-c-5-tallas-365-375-385-10-descuento-con-codigo-2122115",
+  "https://www.chollometro.com/ofertas/pack-protect-calmaprotege-odor-block-7x6-aloe-8x80-3-capas-640-ud-colhogar-2122116",
+  "https://nl.pepper.com/aanbiedingen/hyperx-cloudx-stinger-ii-gamingheadset-bedraad-wit-xbox-series-xsxbox-one-432932",
+  "https://nl.pepper.com/aanbiedingen/trekpleister-trekpleister-billendoekjes-voordeelverpakking-12-pak-watersensitivelotion-50-korting-eur8-432931",
+  "https://www.hotukdeals.com/deals/puma-icra-trainer-sd-5068599",
+  "https://www.hotukdeals.com/deals/delonghi-micalite-kbom3001-jug-kettle-black-5068598",
+  "https://www.hotukdeals.com/deals/megagear-mg1258-camera-case-5068597",
+  "https://www.hotukdeals.com/deals/american-tourister-disney-mickey-mouse-polka-dot-4-wheel-hard-cabin-case-5068596",
+  "https://www.hotukdeals.com/deals/ladies-natural-hood-free-click-and-collect-5068595",
+  "https://www.hotukdeals.com/deals/asda-classic-cheese-selection-465g-5068594"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797601750.0468717,
-  "ebay": 1797602798.2512224
+  "geizhals": 1797603730.3399262,
+  "ebay": 1797603730.3399262
  },
  "ebay_seen": {
   "187110721591": 139.1,
