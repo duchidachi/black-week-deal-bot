@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T12:11:18+00:00"
+   "checked": "2026-12-18T12:45:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T12:11:46+00:00"
+   "checked": "2026-12-18T12:45:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T12:12:23+00:00"
+   "checked": "2026-12-18T12:45:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T12:12:38+00:00"
+   "checked": "2026-12-18T12:43:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T12:11:33+00:00"
+   "checked": "2026-12-18T12:44:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T12:11:57+00:00"
+   "checked": "2026-12-18T12:44:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 520.0,
-   "checked": "2026-12-18T12:12:49+00:00"
+   "checked": "2026-12-18T12:44:58+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ravensburger-puzzle-1000-piezas-2121496",
-  "https://www.hotukdeals.com/deals/crosscode-5068131",
-  "https://www.mydealz.de/deals/google-play-pass-mit-80-rabatt-3-monate-fur-je-1eur-sofort-kundbar-personalisiert-play-store-2897493",
-  "https://www.mydealz.de/deals/bs-adidas-terrex-agravic-lite-traillaufschuh-von-2849eur-bis-4349eur-versand-gr-355-bis-50-23-2897492",
-  "https://www.mydealz.de/deals/mc-donalds-2-klassiker-fur-6eur-nur-heute-2897491",
-  "https://www.dealabs.com/bons-plans/31in1-family-games-infinity-collection-3488428",
-  "https://www.dealabs.com/bons-plans/chariot-de-transport-pliable-songmics-pour-le-jardin-et-lexterieur-90-l-3488427",
-  "https://www.chollometro.com/ofertas/prs-se-silver-sky-stone-blue-maple-guitarra-electrica-una-strato-de-los-mejores-2121503",
-  "https://www.chollometro.com/ofertas/schleich-horse-club-yegua-criollo-definitivo-2121501",
-  "https://www.chollometro.com/ofertas/gafas-con-ia-oakley-meta-vanguard-negras-cristales-prizm-road-camara-12-mp-y-video-3k-2121500",
-  "https://www.chollometro.com/ofertas/bandai-coche-acrobatico-race-ace-stu-suntman-2121499",
-  "https://www.hotukdeals.com/deals/6-x-mumm-cordon-rouge-champagne-brut-non-vintage-75cl-ps18-per-bottle-nectar-price-5062303",
-  "https://www.hotukdeals.com/deals/sainsburys-parsnips-500g-with-nectar-5060412",
   "https://www.hotukdeals.com/deals/red-cabbage-white-cabbage-swede-white-potatoes-carrots-brussels-sprouts-nectar-price-5060196",
   "https://www.hotukdeals.com/deals/lidl-christmas-vegetables-9p-wont-be-beaten-on-price-5024945",
   "https://www.hotukdeals.com/deals/ps10-bonus-on-ps40-spend-at-groupon-first-2000-opt-ins-5068135",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/reloj-casio-acabado-en-color-negro-y-correa-de-resina-2122016",
   "https://www.hotukdeals.com/deals/call-of-duty-modern-warfare-4-5068524",
   "https://www.hotukdeals.com/deals/burts-bees-lip-balm-multipack-chapstick-lip-balms-with-beeswax-and-vitamin-e-duo-value-pack-2x425g-ps425-ss-5068523",
-  "https://www.hotukdeals.com/deals/thomas-crick-1830-nesser-finest-leather-brogue-boots-with-code-5068522"
+  "https://www.hotukdeals.com/deals/thomas-crick-1830-nesser-finest-leather-brogue-boots-with-code-5068522",
+  "https://www.mydealz.de/deals/renogy-wohnmobil-solar-komplettset-go-far-38-kwh-go-further-76-kwh-mit-shadowflux-modulen-lifepo4-akku-sinus-wechselrichter-2897790",
+  "https://www.preisjaeger.at/gutschein/wien-25-rabatt-auf-eine-buchung-bei-well-one-374623",
+  "https://www.dealabs.com/bons-plans/montre-casio-collection-f-105w-1awyef-3488769",
+  "https://www.dealabs.com/bons-plans/battlefield-6-edition-standard-sur-ps5-3488768",
+  "https://www.dealabs.com/bons-plans/unifi-g5-ptz-poe-3488678",
+  "https://www.dealabs.com/bons-plans/the-spirit-and-the-mouse-sur-nintendo-switch-dematerialise-3488766",
+  "https://www.chollometro.com/ofertas/logitech-g512-carbon-teclado-mecanico-gaming-rgb-switch-gx-brown-aluminio-negro-2122029",
+  "https://www.chollometro.com/ofertas/pro-diver-stainless-plateado-rojo-2122030",
+  "https://www.chollometro.com/ofertas/lego-technic-mclaren-p1-juego-de-construccion-18-anos-42172-2122027",
+  "https://www.chollometro.com/ofertas/banador-quiksilver-everyday-volley-15-2122026",
+  "https://nl.pepper.com/aanbiedingen/bottle-bottle-rvs-geisoleerde-drinkbeker-700-ml-met-rietje-en-handvat-7-kleuren-432913",
+  "https://www.hotukdeals.com/deals/citizen-mens-eco-drive-brycen-chronograph-watch-with-black-brown-leather-strap-models-ca0649-14e-ca0649-06x-5068526",
+  "https://www.hotukdeals.com/deals/le-moulin-teyroud-chateauneauf-du-pape-red-wine-abv-14-england-only-5068525"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797595858.4643989,
-  "ebay": 1797596895.9340143
+  "geizhals": 1797597819.5457332,
+  "ebay": 1797597819.5457332
  },
  "ebay_seen": {
   "187110721591": 139.1,
