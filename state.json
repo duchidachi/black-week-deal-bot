@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-17T23:35:31+00:00"
+   "checked": "2026-12-18T00:09:25+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-17T23:35:15+00:00"
+   "checked": "2026-12-18T00:09:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-17T23:34:57+00:00"
+   "checked": "2026-12-18T00:07:56+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-17T23:36:45+00:00"
+   "checked": "2026-12-18T00:08:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-17T23:35:46+00:00"
+   "checked": "2026-12-18T00:08:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-17T23:36:30+00:00"
+   "checked": "2026-12-18T00:09:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-17T23:36:13+00:00"
+   "checked": "2026-12-18T00:08:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/kaufland-philips-dampfbugelstation-2400-watt-hi5920-2897216",
-  "https://www.mydealz.de/deals/vorverkauf-nintendo-switch-2-joy-con-set-kirby-release-am-04032027-ottoup-2890881",
-  "https://www.mydealz.de/deals/veeam-backup-for-microsoft-365-community-dauerhaft-kostenlos-fur-10-nutzer-und-10-teams-1-tb-daten-lokal-cloud-gratis-ebooks-2773932",
-  "https://www.mydealz.de/deals/restlos-glucklich-benja-wuse-essensretter-auf-grosser-mission-horbuch-gratis-ebook-gratis-fur-fachkrafte-fur-kinder-ab-5-jahren-2787203",
-  "https://www.mydealz.de/deals/pixi-buch-finn-und-die-ubernachtungsparty-neuerscheinung-juni-2026-nachfolger-von-finn-hat-diabetes-gratis-ins-haus-2795304",
-  "https://www.mydealz.de/deals/erhabene-helden-pokemon-ttb-englisch-2897215",
-  "https://www.mydealz.de/deals/flaconi-hugo-boss-bottled-edt-grosses-geschenkset-200ml-edt-75ml-deo-stick-bis-zu-2-gratis-proben-fur-5715-eur-2897214",
-  "https://www.mydealz.de/deals/playstation-disc-laufwerk-6999eur-fur-playstation-5-pro-digital-edition-konsolen-2845000",
-  "https://www.preisjaeger.at/deals/panasonic-z95b-oled-tv-55-zoll-139-cm-fur-199900-eur-bei-electronic4you-374558",
-  "https://www.dealabs.com/bons-plans/manette-pcswitch-anbernic-rg-p01-3488138",
-  "https://www.dealabs.com/bons-plans/unidays-20-pour-les-etudiants-sur-le-site-nike-3488136",
-  "https://www.dealabs.com/bons-plans/switch-2-bundle-lets-sing-2027-micros-3488129",
   "https://www.chollometro.com/ofertas/contigo-streeterville-tumbler-mug-termico-con-asa-y-pajita-29-h-frio-2120904",
   "https://www.chollometro.com/ofertas/portabebes-kaiser-moo-2120903",
   "https://www.chollometro.com/ofertas/vajilla-de-porcelana-de-18-piezas-carrefour-home-papa-noel-2120902",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/ps10-bonus-on-ps40-spend-at-groupon-5068136",
   "https://www.hotukdeals.com/deals/barbie-little-people-twin-pack-5068134",
   "https://www.hotukdeals.com/deals/deluxe-2-luxury-all-butter-mince-pies-216g-lidl-plus-app-5068133",
-  "https://www.hotukdeals.com/deals/marvel-cosmic-invasion-nintendo-switch-2-switch-5068132"
+  "https://www.hotukdeals.com/deals/marvel-cosmic-invasion-nintendo-switch-2-switch-5068132",
+  "https://www.mydealz.de/deals/harry-potter-8-film-collection-harry-potter-20th-anniversary-return-to-hogwarts-1999eur-uhd-digital-apple-tv-2897494",
+  "https://www.chollometro.com/ofertas/smart-tv-55-miniled-4k-haier-h55m80fux-google-tv-y-sonido-kef-21-2121502",
+  "https://www.hotukdeals.com/deals/pringles-salt-vinegar-sharing-crisps-165g-others-5068145",
+  "https://www.hotukdeals.com/deals/fast-fusion-nintendo-switch-2-5068144",
+  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps80-spend-at-morrisons-5068143",
+  "https://www.hotukdeals.com/deals/bumblebee-and-transformers-6-movie-deal-5068142",
+  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps50-spend-at-pets-at-home-first-2000-opt-ins-5068141",
+  "https://www.hotukdeals.com/deals/ps20-bonus-on-ps100-spend-at-braun-first-1000-opt-ins-5068140",
+  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps80-spend-at-morrisons-first-1500-opt-ins-5068139",
+  "https://www.hotukdeals.com/deals/invincible-vs-xbox-series-x-5068138",
+  "https://www.hotukdeals.com/deals/zippo-windproof-lighter-brushed-chrome-base-model-refillable-reusable-windproof-design-gift-box-made-in-the-usa-5068137",
+  "https://www.hotukdeals.com/deals/pringles-165g-various-flavours-online-5067748"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797550480.1040132,
-  "ebay": 1797551530.9797547
+  "geizhals": 1797552455.7060983,
+  "ebay": 1797552455.7060983
  },
  "ebay_seen": {
   "187110721591": 139.1,
