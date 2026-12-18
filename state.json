@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T06:10:26+00:00"
+   "checked": "2026-12-18T06:42:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T06:10:39+00:00"
+   "checked": "2026-12-18T06:43:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T06:11:50+00:00"
+   "checked": "2026-12-18T06:44:20+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T06:10:14+00:00"
+   "checked": "2026-12-18T06:44:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.72,
-   "checked": "2026-12-18T06:11:30+00:00"
+   "last": 513.74,
+   "checked": "2026-12-18T06:44:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T06:10:58+00:00"
+   "checked": "2026-12-18T06:43:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-18T06:09:57+00:00"
+   "checked": "2026-12-18T06:43:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/diablo-volcanic-cabernet-sauvignon-red-750ml-motherwell-asda-ps683-5067790",
-  "https://www.mydealz.de/deals/philips-evnia-27m2n3200nf-27-zoll-monitor-ips-full-hd-144-hz-amazon-mm-saturn-2889585",
-  "https://www.mydealz.de/deals/nintendo-eshop-lego-bricktales-nintendo-switch-arg-023eur-pol-268eur-2897289",
-  "https://www.mydealz.de/deals/ams-auto-motor-sport-epaper-8-wochen-gratis-inkl-archiv-2014-2026-als-pdf-ams-professional-kostenlos-exklusive-artikel-podcast-videos-2897288",
-  "https://www.preisjaeger.at/deals/aktuelle-info-datenleak-jo-club-374586",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-2-blu-ray-lodyssee-3488178",
-  "https://www.hotukdeals.com/deals/hot-wheels-silver-series-164-ferrari-diecast-cars-5-pack-5067798",
-  "https://www.hotukdeals.com/deals/bush-2kw-oil-filled-radiator-grey-5067797",
-  "https://www.hotukdeals.com/deals/carrots-1kg-parsnips-500g-brussels-sprouts-500g-swede-more-card-5067796",
   "https://www.hotukdeals.com/deals/diary-of-a-wimpy-kid-x12-book-boxset-jeff-kinney-9-years-5067795",
   "https://www.hotukdeals.com/deals/yoton-y2-smart-projector-with-vidaa-native-1080p-home-cinema-projector-5067794",
   "https://www.hotukdeals.com/deals/grand-theft-auto-vi-gta-6-ultimate-edition-xbox-series-xs-5067793",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/reloj-citizen-eco-drive-cronografo-42-mm-acero-inoxidable-10-bar-2121590",
   "https://www.chollometro.com/ofertas/springfield-chaqueta-acolchada-tallas-s-a-xxl-2121589",
   "https://www.chollometro.com/ofertas/educa-173180-2121591",
-  "https://www.hotukdeals.com/deals/lg-dualcool-pro-a-12000-btu-smart-wall-mounted-split-air-conditioner-with-heat-pump-5068225"
+  "https://www.hotukdeals.com/deals/lg-dualcool-pro-a-12000-btu-smart-wall-mounted-split-air-conditioner-with-heat-pump-5068225",
+  "https://www.mydealz.de/gutscheine/tommy-hilfiger-tommy-jeans-40-rabatt-im-winter-sale-damen-herren-kinder-sneaker-winterjacken-hoodie-jeans-90-eur-mbw-2897558",
+  "https://www.mydealz.de/deals/terminator-3-rebellion-der-maschinen-2003-hd-digital-schwarzenegger-loken-danes-at-amazon-vod-apple-tv-2889663",
+  "https://www.mydealz.de/deals/meister-werkzeugkoffer-131-teilig-stabiler-alu-koffer-gefullt-ratschen-hammer-zangen-uvm-2897557",
+  "https://www.chollometro.com/ofertas/auriculares-inalambricos-cmf-by-nothing-buds-pro-2-anc-50-db-hifi-6-micros-hd-2121598",
+  "https://www.chollometro.com/ofertas/guns-n-roses-greatest-hits-cd-2121596",
+  "https://nl.pepper.com/aanbiedingen/a25-whopper-menu-595-432845",
+  "https://www.hotukdeals.com/deals/le-creuset-stoneware-cappuccino-mug-200ml-selected-colours-5068228",
+  "https://www.hotukdeals.com/deals/1gb-download-and-upload-for-ps15-5068227",
+  "https://www.hotukdeals.com/deals/born-to-run-bruce-springsteen-180-gram-vinyl-5068226"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797574179.1636753,
-  "ebay": 1797575244.7868087
+  "geizhals": 1797576168.1856816,
+  "ebay": 1797576168.1856816
  },
  "ebay_seen": {
   "187110721591": 139.1,
