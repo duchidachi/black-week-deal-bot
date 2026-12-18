@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T14:22:26+00:00"
+   "checked": "2026-12-18T14:55:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T14:23:36+00:00"
+   "checked": "2026-12-18T14:55:37+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T14:23:05+00:00"
+   "checked": "2026-12-18T14:56:23+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T14:23:49+00:00"
+   "checked": "2026-12-18T14:56:50+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-18T14:22:54+00:00"
+   "checked": "2026-12-18T14:56:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T14:22:38+00:00"
+   "checked": "2026-12-18T14:55:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.99,
-   "checked": "2026-12-18T14:24:01+00:00"
+   "checked": "2026-12-18T14:56:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pack-2x-19-kg-weider-oat-gourmet-por-1425eur-713ud-harina-de-avena-integral-sabor-cookie-dough-compra-recurrente-2121592",
-  "https://www.chollometro.com/ofertas/reloj-citizen-eco-drive-cronografo-42-mm-acero-inoxidable-10-bar-2121590",
-  "https://www.chollometro.com/ofertas/springfield-chaqueta-acolchada-tallas-s-a-xxl-2121589",
-  "https://www.chollometro.com/ofertas/educa-173180-2121591",
-  "https://www.hotukdeals.com/deals/lg-dualcool-pro-a-12000-btu-smart-wall-mounted-split-air-conditioner-with-heat-pump-5068225",
-  "https://www.mydealz.de/gutscheine/tommy-hilfiger-tommy-jeans-40-rabatt-im-winter-sale-damen-herren-kinder-sneaker-winterjacken-hoodie-jeans-90-eur-mbw-2897558",
-  "https://www.mydealz.de/deals/terminator-3-rebellion-der-maschinen-2003-hd-digital-schwarzenegger-loken-danes-at-amazon-vod-apple-tv-2889663",
-  "https://www.mydealz.de/deals/meister-werkzeugkoffer-131-teilig-stabiler-alu-koffer-gefullt-ratschen-hammer-zangen-uvm-2897557",
-  "https://www.chollometro.com/ofertas/auriculares-inalambricos-cmf-by-nothing-buds-pro-2-anc-50-db-hifi-6-micros-hd-2121598",
-  "https://www.chollometro.com/ofertas/guns-n-roses-greatest-hits-cd-2121596",
-  "https://nl.pepper.com/aanbiedingen/a25-whopper-menu-595-432845",
-  "https://www.hotukdeals.com/deals/le-creuset-stoneware-cappuccino-mug-200ml-selected-colours-5068228",
-  "https://www.hotukdeals.com/deals/1gb-download-and-upload-for-ps15-5068227",
   "https://www.hotukdeals.com/deals/born-to-run-bruce-springsteen-180-gram-vinyl-5068226",
   "https://www.mydealz.de/deals/amazon-prime-sparabo-kneipp-schaumdusche-mannersache-duschschaum-fur-manner-200ml-zum-duschen-und-rasieren-2897563",
   "https://www.mydealz.de/deals/fringe-person-of-interest-westworld-je-2499eur-in-hd-alf-sd-1999eur-112263-499eur-at-apple-tv-amazon-vod-komplette-serien-2897562",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/vouchers/selected-toys-5068616",
   "https://www.hotukdeals.com/deals/molly-set-of-20-fixing-dowels-10-dowels-4-x-33-mm-5-x-36-mm-installation-pliers-grey-set-of-27-m71925-xj-5068615",
   "https://www.hotukdeals.com/deals/3-for-ps500-mix-match-eg-3x-pizzas-for-ps5-or-2x-pizza-coke-for-ps5-or-1x-pizza-1x-coke-1x-side-for-ps5-5068614",
-  "https://www.hotukdeals.com/deals/soap-glory-glow-all-the-way-gift-set-5068613"
+  "https://www.hotukdeals.com/deals/soap-glory-glow-all-the-way-gift-set-5068613",
+  "https://www.mydealz.de/deals/prime-levis-501-jeanshose-sammeldeal-versch-farben-grossen-2897871",
+  "https://www.mydealz.de/deals/amazon-prime-mediamarkt-logitech-signature-m650-l-kabellose-maus-in-graphit-4000-dpi-silenttouch-bluetooth-logi-bolt-fur-2199-eur-2897870",
+  "https://www.mydealz.de/deals/romertopf-emaillierte-gusseisen-bratpfanne-24-cm-durchmesser-anthrazit-creme-oder-grun-2897869",
+  "https://www.mydealz.de/deals/nintendo-eshop-among-us-nintendo-switch-japan-ca-171eur-metacritic-85-partyspiel-2851295",
+  "https://www.mydealz.de/deals/sonos-roam-2-refurbished-sehr-gut-schwarz-weiss-oder-blau-2897868",
+  "https://www.preisjaeger.at/deals/fressnapf-online-25-auf-marken-exklusiv-bei-fressnapf-ab-eur-39-374601",
+  "https://www.dealabs.com/bons-plans/rollercoaster-tycoon-3-complete-edition-nintendo-switch-mex-sur-nintendo-switch-dematerialise-3488856",
+  "https://www.dealabs.com/bons-plans/cafe-en-grain-lor-expresso-1kg-carrefour-collegien-via-630eur-en-bon-dachat-3488840",
+  "https://www.chollometro.com/ofertas/teclado-mecanico-royal-kludge-rkx87-iso-es-phantom-switch-creamy-hot-swap-gasket-mount-rgb-cable-usb-c-2122143",
+  "https://www.hotukdeals.com/deals/vtech-toot-toot-drivers-bluey-muffin-pizza-car-5068623",
+  "https://www.hotukdeals.com/vouchers/up-to-ps300-off-package-holidays-ps1000-spend-with-code-sale-smiles-early-access-then-all-customers-from-22-dec-5068622",
+  "https://www.hotukdeals.com/deals/paladone-super-mario-yoshi-globuddies-light-15cm-ps999-rrp-ps1999-free-delivery-with-prime-ps35-spend-at-amazon-5068621",
+  "https://www.hotukdeals.com/deals/j2o-drinks-30pk-bundle-5068620"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797603730.3399262,
-  "ebay": 1797604770.484614
+  "geizhals": 1797605698.9937406,
+  "ebay": 1797605698.9937406
  },
  "ebay_seen": {
   "187110721591": 139.1,
