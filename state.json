@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/dell-se2225hm-22-monitor-1920x1080-100hz-va-5ms-432908",
-  "https://www.hotukdeals.com/deals/7-night-honey-vintage-bus-stay-with-pool-hot-tub-cornwall-4-people-select-stay-discounts-eg-fri-14-may-fri-21-may-5068497",
-  "https://www.hotukdeals.com/deals/morrisons-1p-veg-with-more-card-5068496",
-  "https://www.hotukdeals.com/deals/hasbro-gaming-trivial-pursuit-game-classic-edition-5068495",
-  "https://www.mydealz.de/deals/hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770",
-  "https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769",
-  "https://www.mydealz.de/deals/screen-on-keep-screen-awake-display-bei-ausgewahlten-apps-dauerhaft-eingeschaltet-lassen-google-play-store-2897768",
-  "https://www.chollometro.com/ofertas/steam-a-plague-tale-innocence-por-399-eur-90-2121990",
-  "https://www.chollometro.com/ofertas/camara-de-vigilancia-4g-lte-para-exteriores-sin-wifi-360-dias-de-datos-2121989",
-  "https://www.chollometro.com/ofertas/steam-frostpunk-por-299-eur-90-2121987",
-  "https://www.chollometro.com/ofertas/mochila-osprey-farpoint-55-2121988",
-  "https://www.chollometro.com/ofertas/motorola-signature-pantone-carbon-512-gb-16-gb-ram-2121985",
   "https://nl.pepper.com/aanbiedingen/lowepro-trekker-lite-rugzak-150-1850-l-at-cameranu-432909",
   "https://www.hotukdeals.com/deals/citizen-sport-eco-drive-chronograph-black-dial-stainless-steel-watch-5068500",
   "https://www.hotukdeals.com/deals/steam-frostpunk-pc-ps249-was-ps2499-90-5068499",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/opti-size-3-football-blue-red-free-cc-5068946",
   "https://www.hotukdeals.com/deals/bamboo-storage-bench-free-cc-5068945",
   "https://www.hotukdeals.com/deals/cauliflowerbroccoli-florets-850gps119asparagus-spears-250g-ps1-at-farmfoods-instore-5068944",
-  "https://www.hotukdeals.com/deals/amazon-essentials-womens-regular-fit-100-cotton-crewneck-short-sleeve-t-shirt-xxs-5068943"
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-regular-fit-100-cotton-crewneck-short-sleeve-t-shirt-xxs-5068943",
+  "https://www.mydealz.de/deals/divinity-original-sin-2-definitive-edition-fur-1124eur-steam-2898058",
+  "https://www.dealabs.com/bons-plans/ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101",
+  "https://www.chollometro.com/ofertas/mueble-de-bano-artysan-lavamanos-con-2-puertas-y-lavabo-blanco-mate-41-x-655-cm-2122597",
+  "https://www.chollometro.com/ofertas/anker-312-cargador-de-pared-usb-c-25w-negro-carga-rapida-2122596",
+  "https://www.chollometro.com/ofertas/hp-203x-toner-magenta-2122595",
+  "https://www.chollometro.com/ofertas/microondas-cecotec-proclean-3010-700w-20l-blanco-01522-2122592",
+  "https://www.hotukdeals.com/deals/asda-crispy-chicken-pops-200g-york-5068953",
+  "https://www.hotukdeals.com/deals/2-pack-amazon-essentials-womens-jersey-regular-fit-short-sleeve-boat-neck-t-shirt-xs-5068952",
+  "https://www.hotukdeals.com/deals/celtic-mythology-a-concise-guide-to-the-gods-sagas-and-beliefs-kindle-book-5068951",
+  "https://www.hotukdeals.com/deals/decathlon-goalkeeper-gloves-free-cc-5068950",
+  "https://www.hotukdeals.com/deals/potato-croquettes-900g-at-farmfoods-instore-5068949",
+  "https://www.hotukdeals.com/deals/6-pack-womens-microfibre-with-lace-trim-ladies-knickers-bikini-boyshort-thong-and-full-brief-styles-18-5068948"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797629442.983449,
-  "ebay": 1797629442.983449
+  "ebay": 1797630491.4565535
  },
  "ebay_seen": {
   "187110721591": 139.1,
