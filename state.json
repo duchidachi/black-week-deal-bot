@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/brand-day-sale-december-2026-selected-items-5067720",
-  "https://www.hotukdeals.com/deals/pulp-fiction-4k-uhd-blu-ray-5067719",
   "https://www.hotukdeals.com/deals/grand-theft-auto-vi-ultimate-edition-xbox-series-xs-key-5067718",
   "https://www.mydealz.de/deals/ki-grafikkarte-mit-32gb-intel-arc-b70-nieschendeal-2897226",
   "https://www.mydealz.de/deals/hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/nintendo-switch-2-bundle-with-pokemon-pokopia-wcode-account-specific-5068171",
   "https://www.hotukdeals.com/deals/autoglym-3-for-2-mix-and-match-5068170",
   "https://www.hotukdeals.com/deals/manchester-united-junior-2627-pre-jersey-5068169",
-  "https://www.mydealz.de/deals/die-verurteilten-399eur-uhd-digital-tim-robbins-morgan-freeman-apple-tv-amazon-video-youtube-store-2897497"
+  "https://www.mydealz.de/deals/die-verurteilten-399eur-uhd-digital-tim-robbins-morgan-freeman-apple-tv-amazon-video-youtube-store-2897497",
+  "https://www.hotukdeals.com/deals/by-amazon-sea-fragrance-sensitive-hand-soap-refill-2-x-1000ml-ps212-ss-5068173",
+  "https://www.hotukdeals.com/deals/on-running-on-cloudrunner-3-womens-running-shoes-ss27-various-colours-and-sizes-available-5068172"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797556444.4922493,
-  "ebay": 1797556444.4922493
+  "ebay": 1797557496.0306568
  },
  "ebay_seen": {
   "187110721591": 139.1,
