@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-18T05:04:54+00:00"
+   "checked": "2026-12-18T05:37:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-18T05:04:16+00:00"
+   "checked": "2026-12-18T05:38:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-18T05:05:53+00:00"
+   "checked": "2026-12-18T05:38:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-18T05:05:10+00:00"
+   "checked": "2026-12-18T05:38:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.74,
-   "checked": "2026-12-18T05:05:38+00:00"
+   "last": 513.73,
+   "checked": "2026-12-18T05:37:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-18T05:04:44+00:00"
+   "checked": "2026-12-18T05:36:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 521.19,
-   "checked": "2026-12-18T05:05:26+00:00"
+   "checked": "2026-12-18T05:38:19+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/jack-jones-herren-jjepaulos-polo-ss-noos-polohemd-1er-pack-5067751",
-  "https://www.mydealz.de/deals/denver-powerbank-pqc-30008k-30000mah-2897254",
-  "https://www.mydealz.de/deals/hotline-miami-collection-usk-18-at-nintendo-switch-eshop-2897253",
-  "https://www.mydealz.de/deals/nintendo-eshop-brothers-a-tale-of-two-sons-fur-nintendo-switch-preisgekrontes-adventure-metacritic-79-83-zaf-258eur-2897251",
-  "https://www.mydealz.de/deals/lg-ultragear-g5-27g550b-b-27-gaming-monitor-full-hd-ips-300-hz-1-ms-300-cdm2-g-sync-freesync-premium-pivot-vesa-2897250",
   "https://www.mydealz.de/deals/epic-games-my-time-at-sandrock-pc-kostenlos-mystery-game-dauerhaft-behalten-2897249",
   "https://www.mydealz.de/deals/red-dead-redemption-nintendo-switch-2-edition-eshop-2897248",
   "https://www.dealabs.com/bons-plans/midea-radiateur-a-bain-dhuile-2300w-11-ailettes-telecommande-noir-3488158",
@@ -1558,7 +1553,12 @@
   "https://www.dealabs.com/bons-plans/csl-sprint-5538-rx9060-3488474",
   "https://www.mydealz.de/deals/heise-shop-ct-webinar-aufzeichnungen-linux-verstehen-oder-windows-11-verstehen-statt-erdulden-fur-je-1-eur-statt-35-eur-2897502",
   "https://www.mydealz.de/deals/ottoup-jbl-tour-pro-3-wireless-in-ear-kopfhorer-anc-freisprechfunktion-stummschaltung-bis-zu-44h-akku-45-cb-uber-shoop-2897529",
-  "https://www.mydealz.de/deals/cb-zalando-newsletterpersonalisiert-nike-vomero-18-midnight-navyblack-racer-blue-2897528"
+  "https://www.mydealz.de/deals/cb-zalando-newsletterpersonalisiert-nike-vomero-18-midnight-navyblack-racer-blue-2897528",
+  "https://www.mydealz.de/deals/macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526",
+  "https://www.mydealz.de/deals/insta-360-x4-air-joybuy-2897517",
+  "https://www.preisjaeger.at/deals/nkd-25-auf-alles-374598",
+  "https://www.dealabs.com/bons-plans/the-forest-sur-pc-dematerialise-3488478",
+  "https://www.dealabs.com/bons-plans/siege-auto-cybex-cbx-pallas-i-size-3488477"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797570241.9203236,
-  "ebay": 1797571275.6581635
+  "geizhals": 1797572197.0739005,
+  "ebay": 1797572197.0739005
  },
  "ebay_seen": {
   "187110721591": 139.1,
