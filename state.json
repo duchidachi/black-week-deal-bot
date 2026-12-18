@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sennheiser-momentum-true-wireless-3-graphit-fur-7472-eur-inkl-versand-statt-ca-100-eur-2897788",
-  "https://www.mydealz.de/deals/bissell-crosswave-omniforce-edge-akku-saugwischer-fur-13495-eur-inkl-versand-statt-16999-eur-2897787",
-  "https://www.dealabs.com/bons-plans/aspirateur-sans-fil-kalado-kcv600-33kpa-480w-3488760",
-  "https://www.dealabs.com/bons-plans/solace-inc-sur-pc-dematerialise-3488759",
-  "https://www.chollometro.com/ofertas/llavero-camara-digital-miniatura-estilo-k-pop-coleccionable-lexibook-2122015",
-  "https://nl.pepper.com/aanbiedingen/blukar-oplaadbare-zoombare-led-zaklamp-5000-mah-met-5-lichtmodi-at-amazon-428450",
   "https://nl.pepper.com/aanbiedingen/laagste-prijs-ooit-razer-deathstalker-v2-pro-tkl-draadloos-gamingtoetsenbord-met-optische-switches-en-rgb-432912",
   "https://www.dealabs.com/bons-plans/balai-aspirateur-sans-fil-roborock-h60-ultra-210aw-flexible-3488764",
   "https://www.chollometro.com/ofertas/yves-saint-laurent-y-for-men-eau-de-parfum-60-ml-2122025",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/samsung-galaxy-s26-fe-graphite-128-gb-unlocked-5068988",
   "https://www.hotukdeals.com/deals/amazon-essentials-womens-oversized-fit-lightweight-tie-waist-trousers-l-ps555-xl-ps523-5068987",
   "https://www.hotukdeals.com/deals/amazon-essentials-womens-medium-stretch-mid-rise-fashion-forward-kick-crop-jeans-5068986",
-  "https://www.hotukdeals.com/deals/google-pixel-10a-ps10-sim-and-claim-free-google-tag-5068985"
+  "https://www.hotukdeals.com/deals/google-pixel-10a-ps10-sim-and-claim-free-google-tag-5068985",
+  "https://www.preisjaeger.at/deals/hama-traveller-laptop-rucksack-162-anthrazit-374622",
+  "https://www.dealabs.com/bons-plans/beats-powerbeats-fit-ecouteurs-sans-fil-maintien-sur-ipx4-gris-granite-3489117",
+  "https://www.dealabs.com/bons-plans/gratuit-sapin-de-noel-a-ikea-nantes-atlantis-3489116",
+  "https://www.chollometro.com/ofertas/radiador-de-aceite-cecotec-readywarm-9000-space-360o-2122609",
+  "https://www.hotukdeals.com/deals/hot-wheels-formula-1-2025-10-pack-5068992",
+  "https://www.hotukdeals.com/deals/6-pack-amazon-essentials-womens-microfibre-with-lace-trim-ladies-knickers-bikini-boyshort-thong-and-full-brief-styles-18-5068991"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797631419.229664,
-  "ebay": 1797631419.229664
+  "ebay": 1797632482.188384
  },
  "ebay_seen": {
   "187110721591": 139.1,
