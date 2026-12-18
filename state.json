@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-icons-le-jardin-andalou-10359-3488677",
   "https://www.chollometro.com/ofertas/chilly-gel-intimo-mujer-250-ml-paquete-de-2-2121875",
   "https://www.chollometro.com/ofertas/casio-hl-4a-calculadora-de-bolsillo-antracita-pantalla-8-digitos-2121874",
   "https://www.chollometro.com/ofertas/yamaha-rx-a6a-2121873",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/pink-floyd-wish-you-were-here-cd-album-5068860",
   "https://www.hotukdeals.com/deals/white-kitchen-canister-set-of-5-free-cc-5068859",
   "https://www.hotukdeals.com/deals/ps50-cinema-gift-voucher-ps3750-wcode-5068858",
-  "https://www.hotukdeals.com/deals/2-pack-usb-c-charger-30w-usbc-plug-fast-charging-sold-by-rekna-5068857"
+  "https://www.hotukdeals.com/deals/2-pack-usb-c-charger-30w-usbc-plug-fast-charging-sold-by-rekna-5068857",
+  "https://www.dealabs.com/bons-plans/matelas-gonflable-eggory-133x76cm-bleu-de-voiture-3489047"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797621524.1427596,
-  "ebay": 1797621524.1427596
+  "ebay": 1797622570.2678735
  },
  "ebay_seen": {
   "187110721591": 139.1,
