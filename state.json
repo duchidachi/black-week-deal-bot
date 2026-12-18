@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/the-room-jeux-mobile-3488152",
   "https://www.dealabs.com/bons-plans/montre-orient-mako-40-salmon-automatique-homme-40mm-ra-ac0q05p-3488151",
   "https://www.dealabs.com/bons-plans/eusennheiser-hearisennheiser-hd-450bt-casque-bluetooth-avec-reduction-active-3487968",
   "https://www.chollometro.com/ofertas/estuche-3-botellas-x-750-ml-vino-tinto-arienzo-de-marques-de-riscal-crianza-d-origen-calificada-rioja-tempranillo-18-meses-en-barrica-2120943",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/chaise-hautetablette-chaise-hautetablette-2-couleurs-disponibles-bleu-gris-ou-blanc-prix-exclusif-en-magasin-3488463",
   "https://www.mydealz.de/deals/yankee-candle-adventskalender-2026-duftkerzen-2897519",
   "https://www.dealabs.com/bons-plans/darwins-paradox-switch-2-3488465",
-  "https://www.dealabs.com/bons-plans/mass-effect-edition-legendaire-sur-ps4-dematerialise-3488464"
+  "https://www.dealabs.com/bons-plans/mass-effect-edition-legendaire-sur-ps4-dematerialise-3488464",
+  "https://www.dealabs.com/bons-plans/mouse-pi-for-hire-3488466"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797566306.5264528,
-  "ebay": 1797566306.5264528
+  "ebay": 1797567357.4475205
  },
  "ebay_seen": {
   "187110721591": 139.1,
