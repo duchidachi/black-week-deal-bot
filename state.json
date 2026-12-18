@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/steam-dematerialise-inscryption-sur-pc-3488516",
-  "https://www.chollometro.com/ofertas/purina-one-junior-salmon-sobre-en-salsa-para-gatos-24-sobres-por-1435eur-2121609",
-  "https://www.chollometro.com/ofertas/manometro-digital-de-neumaticos-con-pantalla-led-250psi-pantalla-led-boquilla-de-aire-manguera-de-goma-conexion-rapida-2-unidad-2121608",
-  "https://www.chollometro.com/ofertas/goula-puzzle-xxl-reversible-luz-2121607",
-  "https://nl.pepper.com/aanbiedingen/niimbot-b1-pro-labelprinter-kerstbundel-3-rollen-etiketten-kerstetiketten-en-kerstfotopapier-etikettenprinter-432847",
-  "https://www.hotukdeals.com/vouchers/15-off-online-orders-from-the-fragrance-shop-stacks-with-site-wide-sales-one-time-use-code-5068215",
-  "https://www.mydealz.de/deals/toniebox-2-gelb-starter-set-pikachu-fur-9999-eur-tonie-tonies-figur-2897566",
-  "https://www.mydealz.de/deals/tonies-figuren-20-aktion-bei-muller-uber-benefits-11-extra-moglich-2897568",
-  "https://www.dealabs.com/bons-plans/nierautomata-the-end-of-yorha-edition-sur-nintendo-switch-dematerialise-3488522",
-  "https://www.dealabs.com/bons-plans/chatgpt-business-avec-gpt-63-astra-gratuit-pour-tous-5-postes-pour-une-duree-limitee-3488521",
-  "https://www.chollometro.com/ofertas/cooler-master-masterbox-600-blanca-caja-e-atx-2121615",
-  "https://www.chollometro.com/ofertas/puzle-circular-sistema-solar-2121614",
-  "https://www.chollometro.com/ofertas/play-doh-f1259-juguete-el-dentista-bromista-ninos-a-partir-3-anos-plastilina-no-toxica-colores-surtidos-8-botes-2121613",
-  "https://www.chollometro.com/ofertas/pepe-jeans-bawly-cherry-bolsa-para-mujer-2121612",
   "https://www.chollometro.com/ofertas/paquete-triple-de-gears-2121611",
   "https://www.chollometro.com/ofertas/pintura-en-spray-antihumedad-titan-soluciones-05l-blanco-mate-aplicacion-en-humedo-2121610",
   "https://nl.pepper.com/aanbiedingen/steam-command-conquer-remastered-collection-432850",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/camiseta-deportiva-de-manga-corta-transpirable-para-hombre-bastantes-tallas-y-otros-colores-a-elegir-2122144",
   "https://nl.pepper.com/aanbiedingen/tussen-de-tulpen-en-de-waddenzee-1-nacht-thermen-bad-nieuweschans-incl-halfpension-dagelijkse-thermetoegang-2-pers-at-travelcircus-432916",
   "https://www.hotukdeals.com/deals/pc-plateup-free-to-keep-5068631",
-  "https://www.hotukdeals.com/deals/dyson-cyclone-v10-total-clean-cordless-vacuum-5068630"
+  "https://www.hotukdeals.com/deals/dyson-cyclone-v10-total-clean-cordless-vacuum-5068630",
+  "https://www.mydealz.de/deals/tissot-t-classic-prx-powermatic-80-damascus-steel-38mm-2897888",
+  "https://www.mydealz.de/deals/mars-gaming-mpiii550p-atx-netzteil-550w-80-plus-bronze-schwarz-5-jahre-garantie-fur-2848eur-amazon-prime-2897886",
+  "https://www.mydealz.de/deals/plateup-pc-kostenlos-at-epic-games-store-2897884",
+  "https://www.mydealz.de/deals/nintendo-eshop-pentiment-fur-nintendo-switch-metacritic-90-77-jpn-302eur-zaf-394eur-2897883",
+  "https://www.dealabs.com/bons-plans/luigis-mansion-2-hd-sur-nintendo-switch-3488864",
+  "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-de-running-runfalcon-6-cloudfoam-2122163",
+  "https://www.chollometro.com/ofertas/gratis-5-juegos-de-pc-por-navidad-solace-inc-project-malice-roseblight-buckler-2-y-aestheta-2122161",
+  "https://www.chollometro.com/ofertas/xbox-mejores-ofertas-en-tiendas-europeas-sin-vpn-2122156",
+  "https://www.chollometro.com/ofertas/madrid-a-la-vista-hotel-3desayuno-desde-35eurpers-en-enero-2122155",
+  "https://www.chollometro.com/ofertas/epic-games-regala-plateup-hoy-1700-24h-2122157",
+  "https://nl.pepper.com/aanbiedingen/vila-viclaudia-jas-maat-36-38-40-44-432937",
+  "https://nl.pepper.com/aanbiedingen/gratis-te-claimen-plateup-mystery-game-3-epic-games-432936",
+  "https://www.hotukdeals.com/deals/braemoor-small-basted-turkey-crown-5068634",
+  "https://www.hotukdeals.com/deals/mieszko-marcepan-230g-nectar-price-5068633"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797605698.9937406,
-  "ebay": 1797605698.9937406
+  "ebay": 1797606740.8258266
  },
  "ebay_seen": {
   "187110721591": 139.1,
