@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/kootion-flash-drive-64-gb-usb-20-thumb-drive-64-gb-memory-stick-pen-drive-keychain-design-jump-drive-zip-drive-with-led-indocatorred-5069283",
-  "https://www.mydealz.de/deals/resonance-a-plague-tale-legacy-xbox-series-x-amazon-prime-2898365",
-  "https://www.mydealz.de/deals/metro-lokal-weber-kugelgrill-classic-kettle-47-cm-fur-5950-eur-inkl-mwst-ab-mo-2112-mit-app-coupon-pvg-10998-eur-2898364",
   "https://www.dealabs.com/bons-plans/silent-hill-2-sur-pc-steam-dematerialise-3489386",
   "https://www.dealabs.com/bons-plans/fll-protection-3489385",
   "https://www.chollometro.com/ofertas/jugueteria-gamelot-en-santa-isabel-zaragoza-todo-al-30-2123121",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/zapatillas-barefoot-hombre-mujer-zero-drop-puntera-ancha-2123782",
   "https://www.hotukdeals.com/deals/croc-legend-of-the-gobbos-steam-pc-5069661",
   "https://www.hotukdeals.com/deals/prime-500ml-fusion-york-5069659",
-  "https://www.hotukdeals.com/deals/lenovo-l34w-4c-34-uwqhd-3440x1440-va-panel-120hz-1ms-amd-freesync-premium-hdmi-21-ultrawide-curved-monitor-5069660"
+  "https://www.hotukdeals.com/deals/lenovo-l34w-4c-34-uwqhd-3440x1440-va-panel-120hz-1ms-amd-freesync-premium-hdmi-21-ultrawide-curved-monitor-5069660",
+  "https://www.mydealz.de/deals/vw-volkswagen-polo-life-10-l-59-kw-80-ps-5-gang-2898643",
+  "https://www.hotukdeals.com/deals/harbour-housewares-pack-of-2-wall-mounted-toilet-brush-holder-sets-blackwhite-silicone-brush-1-ps499-sb-rinkit-ltdfba-5069663",
+  "https://www.hotukdeals.com/deals/rowntrees-mango-lollies-pouch-130g-york-5069662"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797714590.4901028,
-  "ebay": 1797714590.4901028
+  "ebay": 1797715646.4437983
  },
  "ebay_seen": {
   "187110721591": 139.1,
