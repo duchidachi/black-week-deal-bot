@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/asda-12-classic-pigs-in-blankets-222g-5069231",
-  "https://www.hotukdeals.com/deals/hisense-55e8q-mini-led-4k-hdr-freely-smart-vidaa-os-tv-55e8qtuk144hz-game-mode-pro-ai-engine-built-in-subwoofer-joyplus-member-price-5069230",
-  "https://www.hotukdeals.com/deals/marvel-monster-jam-trucks-x-2-5069229",
-  "https://www.hotukdeals.com/deals/addis-clip-tight-food-storage-containers-round-700ml-pack-of-3-5069228",
-  "https://www.mydealz.de/deals/sonos-era-300-in-schwarz-und-weiss-fur-31499-35-coupon-auf-der-produktseite-aktivieren-2898316",
-  "https://www.mydealz.de/deals/horizon-zero-dawn-remastered-playstation-5-amazon-prime-2898315",
-  "https://www.mydealz.de/deals/prime-philips-hue-omniglow-mikro-led-lightstrip-ambientebeleuchtung-3m-2898313",
-  "https://www.mydealz.de/deals/godzilla-destroy-all-monsters-melee-remastered-switch-1-oder-2-2399e-eshop-modul-3499eur-at-prime-2898312",
-  "https://www.mydealz.de/deals/grillhaus-feuerhutte-grillkota-grillblockhaus-gartenhutte-mit-grill-2890174",
-  "https://www.dealabs.com/bons-plans/sonos-era-300-3489332",
   "https://www.dealabs.com/bons-plans/asics-gel-venture-11-2-coloris-du-40-au-49-3489330",
   "https://www.dealabs.com/bons-plans/pneu-velo-ville-anti-crevaison-btwin-city-5-protect-700x45-etrto-44-622-noir-renfort-1mm-reflechissant-3489325",
   "https://www.dealabs.com/bons-plans/red-dead-redemption-2-sur-pc-dematerialise-3489320",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/tears-for-fears-vinilo-songs-from-the-big-chair-2123683",
   "https://www.hotukdeals.com/deals/lego-friends-unicorn-flamingo-pool-party-42658-5069589",
   "https://www.hotukdeals.com/deals/berry-bros-rudd-speyside-sherry-cask-12-years-single-malt-scotch-whisky-12-year-old-single-malt-453-abv-70cl-5069588",
-  "https://www.hotukdeals.com/deals/steam-mirrors-edge-catalyst-pc-ps089-95-off-5069587"
+  "https://www.hotukdeals.com/deals/steam-mirrors-edge-catalyst-pc-ps089-95-off-5069587",
+  "https://www.mydealz.de/deals/ikea-strala-elektrischer-kerzenstander-holz-led-rot-2898593",
+  "https://www.dealabs.com/bons-plans/erborian-cc-dull-correct-soin-perfecteur-automatique-de-teint-a-base-de-centella-asiatica-3489648",
+  "https://www.dealabs.com/bons-plans/sonos-sub-mini-3489645",
+  "https://www.dealabs.com/bons-plans/halo-campaign-evolved-edition-standard-playstation5-version-physique-telechargement-du-contenu-requis-3489642",
+  "https://www.dealabs.com/bons-plans/bureau-scandinave-norbert-avec-rangements-en-bois-et-metal-3489647",
+  "https://www.chollometro.com/ofertas/camisetas-pack-w-quicksilver-m-l-xl-visto-en-primaprix-2123694",
+  "https://www.chollometro.com/ofertas/nintendo-eshop-la-tierra-media-sombras-de-mordor-game-of-the-year-edition-switch-2-por-499eur-75-2123693",
+  "https://www.chollometro.com/ofertas/damart-camiseta-bordados-calados-de-algodon-puro-para-mujer-2123692",
+  "https://www.chollometro.com/ofertas/teclado-para-gaming-inalambrico-g915-x-lightspeed-regalo-alfombrilla-para-raton-para-juegos-g840-2123691",
+  "https://www.chollometro.com/ofertas/steamone-plancha-de-vapor-1800-w-28-gmin-autonomia-de-4min-deposito-de-120-ml-lista-en-35s-elimina-el-9999-de-los-virus-2123690"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797708607.4811351,
-  "ebay": 1797708607.4811351
+  "ebay": 1797709674.587047
  },
  "ebay_seen": {
   "187110721591": 139.1,
