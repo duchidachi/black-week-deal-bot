@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T04:40:55+00:00"
+   "checked": "2026-12-19T05:14:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T04:40:11+00:00"
+   "checked": "2026-12-19T05:13:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-19T04:41:45+00:00"
+   "checked": "2026-12-19T05:14:53+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T04:40:42+00:00"
+   "checked": "2026-12-19T05:14:18+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T04:41:32+00:00"
+   "checked": "2026-12-19T05:13:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T04:39:56+00:00"
+   "checked": "2026-12-19T05:13:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T04:41:12+00:00"
+   "checked": "2026-12-19T05:13:55+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/2-night-mystery-bus-tour-special-2-adults-ps4455pppn-inc-dinner-breakfast-both-nights-2-mystery-stops-eg-16-jan-2027-wcode-5068605",
   "https://www.mydealz.de/deals/skiurlaub-3-nachte-in-tirol-mit-all-inclusive-skipass-578eur-fur-2-personen-kids-bis-6j-ubernachten-kostenfrei-2879882",
   "https://www.mydealz.de/deals/das-beste-abo-okotest-jahresabo-selbstendend-print-und-epaper-2897860",
   "https://www.mydealz.de/deals/skipass-st-johann-in-tirol-tageskarte-55eur-statt-65eur-6-tage-275eur-statt-323eur-jugend-44eur-kinder-28eur-11-3101-13-29032027-2897845",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/mens-navy-straight-leg-single-pleat-trouser-free-cc-5069095",
   "https://www.hotukdeals.com/deals/oral-b-pro-vitality-electric-toothbrush-ps20-at-asda-abbey-park-coventry-5069097",
   "https://www.hotukdeals.com/deals/casio-pop-retro-world-time-digital-watch-2-colours-lf-30w-2aef-free-cc-5069098",
-  "https://www.mydealz.de/deals/mammut-ducan-guide-hooded-hardshell-jacket-men-wassersaule-20000-mm-m-l-xl-neukunden-fur-9760-2898175"
+  "https://www.mydealz.de/deals/mammut-ducan-guide-hooded-hardshell-jacket-men-wassersaule-20000-mm-m-l-xl-neukunden-fur-9760-2898175",
+  "https://www.dealabs.com/bons-plans/staub-poele-gril-en-fonte-34-21-cm-induction-fabrique-en-france-noir-email-noir-avec-bec-verseur-tous-feux-poignee-rabattable-3489189"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797655177.4747758,
-  "ebay": 1797656233.1869516
+  "geizhals": 1797657160.8426456,
+  "ebay": 1797657160.8426456
  },
  "ebay_seen": {
   "187110721591": 139.1,
