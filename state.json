@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T05:46:02+00:00"
+   "checked": "2026-12-19T06:18:56+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T05:47:32+00:00"
+   "checked": "2026-12-19T06:19:41+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-19T05:46:37+00:00"
+   "checked": "2026-12-19T06:20:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T05:46:16+00:00"
+   "checked": "2026-12-19T06:19:21+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T05:46:51+00:00"
+   "checked": "2026-12-19T06:20:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T05:47:20+00:00"
+   "checked": "2026-12-19T06:20:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T05:47:08+00:00"
+   "checked": "2026-12-19T06:19:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/marvels-midnight-suns-edicion-legendaria-ps5-2122135",
-  "https://www.chollometro.com/ofertas/zapatillas-adidas-breaknet-sleek-tallas-36-23-38-38-23-39-13-10-descuento-con-codigo-2122133",
-  "https://www.chollometro.com/ofertas/pampas-selene-collectors-edition-nintendo-switch-2122132",
-  "https://www.chollometro.com/ofertas/little-dragons-cafe-ps4-2122129",
-  "https://www.chollometro.com/ofertas/against-the-storm-carrefour-edicion-fisica-pal-espana-dlc-keepers-of-the-stone-nintendo-switch-2122126",
-  "https://www.chollometro.com/ofertas/amazon-google-pixel-11-pro-para-todos-por-786eur-devolviendo-la-pulsera-2122123",
-  "https://www.chollometro.com/ofertas/stardew-valley-steam-2122117",
   "https://nl.pepper.com/aanbiedingen/voorjaarsvakantie-zuid-12-21-feb-2-3-steden-vanaf-eur50-voor-alle-vluchten-malaga-barcelona-rome-malta-marrakesh-lissabon-valencia-432934",
   "https://www.hotukdeals.com/deals/snackles-plush-soft-toy-bee-with-haribo-ps4-was-ps15-free-click-collect-at-argos-5068619",
   "https://www.hotukdeals.com/deals/silentnight-human-pet-bed-5068618",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/shapez-pc-93-positive-on-steam-90-off-at-steam-5069108",
   "https://www.hotukdeals.com/deals/pc-steam-tomb-raider-goty-deus-ex-human-revolution-dc-metro-2033-redux-bundle-pegi-18-5069107",
   "https://www.mydealz.de/deals/hohenverstellbarer-schreibtisch-120-x-60-cm-und-andere-grossen-2898186",
-  "https://www.mydealz.de/deals/salewa-fanes-women-wasserdichte-und-warme-3in1-funktionsjacke-wassersaule-20000-mm-gr-34-bis-42-neukunden-fur-6799-2898185"
+  "https://www.mydealz.de/deals/salewa-fanes-women-wasserdichte-und-warme-3in1-funktionsjacke-wassersaule-20000-mm-gr-34-bis-42-neukunden-fur-6799-2898185",
+  "https://www.mydealz.de/deals/444-extra-payback-punkte-beim-mediamarkt-einkauf-ab-30-eur-auf-alles-ausser-bucher-pfand-evtl-personalisiert-2898115",
+  "https://www.mydealz.de/deals/steam-payday-2-fur-094eur-90-auf-den-regularen-preis-2898188",
+  "https://www.mydealz.de/deals/amazon-werewolf-the-apocalypse-earthblood-kostenlos-fur-prime-mitglieder-epic-games-2898187",
+  "https://www.dealabs.com/bons-plans/alien-isolation-sur-nintendo-switch-dematerialise-3489205",
+  "https://www.dealabs.com/bons-plans/riders-republic-sur-ps4-ps5-dematerialise-ubisoft-connect-3489204",
+  "https://www.hotukdeals.com/deals/iceland-party-food-10-for-ps10-online-5069101",
+  "https://www.hotukdeals.com/deals/the-saboteur-pcsteam-5069110"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797659145.1635728,
-  "ebay": 1797660189.042872
+  "geizhals": 1797661115.7183084,
+  "ebay": 1797661115.7183084
  },
  "ebay_seen": {
   "187110721591": 139.1,
