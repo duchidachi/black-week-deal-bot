@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/jurassic-world-steelbook-trilogy-3x-4k-uhd-3x-blu-ray-prime-2898016",
-  "https://www.mydealz.de/deals/steam-heavy-rain-beyond-two-souls-pc-je-099eur-statt-1999eur-95-2898015",
-  "https://www.mydealz.de/deals/bgs-vde-schraubendreher-satz-3-tlg-2898014",
-  "https://www.chollometro.com/ofertas/aire-acondicionado-split-hisense-qh35xv0a-1x1-bomba-de-calor-inverter-a-2119959",
-  "https://www.chollometro.com/ofertas/3-piezas-luces-arbol-navidad-con-75-leds-65cm-luces-navidad-arbol-ramas-2122488",
-  "https://www.chollometro.com/ofertas/freidora-de-aire-mellerware-crunchy-glass-con-45l-y-9-programas-1450w-negro-2122487",
-  "https://www.chollometro.com/ofertas/under-armour-ua-m-challenger-chandal-2122486",
-  "https://www.hotukdeals.com/deals/google-pixel-11-pro-xl-256gb-sim-free-mobile-4-colours-discount-at-checkout-5068868",
-  "https://www.hotukdeals.com/deals/google-wifi-pro-ps6397-currys-cc-5068867",
-  "https://www.mydealz.de/deals/the-balvenie-15-jahre-madeira-cask-finish-speyside-single-malt-scotch-whisky-07l-43-2898020",
-  "https://www.mydealz.de/deals/flaconiparfumdreamscb-hugo-boss-boss-bottled-elixir-parfum-intense-100ml-50ml-4395eur-mit-cb-5668eur4306eur-2898019",
-  "https://www.mydealz.de/deals/joybuy-appcomfee-tischgeschirrspuler-mit-63-programmen-installationsfrei-integrierter-5-l-wassertank-2898018",
-  "https://www.dealabs.com/bons-plans/double-vinyle-rouge-stranger-things-bande-originale-de-la-serie-netflix-saison-4-3489056",
-  "https://www.dealabs.com/bons-plans/chaussures-timberland-pointure-43-3489055",
   "https://www.chollometro.com/ofertas/lego-creator-3-en-1-pintura-decorativa-de-arte-floral-31390-2122497",
   "https://www.chollometro.com/ofertas/menforsan-detergente-para-ropa-y-cama-de-mascotas-desodoriza-y-limpia-en-profundidad-elimina-malos-olores-muy-concentrado-1-l-2122496",
   "https://www.chollometro.com/ofertas/battlefield-6-standard-edition-pcwin-codigo-de-descarga-inmediato-ea-app-videojuegos-castellano-2122495",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/w-widmann-milano-party-fashion-bolso-de-mano-hippie-bolso-bandolera-con-flecos-y-motivo-peace-2123107",
   "https://www.chollometro.com/ofertas/instruments-of-destruction-para-pc-clave-steam-activable-en-espana-2123106",
   "https://www.chollometro.com/ofertas/reebok-reebok-court-clean-zapatillas-mujer-2123105",
-  "https://www.chollometro.com/ofertas/lomo-embuchado-gran-reserva-espana-e-hijos-pieza-800-g-2123104"
+  "https://www.chollometro.com/ofertas/lomo-embuchado-gran-reserva-espana-e-hijos-pieza-800-g-2123104",
+  "https://www.mydealz.de/deals/apple-ipad-pro-129-inch-space-grau-m2-series-wifi-128gb-speicher-zustand-premium-12m-garantie-2898360",
+  "https://www.mydealz.de/deals/nintendo-super-mario-donkey-kong-tasse-keramik-mehrfarbig-9-x-15-x-10-cm-paladone-at-prime-2898361",
+  "https://www.preisjaeger.at/deals/2-google-home-speaker-um-18498-statt-19998-punkte-gutscheine-funktionieren-trotzdem-374654",
+  "https://www.dealabs.com/bons-plans/hollister-5-t-shirts-bleu-100-coton-du-xs-au-xl-3489380",
+  "https://www.dealabs.com/bons-plans/pack-10-films-de-la-saga-fast-and-furious-dematerialise-3489379",
+  "https://www.chollometro.com/ofertas/new-balance-wrpd-runner-zapatillas-tallas-40-a-465-2123116",
+  "https://www.chollometro.com/ofertas/amazon-echo-studio-con-camara-13mp-grafito-por-14799eur-promo-actualizacion-clientes-seleccionados-2123114",
+  "https://www.chollometro.com/ofertas/super-set-letras-y-joyas-crayola-2123113",
+  "https://www.chollometro.com/ofertas/estanteria-para-cargas-pesadas-azul-150-x-75-x-30-cm-2123112",
+  "https://www.hotukdeals.com/deals/cartwright-butler-lemon-zest-shortbread-rounds-in-tin-buttery-lemon-shortbread-biscuits-premium-gift-tin-5069279",
+  "https://www.hotukdeals.com/deals/lego-playstation-72306-apply-voucher-5069278",
+  "https://www.hotukdeals.com/deals/carrera-20064033-mario-kart-nintendo-slot-car-5069277",
+  "https://www.hotukdeals.com/deals/amazon-basics-usapa-approved-pickleball-paddle-set-with-4-balls-and-2-grips-glass-frame-for-recreational-play-stealth-black-pack-of-2-5069276",
+  "https://www.hotukdeals.com/deals/vivienne-westwood-silver-and-black-seymour-watch-5069275"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797677011.6854432,
-  "ebay": 1797677011.6854432
+  "ebay": 1797678051.7482014
  },
  "ebay_seen": {
   "187110721591": 139.1,
