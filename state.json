@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ergonomic-wireless-vertical-mouse-bluetooth-50-24g-3200-dpi-rgb-rechargeable-welcome-deal-at-dongguan-couso-technology-co-5068585",
-  "https://www.hotukdeals.com/deals/liars-bar-pc-5068584",
   "https://www.hotukdeals.com/deals/furby-furblets-too-koo-mini-electronic-plush-toy-with-sounds-for-kids-5068583",
   "https://www.hotukdeals.com/deals/ladies-pointelle-loungwear-set-free-click-and-collect-5068582",
   "https://www.hotukdeals.com/deals/pc-circle-empires-free-to-keep-5068581",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/pokemon-lot-de-boosters-30-anniversaire-du-jcc-pokemon-6-boosters-3489166",
   "https://www.dealabs.com/bons-plans/deponia-doomsday-sur-nintendo-switch-dematerialise-3489165",
   "https://www.hotukdeals.com/deals/supergirl-4k-blu-ray-5069071",
-  "https://www.mydealz.de/deals/rewe-feine-welt-grappa-riserva-05l-699-mit-app-rechnerisch-629eur-2898157"
+  "https://www.mydealz.de/deals/rewe-feine-welt-grappa-riserva-05l-699-mit-app-rechnerisch-629eur-2898157",
+  "https://www.dealabs.com/bons-plans/tormented-souls-sur-nintendo-switch-dematerialise-3489169",
+  "https://www.hotukdeals.com/deals/plateup-pc-steam-steam-deck-with-code-5069073"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797645294.651672,
-  "ebay": 1797645294.651672
+  "ebay": 1797646349.9839299
  },
  "ebay_seen": {
   "187110721591": 139.1,
