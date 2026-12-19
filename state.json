@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/t-shirt-decontracte-a-logo-3d-irvine-carhartt-tailles-s-a-2xl-3488833",
   "https://www.dealabs.com/bons-plans/lego-bricktales-sur-nintendo-switch-dematerialise-3488835",
   "https://www.dealabs.com/bons-plans/playmobil-coffret-citroen-2cv-avec-personnage-et-accessoires-40-pieces-des-5-ans-3488834",
   "https://www.dealabs.com/bons-plans/pack-playstation-5-call-of-duty-modern-warfare-4-casque-sans-fil-pulse-3488831",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/ulm-donauschwabisches-zentralmuseum-am-5-februar-gratis-statt-5-eur-mit-kostenloser-fuhrung-2898161",
   "https://www.mydealz.de/deals/filderstadt-bonlanden-kostenlose-ausstellung-mit-windlichter-basteln-am-24-januar-2898160",
   "https://www.mydealz.de/deals/dusseldorf-kunst-im-tunnel-am-10-januar-gratis-statt-5-eur-familienfuhrung-mit-blattwerk-workshop-2898159",
-  "https://www.preisjaeger.at/deals/circle-empires-pc-kostenlos-bei-gog-holen-und-behalten-374626"
+  "https://www.preisjaeger.at/deals/circle-empires-pc-kostenlos-bei-gog-holen-und-behalten-374626",
+  "https://www.dealabs.com/bons-plans/avowed-premium-edition-steelbook-sur-xbox-series-xs-pc-3489171"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797647274.61456,
-  "ebay": 1797647274.61456
+  "ebay": 1797648323.0475745
  },
  "ebay_seen": {
   "187110721591": 139.1,
