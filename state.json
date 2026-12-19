@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/jeu-doutils-pour-la-maison-32-pieces-amazon-basics-mallette-rigide-compacte-alliage-dacier-chrome-3489112",
-  "https://www.chollometro.com/ofertas/mochila-viaje-cabina-avion-40x30x20-para-ryanair-vueling-maleta-cabina-2122604",
-  "https://www.chollometro.com/ofertas/2x-spontex-panos-de-microfibra-para-limpieza-16-bayetas-microfibre-collection-479eur-unidad-2122602",
-  "https://www.hotukdeals.com/deals/amazon-essentials-womens-satin-button-down-sleepwear-nightshirt-5068984",
-  "https://www.hotukdeals.com/deals/womens-regular-fit-fleece-pullover-hoodie-l-5068983",
-  "https://www.hotukdeals.com/deals/amazon-essentials-womens-short-sleeve-swing-dress-medium-ps542-xl-ps495-5068981",
-  "https://www.hotukdeals.com/deals/farmfoods-pure-irish-unsalted-butter-227ggrahams-slightly-saltedunsalted-butter-at-farmfoods-instore-5068980",
-  "https://www.hotukdeals.com/deals/vileda-turbo-smart-spin-mop-and-bucket-free-cc-5068979",
-  "https://www.hotukdeals.com/deals/sony-wireless-headphones-wh-1000xm6-noise-cancelling-refurb-1-year-warranty-5068977",
-  "https://www.hotukdeals.com/deals/womens-relaxed-fit-satin-short-sleeve-v-neck-t-shirt-and-short-sleepwear-set-xl-5068978",
-  "https://www.mydealz.de/deals/calypso-uhr-edelstahl-miyota-quarzwerk-mineralglas-5atm-amazon-prime-2898075",
-  "https://www.mydealz.de/deals/telekom-netz-switch-2-black-inkl-pokemon-pokopia-congstar-allnetsms-flat-350gb-5g-fur-35eurmonat-1eur-100eur-cashback-2898074",
-  "https://www.mydealz.de/deals/original-apple-96w-usb-c-power-adapter-neu-ovp-netzteil-fur-macbook-2898073",
-  "https://www.dealabs.com/bons-plans/god-of-war-ragnarok-pc-steam-sur-wingamestore-3489115",
-  "https://www.dealabs.com/bons-plans/mallette-de-coloriage-pokemon-la-plume-doree-3489114",
   "https://www.dealabs.com/bons-plans/granblue-fantasy-relink-pc-steam-sur-green-man-gaming-3489113",
   "https://www.chollometro.com/ofertas/edifier-wh950nb-auriculares-con-cancelacion-activa-del-ruido-hi-res-audio-ldac-bluetooth-53-55h-de-autonomia-conexion-dos-dispositivos-2122607",
   "https://www.chollometro.com/ofertas/robot-aspirador-y-fregasuelos-roborock-q10vf-con-navegacion-lidar-10000-pa-2122608",
@@ -1558,7 +1543,22 @@
   "https://www.mydealz.de/deals/gamesir-g7-pro-sunset-blvd-controller-tmr-sticks-1000hz-einstellb-trigger-4-programmierb-tasten-neon-ladestation-xboxpcandroid-2898423",
   "https://nl.pepper.com/aanbiedingen/beurer-gs-215-boats-digitale-weegschaal-433005",
   "https://www.hotukdeals.com/deals/rc-dakar-halfords-sale-5069359",
-  "https://www.hotukdeals.com/deals/rc-bigfoot-halfords-sale-5069358"
+  "https://www.hotukdeals.com/deals/rc-bigfoot-halfords-sale-5069358",
+  "https://www.mydealz.de/deals/tosy-picture-cube-6-in-1-magnetisches-bilderpuzzle-80-blocke-echanted-holiday-o-playful-santa-prime-2898427",
+  "https://www.mydealz.de/deals/avm-fritzbox-7690-fur-effektiv-219eur-inkl-easybell-voip-6-monate-0eur-danach-099eurmtl-monatlich-kundbar-2898426",
+  "https://www.mydealz.de/deals/perwoll-renew-color-waschmittel-fur-helles-80-wl-4-liter-fur-1039eur-im-spar-abo-coupon-013eurwl-amazon-2898425",
+  "https://www.preisjaeger.at/deals/amazon-fire-tv-3-monate-apple-tv-gratis-statt-2997-eur-374641",
+  "https://www.chollometro.com/ofertas/tatonka-duffle-bag-45l-black-senderismo-2123256",
+  "https://www.chollometro.com/ofertas/rebook-nobuk-c-85-tallas-34-a-35-2123252",
+  "https://www.chollometro.com/ofertas/lotus-original-caramelo-pack-de-10-10-x-250g-paquete-2123251",
+  "https://www.hotukdeals.com/deals/jbl-grip-compact-bluetooth-speaker-black-jbl-pro-sound-with-ai-sound-boost-ip68-waterproof-save-ps49-when-you-spend-ps199-5069367",
+  "https://www.hotukdeals.com/deals/bose-quietcomfort-wireless-noise-cancelling-earbuds-save-extra-ps49-when-you-spend-ps199-various-colours-5069366",
+  "https://www.hotukdeals.com/deals/nebuliser-machine-for-adults-portable-nebulizer-machine-for-adults-kids-sold-by-novaneb-fba-5069365",
+  "https://www.hotukdeals.com/deals/daewoo-robot-vacuum-5069364",
+  "https://www.hotukdeals.com/deals/bose-soundlink-micro-portable-bluetooth-speaker-2nd-gen-save-ps49-when-you-spend-ps199-5069363",
+  "https://www.hotukdeals.com/deals/apple-14-macbook-pro-m6-16gb-ram-12-core-gpu-1tb-2026-5069362",
+  "https://www.hotukdeals.com/deals/scalextric-lets-play-halfords-sale-5069361",
+  "https://www.hotukdeals.com/deals/scalextric-evo-halfords-sale-5069360"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797684884.032339,
-  "ebay": 1797684884.032339
+  "ebay": 1797685925.433902
  },
  "ebay_seen": {
   "187110721591": 139.1,
