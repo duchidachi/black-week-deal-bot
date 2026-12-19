@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/big-orange-sale-package-holidays-5068607",
-  "https://www.mydealz.de/deals/blink-videoturklingel-2k-2897864",
   "https://www.mydealz.de/deals/oneblade-360face-inkl-2-360-klingen-mit-fullartikel-2897862",
   "https://www.dealabs.com/bons-plans/small-mx-bulldozer-electrique-enfant-12v-jaune-3488852",
   "https://www.dealabs.com/bons-plans/ravensburger-puzzle-3d-tour-eiffel-illuminee-monument-a-construire-sans-colle-brille-dans-le-noir-216-pieces-des-8-ans-3488850",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/mens-navy-slim-fit-smart-trousers-free-cc-5069100",
   "https://www.hotukdeals.com/deals/casio-ae-1200whd-1avef-illuminator-stainless-steel-bracelet-watch-free-cc-5069099",
   "https://www.mydealz.de/deals/bestpreis-fur-laifen-t1-pro-rasierapparat-rasierer-usb-c-folienrasierer-2898177",
-  "https://www.dealabs.com/bons-plans/calvin-klein-unlined-bralette-lv00qf8493-bralette-femme-3489194"
+  "https://www.dealabs.com/bons-plans/calvin-klein-unlined-bralette-lv00qf8493-bralette-femme-3489194",
+  "https://www.dealabs.com/bons-plans/didas-womens-legging-long-poche-dissimulee-techfit-3489196",
+  "https://www.dealabs.com/bons-plans/adidas-soutien-gorge-court-pour-femmes-sport-cotton-logo-noir-ou-blanc-3489195"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797657160.8426456,
-  "ebay": 1797657160.8426456
+  "ebay": 1797658221.4852004
  },
  "ebay_seen": {
   "187110721591": 139.1,
