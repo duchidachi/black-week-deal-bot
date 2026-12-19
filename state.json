@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T18:24:32+00:00"
+   "checked": "2026-12-19T18:57:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T18:25:05+00:00"
+   "checked": "2026-12-19T18:59:02+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T18:25:52+00:00"
+   "checked": "2026-12-19T18:58:28+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T18:24:50+00:00"
+   "checked": "2026-12-19T18:59:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T18:25:22+00:00"
+   "checked": "2026-12-19T18:58:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T18:25:39+00:00"
+   "checked": "2026-12-19T18:57:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T18:26:07+00:00"
+   "checked": "2026-12-19T18:57:32+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/skechers-dlux-walker-let-it-glow-zapatillas-mujer-2122946",
-  "https://www.chollometro.com/ofertas/auriculares-nothing-ear-2122945",
-  "https://www.chollometro.com/ofertas/pantene-pro-v-miracle-5-en-1-pre-styler-espray-para-el-cabello-sin-aclarado-proteccion-termica-para-cabello-flexible-200-ml-2122944",
-  "https://www.chollometro.com/ofertas/monitor-philips-e-line-325e1c00-32-qhd-75-hz-4-ms-va-curvo-2122943",
-  "https://www.chollometro.com/ofertas/philips-oneblade-intimate-2122941",
-  "https://www.chollometro.com/ofertas/ibili-wok-karbonsteel-acero-al-carbono-y-hierro-plateado-2122940",
-  "https://www.chollometro.com/ofertas/reloj-citizen-eco-drive-cronografo-ca4624-56x-395-mm-acero-inoxidable-10-atm-2122939",
-  "https://www.chollometro.com/ofertas/nioh-3-ps5-sp-ps5-2122937",
-  "https://www.chollometro.com/ofertas/eagle-peak-carpa-plegable-con-bolsa-con-ruedas-8-estacas-4-cuerdas-4-bolsas-de-pesas-montaje-facil-3x3-m-2122936",
-  "https://www.chollometro.com/ofertas/ibili-grill-plancha-ondulada-triply-natural-acero-inoxidable-plateado-modelo-38x25-cm-2122935",
-  "https://nl.pepper.com/aanbiedingen/utility-watch-face-gratis-voor-wear-os-4-bij-google-play-432992",
-  "https://nl.pepper.com/aanbiedingen/philips-hue-white-ambiance-gu10-3-pack-at-mediamarkt-de-grensdeal-432991",
-  "https://www.hotukdeals.com/deals/jackie-brown-4k-uhd-hdr-to-buy-prime-video-5069207",
-  "https://www.hotukdeals.com/deals/14nts-sc-gran-canaria-miriam-puerto-rico-from-bristol-03-may-inc-flight-hotel-and-small-bag-ps359pp-5069204",
   "https://www.hotukdeals.com/deals/steam-toem-a-photo-adventure-pc-90-for-ps159-5069206",
   "https://www.hotukdeals.com/deals/fresh-british-whole-turkey-ps244kg-more-card-5069205",
   "https://www.hotukdeals.com/deals/fairy-anti-bacterial-liquid-6-x-900ml-5069203",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/panasonic-rp-hs46e-k-slim-clip-on-earphone-black-5069558",
   "https://www.hotukdeals.com/deals/rubicon-sparkling-mango-24-x-330ml-cans-ps637-on-ss-5069557",
   "https://www.hotukdeals.com/deals/holiday-creamy-vanilla-coca-cola-500ml-in-store-bolton-5069556",
-  "https://www.hotukdeals.com/deals/bebok-invasion-free-to-keep-xbox-one-xbox-series-xs-pc-5069555"
+  "https://www.hotukdeals.com/deals/bebok-invasion-free-to-keep-xbox-one-xbox-series-xs-pc-5069555",
+  "https://www.mydealz.de/deals/bosch-professional-pro-deals-t1-2027-1-januar-bis-zum-30-april-2027-2898567",
+  "https://www.mydealz.de/deals/tomb-raider-iv-vi-remastered-starring-lara-croft-ps5-playstation-5-amazon-prime-2898566",
+  "https://www.preisjaeger.at/deals/anker-soundcore-liberty-4-nc-true-wireless-gerauschunterdruckung-schwarz-374264",
+  "https://www.preisjaeger.at/deals/ninja-luxe-cafe-premier-plus-serie-espressomaschine-es655eu-silber-bestpreis-374673",
+  "https://www.dealabs.com/bons-plans/casque-moto-integral-ruroc-at40-carbon-blackbird-tailles-du-s-au-2xl-3489629",
+  "https://www.chollometro.com/ofertas/tom-clancys-splinter-cell-chaos-theory-2123633",
+  "https://www.chollometro.com/ofertas/nike-sneakers-air-max-ivo-cuero-multicolor-2123632",
+  "https://www.chollometro.com/ofertas/hogert-technik-ht1e720-enrollador-de-cable-con-tapa-contra-salpicaduras-2123630",
+  "https://www.chollometro.com/ofertas/god-of-war-pc-2123629",
+  "https://www.chollometro.com/ofertas/hey-clay-bluey-y-sus-amigos-6-figuras-15-botes-2123628",
+  "https://www.chollometro.com/ofertas/nike-sneakers-air-max-sc-cuero-air-blanco-2123627",
+  "https://www.chollometro.com/ofertas/street-fighter-6-2123626",
+  "https://www.chollometro.com/ofertas/gafas-ciclismo-ekoi-2123625",
+  "https://www.hotukdeals.com/deals/shark-facialpro-glow-glow-boosting-at-home-facial-system-warm-black-fh320ukbk-ps15999-was-ps29999-free-delivery-5069560"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797704659.1991253,
-  "ebay": 1797705704.2834842
+  "geizhals": 1797706632.286108,
+  "ebay": 1797706632.286108
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2136,7 +2136,8 @@
   "https://www.mydealz.de/deals/painkiller-steam-complete-edition-2841994",
   "https://www.mydealz.de/deals/epic-games-store-kostenlos-1000xresist-19122026-20122026-2898479",
   "https://www.mydealz.de/deals/gog-chorus-weltraum-shooter-mit-drift-fahigkeiten-action-adventure-deutscher-videospielpreis-2876990",
-  "https://www.mydealz.de/deals/einhell-akku-multischleifer-te-os-18150-li-solo-power-x-change-prime-2862895"
+  "https://www.mydealz.de/deals/einhell-akku-multischleifer-te-os-18150-li-solo-power-x-change-prime-2862895",
+  "https://www.mydealz.de/deals/steam-naild-2841995"
  ],
  "geizhals": {}
 }
