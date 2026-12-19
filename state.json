@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T10:45:28+00:00"
+   "checked": "2026-12-19T11:17:56+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T10:45:13+00:00"
+   "checked": "2026-12-19T11:16:44+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-19T10:43:51+00:00"
+   "checked": "2026-12-19T11:17:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T10:44:28+00:00"
+   "checked": "2026-12-19T11:17:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T10:44:03+00:00"
+   "checked": "2026-12-19T11:18:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T10:44:17+00:00"
+   "checked": "2026-12-19T11:18:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T10:44:40+00:00"
+   "checked": "2026-12-19T11:16:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/rexel-secure-s5-destructora-de-papel-en-tiras-10l-negra-2122498",
-  "https://nl.pepper.com/aanbiedingen/woolsocks-gratis-maggi-sauzen-432961",
-  "https://www.hotukdeals.com/deals/ori-and-the-blind-forest-definitive-edition-pc-key-5068871",
-  "https://www.hotukdeals.com/deals/lidl-newgate-gravy-for-meat-chickenreduced-salt-40p-in-store-morriston-5068870",
-  "https://www.mydealz.de/deals/netto-md-philadelphia-frischkase-zubereitung-195-g-fur-088-eur-mit-app-099-eur-ohne-app-2898026",
-  "https://www.mydealz.de/deals/gardena-classic-kompakte-multi-brause-fur-8eur-amazon-prime-2898025",
-  "https://www.dealabs.com/bons-plans/astromole-sur-pc-dematerialise-steam-3489060",
-  "https://www.chollometro.com/ofertas/mattel-dc-premier-serie-figura-batman-jokerizado-165-cm-2122511",
-  "https://www.chollometro.com/ofertas/reloj-orient-bambino-v3-fac0000db0-automatico-caja-405mm-precio-final-con-vat-y-codigo-xmas-2122510",
   "https://www.chollometro.com/ofertas/reloj-orient-contemporary-symphony-iii-ra-ac0f05b10b-automatico-f6722-caja-42mm-precio-final-con-vat-2122509",
   "https://www.chollometro.com/ofertas/100-perchas-de-terciopelo-para-camisasvestidos-amazon-basics-marfil-2122508",
   "https://nl.pepper.com/aanbiedingen/kerstfiguur-met-infinity-ledverlichting-diverse-varianten-action-432963",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/head-ig-gravity-junior-raqueta-de-tenis-juventud-2123125",
   "https://www.hotukdeals.com/deals/no-more-heroes-nintendo-switch-ps449-at-nintendo-eshop-was-ps1799-5069285",
   "https://www.hotukdeals.com/vouchers/20-off-full-price-items-inc-nike-air-force-1-ps88-new-balance-9060-ps128-with-code-at-footasylum-5069284",
-  "https://www.hotukdeals.com/deals/kootion-flash-drive-64-gb-usb-20-thumb-drive-64-gb-memory-stick-pen-drive-keychain-design-jump-drive-zip-drive-with-led-indocatorred-5069283"
+  "https://www.hotukdeals.com/deals/kootion-flash-drive-64-gb-usb-20-thumb-drive-64-gb-memory-stick-pen-drive-keychain-design-jump-drive-zip-drive-with-led-indocatorred-5069283",
+  "https://www.mydealz.de/deals/resonance-a-plague-tale-legacy-xbox-series-x-amazon-prime-2898365",
+  "https://www.mydealz.de/deals/metro-lokal-weber-kugelgrill-classic-kettle-47-cm-fur-5950-eur-inkl-mwst-ab-mo-2112-mit-app-coupon-pvg-10998-eur-2898364",
+  "https://www.dealabs.com/bons-plans/silent-hill-2-sur-pc-steam-dematerialise-3489386",
+  "https://www.dealabs.com/bons-plans/fll-protection-3489385",
+  "https://www.chollometro.com/ofertas/jugueteria-gamelot-en-santa-isabel-zaragoza-todo-al-30-2123121",
+  "https://www.chollometro.com/ofertas/zapatillas-scalpers-de-ante-y-malla-azul-marino-tallas-40-42-y-43-2123133",
+  "https://nl.pepper.com/kortingscode/homewizard-p1-meter-met-5-euro-korting-433001",
+  "https://www.hotukdeals.com/deals/sea-of-thieves-ps5-ps999-with-ps-plus-at-playstation-store-was-ps3999-5069287",
+  "https://www.hotukdeals.com/deals/crime-thriller-3-book-box-set-by-ted-tayler-the-freeman-files-books-1-3-kindle-edition-5069286"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797677011.6854432,
-  "ebay": 1797678051.7482014
+  "geizhals": 1797678975.6376722,
+  "ebay": 1797678975.6376722
  },
  "ebay_seen": {
   "187110721591": 139.1,
