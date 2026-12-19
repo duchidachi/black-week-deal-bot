@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/asda-classic-cheese-selection-465g-5068594",
-  "https://www.mydealz.de/deals/ninja-autobarista-pro-kaffeevollautomat-kaffeemaschine-2897853",
   "https://www.preisjaeger.at/deals/jsyk-esszimmerstuhl-adslev-stoff-beige-10-on-top-fur-neue-jysk-clubmitglieder-374600",
   "https://www.dealabs.com/bons-plans/final-fantasy-14-online-3488839",
   "https://www.dealabs.com/bons-plans/dragon-quest-i-ii-hd-2d-remake-sur-ps5-3488838",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/shark-silkipro-hair-straightener-dryer-ht401ukpk-fraser-app-exclusive-price-5069088",
   "https://www.dealabs.com/bons-plans/back-then-playstation-5-gratuit-psn-steam-gog-epic-3489182",
   "https://www.dealabs.com/bons-plans/gradient-watch-face-gratuit-sur-android-dematerialise-play-store-3489181",
-  "https://www.hotukdeals.com/deals/shark-speedstyle-pro-3-in-1-high-velocity-hair-dryer-fraser-app-exclusive-price-5069089"
+  "https://www.hotukdeals.com/deals/shark-speedstyle-pro-3-in-1-high-velocity-hair-dryer-fraser-app-exclusive-price-5069089",
+  "https://www.hotukdeals.com/deals/frasers-beauty-sale-plus-20-discount-in-the-app-5069091",
+  "https://www.hotukdeals.com/deals/pepsi-max-cherry-cola-330ml-can-24-pack-ps665-ss-5069090"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797653202.7725592,
-  "ebay": 1797653202.7725592
+  "ebay": 1797654234.4114356
  },
  "ebay_seen": {
   "187110721591": 139.1,
