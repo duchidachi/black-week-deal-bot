@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/juguete-para-perro-stitch-2122715",
-  "https://www.chollometro.com/ofertas/ravensburger-puzzle-infantil-un-dia-en-el-puerto-24-piezas-2122714",
-  "https://www.chollometro.com/ofertas/ofituria-etiquetas-adhesivas-blancas-21-etiquetas-por-hoja-25-hojas-a4-2122713",
-  "https://www.chollometro.com/ofertas/exquisit-frigorifico-table-top-109l-inoxlook-clase-e-4-estrellas-led-2122712",
-  "https://www.chollometro.com/ofertas/hasbro-nano-mals-pamanda-la-panda-roja-mascota-electronica-2122711",
-  "https://www.chollometro.com/ofertas/washdry-alfombra-wild-summer-75x190cm-adecuada-para-interiores-y-exteriores-2122710",
   "https://www.chollometro.com/ofertas/carioca-set-de-12-acuarelas-neon-2122709",
   "https://www.chollometro.com/ofertas/cuchillo-rebanador-tefal-ice-force-de-20-cm-2122708",
   "https://www.chollometro.com/ofertas/qs-2170382-pantalones-vaqueros-hombre-2122707",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/ibili-405014c-sarten-multicolor-14-cm-2123437",
   "https://www.chollometro.com/ofertas/telefono-inalambrico-spc-gossip-2-teclas-grandes-manos-libres-2123435",
   "https://nl.pepper.com/aanbiedingen/sonos-ace-zwart-duopack-ook-wit-en-zwartwit-beschikbaar-433013",
-  "https://www.hotukdeals.com/deals/stupid-never-dies-ps5-5069452"
+  "https://www.hotukdeals.com/deals/stupid-never-dies-ps5-5069452",
+  "https://www.mydealz.de/deals/kenwood-stabmixer-triblade-hdp109wg-weiss-2898504",
+  "https://www.mydealz.de/deals/discord-nitro-call-of-duty-modern-warfare-4-exklusiven-waffenbauplan-code-blurple-kostenlos-sichern-2898503",
+  "https://www.mydealz.de/deals/blackroll-recovery-pillow-ergonomisches-kissen-2898502",
+  "https://www.dealabs.com/bons-plans/jurassic-world-evolution-3-sur-ps5-3489546",
+  "https://www.dealabs.com/bons-plans/terra-nil-dematerialise-steam-3489545",
+  "https://www.dealabs.com/bons-plans/10eur-en-bons-dachat-sur-les-chocolats-par-tranche-de-20eur-3tranches-max-3489544"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797694746.6998696,
-  "ebay": 1797694746.6998696
+  "ebay": 1797695798.424424
  },
  "ebay_seen": {
   "187110721591": 139.1,
