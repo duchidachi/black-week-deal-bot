@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T00:17:31+00:00"
+   "checked": "2026-12-19T00:49:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T00:17:14+00:00"
+   "checked": "2026-12-19T00:49:54+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-19T00:16:41+00:00"
+   "checked": "2026-12-19T00:48:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T00:17:47+00:00"
+   "checked": "2026-12-19T00:51:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T00:16:57+00:00"
+   "checked": "2026-12-19T00:50:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T00:16:26+00:00"
+   "checked": "2026-12-19T00:50:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T00:15:58+00:00"
+   "checked": "2026-12-19T00:50:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/karcher-lavadora-de-alta-presion-k-5-fj-home-presion-145-bar-caudal-500-lh-2122092",
-  "https://www.chollometro.com/ofertas/technics-eah-az100e-s-auriculares-inalambricos-con-cancelacion-de-ruido-bluetooth-multipunto-voice-focus-ai-2122090",
-  "https://www.chollometro.com/ofertas/new-balance-zapatillas-running-asfalto-satsuma-mujer-2122091",
   "https://www.chollometro.com/ofertas/auriculares-realme-techlife-buds-inalambricos-bluetooth-con-cancelacion-de-ruido-y-baja-latencia-color-negro-2122089",
   "https://www.chollometro.com/ofertas/new-super-luckys-tale-nintendo-switch-2122088",
   "https://www.chollometro.com/ofertas/call-of-duty-modern-warfare-4-battlenet-2122086",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/wwe-2k26-nintendo-switch-2-argos-5069060",
   "https://www.hotukdeals.com/deals/750-led-indoor-outdoor-multi-colour-string-christmas-lights-free-cc-5069059",
   "https://www.hotukdeals.com/deals/7-nts-2-adults-all-inclusive-5-star-resort-ps215pp-rated-45-on-tripadvisor-24-feb-03-mar-antalya-region-turkey-liverpool-flights-5069058",
-  "https://www.hotukdeals.com/deals/bosgame-e5-plus-mini-pcryzen-3-5400u-mini-computers-8gb-ddr4-256gb-ssd-5069057"
+  "https://www.hotukdeals.com/deals/bosgame-e5-plus-mini-pcryzen-3-5400u-mini-computers-8gb-ddr4-256gb-ssd-5069057",
+  "https://www.mydealz.de/deals/rewe-app-10-bonus-auf-chips-knabberei-nur-heute-gultig-2898138",
+  "https://www.chollometro.com/ofertas/euroconnex-auriculares-gaming-au0001-2122693",
+  "https://www.hotukdeals.com/deals/philips-hue-flux-lightstrip-3m-5069062"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797639338.6590874,
-  "ebay": 1797640393.8736284
+  "geizhals": 1797641319.3603287,
+  "ebay": 1797641319.3603287
  },
  "ebay_seen": {
   "187110721591": 139.1,
