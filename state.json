@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/dji-osmo-mobile-6-3489406",
-  "https://www.dealabs.com/bons-plans/blu-ray-la-grande-vadrouille-version-restauree-3489402",
-  "https://www.dealabs.com/bons-plans/minecraft-dungeons-ii-sur-xbox-series-3489405",
   "https://www.dealabs.com/bons-plans/30-bon-achat-rayon-jeux-video-switch-2-machecoul-super-u-44-3489400",
   "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-83-al-51-como-nuevo-y-muy-bueno-2123182",
   "https://www.chollometro.com/ofertas/chorus-juego-base-para-pc-windows-guardado-en-la-nube-epic-games-store-95-2123180",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/2-un-im-4-hilton-heidelberg-hc-94-inkl-fruhstuck-late-check-out-ab-129eur-pp-10eur-newsletter-2898659",
   "https://nl.pepper.com/kortingscode/eur10-korting-bij-een-min-besteding-van-eur50-bij-yorcom-433002",
   "https://nl.pepper.com/aanbiedingen/vollerslev-vloerkleden-50-korting-432993",
-  "https://www.hotukdeals.com/deals/bq-winter-clearance-event-now-on-1358-items-reduced-eg-seed-advent-calendar-ps1-was-ps15-dog-treats-ps1-was-ps6-at-bq-5069687"
+  "https://www.hotukdeals.com/deals/bq-winter-clearance-event-now-on-1358-items-reduced-eg-seed-advent-calendar-ps1-was-ps15-dog-treats-ps1-was-ps6-at-bq-5069687",
+  "https://www.preisjaeger.at/deals/jbl-go-4-duo-374655",
+  "https://www.hotukdeals.com/deals/rc-m-sport-ford-puma-hybrid-halfords-sale-5069693",
+  "https://www.hotukdeals.com/deals/just-crow-things-steam-pc-5069692"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797718567.7623537,
-  "ebay": 1797718567.7623537
+  "ebay": 1797719622.4631402
  },
  "ebay_seen": {
   "187110721591": 139.1,
