@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T20:04:56+00:00"
+   "checked": "2026-12-19T20:38:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T20:05:20+00:00"
+   "checked": "2026-12-19T20:37:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T20:05:07+00:00"
+   "checked": "2026-12-19T20:36:43+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T20:04:24+00:00"
+   "checked": "2026-12-19T20:36:56+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T20:03:49+00:00"
+   "checked": "2026-12-19T20:37:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T20:04:09+00:00"
+   "checked": "2026-12-19T20:37:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T20:04:39+00:00"
+   "checked": "2026-12-19T20:36:28+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/party-en-el-juego-del-zoo-mau-observacion-y-reaccion-2123066",
-  "https://www.chollometro.com/ofertas/gorra-quiksilver-decades-con-cierre-ajustable-a-presion-talla-unica-highrise-heather-tambien-otros-colores-a-1150eur-2123065",
-  "https://www.hotukdeals.com/deals/surf-wasing-powder-xl-75-wash-pack-5069260",
-  "https://www.hotukdeals.com/deals/iceland-winterberry-cheesecake-890g-online-only-5069263",
-  "https://www.hotukdeals.com/deals/exceptional-by-asda-british-beef-roasting-joint-typically-14kg-5069262",
-  "https://www.hotukdeals.com/deals/oppo-reno16-5g-smartphone-8256gb-6000mah-120hz-50mp-pop-white-50mp-4k-video-snapdragon-7-gen-4-632-amoled-ois-5069261",
-  "https://www.mydealz.de/deals/denon-avc-x3900h-94-av-receiver-dirac-live-dolby-atmos-audyssey-imax-enhanced-auro-3d-dtsx-dolby-vision-hdr-10-hdmi-6xin3xout-2898344",
-  "https://www.mydealz.de/deals/star-wars-galactic-racer-deluxe-edition-xbox-series-xs-xbox-store-is-metascore-86-2898343",
-  "https://www.mydealz.de/deals/zuruck-in-die-zukunft-trilogie-limited-steelbook-edition-mit-fluxkompensator-4k-blu-ray-blu-ray-dt-ton-2898342",
-  "https://www.mydealz.de/deals/globus-bonuskarteninhaber-20-auf-alles-vom-29-3112-2898341",
   "https://www.mydealz.de/deals/amazon-sonos-arc-ultra-weiss-schwarz-6931eur-coupon-anwenden-2898340",
   "https://www.mydealz.de/deals/wochenende-sammeldeal-angebot-fur-nintendo-switch-steam-playstation-4-5-xbox-gog-epic-games-retro-neogeo-dc-uvm-kostenloses-2898339",
   "https://www.mydealz.de/deals/traditionelle-sauna-aruna-2898335",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/pokemon-tcg-lumiose-city-mini-tin-feraligatr-budew-2-booster-packs-1-art-card-1-sticker-sheet-via-invite-5069628",
   "https://www.hotukdeals.com/deals/amazon-kindle-2026-6-inch-16gb-wi-fi-e-reader-grey-purple-5069627",
   "https://www.hotukdeals.com/deals/dolcegabbana-the-one-for-men-eau-de-parfum-gift-set-100ml-regular-price-5069626",
-  "https://www.hotukdeals.com/deals/pink-merry-fizzmas-soft-touch-reversible-duvet-set-single-double-ps7-super-king-ps980-5069625"
+  "https://www.hotukdeals.com/deals/pink-merry-fizzmas-soft-touch-reversible-duvet-set-single-double-ps7-super-king-ps980-5069625",
+  "https://www.mydealz.de/deals/quellede-15-gutschein-shopschliessung-einhell-e-case-tower-4540015-systemkoffer-set-werkzeugkoffer-2898611",
+  "https://www.mydealz.de/deals/physikalische-experimente-mit-dem-smartphone-2898609",
+  "https://www.preisjaeger.at/deals/apple-airpods-pro-3-374651",
+  "https://www.dealabs.com/bons-plans/songmics-fauteuil-a-bascule-beige-3489668",
+  "https://www.dealabs.com/bons-plans/amazon-essentials-pull-a-col-roule-3489666",
+  "https://www.chollometro.com/ofertas/milan-vuelos-directos-por-solo-10eur-trayecto-20eur-ida-y-vuelta-ene-salidas-desde-santander-2123745",
+  "https://www.chollometro.com/ofertas/columbia-sneakers-flow-fremont-omni-grip-36-38-385-2123744",
+  "https://www.chollometro.com/ofertas/tarjeta-regalo-play-station-60eur-2123743",
+  "https://www.chollometro.com/ofertas/bateria-electronica-portatil-cnapxaia-bateria-ninos-con-altavoces-estereo-incorporados-2123742",
+  "https://www.hotukdeals.com/deals/nintendo-switch-2-the-duskbloods-limited-edition-pre-order-5069630"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797710600.2210326,
-  "ebay": 1797711645.5582159
+  "geizhals": 1797712576.6026196,
+  "ebay": 1797712576.6026196
  },
  "ebay_seen": {
   "187110721591": 139.1,
