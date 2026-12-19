@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps60-spend-at-the-perfume-shop-5069030",
-  "https://www.mydealz.de/deals/backrooms-499eur-uhd-digital-apple-tv-2898130",
-  "https://www.mydealz.de/deals/segmuller-reisenthel-carrybag-teddy-chocolate-einkaufskorb-fur-4499eur-statt-7595eur-passendes-cover-fur-699eur-10-durch-gutscheine-2898129",
-  "https://www.dealabs.com/bons-plans/watch-dogs-legion-sur-xbox-one-series-xs-dematerialise-ubisoft-connect-3489148",
-  "https://www.chollometro.com/ofertas/corsair-harpoon-v2-wireless-raton-para-juegos-negro-26k-dpi-forma-ergonomica-asimetrica-6-botones-programables-2122663",
-  "https://www.chollometro.com/ofertas/bernina-4260366210536-maquina-de-coser-y-bordar-bernette-chicago-7-2122660",
-  "https://nl.pepper.com/aanbiedingen/beveilig-gratis-je-pepper-account-met-proton-pass-432978",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-a27-5g-6gb128gb-requires-ps10-top-up-for-new-customers-5069040",
-  "https://www.hotukdeals.com/deals/2-x-boss-bottled-aftershave-100ml-5069039",
-  "https://www.hotukdeals.com/deals/dead-mans-fingers-spiced-apple-blackcurrant-70cl-5069038",
-  "https://www.hotukdeals.com/deals/ps15-bonus-on-ps80-spend-at-dunelm-first-1000-opt-ins-5069037",
-  "https://www.hotukdeals.com/deals/ps10-bonus-on-ps70-spend-at-boots-5069036",
   "https://www.hotukdeals.com/deals/ps10-bonus-on-ps70-spend-at-boots-first-4000-opt-ins-5069035",
   "https://www.hotukdeals.com/deals/ps10-bonus-on-ps60-spend-at-the-perfume-shop-first-2000-opt-ins-5069034",
   "https://www.chollometro.com/ofertas/set-regalo-ghd-gold-plancha-cepillo-neceser-169-eur-en-celebre-store-envio-gratis-2122664",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/levis-ek813-conjunto-camiseta-batwing-y-shorts-de-punto-ninos-pack-de-2-2123321",
   "https://www.chollometro.com/ofertas/mono-de-moto-alpinestars-missile-v2-1-pz-clase-aaa-perforado-compatible-techair-5-2-colores-tallas-de-48-a-56-en-los-dos-2123319",
   "https://nl.pepper.com/aanbiedingen/xgimi-elfin-flip-plus-google-tv-432977",
-  "https://www.hotukdeals.com/deals/rosewood-naturals-dandelion-delight-small-animal-treat-for-rabbits-guinea-pigs-chinchillas-and-degus-100g-5069411"
+  "https://www.hotukdeals.com/deals/rosewood-naturals-dandelion-delight-small-animal-treat-for-rabbits-guinea-pigs-chinchillas-and-degus-100g-5069411",
+  "https://www.mydealz.de/deals/bercea-plus-lebenslang-kostenlos-sichern-nur-bis-zum-4-januar-baby-schlaftracker-fur-iphone-und-android-2898457",
+  "https://www.mydealz.de/deals/marvels-guardians-of-the-galaxy-encore-edition-2999eur-nintendo-switch-2-nintendo-eshop-2898456",
+  "https://www.mydealz.de/deals/option-o-lagom-p80-mini-2-kaffeemuhlen-2898455",
+  "https://www.dealabs.com/bons-plans/ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467",
+  "https://www.dealabs.com/bons-plans/asics-gel-nimbus-28-noire-taille-405-505-3489483",
+  "https://www.dealabs.com/bons-plans/pull-en-maille-torsadee-unisexe-3-coloris-xs-a-xl-3489482",
+  "https://www.dealabs.com/bons-plans/habitants-distribution-gratuite-de-sapins-de-noel-avec-son-socle-en-bois-longlaville-54-3489480",
+  "https://www.dealabs.com/bons-plans/club-carrefour-20-eur-de-bon-dachat-par-tranche-de-50-eur-sur-les-jouets-en-hypermarche-jusqua-80-eur-de-bons-3489464",
+  "https://www.chollometro.com/ofertas/nike-zapatillas-de-trail-pegasus-trail-5-goretex-hombres-tallas-425-45-455-46-47-2123331",
+  "https://www.chollometro.com/ofertas/rexona-invisible-desodorante-aerosol-antitranspirante-para-mujer-antimanchas-2-x-200-ml-el-ambalaje-puede-variar-2123330",
+  "https://www.hotukdeals.com/deals/hasbro-gaming-taboo-uncensored-party-game-for-adults-only-board-games-5069413",
+  "https://www.hotukdeals.com/deals/cooler-master-mwe-gold-1250-v2-atx-31-5069412"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797688829.560048,
-  "ebay": 1797688829.560048
+  "ebay": 1797689872.6312878
  },
  "ebay_seen": {
   "187110721591": 139.1,
