@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/xmas-dinner-for-eight-people-approx-ps116pp-5055898",
-  "https://www.hotukdeals.com/deals/rab-mens-covex-hoody-midweight-thermal-fleece-sizes-m-5069145",
-  "https://www.hotukdeals.com/deals/salter-9207te-bk3rcfxte-compact-glass-digital-bathroom-scale-black-5069144",
-  "https://www.dealabs.com/bons-plans/carburant-a-prix-coutant-leclerc-foetz-frontalier-luxembourg-3489261",
-  "https://www.dealabs.com/bons-plans/final-fantasy-xvi-sur-ps5-3489259",
-  "https://www.chollometro.com/ofertas/hellofun-juego-de-preguntas-verdad-o-reto-para-4-jugadores-18-anos-2122864",
-  "https://www.chollometro.com/ofertas/recopilatorio-telepizza-todas-las-ofertas-y-promociones-vigentes-para-recoger-y-a-domicilio-en-espana-2122862",
-  "https://www.chollometro.com/ofertas/freidora-de-aire-multifry-5-hf-5030-negro-2122861",
   "https://www.chollometro.com/ofertas/hitman-collection-the-walking-dead-steam-2122859",
   "https://www.hotukdeals.com/deals/kids-eat-free-every-day-with-an-adult-main-at-bella-italia-5069151",
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-pack-of-2-5069150",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/boss-sde-3-dual-digital-delay-pedal-5069502",
   "https://www.hotukdeals.com/deals/asda-mangetout-160g-5069501",
   "https://www.hotukdeals.com/deals/dyson-supersonic-straight-wavy-hair-dryer-prussian-blue-rich-copper-5069500",
-  "https://www.hotukdeals.com/deals/bluetooth-speaker-6000mah-portable-speaker-with-36-hour-playtime-5069499"
+  "https://www.hotukdeals.com/deals/bluetooth-speaker-6000mah-portable-speaker-with-36-hour-playtime-5069499",
+  "https://www.preisjaeger.at/deals/bebok-invasion-pc-kostenlos-bei-xbox-und-pc-holen-und-behalten-374664",
+  "https://www.dealabs.com/bons-plans/lego-botanicals-11515-le-bouquet-de-pivoines-11515-3489594",
+  "https://www.chollometro.com/ofertas/ferosticker-extintor-automatico-pack-4-piezas-2123543",
+  "https://www.chollometro.com/ofertas/cafe-en-grano-illy-2123542",
+  "https://www.chollometro.com/ofertas/robot-aspirador-ecovacs-deebot-x9-pro-omni-16600-pa-con-estacion-de-autovaciado-405-eur-en-mi-electro-2123540",
+  "https://www.hotukdeals.com/deals/sgs-2-tonne-hydraulic-bottle-jack-with-2x-2-tonne-axle-stands-5069505",
+  "https://www.hotukdeals.com/deals/shark-blastboss-all-in-one-air-blasting-system-with-blastbroom-with-code-5069504",
+  "https://www.hotukdeals.com/deals/sonic-the-hedgehog-50cm-soft-toy-5069503"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797700698.316714,
-  "ebay": 1797700698.316714
+  "ebay": 1797701755.2775977
  },
  "ebay_seen": {
   "187110721591": 139.1,
