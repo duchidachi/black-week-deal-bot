@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/info-deal-warnung-vor-tauschend-echter-preisjager-phishing-mail-374639",
-  "https://www.dealabs.com/bons-plans/fiche-multiprise-legrand-triplite-blanc-3489427",
-  "https://www.dealabs.com/bons-plans/baldurs-gate-3-sur-pc-dematerialise-steam-3489426",
-  "https://www.dealabs.com/bons-plans/carte-graphique-asus-radeon-rx-9060-xt-dual-8gb-gddr6-fsr-4-3489425",
-  "https://www.dealabs.com/bons-plans/clair-obscur-expedition-33-sur-pc-dematerialise-steam-3489424",
   "https://www.hotukdeals.com/deals/timex-mk1-aluminum-watch-5069339",
   "https://www.hotukdeals.com/deals/cadbury-milk-tray-chocolate-box-312g-5069338",
   "https://www.hotukdeals.com/deals/free-nescafe-coffee-asda-5069337",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/marvel-studios-spider-man-bnd-movie-2026-rooftop-comic-panel-camiseta-oferta-en-todos-los-colores-y-tallas-2123865",
   "https://www.chollometro.com/ofertas/lies-of-p-complete-edition-nintendo-switch-2-edicion-fisica-2123864",
   "https://www.hotukdeals.com/deals/7-pack-febreeze-3volution-plug-i-air-freshner-fruity-tropicscotton-fresh-5069720",
-  "https://www.hotukdeals.com/deals/hot-wheels-toy-ferrari-cars-die-cast-5-pack-in-164-5069719"
+  "https://www.hotukdeals.com/deals/hot-wheels-toy-ferrari-cars-die-cast-5-pack-in-164-5069719",
+  "https://www.mydealz.de/deals/prime-center-shock-jumping-strawberry-box-mit-100-kaugummis-2898686",
+  "https://www.mydealz.de/deals/mcdonalds-2-cheese-oder-2-chickenburger-fur-250eur-2898685",
+  "https://www.dealabs.com/bons-plans/cible-de-flechettes-unicorn-eclipse-pro-3489726",
+  "https://www.dealabs.com/bons-plans/promo-jeux-xbox-3489725",
+  "https://www.hotukdeals.com/deals/20-or-30-free-audio-books-for-kids-teens-on-apple-books-5069721"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797722541.9707334,
-  "ebay": 1797722541.9707334
+  "ebay": 1797723602.0200927
  },
  "ebay_seen": {
   "187110721591": 139.1,
