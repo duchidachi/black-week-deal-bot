@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T23:23:21+00:00"
+   "checked": "2026-12-19T23:57:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T23:24:11+00:00"
+   "checked": "2026-12-19T23:56:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T23:22:43+00:00"
+   "checked": "2026-12-19T23:57:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T23:24:35+00:00"
+   "checked": "2026-12-19T23:55:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T23:23:37+00:00"
+   "checked": "2026-12-19T23:56:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T23:23:55+00:00"
+   "checked": "2026-12-19T23:55:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T23:24:24+00:00"
+   "checked": "2026-12-19T23:56:13+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/veste-softshell-pour-homme-kirkjubour-alvik-colonne-deau-de-10-000-mm-14-coloris-du-xs-au-2xl-3489433",
-  "https://www.dealabs.com/bons-plans/coffret-pokemon-ultra-premium-30e-anniversaire-noctali-3489432",
   "https://www.dealabs.com/bons-plans/jeu-haba-hop-hop-galopons-version-complete-des-3-ans-a-1499-eur-chez-king-jouet-3489431",
   "https://nl.pepper.com/aanbiedingen/weekend-duinrell-2-nachten-in-duingalow-winter-fundays-4-of-6p-met-flinke-korting-433004",
   "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-core-corporate-leather-low-top-vulcanised-trainers-size-65-5069349",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/peppa-pig-world-adventures-switch-game-5069722",
   "https://www.mydealz.de/deals/uniqlo-100-lammwolle-pullover-in-2-farben-grobstrick-pullover-in-3-farben-fleece-jogginghose-in-5-farben-fur-2385eur-2898689",
   "https://www.dealabs.com/bons-plans/sonic-racing-crossworlds-year-one-edition-ps5-3489728",
-  "https://www.dealabs.com/bons-plans/playstation-tony-hawks-pro-skater-3-4-edition-collector-ps5-3489727"
+  "https://www.dealabs.com/bons-plans/playstation-tony-hawks-pro-skater-3-4-edition-collector-ps5-3489727",
+  "https://www.mydealz.de/deals/lidl-haagen-dazs-eis-460ml-oder-4x95ml-in-verschiedenen-sorten-fur-333eur-ohne-app-2898691",
+  "https://www.chollometro.com/ofertas/conjunto-de-jardin-en-ratan-formentera-basics-el-corte-ingles-2123875"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797722541.9707334,
-  "ebay": 1797723602.0200927
+  "geizhals": 1797724528.2104478,
+  "ebay": 1797724528.2104478
  },
  "ebay_seen": {
   "187110721591": 139.1,
