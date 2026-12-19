@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/samsung-galaxy-s26-ultra-12gb512gb-black-spanische-version-31-jahre-garantie-bei-amazones-2898224",
-  "https://www.mydealz.de/deals/john-sinclair-gratis-horbuch-monsterjagd-im-weihnachtsdorf-2898223",
-  "https://www.mydealz.de/deals/rewe-pommelscrunchips-088-haagen-dazs-399-coca-cola-mischkiste-999-mutti-polpa-111-010-3-glocken-099-butter-pepsi-2898222",
-  "https://www.dealabs.com/bons-plans/lego-40822-la-camionnette-de-la-citrouille-dhalloween-3489241",
-  "https://www.dealabs.com/bons-plans/cerf-volant-pilotable-avec-barre-3d-plane-180-156cm-denvergure-3489211",
-  "https://www.dealabs.com/bons-plans/24-piles-rechargeables-amazon-basics-aa-nimh-2000mah-12-v-jusqua-1000-fois-prechargees-3489240",
-  "https://www.dealabs.com/bons-plans/dune-coffret-collector-3-films-steelbook-blu-ray-4k-maquette-ornithoptere-3489239",
   "https://www.dealabs.com/bons-plans/abonnement-annuel-humble-choice-3489238",
   "https://www.chollometro.com/ofertas/dou-25-anos-oso-plata-doudou-cape-peluche-para-bebe-2122831",
   "https://www.hotukdeals.com/deals/lego-architecture-notre-dame-de-paris-21061-wcode-5069132",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/sapin-gratuit-3489573",
   "https://www.dealabs.com/bons-plans/lit-banquette-2p-struct-matelas-blancagotnes-ferme-80x200-cm-3489572",
   "https://www.chollometro.com/ofertas/3x-giorgi-line-gomina-efecto-mojado-48h-fijacion-3-wet-look-170-ml-194eur-unidad-2123504",
-  "https://www.hotukdeals.com/deals/woodwick-scented-candle-medium-hourglass-candle-saffron-smoke-perfect-gifts-for-women-5069484"
+  "https://www.hotukdeals.com/deals/woodwick-scented-candle-medium-hourglass-candle-saffron-smoke-perfect-gifts-for-women-5069484",
+  "https://www.dealabs.com/bons-plans/1-produit-de-noel-achete-1-offert-le-moins-cher-en-magasin-at-la-foirfouille-3489575",
+  "https://www.dealabs.com/bons-plans/ecran-connecte-amazon-echo-show-8-ecran-tactile-hd-87-coloris-noir-ou-blanc-3489574",
+  "https://nl.pepper.com/aanbiedingen/the-sting-wintersale-tot-50-korting-op-dames-en-herenkleding-432985",
+  "https://www.hotukdeals.com/deals/hugo-intense-eau-de-parfum-for-him-fougere-fragrance-with-notes-of-red-apple-thyme-and-red-leather-high-longevity-5069488",
+  "https://www.hotukdeals.com/deals/adidas-essentials-packable-insulated-jacket-5069487",
+  "https://www.hotukdeals.com/deals/tesco-whole-turkey-medium-45-599kg-or-6-749kg-ps235-per-kg-clubcard-price-5069486",
+  "https://www.hotukdeals.com/deals/14-night-bali-escape-inc-flights-from-heathrow-2-adults-ps572pp-cottage-at-ayu-lili-garden-hotel-kuta-3-march-2027-5069485"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797698721.1361237,
-  "ebay": 1797698721.1361237
+  "ebay": 1797699770.2643738
  },
  "ebay_seen": {
   "187110721591": 139.1,
