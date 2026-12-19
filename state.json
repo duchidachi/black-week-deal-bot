@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T01:55:32+00:00"
+   "checked": "2026-12-19T02:28:55+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T01:57:02+00:00"
+   "checked": "2026-12-19T02:28:10+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 467.63,
-   "checked": "2026-12-19T01:56:44+00:00"
+   "checked": "2026-12-19T02:29:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T01:56:17+00:00"
+   "checked": "2026-12-19T02:29:26+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T01:56:33+00:00"
+   "checked": "2026-12-19T02:29:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T01:56:02+00:00"
+   "checked": "2026-12-19T02:28:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T01:55:51+00:00"
+   "checked": "2026-12-19T02:28:42+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ladies-pointelle-loungwear-set-free-click-and-collect-5068582",
-  "https://www.hotukdeals.com/deals/pc-circle-empires-free-to-keep-5068581",
   "https://www.mydealz.de/deals/workpro-schraubzwingen-set-4-stuck-spanner-mit-spannweite-150mm300mm-spannkraft-272kg-prime-2897846",
   "https://www.mydealz.de/deals/tirol-4s-das-sieben-adults-only-2-nachte-inkl-fruhstuck-deluxe-zimmer-wellness-37398-eur-fur-2-inkl-ortstaxe-jan-dez-2027-2897841",
   "https://www.preisjaeger.at/deals/circle-empires-pc-kostenlos-bei-gog-holen-und-behalten-374626",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/rewe-feine-welt-grappa-riserva-05l-699-mit-app-rechnerisch-629eur-2898157",
   "https://www.dealabs.com/bons-plans/tormented-souls-sur-nintendo-switch-dematerialise-3489169",
   "https://www.hotukdeals.com/deals/plateup-pc-steam-steam-deck-with-code-5069073",
-  "https://www.dealabs.com/bons-plans/warships-tpg-gratuit-sur-ios-dematerialise-app-store-3489170"
+  "https://www.dealabs.com/bons-plans/warships-tpg-gratuit-sur-ios-dematerialise-app-store-3489170",
+  "https://www.hotukdeals.com/deals/beyond-two-souls-pc-steam-key-with-code-5069075",
+  "https://www.hotukdeals.com/deals/heavy-rain-pc-stream-5069074"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797645294.651672,
-  "ebay": 1797646349.9839299
+  "geizhals": 1797647274.61456,
+  "ebay": 1797647274.61456
  },
  "ebay_seen": {
   "187110721591": 139.1,
