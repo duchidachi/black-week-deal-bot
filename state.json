@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T15:06:20+00:00"
+   "checked": "2026-12-19T15:39:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T15:06:40+00:00"
+   "checked": "2026-12-19T15:40:09+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T15:07:33+00:00"
+   "checked": "2026-12-19T15:39:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T15:07:53+00:00"
+   "checked": "2026-12-19T15:40:25+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T15:07:01+00:00"
+   "checked": "2026-12-19T15:41:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T15:07:16+00:00"
+   "checked": "2026-12-19T15:39:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T15:06:51+00:00"
+   "checked": "2026-12-19T15:40:56+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ebay-anker-laptop-powerbank-25000-mah-165w-3-usb-c-ausziehbares-kabel-zertifiziert-refurbished-2898118",
-  "https://www.mydealz.de/deals/aquatica-brettspiel-von-frosted-games-2898192",
-  "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
-  "https://www.mydealz.de/deals/red-dragon-razor-edge-black-steeldart-set-85-wolfram-tungsten-23-g-oder-24-g-prime-2898194",
-  "https://www.hotukdeals.com/deals/stanley-kubrick-7-film-collection-prime-video-to-buy-5069113",
-  "https://www.mydealz.de/deals/ddownload-ultra-jahreskonto-mit-unbegrenzt-traffic-4999eur-jahr-2898132",
-  "https://www.mydealz.de/deals/amazon-nuki-smart-lock-go-smartes-turschloss-mit-matter-bluetooth-wlan-auto-unlock-2898127",
-  "https://www.mydealz.de/deals/video-audio-downloader-2-professional-kostenlose-vollversion-heise-markttechnik-2898131",
-  "https://www.mydealz.de/deals/ct-digital-archiv-2019-2025-download-2898126",
-  "https://www.dealabs.com/bons-plans/vinyle-best-of-william-sheller-3489210",
-  "https://www.hotukdeals.com/deals/tim-burton-9-film-collection-blu-ray-corpse-bride-beetlejuice-mars-attacks-batman-batman-returns-sweeny-todd-etc-english-audio-5069115",
-  "https://www.hotukdeals.com/deals/immortals-fenyx-rising-nintendo-switch-game-pegi-12-5069114",
-  "https://www.mydealz.de/deals/amazon-fur-49-eur-einkaufen-und-10-eur-sparen-2898197",
-  "https://www.mydealz.de/deals/prime-pt02-elektronische-parkscheibe-mit-ece-zulassung-solarbetrieben-5-jahre-laufzeit-2-displays-nachtmodus-magnet-2898196",
   "https://www.preisjaeger.at/deals/steam-grand-theft-auto-iv-the-complete-edition-374645",
   "https://www.dealabs.com/bons-plans/fauteuil-herman-miller-mirra-1-alpine-butterfly-reconditionne-3489209",
   "https://www.hotukdeals.com/deals/metal-gear-solid-master-collection-vol-1-pc-5069064",
@@ -1558,7 +1544,21 @@
   "https://www.dealabs.com/bons-plans/chemise-ben-sherman-100-coton-differentes-tailles-et-coloris-3489533",
   "https://www.dealabs.com/bons-plans/star-wars-kotor-sur-xbox-3489531",
   "https://www.hotukdeals.com/deals/fitness-boxing-fist-of-the-north-star-nintendo-switch-game-pegi-12-5069447",
-  "https://www.hotukdeals.com/deals/lego-star-wars-siege-of-mandalore-battle-pack-75449-5069446"
+  "https://www.hotukdeals.com/deals/lego-star-wars-siege-of-mandalore-battle-pack-75449-5069446",
+  "https://www.mydealz.de/deals/hela-gewurzketchup-verschiedene-sorten-2898495",
+  "https://www.mydealz.de/deals/einhell-akku-multischleifer-te-os-18150-li-solo-power-x-change-prime-2862895",
+  "https://www.mydealz.de/deals/gameboy-thermoeffekt-tasse-290-ml-fur-996eur-at-amazon-prime-2898494",
+  "https://www.dealabs.com/bons-plans/ssar-wars-kotor-2-sur-xbox-3489536",
+  "https://www.dealabs.com/bons-plans/climatiseur-mobile-medek-12000-btu-carrefour-3489528",
+  "https://www.chollometro.com/ofertas/uno-legacy-switch-codigo-de-descarga-2123424",
+  "https://www.chollometro.com/ofertas/100-in-1-game-collection-nintendo-switch-2123423",
+  "https://www.chollometro.com/ofertas/ibili-440014-sarten-natura-negro-14-cm-2123422",
+  "https://www.chollometro.com/ofertas/moulinex-la-moulinette-800w-2-en-1-batidora-y-picadora-doble-cuchilla-de-acero-inoxidable-200g-y-250ml-2123420",
+  "https://www.chollometro.com/ofertas/aspiradora-ligera-hoover-39401048-hf2-urban-black-2123419",
+  "https://nl.pepper.com/aanbiedingen/new-yorker-korting-tot-20-in-de-winkel-433011",
+  "https://www.hotukdeals.com/deals/three-grame-bargin-steam-bundle-5069450",
+  "https://www.hotukdeals.com/deals/addis-clip-tight-food-storage-containers-300-ml-round-pack-of-3-5069449",
+  "https://www.hotukdeals.com/deals/adidas-unisex-kids-essentials-big-logo-t-shirt-age-9-10-5069448"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797692763.1634264,
-  "ebay": 1797693810.1159515
+  "geizhals": 1797694746.6998696,
+  "ebay": 1797694746.6998696
  },
  "ebay_seen": {
   "187110721591": 139.1,
