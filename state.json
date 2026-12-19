@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T17:52:12+00:00"
+   "checked": "2026-12-19T18:24:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T17:53:21+00:00"
+   "checked": "2026-12-19T18:25:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T17:53:07+00:00"
+   "checked": "2026-12-19T18:25:52+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T17:52:36+00:00"
+   "checked": "2026-12-19T18:24:50+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T17:51:43+00:00"
+   "checked": "2026-12-19T18:25:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T17:51:55+00:00"
+   "checked": "2026-12-19T18:25:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T17:52:25+00:00"
+   "checked": "2026-12-19T18:26:07+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/macif-ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-active-bluetooth-53-multipoint-hi-res-audio-ipx4-autonomie-24-h-noir-3489288",
-  "https://www.dealabs.com/bons-plans/mattel-brick-shop-hot-wheels-coffret-824-pieces-toyota-supra-mkiv-94-3489281",
-  "https://www.dealabs.com/bons-plans/montre-connectee-samsung-galaxy-watch-ultra-2-3489286",
-  "https://www.chollometro.com/ofertas/x-3-lays-al-punto-de-sal-patatas-fritas-de-cultivos-sostenibles-con-sabores-vegetales-producto-de-aperitivo-bolsa-familiar-x-2-de-248-g-2122910",
-  "https://www.chollometro.com/ofertas/joanna-professional-joanna-professional-acondicionador-de-pelo-mujer-1000-ml-paquete-de-2-2122909",
-  "https://www.chollometro.com/ofertas/mattel-games-uno-all-wild-juego-de-cartas-7-2-10-jugadores-2122905",
-  "https://www.chollometro.com/ofertas/poco-x8-smartphone-6g128gb-blanco-bateria-de-8340-mah-y-carga-de-67-w-pantalla-amoled-2122903",
-  "https://www.chollometro.com/ofertas/12-velas-aromaticas-de-navidad-de-cera-de-soja-set-de-regalo-2122902",
-  "https://www.chollometro.com/ofertas/set-de-50-mini-cremas-de-manos-trulloyoo-50-x-20-ml-karite-y-vitamina-e-oferta-flash-2122901",
   "https://nl.pepper.com/aanbiedingen/rugtassen-unique-living-432990",
   "https://www.hotukdeals.com/deals/kit-kat-christmas-break-chocolate-orange-heron-foods-guisborough-5069184",
   "https://www.hotukdeals.com/deals/schwarzkopf-protect-repair-spray-150-ml-style-repair-up-to-230c-heat-protection-less-hair-breakage-heat-protectant-ss-ps275-5069183",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/asus-prime-radeon-rx-9070-evo-oc-edition-2123596",
   "https://www.chollometro.com/ofertas/reloj-calypso-con-caja-y-brazalete-de-acero-inoxidable-2123595",
   "https://www.hotukdeals.com/deals/steamworld-dig-1-2-bundle-5069537",
-  "https://www.hotukdeals.com/deals/thomas-sabo-earrings-ear-climber-balls-925-sterling-silver-5069536"
+  "https://www.hotukdeals.com/deals/thomas-sabo-earrings-ear-climber-balls-925-sterling-silver-5069536",
+  "https://www.preisjaeger.at/deals/denon-perl-true-wireless-in-ear-kopfhorer-schwarz-um-5279-eur-statt-12632-eur-58-374649",
+  "https://www.dealabs.com/bons-plans/ship-graveyard-simulator-sur-pc-cle-steam-3489617",
+  "https://www.dealabs.com/bons-plans/gigabyte-radeon-rx-9070-gaming-16gb-carte-graphique-16gb-gddr6-256bit-pci-e-50-2520-mhz-frequence-du-coeur-2-x-displayport-2-x-hdmi-3489616",
+  "https://www.chollometro.com/ofertas/samyang-xeen-objetivo-85-mm-t15-ff-cine-micro-43-mft-2123600",
+  "https://www.chollometro.com/ofertas/freidora-de-aire-tefal-easy-fry-mega-ey855d10-75-l-8899eur-449eur-envio-en-tradeinn-2123601",
+  "https://www.chollometro.com/ofertas/ventilador-para-portatil-asus-a4011-a401lb5200-k401lb5200-k401lb-2123599",
+  "https://www.hotukdeals.com/deals/veltins-german-pilsner-5ltr-mini-keg-48-abv-5069540",
+  "https://www.hotukdeals.com/deals/keplin-11-inch-folding-step-stool-non-slip-kids-adults-footstool-white-5069539",
+  "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-canvas-cupsole-trainers-size-9-5069538"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797702683.0562778,
-  "ebay": 1797703730.6950078
+  "geizhals": 1797704659.1991253,
+  "ebay": 1797704659.1991253
  },
  "ebay_seen": {
   "187110721591": 139.1,
