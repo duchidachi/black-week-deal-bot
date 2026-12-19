@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/beetlejuice-the-musical-west-end-tickets-5068611",
-  "https://www.mydealz.de/deals/nissan-qashqai-n-design-13-dig-t-xtronic-mit-158-ps-980eur-uf-pano-ahk-20-zoll-360-propilot-winterpaket-4-farben-eu-neuwagen-2897837",
   "https://www.dealabs.com/bons-plans/roki-sur-nintendo-switch-dematerialise-3488855",
   "https://www.dealabs.com/bons-plans/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-carte-graphique-3488854",
   "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/nouveaux-clients-forfait-mobile-red-by-sfr-1-go-4g-appels-sms-et-mms-illimites-1-go-en-uedom-sans-engagement-3489200",
   "https://www.hotukdeals.com/deals/playstation-5-digital-edition-slim-console-5069106",
   "https://www.hotukdeals.com/deals/lego-pokemon-smart-play-mewtwos-lab-break-72163-5069105",
-  "https://www.hotukdeals.com/deals/loccitane-intensive-repair-shampoo-300ml-5069104"
+  "https://www.hotukdeals.com/deals/loccitane-intensive-repair-shampoo-300ml-5069104",
+  "https://www.mydealz.de/deals/krankenkasse-2027-hkk-bundesweit-gunstigste-mit-259-zusatzbeitrag-bis-168-eurjahr-sparen-2898182",
+  "https://www.mydealz.de/deals/mediamarkt-tefal-easy-fry-mega-compact-ey8618-75-l-heissluftfritteuse-fur-69-eur-inkl-versand-2898181"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797659145.1635728,
-  "ebay": 1797659145.1635728
+  "ebay": 1797660189.042872
  },
  "ebay_seen": {
   "187110721591": 139.1,
