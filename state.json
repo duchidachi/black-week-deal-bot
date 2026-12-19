@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T22:50:52+00:00"
+   "checked": "2026-12-19T23:23:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T22:49:40+00:00"
+   "checked": "2026-12-19T23:24:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T22:50:32+00:00"
+   "checked": "2026-12-19T23:22:43+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T22:51:13+00:00"
+   "checked": "2026-12-19T23:24:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T22:51:29+00:00"
+   "checked": "2026-12-19T23:23:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T22:49:25+00:00"
+   "checked": "2026-12-19T23:23:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T22:49:55+00:00"
+   "checked": "2026-12-19T23:24:24+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/selection-de-montres-lip-homme-en-promotion-churchill-himalaya-general-de-gaulle-rallye-3489419",
-  "https://www.dealabs.com/bons-plans/patinoire-et-pret-de-patins-gratuits-aubagne-13-3489418",
-  "https://nl.pepper.com/aanbiedingen/tony-hawks-pro-skater-34-ps5-433003",
-  "https://www.hotukdeals.com/deals/patersons-royal-edinburgh-classic-shortbread-fingers-300g-5069329",
-  "https://www.hotukdeals.com/deals/osram-original-line-12v-w16w-signal-lamp-metal-wedbe-base-double-blister-2-lamps-wvoucher-5069328",
-  "https://www.mydealz.de/deals/bruder-roadmax-feuerwehr-mit-drehleiter-drehbarer-leiteraufbau-ausziehbare-leiter-stutzen-abs-kunststoff-ab-3-jahren-muller-abholung-2898405",
-  "https://www.mydealz.de/deals/lokal-obi-furth-500w-glas-in-glas-pv-module-durch-heyobi-und-15-2898404",
-  "https://www.dealabs.com/bons-plans/creality-official-space-pi-filament-dryer-3489423",
-  "https://www.chollometro.com/ofertas/mattel-disney-vaiana-2-canoa-de-aventura-barco-flotante-playset-2123219",
-  "https://www.chollometro.com/ofertas/gears-of-war-reloaded-miembros-ps-2123218",
   "https://www.chollometro.com/ofertas/boss-reloj-cronografo-2123217",
   "https://www.chollometro.com/ofertas/ancient-brave-true-collagen-200g-colageno-tipo-i-en-polvo-40-raciones-2123216",
   "https://www.chollometro.com/ofertas/roguebook-juego-base-pc-mac-formato-digital-epic-games-store-2123214",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/selection-de-pulls-de-noel-esmara-lupilu-et-lidl-pour-homme-femme-et-enfant-uniquement-en-ligne-3489720",
   "https://www.hotukdeals.com/deals/26-28-jan-2-nights-at-3-riad-meski-fez-morocco-flights-from-stansted-based-on-2-adults-ps70pp-5069714",
   "https://www.hotukdeals.com/deals/sonos-era-300-bluetooth-speaker-black-ps10-off-with-newsletter-signup-5069715",
-  "https://www.hotukdeals.com/deals/killer-bean-pc-steam-5069713"
+  "https://www.hotukdeals.com/deals/killer-bean-pc-steam-5069713",
+  "https://www.mydealz.de/deals/keychron-k10-he-wireless-tastatur-deutsches-layout-schwarz-fur-12499-eur-bei-mediamarkt-2898683",
+  "https://www.mydealz.de/deals/maestro-nintendo-switch-amazon-prime-2898682",
+  "https://www.dealabs.com/bons-plans/selection-de-souris-logitech-en-promotion-ex-logitech-souris-m705-marathon-sans-fil-anthracite-3489721",
+  "https://www.chollometro.com/ofertas/lisciani-giochi-im-a-genius-el-gran-laboratorio-de-gemas-2123858",
+  "https://www.chollometro.com/ofertas/robot-de-cocina-ufesa-totalchef-rk7-45-l-bascula-wi-fi-2123857",
+  "https://www.chollometro.com/ofertas/gratis-4-meses-de-spotify-premium-con-la-promo-de-tiktok-2-meses-si-ya-lo-tuviste-hasta-el-162027-2123856",
+  "https://www.chollometro.com/ofertas/soxco-10-pares-calcetines-de-trabajo-hombre-work-socks-2123854",
+  "https://www.chollometro.com/ofertas/galison-eclectic-treasures-rompecabezas-de-papel-de-aluminio-de-1000-piezas-con-intrigantes-obras-de-arte-2123850",
+  "https://www.chollometro.com/ofertas/lego-star-wars-pack-de-combate-soldados-clon-del-327-cuerpo-estelar-75431-2123852",
+  "https://www.chollometro.com/ofertas/tubbz-sonic-edicion-en-caja-pato-de-goma-9cm-diseno-detallado-inspirado-en-la-cultura-pop-2123851"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797720547.1286125,
-  "ebay": 1797721614.5416095
+  "geizhals": 1797722541.9707334,
+  "ebay": 1797722541.9707334
  },
  "ebay_seen": {
   "187110721591": 139.1,
