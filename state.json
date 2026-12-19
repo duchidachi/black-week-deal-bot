@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/bamboo-storage-bench-free-cc-5068945",
-  "https://www.hotukdeals.com/deals/cauliflowerbroccoli-florets-850gps119asparagus-spears-250g-ps1-at-farmfoods-instore-5068944",
-  "https://www.hotukdeals.com/deals/amazon-essentials-womens-regular-fit-100-cotton-crewneck-short-sleeve-t-shirt-xxs-5068943",
-  "https://www.mydealz.de/deals/divinity-original-sin-2-definitive-edition-fur-1124eur-steam-2898058",
-  "https://www.dealabs.com/bons-plans/ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101",
-  "https://www.chollometro.com/ofertas/mueble-de-bano-artysan-lavamanos-con-2-puertas-y-lavabo-blanco-mate-41-x-655-cm-2122597",
-  "https://www.chollometro.com/ofertas/anker-312-cargador-de-pared-usb-c-25w-negro-carga-rapida-2122596",
-  "https://www.chollometro.com/ofertas/hp-203x-toner-magenta-2122595",
-  "https://www.chollometro.com/ofertas/microondas-cecotec-proclean-3010-700w-20l-blanco-01522-2122592",
-  "https://www.hotukdeals.com/deals/asda-crispy-chicken-pops-200g-york-5068953",
   "https://www.hotukdeals.com/deals/2-pack-amazon-essentials-womens-jersey-regular-fit-short-sleeve-boat-neck-t-shirt-xs-5068952",
   "https://www.hotukdeals.com/deals/celtic-mythology-a-concise-guide-to-the-gods-sagas-and-beliefs-kindle-book-5068951",
   "https://www.hotukdeals.com/deals/decathlon-goalkeeper-gloves-free-cc-5068950",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/timex-mk1-aluminum-watch-5069339",
   "https://www.hotukdeals.com/deals/cadbury-milk-tray-chocolate-box-312g-5069338",
   "https://www.hotukdeals.com/deals/free-nescafe-coffee-asda-5069337",
-  "https://www.hotukdeals.com/deals/segway-ninebot-e2-plus-b-ii-folding-scooter-black-grey-5069335"
+  "https://www.hotukdeals.com/deals/segway-ninebot-e2-plus-b-ii-folding-scooter-black-grey-5069335",
+  "https://www.mydealz.de/deals/winmau-firestorm-flame-parallel-steeldarts-22g-2898410",
+  "https://www.mydealz.de/deals/wahl-home-pro-3-in-1-haar-bart-nasentrimmer-set-netzbetrieb-10-aufsteckkamme-prazisionsgeschliffene-klingen-zubehor-inklusive-2898409",
+  "https://www.dealabs.com/bons-plans/wau-de-parfum-rayhanne-aquatica-3489430",
+  "https://www.dealabs.com/bons-plans/muwo-snowglider-luge-a-direction-pour-enfants-bleue-ou-noir-3489429",
+  "https://www.dealabs.com/bons-plans/lot-de-2-cables-iniu-usb-c-vers-usb-c-2-m-240-w-3489428",
+  "https://www.chollometro.com/ofertas/lexibook-tiburon-radiocontrol-2123223",
+  "https://www.chollometro.com/ofertas/huawei-4g-mobile-wifi-3-mobile-wifi-4g-lte-cat7-punto-de-acceso-2123222",
+  "https://www.chollometro.com/ofertas/clementoni-new-mio-robot-kit-de-robot-educativo-para-ninos-con-modos-de-juego-movimiento-y-magnetismo-2123221",
+  "https://www.chollometro.com/ofertas/teka-microondas-de-libre-instalacion-grill-negro-20-l-2123220",
+  "https://www.hotukdeals.com/deals/rubies-official-the-wizard-of-oz-dorothy-childs-costume-kids-fancy-dress-5069341"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797682917.2239788,
-  "ebay": 1797682917.2239788
+  "ebay": 1797683960.4510086
  },
  "ebay_seen": {
   "187110721591": 139.1,
