@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/11-gratis-op-alles-van-perla-albert-heijn-433039",
-  "https://nl.pepper.com/aanbiedingen/insta360-x6-433052",
-  "https://www.hotukdeals.com/deals/google-pixel-8a-5g-smartphone-128gb-8gb-ram-61-inch-oled-display-unlocked-white-5069895",
-  "https://www.hotukdeals.com/deals/ps24997-kitchenaid-semi-auto-espresso-machine-with-burr-grinder-5kes6551bca-5069893",
-  "https://www.hotukdeals.com/deals/batman-arkham-city-game-of-the-year-edition-steam-deck-verified-pcsteam-5069892",
-  "https://www.hotukdeals.com/deals/clive-barkers-hellraiser-revival-pcsteam-5069890",
   "https://www.mydealz.de/deals/bauknecht-b-wm-8a9-bc-waschmaschine-8-kg-autodose-1400-umin-a-30-dampffunktion-fur-effektiv-39410-eur-nach-100eur-cashback-2898851",
   "https://www.dealabs.com/bons-plans/tv-75-hisense-75e7s-4k-qled-dolby-vision-iq-dolby-atmos-dtsx-hdmi-21-allmvrr-homeos-3489874",
   "https://www.dealabs.com/bons-plans/stray-nintendo-switch-3489873",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/michelin-008469-cadenas-de-nieve-extrem-grip-tension-automatica-especiales-para-todoterrenos-4x4-autocaravanas-y-vehiculos-utilitarios-2124745",
   "https://www.hotukdeals.com/deals/phantom-watch-face-by-galaxy-design-studio-5070303",
   "https://www.hotukdeals.com/deals/megabonk-steam-deck-verified-pcsteam-5070302",
-  "https://www.hotukdeals.com/deals/asics-tiger-gelsaga-mens-black-trainers-5070297"
+  "https://www.hotukdeals.com/deals/asics-tiger-gelsaga-mens-black-trainers-5070297",
+  "https://www.mydealz.de/deals/lidl-plus-app-eisbergsalat-oder-gurke-gratis-ab-10-eur-einkauf-evtl-personalisiert-2899162",
+  "https://www.mydealz.de/deals/albert-heijn-offline-filialangebot-grenzregion-niederlande-alle-remia-wijko-und-yildriz-saucen-11-gratis-mit-bonuskaart-2899161",
+  "https://www.dealabs.com/bons-plans/montre-lip-churchill-c18-3490206",
+  "https://www.dealabs.com/bons-plans/extracteur-de-jus-fretta-extracteur-de-jus-de-fruits-et-legumes-entiers-1l-pression-a-froid-sans-bpa-200wrouge-vendeur-tiers-3490205",
+  "https://www.hotukdeals.com/deals/asics-sport-style-gel-cumulus-16-5070305",
+  "https://www.hotukdeals.com/deals/pdfly-pdf-reader-viewer-by-dowble-5070304"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797797564.1463869,
-  "ebay": 1797798485.0879388
+  "geizhals": 1797799405.1064315,
+  "ebay": 1797799405.1064315
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2152,8 +2152,8 @@
   "https://www.mydealz.de/deals/xmas-sale-zusatzlich-15-rabatt-3-bei-vorkasse-auf-gartenhauser-saunahauser-fasssauna-garagen-terassendacher-zb-saunahaus-kubi-2894866"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1797799322.2284265,
+  "blocks": 2,
+  "pause_until": 1797806605.906446,
   "blocked_since": 1797795722.2284284
  }
 }
