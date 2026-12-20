@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T17:31:12+00:00"
+   "checked": "2026-12-20T18:04:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T17:30:41+00:00"
+   "checked": "2026-12-20T18:04:04+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T17:31:42+00:00"
+   "checked": "2026-12-20T18:03:35+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T17:29:47+00:00"
+   "checked": "2026-12-20T18:02:50+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T17:31:26+00:00"
+   "checked": "2026-12-20T18:03:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T17:30:20+00:00"
+   "checked": "2026-12-20T18:04:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T17:30:54+00:00"
+   "checked": "2026-12-20T18:03:07+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/lidl-plus-red-bull-editions-je-089-ab-4-st-374682",
-  "https://www.preisjaeger.at/deals/einhell-akku-rasentrimmer-ge-ct-18-li-solo-pxc-18-v-8500-umin-dreh-und-neigbarer-motorkopf-flowerguard-ohne-akku-374659",
-  "https://www.dealabs.com/bons-plans/montre-analogique-a-quartz-lacoste-de-la-collection-lacoste1212-3489782",
-  "https://www.chollometro.com/ofertas/funda-cool-honor-pad-x9-115-polipiel-negra-68-1041eur-pvpr-3298eur-envio-395eur-en-pccomponentes-2123984",
-  "https://www.chollometro.com/ofertas/8bitdo-ultimate-2-wireless-controller-for-windows-android-gaming-controller-with-tmr-joysticks-wuchang-fallen-feathers-2123983",
-  "https://www.chollometro.com/ofertas/nordic-ashes-ultimate-edition-ps5-collector-edition-2123982",
-  "https://www.chollometro.com/ofertas/snoopy-the-great-mystery-club-nintendo-switch-2123981",
-  "https://www.hotukdeals.com/deals/water2-pod-20-starter-kit-including-2-filters-5069822",
-  "https://www.hotukdeals.com/deals/taste-the-difference-english-special-ale-4x-500ml-7-abv-nectar-price-5069821",
-  "https://www.mydealz.de/deals/mova-v70-ultra-complete-schwarz-6-extra-mit-shoop-2898782",
-  "https://www.mydealz.de/deals/mallorca-7-tage-cala-ratjada-hotel-bellavista-mit-fruhstuck-ab-munchen-fur-295eur-pp-590eur-fur-2-im-april-2027-2898781",
-  "https://www.preisjaeger.at/deals/lidl-plus-kiwi-gold-374683",
-  "https://www.preisjaeger.at/deals/xbox-wireless-controller-ice-breaker-special-edition-series-xs-one-pc-und-cloudfahige-gerate-374661",
-  "https://www.dealabs.com/bons-plans/michael-kors-montre-maren-pour-femme-mouvement-chronographe-a-quartz-avec-bracelet-en-acier-inoxydable-3489787",
-  "https://www.dealabs.com/bons-plans/selection-de-chaussures-timberland-homme-en-promotion-newmarket-ii-westmore-richmond-mocassins-vibram-du-40-au-46-3489786",
-  "https://www.dealabs.com/bons-plans/tommy-hilfiger-jewelry-bracelet-pour-homme-en-silicone-en-noir-ou-bleu-3489784",
-  "https://www.hotukdeals.com/deals/amazon-essentials-mens-classic-fit-all-day-stretch-golf-trouser-3428-5069826",
-  "https://www.hotukdeals.com/deals/sfreebo-christmas-jumper-kids-89-5069825",
-  "https://www.hotukdeals.com/deals/cotswold-sapperton-tadwick-mens-waterproof-leather-shoes-with-code-5069824",
   "https://www.hotukdeals.com/deals/cmp-mens-windproof-rainproof-outdoor-trousers-5069823",
   "https://www.mydealz.de/deals/pyramido-legespiel-fur-2-4-ab-8-jahren-fur-989-eur-inkl-versand-499-eur-im-gruppendeal-lieferzeit-bis-2-wochen-2898783",
   "https://www.preisjaeger.at/deals/samsung-oled-tv-s95h-77-zoll-195-cm-fur-279900-eur-bei-electronic4you-374677",
@@ -1558,7 +1539,26 @@
   "https://www.chollometro.com/ofertas/saco-de-dormir-camp-xd-200-2124607",
   "https://www.chollometro.com/ofertas/pack-2-moldes-silicona-3d-arbol-de-navidad-pekifaves-12x86-cm-y-95x76-cm-para-velas-y-jabones-2124606",
   "https://www.chollometro.com/ofertas/wmf-cuberteria-regalo-para-ninos-2124604",
-  "https://www.hotukdeals.com/deals/disneys-the-nightmare-before-christmas-winter-set-hat-scarf-gloves-sold-by-get-trend-fba-5070206"
+  "https://www.hotukdeals.com/deals/disneys-the-nightmare-before-christmas-winter-set-hat-scarf-gloves-sold-by-get-trend-fba-5070206",
+  "https://www.mydealz.de/deals/premium-cube-fasssauna-fjora-m-2899094",
+  "https://www.mydealz.de/deals/apple-pencil-pro-fur-9999eur-amazon-mediamarkt-satur-2899100",
+  "https://www.mydealz.de/deals/prime-philips-avent-babypflege-set-9tlg-modell-sch40100-mit-babywunschliste-1445eur-2899099",
+  "https://www.mydealz.de/deals/nobis-clip-n1-tragbarer-bluetooth-lautsprecher-ip68-wasserdicht-24-std-akku-app-eq-schwarz-fur-1599-eur-prime-2899098",
+  "https://www.preisjaeger.at/deals/victorinox-konditorsage-brotmesser-374681",
+  "https://www.dealabs.com/bons-plans/nuisette-avidlove-special-noel-avec-jarretelles-sous-vetements-vendeur-tiers-3490110",
+  "https://www.chollometro.com/ofertas/like-a-dragon-pirate-yakuza-in-hawaii-xbox-digital-por-1199eur-2124617",
+  "https://www.chollometro.com/ofertas/bombones-lindt-lindor-sabor-pistacho-500g-2124097",
+  "https://www.chollometro.com/ofertas/las-vegas-royale-juego-de-estrategia-para-2-a-5-jugadores-75-en-bgg-2124616",
+  "https://www.chollometro.com/ofertas/wagner-wall-roller-easyroll-rodillo-pintura-con-deposito-2124615",
+  "https://www.chollometro.com/ofertas/spray-mtn-pro-decapante-400ml-2124614",
+  "https://www.chollometro.com/ofertas/gran-canyon-on-7-2124613",
+  "https://www.hotukdeals.com/deals/do-not-feed-the-monkeys-pc-90-off-in-the-steam-winter-sale-5070212",
+  "https://www.hotukdeals.com/deals/birds-eye-potato-alphabites-456g-5070211",
+  "https://www.hotukdeals.com/deals/pcsteam-citizen-sleeper-windows-macos-5070210",
+  "https://www.hotukdeals.com/deals/lego-peace-lily-5070209",
+  "https://www.hotukdeals.com/deals/currys-instore-hamilton-churro-maker-ps797-5070208",
+  "https://www.hotukdeals.com/deals/running-vest-men-and-women-with-500ml-soft-water-bottle-5070207",
+  "https://www.hotukdeals.com/deals/3-packs-of-premier-treebrights-750-multi-colour-led-string-lights-with-timer-187-m-5070205"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797787771.513696,
-  "ebay": 1797788830.7338128
+  "geizhals": 1797789757.2007487,
+  "ebay": 1797789757.2007487
  },
  "ebay_seen": {
   "187110721591": 139.1,
