@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/amazon-kindle-paperwhite-2024-7-inch-ereader-16gb-black-5069930",
-  "https://www.mydealz.de/deals/wrc-collection-inkl-wrc-8-9-10-nintendo-switch-deutscher-download-us-eshop-2898890",
-  "https://www.mydealz.de/deals/aldi-sud-kettlebell-kugelhanteln-fur-799eur-10-oder-12-kg-stossdampfende-softhulle-ab-4-januar-im-markt-2898889",
-  "https://www.mydealz.de/deals/lidl-red-bull-energy-drink-24x-pack-fur-1799eur-plus-6eur-pfand-2898888",
-  "https://www.mydealz.de/deals/1-monat-gratis-xbox-game-pass-ultimate-2-und-3-monat-50-rabatt-bei-bezahlen-per-handyrechnung-telekom-magenta-mobil-moments-2898887",
   "https://www.dealabs.com/bons-plans/picloom-photo-editor-ios-retouche-photo-gratuit-app-store-3489908",
   "https://www.dealabs.com/bons-plans/50-rembourse-sur-les-jouets-et-deco-de-noel-3489892",
   "https://www.dealabs.com/bons-plans/ecran-pc-265-asus-rog-strix-oled-xg27aqdmesz-qhd-240hz-3489907",
@@ -1558,7 +1553,12 @@
   "https://www.dealabs.com/bons-plans/amazon-echo-show-5-nouvelle-generation-anthracite-3490233",
   "https://www.dealabs.com/bons-plans/10344-le-bambou-de-la-chance-lego-botanicals-offert-des-100-euros-dachats-3490230",
   "https://nl.pepper.com/aanbiedingen/lokaal-alle-kerst-artikelen-2-voor-eur1-bij-prijsmepper-hengelo-433092",
-  "https://www.hotukdeals.com/deals/under-armour-3-pack-cotton-boxers-sizes-s-xxl-free-cc-5070340"
+  "https://www.hotukdeals.com/deals/under-armour-3-pack-cotton-boxers-sizes-s-xxl-free-cc-5070340",
+  "https://www.dealabs.com/bons-plans/mandoline-multifonction-3-en-1-coupe-legumes-avec-3-lames-inox-interchangeables-trancheur-et-rape-pour-fruits-legumes-et-fromage-3490239",
+  "https://www.dealabs.com/bons-plans/diamond-painting-kit-peinture-diamant-sapin-de-noel-5d-30x40cm-3490238",
+  "https://www.dealabs.com/bons-plans/amazon-kids-tablet-11-nouvelle-generation-bleu-turquoise-3490235",
+  "https://nl.pepper.com/aanbiedingen/beyond-two-souls-pcsteam-95-tijdens-steam-winter-sale-433093",
+  "https://www.hotukdeals.com/deals/asda-black-3-in-1-multi-capsule-coffee-machine-new-model-reduced-to-ps49-free-cc-5070341"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797803090.318614,
-  "ebay": 1797803090.318614
+  "ebay": 1797804010.9705398
  },
  "ebay_seen": {
   "187110721591": 139.1,
