@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/apple-magic-keyboard-usb-c-weisssilber-usbbluetooth-de-374666",
-  "https://www.dealabs.com/bons-plans/lot-de-6-paquets-de-cafe-lavazza-tales-of-roma-grains-de-cafe-250-g-3489890",
-  "https://www.dealabs.com/bons-plans/smartphone-android-tcl-nxtpaper-60-ultra-5g-ecran-fhd-72-pouces-12-go-de-ram-512-go-de-romavec-coque-a-rabat-et-stylet-3489886",
-  "https://www.dealabs.com/bons-plans/coffret-cd-korn-3-original-album-classics-3489888",
-  "https://www.dealabs.com/bons-plans/abonnement-surfshark-starter-vpn-27-mois-24-3-offerts-5643-eur-au-total-soit-209-eurmois-3489887",
-  "https://www.chollometro.com/ofertas/rubble-crew-pack-taller-construccion-figura-rubble-arena-magica-de-kinetic-sand-accesorios-patrulla-canina-juguetes-2124196",
-  "https://www.chollometro.com/ofertas/pack-2-luces-solares-exterior-qoosea-forma-de-campana-blanco-calido-ip65-8-modos-2124195",
-  "https://www.chollometro.com/ofertas/zapatillas-salomon-de-senderismo-y-running-genesis-6499eur-elixir-gore-tex-5999eur-2124194",
-  "https://www.chollometro.com/ofertas/pack-2-luces-solares-exterior-blanco-frio-qoosea-flores-ip65-8-modos-2124189",
-  "https://www.chollometro.com/ofertas/mr-wonderful-estuche-extensible-panda-rojo-estuche-para-lapices-realizado-en-silicona-2124191",
   "https://www.chollometro.com/ofertas/4-by-amazon-granola-5-frutas-750g-paquete-de-4186eur-paquete-de-750g-precio-con-suscribete-y-ahorra-se-puede-anular-cuando-se-quiera-2124190",
   "https://www.chollometro.com/ofertas/robot-aspirador-roomba-plus-415-combo-base-autowash-autonomia-5-horas-modo-eco-2124187",
   "https://www.chollometro.com/ofertas/arctic-xtender-vg-mirror-glass-caja-e-atx-incluye-5-ventiladores-argb-doble-cristal-templado-filtro-antipolvo-usb-32-usb-c-negra-2124185",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/steam-steamworld-heist-pc-90-in-the-steam-winter-sale-5070324",
   "https://www.hotukdeals.com/deals/buddy-bear-christmas-sherpa-throw-free-cc-5070323",
   "https://www.hotukdeals.com/deals/steam-freedom-fighters-pc-90-in-the-steam-winter-sale-5070322",
-  "https://www.hotukdeals.com/deals/aggelos-2-playstation-5-5070321"
+  "https://www.hotukdeals.com/deals/aggelos-2-playstation-5-5070321",
+  "https://www.mydealz.de/deals/lidl-nescafe-gold-verschiedene-sorten-200g-fur-579eur-2899170",
+  "https://www.mydealz.de/deals/roborock-q7-m5-saugroboter-mit-wischfunktion-10000-pa-staubsauger-2899169",
+  "https://www.preisjaeger.at/gutschein/austria-trend-hotel-15-rabatt-auf-wertgutscheine-und-geschenkkarten-374692",
+  "https://www.dealabs.com/bons-plans/lego-icons-11375-ferrari-f2004-et-michael-schumacher-via-1630-eur-de-fidelite-3490218",
+  "https://www.dealabs.com/bons-plans/borderlands-3-sur-xbox-one-series-xs-dematerialise-3490217",
+  "https://www.chollometro.com/ofertas/reloj-citizen-super-titanium-radio-controlled-2124785",
+  "https://www.chollometro.com/ofertas/xspatillas-adidas-t38-2124784",
+  "https://www.chollometro.com/ofertas/famosa-los-pitufos-figuras-coleccionables-surtidas-2124782",
+  "https://www.hotukdeals.com/deals/deeptoysrc-gps-drone-with-camera-for-adults-with-45lcd-screen-remote-5070327",
+  "https://www.hotukdeals.com/deals/philips-hue-play-smart-light-bar-white-pack-of-2-5070326"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797799405.1064315,
-  "ebay": 1797800327.5050864
+  "geizhals": 1797801249.5646784,
+  "ebay": 1797801249.5646784
  },
  "ebay_seen": {
   "187110721591": 139.1,
