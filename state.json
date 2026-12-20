@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/rock-of-angels-records-bone-collector-picture-vinyl-vinyl-lp-eur3799-farin-urlaub-ein-lacheln-im-gesicht-vinyl-lp-180g-2898636",
-  "https://www.dealabs.com/bons-plans/resident-evil-village-gold-edition-sur-pc-cle-steam-3489684",
-  "https://www.dealabs.com/bons-plans/lot-de-10-savons-dalep-surgras-3489683",
-  "https://www.dealabs.com/bons-plans/camion-radiocommande-tamiya-mercedes-benz-mb-arocs-3348-benne-arriere-3-essieux-114-rc-3489681",
   "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-256go-noir-3489680",
   "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-coloris-noir-3489679",
   "https://nl.pepper.com/aanbiedingen/stanley-gesloten-zak-30cm-433027",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/funda-de-silicona-apple-con-magsafe-para-iphone-17-pro-max-medianoche-2124396",
   "https://www.hotukdeals.com/deals/chicago-cubs-team-color-cap-5070053",
   "https://www.hotukdeals.com/deals/new-york-yankees-black-cap-5070052",
-  "https://www.hotukdeals.com/deals/lindt-lindor-milk-chocolate-truffles-box-500-g-5070049"
+  "https://www.hotukdeals.com/deals/lindt-lindor-milk-chocolate-truffles-box-500-g-5070049",
+  "https://www.dealabs.com/bons-plans/lenovo-pack-idea-tab-11-128-go-gris-lunaire-stylet-coque-de-protection-avec-clavier-3489991",
+  "https://www.dealabs.com/bons-plans/analog-m4-watch-face-gratuit-sur-android-dematerialise-play-store-3489989",
+  "https://www.chollometro.com/ofertas/spc-stella-3-telefono-movil-para-mayores-4g-teclas-grandes-rojo-2124401",
+  "https://www.hotukdeals.com/deals/mixx-revival-55-stereo-vinyl-record-player-black-5070054"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797773878.4760218,
-  "ebay": 1797773878.4760218
+  "ebay": 1797774958.1836782
  },
  "ebay_seen": {
   "187110721591": 139.1,
