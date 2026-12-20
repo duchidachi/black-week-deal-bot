@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/3-x-dettol-multipurpose-cleaner-sparkling-lemon-750ml-5069989",
-  "https://www.hotukdeals.com/deals/mattel-games-uno-card-game-ages-7-players-2-10-sold-by-nexsovara-fba-5069988",
-  "https://www.dealabs.com/bons-plans/amazon-echo-show-21-nouvelle-generation-ecran-connecte-21-3489954",
-  "https://www.chollometro.com/ofertas/levis-hermosilla-cinturon-mujer-pack-de-1-color-marron-oferta-todas-las-tallas-2124358",
-  "https://www.chollometro.com/ofertas/bali-kitchen-chili-noodles-pack-10-x-200-g-total-200-kg-cad-10022027-2124357",
-  "https://www.chollometro.com/ofertas/clementoni-mechanichs-buggy-todoterreno-2124355",
-  "https://nl.pepper.com/aanbiedingen/gratis-kleding-433060",
-  "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
-  "https://nl.pepper.com/kortingscode/wahts-kortingsbon-eur50-tm-24-december-min-eur150-433063",
   "https://nl.pepper.com/aanbiedingen/ikea-malm-bedframe-met-2-bedlades-90x200-433062",
   "https://www.hotukdeals.com/deals/european-fan-palm-chamaerops-humilis-5069997",
   "https://www.hotukdeals.com/deals/38g-chocolate-melt-santa-snowman-89p-each-in-store-at-farmfoods-5069995",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/kingdom-come-deliverance-ii-ps5-2124930",
   "https://www.hotukdeals.com/deals/ready-or-not-pc-key-5070381",
   "https://www.hotukdeals.com/deals/microwave-take-out-soup-mug-5070377",
-  "https://www.hotukdeals.com/deals/mighty-wipes-industrial-strength-everyday-wipes-80s-5070376"
+  "https://www.hotukdeals.com/deals/mighty-wipes-industrial-strength-everyday-wipes-80s-5070376",
+  "https://www.mydealz.de/deals/key-finder-elite-vollversion-kostenlos-2899232",
+  "https://www.chollometro.com/ofertas/junior-league-sports-3-in-1-collection-nintendo-switch-exclusivo-digital-2124947",
+  "https://www.chollometro.com/ofertas/regalo-gratis-en-ikea-peluche-de-panda-rojo-o-pegatinas-con-el-menu-infantil-2124946",
+  "https://www.chollometro.com/ofertas/saros-ps5-2124945",
+  "https://www.chollometro.com/ofertas/red-bull-bebida-energetica-zero-pack-24x355ml-2124944",
+  "https://www.chollometro.com/ofertas/nathan-lobo-lo-encuentra-todo-juego-de-mesa-juego-de-velocidad-cooperacion-busca-y-encuentra-jugar-en-familia-2124943",
+  "https://nl.pepper.com/aanbiedingen/sharkoon-vs8-black-rebel-p10-550-watt-midi-tower-behuizing-433098",
+  "https://nl.pepper.com/aanbiedingen/30-dagen-gratis-nextory-luisterboeken-e-books-20-luisteruren-via-social-deal-433097",
+  "https://www.hotukdeals.com/deals/helldivers-2-ps5-voucher-price-5070382"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797808626.4424872,
-  "ebay": 1797809546.980237
+  "geizhals": 1797810466.553643,
+  "ebay": 1797810466.553643
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2152,8 +2152,8 @@
   "https://www.mydealz.de/deals/xmas-sale-zusatzlich-15-rabatt-3-bei-vorkasse-auf-gartenhauser-saunahauser-fasssauna-garagen-terassendacher-zb-saunahaus-kubi-2894866"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1797810386.7922795,
+  "blocks": 2,
+  "pause_until": 1797817666.963052,
   "blocked_since": 1797806786.792281
  }
 }
