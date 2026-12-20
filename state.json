@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T14:11:43+00:00"
+   "checked": "2026-12-20T14:44:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T14:12:30+00:00"
+   "checked": "2026-12-20T14:45:04+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T14:12:18+00:00"
+   "checked": "2026-12-20T14:44:39+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T14:11:59+00:00"
+   "checked": "2026-12-20T14:45:56+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T14:13:20+00:00"
+   "checked": "2026-12-20T14:46:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T14:13:32+00:00"
+   "checked": "2026-12-20T14:45:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T14:12:49+00:00"
+   "checked": "2026-12-20T14:46:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/medicube-capsule-cream-with-deep-vitamin-c-crema-con-capsulas-vitamina-c-luminosidad-piel-de-aspecto-uniforme-textura-gel-hidratante-55-g-2123806",
-  "https://www.chollometro.com/ofertas/pantalon-corto-adidas-primera-equipacion-alemania-26-ninos-jz4562-70-tallas-152-176-2123805",
-  "https://www.chollometro.com/ofertas/polaroid-pld-4089fs-gafas-de-sol-mujer-2123804",
-  "https://www.hotukdeals.com/deals/akake-10k-8k-hdmi-cable-21-5m-heavy-duty-high-speed-braided-hdmi-cable-with-48gbps-professional-hdmi-cord-4k-at-120hz8k-at-60hz-video-5069681",
-  "https://www.hotukdeals.com/deals/ugreen-nexode-pro-160w-usb-c-charger-5-port-fast-charger-with-smart-display-5069680",
-  "https://www.hotukdeals.com/deals/filippo-berio-olive-oil-classico-olive-oil-catering-5-litre-large-bottle-5l-5069679",
-  "https://www.hotukdeals.com/deals/2-x-sonos-era-100-sl-next-gen-home-bookshelf-speaker-white-bundle-deal-at-bottom-of-page-also-save-ps10-with-newsletter-sign-up-5069678",
-  "https://www.hotukdeals.com/deals/border-lemon-drizzle-melts-150g-5069677",
-  "https://www.hotukdeals.com/deals/slitterhead-steam-pc-5069676",
-  "https://www.dealabs.com/bons-plans/lego-technic-42207-ferrari-sf24-magasin-carrefour-sannois-3489703",
-  "https://www.dealabs.com/bons-plans/dragons-dogma-dark-arisen-sur-xbox-one-series-xs-dematerialise-3489702",
   "https://www.hotukdeals.com/deals/rimmel-scandaleyes-exaggerate-eye-definer-002-chocolate-brown-035g-5069685",
   "https://www.hotukdeals.com/deals/drive-beyond-horizons-steam-pc-5069684",
   "https://www.mydealz.de/deals/cinemaxx-disney-dienstag-aktion-disney-abo-benotigt-2x-je-ein-ticket-eine-kleine-popcorn-und-ein-softgetrank-03l-insgesamt-10euro-2898655",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/airfix-143-scale-mclaren-675lt-starter-set-5070075",
   "https://www.hotukdeals.com/deals/walk-in-35m2-plastic-growhouse-free-cc-5070074",
   "https://www.hotukdeals.com/deals/arc-raiders-xbox-series-xs-pc-uk-eu-uk-5070073",
-  "https://www.hotukdeals.com/deals/iceland-ready-cooked-4-flame-grilled-salt-chilli-chicken-skewers-340g-5070072"
+  "https://www.hotukdeals.com/deals/iceland-ready-cooked-4-flame-grilled-salt-chilli-chicken-skewers-340g-5070072",
+  "https://www.mydealz.de/deals/old-spice-captain-deostick-deo-3x-50-ml-ohne-vsk-mitprime-2898991",
+  "https://www.mydealz.de/deals/creality-cr-petg-filament-weiss-1-kg-175-mm-fur-783-eur-inkl-versand-schon-ab-1-rolle-ebay-neumix-2898990",
+  "https://www.dealabs.com/bons-plans/manette-gears-of-war-e-day-3490017",
+  "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016",
+  "https://www.dealabs.com/bons-plans/polaire-de-randonnee-montagne-mh500-quechua-tailles-s-a-3xl-3490013",
+  "https://www.dealabs.com/bons-plans/batman-collection-arkham-sur-xbox-one-series-xs-dematerialise-3490010",
+  "https://www.chollometro.com/ofertas/1-a-2-meses-gratis-de-apple-fitness-2124441",
+  "https://www.chollometro.com/ofertas/champu-para-mascotas-repelente-psh-stop-bites-shampoo-1l-2124440",
+  "https://www.hotukdeals.com/deals/mco-winter-sale-up-to-50-off-clothing-more-free-express-delivery-5070080",
+  "https://www.hotukdeals.com/deals/digital-2-slice-toaster-5070079",
+  "https://www.hotukdeals.com/deals/walk-in-1m2-plastic-growhouse-free-cc-5070078"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797775884.245428,
-  "ebay": 1797776941.0716212
+  "geizhals": 1797777867.6807864,
+  "ebay": 1797777867.6807864
  },
  "ebay_seen": {
   "187110721591": 139.1,
