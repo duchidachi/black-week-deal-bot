@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/edeka-payback-10-cashback-auf-eingeloste-payback-punkte-vom-21122026-bis-02012027-2898898",
-  "https://www.mydealz.de/deals/aldi-nord-ben-jerrys-eis-versch-sorten-2898897",
-  "https://www.dealabs.com/bons-plans/lot-de-4-pneus-4-saisons-all-season-20555-r16-91v-montage-cooper-via-vulco-37380-eur-apres-30-eur-rembourses-sepa-jusqua-80-eur-odr-3489919",
-  "https://www.dealabs.com/bons-plans/exclu-web-lot-de-2-ou-4-pneus-autosuvvu-bridgestone-via-speedy-50-sur-le-montage-au-panier-jusqua-150-eur-rembourses-en-48h-3489918",
-  "https://www.dealabs.com/bons-plans/sous-conditions-6-mois-dabonnement-claude-ultra-offerts-aux-developpeurs-et-contributeurs-open-source-gratuit-3489917",
-  "https://www.dealabs.com/bons-plans/exclu-web-billet-date-1-jour-noel-gaulois-1-pers-parc-asterix-2412-31122026-ou-03012027-a-49-eur-au-lieu-de-68-eur-3489916",
-  "https://nl.pepper.com/aanbiedingen/champagne-veuve-durand-vanaf-maandag-in-de-aanbieding-433057",
-  "https://nl.pepper.com/aanbiedingen/philips-sonicare-opzetborstels-8-stuks-433056",
   "https://www.hotukdeals.com/deals/jamie-20-minute-meals-hardback-by-jamie-oliver-5069954",
   "https://www.hotukdeals.com/deals/playstation-store-legacy-of-kain-defiance-remastered-deluxe-edition-ps4ps5-ps749-was-ps2499-70-5069953",
   "https://www.hotukdeals.com/deals/remington-t-series-detail-grooming-kit-titanium-blades-kit-for-beard-nose-ear-and-eyebrow-with-rotary-trimmer-5069952",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/lampara-otaku-denji-chainsaw-man-2124846",
   "https://www.hotukdeals.com/deals/viktor-rolf-good-fortune-eau-de-parfum-30ml-5070347",
   "https://www.hotukdeals.com/deals/amazon-super-absorbent-kitchen-towel-3-ply-12-rolls-4-packs-of-3-80-sheets-per-roll-via-amazon-haul-add-4x-to-basket-5070346",
-  "https://www.hotukdeals.com/deals/mugler-angel-eau-de-toilette-100ml-5070345"
+  "https://www.hotukdeals.com/deals/mugler-angel-eau-de-toilette-100ml-5070345",
+  "https://www.dealabs.com/bons-plans/adherents-20-sur-le-prix-de-reprise-du-25-decembre-au-15-janvier-3490165",
+  "https://www.dealabs.com/bons-plans/shampouineuse-shark-ninja-en-promo-de-100eur-plus-le-code-santa-15-3490253",
+  "https://www.chollometro.com/ofertas/cafereta-superautomatica-krups-2124856",
+  "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-hacienda-inmaculada-5l-2124855",
+  "https://www.chollometro.com/ofertas/reloj-orient-automatic-ra-acof07s10b-2124854",
+  "https://www.chollometro.com/ofertas/hello-kitty-my-melody-diario-escolar-de-10-meses-sin-fecha-2124853",
+  "https://www.chollometro.com/ofertas/stanley-destornilladores-pozidriv-y-planos-ergonomicos-10-piezas-2-65-014-barra-de-acero-cromo-vanadio-antioxidante-2124852",
+  "https://www.hotukdeals.com/deals/hotel-chocolat-serious-dark-chocolate-box-dark-chocolate-gift-29-piece-delayed-dispatch-5070348"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797804931.2385466,
-  "ebay": 1797804931.2385466
+  "ebay": 1797805850.9529226
  },
  "ebay_seen": {
   "187110721591": 139.1,
