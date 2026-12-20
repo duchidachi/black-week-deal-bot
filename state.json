@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/zapatillas-new-balance-fuelcell-rebel-v5-3-colores-por-64eur-pvp-160eur-en-asos-app-cuentas-nuevas-tallas-de-la-40-a-la-465-2123262",
-  "https://www.chollometro.com/ofertas/salomon-xt-6-grises-41-13-y-44-23-80-eur-en-snipes-2123257",
   "https://www.chollometro.com/ofertas/plugin-vst-para-transformar-tu-audio-en-midi-blink-mercurial-tones-gratis-2123255",
   "https://www.hotukdeals.com/deals/bg-electrical-single-wall-light-switch-2-way-raised-and-slim-profile-round-edges-nexus-metal-polished-chrome-5069368",
   "https://www.mydealz.de/deals/a-200-amg-line-3x-verfugbar-neuwagen-ohne-tageszulassung-bei-mercedes-luxemburg-2898431",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/streeterville-thermalock-desk-mug-420-ml-5069748",
   "https://www.hotukdeals.com/deals/toblerone-assorted-diamond-chocolate-truffles-milk-dark-gold-180-g-voucher-5069747",
   "https://www.dealabs.com/bons-plans/thermometre-withings-beamo-multiscan-de-sante-4-en-1-blanc-3489737",
-  "https://www.hotukdeals.com/deals/amazon-basics-portable-bluetooth-53-speaker-6hr-runtime-ipx5-waterproof-enhanced-bass-5069750"
+  "https://www.hotukdeals.com/deals/amazon-basics-portable-bluetooth-53-speaker-6hr-runtime-ipx5-waterproof-enhanced-bass-5069750",
+  "https://www.hotukdeals.com/deals/mens-grey-zip-up-hoodie-sizes-m-xxxl-free-cc-5069752",
+  "https://www.hotukdeals.com/deals/monopoly-deal-kpop-demon-hunters-card-game-5069751"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797728490.793602,
-  "ebay": 1797728490.793602
+  "ebay": 1797729547.2959447
  },
  "ebay_seen": {
   "187110721591": 139.1,
