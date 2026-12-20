@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T06:00:15+00:00"
+   "checked": "2026-12-20T06:33:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T05:59:12+00:00"
+   "checked": "2026-12-20T06:32:23+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T05:59:58+00:00"
+   "checked": "2026-12-20T06:31:35+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T05:59:29+00:00"
+   "checked": "2026-12-20T06:31:51+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.72,
-   "checked": "2026-12-20T05:58:15+00:00"
+   "checked": "2026-12-20T06:32:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T05:59:40+00:00"
+   "checked": "2026-12-20T06:32:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T05:58:32+00:00"
+   "checked": "2026-12-20T06:31:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/hatchin-yoshi-432972",
-  "https://www.hotukdeals.com/deals/pepsi-max-no-sugar-cola-cans-24-x-330-ml-5069396",
   "https://www.hotukdeals.com/deals/regina-blitz-household-towel-2x70-sheets-lidl-plus-price-17-30-dec-selected-stores-at-lidl-5069395",
   "https://www.hotukdeals.com/deals/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-5069394",
   "https://www.hotukdeals.com/deals/ps5-gears-of-war-reloaded-digital-ps999-with-ps-plus-at-playstation-store-5069393",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/gorewear-c3-thermo-herren-winter-radhose-mit-sitzpolster-tragerhose-rennrad-gravel-mtb-s-xxl-2898743",
   "https://www.mydealz.de/deals/aldi-nord-barissimo-kaffee-classic-500-gramm-gemahlen-798-eur-kg-2898742",
   "https://www.dealabs.com/bons-plans/la-boutique-asmodee-45-45-etoiles-sur-5-259-asmodee-le-seigneur-des-anneaux-duel-pour-la-terre-du-milieu-frontaliers-belgique-3489760",
-  "https://www.hotukdeals.com/deals/google-play-store-android-clippro-video-photo-editor-video-photo-collage-app-free-instead-of-999eur-5069757"
+  "https://www.hotukdeals.com/deals/google-play-store-android-clippro-video-photo-editor-video-photo-collage-app-free-instead-of-999eur-5069757",
+  "https://www.mydealz.de/deals/personalisiert-chatgpt-plus-50-cashback-fur-6-monate-bis-zu-69-eur-mit-paypal-2898746",
+  "https://www.mydealz.de/deals/amazon-ring-akku-videoturklingel-2k-neueste-gen-mit-innenkamera-inklusive-2898745"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797746280.8943543,
-  "ebay": 1797747339.696225
+  "geizhals": 1797748261.9171138,
+  "ebay": 1797748261.9171138
  },
  "ebay_seen": {
   "187110721591": 139.1,
