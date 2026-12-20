@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lavavajillas-de-60-cm-serie-6000-smartselect-para-14-cubiertos-2124181",
-  "https://www.chollometro.com/ofertas/ios-tidium-acceso-de-por-vida-gratis-hasta-el-31-de-diciembre-app-store-espana-2124180",
-  "https://www.chollometro.com/ofertas/cable-de-carga-usb-c-a-usb-c-startech-de-4-metros-100-w-pd-5-a-con-certificacion-usb-if-2124178",
-  "https://www.chollometro.com/ofertas/franco-collectibles-sanrio-keroppi-dispensador-de-jabon-locion-y-desinfectante-para-manos-resina-370-ml-producto-oficial-2124177",
-  "https://www.chollometro.com/ofertas/mochila-helly-hansen-loke-unisex-25l-compartimento-portatil-negro-2124176",
-  "https://www.chollometro.com/ofertas/bering-reloj-de-cuarzo-para-mujer-con-caja-de-acero-inoxidable-de-36-mm-y-esfera-brazalete-y-detalles-en-resistencia-al-agua-de-10-atm-2124175",
-  "https://www.chollometro.com/ofertas/parker-im-finishing-touch-boligrafo-azul-niebla-punta-media-2124173",
   "https://www.chollometro.com/ofertas/vasagle-perchero-zapatero-con-banco-9-ganchos-estante-superior-recibidor-estilo-moderno-2124172",
   "https://www.chollometro.com/ofertas/tommy-hilfiger-chaqueta-acolchada-mujer-2124171",
   "https://www.chollometro.com/ofertas/bosch-lavavajillas-libre-instalacion-60-cm-acero-antihuellas-sms2iti66e-2124170",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/northwest-juego-de-cama-reversible-pokemon-cama-de-90-2124749",
   "https://www.chollometro.com/ofertas/tocotoco-steam-juego-de-plataforma-2124752",
   "https://www.hotukdeals.com/deals/lego-star-wars-venator-class-attack-cruiser-75441-voucher-price-5070308",
-  "https://www.hotukdeals.com/deals/warhammer-40000-mechanicus-nintendo-switch-game-5070307"
+  "https://www.hotukdeals.com/deals/warhammer-40000-mechanicus-nintendo-switch-game-5070307",
+  "https://www.mydealz.de/deals/leerdamer-versch-sorten-100g-150g-ab-273eurkg-mit-coupon-und-edeka-app-2899165",
+  "https://www.preisjaeger.at/deals/deskspace-move-ergonomischer-burostuhl-in-schwarz-oder-grau-3d-armlehnen-synchronmechanik-bis-150-kg-igr-gepruft-5-jahre-garantie-374689",
+  "https://www.dealabs.com/bons-plans/sac-a-bandouliere-lululemon-everywhere-2-l-finitions-metalliques-noir-3490211",
+  "https://www.hotukdeals.com/deals/the-survivalists-nintendo-switch-game-5070313",
+  "https://www.hotukdeals.com/deals/asics-lyte-classic-5070311",
+  "https://www.hotukdeals.com/deals/autoglym-supreme-car-collection-5070310",
+  "https://www.hotukdeals.com/deals/the-smurfs-mission-vileaf-nintendo-switch-game-5070309"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797799405.1064315,
-  "ebay": 1797799405.1064315
+  "ebay": 1797800327.5050864
  },
  "ebay_seen": {
   "187110721591": 139.1,
