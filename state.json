@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tonight-the-music-seems-so-loud-the-meaning-of-george-michael-by-sathnam-sanghera-kindle-edition-5069042",
-  "https://www.mydealz.de/deals/nintendo-eshop-ultimate-chicken-horse-fur-nintendo-switch-metacritic-80-79-jpn-376eur-zaf-412eur-2858872",
-  "https://www.mydealz.de/deals/bad-fussing-therme-eins-bis-2312-fur-2080-eur-statt-26-eur-tageskarte-furs-thermalbad-2898439",
   "https://www.mydealz.de/deals/lego-city-schienen-60205-amazon-prime-2898438",
   "https://www.mydealz.de/deals/nintendo-eshop-tetris-effect-connected-fur-switch-metacritic-94-75-jpn-1302eur-pol-1799eur-2898437",
   "https://www.mydealz.de/deals/bad-fussing-europa-therme-montags-fur-29-eur-statt-3450-eur-tageskarte-fur-alle-becken-und-sauna-2898436",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/penny-app-30-auf-tiefkuhlgemuse-2898719",
   "https://www.mydealz.de/deals/sony-playstation-5-dualsense-controller-schwarzweiss-bestpreis-2898721",
   "https://www.mydealz.de/deals/selgros-grosshandel-dr-oetker-ristorante-pizza-2898720",
-  "https://www.mydealz.de/deals/das-schwarze-auge-bundle-fur-nintendo-switch-das-schwarze-auge-satinavs-ketten-memoria-je-199eur-blackguards-2-fur-099eur-dark-eye-2898723"
+  "https://www.mydealz.de/deals/das-schwarze-auge-bundle-fur-nintendo-switch-das-schwarze-auge-satinavs-ketten-memoria-je-199eur-blackguards-2-fur-099eur-dark-eye-2898723",
+  "https://www.mydealz.de/deals/hook-399eur-uhd-digital-robin-williams-apple-tv-alternativ-in-hd-auf-amazon-video-2898725",
+  "https://www.mydealz.de/deals/nintendo-eshop-grim-fandango-remastered-fur-nintendo-switch-metacritic-84-79-nor-281eur-zaf-282eur-2898724",
+  "https://www.hotukdeals.com/deals/mens-blue-microfleece-zip-up-jacket-free-cc-5069769"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797736420.221053,
-  "ebay": 1797736420.221053
+  "ebay": 1797737459.672159
  },
  "ebay_seen": {
   "187110721591": 139.1,
