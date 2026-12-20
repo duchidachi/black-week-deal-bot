@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bplatz-arabiyat-prestige-marwa-extrait-de-parfum-60ml-frisch-zitrisches-extrait-von-2026-mit-ingwer-neroli-zimt-und-schwarzem-tee-2898472",
-  "https://www.mydealz.de/deals/prime-jack-jones-chinohosen-ab-14eur-verschied-grossen-marco-cooper-noos-chino-herren-slim-fit-2879253",
-  "https://www.mydealz.de/deals/ninja-luxe-cafe-pro-es701eu-3-in-1-siebtragermaschine-mit-mahlwerk-2898471",
-  "https://www.preisjaeger.at/deals/einhell-akku-rasentrimmer-ge-ct-18-li-solo-pxc-18-v-8500-umin-dreh-und-neigbarer-motorkopf-flowerguard-ohne-akku-374659",
-  "https://www.dealabs.com/bons-plans/die-young-prologue-gratuit-sur-pc-dematerialise-indiegala-3489507",
-  "https://www.dealabs.com/bons-plans/carhartt-kit-de-voyage-3489505",
-  "https://www.dealabs.com/bons-plans/couverture-chauffante-electrique-mendale-140x160-cm-3489504",
   "https://www.dealabs.com/bons-plans/mina-the-hollower-switch-2-3489503",
   "https://www.dealabs.com/bons-plans/chaussures-trail-hoka-tecton-x-3-3489502",
   "https://www.dealabs.com/bons-plans/montre-casio-edifice-efk-100d-3aer-automatique-calibre-nh35a-cadran-vert-verre-saphir-10-atm-3489501",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/bureau-informatique-joyfurnos-80-50-755-cm-noir-via-coupon-de-10-eur-3489778",
   "https://www.hotukdeals.com/deals/grahams-late-bottled-vintage-port-75cl-nectar-price-5069818",
   "https://www.hotukdeals.com/deals/lego-technic-42223-1966-ford-gt40-mkii-race-car-5069816",
-  "https://www.hotukdeals.com/deals/the-lord-of-the-rings-fate-of-the-fellowship-board-game-5069815"
+  "https://www.hotukdeals.com/deals/the-lord-of-the-rings-fate-of-the-fellowship-board-game-5069815",
+  "https://www.mydealz.de/deals/takko-online-rabatt-auf-alles-30-ab-80eur-20-ab-60eur-2898776",
+  "https://www.preisjaeger.at/deals/victorinox-konditorsage-brotmesser-374681",
+  "https://www.dealabs.com/bons-plans/poco-c95-pro-smartphone-8256-go-vert-batterie-7-500-mah-charge-45-w-3489781",
+  "https://www.dealabs.com/bons-plans/lave-linge-samsung-bespoke-ai-ww11dg5b25ae-11-kg-1400-trmin-classe-a-wi-fi-via-code-noel20-3489779",
+  "https://nl.pepper.com/aanbiedingen/stiga-mt-100e-kit-accu-multitool-incl-40ah-accu-en-lader-heggenschaar-kettingzaag-outlet-40-extra-kassakorting-433009",
+  "https://www.hotukdeals.com/deals/adnams-broadside-ruby-ale-4x-500ml-6-abv-5069820",
+  "https://www.hotukdeals.com/deals/reobrix-building-blocks-15-scale-lambretta-v200-special-scooter-1169-pieces-sold-by-reobrix-fba-5069819"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797752212.1779656,
-  "ebay": 1797752212.1779656
+  "ebay": 1797753259.0738668
  },
  "ebay_seen": {
   "187110721591": 139.1,
