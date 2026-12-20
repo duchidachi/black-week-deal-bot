@@ -34,7 +34,7 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T19:10:42+00:00"
+   "checked": "2026-12-20T19:42:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/game-of-thrones-the-complete-first-season-4k-uhd-sold-by-b68-solutions-multimedia-fba-5069870",
-  "https://www.mydealz.de/deals/die-biene-maja-klassik-tv-serien-komplettbox-16-dvds-2898825",
-  "https://www.mydealz.de/deals/prime-rayher-silikon-giessform-teelichtbaum-und-sterne-form-3-einzelmotive-2898826",
-  "https://www.mydealz.de/deals/assassins-creed-shadows-pc-ubisoft-connect-fur-18-eur-statt-28-eur-wintersale-10-eur-coupon-ab-20-eur-2898824",
-  "https://www.mydealz.de/deals/spongebob-schwammkopf-bfbb-google-playstore-2898823",
-  "https://www.mydealz.de/gutscheine/rewe-reisen-15-rabatt-auf-hotelreisen-10-auf-flugreisen-und-kreuzfahrten-urlaub-2027-2898819",
-  "https://www.dealabs.com/bons-plans/souris-sans-fil-lenovo-legion-m600s-qi-3489846",
-  "https://www.dealabs.com/bons-plans/choo-choo-charles-sur-xbox-one-series-xs-pc-dematerialise-3489845",
-  "https://www.dealabs.com/bons-plans/olliolli-world-sur-nintendo-switch-dematerialise-a-499-eur-sur-le-nintendo-eshop-75-3489840",
-  "https://www.dealabs.com/bons-plans/marvel-vs-capcom-fighting-collection-arcade-classics-sur-nintendo-switch-12-dematerialise-3489844",
-  "https://www.dealabs.com/bons-plans/steam-severed-steel-pc-a-209eur-90-pendant-les-soldes-dhiver-3489835",
-  "https://www.chollometro.com/ofertas/sony-sel2860syx-objetivo-compacto-ligero-y-silencioso-apertura-de-7-laminas-para-efecto-bokeh-2124119",
   "https://www.chollometro.com/ofertas/marco-de-seguridad-ligero-ajustable-en-altura-y-ancho-para-inodoro-2124118",
   "https://www.chollometro.com/ofertas/gabardina-mujer-pieces-trenchcoat-pcscarlett-tallas-xs-a-xxl-2-colores-disponibles-silver-gray-o-brown-lentil-2124117",
   "https://www.chollometro.com/ofertas/adidas-w-essential-3s-down-jacket-silver-pebble-mujer-2124115",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/harvey-nichols-beauty-advent-calendar-2026-5070261",
   "https://www.hotukdeals.com/deals/venom-rechargeable-battery-charging-dock-plus-4-x-aa-2100mah-batteries-5070260",
   "https://www.hotukdeals.com/deals/wolfenstein-alt-history-collection-5070258",
-  "https://www.hotukdeals.com/deals/star-wars-the-mandalorian-electronic-mask-free-cc-only-5070259"
+  "https://www.hotukdeals.com/deals/star-wars-the-mandalorian-electronic-mask-free-cc-only-5070259",
+  "https://www.mydealz.de/deals/belkin-gaming-nintendo-switch-2-tasche-travel-bag-mit-airtag-fach-in-beige-prime-2899138",
+  "https://www.mydealz.de/deals/expert-bening-lokal-mit-starken-angeboten-ua-jbl-partybox-720-eur-bestpreis-2899108",
+  "https://www.mydealz.de/deals/werkzeug-heimwerken-sammeldeal-2-bosch-einhell-milwaukee-festool-co-2899137",
+  "https://www.chollometro.com/ofertas/oral-b-io-2-pack-duo-negro-y-verde-2-recambios-y-estuche-por-69-eur-con-reembolso-del-50-3450-eur-2124704",
+  "https://www.chollometro.com/ofertas/clementoni-star-wars-r2-d2-robot-2124703",
+  "https://www.hotukdeals.com/deals/nutrichef-12-pack-glass-meal-prep-containers-with-lids-325-1035ml-grey-5070269",
+  "https://www.hotukdeals.com/deals/borderlands4-5070268",
+  "https://www.hotukdeals.com/deals/playstation-store-like-a-dragon-infinite-wealth-ultimate-edition-ps4ps5-5070267",
+  "https://www.hotukdeals.com/deals/keter-city-113l-outdoor-balcony-storage-box-grey-wood-panel-effect-5070266",
+  "https://www.hotukdeals.com/deals/armor-all-wash-wax-car-shampoo-1l-2-in-1-car-wash-soap-5070265",
+  "https://www.hotukdeals.com/deals/childrens-crew-neck-100-cotton-t-shirts-3-pack-1-3-years-3-10-years-ps4-10-16-years-ps5-free-click-collect-5070264",
+  "https://www.hotukdeals.com/deals/xbox-wolfenstein-ii-the-new-colossus-xbox-one-series-xs-5070263"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797793719.0995233,
-  "ebay": 1797794783.7122314
+  "geizhals": 1797795703.8634644,
+  "ebay": 1797795703.8634644
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2150,5 +2150,9 @@
   "https://www.mydealz.de/deals/nintendo-eshop-rubber-bandits-fur-nintendo-switch-party-brawler-fur-1-4-spieler-jap-076eur-swe-091eur-2866902",
   "https://www.mydealz.de/deals/nintendo-eshop-truberbrook-fur-nintendo-switch-nor-260eur-zaf-260eur-genremix-aus-sci-fi-heimatfilm-und-mystery-2843823"
  ],
- "geizhals": {}
+ "geizhals": {
+  "blocks": 1,
+  "pause_until": 1797799322.2284265,
+  "blocked_since": 1797795722.2284284
+ }
 }
