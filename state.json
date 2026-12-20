@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/philips-hue-dimmer-switch-v2-smarter-lichtschalter-kabellos-batteriebetrieben-szenensteuerung-prime-2898586",
-  "https://www.mydealz.de/deals/titan-quest-hd-fur-ios-ipados-apple-tv-stark-reduziert-im-app-store-2898585",
-  "https://www.dealabs.com/bons-plans/barre-de-son-sonos-beam-2-noir-3489640",
-  "https://www.dealabs.com/bons-plans/nintendo-paire-de-manettes-joy-con-pour-switch-violet-vert-pastel-3489639",
   "https://www.chollometro.com/ofertas/tamagotchi-plaza-nintendo-switch-carrefour-nassica-2123673",
   "https://www.chollometro.com/ofertas/funko-pop-games-pokemon-growlithe-2123672",
   "https://www.chollometro.com/ofertas/parkside-performance-12-v-herramienta-multifuncion-a-bateria-ppmfwa-12-b2-2123671",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/rapoo-vt0pro-an-ergonomic-mx-master-shape-but-with-gaming-level-performance-26000-dpi-8k-wireless-650-ips-50g-acc-up-to-160h-5069970",
   "https://www.hotukdeals.com/deals/rab-mens-cinder-ridgeline-jacket-graphene-5069969",
   "https://www.hotukdeals.com/deals/gigabyte-b760m-e-motherboard-supports-14th-gen-intel-core-cpus-611-phases-vrm-up-to-7200mhz-ddr5-oc-5069968",
-  "https://www.hotukdeals.com/deals/simon-the-sorcerer-origins-deluxe-digital-edition-nintendo-switch-5069967"
+  "https://www.hotukdeals.com/deals/simon-the-sorcerer-origins-deluxe-digital-edition-nintendo-switch-5069967",
+  "https://www.mydealz.de/deals/free-orbit-udo-lindenberg-peter-herbolzheimer-1-lp-1-45er-maxi-2898912",
+  "https://www.mydealz.de/deals/15-rabatt-auf-lego-20-fach-punkte-z-b-lego-star-wars-r2-d2-75379-fur-6374-eur-effektiv-5736-eur-mymediamarkt-2898910",
+  "https://www.hotukdeals.com/deals/paco-rabanne-olympea-eau-de-parfum-gift-set-50ml-5069972",
+  "https://www.hotukdeals.com/deals/homcom-mini-oven-9l-toaster-oven-with-adjustable-temperature-750w-grey-5069971"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797766007.6985397,
-  "ebay": 1797766007.6985397
+  "ebay": 1797767060.7445524
  },
  "ebay_seen": {
   "187110721591": 139.1,
