@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T13:38:46+00:00"
+   "checked": "2026-12-20T14:11:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T13:38:33+00:00"
+   "checked": "2026-12-20T14:12:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T13:38:20+00:00"
+   "checked": "2026-12-20T14:12:18+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T13:40:17+00:00"
+   "checked": "2026-12-20T14:11:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T13:39:37+00:00"
+   "checked": "2026-12-20T14:13:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T13:39:57+00:00"
+   "checked": "2026-12-20T14:13:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T13:39:16+00:00"
+   "checked": "2026-12-20T14:12:49+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/msi-b850-gaming-plus-wifi-pz-placa-base-atx-de-socket-am5-2123781",
-  "https://www.chollometro.com/ofertas/tv-lg-77-oled-evo-77c64la-4k-ultra-hd-a11-gen3-2123780",
-  "https://www.chollometro.com/ofertas/foreo-bear-mini-masajeador-facial-electrico-de-microcorrientes-2123779",
-  "https://www.chollometro.com/ofertas/zapatillas-puma-2123778",
-  "https://www.chollometro.com/ofertas/control-de-acceso-remoto-videoportero-de-2-hilos-monitor-interior-unidad-exterior-2123777",
-  "https://www.chollometro.com/ofertas/under-armour-ua-mirage-sport-zapatillas-mujer-negras-tallas-375-a-425-2123776",
-  "https://www.chollometro.com/ofertas/ravensburger-puzzle-abeja-maya-mundo-15-piezasmarco-2123775",
-  "https://www.chollometro.com/ofertas/calvin-klein-reloj-analogico-para-mujer-twisted-bezel-collection-2123773",
-  "https://www.chollometro.com/ofertas/tv-lg-83-oled-evo-83c64la-4k-ultra-hd-a11-gen3-2123772",
-  "https://www.chollometro.com/ofertas/lampara-de-neon-de-pared-2123771",
-  "https://www.chollometro.com/ofertas/philips-water-dispensador-de-osmosis-inversa-6500-agua-fria-y-caliente-purificada-al-instante-2123769",
-  "https://www.chollometro.com/ofertas/bolso-tom-tailor-analisa-2123768",
-  "https://www.hotukdeals.com/deals/dragon-age-the-veilguard-steam-pc-5069658",
   "https://www.hotukdeals.com/deals/steam-pc-car-mechanic-simulator-2018-5069656",
   "https://www.hotukdeals.com/deals/prs-se-ce24-standard-stoptail-satin-metallic-gold-5069654",
   "https://www.hotukdeals.com/deals/insurgency-pc-ps113-on-steam-90-winter-sale-5069653",
@@ -1558,7 +1545,20 @@
   "https://www.dealabs.com/bons-plans/cadran-montre-connectee-hyb-watch-face-gratuit-sur-android-dematerialise-play-store-3489992",
   "https://www.chollometro.com/ofertas/quad-cane-baston-ergonomico-con-base-de-4-patas-2124409",
   "https://www.hotukdeals.com/deals/nintendo-switch-sports-resort-is-a-motion-controlled-party-sports-game-developed-by-nintendo-epd-5070057",
-  "https://www.hotukdeals.com/deals/airfix-starter-set-aston-martin-db5-free-cc-only-5070056"
+  "https://www.hotukdeals.com/deals/airfix-starter-set-aston-martin-db5-free-cc-only-5070056",
+  "https://www.mydealz.de/deals/revell-modellbausatz-nordsee-fischtrawler-ross-jackal-im-massstab-1142-2898972",
+  "https://www.mydealz.de/gutscheine/marktkauf-15-app-gutschein-auf-spielwaren-2898970",
+  "https://www.mydealz.de/deals/kef-r3-meta-gutschein-15-2898966",
+  "https://www.dealabs.com/bons-plans/1-ampoule-halogene-auto-osram-ultralife-h7-12v-64210ult-2hb-3489997",
+  "https://www.dealabs.com/bons-plans/calendrier-de-lavent-justin-bridou-24-pieces-332g-reims-promo-marche-betheny-51-3489996",
+  "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-brandt-dfc6519b-6-couverts-noir-3489993",
+  "https://www.dealabs.com/bons-plans/levoit-purificateur-dair-filtre-hepa-9997-7w-chambre-silencieux-blanc-3489995",
+  "https://www.dealabs.com/bons-plans/inspecteur-gadget-mad-time-party-sur-ps5-dematerialise-3489994",
+  "https://www.chollometro.com/ofertas/stanley-bolsa-de-herramientas-abierta-31x20x26-cm-stst1-70718-2124410",
+  "https://www.hotukdeals.com/deals/clevich-rectangular-bathroom-mirror-50x70cm-anti-fog-3-color-touch-5070062",
+  "https://www.hotukdeals.com/deals/mcvities-jaffa-cakes-original-chocolate-biscuits-10-cakes-110g-in-store-fallings-park-5070061",
+  "https://www.hotukdeals.com/deals/philips-oneblade-pro-360-face-body-electric-beard-trimmer-using-voucher-5070059",
+  "https://www.hotukdeals.com/deals/thatchers-juicy-apple-cider-10-x-440ml-cans-family-cider-makers-crafted-in-somerset-sweet-crisp-gluten-free-vegan-5070058"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797773878.4760218,
-  "ebay": 1797774958.1836782
+  "geizhals": 1797775884.245428,
+  "ebay": 1797775884.245428
  },
  "ebay_seen": {
   "187110721591": 139.1,
