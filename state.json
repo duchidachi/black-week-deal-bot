@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T14:44:50+00:00"
+   "checked": "2026-12-20T15:18:10+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T14:45:04+00:00"
+   "checked": "2026-12-20T15:19:34+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T14:44:39+00:00"
+   "checked": "2026-12-20T15:17:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T14:45:56+00:00"
+   "checked": "2026-12-20T15:19:03+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T14:46:14+00:00"
+   "checked": "2026-12-20T15:17:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T14:45:22+00:00"
+   "checked": "2026-12-20T15:18:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T14:46:27+00:00"
+   "checked": "2026-12-20T15:19:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/vtech-kidi-dj-mix-mesa-de-mezclas-electronica-para-ninos-10-en-1-2123822",
-  "https://www.hotukdeals.com/deals/80-days-nintendo-switch-a-steampunk-adventure-5069700",
-  "https://www.hotukdeals.com/deals/airfix-starter-set-supermarine-spitfire-5069699",
-  "https://www.mydealz.de/deals/amazon-prime-lego-city-60497-waschstrasse-583-teile-fur-3484-eur-inkl-versand-2898668",
-  "https://www.dealabs.com/bons-plans/aspirateur-robot-laveur-roborock-qrevo-curvx-22-000-pa-flexiarm-station-80c-3489713",
-  "https://www.chollometro.com/ofertas/zapatillas-de-estar-por-casa-ninas-tallas-23-a-34-varios-modelos-2123835",
-  "https://www.chollometro.com/ofertas/guess-seductive-noir-eau-de-toilette-100-ml-2123834",
-  "https://www.chollometro.com/ofertas/juguete-de-construccion-lego-city-60527-muro-de-boxes-de-f1-y-coches-de-carreras-de-f1-williams-y-aston-martin-528-piezas-7-anos-2123833",
-  "https://www.chollometro.com/ofertas/cama-de-matrimonio-habitat-et-jardin-mia-de-160-200-cm-con-canape-cabecero-tapizado-y-somier-incluido-2123832",
-  "https://www.hotukdeals.com/deals/3pc-scissor-set-halfords-sale-5069703",
-  "https://www.hotukdeals.com/deals/peaks-of-yore-steam-pc-5069702",
   "https://www.hotukdeals.com/deals/george-asda-all-christmas-clothing-half-price-or-less-starting-from-ps1-free-cc-5069701",
   "https://www.mydealz.de/deals/lokaltk-maxx-tonies-2898671",
   "https://www.mydealz.de/deals/pinolino-kinderbett-nelio-140-70-cm-anthrazit-eschenholz-umbaubar-zum-juniorbett-und-kindersofa-2898667",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/combo-gillette-labs-body-1up-i7-body-2124455",
   "https://www.hotukdeals.com/deals/sim-free-samsung-galaxy-s25-5g-128gb-ai-mobile-phone-silver-5070095",
   "https://www.hotukdeals.com/deals/pc-graveyard-keeper-free-to-keep-epic-games-5070093",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-s25-ultra-512gb-very-good-5070092"
+  "https://www.hotukdeals.com/deals/samsung-galaxy-s25-ultra-512gb-very-good-5070092",
+  "https://www.mydealz.de/deals/sundern-langscheid-11er-karte-furs-kurbad-am-sorpesee-fur-43-eur-statt-48-eur-bis-2312-2899012",
+  "https://www.mydealz.de/deals/graveyard-keeper-pc-kostenlos-at-epic-games-store-2899011",
+  "https://www.mydealz.de/deals/jbl-cinema-sb510-soundbar-schwarz-fur-9999-eur-inkl-versand-bei-mediamarkt-saturn-2899008",
+  "https://www.dealabs.com/bons-plans/bundle-zenith-winter-de-5-jeux-pc-steam-au-choix-ex-robocop-rogue-city-rain-world-et-wall-world-2-3490036",
+  "https://www.dealabs.com/bons-plans/climatiseur-mobile-silencieux-cecotec-forceclima-7100-soundless-7-000-btu-780-w-classe-a-4-modes-3490035",
+  "https://nl.pepper.com/aanbiedingen/denon-perl-draadloze-in-ear-oordopjes-actieve-noise-cancelling-bluetooth-50-ipx4-433068",
+  "https://nl.pepper.com/aanbiedingen/gratis-te-claimen-grayveyard-keeper-mystery-game-5-24-uur-geldig-epic-games-433067",
+  "https://www.hotukdeals.com/deals/max-factor-false-lash-effect-mascara-raven-black-131-ml-5070101",
+  "https://www.hotukdeals.com/deals/masterplug-smart-ev-home-wall-charger-74kw-32a-type-2-5m-tethered-cable-app-solar-charging-untethered-ps24999-5070100",
+  "https://www.hotukdeals.com/deals/7days-croissant-double-x5-5x37g-5070098",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-relaxed-fit-faux-mohair-crewneck-jumpers-5070096"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797777867.6807864,
-  "ebay": 1797778913.0321195
+  "geizhals": 1797779838.409348,
+  "ebay": 1797779838.409348
  },
  "ebay_seen": {
   "187110721591": 139.1,
