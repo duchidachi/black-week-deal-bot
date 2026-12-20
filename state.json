@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-19T23:57:37+00:00"
+   "checked": "2026-12-20T00:29:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-19T23:56:31+00:00"
+   "checked": "2026-12-20T00:28:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-19T23:57:21+00:00"
+   "checked": "2026-12-20T00:30:23+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-19T23:55:45+00:00"
+   "checked": "2026-12-20T00:29:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-19T23:56:44+00:00"
+   "checked": "2026-12-20T00:30:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-19T23:55:57+00:00"
+   "checked": "2026-12-20T00:29:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-19T23:56:13+00:00"
+   "checked": "2026-12-20T00:30:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/tatonka-duffle-bag-45l-black-senderismo-2123256",
-  "https://www.chollometro.com/ofertas/rebook-nobuk-c-85-tallas-34-a-35-2123252",
   "https://www.chollometro.com/ofertas/lotus-original-caramelo-pack-de-10-10-x-250g-paquete-2123251",
   "https://www.hotukdeals.com/deals/jbl-grip-compact-bluetooth-speaker-black-jbl-pro-sound-with-ai-sound-boost-ip68-waterproof-save-ps49-when-you-spend-ps199-5069367",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-wireless-noise-cancelling-earbuds-save-extra-ps49-when-you-spend-ps199-various-colours-5069366",
@@ -1558,7 +1556,9 @@
   "https://nl.pepper.com/aanbiedingen/the-voynich-puzzle-bordspel-en-433035",
   "https://nl.pepper.com/aanbiedingen/beurer-gs-215-boats-digitale-weegschaal-433005",
   "https://www.hotukdeals.com/deals/portentum-car-charger-adapter-54w-60w-usb-c-cable-included-usbc-pd-36w-usba-qc-18w-60w-60w-cable-ps565-5069733",
-  "https://www.hotukdeals.com/deals/new-motorola-moto-g37-5g-128gb-mobile-phone-free-moto-buds-ps10-topup-5069732"
+  "https://www.hotukdeals.com/deals/new-motorola-moto-g37-5g-128gb-mobile-phone-free-moto-buds-ps10-topup-5069732",
+  "https://www.mydealz.de/deals/powmr-35-kw-24v-hybrid-solarwechselrichter-wifi-mppt-versand-aus-polen-fur-15147-eur-2898697",
+  "https://nl.pepper.com/aanbiedingen/amazon-krijg-eur-49-korting-vanaf-eur-199-433036"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797724528.2104478,
-  "ebay": 1797725583.7680144
+  "geizhals": 1797726508.1049764,
+  "ebay": 1797726508.1049764
  },
  "ebay_seen": {
   "187110721591": 139.1,
