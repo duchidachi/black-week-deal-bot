@@ -41,7 +41,7 @@
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T19:10:05+00:00"
+   "checked": "2026-12-20T22:46:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ion8-lightweight-steel-water-bottle-600ml20oz-purple-5069958",
-  "https://www.hotukdeals.com/deals/dremel-4250-corded-rotary-tool-175w-kit-with-soft-case-and-35-accessories-5069957",
-  "https://www.hotukdeals.com/deals/lor-espresso-ristretto-coffee-pods-pack-of-40-pods-5069956",
-  "https://www.mydealz.de/deals/2-nachte-stadtetrip-inkl-fruhstuck-ice-fahrt-in-der-1-klasse-hin-und-ruckfahrt-ab-195eur-pp-48-stadte-zur-auswahl-lidl-reisen-2898904",
-  "https://www.mydealz.de/deals/broste-copenhagen-nordic-vanilla-fruhstucksset-fur-4-p-12-tlg-keramik-geschirrset-auch-andere-sets-stark-reduziert-black-week-sale-2878782",
-  "https://www.mydealz.de/deals/lindau-pizza-gegen-einsamkeit-kostenlose-pizza-getrank-an-heiligabend-fur-bedurftige-und-einsame-pizzeria-eduardo-lokal-2898903",
-  "https://www.dealabs.com/bons-plans/nintendo-switch-2-3489923",
   "https://www.chollometro.com/ofertas/cortadora-de-cesped-makita-elm4120-600-m2-41-cm-1600-w-2124272",
   "https://www.chollometro.com/ofertas/impresora-3d-snapmaker-u1-multicabezal-4-cabezales-por-699-eur-en-snapmaker-europa-envio-gratis-2124271",
   "https://www.chollometro.com/ofertas/toem-a-photo-adventure-en-steam-por-189-eur-antes-1899-eur-2124270",
@@ -1558,7 +1551,14 @@
   "https://nl.pepper.com/aanbiedingen/undergrove-bordspel-en-433094",
   "https://www.hotukdeals.com/deals/asics-gel-cumulus-16-5070353",
   "https://www.hotukdeals.com/deals/2-person-queen-elizabeth-mediterranean-8-night-fly-cruise-with-hotel-stay-in-rome-5070352",
-  "https://www.hotukdeals.com/deals/75-off-christmas-meat-party-packs-with-nectar-eg-cocktail-sausages-87p-pigs-in-blanket-81p-sage-onion-stuffing-81p-more-in-post-5070350"
+  "https://www.hotukdeals.com/deals/75-off-christmas-meat-party-packs-with-nectar-eg-cocktail-sausages-87p-pigs-in-blanket-81p-sage-onion-stuffing-81p-more-in-post-5070350",
+  "https://www.mydealz.de/deals/rewe-5-bonusguthaben-auf-wunschgutschein-15-150eur-u-a-fur-amazon-zalando-co-ab-2112-2899193",
+  "https://www.preisjaeger.at/deals/anker-soundcore-liberty-4-nc-true-wireless-gerauschunterdruckung-schwarz-374264",
+  "https://www.preisjaeger.at/deals/ninja-luxe-cafe-premier-plus-serie-espressomaschine-es655eu-silber-bestpreis-374673",
+  "https://www.dealabs.com/bons-plans/oud-malaki-chopard-3490264",
+  "https://www.dealabs.com/bons-plans/jeu-de-plateau-monopoly-edition-disney-stitch-3490263",
+  "https://www.chollometro.com/ofertas/calendario-de-adviento-de-herramientas-bosch-2026-juego-de-herramientas-para-bricolaje-de-44-piezas-2124860",
+  "https://nl.pepper.com/aanbiedingen/lets-go-to-japan-bordspel-in-het-engels-433095"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797804931.2385466,
-  "ebay": 1797805850.9529226
+  "geizhals": 1797806771.797657,
+  "ebay": 1797806771.797657
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2152,8 +2152,8 @@
   "https://www.mydealz.de/deals/xmas-sale-zusatzlich-15-rabatt-3-bei-vorkasse-auf-gartenhauser-saunahauser-fasssauna-garagen-terassendacher-zb-saunahaus-kubi-2894866"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1797806605.906446,
-  "blocked_since": 1797795722.2284284
+  "blocks": 1,
+  "pause_until": 1797810386.7922795,
+  "blocked_since": 1797806786.792281
  }
 }
