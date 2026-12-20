@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/bose-soundlink-micro-portable-bluetooth-speaker-2nd-gen-save-ps49-when-you-spend-ps199-5069363",
-  "https://www.hotukdeals.com/deals/apple-14-macbook-pro-m6-16gb-ram-12-core-gpu-1tb-2026-5069362",
-  "https://www.hotukdeals.com/deals/scalextric-lets-play-halfords-sale-5069361",
-  "https://www.hotukdeals.com/deals/scalextric-evo-halfords-sale-5069360",
   "https://www.mydealz.de/deals/adidas-terrex-multi-fleece-herren-jacke-2889637",
   "https://www.mydealz.de/deals/powera-nintendo-switch-2-advantage-wired-controller-mit-lumectra-weiss-ebay-2898428",
   "https://www.dealabs.com/bons-plans/star-wars-galactic-racer-xbox-series-xs-3489446",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/indiana-jones-4-movie-collection-4k-5069737",
   "https://www.hotukdeals.com/deals/zte-u50-5g-wifi-6-mobile-broadband-router-3-used-5-year-warranty-free-cc-5069735",
   "https://www.mydealz.de/deals/landmann-pellet-fackel-2898699",
-  "https://www.hotukdeals.com/deals/days-gone-pc-key-5069741"
+  "https://www.hotukdeals.com/deals/days-gone-pc-key-5069741",
+  "https://www.dealabs.com/bons-plans/amazon-kindle-of-empires-and-dust-the-bound-and-the-broken-book-4-ebook-anglais-48-etoiles-64k-evaluations-3489734",
+  "https://www.hotukdeals.com/deals/under-armour-mens-fleece-hoodie-long-sleeve-cotton-s-5069744",
+  "https://www.hotukdeals.com/deals/shenmue-i-ii-ps4-5069743",
+  "https://www.hotukdeals.com/deals/jammie-dodgers-bundle-with-minis-raspberry-flavour-6x20g-bags-2-pack-5069742"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797726508.1049764,
-  "ebay": 1797726508.1049764
+  "ebay": 1797727564.171017
  },
  "ebay_seen": {
   "187110721591": 139.1,
