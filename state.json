@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T04:53:39+00:00"
+   "checked": "2026-12-20T05:27:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T04:52:41+00:00"
+   "checked": "2026-12-20T05:25:25+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T04:52:28+00:00"
+   "checked": "2026-12-20T05:26:55+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T04:52:56+00:00"
+   "checked": "2026-12-20T05:26:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.74,
-   "checked": "2026-12-20T04:54:06+00:00"
+   "last": 513.73,
+   "checked": "2026-12-20T05:25:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T04:53:21+00:00"
+   "checked": "2026-12-20T05:25:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T04:53:53+00:00"
+   "checked": "2026-12-20T05:25:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/coffret-visseuse-a-choc-350nm-perceuse-visseuse-65nm-2-batteries-chargeur-3489457",
-  "https://www.chollometro.com/ofertas/jvc-ha-z250t-auriculares-inalambricos-con-bluetooth-53-cancelacion-de-ruido-2123283",
   "https://www.chollometro.com/ofertas/springfield-camiseta-japonesa-con-graficos-de-motocicleta-tallas-s-m-y-xl-shirt-hombre-pack-de-1-2123282",
   "https://www.hotukdeals.com/deals/enter-the-gungeon-nintendo-switch-5069381",
   "https://www.hotukdeals.com/deals/columbia-mens-pouring-adventure-iii-jacket-waterproof-rain-jacket-5069380",
@@ -1558,7 +1556,9 @@
   "https://www.chollometro.com/ofertas/esim-gratis-3gb-39-paises-2123945",
   "https://www.mydealz.de/deals/dave-the-diver-fur-android-und-ios-2898731",
   "https://www.mydealz.de/deals/nur-heute-mediamarkt-saturn-20-fach-punkte-auf-fast-alles-ca-10-als-coupon-auch-apple-app-2898732",
-  "https://www.hotukdeals.com/deals/tala-non-stick-cooling-rack-set-of-2-5069783"
+  "https://www.hotukdeals.com/deals/tala-non-stick-cooling-rack-set-of-2-5069783",
+  "https://www.dealabs.com/bons-plans/forfait-voyage-sosh-200go-5g-40g-a-linternational-3489750",
+  "https://www.hotukdeals.com/deals/tcl-65q7d-65-inch-rgb-mini-led-smart-tv-0dolby-vision-iq-hdr10-hlg-dolby-atmos-dts-virtual-x-144hz-5yr-warranty-checkout-price-5069784"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797742330.9943893,
-  "ebay": 1797743371.592485
+  "geizhals": 1797744294.9636166,
+  "ebay": 1797744294.9636166
  },
  "ebay_seen": {
   "187110721591": 139.1,
