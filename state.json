@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/asus-proart-pa278qgv-monitor-edicion-27-ips-qhd-2560x1440-120hz-5ms-gtg-hdr10-hdmi-21-displayport-14-adaptivesync-negroplata-2124136",
-  "https://www.chollometro.com/ofertas/botas-para-hombre-oneill-grand-teton-2124135",
-  "https://www.hotukdeals.com/deals/ms-office-365-family-1-year6-devices-europe-uk-key-5069886",
-  "https://www.hotukdeals.com/deals/sanctuary-spa-signature-bodycare-duo-gift-5069885",
-  "https://www.hotukdeals.com/deals/casio-fx-83gtcw-black-scientific-calculato-5069884",
-  "https://www.hotukdeals.com/deals/carrera-hybrid-digital-ai-racing-5069883",
-  "https://www.mydealz.de/deals/sony-wh-1000x-the-collexion-wh-1000xx-over-ear-anc-kopfhorer-in-gojischwarz-fur-eur429-payback-6-fach-eff-eur417-gratis-vinyl-2889432",
-  "https://www.mydealz.de/deals/vaude-herren-regenhose-mens-drop-pants-ii-wasserdicht-wasserdichte-outdoorhose-fur-fahrrad-gr-xs-bis-4xl-prime-2898847",
-  "https://www.mydealz.de/deals/inspektor-fowler-harter-als-die-polizei-erlaubt-die-komplette-14-teilige-kult-comedy-serie-mit-rowan-atkinson-dvd-prime-2898846",
-  "https://www.preisjaeger.at/deals/klipsch-new-york-music-city-bluetooth-partylautsprecher-ipx4-110-db-374686",
-  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-tefal-ingenio-emotion-l897s104-10-pieces-3489863",
-  "https://www.chollometro.com/ofertas/celestron-travel-scope-70mm-telescopio-portatil-principiantes-con-mochila-kit-exclusivo-amazon-telescopio-refractor-70mm-2124154",
-  "https://www.chollometro.com/ofertas/philips-serie-3000-plancha-vertical-vaporizador-1000-w-20-gmin-de-vapor-deposito-de-agua-de-120-ml-extraible-blanca-sth302010-2124149",
   "https://www.chollometro.com/ofertas/timex-mens-expedition-scout-40mm-leather-strap-watch-2124148",
   "https://www.chollometro.com/ofertas/zapatillas-trail-running-altra-superior-7-tallas-41-a-48-2124146",
   "https://www.hotukdeals.com/deals/cacharel-amor-amor-eau-de-toilette-womens-floral-perfume-50ml-5069887",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/hy-pro-8-in-1-folding-multi-games-table-free-cc-5070288",
   "https://www.hotukdeals.com/deals/asics-gel-sekiran-5070287",
   "https://www.hotukdeals.com/deals/tissot-seastar-1000-quartz-40mm-mens-watch-green-5070286",
-  "https://www.hotukdeals.com/deals/smarty-80gb-sim-only-normally-40gb-ps10month-1-month-rolling-double-data-up-to-15-months-5070284"
+  "https://www.hotukdeals.com/deals/smarty-80gb-sim-only-normally-40gb-ps10month-1-month-rolling-double-data-up-to-15-months-5070284",
+  "https://www.mydealz.de/deals/sharkninja-ninja-creami-xl-11-in-1-eismaschine-nc601eu-blau-fur-14449eur-mit-code-xmas15-2899154",
+  "https://www.mydealz.de/deals/lidl-rockstar-energy-drink-05-l-versch-sorten-fur-088-eur-statt-149-eur-uvp-40-zzgl-pfand-2899153",
+  "https://www.mydealz.de/deals/steam-civ-6-anthology-edition-2899152",
+  "https://www.mydealz.de/deals/msi-forge-gk320-mechanische-gaming-tastatur-full-size-de-red-switches-hot-swap-3-pin-rgb-drehregler-abn-rahmen-2899151",
+  "https://www.mydealz.de/deals/lidl-plus-e-auto-dc-schnellladen-fur-027-eur-kwh-statt-044-eur-mit-lidl-pay-an-lidl-ladesaulen-bis-3112-2899150",
+  "https://www.dealabs.com/bons-plans/bundle-melobot-les-schtroumpfs-mission-malfeuille-marsupilami-le-secret-du-sarcophage-dolphin-spirit-sur-ps4ps5-dematerialise-3490201",
+  "https://www.chollometro.com/ofertas/adidas-calcetines-piqui-thin-and-light-sportswear-48-51-2124742",
+  "https://www.chollometro.com/ofertas/lg-55mrgb88b6a-smart-tv-mrgb-ai-55-4k-sin-reflejos-94-2026-mini-rgb-smart-tv-webos-26-procesador-a8-ai-gen3-vrr-144hz-2124741",
+  "https://www.chollometro.com/ofertas/canon-rf-45mm-f12-stm-objetivo-compacto-para-retrato-con-desenfoque-2124740",
+  "https://www.hotukdeals.com/deals/utility-watch-face-by-amoledwatchfaces-5070294",
+  "https://www.hotukdeals.com/deals/resident-evil-hd-remaster-pc-5070290",
+  "https://www.hotukdeals.com/deals/asus-vivobook-15-ryzen-7-7840hs-8gb-512gb-156-fhd-ps59999-ps599-delivery-at-scan-no-power-adapter-5070292",
+  "https://www.hotukdeals.com/deals/venezianico-automatic-watch-nereide-gmt-grey-5070291"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797797564.1463869,
-  "ebay": 1797797564.1463869
+  "ebay": 1797798485.0879388
  },
  "ebay_seen": {
   "187110721591": 139.1,
