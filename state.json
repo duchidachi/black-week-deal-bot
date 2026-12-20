@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T15:50:55+00:00"
+   "checked": "2026-12-20T16:24:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T15:52:18+00:00"
+   "checked": "2026-12-20T16:24:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T15:52:30+00:00"
+   "checked": "2026-12-20T16:25:21+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T15:50:44+00:00"
+   "checked": "2026-12-20T16:23:58+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T15:51:27+00:00"
+   "checked": "2026-12-20T16:23:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T15:52:03+00:00"
+   "checked": "2026-12-20T16:25:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T15:51:47+00:00"
+   "checked": "2026-12-20T16:25:02+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/the-voynich-puzzle-bordspel-en-433035",
-  "https://nl.pepper.com/aanbiedingen/beurer-gs-215-boats-digitale-weegschaal-433005",
-  "https://www.hotukdeals.com/deals/portentum-car-charger-adapter-54w-60w-usb-c-cable-included-usbc-pd-36w-usba-qc-18w-60w-60w-cable-ps565-5069733",
-  "https://www.hotukdeals.com/deals/new-motorola-moto-g37-5g-128gb-mobile-phone-free-moto-buds-ps10-topup-5069732",
-  "https://www.mydealz.de/deals/powmr-35-kw-24v-hybrid-solarwechselrichter-wifi-mppt-versand-aus-polen-fur-15147-eur-2898697",
-  "https://nl.pepper.com/aanbiedingen/amazon-krijg-eur-49-korting-vanaf-eur-199-433036",
-  "https://www.hotukdeals.com/deals/the-crew-motorfest-ps5-5069740",
-  "https://www.hotukdeals.com/deals/indiana-jones-4-movie-collection-4k-5069737",
-  "https://www.hotukdeals.com/deals/zte-u50-5g-wifi-6-mobile-broadband-router-3-used-5-year-warranty-free-cc-5069735",
-  "https://www.mydealz.de/deals/landmann-pellet-fackel-2898699",
-  "https://www.hotukdeals.com/deals/days-gone-pc-key-5069741",
-  "https://www.dealabs.com/bons-plans/amazon-kindle-of-empires-and-dust-the-bound-and-the-broken-book-4-ebook-anglais-48-etoiles-64k-evaluations-3489734",
-  "https://www.hotukdeals.com/deals/under-armour-mens-fleece-hoodie-long-sleeve-cotton-s-5069744",
-  "https://www.hotukdeals.com/deals/shenmue-i-ii-ps4-5069743",
-  "https://www.hotukdeals.com/deals/jammie-dodgers-bundle-with-minis-raspberry-flavour-6x20g-bags-2-pack-5069742",
-  "https://www.mydealz.de/deals/iphone-17-256gb-mit-vodafone-smart-lite-40gb-3499eurmonat-49eur-zz-2898700",
   "https://www.dealabs.com/bons-plans/rayman-legends-retold-sur-ps5-3489736",
   "https://www.hotukdeals.com/deals/lindt-swiss-assorted-napolitains-mini-bars-chocolate-box-700g-ps1449-max-ss-5069746",
   "https://www.hotukdeals.com/deals/sonoff-zbminil2-zigbee-smart-switch-no-neutral-mini-2-way-light-relay-module-alexa-google-home-zigbee-hub-required-5069749",
@@ -1558,7 +1542,23 @@
   "https://www.mydealz.de/deals/k2-wayback-92-tourenski-modell-2526-fur-19295-eur-inkl-versand-mit-code-92-mm-paulownia-kern-153-174-cm-sport-bittl-nur-bis-2112-2899046",
   "https://www.dealabs.com/bons-plans/chanel-n5-eau-de-parfum-3490063",
   "https://www.chollometro.com/ofertas/llavero-glubschis-conejo-monni-wonni-9-cm-2124499",
-  "https://www.hotukdeals.com/deals/diablo-iii-eternal-collection-xbox-ww-key-5070149"
+  "https://www.hotukdeals.com/deals/diablo-iii-eternal-collection-xbox-ww-key-5070149",
+  "https://www.mydealz.de/deals/digimon-story-time-stranger-2785eur-playstation-5-ps5-amazon-prime-2899049",
+  "https://www.dealabs.com/bons-plans/calendar-pro-for-wear-os-gratuit-sur-android-dematerialise-play-store-3490067",
+  "https://www.dealabs.com/bons-plans/balatro-3490066",
+  "https://www.dealabs.com/bons-plans/jeux-dechecs-3490065",
+  "https://www.dealabs.com/bons-plans/ruban-de-cintre-fsa-powertouch-v17-3490064",
+  "https://www.chollometro.com/ofertas/apli-18574-pack-de-6-rotuladores-acuarelables-en-tonos-pastel-de-doble-punta-redonda-de-1-mm-y-pincel-de-1-4-mm-2124507",
+  "https://www.chollometro.com/ofertas/osos-amorosos-quejoso-peluche-35-cm-2124506",
+  "https://www.chollometro.com/ofertas/eslovaquia-vuelos-directos-de-ida-y-vuelta-por-solo-16eur-enero-salidas-desde-barcelona-2124505",
+  "https://www.chollometro.com/ofertas/garland-cortasetos-electrico-750w-set-652ve-v20-ancho-73-cm-emb-det-2124504",
+  "https://www.chollometro.com/ofertas/tablero-de-dibujo-led-toheto-para-ninos-pizarra-led-recargable-para-garabatear-con-16-efectos-de-luz-tableta-de-dibujo-con-luz-de-neon-2124500",
+  "https://www.chollometro.com/ofertas/rexel-choices-p225-perforadora-de-2-agujeros-capacidad-para-25-hojas-indicador-de-alineacion-de-papel-metal-azul-2124503",
+  "https://www.chollometro.com/ofertas/rapesco-1522-perforadora-de-2-agujeros-capacidad-22-hojas-blanco-2124502",
+  "https://www.chollometro.com/ofertas/simba-disney-baby-grogu-sonajero-de-peluche-con-aro-2124501",
+  "https://www.hotukdeals.com/deals/biorb-loop-aquarium-with-multi-colour-light-white-30-litre-5070152",
+  "https://www.hotukdeals.com/deals/workpro-46pcs-stabby-ratchet-set-free-cc-5070151",
+  "https://www.hotukdeals.com/deals/professor-puzzle-beaks-board-game-5070150"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797781828.8292089,
-  "ebay": 1797782877.9820995
+  "geizhals": 1797783805.3580933,
+  "ebay": 1797783805.3580933
  },
  "ebay_seen": {
   "187110721591": 139.1,
