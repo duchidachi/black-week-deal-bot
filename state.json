@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-20T13:05:31+00:00"
+   "checked": "2026-12-20T13:38:46+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-20T13:06:02+00:00"
+   "checked": "2026-12-20T13:38:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-20T13:07:11+00:00"
+   "checked": "2026-12-20T13:38:20+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-20T13:06:28+00:00"
+   "checked": "2026-12-20T13:40:17+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-20T13:05:48+00:00"
+   "checked": "2026-12-20T13:39:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-20T13:06:59+00:00"
+   "checked": "2026-12-20T13:39:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 517.92,
-   "checked": "2026-12-20T13:06:14+00:00"
+   "checked": "2026-12-20T13:39:16+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/aora-enzymax-forte-enzimas-digestivas-con-lipasa-amilasa-proteasa-glucoamilasa-y-alfa-galactosidasa-mejora-la-digestion-2123754",
-  "https://www.hotukdeals.com/deals/ninja-thirsti-stainless-steel-travel-water-bottle-530ml-ps1799-700ml-ps2249-with-code-dfc-free-to-join-free-cc-at-currys-5069643",
-  "https://www.hotukdeals.com/deals/free-squishmallows-fragrance-sample-gingerbread-cookies-at-boots-westfield-london-18-20-dec-5069642",
-  "https://www.mydealz.de/deals/amazon-prime-osram-smart-matter-wlan-aussensteckdose-mit-strommessung-16a-3680w-ip44-fur-1099-eur-indoor-1095-eur-2898630",
-  "https://www.mydealz.de/deals/waldsee-therme-feierabendticket-1390-eur-und-4-std-fur-familien-33-eur-bad-waldsee-2898629",
-  "https://www.mydealz.de/deals/expert-horizon-zero-dawn-remastered-ps5-15eur-uncharted-legacy-of-thieves-collection-ps5-15eur-sackboy-a-big-adventure-20eur-und-mehr-2898628",
   "https://www.mydealz.de/deals/spessart-therme-ab-17-uhr-bis-badeschluss-fur-1290-eur-statt-1650-eur-21-2312-2898627",
   "https://www.mydealz.de/deals/wohlfuhl-therme-bad-griesbach-ab-17-uhr-fur-12-eur-statt-14-eur-bis-2312-2898626",
   "https://www.mydealz.de/deals/rottal-terme-tageskarte-furs-thermalbad-fur-2350-eur-statt-2950-eur-bad-birnbach-2898625",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/zapatillas-de-baloncesto-adidas-adizero-select-30-tallas-grandes-por-solo-2150eur-2124385",
   "https://www.hotukdeals.com/deals/givenchy-linterdit-eau-de-parfum-rouge-80ml-5070045",
   "https://www.hotukdeals.com/deals/hasbro-gaming-priorities-party-game-5070044",
-  "https://www.hotukdeals.com/deals/givenchy-linterdit-rouge-eau-de-parfum-50ml-gift-set-wcode-5070043"
+  "https://www.hotukdeals.com/deals/givenchy-linterdit-rouge-eau-de-parfum-50ml-gift-set-wcode-5070043",
+  "https://www.mydealz.de/deals/personalisiert-10eur-auf-ottode-mindestbestellwert-29eur-bei-otto-als-verkaufer-gultig-bis-06012027-2898960",
+  "https://www.dealabs.com/bons-plans/eau-de-toilette-yves-saint-laurent-jazz-80ml-3489979",
+  "https://www.dealabs.com/bons-plans/cles-en-pouce-3489978",
+  "https://www.dealabs.com/bons-plans/montre-connectee-gps-garmin-forerunner-570-frontaliers-suisse-3489977",
+  "https://nl.pepper.com/aanbiedingen/goedkope-vluchten-in-de-voorjaarsvakantie-alles-onder-eur100-retour-non-stop-met-ryanair-en-wizz-air-433066",
+  "https://www.hotukdeals.com/deals/walker-soft-close-close-coupled-toilet-dual-flush-4-6ltr-5070046"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797771918.0594208,
-  "ebay": 1797772954.8407323
+  "geizhals": 1797773878.4760218,
+  "ebay": 1797773878.4760218
  },
  "ebay_seen": {
   "187110721591": 139.1,
