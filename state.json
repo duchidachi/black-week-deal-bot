@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/nintendo-eshop-zumba-burn-it-up-fur-nintendo-switch-bis-zu-4-spieler-30-kurse-zaf-1225eur-2861333",
   "https://www.mydealz.de/deals/gratis-pixi-buch-von-carlsen-das-ratsel-von-rhein-ross-und-rose-buch-fur-kinder-oder-zum-vorlesen-kostenlos-2732509",
   "https://www.dealabs.com/bons-plans/cd-electric-callboy-tekkno-tour-edition-15-titres-dont-5-bonus-live-3489451",
   "https://www.dealabs.com/bons-plans/volant-fanatec-formula-v3-3489448",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/sony-playstation-5-dualsense-controller-schwarzweiss-bestpreis-2898707",
   "https://nl.pepper.com/aanbiedingen/nilfisk-core-150-bar-hogedrukreiniger-met-powercontrol-schuimspuit-2000-w-433019",
   "https://nl.pepper.com/aanbiedingen/oral-b-io3-elektrische-tandenborstel-geschenkset-433032",
-  "https://www.mydealz.de/deals/apple-airpods-pro-3-black-week-angebot-bestpreis-2898710"
+  "https://www.mydealz.de/deals/apple-airpods-pro-3-black-week-angebot-bestpreis-2898710",
+  "https://www.mydealz.de/deals/strauss-hybrid-funktionshose-estrail-in-verschiedenen-farbkombis-gr-46-bis-58-2898711"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797730472.6086078,
-  "ebay": 1797730472.6086078
+  "ebay": 1797731527.986579
  },
  "ebay_seen": {
   "187110721591": 139.1,
