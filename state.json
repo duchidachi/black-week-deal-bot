@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/robot-patissier-1000w-khc30050gy-kenwood-3489914",
-  "https://www.dealabs.com/bons-plans/box-internet-livebox-classic-fibre-orange-engagement-12-mois-2-gbits-wi-fi-7-tv-a-2999-eurmois-49-eur-offerts-odr-150-eur-3489913",
-  "https://www.dealabs.com/bons-plans/lunettes-ekoi-vision-photochromique-cat1-3-3489912",
-  "https://www.dealabs.com/bons-plans/chatgpt-plus-1-mois-dabonnement-gratuit-3489911",
-  "https://www.chollometro.com/ofertas/x-3-el-almendro-turron-donettes-dulce-navideno-sabor-chocolate-ideal-para-regalo-o-cestas-de-navidad-x-3-de-150-gramos-2124253",
-  "https://www.chollometro.com/ofertas/ravensburger-puzzle-500-piezas-camaleon-49-x-36-cm-2124252",
-  "https://www.chollometro.com/ofertas/hisense-arcon-congelador-libre-inst-141l-conv-inverter-2124251",
-  "https://www.chollometro.com/ofertas/pack-juego-de-mesa-throw-throw-burrito-2-expansiones-exploding-kittens-edicion-en-espanol-2-6-jugadores-2124250",
-  "https://www.chollometro.com/ofertas/motorola-moto-buds-2-plus-silhouette-tws-anc-bluetooth-60-38h-ip54-auriculares-inalambricos-2124249",
   "https://www.chollometro.com/ofertas/x-3-de-el-almendro-turron-praline-pistacho-x-3-de-150-g-turron-de-chocolate-con-leche-con-relleno-de-pistacho-sabor-cremoso-y-equilibrado-2124247",
   "https://www.chollometro.com/ofertas/chimenea-electrica-orbegozo-cm-9030-1800-w-con-termostato-2124243",
   "https://www.chollometro.com/ofertas/walther-design-marco-de-fotos-haya-20-x-30-cm-stockholm-marco-de-madera-ea030p-2124242",
@@ -1558,7 +1549,16 @@
   "https://www.dealabs.com/bons-plans/la-fusee-de-tintin-21367-lego-ideas-3490246",
   "https://www.dealabs.com/bons-plans/soundcore-casque-space-one-pro-danker-reconditionne-remis-a-neuf-3490245",
   "https://www.dealabs.com/bons-plans/estee-lauder-sensuous-eau-de-parfum-spray-parfum-pour-femme-aux-notes-de-bois-de-santal-miel-et-mandarine-50ml-3490244",
-  "https://www.hotukdeals.com/deals/adidas-essentials-climacool-cushioned-quarter-socks-3-pairs-2-35-45-55-65-8-85-10-5070342"
+  "https://www.hotukdeals.com/deals/adidas-essentials-climacool-cushioned-quarter-socks-3-pairs-2-35-45-55-65-8-85-10-5070342",
+  "https://www.mydealz.de/deals/chio-dip-hot-salsa-200ml-prime-spar-abo-143eur-durch-5-rabatt-ab-4-artikeln-2896997",
+  "https://www.preisjaeger.at/gutschein/mediamarkt-gratis-paketversand-im-onlineshop-zb-peaq-pmo-34-zoll-curved-gaming-monitor-uwqhd-1-ms-300-cdm2-180-hz-fur-209eur-374672",
+  "https://www.dealabs.com/bons-plans/gta-vi-3490251",
+  "https://www.dealabs.com/bons-plans/nintendo-switch-2-console-avec-batterie-remplacable-2026-3490250",
+  "https://www.dealabs.com/bons-plans/blender-portable-sans-fil-ninja-blast-530-ml-noir-3490249",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-kids-essential-denim-laptop-sling-bag-bolso-de-mano-2124844",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-brand-love-rwb-graphic-tee-mw0mw44875-2124843",
+  "https://www.chollometro.com/ofertas/cable-viture-usb-c-to-magnetic-connector-cable-120cm-20w-2124842",
+  "https://www.hotukdeals.com/deals/6-x-amazon-soft-toilet-tissue-2-ply-9-rolls-1-pack-of-9-200-sheets-per-roll-54-rolls-in-total-via-amazon-haul-5070343"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797803090.318614,
-  "ebay": 1797804010.9705398
+  "geizhals": 1797804931.2385466,
+  "ebay": 1797804931.2385466
  },
  "ebay_seen": {
   "187110721591": 139.1,
