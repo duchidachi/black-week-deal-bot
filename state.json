@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/krijg-tot-eur-100-welkomstbonus-bij-asn-bankrekening-433006",
-  "https://nl.pepper.com/aanbiedingen/kenwood-khc40050bk-smart-touch-keukenmachine-voor-eur229-na-cashback-at-expert-432875",
-  "https://nl.pepper.com/aanbiedingen/33-korting-op-lindt-chocolade-bij-3-stuks-21-gratis-oa-lindor-1-kg-at-bol-432871",
   "https://nl.pepper.com/aanbiedingen/haal-gratis-cosmic-dealer-chocolate-op-in-de-winkel-holland-barrett-432974",
   "https://www.hotukdeals.com/deals/tower-electric-knife-with-fork-storage-case-black-5069402",
   "https://www.hotukdeals.com/deals/marvel-maximum-collection-pc-steam-5069401",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/16pcs-giant-black-gutter-hooks-for-outdoor-hanging-christmas-string-lights-rope-lights-decorations-5069796",
   "https://nl.pepper.com/aanbiedingen/nikon-z-6ii-fullframe-245-mp-4k-60fps-14fps-5-assige-beeldstabilisatie-433043",
   "https://www.hotukdeals.com/deals/mulholland-drive-2001-4k-uhd-blu-ray-5069800",
-  "https://www.hotukdeals.com/deals/escape-from-new-york-1981-4k-uhd-blu-ray-5069799"
+  "https://www.hotukdeals.com/deals/escape-from-new-york-1981-4k-uhd-blu-ray-5069799",
+  "https://www.mydealz.de/deals/meister-schraubstock-5144500-drehbar-125mm-backenbreite-spannweite-125mm-prime-2898748",
+  "https://www.dealabs.com/bons-plans/star-wars-knights-of-the-old-republic-1-et-2-et-18-autres-jeux-tiers-gratuits-sur-epic-games-store-android-etou-ios-3489763",
+  "https://www.dealabs.com/bons-plans/le-donjon-de-naheulbeuk-lamulette-du-desordre-chicken-edition-sur-nintendo-switch-dematerialise-3489762"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797748261.9171138,
-  "ebay": 1797748261.9171138
+  "ebay": 1797749314.8378327
  },
  "ebay_seen": {
   "187110721591": 139.1,
