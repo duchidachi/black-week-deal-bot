@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/direktfluge-nach-london-uk-ab-hahn-42eur-berlin-hamburg-koln-nurnberg-karlsruhe-memmingen-uvm-50-65eur-inkl-ruckflug-apr-2899571",
-  "https://www.preisjaeger.at/deals/abfalleimer-theodor-50-liter-bei-mobelix-reduziert-374727",
-  "https://www.dealabs.com/bons-plans/jusqua-10eur-offert-en-bon-dachat-sur-les-fromages-en-libre-service-3490605",
-  "https://www.dealabs.com/bons-plans/rise-of-the-tomb-raider-20e-anniversaire-sur-ps4-dematerialise-3490613",
-  "https://www.dealabs.com/bons-plans/casquette-homme-under-armour-mens-driver-30-taille-ml-3490612",
-  "https://www.dealabs.com/bons-plans/battlefield-6-edition-standard-xbox-series-x-3490611",
-  "https://www.dealabs.com/bons-plans/lattafa-ameer-al-oudh-intense-oud-3490610",
-  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-sur-ps5-gta-6-pack-vintage-a-6372eur-dematerialise-3490609",
-  "https://www.chollometro.com/ofertas/daybreak-2125717",
-  "https://www.chollometro.com/ofertas/freidora-de-aire-i-master-series-3-grand-view-haf3afw-011-negro-capacidad-maxima-7l-rango-de-temperatura-60-200-1600-w-2125716",
-  "https://www.chollometro.com/ofertas/geistesblitz-game-2125715",
-  "https://www.chollometro.com/ofertas/bongamo-vital-retinol-body-cream-200-ml-crema-corporal-antiedad-con-retinol-y-niacinamida-2125714",
-  "https://www.chollometro.com/ofertas/aventureros-al-tren-aurora-boreal-2125711",
-  "https://www.chollometro.com/ofertas/3x-ariel-detergente-lavadora-liquido-40-lavados-jabon-extra-poder-quitamanchas-limpieza-profunda-924eur-unidad-2125709",
-  "https://www.chollometro.com/ofertas/wilson-pro-overgrip-paquete-de-60-lisos-2125720",
   "https://www.chollometro.com/ofertas/iphone-air-de-1tb-con-un-42-de-descuento-2125707",
   "https://nl.pepper.com/aanbiedingen/hoto-autocare-4-in-1-autostofzuiger-luchtblazer-135w-hoe0020gl-433191",
   "https://www.hotukdeals.com/deals/razer-basilisk-v3-wired-customisable-gaming-mouse-101-buttons-5070845",
@@ -1558,7 +1543,22 @@
   "https://www.mydealz.de/deals/prime-schneider-k15-kugelschreiber-50-stuck-schwarz-2899845",
   "https://www.mydealz.de/deals/silent-hill-townfall-playstation-5-fur-3999eur-psn-2864660",
   "https://www.dealabs.com/bons-plans/star-wars-jedi-edition-pack-cross-gen-ps5-3490946",
-  "https://www.hotukdeals.com/deals/einhell-folding-hand-truck-90kg-load-capacity-5071232"
+  "https://www.hotukdeals.com/deals/einhell-folding-hand-truck-90kg-load-capacity-5071232",
+  "https://www.mydealz.de/deals/mcdonalds-adventskalender-250-gratis-punkte-2899851",
+  "https://www.mydealz.de/deals/huawei-angebote-huawei-matepad-air-mit-dt-tastatur-fur-399eur-huawei-matepad-pro-max-mit-dt-tastatur-699eur-inkl-versand-2899642",
+  "https://www.mydealz.de/deals/silent-hill-2-deluxe-edition-silent-hill-f-deluxe-edition-2479-eur-playstation-store-2639-eur-xbox-store-microsoft-store-2899850",
+  "https://www.mydealz.de/deals/cblabdoo-hp-omen-45-l-64gb-rtx-5090-509931-2899849",
+  "https://www.mydealz.de/deals/terminator-resistance-enhanced-ps5-1124eur-od-terminator-resistance-ps4-999eur-digital-usk16-reef-entertainment-at-ps-store-2854601",
+  "https://www.mydealz.de/deals/lidl-gratis-marmelade-konfiture-ab-10eur-mew-2899848",
+  "https://www.mydealz.de/deals/lidl-adventskalender-gratis-artikel-ab-10eur-enkaufswert-zb-marmalade-2899847",
+  "https://www.mydealz.de/deals/assassins-creed-valhalla-1049eur-complete-edition-2049eur-ps4-ps5-playstation-5-psn-store-2899846",
+  "https://www.dealabs.com/bons-plans/pass-free-l-300-go-et-200go-3490949",
+  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-plusieurs-coloris-3490948",
+  "https://www.dealabs.com/bons-plans/lego-harry-potter-collection-ps5-3490947",
+  "https://www.chollometro.com/ofertas/haribo-starmix-1-kg-2126346",
+  "https://www.chollometro.com/ofertas/tech-deck-pack-2-figuras-de-juguete-sk8-crew-y-2-finger-skate-o-fingerboard-2126345",
+  "https://nl.pepper.com/aanbiedingen/jumbo-hollandse-garnalen-11-gratis-433267",
+  "https://www.hotukdeals.com/deals/arcade-park-islands-rides-minigames-pcsteam-5071233"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797893129.1016436,
-  "ebay": 1797893129.1016436
+  "ebay": 1797894192.413188
  },
  "ebay_seen": {
   "187110721591": 139.1,
