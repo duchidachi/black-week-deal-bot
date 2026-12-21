@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/humble-choice-annual-membership-discounted-offer-with-code-5070077",
-  "https://www.hotukdeals.com/deals/deadsplash-meta-quest-arcade-wave-shooter-80-off-5070076",
   "https://www.hotukdeals.com/deals/airfix-143-scale-mclaren-675lt-starter-set-5070075",
   "https://www.hotukdeals.com/deals/walk-in-35m2-plastic-growhouse-free-cc-5070074",
   "https://www.hotukdeals.com/deals/arc-raiders-xbox-series-xs-pc-uk-eu-uk-5070073",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-sur-ps5-dematerialise-699eur-sur-ps4-3490348",
   "https://www.dealabs.com/bons-plans/manette-microsoft-xbox-edition-forza-horizon-6-3490347",
   "https://www.hotukdeals.com/deals/up-to-50-off-ikea-sale-786-items-extra-10-off-in-store-members-eg-malm-dressing-table-ps59-ps5310-teodores-chair-black-ps20-ps18-5070495",
-  "https://www.dealabs.com/bons-plans/final-fantasy-vii-remake-intergrade-a-999eur-final-fantasy-vii-rebirth-edition-numerique-deluxe-a-1199eur-sur-ps5-dematerialise-3490351"
+  "https://www.dealabs.com/bons-plans/final-fantasy-vii-remake-intergrade-a-999eur-final-fantasy-vii-rebirth-edition-numerique-deluxe-a-1199eur-sur-ps5-dematerialise-3490351",
+  "https://www.mydealz.de/deals/congstar-allnet-flat-m-125gb-fur-15eur-mtl-2899273",
+  "https://www.dealabs.com/bons-plans/sound-meter-decibel-meter-gratuit-sur-android-dematerialise-play-store-3490352"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797827741.3227334,
-  "ebay": 1797827741.3227334
+  "ebay": 1797828794.8680434
  },
  "ebay_seen": {
   "187110721591": 139.1,
