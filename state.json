@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/new-york-yankees-black-cap-5070052",
   "https://www.hotukdeals.com/deals/lindt-lindor-milk-chocolate-truffles-box-500-g-5070049",
   "https://www.dealabs.com/bons-plans/lenovo-pack-idea-tab-11-128-go-gris-lunaire-stylet-coque-de-protection-avec-clavier-3489991",
   "https://www.dealabs.com/bons-plans/analog-m4-watch-face-gratuit-sur-android-dematerialise-play-store-3489989",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/pny-256gb-pro-elite-prime-c10-u3-v30-a2-microsdxc-flash-memory-card-5070454",
   "https://www.hotukdeals.com/deals/titan-ttb653sds-59kg-electric-sds-plus-drill-230-240v-2-yr-guarantee-w-code-free-cc-5070453",
   "https://www.hotukdeals.com/deals/lost-ember-wolf-pack-edition-ps5-5070452",
-  "https://www.hotukdeals.com/deals/wolfang-compressed-air-duster-110000-rpm-super-power-cordless-air-duster-3-gear-adjustable-mini-blower-with-fast-charging-5070451"
+  "https://www.hotukdeals.com/deals/wolfang-compressed-air-duster-110000-rpm-super-power-cordless-air-duster-3-gear-adjustable-mini-blower-with-fast-charging-5070451",
+  "https://www.hotukdeals.com/deals/titan-auto-reel-hose-11mm-x-25m-5-year-guarantee-w-code-free-cc0-5070455"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797814150.3124099,
-  "ebay": 1797815087.9167762
+  "geizhals": 1797816011.3291516,
+  "ebay": 1797816011.3291516
  },
  "ebay_seen": {
   "187110721591": 139.1,
