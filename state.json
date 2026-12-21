@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T04:36:46+00:00"
+   "checked": "2026-12-21T05:09:43+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T04:36:33+00:00"
+   "checked": "2026-12-21T05:08:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T04:36:13+00:00"
+   "checked": "2026-12-21T05:10:09+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T04:36:00+00:00"
+   "checked": "2026-12-21T05:10:23+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T04:37:34+00:00"
+   "checked": "2026-12-21T05:09:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T04:37:03+00:00"
+   "checked": "2026-12-21T05:09:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T04:37:15+00:00"
+   "checked": "2026-12-21T05:09:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/old-spice-captain-deostick-deo-3x-50-ml-ohne-vsk-mitprime-2898991",
-  "https://www.mydealz.de/deals/creality-cr-petg-filament-weiss-1-kg-175-mm-fur-783-eur-inkl-versand-schon-ab-1-rolle-ebay-neumix-2898990",
-  "https://www.dealabs.com/bons-plans/manette-gears-of-war-e-day-3490017",
-  "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016",
-  "https://www.dealabs.com/bons-plans/polaire-de-randonnee-montagne-mh500-quechua-tailles-s-a-3xl-3490013",
-  "https://www.dealabs.com/bons-plans/batman-collection-arkham-sur-xbox-one-series-xs-dematerialise-3490010",
   "https://www.chollometro.com/ofertas/1-a-2-meses-gratis-de-apple-fitness-2124441",
   "https://www.chollometro.com/ofertas/champu-para-mascotas-repelente-psh-stop-bites-shampoo-1l-2124440",
   "https://www.hotukdeals.com/deals/mco-winter-sale-up-to-50-off-clothing-more-free-express-delivery-5070080",
@@ -1558,7 +1552,13 @@
   "https://www.mydealz.de/deals/20-fach-punkte-auf-zalando-geschenkgutscheine-2899274",
   "https://www.mydealz.de/deals/kaufland-card-fol-epi-franzosischer-schnittkase-in-verschiedenen-sorten-100-150g-fur-139eur-2899276",
   "https://www.mydealz.de/deals/mcdonalds-adventskalender-gratis-grimace-kugel-2899269",
-  "https://www.dealabs.com/bons-plans/cadran-montre-connectee-pixel-instinct-3-watch-face-gratuit-sur-android-dematerialise-play-store-3490353"
+  "https://www.dealabs.com/bons-plans/cadran-montre-connectee-pixel-instinct-3-watch-face-gratuit-sur-android-dematerialise-play-store-3490353",
+  "https://www.mydealz.de/deals/rewe-knoppers-milch-haselnuss-schnitte-oder-nussriegel-200g-745eurkg-fur-149eur-ohne-app-2899279",
+  "https://www.mydealz.de/deals/baldurs-gate-3-psn-store-2899278",
+  "https://www.mydealz.de/deals/psn-store-hellblade-ii-senuas-saga-ps5-fur-1249-eur-neuer-bestpreis-2899277",
+  "https://www.dealabs.com/bons-plans/carte-graphique-asus-proart-geforce-rtx-5080-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4-3490355",
+  "https://www.dealabs.com/bons-plans/40-sur-la-deuxieme-chemise-3490354",
+  "https://www.hotukdeals.com/deals/dyson-ball-animal-origin-nickelsilver-refurbished-wcode-5070497"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797827741.3227334,
-  "ebay": 1797828794.8680434
+  "geizhals": 1797829716.132526,
+  "ebay": 1797829716.132526
  },
  "ebay_seen": {
   "187110721591": 139.1,
