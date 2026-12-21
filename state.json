@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gr-128140152176-adidas-kinder-trikot-tiro-24-2899384",
-  "https://www.mydealz.de/deals/bad-honningen-15-2-std-kristall-rheinpark-therme-fur-14720-eur-statt-21970-eur-inkl-briefversand-2899385",
-  "https://www.preisjaeger.at/deals/samsung-oled-tv-s95h-77-zoll-195-cm-fur-279900-eur-bei-electronic4you-374677",
-  "https://www.preisjaeger.at/deals/lidl-plus-kiwi-gold-374683",
-  "https://www.preisjaeger.at/deals/lidl-plus-red-bull-editions-je-089-ab-4-st-374682",
-  "https://www.dealabs.com/bons-plans/montre-connectee-cmf-by-nothing-watch-pro-2-amoled-132-gps-appels-bluetooth-ip68-jusqua-11-jours-dautonomie-3490437",
-  "https://www.dealabs.com/bons-plans/lot-de-2-jeux-de-societe-trio-remise-visible-au-moment-du-paiement-3490436",
-  "https://www.dealabs.com/bons-plans/mandragora-whispers-of-the-witch-tree-dematerialise-sur-ps5-3490435",
-  "https://www.chollometro.com/ofertas/mattel-masters-del-universo-batalla-de-castle-grayskull-set-construccion-867-piezas16-figuras-coleccionistas-adultos-13-anos-jmb32-2125314",
-  "https://nl.pepper.com/aanbiedingen/thunderobot-cf25f300l-245-320hz-1080p-fast-ips-1ms-gratis-desktop-leeslamp-433123",
-  "https://nl.pepper.com/aanbiedingen/gratis-tas-bij-ns-stations-433121",
-  "https://nl.pepper.com/aanbiedingen/lg-55qned82a3b-4k-smart-tv-2025-433122",
-  "https://nl.pepper.com/aanbiedingen/bedrade-tado-starterskit-2-radiator-knoppen-433100",
   "https://www.hotukdeals.com/deals/mars-ice-cream-bars-4-x-495-ml-bounty-ice-cream-bars-4-x-501ml-snickers-white-ice-cream-bars-4x408g-clubcard-price-5070605",
   "https://www.hotukdeals.com/deals/breville-halo-steam-air-fryer-7l-digital-air-fryer-with-steamfry-voucher-savings-ps1216-5070604",
   "https://www.hotukdeals.com/deals/levis-mens-mini-crossbody-solid-red-batwing-crossbody-5070603",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/remy-martin-vsop-cognac-75cl-5070980",
   "https://www.hotukdeals.com/deals/orico-8-in-1-usb-c-hub-docking-station-with-dual-hdmi-4k-60hz-pd100w-5070979",
   "https://www.hotukdeals.com/deals/canderel-granular-sweetener-75g-amazon-fresh-selected-locations-5070978",
-  "https://www.hotukdeals.com/deals/vax-spotwash-home-pet-design-spot-cleaner-5070977"
+  "https://www.hotukdeals.com/deals/vax-spotwash-home-pet-design-spot-cleaner-5070977",
+  "https://www.mydealz.de/deals/moet-chandon-champagner-imperial-brut-075l-2899677",
+  "https://www.mydealz.de/deals/68138eur-eff-hisense-75-e8s-mini-led-qled-fernseher-180-dimmingzonen-144hz-400-600cdm2-3-cashback-2899676",
+  "https://www.mydealz.de/deals/mattel-games-uno-kartenspiel-mit-112-karten-in-hochwertiger-metallbox-exklusive-sammlerdose-gesellschaftsspiel-prime-2899675",
+  "https://www.dealabs.com/bons-plans/sejour-a-agadir-5j4n-pour-2-oclub-les-dunes-dor-4-tout-inclus-diner-spectacle-transferts-ar-sans-vols-2965eurp-2027-3490725",
+  "https://www.chollometro.com/ofertas/caseta-natura-perro-m-75x43x48cm-2125911",
+  "https://www.hotukdeals.com/deals/anker-usb-c-cable-240w-type-c-fast-charging-flow-cord-1pack-black-09m-5070989",
+  "https://www.hotukdeals.com/deals/exceptional-by-asda-vintage-cheddar-primitivo-wine-and-rye-wheat-crackers-5070988",
+  "https://www.hotukdeals.com/deals/ktc-pure-butter-ghee-500g-amazon-fresh-selected-locations-5070987",
+  "https://www.hotukdeals.com/deals/tefal-ingenio-mega-ey866hg1-air-fryer-dark-grey-5070986",
+  "https://www.hotukdeals.com/deals/zara-men-special-prices-up-to-40-off-hoodies-jeans-jackets-boots-eg-hoodie-ps2759-jeans-ps2399-5070985",
+  "https://www.hotukdeals.com/deals/babyliss-shimmer-hair-straighteners-5070984",
+  "https://www.hotukdeals.com/deals/hetty-het160-cylinder-vacuum-cleaner-5070983",
+  "https://www.hotukdeals.com/deals/three-flavours-cornetto-trilogy-shaun-of-the-dead-hot-fuzz-the-worlds-end-4k-ultra-hd-blu-ray-5070982"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797867263.6126559,
-  "ebay": 1797867263.6126559
+  "ebay": 1797868305.1041706
  },
  "ebay_seen": {
   "187110721591": 139.1,
