@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/vw-t7-multivan-goal-lang-tdi-dsg-mit-150-ps-7-sitzer-800eur-lieferung-ahk-navi-acc-ruckfahrkamera-5-j-garantie-dt-neuwagen-2899545",
-  "https://www.mydealz.de/deals/mazda-6e-ev-takumi-neues-modell258-ps78-kwh-auch-homura-6j-garantie-pano-navi-el-sitze-360-hud-uvm-dt-neuwagenforderfahig-2871585",
-  "https://www.chollometro.com/ofertas/bulova-sutton-automatico-2125638",
-  "https://www.chollometro.com/ofertas/samsung-funda-para-galaxy-s24-diseno-delgado-color-marron-original-2125636",
-  "https://www.chollometro.com/ofertas/display-coleccionables-molang-2125635",
   "https://www.chollometro.com/ofertas/bodi-de-bebe-gratis-en-zeeman-para-embarazadas-y-recien-nacidos-cupon-por-email-recogida-en-tienda-2125634",
   "https://www.chollometro.com/ofertas/paleta-curada-duroc-35kg-40kg-jamones-pinante-elaboracion-artesanal-2125633",
   "https://www.chollometro.com/ofertas/melissa-16330109-classico-microondas-horno-microondas-diseno-retro-carcasa-metalica-2125632",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/kipling-bandolera-ameera-azul-marino-2126254",
   "https://nl.pepper.com/aanbiedingen/immortals-fenyx-rising-399eur-gold-edition-599eur-pc-playstation-nintendo-switch-xbox-steam-epic-games-ubisoft-352eur-433257",
   "https://www.hotukdeals.com/deals/red-bull-energy-drink-sugar-free-250-ml-x8-5071199",
-  "https://www.hotukdeals.com/deals/hotop-graduation-crochet-flower-bouquet-5071198"
+  "https://www.hotukdeals.com/deals/hotop-graduation-crochet-flower-bouquet-5071198",
+  "https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047",
+  "https://www.dealabs.com/bons-plans/iniu-chargeur-de-voiture-145w-4-ports-pd-usb-c-retractable-3490917",
+  "https://www.chollometro.com/ofertas/nike-charge-espinilleras-ninos-soccer-shin-guards-2126263",
+  "https://www.hotukdeals.com/deals/titan-ttb903tch-500w-electric-tile-cutter-240v-5071201",
+  "https://www.hotukdeals.com/deals/ball-engineer-hydrocarbon-watch-40mm-swiss-automatic-cosc-ps50-loyalty-credit-5071200"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797887170.9229317,
-  "ebay": 1797887170.9229317
+  "ebay": 1797888226.052475
  },
  "ebay_seen": {
   "187110721591": 139.1,
