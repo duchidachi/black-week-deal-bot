@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/anker-soundcore-liberty-5-neuer-bestpreis-374676",
-  "https://www.dealabs.com/bons-plans/pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975",
-  "https://www.dealabs.com/bons-plans/15eur-offerts-valable-sur-toutes-les-courses-entre-le-8-decembre-le-31-janvier-sous-conditions-3489973",
-  "https://www.chollometro.com/ofertas/guess-reloj-de-pulsera-para-hombre-42-mm-correa-negra-esfera-de-metal-y-caja-plateada-2124384",
   "https://www.chollometro.com/ofertas/kit-de-ramo-botanico-rosa-amarilla-530-piezas-de-bloques-2124383",
   "https://www.chollometro.com/ofertas/saucony-guide-19-mujer-desde-6990-eur-varios-colores-2124382",
   "https://www.hotukdeals.com/deals/quality-street-assorted-chocolates-toffees-tub-550g-5070042",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/battlefield-6-ps5-xbox-series-x-free-cc-only-5070426",
   "https://www.hotukdeals.com/deals/ps4ps5-prince-of-persia-the-lost-crown-complete-edition-pegi-16-5070425",
   "https://www.hotukdeals.com/deals/free-ps380-costa-coffee-egift-lebara-customers-only-5000-available-advent-calendar-at-lebara-rewards-5070424",
-  "https://www.hotukdeals.com/deals/kootion-64gb-micro-sd-uhs-i-card-2pack-5070423"
+  "https://www.hotukdeals.com/deals/kootion-64gb-micro-sd-uhs-i-card-2pack-5070423",
+  "https://www.dealabs.com/bons-plans/days-gone-remastered-sur-ps5-dematerialise-3490301",
+  "https://www.dealabs.com/bons-plans/bioshock-legacy-collection-sur-ps5ps5-dematerialise-3490300",
+  "https://www.dealabs.com/bons-plans/emma-oreiller-original-adapt-memoire-de-forme-taille-70x40-cm-3490299",
+  "https://www.hotukdeals.com/deals/free-3-day-gym-pass-w-code-excludes-selected-gyms-5070427"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797812308.686843,
-  "ebay": 1797812308.686843
+  "ebay": 1797813229.8504088
  },
  "ebay_seen": {
   "187110721591": 139.1,
