@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/kabeldirekt-lan-ethernet-extension-cable-10gbps-10m-5070766",
-  "https://www.hotukdeals.com/deals/richmond-12-thick-pork-sausages-frozen-58p-in-store-at-co-op-heaton-moor-5070765",
-  "https://www.hotukdeals.com/deals/garnier-vitamin-c-brightening-over-make-up-uv-mist-spf50-75ml-ps570-ss-5070764",
-  "https://www.hotukdeals.com/deals/the-best-christmas-christmassy-games-festive-dlc-on-ps4ps5-ranked-by-metacritic-score-uk-store-links-5070763",
-  "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-ultra-5-325-16-gb-512-gb-windows-11-home-bestpreis-2899523",
-  "https://www.mydealz.de/deals/flip-7-voll-fies-prime-2895112",
-  "https://www.mydealz.de/deals/edding-750-glanzlackmarker-3er-set-metallic-weiss-gold-silber-rundspitze-2-4-mm-wasserfest-stark-deckend-prime-2899522",
-  "https://www.mydealz.de/deals/polar-h9-herzfrequenzsensor-ant-plusbluetooth-wasserdichter-hr-monitor-mit-weichem-brustgurt-rennrad-gravel-laufen-sport-2899521",
-  "https://www.mydealz.de/deals/mattel-games-uno-spin-kartenspiel-jgr00-inkl-drehscheibe-2-10-spieler-ab-7-jahren-prime-2899520",
   "https://www.mydealz.de/deals/lachsseite-fur-1299eurkg-bei-lidl-2899519",
   "https://www.chollometro.com/ofertas/caravan-fragancias-pack-de-6x-perfume-caravan-hombre-no11-150ml-2125578",
   "https://www.chollometro.com/ofertas/harry-potter-campeones-de-quidditch-deluxe-edition-para-ps5-en-formato-fisico-2125576",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/venum-guantes-de-boxeo-elite-2126196",
   "https://www.chollometro.com/ofertas/moss-stone-juego-de-6-accesorios-de-bano-2126195",
   "https://www.chollometro.com/ofertas/nintendo-switch-2-final-fantasy-vii-remake-integrade-game-key-card-2126194",
-  "https://www.hotukdeals.com/deals/maynards-bassetts-allsorts-liquorice-sweets-gift-box-350-g-5071182"
+  "https://www.hotukdeals.com/deals/maynards-bassetts-allsorts-liquorice-sweets-gift-box-350-g-5071182",
+  "https://www.mydealz.de/deals/psn-quake-i-ii-bundle-ps5-2899789",
+  "https://www.dealabs.com/bons-plans/montre-casio-g-shock-gm-2100b-3aer-bracelet-resine-etanche-20-bar-pile-3-ans-3490882",
+  "https://www.dealabs.com/bons-plans/metal-hellsinger-sur-pc-steam-dematerialise-3490881",
+  "https://www.dealabs.com/bons-plans/montre-casio-edifice-ecb-2000d-1aef-bluetooth-solaire-chrono-11000-s-acier-10-atm-3490880",
+  "https://www.dealabs.com/bons-plans/mafia-definitive-edition-sur-ps5-ps4-dematerialise-3490879",
+  "https://www.dealabs.com/bons-plans/casque-moto-jet-agv-eteres-sirolo-e2206-taille-xl-ou-2xl-via-remise-au-panier-3490878",
+  "https://www.chollometro.com/ofertas/bizak-nano-art-kit-creativo-mix-playbset-diy-completo-para-crear-decorar-figuras-incluye-slimes-nano-cinta-bombas-y-accesorios-esenciales-2126204",
+  "https://www.chollometro.com/ofertas/fisura-reloj-de-cuco-degradado-menta-y-rosa-reloj-de-pared-original-con-lista-de-nacimiento-56eur-2126203",
+  "https://www.chollometro.com/ofertas/alfombra-capslpad-redonda-marron-suave-120-cm-para-salon-pelo-largo-2126202"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797883196.6598673,
-  "ebay": 1797883196.6598673
+  "ebay": 1797884241.054187
  },
  "ebay_seen": {
   "187110721591": 139.1,
