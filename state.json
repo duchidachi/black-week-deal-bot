@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T20:00:50+00:00"
+   "checked": "2026-12-21T20:34:55+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T20:01:34+00:00"
+   "checked": "2026-12-21T20:35:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T20:00:39+00:00"
+   "checked": "2026-12-21T20:33:48+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T20:01:50+00:00"
+   "checked": "2026-12-21T20:33:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T20:01:05+00:00"
+   "checked": "2026-12-21T20:34:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T20:01:21+00:00"
+   "checked": "2026-12-21T20:34:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T20:00:09+00:00"
+   "checked": "2026-12-21T20:34:07+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/dreo-23db-ventilateur-sur-pied-silencieux-polyfan-502-3490571",
-  "https://www.dealabs.com/bons-plans/vols-rome-los-angeles-aer-lingus-3490570",
-  "https://www.dealabs.com/bons-plans/armour-42-42-sur-5-etoiles-170-under-armour-homme-challenger-tracksuit-3490569",
-  "https://www.dealabs.com/bons-plans/ecran-pc-incurve-34-msi-mag-341cqp-qd-oled-uwqhd-3440x1440-175-hz-003-ms-3490568",
-  "https://www.dealabs.com/bons-plans/jeu-ps5-elden-ring-shadow-of-the-erdtree-edition-jeu-de-base-extension-dlc-version-francaise-3490567",
-  "https://nl.pepper.com/aanbiedingen/lego-75439-star-wars-darth-vader-buste-433178",
-  "https://nl.pepper.com/aanbiedingen/eastpak-schoudertas-grijs-115-l-433179",
-  "https://www.hotukdeals.com/deals/zildjian-alchem-e-perfect-tune-headphones-midnight-zxhp0022-ps149-delivered-5070779",
   "https://www.hotukdeals.com/deals/any-4-for-ps5-on-selected-frozen-food-birds-eye-goodfellas-mccain-chicago-town-5070783",
   "https://www.hotukdeals.com/deals/car-key-faraday-pouch-2-pack-anti-theft-key-pouch-rfid-blocker-by-mh-direct-fba-5070782",
   "https://www.hotukdeals.com/deals/hot-wheels-snake-spiral-attack-track-set-164-scale-vehicle-5070781",
@@ -1558,7 +1550,15 @@
   "https://www.mydealz.de/deals/netto-neueroffnung-neubiberg-bahn-gutschein-10fach-payback-10-rabatt-2899793",
   "https://www.dealabs.com/bons-plans/montre-citizen-promaster-sky-ca4664-60w-chronographe-eco-drive-solaire-verre-saphir-40-mm-etanche-20-bar-3490886",
   "https://www.dealabs.com/bons-plans/ryobi-elagueuse-sur-perche-sans-fil-18v-one-3490885",
-  "https://www.chollometro.com/ofertas/eduman-kit-de-excavacion-de-gemas-12-piedras-2126207"
+  "https://www.chollometro.com/ofertas/eduman-kit-de-excavacion-de-gemas-12-piedras-2126207",
+  "https://www.mydealz.de/deals/dreame-l10s-ultra-gen-3-saugroboter-2899794",
+  "https://www.dealabs.com/bons-plans/prime-hitbox-poste-a-souder-mig-portable-145a-4-en-1-sans-gaz-230v-3490890",
+  "https://www.dealabs.com/bons-plans/ecran-pc-24-lenovo-loq-24-10-fast-ips-200hz-fhd-300-nits-99-srgb-8-bits-natifs-freesync-premium-via-carte-fidelite-3490892",
+  "https://www.dealabs.com/bons-plans/ecran-pc-aoc-agon-pro-ag326uzd2-315-qd-oled-169-3840-x-2160-003-ms-240-hz-displayhdr-500-true-black-g-sync-hdmidisplayport-3490887",
+  "https://www.dealabs.com/bons-plans/mi-bande-pro-10-3490891",
+  "https://www.dealabs.com/bons-plans/nintendo-switch-2-nintendo-switch-sports-resort-camera-nintendo-switch-2-carte-microsd-express-samsung-256-go-3490888",
+  "https://www.hotukdeals.com/deals/yoton-mp3-player-with-bluetooth-max-64gb-hifi-clip-tf-card-required-black-or-green-sb-yoton-official-fba-5071188",
+  "https://www.hotukdeals.com/deals/4l-large-drinks-dispenser-fruit-infusing-water-dispenser-container-with-tap-5071187"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797883196.6598673,
-  "ebay": 1797884241.054187
+  "geizhals": 1797885178.1485696,
+  "ebay": 1797885178.1485696
  },
  "ebay_seen": {
   "187110721591": 139.1,
