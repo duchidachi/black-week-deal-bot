@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T01:51:31+00:00"
+   "checked": "2026-12-21T02:25:29+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T01:52:06+00:00"
+   "checked": "2026-12-21T02:25:13+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T01:51:16+00:00"
+   "checked": "2026-12-21T02:25:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T01:53:15+00:00"
+   "checked": "2026-12-21T02:24:17+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T01:52:55+00:00"
+   "checked": "2026-12-21T02:26:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T01:52:36+00:00"
+   "checked": "2026-12-21T02:24:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T01:52:24+00:00"
+   "checked": "2026-12-21T02:24:37+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-zapatillas-grand-court-alpha-tallas-44-45-13-46-descuento-del-10-con-codigo-2124428",
-  "https://www.chollometro.com/ofertas/jersey-relaxed-fit-jack-and-jones-mlxl-2124427",
-  "https://www.chollometro.com/ofertas/caja-para-pc-atx-asus-prime-ap303-mesh-2124426",
-  "https://www.chollometro.com/ofertas/puma-milenio-tech-suede-zapatillasunisex-adulto-2124425",
-  "https://www.chollometro.com/ofertas/revlon-professional-uniqone-champu-y-acondicionador-pelo-todo-en-uno-tratamiento-hidratante-para-el-pelo-repara-cabello-seco-y-danado-2124424",
   "https://www.chollometro.com/ofertas/xiaomi-coche-su7-ultra-2124423",
   "https://www.chollometro.com/ofertas/2-noches-en-hotel-taull-2-boi-taull-resort-pirineo-de-lerida-regimen-de-media-pension-2-desayunos2-cenas-x-persona71eur88eur95eurdicene-2124421",
   "https://www.chollometro.com/ofertas/sklz-pro-mini-mini-canasta-interior-2124420",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/ni-no-kuni-ii-revenant-kingdom-the-princes-edition-629eur-ps4-playstation-4-psn-store-2899259",
   "https://www.dealabs.com/bons-plans/chargeur-usb-a-usb-c-certifie-mfi-3490329",
   "https://www.dealabs.com/bons-plans/boite-a-clefs-3490328",
-  "https://www.hotukdeals.com/deals/ugreen-extension-lead-15m-2-way-power-strip-4-usb-ports-2990w-max-3-usb-a-1-usb-c-20w-pd-black-prime-exclusive-ugreen-ltd-fba-5070475"
+  "https://www.hotukdeals.com/deals/ugreen-extension-lead-15m-2-way-power-strip-4-usb-ports-2990w-max-3-usb-a-1-usb-c-20w-pd-black-prime-exclusive-ugreen-ltd-fba-5070475",
+  "https://www.dealabs.com/bons-plans/cable-usb-c-vers-lightning-ou-usb-c-vers-usb-c-3490331",
+  "https://www.dealabs.com/bons-plans/multiprise-3490330",
+  "https://www.hotukdeals.com/deals/tesco-limes-minimum-5-pack-clubcard-price-5070478",
+  "https://www.hotukdeals.com/deals/kraftform-kompakt-10-christmas-2025-05340004001-5070477",
+  "https://www.hotukdeals.com/deals/tesco-cauliflower-each-clubcard-price-5070476"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797817858.128575,
-  "ebay": 1797818916.9637156
+  "geizhals": 1797819840.414585,
+  "ebay": 1797819840.414585
  },
  "ebay_seen": {
   "187110721591": 139.1,
