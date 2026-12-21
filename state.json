@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T11:12:18+00:00"
+   "checked": "2026-12-21T11:43:38+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T11:11:14+00:00"
+   "checked": "2026-12-21T11:44:16+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T11:10:55+00:00"
+   "checked": "2026-12-21T11:44:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T11:10:37+00:00"
+   "checked": "2026-12-21T11:45:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T11:11:28+00:00"
+   "checked": "2026-12-21T11:44:35+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T11:11:41+00:00"
+   "checked": "2026-12-21T11:44:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T11:11:59+00:00"
+   "checked": "2026-12-21T11:43:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/wrc-8-fia-world-rally-championship-sur-nintendo-switch-dematerialise-3490295",
-  "https://www.dealabs.com/bons-plans/asus-rog-strix-oled-xg32ucwmg-4k-240-hz-fhd-480-hz-3840-x-2160-003-ms-3490294",
-  "https://www.dealabs.com/bons-plans/persona3-nintendo-switch-2-3490292",
-  "https://nl.pepper.com/kortingscode/tp-link-store-deco-wifi-7-mesh-vanaf-eur449-tot-eur150-korting-gratis-cadeau-433064",
-  "https://www.hotukdeals.com/deals/carmex-cherry-moisturising-spf15-lip-balm-pack-of-2-ps322-ss-5070407",
-  "https://www.hotukdeals.com/deals/lg-75qned70b6a-75-inch-qned-4k-ultra-hd-smart-tv-discount-at-checkout-5070406",
-  "https://www.hotukdeals.com/deals/it-takes-two-xbox-one-5070398",
-  "https://www.hotukdeals.com/deals/ninja-as101uklg-crispi-pro-7-in-1-glass-air-fryer-5069250",
-  "https://www.hotukdeals.com/deals/reolink-12mp-4k-uhd-nvr-poe-4-x-channel4-x-bulletturret-camera-kit-with-2tb-hdd-5068855",
-  "https://www.hotukdeals.com/deals/sainsburys-500g-scottish-smoked-salmon-joint-taste-the-difference-5066904",
-  "https://www.hotukdeals.com/deals/omron-m7-intelli-it-afib-upper-arm-blood-pressure-monitor-5069871",
-  "https://www.hotukdeals.com/deals/water2-pod-20-starter-kit-including-2-filters-5069822",
-  "https://www.hotukdeals.com/deals/kelloggs-corn-flakes-2-x-1kg-in-store-5069236",
-  "https://www.hotukdeals.com/deals/celestron-114lcm-computerised-reflector-telescope-5068722",
-  "https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434",
-  "https://www.hotukdeals.com/deals/costco-lg-tv-deals-5069861",
   "https://www.hotukdeals.com/vouchers/ps20-off-ps40-asda-express-on-deliveroo-5068898",
   "https://www.hotukdeals.com/deals/dreo-dr-hsh010-9-fins-oil-filled-2000w-radiator-with-led-display-5068431",
   "https://www.hotukdeals.com/deals/nivea-men-time-to-clean-it-up-skincare-gift-set-3-piece-collection-5070405",
@@ -1558,7 +1542,23 @@
   "https://www.hotukdeals.com/vouchers/free-ps35-wine-5070788",
   "https://www.hotukdeals.com/vouchers/save-20-when-you-spend-ps20-or-more-for-selected-mymcdonalds-rewards-members-via-the-mcdonalds-app-5070787",
   "https://www.hotukdeals.com/deals/mini-hash-brown-wafflesbites-450g-5070786",
-  "https://www.hotukdeals.com/deals/berghaus-mens-rg-alpha-20-waterproof-jacket-taupe-sizes-s-2xl-wcode-5070785"
+  "https://www.hotukdeals.com/deals/berghaus-mens-rg-alpha-20-waterproof-jacket-taupe-sizes-s-2xl-wcode-5070785",
+  "https://www.mydealz.de/deals/deal-titel-aliexpress-4wd-rc-auto-116-vollmetall-antriebsstrang-390er-motor-38-50-kmh-24ghz-led-drift-offroad-2899536",
+  "https://www.mydealz.de/deals/hemfjallet-boxspringbett-valevag-mittelfestnisseholm-odensvi-hellbeige-180x200-cm-2899534",
+  "https://www.dealabs.com/bons-plans/vols-rome-san-francisco-avec-aer-lingus-du-2-au-16-septembre-2027-3490575",
+  "https://www.chollometro.com/ofertas/cantabria-suances-alojamiento-en-posada-con-desayuno-opcion-a-cabarceno-adults-only-desde-27eur-fechas-hasta-marzo-2027-2125604",
+  "https://www.chollometro.com/ofertas/recopilacion-mercado-circular-ikea-armarios-pax-tocador-malm-fregaderos-y-electrodomesticos-descuentos-entre-el-35-y-el-50-7-2125602",
+  "https://www.chollometro.com/ofertas/cazadora-doble-faz-corta-biker-2125601",
+  "https://www.chollometro.com/ofertas/zapatillas-deportivas-nino-2125599",
+  "https://www.chollometro.com/ofertas/under-armour-ua-knit-track-suit-chandal-hombre-2125598",
+  "https://www.chollometro.com/ofertas/kiko-milano-everlasting-colour-precision-lip-liner-tono-505-gingerbread-2125596",
+  "https://nl.pepper.com/aanbiedingen/80s-overdrive-steam-433184",
+  "https://www.hotukdeals.com/deals/prada-paradoxe-radical-essence-eau-de-parfum-90ml-5070794",
+  "https://www.hotukdeals.com/deals/3-for-2-on-autoglym-products-mix-match-including-sale-items-over-44-lines-5070793",
+  "https://www.hotukdeals.com/deals/kopparberg-premium-cider-winter-punch-12-x-330ml-clubcard-price-5070792",
+  "https://www.hotukdeals.com/deals/vodafone-veryme-google-pixel-buds-2a-hazel-5070791",
+  "https://www.hotukdeals.com/deals/jbl-tune-310c-usb-c-wired-hi-res-in-ear-headphones-red-ps857-at-amazon-5070790",
+  "https://www.hotukdeals.com/deals/free-ps35-wine-5070788"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797851423.9855223,
-  "ebay": 1797852474.7464046
+  "geizhals": 1797853406.0848672,
+  "ebay": 1797853406.0848672
  },
  "ebay_seen": {
   "187110721591": 139.1,
