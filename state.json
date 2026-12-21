@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tesco-finest-hand-cooked-crisps-150g-various-flavours-clubcard-price-5070827",
-  "https://www.hotukdeals.com/deals/costco-unleaded-petrol-ps1379-premium-unleaded-petrol-ps1449-premium-diesel-ps1679-liverpool-5070826",
-  "https://www.hotukdeals.com/deals/revenge-of-the-tipping-point-by-malcolm-gladwell-hardback-5070825",
-  "https://www.hotukdeals.com/deals/dead-rising-4-deluxe-edition-inc-season-pass-and-the-stocking-stuffer-holiday-5070824",
-  "https://www.mydealz.de/deals/roborock-f25-gt-gen-2-nass-trockensauger-20000-pa-180-lay-flat-design-90c-selbstreinigung-heisslufttrocknung-anti-tangle-2899567",
-  "https://www.mydealz.de/deals/dc-comics-superman-green-lantern-action-figur-30-cm-amazon-prime-2856464",
-  "https://www.mydealz.de/deals/ninja-luxe-premier-kaffeemaschine-siebtrager-3-in-1-gebraucht-sehr-gut-mit-12m-garantie-2899566",
-  "https://www.mydealz.de/deals/lokal-forchheim-piasten-werksverkauf-reduzierte-lindt-weihnachtssussigkeiten-ab-8-eur-2899564",
   "https://www.preisjaeger.at/deals/winmau-mvg-diamond-plus-dartboard-dartboard-374726",
   "https://www.dealabs.com/bons-plans/vols-direct-ar-marseille-oporto-34eur-ex-20-et-22-janvier-3490598",
   "https://www.dealabs.com/bons-plans/selection-de-linge-de-bain-livarno-en-promotion-serviette-de-douche-en-eponge-premium-tapis-de-bain-3490604",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-para-ps5-edicion-espanola-2126315",
   "https://www.chollometro.com/ofertas/6-recambios-philips-oneblade-original-360-cuchillas-compatible-con-todos-los-mangos-2126314",
   "https://www.chollometro.com/ofertas/jamon-curado-gran-reserva-espuna-en-lonchas-1-kg-cuna-de-queso-de-regalo-con-cupon-entrega-rapida-gratis-resenas-445-estrellas-2126307",
-  "https://nl.pepper.com/aanbiedingen/babyliss-9000-9002u-draadloze-krultang-25-mm-at-action-webshop-433264"
+  "https://nl.pepper.com/aanbiedingen/babyliss-9000-9002u-draadloze-krultang-25-mm-at-action-webshop-433264",
+  "https://www.mydealz.de/deals/per-klarna-svs-sb-1000-classic-aktiv-subwoofer-12-300-w-24-260-hz-svsound-5-jahre-garantie-schwarz-2899820",
+  "https://www.dealabs.com/bons-plans/carte-graphique-nvidia-rtx-5090-3490942",
+  "https://www.dealabs.com/bons-plans/firewatch-sur-ps4-dematerialise-3490941",
+  "https://www.chollometro.com/ofertas/freidora-de-aire-cosori-premium-ii-chef-edition-62-l-1700-w-12-programas-negra-2126324",
+  "https://www.chollometro.com/ofertas/alpro-bebida-vegetal-caramel-barista-8x1l-2126319",
+  "https://www.chollometro.com/ofertas/londres-vuelos-de-ida-y-vuelta-por-solo-22eur-ene-feb-salidas-desde-barcelona-y-madrid-2126318",
+  "https://www.hotukdeals.com/deals/playmobil-vespa-80th-anniversary-light-blue-5071222",
+  "https://www.hotukdeals.com/deals/spooky-spirit-shooting-gallery-standard-edition-nintendo-switch-game-5071221"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797891146.3605323,
-  "ebay": 1797891146.3605323
+  "ebay": 1797892201.6317742
  },
  "ebay_seen": {
   "187110721591": 139.1,
