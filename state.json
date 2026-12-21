@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/terrex-free-hiker-2-gtx-climawarm-47-13-y-48-2124393",
-  "https://www.chollometro.com/ofertas/bicicleta-electrica-hillmiles-milecity-1-verde-26-autonomia-100-km-2124391",
-  "https://www.chollometro.com/ofertas/chaqueta-suave-de-plumas-mujer-uniqlo-varios-colores-y-tallas-xxs-xxl-recogida-gratis-en-tienda-2124390",
-  "https://www.hotukdeals.com/deals/sonos-era-100-sl-compact-speaker-black-5070051",
-  "https://www.hotukdeals.com/deals/ratchet-astro-bot-phone-controller-holder-5070050",
-  "https://www.hotukdeals.com/deals/x-sense-smoke-alarm-10-year-sealed-battery-magnetic-mount-sd11-1-pack-2-for-ps2158-5070048",
-  "https://www.mydealz.de/deals/ninja-af180eu-heissluftfritteuse-max-pro-62-l-schwarz-6-funktionen-8499-eur-inkl-versand-mit-code-xmas15-statt-14999-eur-uvp-2898965",
-  "https://www.mydealz.de/deals/gravel-bike-lapierre-crosshill-cf-60-carbongrx820-2x12sp96kg-2025-lxlxxl-2898964",
   "https://www.dealabs.com/bons-plans/sac-a-dos-de-randonnee-quechua-4010l-confortable-et-ventile-enfant-mh900-rouge-3489988",
   "https://www.dealabs.com/bons-plans/via-coupon-smartphone-samsung-galaxy-a17-5g-128go-bleu-chargeur-25w-samsung-ep-t2510-3489986",
   "https://www.dealabs.com/bons-plans/honor-watch-x5i-8-mb-128-mb-blanc-autonomie-longue-duree-de-21-jours-scan-de-sante-bracelet-en-silicone-3489985",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/like-a-dragon-pirate-yakuza-in-hawaii-deluxe-ps1624-ps4-ps5-5070442",
   "https://www.mydealz.de/deals/sony-playstation-5-dualsense-controller-schwarzweiss-bestpreis-2899254",
   "https://www.mydealz.de/deals/ein-ticket-fur-zwei-399eur-uhd-digital-apple-tv-2899253",
-  "https://www.hotukdeals.com/deals/homcom-wall-downflow-heater-2-heat-and-fan-1000w2000w-white-and-silver-5070444"
+  "https://www.hotukdeals.com/deals/homcom-wall-downflow-heater-2-heat-and-fan-1000w2000w-white-and-silver-5070444",
+  "https://www.mydealz.de/deals/playstation-portal-remote-player-bestpreis-2899255",
+  "https://www.dealabs.com/bons-plans/neva-sur-nintendo-switch-cartouche-3490310",
+  "https://www.dealabs.com/bons-plans/voiture-miniature-hot-wheels-premium-aston-martin-aramco-team-formule-1-3490309",
+  "https://www.dealabs.com/bons-plans/kit-de-recharge-easy-charge-protec-3490308",
+  "https://www.hotukdeals.com/deals/assassins-creed-valhalla-ps4ps5-5070448",
+  "https://www.hotukdeals.com/deals/ps4ps5-immortals-fenyx-rising-gold-edition-pegi-12-5070447",
+  "https://www.hotukdeals.com/deals/free-bottle-of-limitededition-single-malt-whisky-worth-ps35-from-stramas-5070446",
+  "https://www.hotukdeals.com/deals/planet-of-lana-ps4ps5-5070445"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797814150.3124099,
-  "ebay": 1797814150.3124099
+  "ebay": 1797815087.9167762
  },
  "ebay_seen": {
   "187110721591": 139.1,
