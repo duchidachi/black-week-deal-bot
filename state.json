@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/mini-lave-vaisselle-brandt-dfc6519b-6-couverts-noir-3489993",
-  "https://www.dealabs.com/bons-plans/levoit-purificateur-dair-filtre-hepa-9997-7w-chambre-silencieux-blanc-3489995",
-  "https://www.dealabs.com/bons-plans/inspecteur-gadget-mad-time-party-sur-ps5-dematerialise-3489994",
-  "https://www.chollometro.com/ofertas/stanley-bolsa-de-herramientas-abierta-31x20x26-cm-stst1-70718-2124410",
-  "https://www.hotukdeals.com/deals/clevich-rectangular-bathroom-mirror-50x70cm-anti-fog-3-color-touch-5070062",
-  "https://www.hotukdeals.com/deals/mcvities-jaffa-cakes-original-chocolate-biscuits-10-cakes-110g-in-store-fallings-park-5070061",
   "https://www.hotukdeals.com/deals/philips-oneblade-pro-360-face-body-electric-beard-trimmer-using-voucher-5070059",
   "https://www.hotukdeals.com/deals/thatchers-juicy-apple-cider-10-x-440ml-cans-family-cider-makers-crafted-in-somerset-sweet-crisp-gluten-free-vegan-5070058",
   "https://www.mydealz.de/deals/amazonibood-sennheiser-momentum-true-wireless-3-in-ears-weissgraphit-2898973",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/tapis-deveil-fisher-price-simply-senses-pour-nouveau-ne-3490320",
   "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470",
   "https://www.hotukdeals.com/deals/ea-sports-fc-27-ps4-playstation-4-physical-disc-5070469",
-  "https://www.hotukdeals.com/deals/ugreen-30w-usb-c-charger-nexode-pd30-foldable-gan-fast-charger-silver-grey-blue-ps1499-sold-by-ugreen-group-ukfba-5070468"
+  "https://www.hotukdeals.com/deals/ugreen-30w-usb-c-charger-nexode-pd30-foldable-gan-fast-charger-silver-grey-blue-ps1499-sold-by-ugreen-group-ukfba-5070468",
+  "https://www.dealabs.com/bons-plans/body-en-coton-et-dentelle-3490323",
+  "https://www.dealabs.com/bons-plans/wok-tefal-easy-cook-clean-revetement-anti-adhesif-28-cm-noir-3490322",
+  "https://nl.pepper.com/aanbiedingen/parkside-elektrische-schroevendraaier-25-delige-bitset-433104",
+  "https://www.hotukdeals.com/deals/ugreen-steam-deck-dock-6-in-1-4k-at-120hz-hdmi-100w-pd-1gbps-ethernet-usb-a-c-ports-by-ugreen-group-ltd-uk-fba-5070473",
+  "https://www.hotukdeals.com/deals/madonna-all-the-songs-kindle-edition-5070472",
+  "https://www.hotukdeals.com/deals/ugreen-wireless-mouse-40db-silent-ultra-long-battery-life-blue-only-sold-by-ugreen-group-limited-fba-5070471"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797817858.128575,
-  "ebay": 1797817858.128575
+  "ebay": 1797818916.9637156
  },
  "ebay_seen": {
   "187110721591": 139.1,
