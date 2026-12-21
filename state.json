@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T04:04:34+00:00"
+   "checked": "2026-12-21T04:36:46+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T04:04:22+00:00"
+   "checked": "2026-12-21T04:36:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T04:03:49+00:00"
+   "checked": "2026-12-21T04:36:13+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T04:03:29+00:00"
+   "checked": "2026-12-21T04:36:00+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T04:02:53+00:00"
+   "checked": "2026-12-21T04:37:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T04:02:34+00:00"
+   "checked": "2026-12-21T04:37:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T04:03:11+00:00"
+   "checked": "2026-12-21T04:37:15+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/brettspiele-von-steinbock-bobbidi-book-und-der-konig-des-waldes-2898988",
-  "https://www.mydealz.de/deals/spetebo-cluster-micro-lichterkette-warmweiss-fur-aussen-240-led-240-cm-8-funktionen-prime-2898987",
-  "https://www.mydealz.de/deals/v-skibrillen-wie-clear-xe2-ferdi-xe2-oder-orbit-onesize-2898985",
   "https://www.mydealz.de/deals/amazon-kindle-feenspiele-michelle-madow-e-book-uber-1200-bewertungen-42-sterne-prime-2898984",
   "https://www.mydealz.de/deals/ritter-sport-protein-crisp-crunchy-hazelnut-12-75-g-fur-1498-eur-inkl-versand-125-eurtafel-1664-eurkg-mhd-14022027-2898986",
   "https://www.mydealz.de/deals/primepokemon-pkw4566-battle-figure-set-6er-pack-5-cm-offizielles-figurenset-serpifeu-ottaro-floink-endivie-sandan-und-pikachu-2898982",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/ultimate-ears-wonderboom-4-portable-waterproof-bluetooth-speaker-various-sizes-colours-sold-by-giftin-goodies-5070493",
   "https://www.mydealz.de/deals/computer-bild-audials-tv-recorder-2027-kostenlos-tv-sendungen-filme-und-serien-aufnehmen-2899270",
   "https://www.dealabs.com/bons-plans/planet-of-lana-sur-ps4-et-ps5-dematerialise-3490345",
-  "https://www.hotukdeals.com/deals/titan-18v-li-ion-txp-cordless-grass-trimmer-bare-wcode-free-cc-5070494"
+  "https://www.hotukdeals.com/deals/titan-18v-li-ion-txp-cordless-grass-trimmer-bare-wcode-free-cc-5070494",
+  "https://www.mydealz.de/deals/amazon-xiaomi-tv-s-mini-led-65-zoll-2899272",
+  "https://www.mydealz.de/deals/gamingstuhl-secretlab-titan-evo-xl-2899271",
+  "https://www.dealabs.com/bons-plans/dragon-ball-fighterz-sur-ps4-ps5-dematerialise-3490346"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797825741.2334778,
-  "ebay": 1797826796.4228861
+  "geizhals": 1797827741.3227334,
+  "ebay": 1797827741.3227334
  },
  "ebay_seen": {
   "187110721591": 139.1,
