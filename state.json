@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-zapatillas-de-running-questar-3-m-tallas-46-23-48-49-13-10-de-descuento-con-codigo-2124433",
-  "https://www.hotukdeals.com/deals/oreo-ice-cream-with-oreo-cookie-pieces-425ml-5070071",
   "https://www.hotukdeals.com/deals/refurbished-honor-choice-vnc-me00-usb-c-wireless-30w-speaker-pro-black-5070070",
   "https://www.hotukdeals.com/deals/mysims-cozy-bundle-ps5-english-5070069",
   "https://www.mydealz.de/deals/blink-182-enema-of-the-state-compact-disc-mm-abholung-2898989",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/007-first-light-sur-ps5-dematerialise-3490342",
   "https://www.hotukdeals.com/deals/spider-man-4-movie-collection-itunes-5070492",
   "https://www.dealabs.com/bons-plans/control-ultimate-edition-avec-dlc-la-fondation-dlc-awe-sur-ps5-ps4-dematerialise-3490344",
-  "https://www.chollometro.com/ofertas/camiseta-negra-personalizada-2125103"
+  "https://www.chollometro.com/ofertas/camiseta-negra-personalizada-2125103",
+  "https://www.mydealz.de/deals/raddison-vip-status-ohne-ubernachtung-freebie-2899267",
+  "https://www.hotukdeals.com/deals/ultimate-ears-wonderboom-4-portable-waterproof-bluetooth-speaker-various-sizes-colours-sold-by-giftin-goodies-5070493"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797825741.2334778,
-  "ebay": 1797825741.2334778
+  "ebay": 1797826796.4228861
  },
  "ebay_seen": {
   "187110721591": 139.1,
