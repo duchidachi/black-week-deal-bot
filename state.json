@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T22:46:59+00:00"
+   "checked": "2026-12-21T23:19:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T22:46:44+00:00"
+   "checked": "2026-12-21T23:20:02+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T22:46:18+00:00"
+   "checked": "2026-12-21T23:18:49+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T22:47:12+00:00"
+   "checked": "2026-12-21T23:19:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T22:45:50+00:00"
+   "checked": "2026-12-21T23:20:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T22:46:04+00:00"
+   "checked": "2026-12-21T23:19:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T22:46:29+00:00"
+   "checked": "2026-12-21T23:19:47+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/veste-bomber-homme-jack-jones-jjerush-noire-tailles-xs-xxl-3490616",
-  "https://www.hotukdeals.com/deals/fitbit-google-charge-6-activity-tracker-with-3-months-google-health-premium-7-day-battery-porcelainsilver-aluminium-5070851",
-  "https://www.hotukdeals.com/deals/vasagle-5-tier-corner-shelving-unit-with-adjustable-led-lights-black-rustic-brown-wcode-5070850",
-  "https://www.hotukdeals.com/deals/hawkstone-2-x-330ml-lager-pint-glass-gift-set-5070849",
-  "https://www.mydealz.de/deals/norma-plus-dose-jack-daniels-coca-cola-jack-daniels-2899585",
-  "https://www.mydealz.de/deals/dune-1-3-limited-vinyls-vorbestellbar-2899584",
-  "https://www.mydealz.de/deals/lidl-filiale-ab-2112-philips-entsafter-hr183200-500-w-15-l-fur-4499-eur-statt-uvp-12999-eur-online-595-eur-versand-2899583",
-  "https://www.mydealz.de/deals/rotho-ribo-treteimer-35-l-b-ware-fusspedal-soft-close-verstellbarer-beutelhalter-fur-25-bis-40-l-mullbeutel-hell-oder-dunkelgrau-2899443",
-  "https://www.mydealz.de/deals/aldi-sud-21-2412-aperol-aperitivo-07-l-fur-939-eur-1341-eurl-statt-1399-eur-ohne-appcard-2899580",
-  "https://www.preisjaeger.at/deals/philips-hue-secure-smart-home-kontaktsensor-374730",
   "https://www.dealabs.com/bons-plans/offre-de-bienvenue-call-of-duty-modern-warfare-4-ps5-version-francaise-3490624",
   "https://www.dealabs.com/bons-plans/infinity-nikki-epic-extras-bundle-pc-3490623",
   "https://www.dealabs.com/bons-plans/jeu-de-cles-a-cliquet-flexibles-werckmann-5-pieces-3490622",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/dragon-quest-monsters-the-withered-world-nintendo-switch-5071238",
   "https://www.hotukdeals.com/deals/ariel-4in1-pods-original-washing-liquid-85-count-5071237",
   "https://www.hotukdeals.com/deals/call-of-duty-modern-warfare-4-playstation-5-physical-disc-requires-content-download-5071236",
-  "https://www.hotukdeals.com/deals/runescape-dragonwilds-playstation-5-5071235"
+  "https://www.hotukdeals.com/deals/runescape-dragonwilds-playstation-5-5071235",
+  "https://www.mydealz.de/deals/makita-drehmomentschrauber-tw060dz-12-v-joybuy-joyplus-2eur-gutschein-anwendbar-2899855",
+  "https://www.dealabs.com/bons-plans/dlc-guild-wars-afterlife-3490962",
+  "https://www.chollometro.com/ofertas/lego-star-wars-caza-estelar-v-19-torrent-75432-567-piezas-2126368",
+  "https://www.chollometro.com/ofertas/lego-icons-ford-model-t-11376-2126367",
+  "https://www.chollometro.com/ofertas/lego-classic-dinosaurios-creativos-11041-2126365",
+  "https://www.chollometro.com/ofertas/lego-fortnite-autobus-de-batalla-77073-954-piezas-2126364",
+  "https://www.chollometro.com/ofertas/lego-editions-scuderia-ferrari-hp-casco-de-charles-leclerc-43014-2126363",
+  "https://www.chollometro.com/ofertas/plugin-vst-gratis-virtual-stage-fx-2126362",
+  "https://nl.pepper.com/aanbiedingen/plus-alle-mora-minis-oven-en-frituur-11-gratis-433268",
+  "https://www.hotukdeals.com/deals/mado-monogatari-fia-and-the-wondrous-academy-ps5-5071239"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797893129.1016436,
-  "ebay": 1797894192.413188
+  "geizhals": 1797895117.9346871,
+  "ebay": 1797895117.9346871
  },
  "ebay_seen": {
   "187110721591": 139.1,
