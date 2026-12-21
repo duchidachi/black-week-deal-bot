@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/mini-babybel-light-cheese-snacks-6-x-20g-heron-foods-ebbw-vale-5070027",
-  "https://www.hotukdeals.com/deals/doritos-lightly-salted-tortilla-chips-crisps-nachos-455g-in-store-fallings-park-5070026",
-  "https://www.hotukdeals.com/deals/real-christmas-trees-now-only-ps5-receive-a-ps20-voucher-to-spend-in-store-from-11th-january-28th-february-instore-only-5070025",
-  "https://www.hotukdeals.com/deals/o2-sim-only-80gb-160gb-wvolt-data-unltd-mins-texts-eu-roaming-o2-priority-monthly-rolling-plan-5070024",
-  "https://www.hotukdeals.com/deals/insta360-x4-air-360-action-camera-8k-resolution-5070020",
-  "https://www.dealabs.com/bons-plans/final-fantasy-vii-rebirth-edition-numerique-deluxe-sur-xbox-one-series-xs-dematerialise-3489968",
-  "https://www.dealabs.com/bons-plans/veste-zippee-reversible-domyos-enfant-mixte-bleu-marine-3489967",
-  "https://www.hotukdeals.com/deals/armani-exchange-mens-dress-watch-ax2163-5070031",
-  "https://www.hotukdeals.com/deals/8-free-thunderbirdscaptain-scarletufo-audiobooks-mp3-download-5070030",
-  "https://www.hotukdeals.com/deals/heroquest-the-prophecy-of-telor-expansion-pack-italian-version-5070029",
-  "https://www.hotukdeals.com/deals/adidas-samba-juventus-5070028",
   "https://www.mydealz.de/deals/italeri-modellbausatz-scania-r400-streamline-lkw-zugmaschine-mit-flachdach-im-massstab-124-2898954",
   "https://www.mydealz.de/deals/smyth-toys-dartstander-mobiler-dartsboardstander-fur-fur-steel-und-elektrodartscheiben-bei-abholung-fur-1999eur-2898952",
   "https://www.dealabs.com/bons-plans/sons-of-the-forest-sur-pc-dematerialise-steam-3489972",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/puma-2026-20l-backpack-black-or-gray-5070402",
   "https://www.hotukdeals.com/deals/samsung-qe50qn70hauxxu-50-inch-neo-qled-4k-ultra-hd-smart-tv-discount-at-checkout-5070401",
   "https://www.hotukdeals.com/deals/ea-sports-nhl-27-standard-edition-ps5-disc-videogame-english-5070400",
-  "https://www.hotukdeals.com/deals/ps4ps5-tomb-raider-i-iii-remastered-or-tomb-raider-iv-vi-remastered-ps499-pegi-12-5070399"
+  "https://www.hotukdeals.com/deals/ps4ps5-tomb-raider-i-iii-remastered-or-tomb-raider-iv-vi-remastered-ps499-pegi-12-5070399",
+  "https://www.preisjaeger.at/deals/glatze-statt-haare-die-remington-methode-374675",
+  "https://nl.pepper.com/aanbiedingen/2x-4smarts-gan-flex-3-in-1-hdmi-huboplader-65w-usb-cusb-a-4k60hz-433101",
+  "https://www.hotukdeals.com/deals/ecoflow-stream-ultra-x-home-solar-battery-384kwh-discount-at-checkout-5070416",
+  "https://www.hotukdeals.com/deals/dave-the-diver-complete-edition-nintendo-switch-2-5070415",
+  "https://www.hotukdeals.com/deals/burts-bees-best-of-burts-lip-balm-gift-set-4x425g-ps652-ss-5070414",
+  "https://www.hotukdeals.com/deals/touhou-luna-nights-ps5-5070413",
+  "https://www.hotukdeals.com/deals/logitech-g-pro-x2-superstrikelightspeed-wireless-gaming-mouse-5070412",
+  "https://www.hotukdeals.com/deals/sony-ult500-bluetooth-party-speaker-discount-at-checkout-5070411",
+  "https://www.hotukdeals.com/deals/cadbury-heroes-large-chocolate-tin-600g-clubcard-price-5070410",
+  "https://www.hotukdeals.com/deals/cadbury-heroes-large-chocolate-tin-600g-5070409",
+  "https://www.hotukdeals.com/deals/star-wars-zero-company-ps5-xbox-series-x-5070408"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797810466.553643,
-  "ebay": 1797811387.6708918
+  "geizhals": 1797812308.686843,
+  "ebay": 1797812308.686843
  },
  "ebay_seen": {
   "187110721591": 139.1,
