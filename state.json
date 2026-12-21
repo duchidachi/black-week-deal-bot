@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/primevtech-mein-erster-musik-player-pink-40-lieder-aufnahmefunktion-in-blau-fur-1999eur-2898977",
-  "https://www.dealabs.com/bons-plans/montre-wenger-metropolitan-011731120-quartz-swiss-made-40-mm-verre-saphir-10-atm-3490004",
-  "https://www.hotukdeals.com/deals/habitat-jenson-3-door-large-75-inch-tv-unit-white-gloss-5070068",
   "https://www.hotukdeals.com/deals/sure-maximum-protection-96h-home-bargains-huddersfield-5070067",
   "https://www.mydealz.de/deals/bfn-kinatschu-winter-und-wald-fur-kinder-von-6-12-jahren-gratis-per-post-privat-bis-zu-5-exemplare-je-heft-2898983",
   "https://www.mydealz.de/deals/anthropic-claude-code-101-kostenloser-kurs-mit-quiz-und-pdf-badge-englisch-90-min-praxis-mit-kostenpflichtigem-zugang-2898980",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/battlefield-6-phantom-edition-sur-xbox-series-x-3490337",
   "https://www.dealabs.com/bons-plans/playsation-5-slim-edition-digitale-3490336",
   "https://www.hotukdeals.com/deals/magnusson-aluminium-158m-combination-ladder-wcode-free-cc-5070484",
-  "https://www.hotukdeals.com/deals/planet-zoo-2-ps5-5070485"
+  "https://www.hotukdeals.com/deals/planet-zoo-2-ps5-5070485",
+  "https://www.mydealz.de/deals/prince-of-persia-the-lost-crown-complete-edition-799eur-ps4-ps5-playstation-5-psn-store-2899266",
+  "https://www.dealabs.com/bons-plans/like-a-dragon-pirate-yakuza-in-hawaii-sur-ps4-et-ps5-dematerialise-3490338",
+  "https://www.hotukdeals.com/deals/mens-bluebrown-stripe-long-sleeve-shirts-free-cc-5070486"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797821825.829684,
-  "ebay": 1797821825.829684
+  "ebay": 1797822857.5267715
  },
  "ebay_seen": {
   "187110721591": 139.1,
