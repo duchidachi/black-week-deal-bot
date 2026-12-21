@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/hasbro-gaming-priorities-party-game-5070044",
-  "https://www.hotukdeals.com/deals/givenchy-linterdit-rouge-eau-de-parfum-50ml-gift-set-wcode-5070043",
-  "https://www.mydealz.de/deals/personalisiert-10eur-auf-ottode-mindestbestellwert-29eur-bei-otto-als-verkaufer-gultig-bis-06012027-2898960",
-  "https://www.dealabs.com/bons-plans/eau-de-toilette-yves-saint-laurent-jazz-80ml-3489979",
-  "https://www.dealabs.com/bons-plans/cles-en-pouce-3489978",
-  "https://www.dealabs.com/bons-plans/montre-connectee-gps-garmin-forerunner-570-frontaliers-suisse-3489977",
-  "https://nl.pepper.com/aanbiedingen/goedkope-vluchten-in-de-voorjaarsvakantie-alles-onder-eur100-retour-non-stop-met-ryanair-en-wizz-air-433066",
-  "https://www.hotukdeals.com/deals/walker-soft-close-close-coupled-toilet-dual-flush-4-6ltr-5070046",
   "https://www.mydealz.de/deals/norisbank-kostenloses-top-girokonto-120-eur-kwk-teilbar-2898963",
   "https://www.mydealz.de/gutscheine/ikea-frankfurt-wallau-hanau-100eur-einakufen-10eur-rabatt-2898962",
   "https://www.mydealz.de/deals/schmidt-spiele-150-spiele-sammlung-kaufland-2898961",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/the-lord-of-the-rings-war-in-the-north-legacy-edition-ps5-5070436",
   "https://www.hotukdeals.com/deals/hallmark-christmas-card-national-lampoons-vacation-musical-light-up-3d-5070435",
   "https://www.hotukdeals.com/deals/back-to-the-future-trilogy-bundle-uhd-prime-video-to-buy-5070434",
-  "https://www.hotukdeals.com/deals/amazon-basics-velvet-shirtdress-hangers-50-pack-ivory-5070433"
+  "https://www.hotukdeals.com/deals/amazon-basics-velvet-shirtdress-hangers-50-pack-ivory-5070433",
+  "https://www.mydealz.de/deals/bildplus-jahresabo-1999-eur-abo-inkl-bild-bams-epaper-mit-payback-949eur-moglich-2899250",
+  "https://www.dealabs.com/bons-plans/mystic-pillars-x-kantara-gratuit-sur-android-dematerialise-play-store-3490306",
+  "https://www.dealabs.com/bons-plans/ea-sports-fc-27-nintendo-switch-2-via-avantage-immediat-avec-la-carte-3490305",
+  "https://www.hotukdeals.com/deals/baldurs-gate-3-ps5-ps3769-playstation-store-5070441",
+  "https://www.hotukdeals.com/deals/sonic-racing-crossworlds-deluxe-ps2499-ps4-ps5-5070440",
+  "https://www.hotukdeals.com/deals/star-wars-zero-company-standard-edition-ps5-5070439",
+  "https://www.hotukdeals.com/deals/back-to-the-future-trilogy-5070438",
+  "https://www.hotukdeals.com/deals/five-nights-at-freddys-help-wanted-2-nintendo-switch-5070437"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797812308.686843,
-  "ebay": 1797813229.8504088
+  "geizhals": 1797814150.3124099,
+  "ebay": 1797814150.3124099
  },
  "ebay_seen": {
   "187110721591": 139.1,
