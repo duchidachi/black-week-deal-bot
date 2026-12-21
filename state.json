@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/elizabeth-arden-green-tea-scent-spray-5070621",
-  "https://www.hotukdeals.com/deals/sonos-playbase-black-grade-c-blackbish-stortford-white-grade-b-ps85-clydebank-falkirk-black-grade-b-ps100-east-grinstead-stafford-5070613",
-  "https://www.hotukdeals.com/deals/free-day-pass-at-david-lloyd-clubs-18-to-26-december-5070620",
-  "https://www.hotukdeals.com/deals/elbow-grease-all-purpose-cleaning-paste-lemon-fresh-350g-bathroom-kitchen-outdoor-cleaner-ps117-ss-5070619",
-  "https://www.hotukdeals.com/deals/yeaupe-pro-toilet-lid-with-soft-close-mechanism-o-shape-toilet-seat-with-quick-release-function-5070618",
-  "https://www.mydealz.de/deals/heinz-beane-gzg-marktguru-2899405",
-  "https://www.mydealz.de/deals/heinz-100-cashback-uber-marktguru-2899404",
-  "https://www.mydealz.de/deals/marktguru-just-spices-produkte-100-cashback-2x-teilnehmbar-2899403",
-  "https://www.mydealz.de/deals/gzg-markturu-just-spices-gewurze-100-erstattung-bis-zu-2x-2899402",
-  "https://www.mydealz.de/deals/therme-ludwigsfelde-15-fur-10-tickets-10eur-gastro-gutschein-relax-sauna-schwimmen-fur-413eurh-2899401",
-  "https://www.mydealz.de/deals/gzg-just-spices-100-gratis-testen-via-marktguru-2899400",
-  "https://www.mydealz.de/deals/horzu-abo-52-ausgaben-fur-15880-eur-mit-125-eur-bestchoice-oder-130-zalando-gutschein-2860509",
-  "https://www.preisjaeger.at/deals/philips-hue-bridge-pro-schwarz-374698",
-  "https://www.dealabs.com/bons-plans/finis-h-quantum-tablettes-lave-vaisselle-all-in-10-3490458",
   "https://www.dealabs.com/bons-plans/smartphone-69-apple-iphone-18-pro-max-5g-256-go-puce-a20-pro-oled-120-hz-via-50eur-de-bonus-reprise-3490456",
   "https://www.dealabs.com/bons-plans/mug-isotherme-ou-bouteille-isotherme-lamborghini-3490455",
   "https://www.chollometro.com/ofertas/raton-logitech-pro-x2-superstrike-inalambrico-44000-dpi-blanco-haptico-lightspeed-2125349",
@@ -1558,7 +1544,21 @@
   "https://www.dealabs.com/bons-plans/turok-3-shadow-of-oblivion-remastered-sur-pc-steam-dematerialise-3490737",
   "https://www.dealabs.com/bons-plans/tablette-android-lenovo-pack-idea-tab-stylet-buds-e310-3490735",
   "https://www.chollometro.com/ofertas/pdp-mando-realmz-sonic-2125942",
-  "https://www.chollometro.com/ofertas/comedero-automatico-inteligente-petlibro-granary-5l-doble-plato-acero-inoxidable-blanco-2125939"
+  "https://www.chollometro.com/ofertas/comedero-automatico-inteligente-petlibro-granary-5l-doble-plato-acero-inoxidable-blanco-2125939",
+  "https://www.mydealz.de/deals/lego-classic-weisse-bauplatte-757-jahre-vor-ort-garantie-d-2899691",
+  "https://www.dealabs.com/bons-plans/montre-connectee-xiaomi-redmi-watch-5-active-ecran-lcd-2-pouces-appels-bluetooth-noire-amazon-3490743",
+  "https://www.dealabs.com/bons-plans/ea-sports-fc-27-edition-standard-pcwin-3490745",
+  "https://www.dealabs.com/bons-plans/ixs-cagoule-365-noir-taille-sm-et-lxl-3490742",
+  "https://www.chollometro.com/ofertas/spray-pintura-mtn-pro-oro-cromado-400ml-2125952",
+  "https://www.chollometro.com/ofertas/rowenta-express-style-plancha-de-pelo-calentamiento-rapido-sf1810-2125950",
+  "https://www.chollometro.com/ofertas/mochila-trekking-ande-bergen-25-lt-2125949",
+  "https://www.chollometro.com/ofertas/tales-of-arise-ps5-2125948",
+  "https://www.chollometro.com/ofertas/cargador-encendedor-coche-90w-certificado-apple-2125946",
+  "https://www.chollometro.com/ofertas/balon-de-futbol-revelador-de-genero-hillylolly-gender-reveal-soccer-ball-con-polvo-y-papel-gender-reveal-football-2125945",
+  "https://www.chollometro.com/ofertas/raidou-remastered-the-mystery-of-the-soulless-army-ps5-2125943",
+  "https://www.hotukdeals.com/deals/ariana-grande-mod-blush-100ml-edp-5071011",
+  "https://www.hotukdeals.com/deals/under-armour-insulated-water-repellent-hybrid-jacket-was-ps14999-5071009",
+  "https://www.hotukdeals.com/deals/xbox-game-pass-ultimate-142-off-your-total-spend-at-1pmobile-5071008"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797869234.228529,
-  "ebay": 1797869234.228529
+  "ebay": 1797870285.0402489
  },
  "ebay_seen": {
   "187110721591": 139.1,
