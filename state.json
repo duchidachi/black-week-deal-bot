@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/flipping-death-switch-5070556",
-  "https://www.mydealz.de/deals/portwein-sammeldeal-zb-dows-tawny-port-10-jahre-2322eur-im-5er-abo-2899344",
-  "https://www.mydealz.de/deals/xiaomi-pad-8-329eur-mit-800-mi-points-29691eur-moglich-mit-4099-mi-points-2899343",
-  "https://www.mydealz.de/deals/nbb-wochenangebote-kw52-hp-omnibook-3-16-wuxga-ips-qualcom-snapdragon-x1-26-100-16gb-ram-512gb-ssd-windows-11-65799eur-mehr-2899295",
-  "https://www.dealabs.com/bons-plans/tales-of-graces-f-remastered-sur-nintendo-switch-3490408",
-  "https://www.dealabs.com/bons-plans/tefal-oleoclean-friteuse-semi-pro-compacte-2l-inox-pour-4-personnes-filtration-auto-de-lhuile-cuve-2l-800g-de-frites-3490404",
-  "https://www.dealabs.com/bons-plans/objectif-e-55-210-mm-f45-63-oss-chargeur-externe-2eme-batterie-3490407",
-  "https://www.chollometro.com/ofertas/paw-patrol-patrulla-canina-pack-aerodeslizador-de-rescate-search-rescue-figura-de-zuma-y-chickaletta-2125231",
-  "https://www.chollometro.com/ofertas/ravensburger-oh-my-pigeons-juego-de-fiesta-desde-8-anos-2-jugadores-2125230",
-  "https://nl.pepper.com/aanbiedingen/zalmzijde-op-huid-vanaf-maandag-bij-lidl-433079",
-  "https://nl.pepper.com/aanbiedingen/pepper-prijzen-parade-win-een-ninja-autobarista-koffiemachines-432538",
-  "https://www.hotukdeals.com/deals/earth-atlantis-nintendo-switch-5070562",
-  "https://www.hotukdeals.com/deals/disney-17-inch-mickey-minnie-with-bell-statue-by-jimshore-5070480",
   "https://www.mydealz.de/deals/scotch-soda-leder-sneaker-plakka-fur-3495eur-595eur-vsk-grossen-40-41-42-43-44-47-2862677",
   "https://www.mydealz.de/deals/roborock-saros-10r-saugroboter-mit-wischfunktion-anhebbarem-wischmopp-22000-pa-2867763",
   "https://www.dealabs.com/bons-plans/pack-appareil-photo-hybride-canon-eos-r100-noir-rf-s-18-45mm-f45-63-is-stm-sac-photo-carte-sd-64-go-3490413",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/volante-simulador-moza-ks-pro-300-mm-fibra-carbono-pantalla-299-rgb-2125836",
   "https://nl.pepper.com/kortingscode/2x-eur6-korting-vanaf-eur15-at-thuisbezorgd-433204",
   "https://nl.pepper.com/aanbiedingen/eur100-bonus-bij-openen-zakelijke-rekening-starters-6-maanden-gratis-rabobank-433203",
-  "https://www.hotukdeals.com/deals/tropical-sun-milk-powder-400g-ps323-ps303-ss-5070928"
+  "https://www.hotukdeals.com/deals/tropical-sun-milk-powder-400g-ps323-ps303-ss-5070928",
+  "https://www.mydealz.de/deals/bunq-50-eur-fur-werber-und-50-eur-fur-neukunde-einzahlung-1000-eur-12-monate-haltefrist-weitere-10-eur-moglich-2899647",
+  "https://www.mydealz.de/deals/nintendo-eshop-divinity-original-sin-2-definitive-edition-1999eur-nintendo-switch-1-2-gratis-switch-2-upgrade-2899646",
+  "https://www.mydealz.de/deals/the-witcher-3-wild-hunt-complete-edition-disc-playstation-5-ps5-amazon-prime-2848526",
+  "https://www.mydealz.de/deals/senseo-kaffeemaschinen-original-2899637",
+  "https://www.preisjaeger.at/gutschein/ninjashark-15-rabatt-auf-den-einkauf-zb-ninja-dualzone-xl-heissluftfritteuse-dz901-in-versch-farben-fur-je-12749eur-374614",
+  "https://www.dealabs.com/bons-plans/nettoyant-gel-pour-cuir-meguiars-gold-class-g17916f-473ml-3490686",
+  "https://www.dealabs.com/bons-plans/moonlighter-sur-nintendo-switch-dlc-between-dimensions-a-104eur-dematerialise-3490684",
+  "https://www.dealabs.com/bons-plans/sejour-montagne-en-savoie-8j7n-pour-4-odalys-les-belles-roches-2-pieces-piscine-chauffee-116eurp-jan-81eurp-mars-3490683",
+  "https://www.dealabs.com/bons-plans/manette-gaming-filaire-rgb-turtle-beach-afterglow-wave-pour-xbox-et-pc-3490682",
+  "https://www.dealabs.com/bons-plans/jeu-de-strategie-kitara-3490681",
+  "https://www.chollometro.com/ofertas/bmw-r-18-con-motor-boxer-1802-cc-91-cv-liquidacion-fin-de-ano-casi-8000eur-de-ahorro-precio-al-contado-y-5-anos-de-garantia-2125840",
+  "https://www.hotukdeals.com/deals/weekend-29-31-jan-return-flights-from-london-from-ps2831-barcelona-rome-lisbon-malaga-tenerife-malta-24-more-5070930",
+  "https://www.hotukdeals.com/deals/the-jolly-hog-6-x-british-unsmoked-back-bacon-rashers-200g-nectar-price-5070929"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797863282.472922,
-  "ebay": 1797863282.472922
+  "ebay": 1797864349.41454
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2155,7 +2155,8 @@
   "https://www.mydealz.de/deals/preisfehler-lidl-frische-ente-evtl-bundesweit-2899346",
   "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-copilot-pc-156-zoll-16-gb-256-gb-windows-11-home-2869952",
   "https://www.mydealz.de/deals/gzg-just-spices-100-gratis-testen-via-marktguru-2899400",
-  "https://www.mydealz.de/deals/jetzt-heinz-tomato-frito-mayonnaise-bulls-eye-hp-saucen-kaufen-und-100-cashback-erhalten-uber-marktguru-gzg-2899412"
+  "https://www.mydealz.de/deals/jetzt-heinz-tomato-frito-mayonnaise-bulls-eye-hp-saucen-kaufen-und-100-cashback-erhalten-uber-marktguru-gzg-2899412",
+  "https://www.mydealz.de/deals/the-witcher-3-wild-hunt-complete-edition-disc-playstation-5-ps5-amazon-prime-2848526"
  ],
  "geizhals": {}
 }
