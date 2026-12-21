@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-21T22:12:55+00:00"
+   "checked": "2026-12-21T22:46:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-21T22:13:32+00:00"
+   "checked": "2026-12-21T22:46:44+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-21T22:13:20+00:00"
+   "checked": "2026-12-21T22:46:18+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-21T22:12:42+00:00"
+   "checked": "2026-12-21T22:47:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-21T22:13:53+00:00"
+   "checked": "2026-12-21T22:45:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-21T22:14:27+00:00"
+   "checked": "2026-12-21T22:46:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-21T22:13:08+00:00"
+   "checked": "2026-12-21T22:46:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/libreta-paperblanks-emily-dickinson-ultra-1078-eur-en-fnac-2125703",
-  "https://www.chollometro.com/ofertas/philips-duo-d2702b-telefonos-fijos-inalambricos-pantalla-retroiliminada-46-llamadas-manos-libres-hasta-14-horas-2125702",
-  "https://www.chollometro.com/ofertas/wo-long-fallen-dynasty-steelbook-launch-edition-ps4-2125701",
-  "https://www.chollometro.com/ofertas/el-senor-de-los-anillos-blu-ray-2125700",
-  "https://www.chollometro.com/ofertas/hasbro-gaming-juego-de-mesa-familiar-cara-splash-con-crema-batida-2125699",
-  "https://www.chollometro.com/ofertas/juego-de-cartas-monopoly-deal-harry-potter-version-en-espanol-2125698",
   "https://www.hotukdeals.com/deals/aldi-festive-super-6-christmas-veg-now-1p-each-potatoes-2kg-carrots-1kg-parsnips-sprouts-cabbage-swede-in-store-5070835",
   "https://www.hotukdeals.com/deals/quixo-gravy-granules-300g-5070834",
   "https://www.mydealz.de/deals/last-dinner-party-prelude-to-ecstasy-deluxe-edition-amber-farbenes-vinyl-2lpcd-imusic-2899575",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/bird-in-hand-sparkling-wine-5071229",
   "https://www.hotukdeals.com/deals/aksoy-pink-himalayan-salt-1kg-coarse-premium-quality-gmo-free-supreme-quality-chemical-free-vegan-coarse-all-natural-salt-5071226",
   "https://www.hotukdeals.com/deals/talking-tom-heroes-suddenly-super-plush-toy-tom-5071225",
-  "https://www.hotukdeals.com/deals/gibson-slash-les-paul-standard-guitar-in-appetite-amber-5071224"
+  "https://www.hotukdeals.com/deals/gibson-slash-les-paul-standard-guitar-in-appetite-amber-5071224",
+  "https://www.chollometro.com/ofertas/melitta-cafetera-de-filtro-con-jarra-de-vidrio-para-5-tazas-de-cafe-single-5-blanco-m720-11-2126342",
+  "https://www.chollometro.com/ofertas/puma-zapatillas-st-runner-v4-sd-ante-refuerzo-en-el-talon-y-plantilla-softfoam-entresuela-algo-mas-alta-para-un-estilo-retro-2126333",
+  "https://www.chollometro.com/ofertas/symington-family-estates-dows-30-year-old-tawny-vino-tinto-oporto-75cl-2126340",
+  "https://www.chollometro.com/ofertas/spyro-reignited-trilogy-nintendo-switch-2126339",
+  "https://www.chollometro.com/ofertas/plugin-vst-gratis-de-waves-curves-equator-21-22-y-23-de-diciembre-2126337",
+  "https://www.hotukdeals.com/deals/powerbank-225w-20000mah-pd20w-plus-usb-c-cable-sold-by-yiu-yuen-international-trade-limited-fba-5071230"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797891146.3605323,
-  "ebay": 1797892201.6317742
+  "geizhals": 1797893129.1016436,
+  "ebay": 1797893129.1016436
  },
  "ebay_seen": {
   "187110721591": 139.1,
