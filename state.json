@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lego-art-vincent-van-gogh-los-girasoles-31215-maqueta-3d-de-2615-piezas-para-adultos-2126722",
-  "https://www.chollometro.com/ofertas/zapatillas-jordan-heir-series-2-blancas-en-prive-by-zalando-2126721",
-  "https://nl.pepper.com/aanbiedingen/trotec-49-delige-boren-bitset-gatenzaagset-at-ibood-433314",
-  "https://nl.pepper.com/aanbiedingen/rowenta-premiss-20-badkamerschaal-160-kg-eur999-bij-amazonde-433312",
-  "https://www.hotukdeals.com/deals/mattel-brick-shop-masters-of-the-universe-battle-of-castle-grayskull-building-set-867-pieces-and-16-figures-5071516",
-  "https://www.hotukdeals.com/deals/bosch-bchf220gb-series-2-proclean-readyy-2-in-1-cordless-vacuum-cleaner-5071515",
-  "https://www.hotukdeals.com/deals/geoloo-gp3000-jump-starter-3000a-peak-12v-9l-gas7l-diesel-power-bank-led-light-possible-ps3199-selected-accounts-5071514",
-  "https://www.hotukdeals.com/deals/under-armour-womens-challengr-trn-pants-xl-5071513",
-  "https://www.mydealz.de/deals/ugreen-95521-hdmi-21-switch-3-in-1-out-mit-fernbedienung-8k-at-60hz-4k-at-240hz120hz-hdr10-cec-hdcp-23-amazon-prime-2867202",
-  "https://www.mydealz.de/deals/modee-wandpaneele-sale-ab-4590-eurm2-wasserfeste-wandverkleidung-fur-bad-und-kuche-xxl-marmoroptik-280-x-1175-cm-fur-5990-eurm2-2900039",
-  "https://www.mydealz.de/deals/songmics-bollerwagen-faltbar-90-l-ohne-seitenrahmen-66-x-42-x-104-cm-teleskopgriff-reflektoren-fur-strand-camping-garten-2900038",
-  "https://www.mydealz.de/deals/steam-animal-adventure-rumble-kostenlos-und-dauerhaft-sichern-bald-kostenpflichtig-86-2900037",
-  "https://www.preisjaeger.at/deals/travelcircus-therme-erding-gutschein-fur-2-personen-eintritt-hotel-mit-fruhstuck-374782",
   "https://www.dealabs.com/bons-plans/baskets-adidas-originals-superstar-ii-unisex-marooncore-blackoff-white-du-355-au-47-13-3491168",
   "https://www.dealabs.com/bons-plans/week-end-en-foret-noire-3j2n-pour-2-stuub-jostal-a-titisee-neustadt-appartement-demi-pension-et-sauna-119eurp-janvier-a-mars-3491166",
   "https://www.chollometro.com/ofertas/lego-friends-tazas-locas-flores-y-hadas-42702-set-de-321-piezas-con-3-minimunecas-2126741",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/tmnt-arcade-switch-2-2299eur-y-wwe-2k26-switch-2-2999eur-en-pccomponentes-tarjeta-llave-2127366",
   "https://www.hotukdeals.com/deals/dare2be-snow-suit-kids-5071850",
   "https://www.hotukdeals.com/deals/ecoflow-stream-5000-solar-battery-5kwh-battery-expansion-battery-5000-installation-5071849",
-  "https://www.hotukdeals.com/deals/roamless-esim-50-off-global-payg-credit-no-expiry-data-unlimited-plans-thailand-20gb30-days-897-with-merry50-5071847"
+  "https://www.hotukdeals.com/deals/roamless-esim-50-off-global-payg-credit-no-expiry-data-unlimited-plans-thailand-20gb30-days-897-with-merry50-5071847",
+  "https://www.mydealz.de/deals/steam-fields-of-glory-strategie-classic-game-1993-2866479",
+  "https://www.mydealz.de/deals/mediamarkt-lg-f4wr701y-serie-7-waschmaschine-11-kg-energieklasse-a-fur-51690eur-inkl-versand-statt-769eur-2900304",
+  "https://www.mydealz.de/deals/dj-bobo-dance-with-me-vinyl-2863851",
+  "https://www.mydealz.de/deals/steam-painkiller-ego-shooter-steam-deck-spielbar-90-rabatt-bei-steam-2879916",
+  "https://www.dealabs.com/bons-plans/enfants-gouter-de-noel-offert-avec-le-pere-noel-aussois-73-3491503",
+  "https://www.dealabs.com/bons-plans/lot-de-10-cafe-moulu-lavazza-il-mattino-250-g-25-kg-total-3491502",
+  "https://www.dealabs.com/bons-plans/boissons-chaudes-offertes-montgenevre-05-3491501",
+  "https://www.dealabs.com/bons-plans/eau-de-parfum-montblanc-legend-100ml-3491500",
+  "https://www.chollometro.com/ofertas/2-pijamas-de-dos-piezas-con-camiseta-manga-larga-de-hombre-tex-2127372",
+  "https://www.chollometro.com/ofertas/loreal-men-expert-power-age-serum-antiedad-30ml-amazon-fresh-2127373",
+  "https://www.chollometro.com/ofertas/zapatillas-infantiles-equipo-rubble-2127371",
+  "https://www.hotukdeals.com/deals/bates-paint-brushes-6-pack-treated-wood-handle-paint-brushes-for-walls-stain-furniture-5071852",
+  "https://www.hotukdeals.com/deals/thrustmaster-th8s-shifter-add-on-8-gear-shifter-ps5-xbox-pc-5071851"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797960554.237625,
-  "ebay": 1797960554.237625
+  "ebay": 1797961611.1081707
  },
  "ebay_seen": {
   "187110721591": 139.1,
