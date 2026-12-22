@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T11:26:43+00:00"
+   "checked": "2026-12-22T11:59:55+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T11:25:48+00:00"
+   "checked": "2026-12-22T11:59:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T11:24:55+00:00"
+   "checked": "2026-12-22T11:59:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T11:25:30+00:00"
+   "checked": "2026-12-22T11:58:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T11:25:15+00:00"
+   "checked": "2026-12-22T11:58:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T11:26:08+00:00"
+   "checked": "2026-12-22T11:58:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T11:27:03+00:00"
+   "checked": "2026-12-22T11:59:04+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/powerbank-225w-20000mah-pd20w-plus-usb-c-cable-sold-by-yiu-yuen-international-trade-limited-fba-5071230",
-  "https://www.dealabs.com/bons-plans/vae-canyon-neuronon-7-taille-m-l-et-xl-3490945",
-  "https://www.hotukdeals.com/deals/amazon-echo-show-11-newest-gen-full-hd-11-display-graphite-ps17499-5071231",
-  "https://www.mydealz.de/deals/prime-schneider-k15-kugelschreiber-50-stuck-schwarz-2899845",
-  "https://www.mydealz.de/deals/silent-hill-townfall-playstation-5-fur-3999eur-psn-2864660",
-  "https://www.dealabs.com/bons-plans/star-wars-jedi-edition-pack-cross-gen-ps5-3490946",
-  "https://www.hotukdeals.com/deals/einhell-folding-hand-truck-90kg-load-capacity-5071232",
-  "https://www.mydealz.de/deals/mcdonalds-adventskalender-250-gratis-punkte-2899851",
-  "https://www.mydealz.de/deals/huawei-angebote-huawei-matepad-air-mit-dt-tastatur-fur-399eur-huawei-matepad-pro-max-mit-dt-tastatur-699eur-inkl-versand-2899642",
-  "https://www.mydealz.de/deals/silent-hill-2-deluxe-edition-silent-hill-f-deluxe-edition-2479-eur-playstation-store-2639-eur-xbox-store-microsoft-store-2899850",
-  "https://www.mydealz.de/deals/cblabdoo-hp-omen-45-l-64gb-rtx-5090-509931-2899849",
-  "https://www.mydealz.de/deals/terminator-resistance-enhanced-ps5-1124eur-od-terminator-resistance-ps4-999eur-digital-usk16-reef-entertainment-at-ps-store-2854601",
-  "https://www.mydealz.de/deals/lidl-gratis-marmelade-konfiture-ab-10eur-mew-2899848",
-  "https://www.mydealz.de/deals/lidl-adventskalender-gratis-artikel-ab-10eur-enkaufswert-zb-marmalade-2899847",
-  "https://www.mydealz.de/deals/assassins-creed-valhalla-1049eur-complete-edition-2049eur-ps4-ps5-playstation-5-psn-store-2899846",
-  "https://www.dealabs.com/bons-plans/pass-free-l-300-go-et-200go-3490949",
   "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-plusieurs-coloris-3490948",
   "https://www.dealabs.com/bons-plans/lego-harry-potter-collection-ps5-3490947",
   "https://www.chollometro.com/ofertas/haribo-starmix-1-kg-2126346",
@@ -1558,7 +1542,23 @@
   "https://www.hotukdeals.com/deals/cadbury-heroes-dairy-milk-chunks-600g-tin-5071630",
   "https://www.hotukdeals.com/deals/coles-gluten-free-christmas-pudding-serves-1-112g-amazon-fresh-selected-locations-5071629",
   "https://www.hotukdeals.com/deals/ghostbusters-5-movie-collection-1984-2024-4k-uhd-prime-video-to-buy-5071628",
-  "https://www.hotukdeals.com/deals/dave-the-diver-steam-deck-verified-pcsteam-5071627"
+  "https://www.hotukdeals.com/deals/dave-the-diver-steam-deck-verified-pcsteam-5071627",
+  "https://www.mydealz.de/deals/wellensteyn-herren-winterjacke-blackjack-men-short-bjms-1001-in-schwarz-gr-xl-xxxl-neukunden-8160eur-2900125",
+  "https://www.preisjaeger.at/deals/bialetti-isolierbecher-stranger-things-380ml-bei-mediamarkt-374797",
+  "https://www.dealabs.com/bons-plans/futuroscope-sejour-2-jours-de-parc-1-nuit-a-lhotel-du-futuroscope-avec-petit-dejeuner-3491274",
+  "https://www.dealabs.com/bons-plans/namiji-3491273",
+  "https://www.dealabs.com/bons-plans/trine-4-the-nightmare-prince-3491271",
+  "https://www.dealabs.com/bons-plans/exit-la-dame-de-la-brume-3491272",
+  "https://www.dealabs.com/bons-plans/ssy-connection-3491270",
+  "https://www.dealabs.com/bons-plans/trine-2-complete-story-3491268",
+  "https://www.chollometro.com/ofertas/ixs-ixs217-10-casco-black-matt-2126916",
+  "https://nl.pepper.com/aanbiedingen/star-wars-galactic-racer-ps5-433358",
+  "https://www.hotukdeals.com/deals/cadbury-mini-yule-logs-5-pack-5071638",
+  "https://www.hotukdeals.com/deals/dragon-quest-builders-2-standard-edition-ps4-5071637",
+  "https://www.hotukdeals.com/deals/scream-5-7-collection-4k-uhd-prime-video-to-buy-5071636",
+  "https://www.hotukdeals.com/deals/diet-coke-cherry-8330ml-5071635",
+  "https://www.hotukdeals.com/deals/kinderkraft-wooden-highchair-3-in-1-enock-multifunctional-baby-chair-ajustable-heigh-and-footrest-safety-harness-5071634",
+  "https://www.hotukdeals.com/deals/schweppes-cherry-pepper-12150ml-5071633"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797938678.4948368,
-  "ebay": 1797939750.3045282
+  "geizhals": 1797940677.6293688,
+  "ebay": 1797940677.6293688
  },
  "ebay_seen": {
   "187110721591": 139.1,
