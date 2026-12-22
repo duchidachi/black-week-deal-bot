@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T22:28:44+00:00"
+   "checked": "2026-12-22T23:01:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T22:28:33+00:00"
+   "checked": "2026-12-22T23:02:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-22T22:28:59+00:00"
+   "checked": "2026-12-22T23:01:00+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T22:28:02+00:00"
+   "checked": "2026-12-22T23:01:14+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T22:27:47+00:00"
+   "checked": "2026-12-22T23:00:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T22:27:30+00:00"
+   "checked": "2026-12-22T23:00:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T22:28:15+00:00"
+   "checked": "2026-12-22T23:01:36+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/rosle-faitout-expertiso-recipient-de-cuisson-universel-en-inox-1810-avec-couvercle-en-verre-bec-verseur-et-graduation-interieure-24-cm-3491333",
-  "https://www.dealabs.com/bons-plans/raquette-de-padel-nox-ml10-pro-cup-rough-2027-a-10595-eur-livre-3491332",
-  "https://www.dealabs.com/bons-plans/salomon-active-skin-4-set-3491331",
-  "https://www.dealabs.com/bons-plans/lot-de-10-rouleaux-de-ruban-adhesif-transparent-scotch-508-15mm-x-10m-via-prevoyez-et-economisez-3491330",
-  "https://www.chollometro.com/ofertas/samsung-horno-pirolitico-68l-nv68a1170bs-2085950",
   "https://www.chollometro.com/ofertas/gratis-todos-los-packs-de-recursos-de-iknowkingrabbit-para-crear-videojuegos-2127006",
   "https://www.chollometro.com/ofertas/abrigo-corto-de-mujer-beige-en-uniqlo-2127004",
   "https://www.chollometro.com/ofertas/56-47-zapatillas-unisex-puma-st-miler-varios-colores-y-tallas-2127002",
@@ -1558,7 +1553,12 @@
   "https://nl.pepper.com/aanbiedingen/gardena-powermax-3218v-p4a-accugrasmaaier-set-incl-40ah-accu-lader-32cm-outlet-40-extra-kassakorting-433440",
   "https://www.hotukdeals.com/deals/soundcore-c50i-by-anker-open-ear-headphones-5072048",
   "https://www.hotukdeals.com/deals/reebok-z-tech-dc-treadmill-with-connected-fitness-5072047",
-  "https://www.hotukdeals.com/deals/seville-spain-5-night-4-hotel-break-inc-flights-10th-jan-from-london-gatwick-ps154pp-5072046"
+  "https://www.hotukdeals.com/deals/seville-spain-5-night-4-hotel-break-inc-flights-10th-jan-from-london-gatwick-ps154pp-5072046",
+  "https://www.mydealz.de/deals/aldi-sud-muller-mullermilch-400-ml-verschiedene-sorten-fur-059-eur-ab-2812-2900402",
+  "https://www.dealabs.com/bons-plans/turok-trilogy-bundle-3491644",
+  "https://www.dealabs.com/bons-plans/rains-sac-de-voyage-noir-3491648",
+  "https://www.dealabs.com/bons-plans/detacheur-karcher-se-2-spot-care-3491647",
+  "https://www.dealabs.com/bons-plans/survetement-adidas-homme-bleu-3491646"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797978433.2183657,
-  "ebay": 1797979486.7932236
+  "geizhals": 1797980414.4166138,
+  "ebay": 1797980414.4166138
  },
  "ebay_seen": {
   "187110721591": 139.1,
