@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/the-legend-of-zelda-ocarina-of-time-standard-nintendo-switch-2-telechargement-du-codex-3490651",
-  "https://www.chollometro.com/ofertas/rowenta-pro-expert-secador-de-pelo-2100-w-con-motor-ac-pro-cv8825-6-ajustes-de-velocidadtemperatura-2125786",
-  "https://www.chollometro.com/ofertas/leifheit-set-de-limpieza-disc-mop-ergo-2125785",
-  "https://www.chollometro.com/ofertas/amazon-kindle-colorsoft-modelo-de-2024-16-gb-negro-devolviendo-funda-y-enchufe-2125784",
   "https://www.chollometro.com/ofertas/black-panther-12-blu-ray-2125782",
   "https://www.chollometro.com/ofertas/battlefield-6-edicion-estandar-ps5-2125780",
   "https://nl.pepper.com/aanbiedingen/wera-kraftform-xxl-2-12-delige-schroevendraaierset-eur3761-at-amazonnl-433197",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/apple-iphone-17-pro-max-256gb-all-colours-very-good-refurb-excellent-ps80210-wcode-checkout-discount-sold-by-loop-mobile-5071290",
   "https://www.hotukdeals.com/deals/vaseline-intensive-care-lotions-200ml-various-healing-aloe-soothe-cocoa-radiant-5071289",
   "https://www.hotukdeals.com/deals/vaseline-lip-treats-tin-gift-set-large-tin-3-x-20g-tins-5071294",
-  "https://www.hotukdeals.com/deals/northern-clubbell-cast-iron-club-mace-6kg-4kg-ps1750-8kg-ps2150-free-cc-5071292"
+  "https://www.hotukdeals.com/deals/northern-clubbell-cast-iron-club-mace-6kg-4kg-ps1750-8kg-ps2150-free-cc-5071292",
+  "https://www.dealabs.com/bons-plans/console-ps5-edition-numerique-sur-invitation-3490985",
+  "https://www.dealabs.com/bons-plans/minecraft-sur-ps5-dematerialise-3490984",
+  "https://www.hotukdeals.com/deals/hitman-iii-ps5-used-very-good-wcode-student-or-graduate-beans-5071298",
+  "https://www.hotukdeals.com/deals/the-last-of-us-part-ii-ps5-or-gran-turismo-7-spider-man-2-the-last-of-us-part-i-god-of-war-ragnarok-ghost-of-tsushima-ps2499-each-5071297"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797901017.2649016,
-  "ebay": 1797901017.2649016
+  "ebay": 1797902063.712611
  },
  "ebay_seen": {
   "187110721591": 139.1,
