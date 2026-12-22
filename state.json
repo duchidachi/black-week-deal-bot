@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/dave-the-diver-steam-deck-verified-pcsteam-5071627",
-  "https://www.mydealz.de/deals/wellensteyn-herren-winterjacke-blackjack-men-short-bjms-1001-in-schwarz-gr-xl-xxxl-neukunden-8160eur-2900125",
-  "https://www.preisjaeger.at/deals/bialetti-isolierbecher-stranger-things-380ml-bei-mediamarkt-374797",
   "https://www.dealabs.com/bons-plans/futuroscope-sejour-2-jours-de-parc-1-nuit-a-lhotel-du-futuroscope-avec-petit-dejeuner-3491274",
   "https://www.dealabs.com/bons-plans/namiji-3491273",
   "https://www.dealabs.com/bons-plans/trine-4-the-nightmare-prince-3491271",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/samsung-galaxy-watch7-reloj-inteligente-de-fitness-44-mm-bluetooth-2127603",
   "https://www.chollometro.com/ofertas/cobi-locomotora-de-vapor-dr-br-clase-52-juegos-de-construccion-2127602",
   "https://www.chollometro.com/ofertas/alojamiento-en-el-aparthotel-village-golf-beach-3-situado-en-pals-desde-25eur-pxp-minimo-2p-diciembre-25eurenero-febrero-28eur-2127601",
-  "https://www.hotukdeals.com/deals/playstation-lost-soul-aside-ps5-ps997-free-cc-5071997"
+  "https://www.hotukdeals.com/deals/playstation-lost-soul-aside-ps5-ps997-free-cc-5071997",
+  "https://www.mydealz.de/deals/zeit-leo-sonderheft-zur-mentalen-gesundheit-fur-kinder-von-8-12-4080-ex-frei-haus-an-schulen-einrichtungen-gratis-pdf-fur-alle-2900375",
+  "https://www.dealabs.com/bons-plans/jeux-pc-rivage-3491599",
+  "https://www.dealabs.com/bons-plans/lot-de-6-marqueurs-feutres-acrylique-sharpie-pointe-pinceau-bleu-via-prevoyez-et-economisez-3491597"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797972467.9249108,
-  "ebay": 1797972467.9249108
+  "ebay": 1797973520.000508
  },
  "ebay_seen": {
   "187110721591": 139.1,
