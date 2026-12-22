@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/xiaomi-18-pro-5g-12256gb-white-pad-8-8128gb-gray-3490647",
-  "https://www.chollometro.com/ofertas/camara-de-fotos-64mp-4k-camara-digital-compacta-con-zoom-16x-2125793",
-  "https://www.chollometro.com/ofertas/2x-ambar-1900-sin-filtrar-12-botellas-x-33cl-58-volumen-de-alcohol-078eur-unidad-2125792",
-  "https://www.chollometro.com/ofertas/pantalon-hollister-co-baggy-utility-azul-65-2095eur-pvp-5995eur-tallas-xs-l-en-zalando-2125790",
   "https://www.chollometro.com/ofertas/baseus-bc2s-auriculares-abiertos-auriculares-de-clip-cloudcomfort-hi-res-ldac-superbass-20-varios-colores-2125789",
   "https://www.chollometro.com/ofertas/odk-escritorio-con-3-cajones-de-tela-100x48cm-blanco-escritorio-ordenador-con-puerto-y-toma-de-carga-usb-mesa-con-estantes-2125788",
   "https://www.chollometro.com/ofertas/auriculares-gaming-patriot-viper-pv3607umlk-71-negro-62-minimo-historico-1990eur-pvpr-52eur-en-el-corte-ingles-2125787",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/nike-vomero-premium-5071303",
   "https://www.hotukdeals.com/deals/kitkat-2-finger-white-chocolate-biscuit-bars-multipack-8-x-207g-ps142ss-5071302",
   "https://www.hotukdeals.com/deals/byd-dolphin-surf-65kw115kw-active-30kwh43kwh-5dr-auto-electric-hatchback-pre-reg-inc-car-tax-collection-from-different-locations-5071301",
-  "https://www.hotukdeals.com/deals/hollow-knight-voidheart-edition-xbox-xsone-pegi-7-5071304"
+  "https://www.hotukdeals.com/deals/hollow-knight-voidheart-edition-xbox-xsone-pegi-7-5071304",
+  "https://www.dealabs.com/bons-plans/wd-western-digital-my-book-16-to-3490999",
+  "https://www.dealabs.com/bons-plans/col-roule-brosse-uniqlo-homme-100-coton-manches-longues-6-coloris-tailles-du-xs-au-xl-3490997",
+  "https://www.hotukdeals.com/deals/ps10-tuesday-loreal-no7-lumene-soap-glory-nipfab-olay-more-ps150-cc-5071306",
+  "https://www.hotukdeals.com/deals/ghost-of-tsushima-directors-cut-ps5-free-cc-5071305"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797902985.8389673,
-  "ebay": 1797902985.8389673
+  "ebay": 1797904045.7521815
  },
  "ebay_seen": {
   "187110721591": 139.1,
