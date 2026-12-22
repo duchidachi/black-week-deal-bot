@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T02:04:04+00:00"
+   "checked": "2026-12-22T02:36:56+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T02:04:16+00:00"
+   "checked": "2026-12-22T02:35:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T02:03:04+00:00"
+   "checked": "2026-12-22T02:36:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T02:03:44+00:00"
+   "checked": "2026-12-22T02:37:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T02:04:28+00:00"
+   "checked": "2026-12-22T02:36:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T02:03:22+00:00"
+   "checked": "2026-12-22T02:35:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-22T02:04:39+00:00"
+   "checked": "2026-12-22T02:36:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/funda-duro-estuche-case-compatible-con-xiaomi-electric-air-compressor-2-pro-funda-solo-negro-yc88011-2125795",
-  "https://www.hotukdeals.com/deals/ladies-blanket-stitch-mini-boot-slippers-free-click-and-collect-5070911",
-  "https://www.hotukdeals.com/deals/bendicks-mint-collection-200g-5070910",
   "https://www.hotukdeals.com/deals/rubies-official-skeleton-bat-childs-fancy-dress-5070909",
   "https://www.hotukdeals.com/deals/victorinox-tinker-swiss-army-knife-pocket-multitool-12-functions-5070908",
   "https://www.hotukdeals.com/deals/2k-vlogging-camera-with-360-rotatable-lens-wifi-handheld-pocket-camera-with-32gb-sd-card-5070907",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/boots-upper-arm-blood-pressure-monitor-ps9-with-student-discount-ps150-cc-5071318",
   "https://www.hotukdeals.com/deals/boys-neutral-crew-neck-t-shirts-10-pack-ages-3-to-13-years-14-15-yrs-ps15-free-cc-5071317",
   "https://www.hotukdeals.com/deals/the-last-of-us-part-ii-remastered-ps5-5071316",
-  "https://www.hotukdeals.com/deals/roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-co-designed-by-richard-garfield-5071315"
+  "https://www.hotukdeals.com/deals/roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-co-designed-by-richard-garfield-5071315",
+  "https://www.mydealz.de/deals/mae-ploy-panang-currypaste-authentisches-thai-curry-400-g-256eur-kruger-glitzerista-punsch-pflaume-zimt-o-orange-wintergewurz-200g-283eur-2899887",
+  "https://www.preisjaeger.at/deals/roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-von-richard-garfield-374766",
+  "https://www.hotukdeals.com/deals/roguebook-deluxe-edition-ps4ps5-game-3-add-ons-5071319"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797904970.4566422,
-  "ebay": 1797906000.9296532
+  "geizhals": 1797906925.096395,
+  "ebay": 1797906925.096395
  },
  "ebay_seen": {
   "187110721591": 139.1,
