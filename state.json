@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T15:17:36+00:00"
+   "checked": "2026-12-22T15:51:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T15:17:00+00:00"
+   "checked": "2026-12-22T15:52:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T15:18:08+00:00"
+   "checked": "2026-12-22T15:51:18+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T15:16:42+00:00"
+   "checked": "2026-12-22T15:50:40+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T15:17:53+00:00"
+   "checked": "2026-12-22T15:51:34+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T15:18:24+00:00"
+   "checked": "2026-12-22T15:50:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T15:17:15+00:00"
+   "checked": "2026-12-22T15:51:47+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/oppo-enco-air5-pro-wireless-earbuds-bluetooth-60-55db-anc-pearl-white-5071411",
-  "https://www.mydealz.de/deals/brast-whirlpool-mspa-rova-mit-fester-aussenwand-o182x70cm-2899987",
-  "https://www.mydealz.de/deals/land-berge-abo-6-ausgaben-fur-37-eur-mit-35-eur-zalando-oder-30-eur-bestchoice-gutschein-2899444",
-  "https://www.mydealz.de/deals/celtae-brettspiel-1-4-personen-bgg-71-fur-995-eur-bei-amazon-mit-prime-2899986",
-  "https://www.dealabs.com/bons-plans/sweat-zippe-esmera-men-homme-plusieurs-tailles-disponibles-2-coloris-3491081",
-  "https://www.dealabs.com/bons-plans/switch-2-batterie-amovible-3491080",
-  "https://www.dealabs.com/bons-plans/pull-marin-de-voile-homme-tribord-100-bleu-marine-col-boutonne-interieur-gratte-du-s-au-xxxl-3491079",
-  "https://www.dealabs.com/bons-plans/range-telecommandes-londo-a-5-compartiments-3491078",
-  "https://www.chollometro.com/ofertas/bosch-lavavajillas-libre-instalacion-60-cm-blanco-sms2itw66e-2126604",
-  "https://www.chollometro.com/ofertas/duende-de-navidad-brokk-20-cm-variado-71-175eur-pvp-599eur-solo-en-tienda-fisica-en-jysk-2126603",
-  "https://www.chollometro.com/ofertas/gratis-entrada-doble-al-zoo-de-barcelona-de-adulto-e-infantil-22-y-23-de-diciembre-familiares-o-amigos-que-acompanen-a-un-nino-2105464",
-  "https://www.hotukdeals.com/deals/quick-glam-value-beauty-box-kit-worth-over-ps63-5071415",
-  "https://www.mydealz.de/deals/lego-icons-11385-star-trek-uss-enterprise-ncc-1701-brucke-2899993",
-  "https://www.mydealz.de/deals/grosse-xxl-the-north-face-herren-daunenjacke-2899992",
-  "https://www.mydealz.de/deals/mastercard-at-bookingcom-4-a-7-cashbach-2899949",
-  "https://www.mydealz.de/deals/aqara-prasenzsensor-fp2-mit-ki-60ghz-mmwave-radar-prasenzmelder-wlan-ble-2899990",
-  "https://www.mydealz.de/deals/endangered-kooperatives-brettspiel-deutsch-fur-2089-eur-bei-spiele-offensive-preis-2089-eur-1599-eur-490-eur-zuschlag-2899989",
-  "https://www.mydealz.de/deals/cupra-raval-plus-inkl-lieferung-135ps-37-kwh-auch-endurance-211-ps-52-kwh-oder-vz-226-ps-5j-garantie-eu-neuwagenforderfahig-2899988",
-  "https://www.preisjaeger.at/deals/teil-gzg-ab-0401-bahlsen-11-cream-choc-gratis-testen-aktion-374774",
   "https://www.preisjaeger.at/deals/3x-satechi-dual-smart-outlet-wlan-steckdose-bei-ibood-374360",
   "https://www.preisjaeger.at/deals/oeticket-15-rabatt-in-form-von-3x-payback-punkte-374775",
   "https://www.dealabs.com/bons-plans/sweatshirt-zippe-a-capuche-homme-the-north-face-evolution-simple-dome-noir-ou-gris-3491086",
@@ -1558,7 +1539,26 @@
   "https://www.chollometro.com/ofertas/phuket-tailandia-hotel-5-en-patong-con-desayuno-almuerzo-o-cena-y-coctel-diario-5-noches-599eur-2-personas-sin-vuelos-2127199",
   "https://nl.pepper.com/aanbiedingen/tot-40-korting-op-dames-en-herenschoenen-oa-skechers-en-gabor-at-bol-433402",
   "https://www.hotukdeals.com/deals/tomb-raider-anniversary-pc-5071768",
-  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-shredders-revenge-ps5-ps4-pc-xbox-switch-5071767"
+  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-shredders-revenge-ps5-ps4-pc-xbox-switch-5071767",
+  "https://www.mydealz.de/deals/hisense-75ur9ds-75-rgb-miniled-tv-hisense-32s6s-roamview-gratis-durch-weiterverkauf-effektiv-deutlich-gunstiger-2900259",
+  "https://www.mydealz.de/deals/kaufland-card-neukunden-tado-heizkorper-thermostat-v3-fur-5399-eur-2900257",
+  "https://www.mydealz.de/deals/unitree-r1-air-intelligenter-humanoider-ki-roboter-mit-20-freiheitsgraden-2880005",
+  "https://www.dealabs.com/bons-plans/repas-de-noel-offert-sur-inscription-cormelles-le-royal-14-3491433",
+  "https://www.dealabs.com/bons-plans/carte-graphique-asrock-radeon-rx-9070-gre-challenger-12-go-alternate-3491431",
+  "https://www.chollometro.com/ofertas/chaqueta-puma-teamliga-hybrid-en-negro-por-24eur-2127207",
+  "https://www.chollometro.com/ofertas/sarten-de-acero-inoxidable-de-26cm-tefal-comfort-max-2127209",
+  "https://www.chollometro.com/ofertas/qpad-dx900-raton-gaming-inalambrico-16000-dpi-negro-2127206",
+  "https://www.chollometro.com/ofertas/orbegozo-cg-4061-cafetera-de-goteo-12-tazas-750w-125-l-2127205",
+  "https://www.chollometro.com/ofertas/altavoz-tronsmart-mirtune-c3-plus-2127204",
+  "https://nl.pepper.com/aanbiedingen/game-tomb-raider-anniversary-pc-433404",
+  "https://nl.pepper.com/aanbiedingen/gratis-decathlon-goede-voornemens-challenge-januari-2500-punten-voor-1-uur-sporten-per-week-433405",
+  "https://nl.pepper.com/aanbiedingen/game-teenage-mutant-ninja-turtles-shredders-revenge-ps5-ps4-xbox-pc-switch-433401",
+  "https://nl.pepper.com/aanbiedingen/ninja-foodi-dubbele-airfryer-76-liter-af200eu-met-code-at-sharkninja-433403",
+  "https://www.hotukdeals.com/deals/ion8-lightweight-steel-water-bottle-600ml20oz-blue-5071774",
+  "https://www.hotukdeals.com/deals/oppo-reno15-fs-5g-smartphone-cph2801-europe-512gb-8gb-twilight-black-oeu-5071773",
+  "https://www.hotukdeals.com/deals/ea-sports-nhl-27-standard-edition-xbox-series-x-disc-videogame-english-5071772",
+  "https://www.hotukdeals.com/deals/box-set-erin-wright-beginnings-of-love-a-contemporary-western-romance-boxset-books-1-2-kindle-edition-5071771",
+  "https://www.hotukdeals.com/deals/after-eight-orange-200g-in-store-bolton-5071770"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797952582.0772796,
-  "ebay": 1797953648.184007
+  "geizhals": 1797954592.36718,
+  "ebay": 1797954592.36718
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2171,7 +2171,8 @@
   "https://www.mydealz.de/deals/netto-pringles-versch-sorten-160g-200g-nur-088-eur-mit-nettoapp-2900044",
   "https://www.mydealz.de/deals/steam-3dmark-benchmark-2884822",
   "https://www.mydealz.de/deals/personalisiert-mediamarkt-onlineoffline-google-pixel-11-256gb-eff-549eur-mit-100eur-gutschein-150eur-trade-in-2890749",
-  "https://www.mydealz.de/deals/penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208"
+  "https://www.mydealz.de/deals/penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208",
+  "https://www.mydealz.de/deals/unitree-r1-air-intelligenter-humanoider-ki-roboter-mit-20-freiheitsgraden-2880005"
  ],
  "geizhals": {}
 }
