@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aufblasbares-partyzelt-zelt-5x4x36-m-disco-bar-haus-550w-geblase-prime-2899617",
-  "https://www.mydealz.de/deals/nintendo-eshop-portal-begleiterkollektion-474eur-portal-1-portal-2-nintendo-switch-co-op-jpn-263eur-2899616",
-  "https://www.mydealz.de/deals/lindt-weihnachtstaschen-kosten-im-6er-pack-nur-636-eur-zzgl-478-eur-versandkosten-bei-kaufland-2899614",
-  "https://www.mydealz.de/deals/hori-infrarotkabine-flare-xl-180-x-120-cm-bis-4-personen-carbonstrahler-2830-w-wlan-smart-home-8-mm-esg-glas-fichte-2899502",
   "https://www.mydealz.de/deals/melitta-latticia-m-kaffeevollautomat-mit-milchsystem-inkl-kaffee-1kg-tasse-2899613",
   "https://www.preisjaeger.at/deals/carromco-smartness-arcadia-40-e-dartboard-mit-app-profi-2-loch-374729",
   "https://www.dealabs.com/bons-plans/barre-de-son-harman-kardon-enchant-1100-3490662",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/sour-patch-kids-sour-then-sweet-sweets-carton-300-g-1-pack-ps190-ss-ps170-max-ss-5071309",
   "https://www.mydealz.de/deals/dell-monitor-p2422h-24-led-1920x1080-ips-hdmi-vga-klasse-a-2899882",
   "https://www.dealabs.com/bons-plans/module-interrupteur-connecte-tapo-s110e-matter-contacts-secs-10a-3491003",
-  "https://www.hotukdeals.com/deals/jurassic-world-evolution-3-playstation-5-playstation-5-xbox-series-x-5071312"
+  "https://www.hotukdeals.com/deals/jurassic-world-evolution-3-playstation-5-playstation-5-xbox-series-x-5071312",
+  "https://www.mydealz.de/deals/roborock-saros-10r-saugroboter-mit-wischfunktion-anhebbarem-wischmopp-22000-pa-2899885",
+  "https://www.mydealz.de/deals/roguebook-deluxe-edition-ps4ps5-spiel-3-add-ons-2899884",
+  "https://www.dealabs.com/bons-plans/2-jeux-pc-steam-au-choix-prestige-collection-xl-ex-infection-free-zone-tales-of-seikyu-3491005",
+  "https://www.dealabs.com/bons-plans/video-speed-editor-gratuit-sur-android-dematerialise-play-store-3491004"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797904970.4566422,
-  "ebay": 1797904970.4566422
+  "ebay": 1797906000.9296532
  },
  "ebay_seen": {
   "187110721591": 139.1,
