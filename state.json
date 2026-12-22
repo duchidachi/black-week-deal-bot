@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/basketball-platze-weltweit-kostenlos-bespielbar-2753656",
-  "https://www.preisjaeger.at/deals/lg-sound-suite-513-soundbar-h7-500-watt-mit-dolby-atmos-flexconnect-technologie-374780",
-  "https://www.dealabs.com/bons-plans/selection-de-doudounes-uniqlo-en-promotion-sans-couture-duvet-hybride-puffertech-3491146",
-  "https://www.dealabs.com/bons-plans/blender-intelligent-ninja-crushboss-onyx-3491147",
-  "https://www.dealabs.com/bons-plans/intermarche-100-en-bons-dachat-sur-le-soin-du-linge-des-40-eur-dachat-max-50-eur-3491145",
-  "https://www.dealabs.com/bons-plans/sejour-4j3n-pour-2-a-istanbul-turquie-hotel-5-golden-tulip-istanbul-bayrampasa-pdj-inclus-du-2801-au-3101-3491144",
-  "https://www.dealabs.com/bons-plans/amazon-echo-spot-noir-3491143",
-  "https://www.dealabs.com/bons-plans/vol-direct-air-france-allerretour-paris-cdg-new-york-etats-unis-du-09-mai-au-23-mai-bagage-a-main-inclus-3491139",
-  "https://www.dealabs.com/bons-plans/boissons-chaudes-et-papillotes-offertes-parade-et-spectacle-de-drones-les-gets-74-3491142",
-  "https://www.dealabs.com/bons-plans/dune-awakening-day-one-edition-ps5-frontaliers-belgique-3491140",
-  "https://www.dealabs.com/bons-plans/veste-polaire-chaude-de-voile-femme-decathlon-500-bleu-marine-xs-a-2xl-400gm2-coupe-vent-deperlante-3-coloris-3491138",
-  "https://www.chollometro.com/ofertas/enri-cuadernos-a5-pack-de-5-libretas-tapa-dura-80-hojas-cuadricula-4x4-surtido-colores-aleatorio-2126695",
   "https://www.chollometro.com/ofertas/lego-creator-3-en-1-animales-marinos-hermosos-delfines-31385-2126694",
   "https://www.chollometro.com/ofertas/humidificador-3l-con-sensor-de-humedad-26db-silencioso-negro-30h-autonomia-top-fill-boquilla-360-luz-ambiental-2126693",
   "https://www.chollometro.com/ofertas/mando-inalambrico-turtle-beach-rematch-minecraft-dungeons-ii-para-nintendo-switch-2-2126691",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/ring-battery-video-doorbell-plus-1536p-hd-5071815",
   "https://www.hotukdeals.com/deals/11-games-available-for-free-on-steam-5071808",
   "https://www.hotukdeals.com/deals/aunt-bessies-roasties-600g-ps149ahoney-glazed-parsnips-500g-ps199-at-farmfoods-instore-5071814",
-  "https://www.hotukdeals.com/deals/obdeleven-3-5071813"
+  "https://www.hotukdeals.com/deals/obdeleven-3-5071813",
+  "https://www.mydealz.de/deals/freiarm-nahmaschine-nahmaschine-texi-bro-mit-servo-antrieb-2900291",
+  "https://www.dealabs.com/bons-plans/les-arcs-73-sessions-de-laser-game-hero-touch-gratuites-des-5-ans-les-23-et-30-decembre-3491482",
+  "https://www.chollometro.com/ofertas/extensor-de-alcance-asus-rp-ax50-ax1500-dual-band-wifi-6-2127343",
+  "https://www.chollometro.com/ofertas/songmics-12-cajas-organizadores-apilables-de-zapatos-desde-espana-2127342",
+  "https://www.chollometro.com/ofertas/juego-de-dardos-red-dragon-peter-wright-snakebite-2127341",
+  "https://www.chollometro.com/ofertas/under-armour-boxed-sports-updated-shirt-camiseta-hombre-2127340",
+  "https://www.chollometro.com/ofertas/muvit-io-camara-con-bateria-exterior-wifi-fullhd-1080p-panel-solar-3w-2127338",
+  "https://nl.pepper.com/kortingscode/klok-20-korting-433416",
+  "https://www.hotukdeals.com/deals/abercrombie-fitch-coat-ypb-on-the-go-6am-puffer-jacket-5071820",
+  "https://www.hotukdeals.com/deals/unhackme-1990-5071819",
+  "https://www.hotukdeals.com/deals/vaseline-healthy-plus-3-pack-soap-bars-lux-bright-impress-3-pack-soap-bars-only-ps1-at-farmfoods-instore-5071818",
+  "https://www.hotukdeals.com/deals/atticus-lt-lo-gore-tex-2-colours-available-dark-brown-nubuck-black-leather-free-delivery-5071817"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797958572.553428,
-  "ebay": 1797958572.553428
+  "ebay": 1797959623.6130397
  },
  "ebay_seen": {
   "187110721591": 139.1,
