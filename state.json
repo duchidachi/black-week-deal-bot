@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/dewalt-scie-a-table-heavy-duty-250-mm-dwe7492-qs-3491288",
-  "https://www.dealabs.com/bons-plans/ecran-pc-asus-rog-xg27aqdmes-r-qhd-qd-oled-240-hz-hdr-10-hdmi-21-dp-14-3491287",
-  "https://www.dealabs.com/bons-plans/the-elder-scrolls-iii-morrowind-goty-edition-dematerialise-sur-pc-3491286",
-  "https://www.dealabs.com/bons-plans/les-architectes-damytis-3491285",
-  "https://www.dealabs.com/bons-plans/rauha-3491284",
-  "https://www.dealabs.com/bons-plans/selection-de-chaussures-de-running-homme-kiprun-asics-new-balance-brooks-mizuno-adidas-et-puma-en-promotion-3491283",
-  "https://www.dealabs.com/bons-plans/festival-3491281",
-  "https://www.dealabs.com/bons-plans/lego-playstation-72306-via-40-euros-en-bon-dachat-3491280",
-  "https://www.dealabs.com/bons-plans/ea-sports-fc-27-sur-nintendo-switch-3491278",
-  "https://www.chollometro.com/ofertas/by-amazon-mezcla-de-frutos-secos-y-pasas-200g-cr-2126929",
   "https://www.chollometro.com/ofertas/barbacoa-campingaz-select-3-ls-plus-2126927",
   "https://www.chollometro.com/ofertas/amd-epyc-model-7303-milan-16-core-socket-sp3-tray-100-000001288-2126922",
   "https://www.chollometro.com/ofertas/battlefield-6-playstation-5-2126920",
@@ -1558,7 +1548,17 @@
   "https://www.mydealz.de/deals/mattel-minecraft-basic-pluschfigur-modelle-konnen-variieren-biene-2900383",
   "https://www.preisjaeger.at/deals/intel-arc-pro-b50-zum-tiefstpreis-374822",
   "https://www.chollometro.com/ofertas/2x-la-vieja-fabrica-mermelada-de-frutas-del-bosque-con-endulzante-100-natural-280g-231eur-unidad-2127621",
-  "https://www.chollometro.com/ofertas/turron-chocolate-suchard-230g-x-299eur-2127620"
+  "https://www.chollometro.com/ofertas/turron-chocolate-suchard-230g-x-299eur-2127620",
+  "https://www.mydealz.de/deals/20-auf-google-play-bei-penni-2900384",
+  "https://www.dealabs.com/bons-plans/reconditionner-casque-apple-airpods-max-minuit-reduction-de-bruit-3491611",
+  "https://www.dealabs.com/bons-plans/tondeuse-corps-gillette-labs-body-intimate-4077eur-dont-2038eur-en-avantage-carte-jusquau-3012-3491609",
+  "https://www.dealabs.com/bons-plans/reconditionner-ecouteurs-apple-airpods-pro-3491608",
+  "https://www.dealabs.com/bons-plans/nike-acg-tour-de-cou-de-trail-reversible-uv-3491607",
+  "https://www.chollometro.com/ofertas/barra-de-sonido-hisense-ax5100q-2127629",
+  "https://www.chollometro.com/ofertas/7-sellos-de-madera-de-navidad-juego-de-sellos-con-bolsa-sellos-creativos-de-navidad-para-cartas-y-tarjetas-accesorio-2127628",
+  "https://www.chollometro.com/ofertas/lampara-proyector-de-techo-para-arbol-de-navidad-ckdsa-hd-6-escenas-2127625",
+  "https://www.chollometro.com/ofertas/talisman-alianzas-la-llamada-del-destino-primera-expansion-cooperativa-en-frances-para-talisman-5a-edicion-2-6-jugadores-12-anos-2127624",
+  "https://www.chollometro.com/ofertas/hasbro-gaming-juego-de-mesa-electronico-operacion-con-estuche-todo-en-uno-version-espanol-portugues-precio-final-con-recompensa-1609eur-2127623"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797974465.6669326,
-  "ebay": 1797974465.6669326
+  "ebay": 1797975518.7030134
  },
  "ebay_seen": {
   "187110721591": 139.1,
