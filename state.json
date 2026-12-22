@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aldi-nord-21-2412-coca-cola-lightzerozerocoffein-fanta-sprite-mezzomix-125-l-fur-079-eur-025-eur-pfand-063-eurl-2899648",
-  "https://www.preisjaeger.at/deals/universal-15-eur-rabatt-ab-89-eur-einkaufswert-ausnahmen-siehe-dealbeschreibung-374740",
-  "https://www.preisjaeger.at/deals/bose-quietcomfort-earbuds-2024-black-374468",
-  "https://www.dealabs.com/bons-plans/no-mans-sky-sur-nintendo-switch-dematerialise-3490693",
-  "https://www.dealabs.com/bons-plans/feandrea-arbre-a-chat-hauteur-143-cm-taille-l-multi-niveaux-3490692",
-  "https://www.dealabs.com/bons-plans/divinity-original-sin-2-definitive-edition-3490688",
-  "https://www.dealabs.com/bons-plans/bundle-jeu-vr-fanatical-dematerialise-steam-3490690",
-  "https://www.dealabs.com/bons-plans/no-mans-sky-nintendo-switch-2-edition-3490687",
-  "https://www.chollometro.com/ofertas/6-joyas-switch-por-menos-de-5-eur-rogue-legacy-095-eur-za-talos-principle-249-eur-es-e-inscryption-499-eur-es-2125843",
-  "https://www.chollometro.com/ofertas/rimmel-london-scandaleyes-exaggerate-eye-definer-delineador-de-ojos-automatico-tono-1-negro-2125842",
-  "https://www.chollometro.com/ofertas/juego-de-mesa-la-clave-perdida-73-bbg-2125841",
-  "https://nl.pepper.com/aanbiedingen/razer-kraken-kitty-v2-wit-433206",
-  "https://www.hotukdeals.com/deals/lenovo-le302-beige-open-ear-bluetooth-earbuds-clip-on-design-5070932",
   "https://www.hotukdeals.com/deals/fiskars-xtract-sw73-hand-saw-for-fresh-wood-16cm-retractable-stainless-steel-blade-free-prime-delivery-5070933",
   "https://www.hotukdeals.com/deals/russell-hobbs-1500w-silent-oscillating-ceramic-heater-4-modes-24hr-timer-overheat-protection-black-gold-wvoucher-5070931",
   "https://www.mydealz.de/deals/tcl-75-p7l-qled-tv-3-allianz-581eur-effektiv-2899654",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/polo-kappa-logo-maltax-5-hombre-blancoazul-63-1499eur-antes-3999eur-tallas-s-3xl-envio-395eur-en-zalando-2126449",
   "https://www.chollometro.com/ofertas/auriculares-diadema-qpad-qh700-premium-stereo-negro-64-3990eur-antes-10990eur-envio-590eur-en-el-corte-ingles-2126448",
   "https://www.hotukdeals.com/deals/t-shirt-5071342",
-  "https://www.hotukdeals.com/deals/ingenuity-bouncity-bounce-vibrating-deluxe-baby-bouncer-free-cc-5071341"
+  "https://www.hotukdeals.com/deals/ingenuity-bouncity-bounce-vibrating-deluxe-baby-bouncer-free-cc-5071341",
+  "https://www.mydealz.de/deals/gross-zimmern-hallenbad-eintritt-fur-schuler-bis-20-jahre-fur-1-eur-statt-3-eur-weihnachtsferien-04-1201-2899919",
+  "https://www.mydealz.de/deals/fantomas-trilogie-louis-de-funes-kauf-stream-full-hd-amazon-video-2899918",
+  "https://www.mydealz.de/deals/troisdorf-2-stunden-gratis-ins-aggua-erlebnisbad-fur-kinder-bis-16-jahre-statt-550-eur-2412-2899917",
+  "https://www.mydealz.de/deals/philips-i9000-prestige-ultra-rasierer-mit-trimmaufsatz-ladestation-reinigungsstation-und-reiseetui-2899916",
+  "https://www.mydealz.de/deals/muller-wmf-kuchenminis-popcornmaker-22-l-fur-50-eur-inkl-versand-2899915",
+  "https://www.mydealz.de/deals/bodum-kenya-kaffeebereiter-350ml-2899908",
+  "https://www.mydealz.de/deals/double-dragon-revive-nintendo-switch-eshop-2899914",
+  "https://www.preisjaeger.at/gutschein/ninjashark-15-rabatt-auf-den-einkauf-zb-ninja-dualzone-xl-heissluftfritteuse-dz901-in-versch-farben-fur-je-12749eur-374614",
+  "https://www.dealabs.com/bons-plans/alien-rogue-incursion-evolved-edition-ps5-3490983",
+  "https://www.dealabs.com/bons-plans/t-shirt-oversize-uniqlo-u-airism-en-coton-violet-clair-ou-jaune-pale-du-xs-au-l-3480772",
+  "https://www.dealabs.com/bons-plans/it-takes-two-sur-xbox-one-series-xs-dematerialise-3491030",
+  "https://www.hotukdeals.com/deals/heera-red-split-lentilschana-dal-2kg-ps1501kg-5071344",
+  "https://www.hotukdeals.com/deals/mcvities-family-circle-biscuit-assortment-400g-sold-shipped-by-iceland-5071343"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797918810.1319525,
-  "ebay": 1797918810.1319525
+  "ebay": 1797919876.0612297
  },
  "ebay_seen": {
   "187110721591": 139.1,
