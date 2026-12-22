@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T18:03:09+00:00"
+   "checked": "2026-12-22T18:37:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T18:03:27+00:00"
+   "checked": "2026-12-22T18:37:17+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
-   "last": 466.98,
-   "checked": "2026-12-22T18:02:51+00:00"
+   "last": 469.78,
+   "checked": "2026-12-22T18:36:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T18:04:02+00:00"
+   "checked": "2026-12-22T18:36:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T18:02:31+00:00"
+   "checked": "2026-12-22T18:36:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T18:04:19+00:00"
+   "checked": "2026-12-22T18:37:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T18:04:38+00:00"
+   "checked": "2026-12-22T18:35:45+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/descuento-meta-glasses-gafas-con-ia-modelos-adventurer-y-fury-2126762",
-  "https://www.chollometro.com/ofertas/spells-pack-2-shadow-spells-2126765",
-  "https://nl.pepper.com/aanbiedingen/dyson-supersonic-nural-fohn-gratis-standaard-eur299-5-ing-cashbackxl-eur27466-433327",
-  "https://www.hotukdeals.com/deals/reflex-active-nexus-calling-smart-watch-and-headphone-set-5071548",
-  "https://www.hotukdeals.com/deals/puma-solarattack-mens-navy-hybrid-padel-racket-with-code-5071546",
-  "https://www.hotukdeals.com/deals/the-escapists-2-pc-5071545",
-  "https://www.mydealz.de/deals/rauha-von-skellig-games-deutsches-grundspiel-fur-2-5-personen-ab-10-jahren-bei-milan-spiele-2900058",
-  "https://www.mydealz.de/deals/bissell-spotclean-proheat-teppichreiniger-2900056",
   "https://www.mydealz.de/deals/ford-ranger-xlt-doka-phev-e-4wd-mit-281-ps-118-kwh-42-km-wltp-ahk-winterpaket-35t-anhangelast-weitere-modelle-dt-neuwagen-2900057",
   "https://www.mydealz.de/deals/telekom-netz-nintendo-switch-2-konsole-2026-mit-congstar-young-allnetsms-flat-125gb-5g-fur-2250eurmonat-995eur-normalos-60eur-2900055",
   "https://www.mydealz.de/deals/motorola-moto-g37-zum-telekom-prepaid-jahrestarif-vergunstigt-2900049",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/hollow-knight-silksong-xbox-onexbox-series-xspc-key-5071879",
   "https://www.hotukdeals.com/deals/gordons-premium-pink-distilled-gin-10-x-250ml-delivered-after-christmas-5071878",
   "https://www.hotukdeals.com/deals/the-descent-descent-into-darkness-4k-limited-edition-steelbook-5071870",
-  "https://www.hotukdeals.com/deals/10-cloverfield-lane-4k-bd-limited-edition-steelbook-5071859"
+  "https://www.hotukdeals.com/deals/10-cloverfield-lane-4k-bd-limited-edition-steelbook-5071859",
+  "https://www.mydealz.de/deals/king-of-queens-die-komplette-serie-king-box-blu-ray-2900325",
+  "https://www.mydealz.de/deals/mediamarkt-lego-city-60497-waschstrasse-fur-3144-eur-bei-abholung-2900324",
+  "https://www.mydealz.de/deals/mmsaturn-3-fur-2-auf-ausgewahlte-mattel-spiele-uno-phase-10-2900322",
+  "https://www.mydealz.de/deals/muc-off-nano-tech-fahrradreiniger-1-liter-hochwirksames-biologisch-abbaubares-reinigungsspray-muc-off-bike-cleaner-850eur-mogl-prime-2897417",
+  "https://www.mydealz.de/deals/action-3012-0501-gp-nimh-akkus-4er-pack-ready-to-use-aaa-950-mah-fur-299-eur-075-eurstk-aa-2500-mah-fur-399-eur-100-eurstk-2900312",
+  "https://www.chollometro.com/cupones/hasta-50-en-looks-premium-llevate-un-15-adicional-2127419",
+  "https://www.chollometro.com/ofertas/pokemon-lets-go-eevee-nuevo-2127418",
+  "https://nl.pepper.com/aanbiedingen/tado-x-starter-kit-met-6-radiatorknoppen-voor-eur34995-433428"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797962536.7052143,
-  "ebay": 1797963604.1204596
+  "geizhals": 1797964533.2989542,
+  "ebay": 1797964533.2989542
  },
  "ebay_seen": {
   "187110721591": 139.1,
