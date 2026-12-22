@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T10:20:24+00:00"
+   "checked": "2026-12-22T10:51:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T10:19:18+00:00"
+   "checked": "2026-12-22T10:52:26+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T10:19:33+00:00"
+   "checked": "2026-12-22T10:53:15+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,51 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T10:20:45+00:00"
+   "checked": "2026-12-22T10:53:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T10:18:59+00:00"
+   "checked": "2026-12-22T10:52:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T10:19:52+00:00"
+   "checked": "2026-12-22T10:52:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T10:18:42+00:00"
+   "checked": "2026-12-22T10:52:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/48-zoll-lg-oled-evo-ai-g5-4k-smart-tv-2899795",
-  "https://www.dealabs.com/bons-plans/montre-automatique-orient-mako-ra-ac0q14l30b-40-mm-verre-saphir-lunette-tournante-20-atm-3490897",
-  "https://www.dealabs.com/bons-plans/montre-automatique-orient-stretto-date-ra-ac0r02l30b-39-mm-verre-saphir-cadran-bleu-5-atm-3490896",
-  "https://www.dealabs.com/codes-promo/jusqua-300eur-de-remise-immediate-au-panier-sur-une-selection-de-tv-samsung-3490894",
-  "https://www.dealabs.com/bons-plans/montre-citizen-eco-drive-ca7069-16a-chronographe-solaire-cadran-blanc-bracelet-cuir-bleu-42-mm-3490895",
-  "https://www.dealabs.com/bons-plans/montre-citizen-eco-drive-super-titanium-ca4610-85z-chronographe-solaire-titane-verre-saphir-43-mm-10-atm-3490893",
-  "https://www.chollometro.com/ofertas/powerbank-yilans-26800-mah-carga-rapida-225-w-usb-c-pantalla-led-y-doble-linterna-2126216",
-  "https://www.chollometro.com/ofertas/adidas-short-regular-fit-negro-2126214",
-  "https://www.chollometro.com/ofertas/american-tourister-urban-groove-ug16-mochila-mujer-36-cm-ligera-gran-espacio-de-almacenamiento-ciudad-uso-diario-17l-negro-2126213",
-  "https://www.chollometro.com/ofertas/reebok-pantalon-de-chandal-vector-azul-electrico-2126212",
-  "https://www.chollometro.com/ofertas/hasta-el-doble-de-uso-gratis-hasta-el-31-1-reseteo-de-limite-extra-antes-del-2412-2126211",
-  "https://www.hotukdeals.com/deals/mcvities-family-circle-biscuit-selection-400g-5071189",
-  "https://www.mydealz.de/deals/shelly-power-strip-4-gen4-4fach-3500w-typ-f-zigbee-matter-wlan-bluetooth-homekit-smart-home-steckdosenleiste-3er-pack-2899798",
-  "https://www.dealabs.com/bons-plans/montre-automatique-orient-bambino-ra-ac0029e30b-41-mm-cadran-vert-bracelet-cuir-fond-transparent-3490899",
-  "https://www.dealabs.com/bons-plans/govee-torchiere-lampadaire-led-rgbwwic-lampe-sur-pied-a-3-zones-170cm-3490898",
-  "https://www.mydealz.de/deals/cb-aeg-waschtrockner-9000-sensidry-90-kg-waschen-60-kg-trocknen-l9wef80690-2899800",
-  "https://www.mydealz.de/deals/shelly-plug-m-premium-bundle-2899799",
-  "https://www.preisjaeger.at/deals/thalia-25-rabatt-auf-horbuch-downloads-mit-code-bis-2512-374764",
-  "https://www.dealabs.com/bons-plans/prime-batterie-externe-ecoflow-rapid-25-000-mah-170-w-3490903",
-  "https://www.dealabs.com/bons-plans/pc-portable-lenovo-ideapad-slim-3i-153-wuxga-1610-intel-core-7-350-16-go-ram-ddr5-ssd-512-go-win-11-azerty-3490901",
   "https://www.dealabs.com/bons-plans/denon-avr-x1800h-dab-amplificateur-av-home-cinema-72-canaux-noir-3490902",
   "https://www.dealabs.com/bons-plans/adaptateur-usb-c-belkin-20-w-cubic-blanc-3490900",
   "https://www.chollometro.com/ofertas/head-radical-jr-26-raquetas-de-tenis-unisex-00-2423eur-0-2797eur-2126223",
@@ -1558,7 +1538,27 @@
   "https://www.chollometro.com/ofertas/puntos-de-luz-rgb-2126806",
   "https://www.chollometro.com/ofertas/numskull-lampara-de-caja-de-luz-led-de-acrilico-oficial-fortnite-diseno-de-llama-2126804",
   "https://www.chollometro.com/ofertas/purina-pro-plan-optiweight-small-mini-adult-light-sterilised-3-kg-cad-31122026-2126802",
-  "https://www.hotukdeals.com/deals/lego-city-yellow-taxi-60487-5071573"
+  "https://www.hotukdeals.com/deals/lego-city-yellow-taxi-60487-5071573",
+  "https://www.mydealz.de/deals/telekom-glasfaser-150-mbits-magentatv-smart-rtl-und-netflix-disney-oder-hbo-max-400eur-cb-eff-3212eur-mtl-300er-eff-3649eur-2900079",
+  "https://www.mydealz.de/deals/lego-brickheadz-40924-megatron-roboter-und-fahrzeug-2099-eur-inkl-versand-2900078",
+  "https://www.mydealz.de/deals/lego-brickheadz-40801-stranger-things-mike-dustin-lucas-und-will-3149-eur-inkl-versand-2900076",
+  "https://www.mydealz.de/deals/philips-hue-white-e27-1100lm-bluetooth-starter-kit-3-lampen-bridge-dimmschalter-2900077",
+  "https://www.mydealz.de/deals/puma-teamgoal-s-sporttasche-rot-2900074",
+  "https://www.mydealz.de/deals/audi-a6-avant-e-tron-286-ps-83-kwh-auch-performance-367-ps-o-428-ps-quattro-100-kwh-eu-neuwagen-tz-2900075",
+  "https://www.dealabs.com/codes-promo/apple-iphone-18-pro-max-256-go-noir-3491232",
+  "https://www.dealabs.com/bons-plans/pokemon-peluche-goupix-203-cm-3491231",
+  "https://www.dealabs.com/bons-plans/membre-confo-enceinte-sono-hisense-party-thunder-hp500-3491230",
+  "https://www.dealabs.com/bons-plans/william-sheller-triple-best-of-3cd-3491228",
+  "https://www.chollometro.com/ofertas/esil-detergente-liquido-marsella-160-lavados-primaprix-2126833",
+  "https://www.chollometro.com/ofertas/transmisor-de-audio-fm-bluetooth-2-puertos-usb-de-carga-rapida-usb-a-y-usb-c-pd-2126831",
+  "https://www.chollometro.com/ofertas/miquelrius-agenda-2027-dia-por-pagina-a5-espanol-negro-2126827",
+  "https://www.chollometro.com/ofertas/miquelrius-agenda-2027-semana-vista-espiral-espanol-drops-ingles-y-portugues-16-x-218-cm-papel-marfil-80-gm2-cubierta-rigida-2126825",
+  "https://www.chollometro.com/ofertas/miquelrius-agenda-2027-dia-por-pagina-espiral-espanol-grid-ingles-y-portugues-164-x-218-cm-papel-marfil-80-gm2-2126823",
+  "https://nl.pepper.com/aanbiedingen/hogwarts-legacy-nintendo-switch-433340",
+  "https://www.hotukdeals.com/deals/5-nights-northern-europe-cruise-full-board-i-2-adults-i-from-southampton-i-inside-cabin-i-po-i-8th-13th-feb-2027-wcode-5071577",
+  "https://www.hotukdeals.com/deals/salomon-mens-x-ultra-360-hiking-shoes-earthdelicioso-5071576",
+  "https://www.hotukdeals.com/deals/sealskinz-raynham-waterproof-all-weather-mid-length-merino-wool-sock-5071575",
+  "https://www.hotukdeals.com/deals/morrisons-the-best-peppadew-cream-cheese-bites-270g-5071574"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797934704.9160025,
-  "ebay": 1797935774.7376566
+  "geizhals": 1797936700.6187518,
+  "ebay": 1797936700.6187518
  },
  "ebay_seen": {
   "187110721591": 139.1,
