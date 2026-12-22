@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/montre-casio-abl-100we-1bef-bluetooth-3490640",
-  "https://www.dealabs.com/bons-plans/seances-de-cinema-offertes-dune-troisieme-partie-camembert-villemur-sur-tarn-31-3490639",
-  "https://www.dealabs.com/bons-plans/etudiants-sur-reservation-distribution-gratuite-de-legumes-frais-le-12-janvier-campus-bayonne-64-3490638",
-  "https://www.dealabs.com/bons-plans/iphone-18-pro-256-go-bordeaux-3490637",
-  "https://www.dealabs.com/bons-plans/code-vein-ii-ps5-3490635",
-  "https://www.dealabs.com/bons-plans/montre-casio-w-800hd-1avef-3490636",
   "https://www.dealabs.com/bons-plans/friteuse-tristar-pd-8950-3l-2-000-watts-3490634",
   "https://www.chollometro.com/ofertas/mattel-disney-princess-cenicienta-muneca-sorpresa-y-accesorios-8-sorpresas-caja-joyero-corazon-anillo-infantil-y-9-piezas-cenicienta-2125752",
   "https://www.chollometro.com/ofertas/chaleco-puffertech-de-hombre-amarillo-en-uniqlo-tallas-xs-s-xxl-y-3xl-2125751",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/lego-technic-batmobile-tumbler-42239-2126395",
   "https://www.chollometro.com/ofertas/pioneer-dj-giradiscos-mod-plx-500-de-alto-par-usb-2126394",
   "https://www.chollometro.com/ofertas/asmodee-brainbox-futbol-juego-de-cartas-de-memoria-y-observacion-2126393",
-  "https://www.chollometro.com/ofertas/asmodee-star-wars-shatterpoint-this-is-rogue-one-squad-pack-expansion-2126391"
+  "https://www.chollometro.com/ofertas/asmodee-star-wars-shatterpoint-this-is-rogue-one-squad-pack-expansion-2126391",
+  "https://www.chollometro.com/ofertas/bad-people-conjunto-completo-el-juego-de-fiesta-que-probablemente-no-deberias-jugar-y-el-paquete-de-expansion-brutal-de-nsfw-2126396",
+  "https://nl.pepper.com/aanbiedingen/psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272",
+  "https://www.hotukdeals.com/deals/oral-b-io2-electric-toothbrush-christmas-edition-in-pink-black-4-brush-heads-travel-case-free-delivery-with-getyourgifts-5071253",
+  "https://www.hotukdeals.com/deals/horizon-zero-dawn-remastered-ps5-5071252",
+  "https://www.hotukdeals.com/deals/destroy-all-humans-nintendo-switch-2-5071251",
+  "https://www.hotukdeals.com/deals/returnal-ps5-5071250"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797897079.2872412,
-  "ebay": 1797897079.2872412
+  "ebay": 1797898116.5815325
  },
  "ebay_seen": {
   "187110721591": 139.1,
