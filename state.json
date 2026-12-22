@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T00:58:09+00:00"
+   "checked": "2026-12-22T01:30:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T00:57:24+00:00"
+   "checked": "2026-12-22T01:30:04+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T00:58:41+00:00"
+   "checked": "2026-12-22T01:31:18+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T00:57:54+00:00"
+   "checked": "2026-12-22T01:31:33+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T00:58:28+00:00"
+   "checked": "2026-12-22T01:31:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T00:59:00+00:00"
+   "checked": "2026-12-22T01:32:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 527.91,
-   "checked": "2026-12-22T00:57:13+00:00"
+   "checked": "2026-12-22T01:30:59+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/flaconi-hugo-boss-bottled-absolu-parfum-intense-100ml-fur-5577-eur-oder-50ml-fur-4645-eur-2899612",
   "https://www.mydealz.de/deals/prime-brennenstuhl-mini-led-taschenlampe-mtl-600-a-600lm-schlusselanhanger-mit-werkzeug-funktion-2899611",
   "https://www.mydealz.de/deals/aberfeldy-12-jahre-single-malt-scotch-whisky-in-metallbox-zb-als-weihnachtsgeschenk-07l-40-prime-spar-abo-2379eur-bei-5-spar-abos-2899610",
   "https://www.mydealz.de/deals/mit-dem-deutschlandticket-nach-danzig-polen-fur-842eur-aufpreis-statt-1949eur-bahn-uber-stettin-pro-strecke-stadtetrip-januar-2027-2899609",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/t-shirt-oversize-uniqlo-u-airism-en-coton-jaune-ou-violet-clair-tailles-du-xs-au-l-3490986",
   "https://www.hotukdeals.com/deals/official-xbox-wireless-gaming-headset-5071299",
   "https://www.dealabs.com/bons-plans/pantalon-en-velours-cotele-uniqlo-smart-stretch-homme-coupe-slim-5-coloris-tailles-du-28-au-40-3490991",
-  "https://www.dealabs.com/bons-plans/chemise-a-carreaux-en-flanelle-uniqlo-homme-100-coton-bleu-tailles-xs-a-xl-et-3xl-3490990"
+  "https://www.dealabs.com/bons-plans/chemise-a-carreaux-en-flanelle-uniqlo-homme-100-coton-bleu-tailles-xs-a-xl-et-3xl-3490990",
+  "https://www.hotukdeals.com/deals/lego-botanicals-wreath-festive-home-decor-set-10340-w-code-free-cc-5071300"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797901017.2649016,
-  "ebay": 1797902063.712611
+  "geizhals": 1797902985.8389673,
+  "ebay": 1797902985.8389673
  },
  "ebay_seen": {
   "187110721591": 139.1,
