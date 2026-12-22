@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T14:43:59+00:00"
+   "checked": "2026-12-22T15:17:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T14:43:30+00:00"
+   "checked": "2026-12-22T15:17:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T14:44:47+00:00"
+   "checked": "2026-12-22T15:18:08+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T14:45:07+00:00"
+   "checked": "2026-12-22T15:16:42+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T14:44:36+00:00"
+   "checked": "2026-12-22T15:17:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T14:43:44+00:00"
+   "checked": "2026-12-22T15:18:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T14:44:18+00:00"
+   "checked": "2026-12-22T15:17:15+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cmj-rc-cars-road-rebel-police-pursuit-124-scale-remote-control-toy-car-any-3-for-ps20-5071394",
-  "https://www.hotukdeals.com/deals/jr-pearse-nelson-secrets-by-starlight-a-paranormal-womens-fiction-novel-moon-garden-mysteries-book-1-kindle-edition-5071393",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-s26-ultra-s-pen-grey-white-delayed-despatch-5071392",
-  "https://www.hotukdeals.com/deals/andrew-aziz-how-to-day-trade-for-a-living-a-beginners-guide-to-trading-tools-and-tactics-money-management-discipline-kindle-edition-5071390",
-  "https://www.hotukdeals.com/deals/bosch-plus-3-sds-plus-masonry-drill-bit-set-8-pieces-5071389",
-  "https://www.hotukdeals.com/deals/molly-black-girl-one-murder-a-maya-gray-fbi-suspense-thriller-book-1-kindle-edition-5071388",
-  "https://www.hotukdeals.com/deals/amazon-basics-25w-qi22-certified-wireless-charging-pad-5071387",
-  "https://www.mydealz.de/deals/metroid-ravenous-special-edition-vorbestellung-muller-verfugbarkeit-2899974",
-  "https://www.mydealz.de/deals/philips-baristina-bar30560-espressomaschine-mit-mahlwerk-fur-244-eur-versandkostenfrei-bei-mediamarkt-lieferung-23-2412-2899973",
   "https://www.preisjaeger.at/deals/apple-40w-dynamic-power-adapter-mit-60-w-max-bei-amazon-374739",
   "https://www.preisjaeger.at/deals/gran-turismo-7-standard-edition-playstation-5-lieferung-vor-weihnachten-nach-weihnachten-2196eur-374738",
   "https://www.dealabs.com/bons-plans/pack-volant-pedales-logitech-g29-driving-force-compatible-ps4-ps5-pc-et-mac-via-odr-40eur-retrait-magasin-3491063",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/gafas-4k-ai-camara-165-idiomas-chatgpt-2127126",
   "https://nl.pepper.com/aanbiedingen/two-point-hospital-pc-game-steam-433399",
   "https://www.hotukdeals.com/deals/clinique-happy-for-women-edp-30ml-clinique-happy-for-men-edt-50ml-ps1699-5071756",
-  "https://www.hotukdeals.com/deals/pc-dungeon-clawler-free-to-keep-5071754"
+  "https://www.hotukdeals.com/deals/pc-dungeon-clawler-free-to-keep-5071754",
+  "https://www.mydealz.de/deals/hp-officejet-pro-8125-multifunktionsdrucker-tinte-farbe-a4-duplex-adf-wlanlanusb-airprint-alza-lieferung-paketshop-2900241",
+  "https://www.mydealz.de/deals/amazon-prime-lego-marvel-76341-groot-im-ravager-outfit-fur-3739-eur-660-eur-rabatt-an-der-kasse-2900240",
+  "https://www.preisjaeger.at/deals/dragon-quest-i-ii-hd-2d-remake-ps5-374811",
+  "https://www.dealabs.com/bons-plans/boissons-chaudes-reblochon-et-fromage-local-offerts-la-clusaz-74-3491412",
+  "https://www.dealabs.com/bons-plans/habitants-repas-du-reveillon-du-31-decembre-offerts-entree-plat-dessert-boissons-pour-tous-personnes-seules-demunis-paris-75-3491410",
+  "https://www.chollometro.com/ofertas/recopilatorio-lidl-bazar-2812-0301-nivel-laser-parkside-tripode-2499eur-wd-40-499eur-lava-aspirador-6499eur-freidora-67l-4299eur-2127142",
+  "https://www.chollometro.com/ofertas/epic-games-regala-dungeon-clawler-hoy-1700-24h-2127129",
+  "https://www.hotukdeals.com/deals/zte-nubia-neo-3-5g-8256gb-672-120hz-50mp-camera-5000mah-gaming-smartphone-5071758",
+  "https://www.hotukdeals.com/deals/milk-chocolate-flavoured-coins-2025g-5071757"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797950591.6415153,
-  "ebay": 1797951648.6660671
+  "geizhals": 1797952582.0772796,
+  "ebay": 1797952582.0772796
  },
  "ebay_seen": {
   "187110721591": 139.1,
