@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/under-armour-rival-flc-jogginghose-sml-bei-picksport-2900137",
-  "https://www.mydealz.de/deals/zungenschaber-aus-edelstahl-2900138",
-  "https://www.mydealz.de/gutscheine/flaschenpost-gutschein-fur-eine-versandkostenfreie-lieferung-2900136",
-  "https://www.dealabs.com/bons-plans/boucles-doreilles-guess-life-in-4g-3491309",
-  "https://www.dealabs.com/bons-plans/jeu-de-societe-pili-pili-via-595eur-sur-la-carte-3491308",
-  "https://www.dealabs.com/bons-plans/blurams-4mp-camera-surveillance-exterieur-sans-fil-solaire-wifi-3491307",
-  "https://www.dealabs.com/bons-plans/boucles-doreilles-guess-huggie-me-3491306",
-  "https://www.dealabs.com/bons-plans/collier-guess-ace-of-diamonds-3491304",
-  "https://www.chollometro.com/ofertas/polti-vaporetto-sv460-double-escoba-a-vapor-2-en-1-con-limpiador-portatil-2126954",
-  "https://www.chollometro.com/ofertas/2x-lindt-excellence-chocolate-negro-con-higo-100g-tableta-de-chocolate-negro-intenso-con-trozos-de-higo-317eur-unidad-2126953",
-  "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-47-descuentos-del-85-al-50-como-nuevo-muy-bueno-y-bueno-2126952",
-  "https://www.chollometro.com/ofertas/lego-minecraft-el-esqueleto-21594-2126951",
   "https://www.chollometro.com/ofertas/venecia-vuelos-desde-madrid-hotel-3-noches-por-95eurpersona-enero-2126961",
   "https://www.chollometro.com/ofertas/sobrecamisa-g-star-raw-shirt-jacket-beige-de-mujer-d28436-e347-b444-2126942",
   "https://www.chollometro.com/ofertas/monitor-gaming-aoc-25g4kur-245-fhd-fast-ips-420hz-oc-03ms-mprt-displayhdr-400-g-sync-hub-usb-32-2126940",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/sniper-elite-v2-remastered-5072034",
   "https://www.hotukdeals.com/deals/asus-prime-b850-plus-csm-motherboard-amd-socket-am5-pci-e-50-25gbe-ddr5-5072033",
   "https://www.hotukdeals.com/deals/lego-speed-champions-time-machine-from-back-to-the-future-77256-5072032",
-  "https://www.hotukdeals.com/deals/sniper-elite-3-ultimate-edition-5072030"
+  "https://www.hotukdeals.com/deals/sniper-elite-3-ultimate-edition-5072030",
+  "https://www.mydealz.de/deals/bplatz-french-avenue-zenith-tobacco-eau-de-parfum-100ml-suss-rauchig-mit-schoko-und-honig-ahnlich-dior-tobacolor-parfumo-pl-88-2900390",
+  "https://www.mydealz.de/deals/wiha-wasserpumpenzange-industrial-300-mm-36041-druckknopf-extra-schmaler-kopf-chrom-vanadium-molybdan-stahl-prime-2897817",
+  "https://www.mydealz.de/deals/dynaudio-emit-m10-stereo-regallautsprecher-in-nussbaum-paarpreis-2900389",
+  "https://www.mydealz.de/deals/onkyo-tx-nr-7100-92-av-receiver-inkl-dirac-live-dolby-atmos-imax-enhanced-btwi-fi-hdmi-21-6xin2xout-2900388",
+  "https://www.dealabs.com/bons-plans/shin-megami-tensei-v-vengeance-xbox-3491626",
+  "https://www.dealabs.com/bons-plans/gamewatch-nintendo-console-retro-the-legend-of-zelda-3491625",
+  "https://www.chollometro.com/ofertas/20-cursos-de-udemy-en-espanol-gratis-unreal-engine-5-github-oracle-sql-deepseek-ia-ciberseguridad-canva-zoom-rrhh-y-mas-2127650",
+  "https://nl.pepper.com/aanbiedingen/unrailed-amazon-luna-claimen-433436",
+  "https://nl.pepper.com/aanbiedingen/motorolie-castrol-rn17-433435",
+  "https://www.hotukdeals.com/deals/zombie-army-trilogy-5072039",
+  "https://www.hotukdeals.com/deals/playstation-dualsense-wireless-controller-galactic-purple-5072038",
+  "https://www.hotukdeals.com/deals/zombie-army-4-dead-war-5072037"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797976445.7705014,
-  "ebay": 1797976445.7705014
+  "ebay": 1797977506.6242638
  },
  "ebay_seen": {
   "187110721591": 139.1,
