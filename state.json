@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-22T13:05:44+00:00"
+   "checked": "2026-12-22T13:39:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-22T13:05:13+00:00"
+   "checked": "2026-12-22T13:38:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 466.98,
-   "checked": "2026-12-22T13:06:16+00:00"
+   "checked": "2026-12-22T13:37:24+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-22T13:04:58+00:00"
+   "checked": "2026-12-22T13:38:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-22T13:05:25+00:00"
+   "checked": "2026-12-22T13:38:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-22T13:04:19+00:00"
+   "checked": "2026-12-22T13:38:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-22T13:04:39+00:00"
+   "checked": "2026-12-22T13:37:36+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/iceland-luxury-garlic-herb-prawns-200g-5071338",
-  "https://www.mydealz.de/deals/google-play-store-keep-talking-and-nobles-explodes-2899911",
-  "https://www.mydealz.de/deals/gran-torino-2008-imdb-8110-clint-eastwood-kauf-stream-at-amazon-video-2899910",
-  "https://www.mydealz.de/deals/muller-wmf-schnellkochtopf-perfect-one-pot-45-l-fur-7999-eur-inkl-versand-mit-code-wohlfuehlheimid20-2899909",
-  "https://www.chollometro.com/ofertas/dragon-quest-vii-reimagined-para-nintendo-switch-edicion-estandar-2126437",
-  "https://www.chollometro.com/ofertas/hollow-knigh-hollow-knight-silksong-xbox-es-7eur-is-6eur-ori-the-collection-2126436",
-  "https://www.chollometro.com/ofertas/roguebook-deluxe-edition-ps4ps5-juego-3-dlc-mas-barata-que-la-edicion-estandar-249-eur-vs-399-eur-2126435",
-  "https://www.chollometro.com/ofertas/panel-interactivo-synetech-taurus-65-4k-ultra-hd-android-ia-2126434",
-  "https://www.chollometro.com/ofertas/consola-nintendo-switch-2-btr-256-gb-rayman-legends-retold-monopoly-star-wars-2126432",
   "https://www.chollometro.com/ofertas/polo-manga-larga-mcs-mcrockwall-hombre-verde-beetle-71-1999eur-antes-6999eur-tallas-smlxl3xl-envio-395eur-en-zalando-2126431",
   "https://www.chollometro.com/ofertas/switch-1-5-juegos-a-menos-de-5-eur-en-espana-captain-velvet-209-eur-melty-blood-499-eur-arcana-195-eur-90-en-varios-2126430",
   "https://www.chollometro.com/ofertas/pijama-largo-polar-mickey-2126427",
@@ -1558,7 +1549,16 @@
   "https://nl.pepper.com/aanbiedingen/meerdere-sets-laagste-prijs-ooit-lego-one-piece-bijvoorbeeld-de-schuilplaats-van-dr-hiriluk-75641-433379",
   "https://nl.pepper.com/aanbiedingen/technaxx-tx-218-jump-starter-powerbank-at-ibood-433378",
   "https://nl.pepper.com/aanbiedingen/ypoo-hometrainer-met-verstelbare-magnetische-weerstand-433377",
-  "https://www.hotukdeals.com/deals/star-wars-jedi-survivor-ps5-5071699"
+  "https://www.hotukdeals.com/deals/star-wars-jedi-survivor-ps5-5071699",
+  "https://www.mydealz.de/deals/steam-3dmark-benchmark-2884822",
+  "https://www.mydealz.de/deals/sonoff-nspanel-wlan-smart-scene-display-wandschalter-wifi-smart-lichtschalter-2-way-smart-home-zentrale-panel-fur-temperaturanzeige-2900175",
+  "https://www.mydealz.de/deals/koorui-e2712k-27-zoll-monitor-fhd-144hz-2900173",
+  "https://www.chollometro.com/ofertas/rubies-mascara-spiderman-shallow-para-ninos-y-ninas-oficial-de-las-peliculas-de-spiderman-ideal-para-halloween-navidad-2127048",
+  "https://www.chollometro.com/ofertas/saucony-zapatillas-de-running-hurricane-25-running-38-39-41-2127046",
+  "https://www.chollometro.com/ofertas/cougar-cfv220-rgb-black-caja-atx-incluye-3-ventiladores-120mm-triple-cristal-templado-filtro-antipolvo-usb-32-usb-c-blanca-2127035",
+  "https://www.hotukdeals.com/deals/zelda-hori-electric-ocarina-of-time-5071702",
+  "https://www.hotukdeals.com/deals/shogun-showdown-xbox-series-xs-and-xbox-one-5071701",
+  "https://www.hotukdeals.com/deals/siemens-cm776g1b1b-iq700-compact-oven-with-microwave-function-black-5071700"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797944640.8537366,
-  "ebay": 1797945703.6644456
+  "geizhals": 1797946630.554212,
+  "ebay": 1797946630.554212
  },
  "ebay_seen": {
   "187110721591": 139.1,
