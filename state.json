@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/poco-x8-smartphone-6g128gb-negro-bateria-de-8340-mah-y-carga-de-67-w-2128069",
-  "https://www.chollometro.com/ofertas/jbl-tune-520bt-auriculares-inalambricos-plegables-blancos-2128067",
-  "https://www.chollometro.com/ofertas/philips-sonicare-next-generation-diamondclean-9000-cepillo-de-dientes-electrico-con-smart-coverage-feedback-2128065",
-  "https://www.chollometro.com/ofertas/hellraiser-revival-day-one-edition-ps5-2128070",
-  "https://www.chollometro.com/ofertas/camiseta-holgada-levis-con-logo-batwing-verde-oscuro-para-hombre-2128068",
-  "https://www.chollometro.com/ofertas/a-quiet-place-the-road-ahead-para-ps5-2128066",
   "https://www.chollometro.com/ofertas/playmobil-junior-71682-autobus-incluye-piezas-de-equipaje-y-cuatro-figuras-hecho-de-plasticos-a-base-de-plantas-2128063",
   "https://www.chollometro.com/ofertas/chaqueta-de-moto-acerbis-ce-on-road-clase-aa-forro-termico-extr-80gr-membrana-impermeable-5k-hombre-de-s-a-3xlmujer-de-xs-a-2xl-2128064",
   "https://www.chollometro.com/ofertas/revlon-colorstay-makeup-base-de-maquillaje-spf-20-con-acido-hialuronico-sin-aceites-24-h-de-duracion-acabado-natural-30-ml-2128062",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/philips-daily-collection-mini-blender-deep-black-5072768",
   "https://www.hotukdeals.com/deals/valor-mortis-ps5-xbox-series-x-pegi-18-free-click-collect-5072767",
   "https://www.hotukdeals.com/deals/direct-return-flights-to-bridgetown-barbados-from-manchester-ps410-birmingham-ps427-london-ps428-with-tui-jan-cabin-bag-incl-5072766",
-  "https://www.hotukdeals.com/deals/star-wars-outlaws-ps5-5072765"
+  "https://www.hotukdeals.com/deals/star-wars-outlaws-ps5-5072765",
+  "https://www.mydealz.de/deals/lego-icons-der-herr-der-ringe-bruchtal-10316-vorbestellung-verfugbar-ende-jan-2027-2900875",
+  "https://www.mydealz.de/deals/fjallraven-unisex-rucksack-kanken-2900874",
+  "https://www.mydealz.de/deals/rolex-sea-dweller-deepsea-116660-automatik-taucheruhr-44-mm-box-papiere-2-jahre-handlergarantie-gebraucht-bei-ruschenbeck-2900868",
+  "https://www.hotukdeals.com/deals/cyberpower-amd-ryzen-5-16gb-ram-1tb-ssd-nvidia-geforce-rtx-5060-gaming-desktop-pc-5072771",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-book6-pro-16-core-ultra-7-16gb512gb-ps400-off-boxing-day-offer-at-samsung-5072770",
+  "https://www.hotukdeals.com/deals/resident-evil-requiem-echoes-of-spencer-dlc-pre-order-pcsteam-5072769"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798049594.4925256,
-  "ebay": 1798049594.4925256
+  "ebay": 1798050650.244425
  },
  "ebay_seen": {
   "187110721591": 139.1,
