@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/radar-eclairage-arriere-velo-bryton-gardia-r300l-3491830",
-  "https://www.dealabs.com/bons-plans/montre-connectee-amazfit-cheetah-2-ultra-47-mm-titane-saphir-30-j-gps-double-bande-3491829",
-  "https://www.dealabs.com/bons-plans/polaire-chaude-randonnee-a-capuche-quechua-sh900-femme-vert-cendre-xs-a-2xl-500-gm2-880-g-3491828",
-  "https://www.dealabs.com/bons-plans/ghostbuster-sos-fantomes-dematerialise-ps5-3491826",
-  "https://www.chollometro.com/ofertas/4x-lays-horno-patatas-fritas-al-punto-de-sal-con-menos-grasa-150-g-145eur-unidad-2128145",
   "https://www.chollometro.com/ofertas/samsung-hw-b400fzf-barra-de-sonido-20ch-40w-bluetooth-usb-surround-2128146",
   "https://www.chollometro.com/ofertas/pediasure-chocolate-400-g-complemento-alimenticio-para-ninos-proteina-vitaminas-inmunidad-calcio-zinc-vitamina-c-probioticos-2128144",
   "https://www.chollometro.com/ofertas/auriculares-apple-con-cable-jack-35-mm-microfono-blancos-modelo-mwu53zma-2128143",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/lexibook-patrulla-canina-teclado-k703pa-32-teclas-microfono-incluido-teclado-educativo-2128831",
   "https://www.chollometro.com/ofertas/adidas-hombre-duramo-rc2-zapatillas-de-correr-2128830",
   "https://www.chollometro.com/ofertas/braun-silkepil-recortadora-para-la-zona-del-bikini-y-cejas-fg1105-rosa-2128828",
-  "https://www.hotukdeals.com/deals/dead-reset-ps45-psn-ps714-with-psp-5072797"
+  "https://www.hotukdeals.com/deals/dead-reset-ps45-psn-ps714-with-psp-5072797",
+  "https://www.mydealz.de/deals/boa-vista-kap-verde-7-nachte-im-5-riu-touareg-inkl-flug-all-inclusive-transfer-1109eur-pp-frisch-renoviert-mai-juli-2027-2900899",
+  "https://www.mydealz.de/deals/revell-iron-maiden-spitfire-mkii-aces-high-brick-system-modell-118-mehrfarbige-klemmbausteine-beweglicher-propeller-at-prime-2900898",
+  "https://www.mydealz.de/gutscheine/25-auf-das-gesamte-sortiment-an-jacobs-kaffeekapseln-kein-mbw-2900897",
+  "https://www.preisjaeger.at/deals/clair-obscur-expedition-2689-374865",
+  "https://www.preisjaeger.at/deals/canon-pixma-ts3751i-weiss-multifunktions-tintenstrahldrucker-374837"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798053552.1272907,
-  "ebay": 1798053552.1272907
+  "ebay": 1798054627.2102213
  },
  "ebay_seen": {
   "187110721591": 139.1,
