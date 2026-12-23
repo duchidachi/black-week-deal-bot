@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/jo-app-willkommensgutscheine-fpr-penny-billa-bipa-zgonc-und-adeg-374820",
-  "https://www.dealabs.com/bons-plans/enceinte-bluetooth-xxl-fresh-n-rebel-120-watts-3491850",
-  "https://www.dealabs.com/bons-plans/siege-baquet-sim-racing-rseat-gts-black-suede-3491844",
-  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-ninja-extended-life-2-poeles-3-casseroles-3-couvercles-ceramique-sans-pfas-tous-feux-dont-induction-3491849",
-  "https://www.dealabs.com/bons-plans/plein-a-prix-coutant-leclerc-foetz-frontaliers-luxembourg-3491848",
-  "https://www.chollometro.com/ofertas/elden-ring-les-tomes-du-savoir-volume-3-shadow-of-the-erdtree-guia-oficial-del-videojuego-version-francesa-2128203",
-  "https://www.chollometro.com/ofertas/bowers-wilkins-px7-s2e-auriculares-inalambricos-con-cancelacion-de-ruido-con-qualcomm-aptx-adaptable-y-carga-rapida-30-horas-2128201",
-  "https://www.chollometro.com/ofertas/route-66-bolso-hombre-bandolera-hombre-3-bolsillos-con-cremallera-2128199",
-  "https://www.chollometro.com/ofertas/mando-gamesir-pocket-taco-bluetooth-para-movil-blanco-2128197",
-  "https://www.chollometro.com/ofertas/educa-erase-una-vez-la-vida-juego-de-mesa-familiar-educativo-con-mas-de-500-preguntas-y-respuestas-sobre-el-cuerpo-humano-y-5-temas-2128191",
-  "https://www.chollometro.com/ofertas/ravensburger-paw-patrol-juego-de-mesa-desde-3-anos-2-jugadores-2128189",
   "https://nl.pepper.com/aanbiedingen/amazon-kindle-scribe-32-gb-nieuwste-generatie-433519",
   "https://www.hotukdeals.com/deals/ecoflow-stream-5000-solar-battery-5kwh-battery-installation-5072453",
   "https://www.hotukdeals.com/deals/irn-bru-ice-cream-zero-sugar-cans-8x330ml-in-store-bolton-5072452",
@@ -1558,7 +1547,18 @@
   "https://www.mydealz.de/deals/philips-series-2300-lattego-ep233340-in-chrom-2900923",
   "https://www.dealabs.com/bons-plans/parapluie-offert-dune-valeur-de-50eurpour-lachat-dun-stylo-meisterstuck-149-3492107",
   "https://www.dealabs.com/bons-plans/selection-de-paquets-de-cafe-en-grain-lor-1kg-delicat-equilibre-raffine-ou-supreme-intensite-56713-via-454eur-sur-la-carte-3492104",
-  "https://www.chollometro.com/ofertas/oporto-vuelos-directos-desde-madrid-3-noches-en-hotel-3-por-123-eurpersona-en-enero-2128905"
+  "https://www.chollometro.com/ofertas/oporto-vuelos-directos-desde-madrid-3-noches-en-hotel-3-por-123-eurpersona-en-enero-2128905",
+  "https://www.mydealz.de/deals/aldi-sud-chipsfrisch-funny-frisch-ungarischversch-sorten-150g-fur-085-eur-2900925",
+  "https://www.dealabs.com/bons-plans/extension-dlc-dragon-ball-sparking-zero-super-limit-breaking-neo-ps5-dematerialise-3492113",
+  "https://www.dealabs.com/bons-plans/systeme-de-rangement-mural-tectake-lot-de-3-panneaux-perfores-porte-outils-vendeur-tiers-via-coupon-3492108",
+  "https://www.dealabs.com/bons-plans/ps5-digital-3492111",
+  "https://www.dealabs.com/bons-plans/depeche-mode-live-cddvd-soft-digi-sleeve-pack-2-cd-2-bluray-3492106",
+  "https://www.chollometro.com/ofertas/vinoteca-infiniton-wfl-210-2-zonas-116-botellas-display-led-enfriamiento-fan-add-cooling-negro-2128910",
+  "https://www.chollometro.com/ofertas/zapatillas-de-entrenamiento-champion-alpha-nexus-beige-y-gris-unisex-2128909",
+  "https://www.chollometro.com/ofertas/turtle-beach-recon-70-mando-con-cable-nintendo-switch-2-2128907",
+  "https://www.chollometro.com/ofertas/steam-pc-humble-bundle-outright-games-x-gamemill-big-family-fun-bundle-2128908",
+  "https://www.hotukdeals.com/deals/my-heritage-dna-test-5072823",
+  "https://www.hotukdeals.com/deals/valentino-valentino-born-in-roma-donna-edp-100ml-5072824"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798057532.835244,
-  "ebay": 1798057532.835244
+  "ebay": 1798058580.163258
  },
  "ebay_seen": {
   "187110721591": 139.1,
