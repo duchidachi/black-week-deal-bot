@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T19:20:46+00:00"
+   "checked": "2026-12-23T19:53:22+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T19:20:03+00:00"
+   "checked": "2026-12-23T19:52:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T19:21:06+00:00"
+   "checked": "2026-12-23T19:53:57+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T19:19:44+00:00"
+   "checked": "2026-12-23T19:53:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T19:19:33+00:00"
+   "checked": "2026-12-23T19:54:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T19:21:24+00:00"
+   "checked": "2026-12-23T19:54:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T19:20:15+00:00"
+   "checked": "2026-12-23T19:54:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/aoc-gaming-monitor-quad-hd-27-inch-240hz-1ms-g-sync-comp-hdr10-2560-x-1440-zwartrood-433512",
-  "https://nl.pepper.com/aanbiedingen/game-deep-rock-galactic-pc-steam-433511",
-  "https://www.hotukdeals.com/deals/king-c-gillette-cordless-beard-trimmer-for-men-with-5-combs-5072430",
-  "https://www.hotukdeals.com/deals/the-outlaw-josey-wales-1976-4k-uhd-prime-video-to-buy-5072429",
-  "https://www.hotukdeals.com/deals/syncwire-sw2002-cordless-rechargeable-air-compressor-150psi-smart-electric-tyre-inflator-5072428",
-  "https://www.hotukdeals.com/deals/versace-blue-jeans-eau-de-toilette-spray-75ml-5072427",
-  "https://www.hotukdeals.com/deals/the-good-the-bad-and-the-ugly-4k-blu-ray-5072426",
-  "https://www.mydealz.de/deals/muller-diverse-kosmos-exit-spiele-fur-je-899-eur-auch-ohne-prime-bei-kostenloser-filialabholung-2900603",
-  "https://www.mydealz.de/deals/apple-mac-studio-m5-max-64gb2tb-komplettsystem-18-core-cpu-40-core-gpu-10gbe-lan-1-jahr-garantie-2900602",
   "https://www.mydealz.de/deals/segmuller-plus-19-mehrwertsteuer-fur-mobel-kuchen-und-matratzen-geschenkt-mit-10-auf-gutscheine-kombinierbar-online-offline-2900601",
   "https://www.mydealz.de/deals/lumibricks-14013-western-bank-heist-2875-klemmbausteine-gobricks-integrierte-led-beleuchtung-39ctteil-2900600",
   "https://www.dealabs.com/bons-plans/among-ashes-dematerialise-ps5-3491834",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/ugreen-finetracker-duo2-tracker-tag-for-apple-find-my-google-find-hub-sold-by-ugreen-group-limited-uk-fba-5072802",
   "https://www.hotukdeals.com/deals/mlekovita-strawberry-kefir-1kg-5072801",
   "https://www.hotukdeals.com/deals/cadbury-christmas-advent-calendar-90g-heron-foods-newport-5072800",
-  "https://www.hotukdeals.com/deals/logitech-g-astro-a50-lightspeed-wireless-gaming-headset-base-gen-5-5072799"
+  "https://www.hotukdeals.com/deals/logitech-g-astro-a50-lightspeed-wireless-gaming-headset-base-gen-5-5072799",
+  "https://www.dealabs.com/bons-plans/pop-rumi-k-pop-3492086",
+  "https://www.chollometro.com/ofertas/taza-infantil-patrulla-canina-de-porcelana-200-ml-2128855",
+  "https://www.chollometro.com/ofertas/kosmos-657833-experimentos-para-la-banera-experimentos-diversion-con-jabon-rueda-de-agua-y-campana-de-buceo-2128859",
+  "https://www.chollometro.com/ofertas/240pzs-pegatinas-navidad-azul-hielo-renos-y-arbol-pvc-reutilizables-2128858",
+  "https://www.hotukdeals.com/deals/two-point-museum-explorer-edition-steampc-europe-uk-key-5072808",
+  "https://www.hotukdeals.com/deals/aldi-cucina-orzo-500g-5072807",
+  "https://www.hotukdeals.com/deals/cuphead-steampc-key-5072806",
+  "https://www.hotukdeals.com/deals/philips-hue-smart-wireless-dimmer-switch-v2-installation-free-exclusive-philips-hue-lights-with-voucher-5072805",
+  "https://www.hotukdeals.com/deals/russel-hobbs-manual-17-liter-microwave-5072798"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798053552.1272907,
-  "ebay": 1798054627.2102213
+  "geizhals": 1798055554.4875624,
+  "ebay": 1798055554.4875624
  },
  "ebay_seen": {
   "187110721591": 139.1,
