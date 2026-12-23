@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/batterie-externe-anker-zolo-10-000-mah-30-w-cable-usb-c-integre-compacte-18-mois-vendeur-tiers-3491377",
-  "https://www.dealabs.com/bons-plans/controleur-de-studio-ajazz-akp153-studio-deck-15-touches-de-commande-ecran-lateral-2999eur-pour-les-nouveaux-clients-via-app-3491376",
   "https://www.dealabs.com/bons-plans/soundcore-by-anker-p31i-3491362",
   "https://www.chollometro.com/ofertas/hp-hyperx-omen-ordenador-portatil-gaming-153-ryzen-7-16gb-512gb-pantalla-2k-1920x1200-165hz-amd-ryzen-7-8745hx-2127083",
   "https://www.chollometro.com/ofertas/haribo-besitos-nata-fresa-165kg-2127077",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/killing-floor-3-pc-steam-key-5072152",
   "https://www.hotukdeals.com/deals/baileys-terrys-chocolate-orange-50-cl-5072155",
   "https://www.hotukdeals.com/deals/angostura-3-year-old-superior-white-premium-caribbean-rum-375-abv-70cl-aged-3-year-5072154",
-  "https://www.hotukdeals.com/deals/cointreau-lunique-orange-liqueur-triple-sec-50cl-5072153"
+  "https://www.hotukdeals.com/deals/cointreau-lunique-orange-liqueur-triple-sec-50cl-5072153",
+  "https://nl.pepper.com/aanbiedingen/kop-tomaten-soep-433464",
+  "https://www.hotukdeals.com/deals/jack-daniels-winter-jack-tennessee-spiced-apple-punch-70cl-clubcard-price-5072156"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797990322.3877065,
-  "ebay": 1797990322.3877065
+  "ebay": 1797991370.6862037
  },
  "ebay_seen": {
   "187110721591": 139.1,
