@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/gratis-ashampoo-sharpen-5-se-fotos-mit-ki-nachscharfen-vollversion-kostenlos-preis-bei-ashampoo-12-eur-uvp-50-eur-2900431",
-  "https://www.chollometro.com/ofertas/oxide-room-208-collectors-edition-ps5-2127762",
-  "https://www.chollometro.com/ofertas/blade-carbon-racing-cockpit-2127761",
-  "https://www.hotukdeals.com/deals/metal-gear-solid-d-snake-eater-pcsteam-5072094",
-  "https://www.hotukdeals.com/deals/eastar-eup-80-digital-piano-88-key-velocity-sensitive-keyboard-with-voucher-5072093",
-  "https://www.hotukdeals.com/deals/3-pack-striped-checked-tea-towels-5072092",
-  "https://www.hotukdeals.com/deals/lebara-50gb-5g-data-sim-unlimited-min-text-roaming-ps299pm-for-3-months-ps799-after-ps8-tcb-100gb-data-for-ps399pm-for-3months-5072091",
-  "https://www.hotukdeals.com/deals/downton-abbey-3-film-collection-4k-digital-to-buy-5072090",
-  "https://www.hotukdeals.com/deals/genshin-impact-is-a-free-to-play-open-world-action-rpg-set-in-the-fantasy-world-of-teyvat-free-to-download-on-multiple-platforms-5072089",
-  "https://www.hotukdeals.com/deals/nivea-caring-dry-and-sensitive-skin-cleansing-cream-150-ml-ss-ps207-5072088",
   "https://www.hotukdeals.com/deals/pantene-pro-v-defined-curls-bundle-shampoo-500ml-conditioner-350ml-keratin-protect-hair-mask-300ml-s-sps1343-5072099",
   "https://www.hotukdeals.com/deals/vanish-gold-oxi-action-stain-remover-powder-24kg-ss-ps1709-ps712-per-kg-5072098",
   "https://www.hotukdeals.com/deals/swarovski-una-angelic-collection-cushion-cut-5072097",
@@ -1558,7 +1548,17 @@
   "https://www.mydealz.de/deals/alternate-sharkoon-rebel-p20-gen2-750-pc-netzteil-atx-31-12v-2x6-3x-pcie-vollmodular-cybenetics-gold-2900704",
   "https://www.mydealz.de/deals/ab-01012027-comdirect-altersvorsorgedepot-mit-100-eur-pramie-2900703",
   "https://www.preisjaeger.at/deals/philips-hue-wandschalter-smart-switch-2er-pack-374847",
-  "https://www.hotukdeals.com/deals/tesco-finest-honey-glazed-wiltshire-cured-gammon-1kg-frozen-clubcard-price-5072569"
+  "https://www.hotukdeals.com/deals/tesco-finest-honey-glazed-wiltshire-cured-gammon-1kg-frozen-clubcard-price-5072569",
+  "https://www.mydealz.de/deals/douglas-20-rabatt-ab-49-eur-auf-viele-beauty-produkte-mit-code-beauty20-bis-2512-2900706",
+  "https://www.mydealz.de/deals/gzg-ab-0401-be-kind-protein-max-riegel-gratis-testen-2900705",
+  "https://www.dealabs.com/bons-plans/10eur-rembourses-pour-4-transactions-de-30eur-ou-plus-avant-le-5-janvier-3491907",
+  "https://www.dealabs.com/bons-plans/lavazza-cafe-moulu-il-mattino-250-g-lot-de-10-3491906",
+  "https://www.chollometro.com/ofertas/pedal-de-efectos-de-distorsion-mini-saphue-para-guitarra-electrica-nuevos-usuarios-de-alibaba-2128344",
+  "https://www.chollometro.com/ofertas/mt-casco-integral-mt-stinger-2-pure-homologacion-2206-tallas-m-a-xl-envio-desde-la-ue-2128356",
+  "https://nl.pepper.com/aanbiedingen/lidl-mora-oven-airfryer-snacks-eur199-knaks-400-gram-eur189-wagner-piccolinis-eur169-433528",
+  "https://www.hotukdeals.com/deals/24m-sim-only-100gb-5g-data-unlimited-mins-texts-eu-roaming-no-speed-cap-ps10-tcb-plus-member-cb-5072572",
+  "https://www.hotukdeals.com/deals/sainsburys-taste-the-difference-slow-cooked-maple-cranberry-gammon-joint-940g-nectar-price-5072571",
+  "https://www.hotukdeals.com/deals/swan-windsor-rapid-boil-kettle-with-removable-limescale-filter-boil-dry-protection-17l-3kw-pink-5072570"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798029830.1063108,
-  "ebay": 1798029830.1063108
+  "ebay": 1798030874.225513
  },
  "ebay_seen": {
   "187110721591": 139.1,
