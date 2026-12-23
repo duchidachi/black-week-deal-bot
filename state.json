@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T14:56:13+00:00"
+   "checked": "2026-12-23T15:28:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T14:56:01+00:00"
+   "checked": "2026-12-23T15:29:21+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T14:56:48+00:00"
+   "checked": "2026-12-23T15:30:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T14:56:31+00:00"
+   "checked": "2026-12-23T15:28:53+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T14:57:16+00:00"
+   "checked": "2026-12-23T15:29:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T14:55:50+00:00"
+   "checked": "2026-12-23T15:30:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T14:57:31+00:00"
+   "checked": "2026-12-23T15:30:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/sage-kontaktgrill-the-adjusta-grill-in-edelstahl-sgr200bss4eeu1-374802",
-  "https://www.dealabs.com/bons-plans/chaise-haute-evolutive-roba-born-up-2-en-1-avec-transat-bebe-inclinable-de-la-naissance-jusqua-50-kg-vert-givrebois-naturel-3491711",
-  "https://www.chollometro.com/ofertas/pastillas-para-lavavajillas-30-unidades-2127909",
-  "https://www.chollometro.com/ofertas/mr-wonderful-agenda-wonder-pequena-2027-semanal-full-aesthetic-agenda-pegatinas-frases-diarias-planificador-mensual-y-cierre-de-goma-2127908",
-  "https://www.chollometro.com/ofertas/armario-con-espejo-60-x-79-x-18-cm-diseno-de-salvia-y-roble-artesano-2127907",
-  "https://www.chollometro.com/ofertas/set-de-destornillador-electrico-de-precision-varo-2127906",
-  "https://www.chollometro.com/ofertas/recopilacion-liquidacion-bmw-r-18-classic-roctane-b-y-transcontinental-motor-boxer-1802-cc-91-cv-hasta-9062-eur-de-ahorro-al-contado-2127904",
-  "https://www.hotukdeals.com/deals/anysharp-knife-sharpener-hands-free-safety-powergrip-suction-5072257",
-  "https://www.hotukdeals.com/deals/die-hard-1988-uhd-prime-video-to-buy-5072256",
-  "https://www.dealabs.com/bons-plans/tous-les-sapins-de-noel-invendus-sont-offerts-noz-mondeville-14-3491712",
-  "https://www.chollometro.com/ofertas/tarjeta-prepago-psn-20eur-devolucion-nioh-collection-2127916",
   "https://www.chollometro.com/ofertas/iryo-nino-gratis-por-adulto-en-tarifas-inicial-e-inicial-superior-para-viajar-en-navidad-2127915",
   "https://www.chollometro.com/ofertas/playmobil-my-life-estadio-de-futbol-2127914",
   "https://www.chollometro.com/ofertas/amazon-alexa-tablet-12-pro-novedad-128-gb-grafito-2127913",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/bg-electrical-wp24-01-double-outdoor-weatherproof-unswitched-socket-ip66-rated-13-amp-grey-5072664",
   "https://www.hotukdeals.com/deals/icicle-outdoor-christmas-lights-5072663",
   "https://www.hotukdeals.com/deals/turrican-flashback-collection-4-games-turrican-turrican-ii-mega-turrican-and-super-turrican-pegi-7-nintendo-switch-game-5072662",
-  "https://www.hotukdeals.com/deals/dreo-360-space-2000-watts-ceramic-heater-5072661"
+  "https://www.hotukdeals.com/deals/dreo-360-space-2000-watts-ceramic-heater-5072661",
+  "https://www.mydealz.de/deals/tirol-das-hopfgarten-aparthotel-ab-1-nacht-im-apartment-ab-43-m2-inkl-fruhstuck-wellness-12320-eur-fur-2-inkl-kurtaxe-mai-okt-2900789",
+  "https://www.mydealz.de/deals/ikea-brunnthal-lokal-uddarp-waschmaschine-ikea-300-7-kg-2900809",
+  "https://www.mydealz.de/deals/hsn-evowhey-2-kg-bestpreis-2900808",
+  "https://www.mydealz.de/deals/hades-ii-nintendo-switch-2-edition-at-eshop-2900807",
+  "https://www.preisjaeger.at/deals/neoh-15eur-rabatt-ab-35eur-374826",
+  "https://www.dealabs.com/bons-plans/playmobil-71020-ferrari-sf90-stradale-3491970",
+  "https://www.chollometro.com/ofertas/world-of-goo-2-para-nintendo-switch-2128526",
+  "https://www.chollometro.com/ofertas/mando-de-juego-gamesir-t7-alambrico-usb-c-xbox-one-xbox-series-sx-y-pc-2128525",
+  "https://nl.pepper.com/aanbiedingen/ikea-jolpen-433556",
+  "https://www.hotukdeals.com/deals/powera-nintendo-switch-2-travel-case-mario-friends-super-mario-protection-case-super-mario-protection-case-ps1499-free-cc-5072666",
+  "https://www.hotukdeals.com/deals/by-amazon-chicken-gravy-granules-170g-pack-of-2-5072665"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798037736.737538,
-  "ebay": 1798038775.8679433
+  "geizhals": 1798039698.6729374,
+  "ebay": 1798039698.6729374
  },
  "ebay_seen": {
   "187110721591": 139.1,
