@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/repas-de-noel-solidaire-offert-sur-inscription-nantes-44-3491399",
-  "https://www.dealabs.com/bons-plans/zma-pro-ironshark-3491393",
   "https://www.chollometro.com/ofertas/movistar-fibra-2gb2-lineas-1-ilimitada-movistar-plus-futbol-total-netflix-2127107",
   "https://www.chollometro.com/ofertas/2-pcs-sable-de-luz-2-en-1-espada-laser-telescopica-laser-8-colores-con-sonido-espada-luminosa-para-ninos-2127106",
   "https://www.chollometro.com/ofertas/gratis-entrada-para-1-adulto-canguro-y-1-nino-en-el-zoo-de-barcelona-2127103",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/call-of-duty-black-ops-6-ps5-used-free-cc-5072205",
   "https://www.dealabs.com/bons-plans/multiprise-brennenstuhl-1951580101-5m-3491678",
   "https://www.hotukdeals.com/deals/mafia-iii-xbox-one-used-free-upgrade-to-xbox-series-xs-version-free-cc-5072207",
-  "https://www.hotukdeals.com/deals/downton-abbey-3-film-collection-uhd-prime-video-to-buy-5072206"
+  "https://www.hotukdeals.com/deals/downton-abbey-3-film-collection-uhd-prime-video-to-buy-5072206",
+  "https://www.dealabs.com/bons-plans/uad-topline-vocal-tune-3491680",
+  "https://www.hotukdeals.com/deals/clair-obscur-expedition-33-ps5-pegi-18-5072208"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798000249.2197373,
-  "ebay": 1798000249.2197373
+  "ebay": 1798001293.3251417
  },
  "ebay_seen": {
   "187110721591": 139.1,
