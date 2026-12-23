@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T21:31:44+00:00"
+   "checked": "2026-12-23T22:05:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T21:32:00+00:00"
+   "checked": "2026-12-23T22:06:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T21:32:10+00:00"
+   "checked": "2026-12-23T22:05:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T21:33:45+00:00"
+   "checked": "2026-12-23T22:06:40+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T21:32:30+00:00"
+   "checked": "2026-12-23T22:05:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T21:33:10+00:00"
+   "checked": "2026-12-23T22:06:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T21:32:50+00:00"
+   "checked": "2026-12-23T22:05:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/octopath-traveler-0-ps5-2128282",
-  "https://www.chollometro.com/ofertas/2x-pepsi-zero-sin-cafeina-refresco-de-cola-con-cero-azucar-y-cero-calorias-pack-de-24-latas-de-330-ml-792-litros-en-total-035eur-unidad-2128279",
-  "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-wifi-lga-1700-ddr5-chipset-intel-h610-micro-atx-x2-m2-2128275",
-  "https://www.chollometro.com/ofertas/yakuza-kiwami-3-dark-ties-nintendo-switch-2-2128278",
-  "https://www.chollometro.com/ofertas/octopath-traveler-ii-ps5-2128276",
-  "https://www.chollometro.com/ofertas/john-carpenters-toxic-commando-ps5-2128274",
-  "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m2-pcie-40-hdmi-21-dp-y-vga-2128272",
-  "https://www.chollometro.com/ofertas/cougar-poseidon-vistek-pro-argb-refrigeracion-liquida-240mm-pantalla-ips-de-395-intelamd-negro-2128268",
-  "https://www.chollometro.com/ofertas/botin-negro-de-piel-bovino-y-poliuretano-con-cordones-y-suela-track-tallas-35-41-por-2999eur-395eur-o-relleno-en-mango-outlet-2128266",
   "https://www.chollometro.com/ofertas/nioh-collection-ps5-2128269",
   "https://nl.pepper.com/aanbiedingen/eastpak-tranverz-xxs-reiskoffer-25-l-433521",
   "https://www.hotukdeals.com/deals/powera-slim-case-for-nintendo-switch-2-grey-officially-licensed-protective-case-holds-10-game-cards-padded-screen-protector-5072484",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/grand-theft-auto-the-trilogy-the-definitive-edition-xbox-one-xbox-series-xs-eu-key-5072857",
   "https://www.hotukdeals.com/deals/assassins-creed-shadows-xbox-series-xs-europe-uk-key-5072856",
   "https://www.hotukdeals.com/deals/battlefield-2042-cross-gen-bundle-xbox-one-xbox-series-xs-uk-key-5072855",
-  "https://www.hotukdeals.com/deals/castelli-salto-2-cycling-jacket-ps45-was-ps190-76-off-at-sigma-sports-5072854"
+  "https://www.hotukdeals.com/deals/castelli-salto-2-cycling-jacket-ps45-was-ps190-76-off-at-sigma-sports-5072854",
+  "https://www.mydealz.de/deals/flaconiparfumdreams-emporio-armani-stronger-with-you-powerfully-eau-de-parfum-100ml-50ml-4971eur-langanhaltender-suss-gourmandiger-duft-2900952",
+  "https://www.mydealz.de/deals/cb-samsung-q-serie-soundbar-hw-q810gh-512-kanal-subwoofer-2026-zahlung-mit-wero-2900951",
+  "https://www.mydealz.de/deals/stanley-1913-adventure-stacking-beer-pint-047l-stabelbar-in-verschiedenen-farben-prime-2900950",
+  "https://www.dealabs.com/bons-plans/chocolats-distribues-photo-avec-le-pere-noel-offerte-herouville-saint-clair-14-3492154",
+  "https://www.dealabs.com/bons-plans/star-wars-outlaws-sur-ps5-3492153",
+  "https://www.chollometro.com/ofertas/yoss-curl-mousse-paleta-de-250-ml-3-en-1-de-espuma-para-rizar-el-cabello-protege-y-repara-el-cabello-rizado-con-complejo-vitaminico-2128988",
+  "https://www.chollometro.com/ofertas/proyector-led-optoma-photon-life-ph31-full-hd-1500-lum-150-dlp-30000h-hdr-2500001-altavoz-5w-4k-a-414eur-2128987",
+  "https://www.chollometro.com/ofertas/robosen-mini-robot-toy-story-kit-woody-2128985",
+  "https://nl.pepper.com/aanbiedingen/wingspan-bordspel-pcsteam-90-korting-tm-4-januari-433585"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798061484.2827864,
-  "ebay": 1798062553.9995801
+  "geizhals": 1798063478.993767,
+  "ebay": 1798063478.993767
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2188,7 +2188,8 @@
   "https://www.mydealz.de/deals/playstation-5-beim-saturn-in-koln-porz-2900605",
   "https://www.mydealz.de/deals/alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988",
   "https://www.mydealz.de/deals/epic-games-store-pc-kostenlos-fortune-seller-23122026-24122026-2900796",
-  "https://www.mydealz.de/deals/gog-have-a-nice-day-1997-nice-2-jeweils-199eur-pc-2877897"
+  "https://www.mydealz.de/deals/gog-have-a-nice-day-1997-nice-2-jeweils-199eur-pc-2877897",
+  "https://www.mydealz.de/deals/finish-ultimate-citrus-spulmaschinen-caps-360-stuck-3x-120-fur-3698-eur-ca-010-cent-pro-tab-joybuy-2892966"
  ],
  "geizhals": {}
 }
