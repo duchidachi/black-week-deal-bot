@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/hp-elitebook-850-g8-mit-32-gb-ram-1-tb-ssd-fur-39209-eur-i7-1185g7-156-fhd-win-11-pro-12-mon-garantie-gebraucht-zustand-solide-2900189",
-  "https://www.mydealz.de/deals/hange-wc-lavita-sofi-slim-golden-eye-gold-spulrandlos-keramik-inkl-sitz-2900188",
-  "https://www.mydealz.de/deals/ikea-solvinden-led-tischlampe-lokal-freiburg-2900187",
-  "https://www.mydealz.de/deals/ugreen-uno-rg-65w-3-port-gan-fast-charger-eu-wall-charger-universal-2900186",
-  "https://www.mydealz.de/deals/timberland-auburn-falls-6-inch-lace-up-boots-herren-herbstwinter-schwarzwheatrust-verschiedene-grossen-ab-10599-eur-2900185",
-  "https://www.mydealz.de/deals/apple-ipad-pro-2022-m2-series-space-grau-128-gb-wlan-5g-zustand-gut-12m-garantie-2900180",
-  "https://www.preisjaeger.at/deals/songmics-kunstlicher-weihnachtsbaum-150-cm-inkl-beleuchtung-metallstander-und-dichtem-pvc-zweigen-in-grun-platzsparend-verstaubar-374806",
   "https://www.dealabs.com/bons-plans/robot-de-piscine-sans-fil-dolphin-liberty-400-3491364",
   "https://www.dealabs.com/bons-plans/coffret-tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-et-gel-corporel-100ml-3491366",
   "https://www.dealabs.com/bons-plans/selection-doutils-parkside-en-promotion-ex-visseuse-dangle-a-choc-sans-fil-paws-20-a1-a-2999-eur-3491365",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/vanish-gold-oxi-action-stain-remover-powder-24kg-ss-ps1709-ps712-per-kg-5072098",
   "https://www.hotukdeals.com/deals/swarovski-una-angelic-collection-cushion-cut-5072097",
   "https://www.hotukdeals.com/deals/essence-magic-all-in-one-face-cream-skin-tone-adapting-spf-10-5072096",
-  "https://www.hotukdeals.com/deals/lip-smacker-coca-cola-collection-assorted-flavors-gift-set-with-6-flavored-lip-balms-and-a-red-sleep-mask-ps570-ss-5072095"
+  "https://www.hotukdeals.com/deals/lip-smacker-coca-cola-collection-assorted-flavors-gift-set-with-6-flavored-lip-balms-and-a-red-sleep-mask-ps570-ss-5072095",
+  "https://www.dealabs.com/bons-plans/nintendo-console-switch-2-mario-kart-world-via-120-euros-credites-sur-la-carte-fidelite-carrefour-wasquehal-3491662",
+  "https://www.dealabs.com/bons-plans/bottines-en-cuir-jack-jones-montana-homme-tailles-du-40-au-46-3491661",
+  "https://www.hotukdeals.com/deals/lynx-fine-fragrance-cherry-spritz-bodyspray-grooming-tin-gift-set-better-than-half-price-offer-5072104",
+  "https://www.hotukdeals.com/deals/final-fantasy-vii-rebirth-magic-the-gathering-final-fantasy-promo-card-nintendo-switch-2-instore-cc-only-limited-stock-available-5072103",
+  "https://www.hotukdeals.com/deals/deep-rock-galactic-xbox-one-series-xs-5072102",
+  "https://www.hotukdeals.com/deals/delonghi-kg79-electric-burr-coffee-grinder-16-grind-settings-5072101",
+  "https://www.hotukdeals.com/deals/clair-obscur-expedition-33-ps5-instore-cc-only-limited-stock-5072100"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797984369.6030388,
-  "ebay": 1797984369.6030388
+  "ebay": 1797985421.6041875
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2177,7 +2177,8 @@
   "https://www.mydealz.de/deals/amazon-prime-stone-reef-innensechskantschlussel-set-13-tlg-127-10-mm-kugelkopf-farbig-2890080",
   "https://www.mydealz.de/deals/muc-off-nano-tech-fahrradreiniger-1-liter-hochwirksames-biologisch-abbaubares-reinigungsspray-muc-off-bike-cleaner-850eur-mogl-prime-2897417",
   "https://www.mydealz.de/deals/shoop-cyberghost-100-cashback-auf-den-vpn-service-cyberghost-2872281",
-  "https://www.mydealz.de/deals/elden-ring-shadows-of-the-erdtree-edition-playstation-5-amazon-prime-2883165"
+  "https://www.mydealz.de/deals/elden-ring-shadows-of-the-erdtree-edition-playstation-5-amazon-prime-2883165",
+  "https://www.mydealz.de/deals/wiha-wasserpumpenzange-industrial-300-mm-36041-druckknopf-extra-schmaler-kopf-chrom-vanadium-molybdan-stahl-prime-2897817"
  ],
  "geizhals": {}
 }
