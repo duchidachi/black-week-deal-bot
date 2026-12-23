@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/parkside-hogedrukreiniger-150-bar-2000w-lidl-dagdeal-433476",
-  "https://www.hotukdeals.com/deals/green-plastic-plain-christmas-tree-stand-155cm-free-cc-5072211",
-  "https://www.mydealz.de/deals/apple-tv-store-friends-komplette-serie-2900449",
-  "https://www.mydealz.de/deals/magnesium-diasporal-400-extra-100-st-5eur-cb-2900445",
-  "https://www.mydealz.de/deals/galaxus-adventskalender-wd-elements-portable-4-tb-externe-25-zoll-festplatte-usb-30-2900448",
-  "https://www.mydealz.de/deals/paris-corner-affogato-al-caffe-eau-de-parfum-100-ml-unisex-mit-kaffee-karamell-und-vanille-2900438",
-  "https://www.dealabs.com/bons-plans/dlc-kingdom-hearts-iii-re-mind-3491683",
-  "https://www.dealabs.com/bons-plans/machine-expresso-automatique-krups-ea810770-rouge-1450w-15-bars-via-100eur-sur-la-carte-de-fidelite-selection-de-magasin-3491682",
-  "https://www.hotukdeals.com/deals/opti-size-3-football-blue-red-size-4-ps240-free-cc-5072213",
-  "https://www.hotukdeals.com/deals/argos-home-5-piece-kitchen-storage-set-poppy-red-free-cc-5072212",
   "https://www.mydealz.de/deals/huawei-matepad-115-s-2026-inkl-pen-tastatur-2j-garantie-unidays-2900450",
   "https://www.preisjaeger.at/deals/payback-10-fach-payback-punkte-5-beim-kauf-von-wunschgutscheinen-bis-31122026-374823",
   "https://www.dealabs.com/bons-plans/forgive-me-father-2-sur-pc-dematerialise-steam-3491685",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/masters-of-the-universe-origins-200x-figura-de-accion-keldor-coleccion-motu-de-14-cm-inspirada-tv-de-los-80-capa-de-quita-y-pon-2-espadas-2128429",
   "https://www.chollometro.com/ofertas/mattel-dc-premier-series-3-pack-batman-y-nightwing-vs-bane-165-cm-set-con-3-figuras-de-accion-bastones-y-guanteletes-grandes-2128425",
   "https://nl.pepper.com/aanbiedingen/dewalt-dxvcs002-stofscheider-at-ibood-433536",
-  "https://www.hotukdeals.com/deals/half-price-ultimate-beauty-advent-calendar-the-body-shop-5072601"
+  "https://www.hotukdeals.com/deals/half-price-ultimate-beauty-advent-calendar-the-body-shop-5072601",
+  "https://www.mydealz.de/deals/switch-hades-fur-624eur-hades-2-fur-1799eur-2900753",
+  "https://www.mydealz.de/deals/ios-iptv-fredstream-premium-1-jahr-gratis-statt-1699-eur-erste-100-neuabonnenten-2900751",
+  "https://www.mydealz.de/deals/blooms-deco-abo-6-ausgaben-fur-4060-eur-mit-35-eur-bestchoice-universalgutschein-2900622",
+  "https://www.dealabs.com/bons-plans/sos-ops-pc-steam-3491940",
+  "https://www.chollometro.com/ofertas/miel-de-cana-frigiliana-bote-antigoteo-500-g-ingenio-ntra-sra-del-carmen-2128439",
+  "https://www.chollometro.com/ofertas/hades-2128438",
+  "https://www.hotukdeals.com/deals/lego-star-wars-venator-class-attack-cruiser-75441-5072605",
+  "https://www.hotukdeals.com/deals/haier-h55k85guf-55-inch-4k-ultra-hd-hdr-smart-led-tv-freely-5072604",
+  "https://www.hotukdeals.com/deals/hades-nintendo-switch-5072603",
+  "https://www.hotukdeals.com/deals/haier-h43k85guf-43-inch-4k-ultra-hd-hdr-smart-led-tv-freely-ps169-with-code-5072602"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798033793.1494977,
-  "ebay": 1798033793.1494977
+  "ebay": 1798034844.619932
  },
  "ebay_seen": {
   "187110721591": 139.1,
