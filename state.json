@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T09:27:56+00:00"
+   "checked": "2026-12-23T10:00:00+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T09:28:52+00:00"
+   "checked": "2026-12-23T10:01:12+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T09:28:21+00:00"
+   "checked": "2026-12-23T10:00:55+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T09:28:07+00:00"
+   "checked": "2026-12-23T10:00:44+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T09:27:13+00:00"
+   "checked": "2026-12-23T10:01:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T09:27:31+00:00"
+   "checked": "2026-12-23T10:00:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T09:28:35+00:00"
+   "checked": "2026-12-23T10:01:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/nutella-brotbeutel-gratis-beim-kauf-vom-1-frischen-und-1-glas-nutella-2900347",
-  "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-27-kg272ugbmiipfx-27-qhd-120hz-2560x1440-169-adaptivesync-3491554",
-  "https://nl.pepper.com/aanbiedingen/tweede-kaartje-gratis-twv-eur16-bij-henk-helmantel-in-museum-catharijneconvent-utrecht-via-kro-ncrv-tm-17-januari-2027-433430",
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-puds-multipack-5-x-35g-more-card-online-exclusive-5071927",
-  "https://www.hotukdeals.com/deals/sol-de-janeiro-cheirosa-76-perfume-mist-240ml-5071926",
-  "https://www.mydealz.de/deals/in-china-essen-sie-hunde-1999-by-lasse-spang-olsen-kauf-stream-auch-prime-video-maxdome-2900350",
-  "https://www.mydealz.de/deals/parfumeden-armaf-aura-fresh-eau-de-parfum-100ml-o-ebay-store-1765eur-frisch-aquatischer-all-day-tauglicher-herrenduft-2900349",
-  "https://www.mydealz.de/deals/amazon-prime-epic-games-unrailed-kostenlos-und-dauerhaft-behalten-koop-spiel-mit-96-positiven-deutschen-steam-bewertungen-2900348",
-  "https://www.dealabs.com/codes-promo/5eur-des-49eur-dachat-pour-toute-premiere-commande-3491070",
-  "https://www.dealabs.com/bons-plans/fatal-fury-city-of-the-wolves-ps4-digital-3491561",
-  "https://www.dealabs.com/bons-plans/limbo-android-3491559",
-  "https://www.dealabs.com/bons-plans/piles-alcalines-varta-aa-ou-aaa-18-pieces-3491558",
-  "https://www.dealabs.com/bons-plans/bon-plan-sur-la-reprise-switch-oled-switch-et-switch-lite-en-bons-cadeau-3491556",
-  "https://www.dealabs.com/bons-plans/routeur-wifi-7-tp-link-be800-3491555",
-  "https://www.chollometro.com/ofertas/blumfeld-fur-immer-set-de-vinilos-the-anthology-archives-vol-ii-collectors-box-mit-buch-und-poster-2127497",
-  "https://www.chollometro.com/ofertas/rizadores-de-pelo-sin-calor-juego-de-rulos-nocturnos-seguros-y-efectivos-marron-2127494",
   "https://www.chollometro.com/ofertas/chaqueta-de-esqui-kappa-scanivy-beige-para-mujer-tallas-m-a-xxl-2127493",
   "https://www.chollometro.com/ofertas/torras-guardian-funda-magnetica-apple-iphone-17-pro-magsafeqi2-carcasa-trasera-mate-transparente-2127492",
   "https://www.chollometro.com/ofertas/haribo-chamallows-tubular-colors-espumas-dulces-250g-2127490",
@@ -1558,7 +1542,23 @@
   "https://www.hotukdeals.com/deals/maltesers-white-chocolate-box-88g-online-more-card-price-5072412",
   "https://www.hotukdeals.com/deals/new-era-ny-yankees-melton-wool-logo-beret-in-brown-5072411",
   "https://www.hotukdeals.com/deals/samsung-55-inch-ue55u8000hkxxu-smart-4k-uhd-hdr-crystal-tv-with-code-5072410",
-  "https://www.hotukdeals.com/deals/free-bottle-of-lucozade-via-greggs-app-selected-accounts-5072405"
+  "https://www.hotukdeals.com/deals/free-bottle-of-lucozade-via-greggs-app-selected-accounts-5072405",
+  "https://www.mydealz.de/deals/das-spiel-des-lebens-2-google-play-2900584",
+  "https://www.mydealz.de/deals/aldi-nord-funny-frisch-chipsfrisch-150-g-verschiedene-sorten-fur-088-eur-587-eurkg-2900583",
+  "https://www.mydealz.de/deals/asus-rog-swift-oled-pg27ucwm-265-zoll-4k-monitor-240-hz-480-hz-in-1080p-929eur-5eur-newsletter-gutschein-oder-3-shoop-2900582",
+  "https://www.mydealz.de/deals/cb-hp-omen-45l-gaming-pc-rtx-5080-16-gb-ultra-7-265k-32-gb-ddr5-6000-2-tb-ssd-360-mm-waku-2699-eur-ggf-256405-eur-2900580",
+  "https://www.mydealz.de/deals/bruno-banani-30-auf-ausgewahlte-damen-und-herrenunterwasche-mit-finale30-bis-2312-2900579",
+  "https://www.mydealz.de/deals/aliexpress-de-tragbare-wallbox-ev-ladegerat-11kw-dem2d11b7a-typ-2-cee-16a-3-phasen-app-7m-eu-lager-2900578",
+  "https://www.preisjaeger.at/deals/heissluftfritteuse-gourmetmaxx-schwarz-max-1300-watt-32-liter-bei-momax-vor-ort-374836",
+  "https://www.preisjaeger.at/deals/payback-osterreich-8-fach-payback-punkte-4-cashback-beim-kauf-von-wunschgutscheinen-bis-26122026-374818",
+  "https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-gt-7-46-mm-bleublanc-autonomie-21-j-nfc-iosandroid-3491817",
+  "https://www.dealabs.com/bons-plans/lot-4-prises-shelly-plug-mgen3-3491819",
+  "https://www.dealabs.com/bons-plans/imprimante-photo-portable-xiaomi-portable-photo-printer-pro-313-ppp-bluetooth-blanc-vendeur-tiers-3491813",
+  "https://www.chollometro.com/ofertas/kingdom-hearts-collection-i-iii-switch-2-2128121",
+  "https://www.chollometro.com/ofertas/the-north-face-chaqueta-impermeable-mountain-dryvent-mono-para-hombre-tallas-xs-a-xxl-2128119",
+  "https://nl.pepper.com/aanbiedingen/action-lays-chill-box-12-pack-eur289-433509",
+  "https://www.hotukdeals.com/deals/linkin-park-from-zero-deluxe-edition-coloured-double-vinyl-album-5072415",
+  "https://www.hotukdeals.com/deals/mr-kipling-christmas-slices-6-pack-grimsby-roadcleethorpes-5072414"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798018012.2224631,
-  "ebay": 1798019056.4653428
+  "geizhals": 1798019982.5654519,
+  "ebay": 1798019982.5654519
  },
  "ebay_seen": {
   "187110721591": 139.1,
