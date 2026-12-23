@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T13:17:52+00:00"
+   "checked": "2026-12-23T13:51:13+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T13:18:49+00:00"
+   "checked": "2026-12-23T13:52:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T13:18:24+00:00"
+   "checked": "2026-12-23T13:50:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T13:18:10+00:00"
+   "checked": "2026-12-23T13:50:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T13:17:19+00:00"
+   "checked": "2026-12-23T13:50:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T13:18:38+00:00"
+   "checked": "2026-12-23T13:50:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T13:17:01+00:00"
+   "checked": "2026-12-23T13:51:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/1822direkt-tagesgeld-eff-5-6-pa-30-pa-fur-6-monate-pramie-50-eur-bestandskunden-personalisiert-2900440",
-  "https://www.hotukdeals.com/deals/reyka-vodka-70cl-5072182",
-  "https://www.preisjaeger.at/deals/graco-travelite-buggy-374808",
-  "https://www.hotukdeals.com/deals/gordons-gordons-special-dry-london-gin-375-vol-1l-5072184",
-  "https://www.hotukdeals.com/deals/smirnoff-red-label-vodka-375-vol-1l-5072183",
-  "https://www.hotukdeals.com/deals/roku-roku-japanese-craft-gin-70cl-5072189",
-  "https://www.hotukdeals.com/deals/sipsmith-london-dry-gin-70cl-5072188",
-  "https://www.hotukdeals.com/deals/operas-browser-completely-free-built-in-unlimited-and-accountless-vpn-5072186",
   "https://www.hotukdeals.com/deals/operas-browser-completely-free-built-in-unlimited-and-accountless-vpn-5072185",
   "https://nl.pepper.com/aanbiedingen/afwasmiddel-433475",
   "https://www.hotukdeals.com/deals/lebara-20gb-data-unlimited-mins-texts-monthly-rolling-plan-cancel-anytime-ps249-for-4-months-ps699-after-potential-ps8-tcb-5072191",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/mr-wonderful-you-are-the-beary-best-kit-de-calcetines-llavero-unisex-adulto-2128410",
   "https://www.chollometro.com/ofertas/pack-corny-big-salted-caramel-24-x-40-g-total-960-g-2128408",
   "https://nl.pepper.com/aanbiedingen/smartgames-iq-stars-denkspel-433534",
-  "https://www.hotukdeals.com/deals/exacompta-display-book-with-rings-removable-30-pockets-crystal-5072592"
+  "https://www.hotukdeals.com/deals/exacompta-display-book-with-rings-removable-30-pockets-crystal-5072592",
+  "https://www.mydealz.de/deals/tcl-cp1210wa0-waschtrockner-10-kg-waschen-6-kg-trocknen-dampf-15-minuten-schnellprogramm-energieklasse-ae-joybuy-2852799",
+  "https://www.mydealz.de/deals/tulpar-s8-v12-gaming-notebook-rtx-5090-24-gb-175-w-ultra-9-275hx-18-uhd-240-hz-32-gb-ddr5-1-tb-ssd-windows-11-pro-2900739",
+  "https://www.dealabs.com/bons-plans/sejour-hotel-brittany-4-paris-1-nuit-24-au-25-decembre-2026-2-adultes-chambre-double-petits-dejeuners-inclus-1-verre-offertpers-3491928",
+  "https://www.dealabs.com/bons-plans/booster-astroai-s8-12v-3491927",
+  "https://www.dealabs.com/bons-plans/lave-linge-dreame-slim-serie-s-ultra-10-kg-1200-trmin-classe-a-largeur-53-cm-3491926",
+  "https://www.chollometro.com/ofertas/cerveza-ramblers-clasica-a-027eur-2128420",
+  "https://www.chollometro.com/ofertas/recopilacion-proyectores-hisense-el-corte-ingles-2128418",
+  "https://www.hotukdeals.com/deals/free-mean-peach-creatine-samples-by-post-no-postage-to-pay-5072593"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798031800.6013985,
-  "ebay": 1798032853.8812041
+  "geizhals": 1798033793.1494977,
+  "ebay": 1798033793.1494977
  },
  "ebay_seen": {
   "187110721591": 139.1,
