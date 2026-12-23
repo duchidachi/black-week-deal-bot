@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T02:53:28+00:00"
+   "checked": "2026-12-23T03:25:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T02:52:32+00:00"
+   "checked": "2026-12-23T03:25:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T02:53:45+00:00"
+   "checked": "2026-12-23T03:25:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T02:53:00+00:00"
+   "checked": "2026-12-23T03:26:51+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T02:51:58+00:00"
+   "checked": "2026-12-23T03:26:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T02:52:18+00:00"
+   "checked": "2026-12-23T03:26:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T02:53:11+00:00"
+   "checked": "2026-12-23T03:24:52+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/playmobil-city-action-72191-grosse-feuerwehrstation-201-teile-2-figuren-ab-4-jahren-amazon-2900213",
   "https://www.dealabs.com/bons-plans/tabouret-de-bar-30-x-70-cm-3491394",
   "https://www.dealabs.com/bons-plans/table-haute-pliable-o-80-x-110-cm-3491392",
   "https://www.dealabs.com/bons-plans/ecran-pc-32-msi-mpg-321urxw-qd-oled-4k-240hz-3491391",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/lebara-20gb-data-unlimited-mins-texts-monthly-rolling-plan-cancel-anytime-ps249-for-4-months-ps699-after-potential-ps8-tcb-5072191",
   "https://www.hotukdeals.com/deals/death-stranding-2-on-the-beach-ps5-5072190",
   "https://www.dealabs.com/bons-plans/disney-epic-mickey-rebrushed-sur-pc-steam-dematerialise-3491672",
-  "https://www.dealabs.com/bons-plans/jouet-tytan-magnetic-tiles-120-pieces-tuiles-aimantees-des-3-ans-3491671"
+  "https://www.dealabs.com/bons-plans/jouet-tytan-magnetic-tiles-120-pieces-tuiles-aimantees-des-3-ans-3491671",
+  "https://www.hotukdeals.com/deals/the-blood-of-dawnwalker-ps5-xbox-series-x-pegi-18-5072192"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797994300.1877694,
-  "ebay": 1797995348.5082266
+  "geizhals": 1797996273.4658687,
+  "ebay": 1797996273.4658687
  },
  "ebay_seen": {
   "187110721591": 139.1,
