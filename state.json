@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T11:06:15+00:00"
+   "checked": "2026-12-23T11:38:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T11:07:17+00:00"
+   "checked": "2026-12-23T11:40:17+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T11:05:40+00:00"
+   "checked": "2026-12-23T11:40:01+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T11:06:30+00:00"
+   "checked": "2026-12-23T11:39:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T11:07:29+00:00"
+   "checked": "2026-12-23T11:38:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T11:06:45+00:00"
+   "checked": "2026-12-23T11:39:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T11:05:55+00:00"
+   "checked": "2026-12-23T11:39:02+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/amefa-forest-madera-af-set-de-3-cuchillos-pelador-mango-hoja-de-acero-inox-de-15mm-inoxidable-4-piezas-paquete-de-2-2127653",
-  "https://www.chollometro.com/ofertas/lampara-de-techo-inteligente-44x26-cm-1310-lumenes-2127652",
-  "https://www.chollometro.com/ofertas/1-eur-gratis-en-tu-primer-repostaje-con-la-app-ballenoil-2127651",
-  "https://www.hotukdeals.com/deals/glorious-elements-ice-glass-infused-gaming-mousepad-5072040",
-  "https://www.mydealz.de/deals/opel-mokka-gs-12-turbo-mit-136-ps-und-schaltgetriebe-ruckfahrkamera-sitz-und-lenkradheizung-carplay-led-17-alu-eu-neuwagen-2900391",
-  "https://www.dealabs.com/bons-plans/jeu-de-societe-crack-list-via-945eur-sur-la-carte-fidelite-3491627",
-  "https://www.chollometro.com/ofertas/fischertechnik-liebherr-r938-kit-de-construccion-de-excavadora-10-anos-2127660",
-  "https://www.chollometro.com/ofertas/guirnalda-de-luces-para-exterior-lsc-smart-connect-13-metros-2127659",
-  "https://www.hotukdeals.com/deals/candy-kittens-sour-watermelon-750g-bag-in-store-bolton-5072041",
-  "https://www.mydealz.de/deals/haribo-primavera-erdbeeren-175-g-spar-abo-prime-2899109",
   "https://www.dealabs.com/bons-plans/one-piece-pirate-warriors-3-3491628",
   "https://www.chollometro.com/ofertas/freidora-de-aire-philips-serie-5000-megabasket-steamfry-95l-na56500-vapor-cesta-flexible-3l6l-2127669",
   "https://www.chollometro.com/ofertas/ecg-vp-s3010-aspiradora-700w-2127667",
@@ -1558,7 +1548,17 @@
   "https://www.mydealz.de/deals/x-sense-smarter-rauchmelder-xs0b-mr-wlan-vernetzt-deutscher-sprachalarm-mit-17-standorten-nachtmodus-app-steuerung-basisstation-notig-2900652",
   "https://www.dealabs.com/bons-plans/le-jeu-machinarium-en-reduction-3491873",
   "https://www.hotukdeals.com/deals/sainsburys-lego-discounts-in-store-plymouth-munchlax-ps36-vantor-attack-cruiser-ps42-5072486",
-  "https://www.hotukdeals.com/deals/black-lace-scoop-back-mini-dress-free-cc-5072485"
+  "https://www.hotukdeals.com/deals/black-lace-scoop-back-mini-dress-free-cc-5072485",
+  "https://www.mydealz.de/deals/h-altstadt-hh-unna-chemnitz-l-aarau-ch-sammler-kostenlose-tannenbaume-zweige-und-girlanden-am-222312-241226-2900660",
+  "https://www.mydealz.de/deals/technaxx-lx-047-fensterputzroboter-mit-spruhsystem-4-programme-auch-fur-rahmenlose-fenster-2900659",
+  "https://www.mydealz.de/deals/samsung-card-slot-case-ef-oa376-fur-galaxy-a37-5g-light-gray-original-samsung-stossfestes-tpu-fach-fur-1-karte-amazon-prime-2900657",
+  "https://www.dealabs.com/bons-plans/jouet-lego-pokemon-72159-le-concert-de-rondoudou-smart-play-3491875",
+  "https://www.chollometro.com/ofertas/camiseta-holgada-tommy-jeans-subway-con-logo-en-la-espalda-azul-marino-para-hombre-2128284",
+  "https://www.chollometro.com/ofertas/cougar-gr-850-atx-31-pcie-51-fuente-de-alimentacion-850w-80-plus-gold-completamente-modular-negro-2128283",
+  "https://www.hotukdeals.com/deals/forest-garden-dip-treated-heritage-overlap-fence-panel-6ft-x-6ft-183m-x-18m-free-cc-5072490",
+  "https://www.hotukdeals.com/deals/gigalumi-solar-lights-lotus-fairy-outdoor-garden-5072489",
+  "https://www.hotukdeals.com/deals/f-ecoflow-rapid-pro-charger-140w-4-ports-gan-usb-c-4-in-1-multi-device-charger-gan-at-ecoflow-europe-5072488",
+  "https://www.hotukdeals.com/deals/lego-botanicals-daisies-11508-5072487"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798023927.6770322,
-  "ebay": 1798024974.781117
+  "geizhals": 1798025897.3406694,
+  "ebay": 1798025897.3406694
  },
  "ebay_seen": {
   "187110721591": 139.1,
