@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pack-80-pastillas-para-lavavajillas-finish-ultimate-infinity-shine-2127953",
-  "https://www.chollometro.com/ofertas/album-de-fotos-para-personalizar-nuestro-libro-de-aventuras-libros-de-fotos-hechos-a-mano-tamano-grande-con-180-paginas-2127952",
-  "https://www.chollometro.com/ofertas/lego-minecraft-la-batalla-contra-el-wither-21590-2127951",
-  "https://www.chollometro.com/ofertas/raspberry-pi-foundation-kit-raspberry-pi-500-mini-pc-blanco-y-rosa-neon-2127950",
-  "https://nl.pepper.com/aanbiedingen/windows-swifdoo-pdf-pro-6-maanden-gratis-21-andere-softwarecadeaus-433469",
-  "https://nl.pepper.com/aanbiedingen/dagdeal-marshall-major-iv-draadloze-on-ear-koptelefoon-433357",
-  "https://nl.pepper.com/aanbiedingen/windows-mac-universal-audio-topline-vocal-tune-gratis-te-houden-uad-native-en-dsp-433473",
-  "https://nl.pepper.com/aanbiedingen/hd-tv-stick-433482",
-  "https://www.hotukdeals.com/deals/yeti-18oz-chug-bottle-venom-green-5072293",
-  "https://www.hotukdeals.com/deals/tagvo-winter-warm-knitted-cap-neck-warmer-sets-sold-by-lipsd-eu-fba-5072290",
-  "https://www.hotukdeals.com/deals/mcmuffin-and-coffee-for-ps199-via-mcdonalds-app-rewards-selected-accounts-5072289",
-  "https://www.mydealz.de/deals/lokal-edeka-ristow-heikendorf-monkeberg-esn-designer-protein-bar-cinnamon-cereal-45-g-fur-049-eur-12er-box-fur-588-eur-2900505",
-  "https://www.mydealz.de/deals/adidas-dfb-auswartstrikot-1994-grosse-xs-3xl-gunstigerer-preis-mit-cb-undoder-payback-moglich-2900504",
-  "https://www.mydealz.de/deals/ugreen-finecam-lite-2k-webcam-mit-95-fov-25-off-coupon-2900501",
   "https://www.dealabs.com/bons-plans/venum-challenger-casque-de-protection-3491741",
   "https://www.dealabs.com/bons-plans/membre-pc-portable-16-gigabyte-gaming-a16-pro-i7-240h-32-go-ddr5-1-to-ssd-rtx-5070-ti-windows-11-3491740",
   "https://www.chollometro.com/ofertas/zapatillas-de-trail-running-under-armour-explor-trail-caqui-unisex-2127964",
@@ -1558,7 +1544,21 @@
   "https://www.dealabs.com/bons-plans/bob-leponge-battle-for-bikini-bottom-rehydrated-sur-android-google-play-3492000",
   "https://nl.pepper.com/aanbiedingen/samsung-bespoke-ai-wasmachine-7000-serie-nu-voor-eur579-eur50-inruilvoordeel-tot-15-bundelvoordeel-at-samsung-store-433560",
   "https://www.hotukdeals.com/deals/nescafe-azera-instant-coffee-90g-americano-intense-decaff-with-clubcard-5072698",
-  "https://www.hotukdeals.com/deals/loreal-paris-bright-reveal-niacinamide-dark-spot-routine-niacinamide-dark-spot-serum-uv-fluid-spf50-5072697"
+  "https://www.hotukdeals.com/deals/loreal-paris-bright-reveal-niacinamide-dark-spot-routine-niacinamide-dark-spot-serum-uv-fluid-spf50-5072697",
+  "https://www.mydealz.de/deals/amazon-prime-doppelpack-iniu-30w-usb-c-ladegerat-dual-port-gan-schnellladegerat-mit-15m-60w-kabel-2900834",
+  "https://www.mydealz.de/deals/bester-weihnachtsfilm-zwei-weihnachtsmanner-mit-bastian-pastewka-und-christoph-maria-herbst-dvd-prime-2900833",
+  "https://www.preisjaeger.at/deals/corsair-skiff-100-leise-rgb-kabelgebundene-gaming-tastatur-374854",
+  "https://www.dealabs.com/bons-plans/endling-extinction-is-forever-sur-android-google-play-3492005",
+  "https://www.chollometro.com/ofertas/the-last-of-us-part-ii-standard-edition-playstation-4-uncut-2128591",
+  "https://www.chollometro.com/ofertas/cana-de-pescar-profesional-penn-wrath-ii-2128590",
+  "https://www.chollometro.com/ofertas/sika-impermeabilizacion-fibra-sikafill-370-fibers-blanco-5kg-2128588",
+  "https://www.chollometro.com/ofertas/paraguas-plegable-cinereplicas-squid-game-regalo-para-seguidores-de-young-hee-diametro-abierto-121-cm-2128587",
+  "https://www.chollometro.com/ofertas/zapatillas-de-ante-umbro-gorton-marrones-para-mujer-2128585",
+  "https://www.chollometro.com/ofertas/la-casa-de-munecas-de-gabby-la-pelicula-casa-de-munecas-3-anos-en-carrefour-2128580",
+  "https://www.chollometro.com/ofertas/under-armour-pantalon-corto-de-nino-ua-tech-logo-shorts-under-armour-azul-tallas-10-12-y-14-anos-2128582",
+  "https://www.chollometro.com/ofertas/speedo-hiro-gorro-de-natacion-para-adulto-2128581",
+  "https://www.hotukdeals.com/deals/old-spice-modern-captain-2pk-gift-set-the-range-newport-road-cardiff-5072700",
+  "https://www.hotukdeals.com/deals/mens-jackets-sweaters-up-to-70-off-winter-days-sale-5072699"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798041678.896189,
-  "ebay": 1798041678.896189
+  "ebay": 1798042734.110464
  },
  "ebay_seen": {
   "187110721591": 139.1,
