@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T20:58:43+00:00"
+   "checked": "2026-12-23T21:31:44+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T20:59:53+00:00"
+   "checked": "2026-12-23T21:32:00+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T20:59:06+00:00"
+   "checked": "2026-12-23T21:32:10+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T20:59:35+00:00"
+   "checked": "2026-12-23T21:33:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T20:59:23+00:00"
+   "checked": "2026-12-23T21:32:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T21:00:12+00:00"
+   "checked": "2026-12-23T21:33:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T21:00:32+00:00"
+   "checked": "2026-12-23T21:32:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/chaqueta-forro-polar-hombre-perlante-cortavientos-azul-marino-2128227",
-  "https://www.chollometro.com/ofertas/gafas-de-sol-ninos-calvin-klein-2128223",
-  "https://www.chollometro.com/ofertas/microfono-newskill-agni-con-rgb-gaming-movilidad-360o-sensibilidad-45-3db-negro-2128221",
-  "https://nl.pepper.com/aanbiedingen/kwantum-teddy-dekbedovertrek-bruin-200x220-cm-incl-2-kussenslopen-433497",
-  "https://www.hotukdeals.com/deals/amazon-kindle-edition-ps000-adult-romance-the-good-girl-effect-5072472",
-  "https://www.hotukdeals.com/deals/uefa-womens-champions-league-t-shirt-smlxl-navy-uwcl-officially-licensed-merchandise-small-5072470",
-  "https://www.hotukdeals.com/deals/tower-electric-salt-and-pepper-mills-stainless-steel-white-t847003rw-5072469",
-  "https://www.mydealz.de/deals/edeka-10-der-eingelosten-payback-punkte-zuruck-ab-200-p-bis-03012027-2900642",
-  "https://www.mydealz.de/deals/amazon-echo-dot-max-neuste-generation-zertifiziert-und-generaluberholt-amazon-prime-4999eur-2900641",
-  "https://www.mydealz.de/deals/beyerdynamic-amiron-300-true-wireless-kopfhorer-2900640",
-  "https://www.mydealz.de/deals/carson-easy-skydreamer-24g-100-rtf-orange-abholung-filiale-2900639",
-  "https://www.mydealz.de/deals/lavazza-crema-e-gusto-classico-120-4x30-kapseln-nespresso-kompatibel-2900638",
-  "https://www.preisjaeger.at/deals/iphone-air-374841",
-  "https://www.dealabs.com/bons-plans/tainted-grail-the-fall-of-avalon-supporter-edition-pc-dematerialise-3491864",
-  "https://www.dealabs.com/bons-plans/brosse-a-dents-electrique-connectee-oral-b-io6-edition-noel-4-brossettes-etui-de-voyage-ecran-interactif-5-modes-de-brossage-3491863",
   "https://www.dealabs.com/bons-plans/huile-castrol-gtx-rn-17-3491861",
   "https://www.dealabs.com/bons-plans/adidas-homme-sportswear-basic-3-stripes-tricot-tracksuit-taill-m-l-3491858",
   "https://www.chollometro.com/ofertas/quechua-pantalon-de-montana-y-trekking-hombre-quechua-mh500-dos-colores-2128252",
@@ -1558,7 +1543,22 @@
   "https://www.preisjaeger.at/deals/sammel-deal-die-action-wochenangebote-sind-da-zb-servietten-fur-silvester-um-099-euro-374831",
   "https://www.dealabs.com/bons-plans/sama-p1000-1000w-platinum-3492129",
   "https://www.dealabs.com/bons-plans/sans-obligation-dachat-250-bons-dachat-de-10-eur-a-gagner-degustations-et-chocolats-offerts-tourcoing-59-3492128",
-  "https://www.hotukdeals.com/deals/ea-sports-fc-27-standard-edition-xbox-one-xbox-series-xs-uk-key-5072842"
+  "https://www.hotukdeals.com/deals/ea-sports-fc-27-standard-edition-xbox-one-xbox-series-xs-uk-key-5072842",
+  "https://www.mydealz.de/deals/aldi-sud-kinder-bueno-62-172-g-oder-kinder-riegel-101-231-g-fur-je-199-eur-39-2900942",
+  "https://www.mydealz.de/deals/humble-bundle-tidy-up-clean-up-for-camp-kesem-7-steam-spiele-fur-14-eur-u-a-cozy-farm-tidy-up-tidy-farm-supermarket-chaos-2900941",
+  "https://www.mydealz.de/deals/sammelthread-picksportde-schuhe-sneaker-update-23122026-2900940",
+  "https://www.dealabs.com/bons-plans/casque-sans-fil-supra-auriculaire-bluetooth-skullcandy-icon-180-jusqua-50h-dautonomie-iphone-et-android-noir-3492132",
+  "https://www.dealabs.com/bons-plans/t-shirt-the-north-face-centre-homme-bleu-gris-ou-marron-du-xs-au-l-3492133",
+  "https://www.dealabs.com/bons-plans/habitants-20-eur-en-bons-dachat-offerts-a-chaque-foyer-les-27-et-28-decembre-audruicq-62-3492131",
+  "https://www.chollometro.com/ofertas/4-piezas-libelulas-simuladas-3d-juego-de-estacas-para-jardin-decoracion-anti-moscas-para-exteriores-camping-y-pesca-2128959",
+  "https://www.chollometro.com/ofertas/luces-de-navidad-exterior-solares12-piezas-luces-de-baston-de-caramelo-de-navidad-2128958",
+  "https://www.chollometro.com/ofertas/imaginext-disney-y-pixar-toy-story-camion-de-basura-con-figuras-incluye-figuras-de-accion-de-buzz-lightyear-woody-y-lotso-alien-2128956",
+  "https://www.chollometro.com/ofertas/reloj-timex-1972-reissue-39-mm-2128955",
+  "https://www.chollometro.com/ofertas/zapatillas-puma-homura-hombre-moonlit-violet-tallas-41-a-47-en-foot-locker-envio-gratis-flx-2128954",
+  "https://www.chollometro.com/ofertas/robosen-mini-robot-toy-story-set-buzz-rex-2128953",
+  "https://www.chollometro.com/ofertas/kiwi-hayward-cesta-1-kilo-2128949",
+  "https://www.hotukdeals.com/deals/panzer-knights-commanders-edition-playstation-5-5072844",
+  "https://www.hotukdeals.com/deals/hot-wheels-infinite-rush-power-pace-pack-edition-playstation-5-5072843"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798059508.923629,
-  "ebay": 1798060558.110354
+  "geizhals": 1798061484.2827864,
+  "ebay": 1798061484.2827864
  },
  "ebay_seen": {
   "187110721591": 139.1,
