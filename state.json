@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T23:10:27+00:00"
+   "checked": "2026-12-23T23:44:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T23:12:05+00:00"
+   "checked": "2026-12-23T23:44:19+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T23:11:45+00:00"
+   "checked": "2026-12-23T23:44:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T23:11:29+00:00"
+   "checked": "2026-12-23T23:43:22+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T23:10:45+00:00"
+   "checked": "2026-12-23T23:44:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T23:10:59+00:00"
+   "checked": "2026-12-23T23:43:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T23:12:18+00:00"
+   "checked": "2026-12-23T23:43:37+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/gabbys-dollhouse-kitty-care-playset-17-piece-playset-with-4-toy-figures-5072533",
-  "https://www.hotukdeals.com/deals/barbie-65th-anniversary-astronaut-doll-and-accessories-5072532",
-  "https://www.hotukdeals.com/deals/play-doh-teenage-mutant-ninja-turtles-mutation-station-5072531",
-  "https://www.mydealz.de/deals/inateck-keyboard-case-fur-galaxy-tab-a9-11-magnetisch-abnehmbar-bluetooth-53-3-winkel-stiftfach-amazon-prime-2900689",
-  "https://www.mydealz.de/deals/clair-obscur-expedition-33-playstation-5-2900688",
-  "https://www.mydealz.de/deals/amazon-kids-echo-dot-neueste-generation-krake-1-jahr-kids-evtl-upgrade-personalisiert-2900687",
-  "https://www.mydealz.de/deals/retevis-rt388-walkie-talkie-2er-set-fur-kinder-8-kanale-vox-taschenlampe-tastensperre-10-rufmelodien-low-battery-alarm-ab-4-jahren-2900686",
-  "https://www.dealabs.com/bons-plans/amazon-prime-student-5-de-cashback-sur-vos-achats-pour-les-18-24-ans-et-etudiants-3491893",
   "https://www.dealabs.com/bons-plans/pack-tablette-redmi-pad-2-pro-121-128-go-etui-clavier-azerty-xiaomi-via-boulanger-29999-eur-au-lieu-de-49999-eur-via-odr-70-eur-3491891",
   "https://www.dealabs.com/bons-plans/selection-de-vetements-pour-homme-en-promotion-ex-pantalon-fluide-droit-a-pinces-du-38-au-36-3491890",
   "https://www.chollometro.com/ofertas/teclado-gaming-mecanico-con-cable-rgb-k65-nuevos-clientes-alibaba-2128342",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/hifuture-auriculares-inalambricos-bluetooth-54-hi-turbo3-26-reloj-inteligente-hi-flex2black-altavoz-hi-lino-s-26-2129066",
   "https://www.chollometro.com/ofertas/lego-caminante-at-at-de-pan-de-jengibre-40806-2129065",
   "https://www.hotukdeals.com/deals/pepsi-max-cherry-cola-330ml-can-24-pack-ps628-ss-5072886",
-  "https://www.hotukdeals.com/deals/bluetooth-headphones-with-active-noise-cancelling-anc-with-35h-playtime-black-pink-cream-blue-sold-by-mmwowarts-uk-fba-5072885"
+  "https://www.hotukdeals.com/deals/bluetooth-headphones-with-active-noise-cancelling-anc-with-35h-playtime-black-pink-cream-blue-sold-by-mmwowarts-uk-fba-5072885",
+  "https://www.mydealz.de/deals/comfee-waschtrockner-10-kg-waschen7-kg-trocknen-energieklasse-ad-app-steuerung-tierhaarentfernung-cf10edp07t-jd-2900979",
+  "https://www.mydealz.de/deals/deleycon-3x-usb-c-auf-usb-a-adapter-usb-c-buchse-auf-usb-a-stecker-usb-20-10-w-prime-2900986",
+  "https://www.mydealz.de/deals/mut-winter-games-challenge-windows-8-wintersportarten-trickskisnowboardcurlingriesenslalomskialpinskispringenrennrodelnbobfahren-2900985",
+  "https://www.mydealz.de/deals/winter-games-challenge-pc-spiel-kostenlos-windows-vollversion-8-wintersportarten-download-2900984",
+  "https://www.dealabs.com/bons-plans/apple-iphone-18-pro-256go-bordeaux-3492182",
+  "https://www.chollometro.com/ofertas/drasanvi-oseogen-7g-con-cissus-vitis-condroitina-glucosamina-msm-y-curcuma-para-huesos-cartilagos-y-articulaciones-2129076",
+  "https://www.hotukdeals.com/deals/pepsi-max-cherry-cola-330ml-can-8-pack-ps276-ss-5072888",
+  "https://www.hotukdeals.com/deals/pepsi-cream-soda-cola-330ml-can-8-pack-ps297-ss-5072887"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798067413.9345398,
-  "ebay": 1798068463.5552614
+  "geizhals": 1798069388.1821382,
+  "ebay": 1798069388.1821382
  },
  "ebay_seen": {
   "187110721591": 139.1,
