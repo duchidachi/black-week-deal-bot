@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/etherfi-perpetuals-early-access-10-trading-guthaben-mit-code-0-gebuhren-zum-start-bis-zu-20-karten-cashback-in-2027-2900340",
-  "https://www.dealabs.com/bons-plans/kit-de-fete-cool2party-pour-photos-3491548",
-  "https://www.dealabs.com/bons-plans/ecran-pc-msi-mag-274qpf-x30mv-27-qhd-300hz-rapid-va-mini-led-hdr1000-quantum-dot-3491547",
-  "https://www.chollometro.com/ofertas/freidora-3l-2127471",
-  "https://www.chollometro.com/ofertas/36-37-39-40-42-otras-tallas-precio-similar-2127470",
-  "https://www.chollometro.com/ofertas/manta-grande-de-2m-x-220m-2127469",
   "https://www.chollometro.com/ofertas/mando-gamesir-g7-pro-8k-champion-edition-2127468",
   "https://www.chollometro.com/ofertas/vps-2415-gratis-durante-12-meses-2127467",
   "https://www.chollometro.com/ofertas/neutrogena-hydro-boost-fluido-hidratante-spf-50-crema-solar-facial-50-ml-2127466",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/50-off-clearance-pack-of-5-multi-purpose-cleaning-cloths-5072401",
   "https://www.hotukdeals.com/deals/samsung-2026-48-oled-4k-s90h-ps809-with-samsung-cashback-5072400",
   "https://www.hotukdeals.com/deals/gymshark-leggings-sale-10-off-with-code-eg-training-straight-leg-regular-leggings-washed-leggings-ps1026-poise-seamless-ps1215-5072399",
-  "https://www.hotukdeals.com/deals/lorus-classic-rh995rx9-herrenarmbanduhr-wvoucher-5072398"
+  "https://www.hotukdeals.com/deals/lorus-classic-rh995rx9-herrenarmbanduhr-wvoucher-5072398",
+  "https://www.mydealz.de/deals/ugreen-revodok-pro-14-in-1-docking-station-3-monitore-2x-hdmi-4k60-dp-8k-100-w-pd-10-gbps-gigabit-lan-2876090",
+  "https://www.mydealz.de/deals/songmics-bilderrahmen-10er-set-multi-rahmen-in-3-grossen-fur-10-fotos-2900574",
+  "https://www.chollometro.com/ofertas/marvel-tokon-fighting-souls-para-ps5-2128099",
+  "https://www.chollometro.com/ofertas/iberia-tinte-negro-para-ropa-pack-6-x-70-g-lavadora-y-mano-2128097",
+  "https://www.hotukdeals.com/deals/wyrmspan-family-board-game-5072403",
+  "https://www.hotukdeals.com/deals/duracell-plus-aa-alkaline-batteries-15v-lr06-24-pack-5072402"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798018012.2224631,
-  "ebay": 1798018012.2224631
+  "ebay": 1798019056.4653428
  },
  "ebay_seen": {
   "187110721591": 139.1,
