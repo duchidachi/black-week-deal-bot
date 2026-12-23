@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T02:18:30+00:00"
+   "checked": "2026-12-23T02:53:28+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T02:19:53+00:00"
+   "checked": "2026-12-23T02:52:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T02:19:39+00:00"
+   "checked": "2026-12-23T02:53:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T02:20:12+00:00"
+   "checked": "2026-12-23T02:53:00+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T02:19:25+00:00"
+   "checked": "2026-12-23T02:51:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T02:19:05+00:00"
+   "checked": "2026-12-23T02:52:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T02:18:46+00:00"
+   "checked": "2026-12-23T02:53:11+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/robot-petrin-ooni-halo-core-spiral-mixer-3491387",
-  "https://www.dealabs.com/bons-plans/trilogies-retour-vers-le-futur-sur-apple-tv-3491390",
-  "https://www.dealabs.com/bons-plans/selection-de-15-jeux-pc-sans-drm-de-075-a-199-eur-lunite-ex-divinity-ii-developers-cut-hitman-metro-prince-of-persia-gog-3491389",
   "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-al-smartphone-256-go-violet-3491388",
   "https://www.dealabs.com/bons-plans/milwaukee-m18-blpd2-3491386",
   "https://www.chollometro.com/ofertas/ufesa-easy-care-plancha-vertical-de-vapor-1700w-30-gmin-deposito-300-ml-lista-en-25-s-cepillo-para-tejidos-gruesos-2127097",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/nemiroff-de-luxe-vodka-1l-clubcard-price-5072180",
   "https://www.hotukdeals.com/deals/grey-goose-loriginal-vodka-700ml-clubcard-price-5072179",
   "https://www.mydealz.de/deals/1822direkt-tagesgeld-eff-5-6-pa-30-pa-fur-6-monate-pramie-50-eur-bestandskunden-personalisiert-2900440",
-  "https://www.hotukdeals.com/deals/reyka-vodka-70cl-5072182"
+  "https://www.hotukdeals.com/deals/reyka-vodka-70cl-5072182",
+  "https://www.preisjaeger.at/deals/graco-travelite-buggy-374808",
+  "https://www.hotukdeals.com/deals/gordons-gordons-special-dry-london-gin-375-vol-1l-5072184",
+  "https://www.hotukdeals.com/deals/smirnoff-red-label-vodka-375-vol-1l-5072183"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797992297.1542134,
-  "ebay": 1797993358.1752777
+  "geizhals": 1797994300.1877694,
+  "ebay": 1797994300.1877694
  },
  "ebay_seen": {
   "187110721591": 139.1,
