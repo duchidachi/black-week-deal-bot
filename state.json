@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/bialetti-milchkannchen-1808-bricco-374801",
-  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-ecovacs-deebot-t80-omni-18-kpa-ozmo-roller-zerotangle-30-vendeur-tiers-3491372",
-  "https://www.dealabs.com/bons-plans/batterie-externe-baseus-qpow3-20-000-mah-45-w-blanc-2-cables-usb-c-integres-pd-30-vendeur-tiers-3491370",
-  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-narwal-freo-z10-pro-blanc-185-kpa-eau-chaude-75-c-120-j-3491371",
-  "https://www.chollometro.com/ofertas/gratis-11th-hour-vol-1-part-1-2127073",
-  "https://www.chollometro.com/ofertas/mr-wonderful-diario-personal-boli-con-tinta-normal-e-invisible-hello-kitty-today-is-a-good-day-to-smile-2127072",
-  "https://www.chollometro.com/ofertas/mochila-lululemon-all-sport-de-10-l-negra-y-gris-2127069",
-  "https://www.chollometro.com/ofertas/hilo-dental-200-piezas-con-mango-y-mondadientes-palillo-de-dientes-plastico-2127067",
   "https://www.chollometro.com/ofertas/dainese-fulmine-d-dry-guantes-moto-hombre-impermeables-2127065",
   "https://nl.pepper.com/aanbiedingen/2x-sigg-led-zaklamp-met-5-lichtfuncties-en-zoom-spatwaterdicht-at-ibood-433317",
   "https://www.hotukdeals.com/deals/kopp-156005047-h05-vv-f-5g-hob-power-connector-25mm2-5m-white-5071725",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/adidas-womens-vl-court-base-shoes-adidas-vl-court-base-leather-trainers-with-sporty-look-comfortable-fit-and-robust-sole-8-5072122",
   "https://www.hotukdeals.com/deals/beats-solo-4-on-ear-headphones-slate-blue-with-voucher-5072121",
   "https://www.hotukdeals.com/deals/mcafee-2027-total-protection-6-devices-antivirus-vpn-scam-protection-security-software-1-year-subscription-digital-download-5072127",
-  "https://www.hotukdeals.com/deals/adidas-unisex-kids-grand-court-30-children-shoes-10-5072126"
+  "https://www.hotukdeals.com/deals/adidas-unisex-kids-grand-court-30-children-shoes-10-5072126",
+  "https://www.dealabs.com/bons-plans/ps-mafia-la-collection-omerta-mafia-the-old-country-definitive-edition-mafia-de-mafia-ii-de-mafia-iii-de-sur-ps5-dematerialise-3491665",
+  "https://www.chollometro.com/ofertas/reloj-timex-reclaim-ocean-azul-2127777",
+  "https://www.hotukdeals.com/deals/persona-5-royal-pc-steam-5072133",
+  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-shredders-revenge-nintendo-switch-5072132",
+  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-shredders-revenge-xbox-one-series-xs-5072131",
+  "https://www.hotukdeals.com/deals/adidas-unisex-kids-grand-court-30-children-shoes-10-various-similar-prices-for-other-sizes-5072130",
+  "https://www.hotukdeals.com/deals/kitchenaid-comfort-mat-different-colours-5072129",
+  "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-shredders-revenge-pc-steam-5072128"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797986348.1281517,
-  "ebay": 1797986348.1281517
+  "ebay": 1797987405.499103
  },
  "ebay_seen": {
   "187110721591": 139.1,
