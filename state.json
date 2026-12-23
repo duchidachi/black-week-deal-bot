@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T12:11:51+00:00"
+   "checked": "2026-12-23T12:45:01+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T12:12:04+00:00"
+   "checked": "2026-12-23T12:44:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T12:12:30+00:00"
+   "checked": "2026-12-23T12:44:40+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T12:11:23+00:00"
+   "checked": "2026-12-23T12:45:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T12:11:35+00:00"
+   "checked": "2026-12-23T12:45:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T12:12:17+00:00"
+   "checked": "2026-12-23T12:44:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T12:13:00+00:00"
+   "checked": "2026-12-23T12:45:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cadbury-medium-selection-box-ps125-tesco-clubcard-price-5072071",
-  "https://www.hotukdeals.com/deals/womens-velisse-borg-coat-light-vanilla-range-of-colour-members-price-only-members-free-delivery-5072070",
-  "https://www.chollometro.com/ofertas/cableguys-fall-guys-soporte-mando-y-movil-2127746",
-  "https://www.chollometro.com/ofertas/hitster-temazos-juego-de-fiesta-musical-para-fiestas-amigos-y-familia-2127743",
-  "https://www.chollometro.com/ofertas/little-kitty-big-city-ps5-2127742",
-  "https://www.hotukdeals.com/deals/anker-2-in-1-usb-c-to-usb-c-cable-140w-5072076",
-  "https://www.hotukdeals.com/deals/hotel-chocolat-hot-chocolate-with-5cl-chocolate-cream-liqueur-cup-ps550-more-card-price-5072075",
-  "https://www.mydealz.de/deals/gratis-audials-vision-2027-se-ki-videoverbesserung-mit-upscaling-bis-4k-2900429",
   "https://nl.pepper.com/aanbiedingen/its-a-wonderful-kingdom-legends-bordspel-en-433455",
   "https://www.dealabs.com/bons-plans/membres-bme-20-de-remise-pour-1-nuit-et-25-a-partir-de-2-nuits-pour-toute-reservation-avant-le-2602-pour-un-sejour-jusquau-0703-3491658",
   "https://www.chollometro.com/ofertas/schleich-wild-life-bufalo-cafre-2127754",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/lista-figuras-funko-pop-en-oferta-2128343",
   "https://www.hotukdeals.com/deals/cadbury-dairy-milk-and-biscoff-chunks-230g-sunderland-5072556",
   "https://www.hotukdeals.com/deals/decor-350ml-kids-insulated-food-flask-double-wall-stainless-steel-container-blue-5072555",
-  "https://www.hotukdeals.com/deals/casio-mens-collection-watch-mtp-b146g-3avef-casio-mens-collection-watch-mtp-b146g-9avef-ps7656-wcode-5072554"
+  "https://www.hotukdeals.com/deals/casio-mens-collection-watch-mtp-b146g-3avef-casio-mens-collection-watch-mtp-b146g-9avef-ps7656-wcode-5072554",
+  "https://www.mydealz.de/deals/sirplus-40-x-24-x-033-l-vagabund-pils-mhd-5-geschenke-zzgl-pfand-1-palette-bier-3168-l-51-vol-066-eurl-022-eurfl-2900695",
+  "https://www.mydealz.de/deals/sony-lcr-el-regenhulle-grosse-klein-atmungsaktiv-sichtfenster-schnellverschluss-inkl-tasche-amazon-2900694",
+  "https://www.preisjaeger.at/deals/smartwares-deckenleuchten-grau-30cm-mit-e14-lampen-40w-374846",
+  "https://www.chollometro.com/ofertas/lego-jurassic-world-spinosaurus-y-quetzalcoatlus-mision-aerea-2128348",
+  "https://www.hotukdeals.com/deals/4nts-plaza-real-atlantic-hotels-portimao-algarve-portugal-from-bristol-22-feb-flight-hotel-and-small-bag-inc-ps99pp-5072559",
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-christmas-advent-calendar-258g-5072558",
+  "https://www.hotukdeals.com/deals/more-sauces-baking-protein-coconut-milk-600-g-132-lbs-15-servings-5072557",
+  "https://www.hotukdeals.com/deals/jack-jones-mens-5-pack-boxer-shorts-95-cotton-xl-only-5072537"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798027865.4774482,
-  "ebay": 1798028906.8299663
+  "geizhals": 1798029830.1063108,
+  "ebay": 1798029830.1063108
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2184,7 +2184,8 @@
   "https://www.mydealz.de/deals/mallorca-urlaub-im-neuen-4-hotel-blau-cala-mandia-inkl-halbpension-3-nachte-ab-249eur-pp-7-nachte-ab-534eur-pp-adults-only-mai-2844381",
   "https://www.mydealz.de/deals/artsauna-sauna-infrarotkabinen-sale-bis-zu-25-rabatt-auf-viele-saunen-zb-indoor-sauna-lulea-74925eur-o-visby300-374925eur-2893432",
   "https://www.mydealz.de/deals/amazon-logitech-signature-slim-solar-k980-for-business-tastatur-qwertz-solar-logi-bolt-usb-c-graphit-2895133",
-  "https://www.mydealz.de/deals/anker-nano-100w-3-port-usb-c-kabel-lokal-lieferando-mediamarkt-schnellladegerat-charger-display-apple-iphone-samsung-2852733"
+  "https://www.mydealz.de/deals/anker-nano-100w-3-port-usb-c-kabel-lokal-lieferando-mediamarkt-schnellladegerat-charger-display-apple-iphone-samsung-2852733",
+  "https://www.mydealz.de/deals/playstation-5-beim-saturn-in-koln-porz-2900605"
  ],
  "geizhals": {}
 }
