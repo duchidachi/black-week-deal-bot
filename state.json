@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T16:03:15+00:00"
+   "checked": "2026-12-23T16:35:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T16:01:30+00:00"
+   "checked": "2026-12-23T16:34:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T16:01:51+00:00"
+   "checked": "2026-12-23T16:36:15+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T16:03:29+00:00"
+   "checked": "2026-12-23T16:35:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T16:02:08+00:00"
+   "checked": "2026-12-23T16:35:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T16:02:59+00:00"
+   "checked": "2026-12-23T16:35:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T16:02:27+00:00"
+   "checked": "2026-12-23T16:34:56+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/barilla-tortiglioni-pasta-500g-5072300",
-  "https://www.mydealz.de/deals/iniu-zigarettenanzunder-usb-c-90w-dual-45w-kfz-ladegerat-autoladegerat-2900511",
-  "https://www.mydealz.de/deals/samsung-neo-qled-qn80h-4k-50-zoll-125-cm-uhd-fernseher-smart-tv-2026-2900510",
-  "https://www.mydealz.de/deals/auto-abo-hyundai-tucson-150-ps-automatik-fur-eff-33975-eurmonat-300-eur-tankgutschein-12-m-12000-km-sitz-lenkradheizung-2900508",
-  "https://www.mydealz.de/deals/kebap-master-pro-vertikalgrill-1500w-edelstahl-inkl-spiess-set-mit-fettauffangschale-2900507",
-  "https://www.preisjaeger.at/deals/0815-varta-longlife-aaa-batterien-12-st-374828",
-  "https://www.chollometro.com/ofertas/gallina-blanca-caldo-gourmet-de-pescado-con-bogavante-100-natural-1l-2127974",
-  "https://www.chollometro.com/ofertas/skechers-microspec-advance-oasis-poi-zapatillasninas-2127973",
-  "https://www.chollometro.com/ofertas/gigabyte-b860-aorus-elite-wifi7-ice-placa-base-2127971",
-  "https://www.hotukdeals.com/deals/ps15-deliveroo-gift-card-ee-one-rewards-5072308",
-  "https://www.hotukdeals.com/deals/it-takes-two-nintendo-switch-game-5072307",
-  "https://www.hotukdeals.com/deals/the-holdovers-4k-uhd-hdr-to-buy-prime-video-5072306",
   "https://www.hotukdeals.com/deals/free-carrots-for-rudolph-tesco-850-large-stores-5070847",
   "https://www.mydealz.de/deals/jbl-partybox-club-120-partylautsprecher-2900515",
   "https://www.mydealz.de/deals/fujitsu-thunderbolt-3-dock-npr48-inkl-170w-netzteil-tb3-kabel-refurbished-sehr-gut-2x-dp-hdmi-3x-usb-c-3x-usb-a-lan-2900514",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/ercos-mezclador-de-bide-113x111mm-2128602",
   "https://www.chollometro.com/ofertas/arrancador-de-vehiculos-y-cargador-de-dispositivos-electronicos-best-driver-2128601",
   "https://www.chollometro.com/ofertas/master-lock-candado-zinc-acabado-laton-arco-largo-51x107x24mm-2128600",
-  "https://www.hotukdeals.com/deals/maynards-bassetts-jelly-babies-fruity-chewy-sweets-110-g-pack-of-1-amazon-fresh-selected-locations-5072705"
+  "https://www.hotukdeals.com/deals/maynards-bassetts-jelly-babies-fruity-chewy-sweets-110-g-pack-of-1-amazon-fresh-selected-locations-5072705",
+  "https://www.mydealz.de/deals/turzarge-weiss-2900836",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-microsoft-forza-horizon-6-edition-limitee-pour-xbox-et-pc-3492011",
+  "https://www.dealabs.com/bons-plans/borderlands-4-sur-ps5-3492010",
+  "https://www.chollometro.com/ofertas/braun-recortadora-de-barba-serie-3-2128618",
+  "https://www.chollometro.com/ofertas/altavoz-lg-power7000-340w-2128617",
+  "https://www.chollometro.com/ofertas/20-protectores-de-esquinas-para-ninos-2128616",
+  "https://www.chollometro.com/ofertas/decoracion-arbol-navidad-legami-varios-modelos-2128615",
+  "https://www.chollometro.com/ofertas/jack-jones-faux-suede-jacket-faux-suede-jacket-2128614",
+  "https://www.chollometro.com/ofertas/set-3-piezas-lavado-de-pelo-ninos-2128613",
+  "https://www.chollometro.com/ofertas/philips-hue-play-led-lightbar-2er-pack-marca-el-cupon-2128612",
+  "https://nl.pepper.com/aanbiedingen/polyscape-analogue-mk2-vst-tijdelijk-gratsi-433562",
+  "https://www.hotukdeals.com/deals/lego-marvel-the-marvel-skyline-67006-pre-order-5072707"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798041678.896189,
-  "ebay": 1798042734.110464
+  "geizhals": 1798043658.4960208,
+  "ebay": 1798043658.4960208
  },
  "ebay_seen": {
   "187110721591": 139.1,
