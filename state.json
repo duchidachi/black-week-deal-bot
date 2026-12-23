@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/tcl-p7l-65p7l-fur-499eur-75p7l-fur-599eur-85p7l-fur-899eur-vsk-frei-bei-mediamarktsaturn-2900223",
   "https://www.mydealz.de/deals/amazon-prime-beurer-heizdecke-arctic-brown-extra-flauschige-warmedecke-mit-wendeoptik-2900221",
   "https://www.dealabs.com/bons-plans/enfants-gouter-offert-photo-avec-le-pere-noel-montdidier-80-3491403",
   "https://www.chollometro.com/ofertas/philips-i9000-prestige-ultra-xp940431-precio-igualado-mediamarkt-2127122",
@@ -1558,7 +1557,8 @@
   "https://www.preisjaeger.at/deals/payback-10-fach-payback-punkte-5-beim-kauf-von-wunschgutscheinen-bis-31122026-374823",
   "https://www.dealabs.com/bons-plans/forgive-me-father-2-sur-pc-dematerialise-steam-3491685",
   "https://www.dealabs.com/bons-plans/trine-5-a-clockwork-conspiracy-sur-pc-dematerialise-steam-3491684",
-  "https://nl.pepper.com/aanbiedingen/canon-eos-r7-body-systeemcamera-aps-c-mft-behuizing-artikelnr-49405-433477"
+  "https://nl.pepper.com/aanbiedingen/canon-eos-r7-body-systeemcamera-aps-c-mft-behuizing-artikelnr-49405-433477",
+  "https://www.mydealz.de/deals/fanatical-build-your-own-special-editions-bundle-2-steam-spiele-fur-699-eur-mehr-spiele-mehr-rabatt-2900451"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798002218.631525,
-  "ebay": 1798002218.631525
+  "ebay": 1798003273.7369194
  },
  "ebay_seen": {
   "187110721591": 139.1,
