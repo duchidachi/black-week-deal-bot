@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T07:49:57+00:00"
+   "checked": "2026-12-23T08:22:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T07:48:35+00:00"
+   "checked": "2026-12-23T08:21:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T07:48:45+00:00"
+   "checked": "2026-12-23T08:22:47+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T07:49:05+00:00"
+   "checked": "2026-12-23T08:22:09+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T07:48:22+00:00"
+   "checked": "2026-12-23T08:21:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T07:49:43+00:00"
+   "checked": "2026-12-23T08:22:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T07:50:10+00:00"
+   "checked": "2026-12-23T08:22:21+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/6-x-nescafe-iced-mocha-espresso-concentrate-500ml-bottles-5071825",
-  "https://www.hotukdeals.com/deals/masterclass-edgekeeper-kitchen-scissors-with-sharpener-sheath-stainless-steel-22cm-85-clam-packed-black-5071824",
-  "https://www.hotukdeals.com/deals/playstation-5-standard-slim-5071823",
-  "https://www.hotukdeals.com/deals/playstation-5-standard-slim-5071822",
-  "https://www.hotukdeals.com/deals/marvels-spider-man-2-ps5-5071821",
-  "https://www.mydealz.de/deals/philips-tv-65oled851-oled-tv-65-zoll-164-cm-4k-uhd-tvalexa-google-assistant-ambilight-bei-abholung-ua-giessen-koblenz-2900297",
-  "https://www.mydealz.de/deals/midea-portasplit-2900296",
-  "https://www.mydealz.de/deals/mattel-minecraft-basic-pluschfigurkuscheltier-edgar-schwein-und-creeper-prime-2899687",
-  "https://www.dealabs.com/bons-plans/gourette-64-escape-game-gratuit-dans-la-neige-sur-le-theme-des-avalanches-3491487",
-  "https://www.chollometro.com/ofertas/display-battle-bouncers-monster-madness-2125637",
-  "https://www.chollometro.com/ofertas/tocadiscos-lenco-lbt-188-aplicar-cupon-de-7563-2127352",
-  "https://www.chollometro.com/ofertas/pack-de-4-sillas-de-comedor-tapizadas-comfort-moca-2127351",
   "https://www.chollometro.com/ofertas/deebee-db-pulse-auriculares-bluetooth-con-cancelacion-activa-de-ruido-40mm-40-horas-de-bateria-2127348",
   "https://www.chollometro.com/ofertas/amazon-essentials-polo-de-pique-de-manga-larga-con-corte-recto-hombre-2127349",
   "https://nl.pepper.com/aanbiedingen/tricky-towers-party-game-nintendo-estore-433419",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/dune-awakening-day-one-edition-playstation-5-5072320",
   "https://www.hotukdeals.com/deals/mara-perry-no-trail-back-a-riley-marsh-k-9-search-rescue-mystery-book-1-riley-marsh-k-9-search-rescue-mysteries-kindle-edition-5072291",
   "https://www.hotukdeals.com/deals/omega-constellation-globemaster-39mm-watch-13030392103001-5072318",
-  "https://www.hotukdeals.com/deals/marvel-wolverine-playstation-5-disc-edition-5072317"
+  "https://www.hotukdeals.com/deals/marvel-wolverine-playstation-5-disc-edition-5072317",
+  "https://www.mydealz.de/deals/jack-wolfskin-wisper-insulated-jacket-herren-black-olive-gr-s-m-xl-xxl-fur-10558-eur-inkl-versand-bergfreunde-2900518",
+  "https://www.mydealz.de/deals/koorui-g2741l-4k-gaming-monitor-27-zoll-160hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp14-2900517",
+  "https://www.dealabs.com/bons-plans/moufles-de-ski-chaudes-wedze-ski500-vert-fonce-ou-rose-taille-s-au-2xl-3491753",
+  "https://www.dealabs.com/bons-plans/dragon-quest-pack-trilogie-delric-hd-2d-3491749",
+  "https://www.dealabs.com/bons-plans/jeux-nintendo-switch-olliolli-world-via-70-cagnotte-3491752",
+  "https://www.dealabs.com/bons-plans/rx-9070-3491750",
+  "https://nl.pepper.com/aanbiedingen/ben-sim-only-25-gb-200-min-2-jaar-via-mobielnl-eur5-pmnd-eerste-12-mnd-eur100-cashback-eur80-totaal-eur333-pmnd-433493",
+  "https://nl.pepper.com/aanbiedingen/marshall-emberton-ii-bluetooth-speaker-433492",
+  "https://nl.pepper.com/aanbiedingen/niofind-pantoffelsokken-fluffy-bedsokken-thermisch-anti-slip-one-size-4-kleuren-433491",
+  "https://www.hotukdeals.com/deals/dune-awakening-day-one-edition-ps5-5072324",
+  "https://www.hotukdeals.com/deals/yaheetech-black-velvetupholstered-5ft-king-size-bed-frame-and-headboard-5072323",
+  "https://www.hotukdeals.com/deals/opti-cast-iron-weights-2-x-10kg-half-price-20kg-for-ps2750-5072322"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798012090.0510385,
-  "ebay": 1798013134.8729672
+  "geizhals": 1798014073.548558,
+  "ebay": 1798014073.548558
  },
  "ebay_seen": {
   "187110721591": 139.1,
