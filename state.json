@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T22:38:53+00:00"
+   "checked": "2026-12-23T23:10:27+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T22:37:44+00:00"
+   "checked": "2026-12-23T23:12:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T22:38:15+00:00"
+   "checked": "2026-12-23T23:11:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T22:38:29+00:00"
+   "checked": "2026-12-23T23:11:29+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T22:39:05+00:00"
+   "checked": "2026-12-23T23:10:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T22:39:20+00:00"
+   "checked": "2026-12-23T23:10:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T22:38:03+00:00"
+   "checked": "2026-12-23T23:12:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/hot-wheels-stunt-tracks-corkscrew-jump-champion-spielset-looping-bahn-speed-snap-track-mit-adaptern-1-auto-164-ab-4-jahren-prime-2900677",
-  "https://www.mydealz.de/deals/der-hund-abo-8-ausgaben-fur-3940-eur-mit-30-eur-bestchoice-oder-35-eur-zalando-gutschein-2900614",
-  "https://www.mydealz.de/deals/delonghi-dedica-duo-2900526",
-  "https://www.mydealz.de/deals/auto-abo-byd-seal-6-dm-i-touring-comfort-mit-19kwh-akku-396eur-pm-12-m-12000-km-2900675",
-  "https://www.mydealz.de/deals/2er-pack-hot-wheels-premium-mclaren-formula-1-team-oscar-piastri-81-lando-norris-4-druckguss-massstab-164-mit-ausstellungssockel-2900673",
-  "https://www.chollometro.com/ofertas/octopath-traveler-ii-nintendo-switch-2-2128311",
-  "https://www.chollometro.com/ofertas/teclado-casio-sa-50-de-32-miniteclas-2128307",
-  "https://www.chollometro.com/ofertas/double-dragon-revive-1-juego-de-nintendo-switch-deluxe-edition-2128303",
-  "https://www.hotukdeals.com/deals/ordtop-wireless-gaming-headset-with-bluetooth-54-for-pcps5ps4-6d-stereo-5072525",
-  "https://www.hotukdeals.com/deals/stars-table-lamp-grey-free-cc-5072524",
   "https://www.hotukdeals.com/deals/monster-hunter-wilds-standard-edition-playstation-5-5072523",
   "https://www.hotukdeals.com/deals/ching-leung-petg-filament-175mm-003mm-1kg-for-fdm-3d-printers-gold-chingleung-new-material-fba-5072522",
   "https://www.hotukdeals.com/deals/another-cutprice-worx-dupe-5ah-battery-5072521",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/ardes-ar8u20-humidificador-de-ultrasonidos-ionizador-nebulo-digital-30w-humidificador-profesional-2129035",
   "https://nl.pepper.com/aanbiedingen/1-maand-gratis-cinetree-odido-jingle-belletjes-433588",
   "https://www.hotukdeals.com/deals/star-wars-squadrons-steam-deck-verified-pcsteam-5072880",
-  "https://www.hotukdeals.com/deals/dr-martens-womens-buzz-hi-wyoming-leather-boots-in-dark-brown-ps95-delivered-was-ps190-sizes-3-to-9-5072877"
+  "https://www.hotukdeals.com/deals/dr-martens-womens-buzz-hi-wyoming-leather-boots-in-dark-brown-ps95-delivered-was-ps190-sizes-3-to-9-5072877",
+  "https://www.mydealz.de/deals/crivit-familienzelt-4-personen-lidl-plus-app-2900968",
+  "https://www.mydealz.de/deals/dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967",
+  "https://www.mydealz.de/deals/123energie-285eur-strombonus-210eur-wechsel-75eur-sofort-12-mon-lz-preisgarantie-neukunden-eff-3243-ctkwh-im-1-jahr-2500-kwh-2900966",
+  "https://www.mydealz.de/deals/original-apple-140w-usb-c-netzteil-mkfq4zma-aktuelles-modell-von-2026-2900965",
+  "https://www.chollometro.com/ofertas/god-of-war-ragnarok-ps5-2129041",
+  "https://www.chollometro.com/ofertas/plancha-sarten-grill-de-hierro-fundido-2129040",
+  "https://www.chollometro.com/ofertas/cepillo-de-carpintero-recargable-20-v-parkside-performance-2129039",
+  "https://nl.pepper.com/kortingscode/rituals-je-laatste-cadeau-eur5-korting-vanaf-eur45-433589",
+  "https://www.hotukdeals.com/deals/no1-queso-manchego-350g-5072879",
+  "https://www.hotukdeals.com/deals/apple-watch-ultra-4-used-5072878"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798065449.9736607,
-  "ebay": 1798066489.0739262
+  "geizhals": 1798067413.9345398,
+  "ebay": 1798067413.9345398
  },
  "ebay_seen": {
   "187110721591": 139.1,
