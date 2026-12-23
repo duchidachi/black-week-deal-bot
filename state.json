@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T17:09:25+00:00"
+   "checked": "2026-12-23T17:42:26+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T17:08:22+00:00"
+   "checked": "2026-12-23T17:40:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T17:08:36+00:00"
+   "checked": "2026-12-23T17:41:27+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T17:07:51+00:00"
+   "checked": "2026-12-23T17:41:09+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T17:09:07+00:00"
+   "checked": "2026-12-23T17:42:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T17:08:51+00:00"
+   "checked": "2026-12-23T17:41:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T17:07:32+00:00"
+   "checked": "2026-12-23T17:41:40+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/upgrade-your-worx-chainsaw-5072359",
-  "https://www.mydealz.de/deals/gewurzbuben-3er-sets-gourmet-gewurzsalze-zb-raclette-fisch-weihnachten-ca-25-bundle-rabatt-ggf-15-code-2900441",
-  "https://www.mydealz.de/deals/classic-luxury-watch-face-wearos-watchfacegoogle-play-store-2900544",
-  "https://www.mydealz.de/deals/60-maxi-rollen-regina-cartacamomilla-toilettenpapier-3-lagig-301-blatt-je-maxi-rolle-18000-blatt-2900543",
-  "https://www.mydealz.de/deals/mediamarkt-turtle-beach-stealth-700-gen-3-ps-gaming-headset-ps5pc-schwarz-fur-11999eur-inkl-versand-statt-16895eur-2900542",
-  "https://www.mydealz.de/deals/adidas-trefoil-essentials-t-shirt-100-baumwolle-2-farben-xs-xl-eff-1075eur-1980eur-bei-2-shirts-mogl-2900541",
-  "https://www.mydealz.de/deals/assassins-creed-mirage-1477eur-disc-playstation-5-ps5-amazon-prime-2900540",
-  "https://www.preisjaeger.at/deals/stanley-1913-quencher-h20-flowstate-trinkbecher-118l-sea-glass-aura-374832",
-  "https://www.dealabs.com/bons-plans/boissons-chaudes-offertes-descente-aux-flambeaux-et-feu-dartifice-saint-martin-de-belleville-73-3491776",
   "https://www.dealabs.com/bons-plans/blocs-de-construction-avec-sons-3491774",
   "https://www.chollometro.com/ofertas/set-lancome-absolue-longevity-intercept-cream-crema-50-ml-15-ml-serum-10-ml-solo-hoy-2128035",
   "https://www.chollometro.com/ofertas/casco-de-moto-hjc-rpha-72-goldy-y-value-fibra-pim-evo-ece2206-2-pantallas-pinlock-dd-tallas-descripcion-2128033",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/benidorm-hotel-4-2-noches-pension-completa-desde-82eur-pp-febrero-2128692",
   "https://nl.pepper.com/aanbiedingen/a-plague-tale-requiem-via-playstation-store-433565",
   "https://www.hotukdeals.com/deals/foxs-chocolatey-fabulous-biscuit-selection-365g-5072744",
-  "https://www.hotukdeals.com/deals/whatook-electric-air-duster-250000-rpm-270-min-runtime-3-speeds-52ms-airflow-usb-c-charging-5072743"
+  "https://www.hotukdeals.com/deals/whatook-electric-air-duster-250000-rpm-270-min-runtime-3-speeds-52ms-airflow-usb-c-charging-5072743",
+  "https://www.mydealz.de/deals/toniebox-2-bundle-mit-toniefigur-tonieplay-und-controller-cb-2900856",
+  "https://www.mydealz.de/deals/mediamarkt-sonos-ultra-ace-koln-marsdorf-lokal-2900855",
+  "https://www.preisjaeger.at/deals/jack-jones-herren-jeans-jjiglenn-jjoriginal-cb-814-noos-in-vielen-grossen-374860",
+  "https://www.dealabs.com/bons-plans/sika-traitement-algicide-et-fongicide-sikagard-126-stop-rouge-20l-3492039",
+  "https://www.chollometro.com/ofertas/tv-oled-55-lg-oled55b6elc-oled-4k-procesador-inteligente-8-ai-processor-4k-gen3-smart-tv-dvb-t2-h265-negro-2128698",
+  "https://www.chollometro.com/ofertas/tv-qned-mini-led-86-lg-86qned85b6b-uhd-4k-procesador-inteligente-a8-ai-processor-4k-gen3-smart-tv-negro-100eur-reembolso-incluido-2128697",
+  "https://www.chollometro.com/ofertas/skechers-womens-popupsmax-classic-low-top-trainers-2128696",
+  "https://www.chollometro.com/ofertas/bitzee-disney-precio-final-tras-recompensa-amazon-2128694",
+  "https://www.chollometro.com/ofertas/babyliss-shape-smooth-cepillo-secador-de-pelo-800w-negro-2128695"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798045635.3762832,
-  "ebay": 1798046689.4967763
+  "geizhals": 1798047613.5855613,
+  "ebay": 1798047613.5855613
  },
  "ebay_seen": {
   "187110721591": 139.1,
