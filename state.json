@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/auriculares-lenovo-con-cable-negro-frecuencia-20-20000-hz-diseno-ligero-137-g-2127085",
-  "https://www.chollometro.com/ofertas/di4-aspiroclean-600w-aspirador-de-tapicerias-liquidos-y-solidos-cepillo-multifuncion-accesorio-limpiacristales-2127084",
   "https://nl.pepper.com/aanbiedingen/ecco-soft-20-leren-schoenen-voor-dames-433386",
   "https://nl.pepper.com/aanbiedingen/usenet-kerst-deals-2026-433385",
   "https://www.mydealz.de/deals/screamer-day-one-edition-1899eur-fur-playstation-5-ps5-2229eur-fur-xbox-series-x-physisch-amazon-prime-mediamarkt-saturn-abholung-2876598",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/beats-studio-pro-over-ear-headphones-40h-battery-anc-black-various-colors-5072173",
   "https://www.hotukdeals.com/deals/zubrowka-biala-vodka-1l-5072172",
   "https://www.hotukdeals.com/deals/star-rover-stargazing-guide-android-free-at-google-play-5072171",
-  "https://www.hotukdeals.com/deals/lego-disney-puppy-from-101-dalmatians-43269-5072170"
+  "https://www.hotukdeals.com/deals/lego-disney-puppy-from-101-dalmatians-43269-5072170",
+  "https://www.hotukdeals.com/deals/ukiyo-japanese-rice-vodka-5072178",
+  "https://www.hotukdeals.com/deals/ukiyo-japanese-rice-vodka-5072177"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1797992297.1542134,
-  "ebay": 1797992297.1542134
+  "ebay": 1797993358.1752777
  },
  "ebay_seen": {
   "187110721591": 139.1,
