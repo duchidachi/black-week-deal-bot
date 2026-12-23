@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/botas-de-nieve-y-apreski-impermeables-hombre-quechua-nh100-negro-2128004",
-  "https://nl.pepper.com/aanbiedingen/xiaomi-stofmijt-stofzuiger-2-12000-pa-zuigkracht-uv-licht-4-traps-filtersysteem-at-joybuy-433496",
-  "https://www.hotukdeals.com/deals/playstation-ps5-dualsense-wireless-controller-starlight-blue-camo-grey-pink-purple-red-10-off-accessoriessoftware-wcode-5072348",
-  "https://www.hotukdeals.com/deals/worx-cordless-pressure-washer-5072347",
-  "https://www.hotukdeals.com/deals/barilla-penne-rigate-pasta-500g-5072346",
-  "https://www.hotukdeals.com/deals/habitat-ingo-fabric-side-table-teal-or-orange-ps34-natural-or-cream-free-cc-5072345",
-  "https://www.hotukdeals.com/deals/the-princess-bride-hd-to-buy-prime-video-5072344",
-  "https://www.hotukdeals.com/deals/stackable-square-storage-container-05l-1l-ps1-15l-ps125-free-cc-5072343",
-  "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-30-jahre-jubilaum-sammeldeal-amazon-einladung-2900532",
-  "https://www.dealabs.com/bons-plans/lego-fusee-de-tintin-21367-uniquement-magasin-joueclub-villefranche-sur-saone-3491771",
-  "https://www.dealabs.com/bons-plans/tv-led-hd-24-61-cm-cl24led25bsw-clayton-3491770",
-  "https://www.dealabs.com/bons-plans/pat-patrouille-boite-metal-dominos-3491768",
   "https://www.dealabs.com/bons-plans/remise-de-1759eur-sur-ktm-125-smc-r-supermotard-2025-chez-comptetoursmotos-3491767",
   "https://www.dealabs.com/bons-plans/jeu-de-construction-lego-technic-yacht-emirates-team-new-zealand-ac75-42174-via-30eur-cagnottes-3491761",
   "https://www.chollometro.com/ofertas/quick-stop-juego-de-cartas-2-7-jugadores-recogida-gratis-2128019",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/humble-bundle-party-games-for-the-holidays-8-juegos-de-fiesta-multijugador-para-steam-2128674",
   "https://www.chollometro.com/ofertas/lote-arcon-50l-y-caja-16-stanley-2128675",
   "https://www.chollometro.com/ofertas/fuel-for-fans-ofertas-navidad-hasta-un-60-de-descuento-2128673",
-  "https://www.hotukdeals.com/deals/malibu-mini-malibu-hair-rehab-5072734"
+  "https://www.hotukdeals.com/deals/malibu-mini-malibu-hair-rehab-5072734",
+  "https://www.mydealz.de/deals/kostenloser-res-qr-code-fur-alle-die-dienstlich-uber-die-feiertage-arbeiten-privat-und-dienstfahrzeuge-2900853",
+  "https://www.mydealz.de/deals/hmkwatch-christmas-04-wearos-watchfacegoogle-play-store-2900852",
+  "https://www.dealabs.com/bons-plans/veste-bomber-noire-jack-and-jones-taille-m-3492032",
+  "https://www.chollometro.com/ofertas/wilson-nfl-team-tailgate-american-football-2128677",
+  "https://www.chollometro.com/ofertas/altavoz-bluetooth-ikea-nattbad-rosa-precio-ikea-family-2128678",
+  "https://www.chollometro.com/ofertas/colon-gel-activo-detergente-liquido-270-lavados-3-x-90-dosis-2128676",
+  "https://nl.pepper.com/aanbiedingen/hades-ii-nintendo-switch-2-edition-ook-nintendo-switch-1-433566",
+  "https://www.hotukdeals.com/deals/babylon-5-the-complete-seasons-1-5-bundle-hd-to-buy-prime-video-5072739",
+  "https://www.hotukdeals.com/deals/delonghi-kg79-coffee-grinder-5072738",
+  "https://www.hotukdeals.com/deals/playstation-store-gift-card-ps50-5072735",
+  "https://www.hotukdeals.com/deals/bgs-diy-518-reversible-ratchet-fine-tooth-10-mm-38-5072737",
+  "https://www.hotukdeals.com/deals/once-upon-a-time-in-the-west-4k-itunes-5072736"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798045635.3762832,
-  "ebay": 1798045635.3762832
+  "ebay": 1798046689.4967763
  },
  "ebay_seen": {
   "187110721591": 139.1,
