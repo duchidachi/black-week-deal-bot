@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/the-ultimate-sonic-bundle-5072026",
-  "https://www.hotukdeals.com/deals/bosch-gtc-400-c-12v-thermo-camera-with-battery-charger-case-free-battery-5072025",
-  "https://www.mydealz.de/deals/adventskalender-zum-befullen-2026-2900387",
-  "https://www.preisjaeger.at/deals/abverkauf-elbenwald-schliesst-alle-shops-in-osterreich-per-31122026-374819",
-  "https://www.dealabs.com/bons-plans/ugreen-nasync-dxp4800-gt-3491620",
-  "https://www.chollometro.com/ofertas/tarjeta-netflix-50-euros-2127645",
-  "https://www.chollometro.com/ofertas/the-noble-collection-hedwig-buho-de-harry-potter-2127643",
-  "https://www.chollometro.com/ofertas/canon-de-confeti-2127642",
-  "https://www.chollometro.com/ofertas/yamaha-p-s500-piano-digital-smart-con-88-teclas-teclado-ghs-ponderado-luces-led-bluetoothvrm660-vocesgrabacion-de-audiomidi-negro-2127641",
-  "https://www.chollometro.com/ofertas/oral-b-io-3n-cepillo-de-dientes-electrico-2127639",
-  "https://www.chollometro.com/ofertas/tocol-funda-para-iphone-14-pro-compatible-con-magsafe-transparente-2127637",
-  "https://www.hotukdeals.com/deals/doom-eternal-5072028",
-  "https://www.hotukdeals.com/deals/mens-matt-ii-waterproof-shell-jacket-olympian-blue-night-sky-olive-green-size-xs-m-extra-15-off-for-students-over-55s-key-workers-5072027",
   "https://www.dealabs.com/bons-plans/bose-casque-quietcomfort-2e-generation-casque-sans-fil-reduction-de-bruit-supra-aurale-active-3491624",
   "https://www.dealabs.com/bons-plans/10eur-offerts-pour-une-carte-cadeau-dun-montant-de-50eur-a-99eur-20eur-offerts-de-100eur-a-149eur-et-30eur-offerts-pour-150eur-3491623",
   "https://www.dealabs.com/bons-plans/lot-de-4-gel-douche-3491622",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/zapatillas-fila-camalfi-blancas-de-hombre-tallas-395-a-47-en-jd-sports-2128253",
   "https://www.chollometro.com/ofertas/bolso-bandolera-valentino-horizon-2128251",
   "https://www.chollometro.com/ofertas/hs-citrus-fresh-champu-anticaspa-para-cabello-graso-1-litro-2128256",
-  "https://www.hotukdeals.com/deals/sony-wf-c510-truly-wireless-earbuds-5072479"
+  "https://www.hotukdeals.com/deals/sony-wf-c510-truly-wireless-earbuds-5072479",
+  "https://www.mydealz.de/deals/mammut-stoney-hs-thermo-herren-winterjacke-wasserdichte-outdoorjacke-mit-kapuze-schwarz-2900648",
+  "https://www.mydealz.de/deals/buecherde-go-west-brettspiel-zum-bestpreis-2900647",
+  "https://www.mydealz.de/deals/remko-wp-smart-count-wmz-warmemengenzahler-werkseitig-eingebaut-getrennte-zahlung-fur-heizung-und-warmwasser-2900646",
+  "https://www.dealabs.com/bons-plans/nintendo-switch-2-batterie-amovible-mario-kart-world-via-120eur-cagnotte-fidelite-3491871",
+  "https://www.dealabs.com/bons-plans/disque-vinyle-lp-ennio-morricone-3491870",
+  "https://www.dealabs.com/bons-plans/mattel-brick-shop-hot-wheels-custom-62-chevy-pickup-frontaliers-belgique-3491869",
+  "https://www.dealabs.com/bons-plans/monopoly-en-reduction-3491865",
+  "https://www.dealabs.com/bons-plans/50-en-bon-dachat-des-10eur-dachats-sur-le-rayon-fromage-promotions-incluses-3491868",
+  "https://www.chollometro.com/ofertas/carhartt-shoreline-jacket-cazadora-chaquetas-para-mujer-2128261",
+  "https://www.chollometro.com/ofertas/sudadera-con-capucha-puma-gris-de-hombre-tallas-xs-a-xxl-en-jd-sports-2128259",
+  "https://www.hotukdeals.com/deals/womens-quilted-cord-bienne-jacket-dijon-wcode-members-free-delivery-5072482",
+  "https://www.hotukdeals.com/deals/dangbei-neo-mini-projector-native-1080p-netflix-licensed-540-iso-lumens-dolby-audio-samenext-day-delivered-wcode-5072481",
+  "https://www.hotukdeals.com/deals/kids-christmas-pyjama-sets-various-sizes-3-to-14-yrs-festive-bear-boys-football-santa-merry-red-or-navy-pup-5072480"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798023927.6770322,
-  "ebay": 1798023927.6770322
+  "ebay": 1798024974.781117
  },
  "ebay_seen": {
   "187110721591": 139.1,
