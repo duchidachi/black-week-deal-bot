@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T07:16:46+00:00"
+   "checked": "2026-12-23T07:49:57+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T07:15:33+00:00"
+   "checked": "2026-12-23T07:48:35+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T07:16:34+00:00"
+   "checked": "2026-12-23T07:48:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,54 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T07:15:48+00:00"
+   "checked": "2026-12-23T07:49:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T07:16:21+00:00"
+   "checked": "2026-12-23T07:48:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T07:16:02+00:00"
+   "checked": "2026-12-23T07:49:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T07:17:20+00:00"
+   "checked": "2026-12-23T07:50:10+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/tacens-anima-acx-caja-de-ordenador-minitorre-microatx-frontal-aluminio-pulido-ventilador-120mm-usb-30-2127297",
-  "https://www.chollometro.com/ofertas/parchis-y-oca-de-viaje-20x20cm-2127294",
-  "https://nl.pepper.com/aanbiedingen/abn-amro-preferred-banking-eur500-korting-bij-schaap-en-citroen-juweliers-433414",
-  "https://www.hotukdeals.com/deals/arcteryx-rho-gloves-dark-jade-touchscreen-liner-gloves-ps25-ps495-delivery-at-the-epicentre-5071802",
-  "https://www.hotukdeals.com/deals/geat-worx-inflator-5071801",
-  "https://www.mydealz.de/deals/sammeldeal-lokal-toom-bremen-blumenthal-mahroboter-ausverkauf-worx-gardena-dreame-2900280",
-  "https://www.mydealz.de/deals/steam-bendy-lone-wolf-fur-189eur-statt-1899eur-90-2900279",
-  "https://www.dealabs.com/bons-plans/pc-gamer-amd-ryzen-7-5800x-32gb-ram-1tb-ssd-rx-9060-xt-windows-11-home-3491467",
-  "https://www.dealabs.com/bons-plans/arbre-a-chat-globlazer-f82-xxl-209cm-gris-3491466",
-  "https://www.chollometro.com/ofertas/pack-teclado-y-raton-logitech-mk540-advanced-igualado-pccomponentes-2127311",
-  "https://www.chollometro.com/ofertas/detergente-liquido-ariel-original-60-dosis-2a-unidad-al-70-1039eurud-comprando-2-en-alcampo-2127310",
-  "https://www.chollometro.com/ofertas/baby-paws-stitch-peluche-interactivo-con-sonidos-que-abre-y-cierra-los-ojos-e-incluye-una-bolsa-para-llevarlo-contigo-2127309",
-  "https://www.chollometro.com/ofertas/juego-de-ropa-de-cama-de-peluche-covebett-135x200cm-negro-blanco-calido-2127308",
-  "https://www.chollometro.com/ofertas/dragon-ball-sparking-zero-ps5-2127307",
-  "https://www.chollometro.com/ofertas/ksix-kb01-bicicleta-estatica-indoor-con-soporte-ajustable-compatible-con-kinomap-y-zwift-negra-2127306",
-  "https://www.chollometro.com/ofertas/xiaomi-vacuum-cleaner-g30-max-2127305",
-  "https://www.chollometro.com/ofertas/arcos-serie-2900-cuchillo-cocinero-hoja-de-acero-inoxidable-nitrum-de-150-mm-2127304",
-  "https://www.hotukdeals.com/deals/assassins-creed-rebel-collection-code-in-box-nintendo-switch-5071803",
-  "https://www.mydealz.de/deals/traxxas-wide-maxx-89086-4-2022-rc-auto-110-57x40x23cm-47kg-4s-esc-3690-2400kv-brushless-4wd-rtr-monster-truck-bestprice-2900284",
-  "https://www.mydealz.de/deals/gigabyte-h610m-s2h-v3-intel-1700-motherboard-matx-3200mhz-ddr4-1xpcie-30-m2-gbe-lan-usb-32-gen-1-2900283",
-  "https://www.mydealz.de/deals/secret-escapes-pullman-munich-munchen-119eurnacht-inkl-fruhstuck-mitgliederpreis-dez-2026-marz-2027-2900282",
-  "https://www.dealabs.com/bons-plans/lot-de-2-tables-basses-gigognes-jota-effet-rotin-3491472",
-  "https://www.dealabs.com/bons-plans/300-billets-pour-se-rendre-a-amiens-de-3eur-a-22eur-3491471",
   "https://www.dealabs.com/bons-plans/coffret-cd-dvd-le-coffret-integrale-renaud-1975-1983-edition-limitee-3491468",
   "https://www.dealabs.com/bons-plans/baskets-unisexes-reebok-prime-event-vector-bleu-marineblanc-3491469",
   "https://www.chollometro.com/ofertas/tarjeta-regalo-netflix-50-eur-key-europe-gastos-incluidos-2127321",
@@ -1558,7 +1535,30 @@
   "https://www.hotukdeals.com/deals/ring-ultrainflate-10-analogue-tyre-inflator-free-cc-5072288",
   "https://www.hotukdeals.com/deals/terraforming-mars-board-game-digital-version-5072287",
   "https://www.hotukdeals.com/deals/nintendo-switch-2-ee-one-rewards-5072286",
-  "https://www.hotukdeals.com/deals/adanola-frosted-900ml-bottle-buttermilk-5072285"
+  "https://www.hotukdeals.com/deals/adanola-frosted-900ml-bottle-buttermilk-5072285",
+  "https://www.mydealz.de/deals/jack-jones-montana-herren-lederstiefel-boots-schnurstiefel-braun-gr-40-46-fur-4590-eur-inkl-versand-ibood-2900503",
+  "https://www.mydealz.de/deals/deuter-trans-alpine-24-mtbwanderdaily-rucksack-2900502",
+  "https://www.mydealz.de/deals/prime-blukar-led-taschenlampen-2er-set-2000-lumen-usb-c-aufladbar-5-lichtmodi-ipx6-wasserdicht-2869433",
+  "https://www.dealabs.com/bons-plans/ea-sports-fc-27-nintendo-switch-2-via-10eur-cc-3491738",
+  "https://www.dealabs.com/bons-plans/belkin-chargeur-secteur-usb-c-25-w-prise-usb-c-pour-smartphone-pd-30-avec-pps-pour-apple-iphone-16-serie-ipad-pro-samsung-3491737",
+  "https://www.dealabs.com/bons-plans/delonghi-magnifica-s-ecam22140b-3491736",
+  "https://www.dealabs.com/bons-plans/ram-ddr5-32go-kingston-fury-beast-blanc-rgb-32go-3491735",
+  "https://www.dealabs.com/bons-plans/belkin-boostcharge-chargeur-secteur-30w-compact-et-portable-usb-c-power-delivery-pour-tous-modeles-de-l-apple-iphone-samsung-galaxy-3491734",
+  "https://www.chollometro.com/ofertas/juego-de-ollas-de-5-piezas-zwilling-2127959",
+  "https://www.chollometro.com/ofertas/jimbon-our-adventure-book-album-scrapbooking-album-de-fotos-para-manualidades-album-fotos-para-pegar-y-escribir-cumpleanos-2127958",
+  "https://www.chollometro.com/ofertas/campana-cecotec-bolero-flux-dm-906500-glass-black-a-90cm-2127957",
+  "https://www.chollometro.com/ofertas/tatay-porta-embutidos-fresh-17x32x252-cm-set-de-4-estandar-apilable-porta-embutidos-set-de-4-piezas-2127955",
+  "https://www.chollometro.com/ofertas/pack-80-pastillas-para-lavavajillas-finish-ultimate-infinity-shine-2127953",
+  "https://www.chollometro.com/ofertas/album-de-fotos-para-personalizar-nuestro-libro-de-aventuras-libros-de-fotos-hechos-a-mano-tamano-grande-con-180-paginas-2127952",
+  "https://www.chollometro.com/ofertas/lego-minecraft-la-batalla-contra-el-wither-21590-2127951",
+  "https://www.chollometro.com/ofertas/raspberry-pi-foundation-kit-raspberry-pi-500-mini-pc-blanco-y-rosa-neon-2127950",
+  "https://nl.pepper.com/aanbiedingen/windows-swifdoo-pdf-pro-6-maanden-gratis-21-andere-softwarecadeaus-433469",
+  "https://nl.pepper.com/aanbiedingen/dagdeal-marshall-major-iv-draadloze-on-ear-koptelefoon-433357",
+  "https://nl.pepper.com/aanbiedingen/windows-mac-universal-audio-topline-vocal-tune-gratis-te-houden-uad-native-en-dsp-433473",
+  "https://nl.pepper.com/aanbiedingen/hd-tv-stick-433482",
+  "https://www.hotukdeals.com/deals/yeti-18oz-chug-bottle-venom-green-5072293",
+  "https://www.hotukdeals.com/deals/tagvo-winter-warm-knitted-cap-neck-warmer-sets-sold-by-lipsd-eu-fba-5072290",
+  "https://www.hotukdeals.com/deals/mcmuffin-and-coffee-for-ps199-via-mcdonalds-app-rewards-selected-accounts-5072289"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798010117.8060002,
-  "ebay": 1798011165.3034182
+  "geizhals": 1798012090.0510385,
+  "ebay": 1798012090.0510385
  },
  "ebay_seen": {
   "187110721591": 139.1,
