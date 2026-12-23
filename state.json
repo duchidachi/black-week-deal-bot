@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T05:37:37+00:00"
+   "checked": "2026-12-23T06:11:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T05:36:54+00:00"
+   "checked": "2026-12-23T06:10:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T05:37:07+00:00"
+   "checked": "2026-12-23T06:10:57+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,64 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T05:37:53+00:00"
+   "checked": "2026-12-23T06:10:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T05:38:06+00:00"
+   "checked": "2026-12-23T06:09:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T05:37:26+00:00"
+   "checked": "2026-12-23T06:11:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T05:38:34+00:00"
+   "checked": "2026-12-23T06:09:54+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/majorica-collar-de-cadena-plata-perlas-37cm-wild-pearls-2127149",
-  "https://www.chollometro.com/ofertas/mujer-zapatillas-running-gel-jadeite-3-tallas-10-de-descuento-altas-nuevas-2127148",
-  "https://www.chollometro.com/ofertas/ls2-casco-moto-integral-vector-ii-carbon-savage-h-v-yellow-xs-2127146",
-  "https://www.chollometro.com/ofertas/sierra-circular-de-mesa-movil-1200-w-parkside-2127147",
-  "https://www.chollometro.com/ofertas/lego-botanicals-ramo-de-rosas-10328-2127145",
-  "https://www.chollometro.com/ofertas/manta-electrica-viwave-con-6-ajustes-de-calor-apagado-automatico-programado-2127143",
-  "https://nl.pepper.com/aanbiedingen/bosch-kgn492ldf-vrijstaande-koel-vriescombinatie-nofrost-vitafresh-391-liter-inhoud-ruime-opbergruimte-zilver-433400",
-  "https://www.hotukdeals.com/deals/call-of-duty-modern-warfare-4-windows-key-uk-5071759",
-  "https://www.mydealz.de/deals/philips-sonicare-7100-schallzahnburste-2er-set-hx742901-app-4-putzmodi-3-intensitatsstufen-andruckkontrolle-bis-zu-3-wochen-akku-2900244",
-  "https://www.dealabs.com/bons-plans/roborock-saros-10r-3491423",
-  "https://www.dealabs.com/bons-plans/patinoire-gratuite-pret-des-patins-et-casques-triel-sur-seine-78-3491421",
-  "https://www.dealabs.com/bons-plans/cd-snoop-dogg-missionary-edition-limitee-exclusivite-fnac-3491418",
-  "https://www.chollometro.com/ofertas/paquete-de-24-pilas-alcalinas-duracell-plus-aaa-2127167",
-  "https://www.chollometro.com/ofertas/tocol-funda-para-iphone-18-pro-compatible-con-magsafe-burdeos-2127165",
-  "https://www.chollometro.com/ofertas/screamer-ps5-2127164",
-  "https://www.chollometro.com/ofertas/pepe-jeans-cracker-monedero-verde-1999eur-2127163",
-  "https://www.chollometro.com/ofertas/set-combinado-de-herramientas-a-bateria-20v-con-3-baterias-y-cargador-parkside-2127162",
-  "https://www.chollometro.com/ofertas/under-armour-mens-blitzing-30-cap-gorra-hombre-secado-rapido-100-poliester-color-beigemarron-oferta-en-verde-y-blanco-2127161",
-  "https://www.chollometro.com/ofertas/plugin-vst-bassroom-gratis-por-tiempo-limitado-2127159",
-  "https://www.hotukdeals.com/deals/nespoli-956124-tool-kit-non-drip-6-piece-set-5071760",
-  "https://www.mydealz.de/deals/vodafone-gigakombi-google-pixel-11-256gb-smart-unlimited-on-demand-5g-300-mbits-fur-2499eur-mtl-109eur-zz-100eur-rnm-ohne-gk-2999eur-2900250",
-  "https://www.mydealz.de/deals/amazon-prime-kosmos-the-gang-das-kooperative-pokerspiel-2900249",
-  "https://www.mydealz.de/deals/pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245",
-  "https://www.mydealz.de/deals/stieg-larsson-verblendung-daniel-craig-david-fincher-digital-2900247",
-  "https://www.mydealz.de/deals/mms-schokolade-schokolinsen-vorratspack-800-g-beutel-prime-2900246",
-  "https://www.dealabs.com/bons-plans/echoes-of-aincra-sur-ps5-3491424",
-  "https://www.chollometro.com/ofertas/display-chix-girls-club-glitter-2127183",
-  "https://www.chollometro.com/ofertas/display-mymochi-2127182",
-  "https://www.chollometro.com/ofertas/display-zombiacs-golden-warriorz-2127181",
-  "https://www.chollometro.com/ofertas/esmara-men-chaqueta-ligera-para-hombre-tallas-m-a-xxl-2127180",
-  "https://www.chollometro.com/ofertas/escapate-a-un-hotel-4de-diseno-en-oporto-con-desayuno-y-acceso-al-spa-piscina-interior-y-copa-de-bienvenida-ene-feb-2127179",
-  "https://www.chollometro.com/ofertas/display-battle-bouncers-monster-madness-2127178",
-  "https://www.chollometro.com/ofertas/base-targus-hyperdrive-usb-c-100w-blanco-5-gbits-2127177",
   "https://www.chollometro.com/ofertas/chaqueta-under-armour-rival-woven-2127176",
   "https://www.chollometro.com/ofertas/display-funny-beeeans-pink-2127175",
   "https://www.chollometro.com/ofertas/reebok-mens-padded-hood-puffer-jacket-hombre-2127173",
@@ -1558,7 +1525,40 @@
   "https://www.chollometro.com/ofertas/adidas-vaqueros-adilenium-6-denim-2127796",
   "https://www.hotukdeals.com/deals/haushof-light-duty-staple-gun-type-53-with-800-staples-stapler-remover-5072230",
   "https://www.hotukdeals.com/deals/festive-6ft-snowy-ridge-pine-christmas-tree-possible-ps23-pp-in-app-see-op-sold-fulfilled-by-joybuy-5072229",
-  "https://www.hotukdeals.com/deals/lee-mens-belt-100-leather-belt-dark-brown-5072228"
+  "https://www.hotukdeals.com/deals/lee-mens-belt-100-leather-belt-dark-brown-5072228",
+  "https://www.mydealz.de/deals/dune-2021-499eur-dune-part-two-2024-599eur-4k-hdr-dolby-vision-at-apple-tv-amazon-vod-bundle-fur-999eur-2900469",
+  "https://www.mydealz.de/gutscheine/sport-bittl-50-eur-geschenkgutschein-fur-nur-40-eur-20-rabatt-online-filiale-nur-heute-2311-2900468",
+  "https://www.preisjaeger.at/deals/lego-harry-potter-76419-schloss-hogwarts-mit-schlossgelande-374093",
+  "https://www.preisjaeger.at/deals/dragon-quest-i-ii-hd-2d-remake-ps5-374811",
+  "https://www.chollometro.com/ofertas/adidas-zapatilla-eclyptain-tallas-36-a-46-2127871",
+  "https://www.chollometro.com/ofertas/vans-zapatillas-de-nobuk-old-skool-tallas-37-38-41-2127869",
+  "https://www.chollometro.com/ofertas/adidas-zapatilla-vs-pace-20-tallas-36-a-48-2127863",
+  "https://www.chollometro.com/ofertas/ibili-bistrot-bol-inox-12-cm-2127862",
+  "https://www.chollometro.com/ofertas/reloj-citizen-promaster-ny0129-07l-diver-automatico-de-41-mm-certificado-iso-6425-y-200-m-2127860",
+  "https://www.chollometro.com/ofertas/camiseta-adidas-segunda-equipacion-alemania-1994-verde-60-44eur-antes-110eur-envio-gratis-adiclub-minimo-historico-2127859",
+  "https://www.chollometro.com/ofertas/conjunto-muneca-frozen-elsa-icy-creations-playset-mattel-2127858",
+  "https://www.chollometro.com/ofertas/mandalorian-baby-yoda-25cm-en-caja-cuna-star-wars-2127857",
+  "https://www.chollometro.com/ofertas/bloodborne-2127856",
+  "https://www.chollometro.com/ofertas/god-of-wa-2127855",
+  "https://www.chollometro.com/ofertas/uncharted-the-nathan-drake-collection-2127854",
+  "https://www.chollometro.com/ofertas/reloj-citizen-automatic-classic-2127852",
+  "https://www.chollometro.com/ofertas/warrior-raw-flapjack-12-barritas-proteicas-de-avena-de-75-g-chocolate-y-naranja-900-g-2127851",
+  "https://www.chollometro.com/ofertas/oral-b-io-10-cepillo-de-dientes-electrico-con-3-cabezales-blanco-2127850",
+  "https://www.chollometro.com/ofertas/ngs-wonderdock8-hub-usb-c-8-en-1-con-hdmi-4k-ethernet-y-carga-de-100-w-2127849",
+  "https://www.chollometro.com/ofertas/gigaset-a170-telefono-fijo-inalambrico-dect-con-pantalla-retroiluminada-version-espanola-2127846",
+  "https://www.chollometro.com/ofertas/mochila-pepe-jeans-jarvis-para-portatil-156-negro-2046-l-2127843",
+  "https://www.chollometro.com/ofertas/stabilo-aquacolor-arty-pack-de-36-lapices-de-color-acuarelables-2127841",
+  "https://www.chollometro.com/ofertas/zapatillas-de-running-hombre-nike-vomero-18-gtx-gore-tex-zoomx-solo-talla-40-2127840",
+  "https://www.chollometro.com/ofertas/zapatillas-de-tenis-para-tierra-batida-wilson-blancas-y-azules-para-hombre-tallas-42-44-y-46-2127835",
+  "https://www.chollometro.com/ofertas/microfono-usb-jbl-quantum-stream-studio-3-capsulas-14mm-4-patrones-192khz24-bit-anillo-rgb-mute-2127834",
+  "https://www.chollometro.com/ofertas/philips-oneblade-intimate-qp193030-2-cuchillas-skinprotect-1-peine-corporal-wetdry-12000-movmin-2127833",
+  "https://www.chollometro.com/ofertas/auriculares-estereo-con-cable-xbox-series-xs-xbox-one-pc-jack-35mm-drivers-40mm-dolby-atmos-2127832",
+  "https://www.chollometro.com/ofertas/amazon-echo-spot-2127831",
+  "https://www.chollometro.com/ofertas/camisa-levis-authentic-button-down-tallas-s-a-xxl-2127830",
+  "https://www.chollometro.com/ofertas/lego-city-set-de-introduccion-jungla-jungle-explorer-con-lancha-y-3-minifiguras-2127829",
+  "https://www.chollometro.com/ofertas/razer-cobra-raton-gaming-con-cable-58-g-8500-dpi-chroma-rgb-2127827",
+  "https://www.chollometro.com/ofertas/pack-de-6-calcetines-adidas-badge-of-sport-cushioned-negros-solo-talla-s-2127825",
+  "https://www.hotukdeals.com/deals/christmas-vegetables-1p-each-with-more-card-carrots-1kg-parsnips-500g-sprouts-500g-swede-at-morrisons-5072231"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798004198.4067476,
-  "ebay": 1798005239.7025707
+  "geizhals": 1798006164.096818,
+  "ebay": 1798006164.096818
  },
  "ebay_seen": {
   "187110721591": 139.1,
