@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T00:07:49+00:00"
+   "checked": "2026-12-23T00:41:19+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T00:07:10+00:00"
+   "checked": "2026-12-23T00:40:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T00:06:55+00:00"
+   "checked": "2026-12-23T00:40:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T00:06:41+00:00"
+   "checked": "2026-12-23T00:39:49+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T00:07:30+00:00"
+   "checked": "2026-12-23T00:40:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T00:08:12+00:00"
+   "checked": "2026-12-23T00:41:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T00:08:02+00:00"
+   "checked": "2026-12-23T00:40:05+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sac-a-sapin-handicap-international-via-325-eur-sur-la-carte-carrefour-club-3491368",
-  "https://www.chollometro.com/ofertas/cougar-mx230-rgb-white-caja-atx-4-ventiladores-argb-120mm-controladora-cristal-templado-3-filtros-antipolvo-usb-30-usb-c-blanca-2127062",
-  "https://www.hotukdeals.com/deals/makita-18v-lxt-replaceable-carbon-brushed-cordless-sds-drill-bare-tool-dhr202z-5071714",
-  "https://www.hotukdeals.com/deals/4-greece-halkidiki-7-nts-all-inclusive-aristoteles-resort-2-adults-1-child-superior-sea-view-rm-may-ps704-or-oct-ps662-hotel-only-5071686",
-  "https://www.hotukdeals.com/deals/casio-silver-stainless-steel-bracelet-watch-free-cc-5071713",
-  "https://www.mydealz.de/deals/cherry-g80-3000n-rgb-tkl-mechanische-tastatur-fur-3639-eur-inkl-versand-mx-silent-red-qwertz-de-kabelgebunden-schwarz-2900193",
-  "https://www.mydealz.de/deals/turkei-traum-6-tage-ins-4-hotel-inkl-fruhstuck-flug-pauschalreise-p-p-338-euro-2900192",
-  "https://www.preisjaeger.at/deals/sony-pulse-elite-midnight-black-gaming-headset-ps5-pc-mac-im-angebot-374473",
-  "https://www.dealabs.com/bons-plans/pantalon-cargo-levis-xx-cargo-straight-homme-coloris-true-chino-tailles-w30-au-w36-3491369",
-  "https://www.chollometro.com/ofertas/carmex-balsamo-labial-spf15-pack-duplo-click-stick-fresa-425g-x-2-uds-2127070",
   "https://www.chollometro.com/ofertas/skechers-zapatillas-mujeres-engineered-mesh-tallas-35-355-36-2127068",
   "https://www.chollometro.com/ofertas/5-de-switch-2-a-mitad-en-sudafrica-warhammer-rogue-trader-1531-eur-toy-story-3-793-eur-y-yooka-laylee-759-eur-2127066",
   "https://www.chollometro.com/ofertas/parches-para-el-cuidado-de-las-unas-2127064",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/flatout-4-total-insanity-ps079-5072113",
   "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-bluetooth-earbuds-2nd-gen-deep-gold-or-plum-ps19995-5072112",
   "https://www.hotukdeals.com/deals/oura-ring-5-smart-ring-silver-sleep-fitness-tracker-5072111",
-  "https://www.hotukdeals.com/deals/ingersoll-rand-2130xp-air-impact-wrench-impact-wrench-12-inch-half-inch-drive-ratchet-with-816-nm-of-maximum-reverse-torque-5072110"
+  "https://www.hotukdeals.com/deals/ingersoll-rand-2130xp-air-impact-wrench-impact-wrench-12-inch-half-inch-drive-ratchet-with-816-nm-of-maximum-reverse-torque-5072110",
+  "https://www.preisjaeger.at/deals/game-of-thrones-die-komplette-serie-blu-ray-374337",
+  "https://www.chollometro.com/ofertas/freidora-de-aire-bosch-serie-6-maf671c0-72-l-con-ventana-y-luz-led-7-programas-2127773",
+  "https://www.chollometro.com/ofertas/funko-pop-star-wars-episodio-1-la-amenaza-fantasma-aniversario-watto-2127769",
+  "https://www.chollometro.com/ofertas/goobay-rj-45-cat7-3m-cable-de-red-2127767",
+  "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-wireless-noise-cancelling-in-ear-earbuds-diamond-open-box-good-amazon-resals-5072120",
+  "https://www.hotukdeals.com/deals/logitech-g-astro-a50-x-lightspeed-wireless-gaming-headset-base-5072119",
+  "https://www.hotukdeals.com/deals/dr-martins-up-to-40-off-winter-sale-over-300-lines-free-cc-free-delivery-with-ps90-spend-5072118",
+  "https://www.hotukdeals.com/deals/deep-rock-galactic-pc-steam-5072117",
+  "https://www.hotukdeals.com/deals/adidas-mens-street-talk-shoes-65-5072116",
+  "https://www.hotukdeals.com/deals/lego-ideas-21370-et-the-extra-terrestrial-5072115"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1797984369.6030388,
-  "ebay": 1797985421.6041875
+  "geizhals": 1797986348.1281517,
+  "ebay": 1797986348.1281517
  },
  "ebay_seen": {
   "187110721591": 139.1,
