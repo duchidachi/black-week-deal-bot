@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/gutscheine/congstar-10-rabatt-auf-alle-mobilfunktarife-ausgenommen-prepaid-2901132",
-  "https://www.mydealz.de/deals/tp-link-omada-ax3000-wi-fi-6-access-point-2901131",
-  "https://www.mydealz.de/deals/braun-multigroom-all-in-one-series-9-aio9565-2901130",
-  "https://www.mydealz.de/deals/lidl-online-cybex-aton-b2-i-size-babyschale-schwarz-inkl-base-one-isofix-fur-149eur-595eur-versand-15495eur-gesamt-2901129",
   "https://www.dealabs.com/bons-plans/vols-ar-paris-cdg-hanoi-han-2804-au-13052027-1-ad-vietnam-airlines-15-tarif-de-base-3492382",
   "https://www.dealabs.com/bons-plans/clavier-mecanique-freewolf-k8-sans-fil-clavier-filaire-retroeclaire-rgb-commutateur-rouge-bluetooth-24-ghz-usb-c-vendeur-tiers-3492378",
   "https://www.dealabs.com/bons-plans/m-ennen-mousse-a-raser-mentholee-sans-alcool-fraicheur-tonifiante-250ml-prime-prevoyezeconomisez-avec-coupin-de-048eur-3492377",
@@ -1558,7 +1554,11 @@
   "https://www.mydealz.de/deals/nike-structure-plus-herren-laufschuhe-gr-38-475495-2896728",
   "https://www.dealabs.com/bons-plans/xbox-serie-x-blanc-all-digital-3492680",
   "https://nl.pepper.com/aanbiedingen/ideaal-voor-de-beginnende-studiofotograaf-verstelbare-studioverlichting-voor-fotografie-en-video-opnames-433712",
-  "https://www.hotukdeals.com/deals/asos-boxing-day-sale-now-live-up-to-60-off-some-lines-70-off-vans-levis-new-look-more-5073663"
+  "https://www.hotukdeals.com/deals/asos-boxing-day-sale-now-live-up-to-60-off-some-lines-70-off-vans-levis-new-look-more-5073663",
+  "https://www.mydealz.de/deals/bestsecret-adidas-ultraboost-5-schwarz-weiss-ab-8025eur-8175eur-2897477",
+  "https://www.mydealz.de/deals/dragonball-sparking-zero-nintendo-switch-2-spiel-bei-expert-kein-fachmarkt-ausgewahlt-s-beschreibung-2901377",
+  "https://www.chollometro.com/ofertas/40-de-descuento-en-turrones-polvorones-y-mazapanes-en-dia-2121551",
+  "https://nl.pepper.com/aanbiedingen/sennheiser-momentum-true-wireless-3-in-ears-zwart-433713"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798152830.355805,
-  "ebay": 1798152830.355805
+  "ebay": 1798153873.8314629
  },
  "ebay_seen": {
   "187110721591": 139.1,
