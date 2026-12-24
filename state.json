@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-23T23:44:59+00:00"
+   "checked": "2026-12-24T00:17:03+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-23T23:44:19+00:00"
+   "checked": "2026-12-24T00:16:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-23T23:44:07+00:00"
+   "checked": "2026-12-24T00:16:25+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,56 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-23T23:43:22+00:00"
+   "checked": "2026-12-24T00:17:22+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-23T23:44:32+00:00"
+   "checked": "2026-12-24T00:16:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-23T23:43:52+00:00"
+   "checked": "2026-12-24T00:17:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-23T23:43:37+00:00"
+   "checked": "2026-12-24T00:16:49+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ravensburger-creart-malen-nach-zahlen-neues-abenteuer-18-x-24-cm-11-acrylfarben-pinsel-glanzlack-ab-12-jahren-amazon-prime-2900697",
-  "https://www.chollometro.com/ofertas/turin-vuelos-directos-ida-y-vuelta-madrid-turin-en-enero-3-noches-2128352",
-  "https://www.chollometro.com/ofertas/leggings-new-balance-harmony-de-talle-alto-rojo-cereza-para-mujer-2128350",
-  "https://nl.pepper.com/aanbiedingen/titan-quest-android-mobile-game-playstore-433526",
-  "https://www.hotukdeals.com/deals/adidas-unisex-classic-three-stripes-back-to-school-backpack-blackwhite-one-size-5072568",
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-biscoff-chocolate-advent-calendar-236g-5072567",
-  "https://www.hotukdeals.com/deals/borderlands-4-pcsteam-5072566",
-  "https://www.hotukdeals.com/deals/10000mah-magnetic-power-bank-built-in-cables-usb-c-wireless-fast-charging-5-devices-iphone-12-17-waidem-fba-discount-at-checkout-5072565",
-  "https://www.hotukdeals.com/deals/4nts-all-inclusive-4-marhaba-club-sousse-tunisia-from-bristol-22-feb-flight-hotel-and-small-bag-inc-ps159pp-5072562",
-  "https://www.hotukdeals.com/deals/marvels-midnight-suns-legendary-edition-ps5-or-ps4-pegi-12-5072560",
-  "https://www.hotukdeals.com/deals/the-big-sale-boxing-day-deals-up-to-33-off-tvs-kitchen-laundry-refrigeration-small-appliances-5072542",
-  "https://www.mydealz.de/deals/alternate-sharkoon-rebel-p20-gen2-750-pc-netzteil-atx-31-12v-2x6-3x-pcie-vollmodular-cybenetics-gold-2900704",
-  "https://www.mydealz.de/deals/ab-01012027-comdirect-altersvorsorgedepot-mit-100-eur-pramie-2900703",
-  "https://www.preisjaeger.at/deals/philips-hue-wandschalter-smart-switch-2er-pack-374847",
-  "https://www.hotukdeals.com/deals/tesco-finest-honey-glazed-wiltshire-cured-gammon-1kg-frozen-clubcard-price-5072569",
-  "https://www.mydealz.de/deals/douglas-20-rabatt-ab-49-eur-auf-viele-beauty-produkte-mit-code-beauty20-bis-2512-2900706",
-  "https://www.mydealz.de/deals/gzg-ab-0401-be-kind-protein-max-riegel-gratis-testen-2900705",
-  "https://www.dealabs.com/bons-plans/10eur-rembourses-pour-4-transactions-de-30eur-ou-plus-avant-le-5-janvier-3491907",
-  "https://www.dealabs.com/bons-plans/lavazza-cafe-moulu-il-mattino-250-g-lot-de-10-3491906",
-  "https://www.chollometro.com/ofertas/pedal-de-efectos-de-distorsion-mini-saphue-para-guitarra-electrica-nuevos-usuarios-de-alibaba-2128344",
-  "https://www.chollometro.com/ofertas/mt-casco-integral-mt-stinger-2-pure-homologacion-2206-tallas-m-a-xl-envio-desde-la-ue-2128356",
-  "https://nl.pepper.com/aanbiedingen/lidl-mora-oven-airfryer-snacks-eur199-knaks-400-gram-eur189-wagner-piccolinis-eur169-433528",
-  "https://www.hotukdeals.com/deals/24m-sim-only-100gb-5g-data-unlimited-mins-texts-eu-roaming-no-speed-cap-ps10-tcb-plus-member-cb-5072572",
-  "https://www.hotukdeals.com/deals/sainsburys-taste-the-difference-slow-cooked-maple-cranberry-gammon-joint-940g-nectar-price-5072571",
-  "https://www.hotukdeals.com/deals/swan-windsor-rapid-boil-kettle-with-removable-limescale-filter-boil-dry-protection-17l-3kw-pink-5072570",
   "https://www.mydealz.de/deals/nivea-men-sensitive-care-hautpflege-geschenkset-3-tlg-sensitive-duschgel-250-ml-black-white-deo-150-ml-sensitive-gesichtspflege-2900711",
   "https://www.mydealz.de/deals/clash-of-clans-coc-gratis-forschungssuppe-2900710",
   "https://www.mydealz.de/deals/lego-technic-42228-mclaren-mcl39-f1-rennwagen-1675-teile-2900708",
@@ -1558,7 +1533,32 @@
   "https://www.hotukdeals.com/deals/it-takes-two-ps4-nintendo-switch-ps22-5072905",
   "https://www.hotukdeals.com/deals/lego-star-wars-75328-the-mandalorian-helmet-5072904",
   "https://www.hotukdeals.com/deals/lego-xmas-sale-50-off-80119-horses-ps449940803-optimus-bhz-ps99940924-megatron-bhz-ps99940708-ariel-castle-ps174977093-ocarina-ps7999-5072903",
-  "https://www.hotukdeals.com/deals/kids-eat-free-christmas-eve-with-a-paying-adult-at-morrisons-cafe-rouge-turtle-bay-and-yo-5072902"
+  "https://www.hotukdeals.com/deals/kids-eat-free-christmas-eve-with-a-paying-adult-at-morrisons-cafe-rouge-turtle-bay-and-yo-5072902",
+  "https://www.preisjaeger.at/deals/smartwares-deckenleuchten-grau-30cm-mit-e14-lampen-40w-374846",
+  "https://www.dealabs.com/bons-plans/little-big-workshop-sur-android-google-play-3492188",
+  "https://www.dealabs.com/bons-plans/this-is-the-police-sur-android-google-play-3492187",
+  "https://www.hotukdeals.com/deals/biggest-sale-now-live-up-to-60-off-eg-beats-solo-4-ps88-was-ps199-tassimo-coffee-machine-ps39-was-ps106-free-delivery-ps75-5072912",
+  "https://www.hotukdeals.com/deals/clair-obscur-expedition-33-xbox-series-x-5072911",
+  "https://www.hotukdeals.com/deals/silvercrest-sewing-machine-5069850",
+  "https://www.hotukdeals.com/deals/cien-body-analyser-scales-5068035",
+  "https://www.hotukdeals.com/deals/sensiplast-hot-water-bottle-assortment-5068031",
+  "https://www.hotukdeals.com/deals/sensiplast-wrist-blood-pressure-monitor-5068026",
+  "https://www.hotukdeals.com/deals/parkside-castors-assortment-5067120",
+  "https://www.hotukdeals.com/deals/parkside-bar-clamps-set-3-large-set-of-4-medium-5067113",
+  "https://www.hotukdeals.com/deals/sweet-potatoes-89p-apples-99p-kiwi-ps279-mango-59p-butternut-squash-59p-per-kg-lemons-ps119-avocado-ps149-large-oranges-ps129-5067109",
+  "https://www.hotukdeals.com/deals/sanitas-upper-arm-blood-pressure-monitor-5068027",
+  "https://www.hotukdeals.com/deals/parkside-circular-saw-5067130",
+  "https://www.hotukdeals.com/deals/silentnight-usb-heated-foot-warmer-5067125",
+  "https://www.hotukdeals.com/deals/parkside-3-step-aluminium-step-ladder-5067121",
+  "https://www.hotukdeals.com/deals/parkside-chipboard-screws-40-x-40-mm-50x50mm50x60mm-particleboard-screws-5067119",
+  "https://www.hotukdeals.com/deals/parkside-nuts-bolts-assortment-nut-set-of-204scented-candlesscrew-set-68-pieceset-of-nuts-and-bolts-100-pieces-5067115",
+  "https://www.hotukdeals.com/deals/large-french-baguette-79p-was-99p-white-artisan-baguette-79p-3-almond-croissants-ps175-with-lidl-plus-24-30-dec-5072266",
+  "https://www.hotukdeals.com/deals/crivit-mini-massage-gun-5068051",
+  "https://www.hotukdeals.com/deals/parkside-electric-stapler-nailer-5067134",
+  "https://www.hotukdeals.com/deals/parkside-hand-sander-sandpaper-set-5067129",
+  "https://www.hotukdeals.com/deals/nhs-hsc-staff-two-free-ps15-uber-rides-ps15-free-uber-eats-meal-groceries-to-redeem-2425-december-5056920",
+  "https://www.hotukdeals.com/deals/celery-49p-red-onions-750g-55p-lemon-lime-5-pack-ps119-loose-pears-35p-cherry-tomatoes-250g-49p-gala-apples-6-pack-ps119-5067219",
+  "https://www.hotukdeals.com/deals/parkside-chisel-set-5-pieces-5067135"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798069388.1821382,
-  "ebay": 1798070423.6876469
+  "geizhals": 1798071349.5144339,
+  "ebay": 1798071349.5144339
  },
  "ebay_seen": {
   "187110721591": 139.1,
