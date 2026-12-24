@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-24T10:10:50+00:00"
+   "checked": "2026-12-24T10:42:14+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-24T10:09:51+00:00"
+   "checked": "2026-12-24T10:43:37+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-24T10:11:05+00:00"
+   "checked": "2026-12-24T10:42:26+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-24T10:10:20+00:00"
+   "checked": "2026-12-24T10:43:09+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-24T10:09:36+00:00"
+   "checked": "2026-12-24T10:42:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-24T10:09:25+00:00"
+   "checked": "2026-12-24T10:43:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-24T10:10:39+00:00"
+   "checked": "2026-12-24T10:42:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/reloj-casio-g-shock-conectividad-bluetooth-y-carga-solar-2128848",
-  "https://www.hotukdeals.com/deals/tunic-steampc-key-5072804",
-  "https://www.hotukdeals.com/deals/barilla-pasta-rigatoni-500g-half-price-5072803",
-  "https://www.hotukdeals.com/deals/ugreen-finetracker-duo2-tracker-tag-for-apple-find-my-google-find-hub-sold-by-ugreen-group-limited-uk-fba-5072802",
-  "https://www.hotukdeals.com/deals/mlekovita-strawberry-kefir-1kg-5072801",
-  "https://www.hotukdeals.com/deals/cadbury-christmas-advent-calendar-90g-heron-foods-newport-5072800",
-  "https://www.hotukdeals.com/deals/logitech-g-astro-a50-lightspeed-wireless-gaming-headset-base-gen-5-5072799",
-  "https://www.dealabs.com/bons-plans/pop-rumi-k-pop-3492086",
-  "https://www.chollometro.com/ofertas/taza-infantil-patrulla-canina-de-porcelana-200-ml-2128855",
   "https://www.chollometro.com/ofertas/kosmos-657833-experimentos-para-la-banera-experimentos-diversion-con-jabon-rueda-de-agua-y-campana-de-buceo-2128859",
   "https://www.chollometro.com/ofertas/240pzs-pegatinas-navidad-azul-hielo-renos-y-arbol-pvc-reutilizables-2128858",
   "https://www.hotukdeals.com/deals/two-point-museum-explorer-edition-steampc-europe-uk-key-5072808",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/anker-24g-wireless-ergonomic-mouse-right-hand-vertical-mouse-usb-receiver-multi-device-5073224",
   "https://www.hotukdeals.com/deals/jbl-live-680nc-wireless-onear-noise-cancelling-headphones-champagne-5073223",
   "https://www.hotukdeals.com/deals/skechers-mens-go-walk-max-focalslip-on-trainers-black-various-sizes-available-5073222",
-  "https://www.hotukdeals.com/deals/homcom-16l-mini-1400w-countertop-oven-with-code-5073221"
+  "https://www.hotukdeals.com/deals/homcom-16l-mini-1400w-countertop-oven-with-code-5073221",
+  "https://www.mydealz.de/deals/nur-heute-animod-adventskalender-premier-inn-multigutschein-1-nacht-fur-2-personen-inkl-fruhstuck-uber-70-hotels-69-eur-zusatznacht-2901150",
+  "https://www.dealabs.com/bons-plans/sac-a-dos-nike-heritage-air-max-25-l-noir-3492412",
+  "https://www.dealabs.com/bons-plans/bureau-electrique-assis-debout-joyfurnos-140-x-60-cm-4-prereglages-memoire-usb-c-marron-vintage-via-coupon-3492411",
+  "https://www.dealabs.com/bons-plans/emmental-rape-500g-chene-dargent-30-sur-le-2eme-lidl-de-la-timone-13005-marseille-3492403",
+  "https://www.dealabs.com/bons-plans/val-disere-73-initiation-et-descente-en-yooner-gratuites-avec-materiel-fourni-des-7-ans-et-sans-reservation-3492410",
+  "https://www.hotukdeals.com/deals/team-sport-go-karting-boxing-day-voucher-see-post-5073230",
+  "https://www.hotukdeals.com/deals/aldi-specially-selected-crisps-beef-wellington-pigs-in-blankets-roast-turkey-camembert-chilli-honey-5073229",
+  "https://www.hotukdeals.com/deals/2-x-fully-fitted-michelin-crossclimate-3-22540-r18-92w-xl-tl-tyres-discount-at-checkout-fitted-price-5073228",
+  "https://www.hotukdeals.com/deals/habitat-riko-salt-and-pepper-shaker-set-5073227"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798106950.3561556,
-  "ebay": 1798107991.0541668
+  "geizhals": 1798108917.618302,
+  "ebay": 1798108917.618302
  },
  "ebay_seen": {
   "187110721591": 139.1,
