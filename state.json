@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/new-year-epic-deals-now-live-big-savings-on-tvs-laptops-appliances-tech-5073076",
-  "https://www.mydealz.de/deals/nike-acg-pegasus-trail-laufschuh-42-45-5099eur-fur-neukunden-2901067",
-  "https://www.dealabs.com/bons-plans/epilateur-a-lumiere-pulsee-philips-lumea-serie-9900-bri95302-3-embouts-avec-ou-sans-fil-3492270",
-  "https://www.dealabs.com/bons-plans/sous-conditions-fond-euro-booste-jusqua-270-sur-le-contrat-lucya-cnp-en-2027-et-2028-3492269",
-  "https://www.chollometro.com/ofertas/juego-de-mancuernas-ajustables-3-en-1-con-barra-10-kg-2129292",
-  "https://www.chollometro.com/ofertas/lace-hiker-boot-urban-territory-tallas-41-a-47-por-solo-611eur-gastos-de-envio-2129289",
   "https://nl.pepper.com/aanbiedingen/civolution-bordspel-amazon-433612",
   "https://www.hotukdeals.com/deals/nike-air-zoom-pegasus-41-se-womens-running-shoes-sizes-25-35-75-9-5073080",
   "https://www.hotukdeals.com/deals/wahl-personal-trimmer-for-women-battery-operated-for-bikini-trimming-5073079",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/lot-de-2-griffoirs-en-carton-pour-chat-trixie-leo-44-x-6-x-25-cm-herbe-a-chat-incluse-3492603",
   "https://www.chollometro.com/ofertas/samsung-dw60m6050fsec-lavavajillas-independiente-14-cubiertos-lavavajillas-60-cm-color-inox-con-tercera-bandeja-2129923",
   "https://www.chollometro.com/ofertas/tmezon-timbre-inalambrico-exterior-impermeable-con-receptor-usb60-melodias5-volumentimbre-rgb-2129924",
-  "https://www.chollometro.com/ofertas/microondas-ok-omw-2022-w-700-w-5-niveles-20-l-timer-blanco-2129922"
+  "https://www.chollometro.com/ofertas/microondas-ok-omw-2022-w-700-w-5-niveles-20-l-timer-blanco-2129922",
+  "https://www.mydealz.de/deals/congstar-kennenlern-tarif-2901306",
+  "https://www.dealabs.com/bons-plans/sweat-a-capuche-zippe-en-coton-puma-homme-noir-gris-ou-marron-du-s-au-2xl-3492605",
+  "https://www.chollometro.com/ofertas/american-crew-anti-hairloss-shampoo-champu-anticaida-para-hombre-2129926",
+  "https://www.chollometro.com/ofertas/mammut-zapatos-de-trekking-kento-advanced-high-gtx-cuero-mujer-2129925",
+  "https://www.hotukdeals.com/deals/ariana-grande-ari-eau-de-parfum-spray-100ml-5073546",
+  "https://www.hotukdeals.com/deals/goodyear-luxury-heated-car-seat-cushion-heater-aftermarket-universal-fit-12v-5073545"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798133299.2347758,
-  "ebay": 1798133299.2347758
+  "ebay": 1798134236.4447873
  },
  "ebay_seen": {
   "187110721591": 139.1,
