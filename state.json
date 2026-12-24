@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/crypt-custodian-nintendo-switch-5073145",
-  "https://www.hotukdeals.com/deals/lego-star-wars-luke-skywalker-brick-head-5073144",
-  "https://www.hotukdeals.com/deals/durrr-burger-restaurant-5073143",
-  "https://www.mydealz.de/deals/clair-obscur-expedition-33-ps5-digital-playstation-store-metascore-92-2901118",
   "https://www.dealabs.com/bons-plans/7-parkings-relais-tram-gratuits-et-gardiennes-du-30-decembre-au-1er-janvier-strasbourg-67-3492346",
   "https://www.dealabs.com/bons-plans/ampoules-h7-osram-night-breaker-3492345",
   "https://www.dealabs.com/bons-plans/habitants-de-70-ans-et-pass-senior-gratuit-20-eur-de-cheques-cadeaux-issoire-63-3492344",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/2-jours-dabonnement-offert-et-dautres-cadeaux-3492661",
   "https://nl.pepper.com/aanbiedingen/dreame-l10s-ultra-gen-3-kit-robotstofzuiger-433705",
   "https://www.hotukdeals.com/deals/nierautomata-the-end-of-yorha-edition-switch-europe-uk-key-5073637",
-  "https://www.hotukdeals.com/deals/wardogs-pc-key-5073636"
+  "https://www.hotukdeals.com/deals/wardogs-pc-key-5073636",
+  "https://www.mydealz.de/deals/kaufland-frosta-249eur-mutti-099eur-nutella-222eur-le-rustique-raclette-329eur-berliner-029eur-50-auf-weihnachtssortiment-ab-2812-2901358",
+  "https://www.dealabs.com/bons-plans/selection-de-vestes-et-manteaux-kiprun-quechua-et-forclaz-homme-en-promotion-3492664",
+  "https://www.hotukdeals.com/deals/scoville-neverstick-5-piece-cookware-pan-set-5073639",
+  "https://www.hotukdeals.com/deals/call-of-juarez-gunslinger-pc-key-5073638"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798146895.9211602,
-  "ebay": 1798146895.9211602
+  "ebay": 1798147956.6517425
  },
  "ebay_seen": {
   "187110721591": 139.1,
