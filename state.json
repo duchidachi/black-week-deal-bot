@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/personalisiert-ikea-family-kostenlose-standard-speditionslieferung-vom-2512-bis-2712-bis-zu-159-eur-sparen-2901058",
-  "https://www.mydealz.de/deals/ps5-peak-digital-fur-799-eur-koop-kletterspiel-fur-bis-zu-4-spieler-mit-crossplay-2901057",
-  "https://www.mydealz.de/deals/ebay-mediamarkt-siemens-eq900-iaroma-tq923e09-kaffeevollautomat-neue-generation-mit-cold-brew-egrinder-und-baristamode-2901056",
-  "https://www.dealabs.com/bons-plans/lego-the-legend-of-zelda-ocarina-of-time-77093-3492259",
-  "https://www.dealabs.com/bons-plans/jeu-de-societe-dj-set-via-474eur-en-cagnotte-fidelite-3492251",
-  "https://www.chollometro.com/ofertas/jimmy-choo-i-want-choo-midnight-eau-de-parfum-40-ml-con-cupon-xmas10-en-druni-2129280",
-  "https://www.chollometro.com/ofertas/teclado-keychron-k4-he-gaming-magnetico-96-gateron-double-rail-magnetic-nebula-2129279",
-  "https://www.chollometro.com/ofertas/cooler-master-hyper-212-black-disipador-de-cpu-acabado-aluminio-4-tubos-de-calor-de-contacto-directo-continuo-compacto-2129277",
-  "https://www.chollometro.com/ofertas/verbatim-pila-boton-de-litio-premium-cr2016-pack-4-pilas-3v-80mah-2129276",
   "https://www.chollometro.com/ofertas/jean-paul-gaultier-la-belle-100ml-2129275",
   "https://nl.pepper.com/aanbiedingen/20-korting-op-een-artikel-naar-keuze-praxis-twee-weken-geldig-433609",
   "https://www.hotukdeals.com/deals/the-john-lewis-up-to-50-off-sale-clothing-home-beauty-tech-5073069",
@@ -1558,7 +1549,16 @@
   "https://www.hotukdeals.com/deals/samsung-ue75u8000hkxxu-75-inch-led-4k-ultra-hd-smart-tv-5-year-warranty-5073528",
   "https://www.hotukdeals.com/deals/helly-hansen-kids-unisex-hoodie-5073527",
   "https://www.hotukdeals.com/deals/samsung-ue43u8000hkxxu-43-inch-led-4k-ultra-hd-smart-tv-5-year-warranty-5073526",
-  "https://www.hotukdeals.com/deals/rabanne-million-gold-for-her-eau-de-parfum-refill-200ml-and-free-water-bottle-5073525"
+  "https://www.hotukdeals.com/deals/rabanne-million-gold-for-her-eau-de-parfum-refill-200ml-and-free-water-bottle-5073525",
+  "https://www.mydealz.de/gutscheine/hirmer-20-extra-rabatt-2901303",
+  "https://www.mydealz.de/deals/ulm-museum-nach-umbau-16-1701-gratis-statt-10-eur-lowenmensch-und-neue-archaologie-ausstellung-2901302",
+  "https://www.mydealz.de/deals/baden-baden-2-museen-gratis-am-0801-frieder-burda-staatliche-kunsthalle-statt-23-eur-kombiticket-2901301",
+  "https://www.dealabs.com/bons-plans/ea-sports-fc-27-edition-standard-nintendo-switch-3492592",
+  "https://www.dealabs.com/bons-plans/star-trek-voyager-across-the-unknown-sur-pc-steam-dematerialise-3492594",
+  "https://www.chollometro.com/ofertas/acer-sb2-sb322qabi-monitor-315-full-hd-2129900",
+  "https://www.hotukdeals.com/deals/lego-star-wars-the-force-of-creativity-book-5073534",
+  "https://www.hotukdeals.com/deals/hoover-turbo-power-hl4-pet-and-car-hl420ptc-upright-vacuum-cleaner-free-click-collect-5073533",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-z-flip7-512gb-sim-free-smartphone-jetblack-free-click-collect-5073532"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798131458.8891027,
-  "ebay": 1798131458.8891027
+  "ebay": 1798132378.759258
  },
  "ebay_seen": {
   "187110721591": 139.1,
