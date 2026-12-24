@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ikea-family-weihnachtsgeschenk-gratis-speditionslieferung-personalisiert-2901063",
-  "https://www.mydealz.de/deals/pans-labyrinth-guillermo-del-toro-4k-ultra-hd-dolby-vision-digital-2889560",
-  "https://www.dealabs.com/bons-plans/cd-arsenik-quelques-gouttes-suffisent-3492265",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-6-og-white-infrared-tailles-du-40-au-495-3492264",
-  "https://www.chollometro.com/ofertas/botas-de-futbol-joma-toledo-jr-turf-para-ninos-multitaco-tojw2501tf-varias-tallas-2129284",
-  "https://www.chollometro.com/ofertas/rabanne-1-million-black-eau-de-parfum-100ml-2129283",
-  "https://www.chollometro.com/ofertas/juego-de-2-maletas-vertical-studio-x-fischer-art-de-20-28-2129282",
   "https://www.chollometro.com/ofertas/pantalones-de-trabajo-para-hombre-dickies-redhawk-pro-dk0a4xsublk1-blk-varias-tallas-2129278",
   "https://nl.pepper.com/aanbiedingen/gratis-chocoladereep-bij-adventkalender-kruidvat-433601",
   "https://nl.pepper.com/aanbiedingen/philips-hue-white-and-color-ambiance-gu10-6-pack-eur-2750-per-spot-433594",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/todocama-manta-franela-extrasuave-para-cama-y-sofa-gris-oscuro-180x200-cm-extrasuave-y-calida-franela-de-tacto-agradable-2129902",
   "https://www.chollometro.com/ofertas/santorsola-lambrusco-emilia-igt-vino-rose-seco-italiano-6-botellas-x-750ml-2129911",
   "https://www.chollometro.com/ofertas/rainbow-high-muneca-color-create-ojos-verdes-con-pelo-y-ropa-coloreables-y-6-rotuladores-2129907",
-  "https://www.hotukdeals.com/deals/pinkcream-brunch-long-sleeve-baby-bodysuits-5-pack-0mths-3yrs-free-cc-now-ps850-ps950-5073537"
+  "https://www.hotukdeals.com/deals/pinkcream-brunch-long-sleeve-baby-bodysuits-5-pack-0mths-3yrs-free-cc-now-ps850-ps950-5073537",
+  "https://www.dealabs.com/bons-plans/amazon-alexa-tablet-12-pro-128-go-graphite-3492599",
+  "https://www.chollometro.com/ofertas/zapatillas-adidas-grand-court-20-marron-tallas-42-43-13-44-y-45-13-2129916",
+  "https://www.chollometro.com/ofertas/joseph-joseph-elevate-set-10-piezas-cuchillos-y-utensilios-con-almacenamiento-para-cajon-2129914",
+  "https://www.hotukdeals.com/deals/villa-maria-private-bin-sauvignon-blanc-white-wine-75cl-5073541",
+  "https://www.hotukdeals.com/deals/yozma-in-10-electric-mini-dirt-bike-for-teens-adults-brushless-motor-48v-234ah-battery-5073540",
+  "https://www.hotukdeals.com/deals/snackrite-santa-claws-christmas-ketchup-flavour-150g-5073539",
+  "https://www.hotukdeals.com/deals/speyburn-bourbon-cask-single-malt-scotch-whisky-40-abv-70cl-speside-aged-in-ex-bourbon-casks-bright-refreshing-delicately-sweet-5073538"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798131458.8891027,
-  "ebay": 1798132378.759258
+  "geizhals": 1798133299.2347758,
+  "ebay": 1798133299.2347758
  },
  "ebay_seen": {
   "187110721591": 139.1,
