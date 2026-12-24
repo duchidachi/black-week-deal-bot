@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ms-pure-cotton-rice-weave-bath-towel-2-pack-face-hand-ps480-bath-ps840-bath-sheet-ps12-white-sage-slate-blue-dove-free-cc-5073083",
-  "https://www.hotukdeals.com/deals/httpswwwamazoncoukdpb0fxf2zpggsmida3p5rokl5a1oletagpepperegc-21ascsubtagppr-uk-3079113818-5073082",
-  "https://www.preisjaeger.at/deals/edifier-g2s-kabelloses-71-gaming-headset-im-angebot-bei-ibood-374853",
-  "https://www.dealabs.com/bons-plans/lot-de-6-pots-de-proteines-warrior-serious-protein-3-kg-6-x-500-g-3-saveurs-3492282",
-  "https://www.dealabs.com/bons-plans/iphone-18-pro-3492281",
-  "https://www.dealabs.com/bons-plans/guitare-folk-electro-acoustique-taylor-gold-label-717e-natural-etui-rigide-deluxe-garantie-12-ans-3492279",
-  "https://www.hotukdeals.com/deals/helly-hansen-mens-milford-jacket-5073085",
-  "https://www.hotukdeals.com/deals/sockwaddles-10-pairs-mens-thin-breathable-cotton-socks-sizes-6-15-sold-by-canbao-store-fba-5073084",
-  "https://www.hotukdeals.com/deals/london-theatre-direct-winter-sale-up-to-50-off-west-end-tickets-from-ps15-70-shows-5073081",
-  "https://www.mydealz.de/deals/harz-4-parkhotel-weber-muller-ab-1-nacht-inkl-halbpension-pool-sauna-ab-195-eur-fur-2-fr-so-410-eur-inkl-kurtaxe-jan-apr-2900791",
-  "https://www.mydealz.de/gutscheine/1-euro-gutschein-fur-zeus-scooter-2901073",
   "https://www.mydealz.de/deals/motorrad-reisen-aktuelle-ausgabe-gratis-statt-690-2901072",
   "https://www.dealabs.com/bons-plans/similo-harry-potter-3492289",
   "https://www.dealabs.com/bons-plans/babyliss-perfect-finish-brosse-soufflante-3-accessoires-lissage-et-volume-3492287",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/the-waterboys-this-is-the-sea-vinilo-2129936",
   "https://www.hotukdeals.com/deals/adidas-dayready-tracksuit-size-xss-only-5073549",
   "https://www.hotukdeals.com/deals/ps4ps5-rollercoaster-tycoon-classic-pegi-7-5073548",
-  "https://www.hotukdeals.com/deals/snackrite-maple-bacon-flavour-pigs-with-blankets-150g-5073542"
+  "https://www.hotukdeals.com/deals/snackrite-maple-bacon-flavour-pigs-with-blankets-150g-5073542",
+  "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-strix-g16-8890hx-16go-1to-5070ti-3492612",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-la-citta-reedition-grail-games-vf-3492611",
+  "https://www.dealabs.com/bons-plans/action-repas-solidaire-de-noel-le-25-decembre-2026-a-12h-3492610",
+  "https://www.chollometro.com/ofertas/arcos-navaja-hoja-filo-de-acero-inoxidable-nitrum-de-85-mm-paquete-de-2-2129939",
+  "https://www.chollometro.com/ofertas/aqara-hub-m2-hm2-g01-centro-de-hogar-inteligente-wifi-bluetooth-y-zigbee-30-2129946",
+  "https://www.chollometro.com/ofertas/proraso-beard-oil-refreshing-oil-refrescante-1-de-30-ml-2129948",
+  "https://www.chollometro.com/ofertas/gosvor-robot-de-piscina-inalambrico-aspirador-automatico-para-piscina-fuera-del-suelo-90-min-de-autonomia-2129937",
+  "https://www.chollometro.com/ofertas/petkit-eversweet-solo-2-bebedero-inteligente-2l-para-gatos-y-perros-pequenos-2129944",
+  "https://www.chollometro.com/ofertas/microondas-ok-omwg-2024-1-b-700-w-900-w-grill-5-niveles-de-potencia-funcion-descongelar-temporizador-20-l-negro-2129942",
+  "https://www.chollometro.com/ofertas/secadora-bomba-de-calor-hisense-dhqe900uwdc-9-kg-16-programas-antiarrugas-secado-automatico-blanco-2129945",
+  "https://www.chollometro.com/ofertas/microondas-ok-omwg-2024-1-b-20-l-700-w-grill-900-w-5-niveles-descongelar-temporizador-negro-2129943"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798133299.2347758,
-  "ebay": 1798134236.4447873
+  "geizhals": 1798135161.4745574,
+  "ebay": 1798135161.4745574
  },
  "ebay_seen": {
   "187110721591": 139.1,
