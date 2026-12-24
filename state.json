@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/the-last-of-us-hits-ps4-2129060",
-  "https://www.chollometro.com/ofertas/odyssey-mandarin-sky-elixir-100-ml-2129059",
-  "https://www.chollometro.com/ofertas/philips-24b2n3200jh-monitor-24-pulgadas-120hz-panel-ips-4ms-gtg-altavoces-webcam-altura-ajustable-2129058",
-  "https://www.hotukdeals.com/deals/hand-warmers-rechargeable-2-pack-2-in-1-electric-handwarmers-3-heat-levels-fits-in-gloves-4000mah-electric-portable-pocket-heater-5072884",
-  "https://www.hotukdeals.com/deals/tesco-blue-stilton-cheese-400g-5072883",
-  "https://www.mydealz.de/deals/lokal-ipuro-essentials-autoduft-versch-sorten-z-b-cotton-fields-black-bamboo-cedar-wood-at-aldi-nord-33165-lichtenau-2900978",
-  "https://www.mydealz.de/deals/freebie-moorhuhn-spiele-bundle-invasion-kart-3-schatzjager-3-kostenlos-2900972",
-  "https://www.mydealz.de/deals/cutout-10-professional-vollversion-windows-kostenlos-bilder-freistellen-2900977",
-  "https://www.mydealz.de/deals/ibood-columbia-street-commuter-3l-regenjacke-herren-stone-greenblackastral-m-xxl-fur-11590-eur-inkl-versand-2900976",
-  "https://www.mydealz.de/deals/10-fach-payback-punkte-bei-aral-2900983",
-  "https://www.mydealz.de/deals/mc-donalds-pommes-mittel-gratis-2900982",
-  "https://www.dealabs.com/bons-plans/lot-de-2-cables-de-2m-iniu-cable-usb-c-100w-charge-rapide-pd-cable-usbc-vers-usb-c-3492181",
-  "https://www.dealabs.com/bons-plans/jouet-lego-botanicals-11512-pothos-dore-tombant-3492179",
-  "https://www.dealabs.com/bons-plans/enceintes-edifier-g1000-ii-basses-ameliorees-rgb-dynamique-modes-jeu-musique-film-bluetooth-usb-c-aux-blanc-3492178",
-  "https://www.chollometro.com/ofertas/crocs-classic-lined-clog-whitegrey-zuecos-con-forro-2129075",
   "https://www.chollometro.com/ofertas/robosen-buzz-lightyear-toy-story-robot-voz-espanol-2129067",
   "https://www.chollometro.com/ofertas/god-of-war-hits-ps4-2129073",
   "https://www.chollometro.com/ofertas/samsung-lavavajillas-libre-instalacion-60cm-14-cubiertos-dw60a6092fwef-2129072",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/planazo-de-cine-con-menu-de-palomitas-y-refresco-en-50-cines-cine-yelmo-con-hasta-un-30-de-descuento-2129676",
   "https://www.chollometro.com/ofertas/turron-coco-bombon-la-fama-200-g-2129671",
   "https://www.hotukdeals.com/deals/citizen-eco-drive-of-sea-land-44mm-mens-watch-green-mpn-aw1800-89x-5073368",
-  "https://www.hotukdeals.com/deals/quorn-gosh-tiba-tempeh-meat-free-range-from-ps159-with-lidl-plus-save-20-50p-5073367"
+  "https://www.hotukdeals.com/deals/quorn-gosh-tiba-tempeh-meat-free-range-from-ps159-with-lidl-plus-save-20-50p-5073367",
+  "https://www.dealabs.com/bons-plans/des-20eur-dachat-70-cagnottes-sur-les-lessives-liquides-skip-jusqua-35eur-sur-la-carte-waaoh-auchan-3492490",
+  "https://www.dealabs.com/bons-plans/reveillon-solidaire-offert-repas-animations-arcueil-94-3492489",
+  "https://www.dealabs.com/bons-plans/sapin-de-noel-80100cm-gratuit-3492483",
+  "https://www.dealabs.com/bons-plans/flashforge-creator-5-imprimante-3d-4-tetes-independantes-multicolore-3492488",
+  "https://www.dealabs.com/bons-plans/friandises-distribuees-par-le-pere-noel-au-marche-le-24-decembre-hennebont-56-3492487",
+  "https://www.chollometro.com/ofertas/chaleco-aislante-the-north-face-lhotse-negro-para-hombre-2129684",
+  "https://www.chollometro.com/ofertas/educa-puzzle-1000-piezas-canes-et-vinum-2129681",
+  "https://www.chollometro.com/ofertas/lego-art-vincent-van-gogh-los-girasoles-juego-de-construccion-31-2129680",
+  "https://www.chollometro.com/ofertas/impact-protein-bundle-impact-whey-protein-collagen-impact-creatine-essential-omegas-vitamin-d3-softgels-shaker-de-regalo-2129679",
+  "https://www.hotukdeals.com/deals/free-disney-christmas-sticker-pack-4-stickers-with-every-ps15-spend-more-card-5073374",
+  "https://www.hotukdeals.com/deals/citizen-eco-drive-43mm-mens-watch-blue-mpn-at2610-53l-5073373",
+  "https://www.hotukdeals.com/deals/ripe-and-ready-avocados-half-price-at-lidl-5073372",
+  "https://www.hotukdeals.com/deals/grand-theft-auto-vi-bonus-ps5-uk-key-5073371",
+  "https://www.hotukdeals.com/deals/bell-sanction-2-unisex-full-face-mountain-bike-helmet-xl-using-voucher-5073370",
+  "https://www.hotukdeals.com/deals/lidl-small-medium-large-turkeys-ps229-per-kg-5073369"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798116687.2675478,
-  "ebay": 1798116687.2675478
+  "ebay": 1798117607.5695071
  },
  "ebay_seen": {
   "187110721591": 139.1,
