@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/no1-queso-manchego-350g-5072879",
-  "https://www.hotukdeals.com/deals/apple-watch-ultra-4-used-5072878",
-  "https://www.mydealz.de/deals/acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971",
-  "https://www.mydealz.de/deals/xiaomi-robot-vacuum-x20-pro-2900970",
-  "https://www.mydealz.de/deals/samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969",
-  "https://www.dealabs.com/bons-plans/jouet-lego-speed-champions-76924-mercedes-amg-g-63-et-mercedes-amg-sl-63-selection-de-magasins-3492175",
-  "https://www.chollometro.com/ofertas/adidas-unisex-adulto-3-stripes-linear-half-crew-cushioned-socks-3-pairs-blancos-y-negros-varias-tallas-adultos-y-ninos-2129050",
-  "https://www.chollometro.com/ofertas/cheque-de-7eur-y-1000-puntos-gratis-2124435",
   "https://www.chollometro.com/ofertas/pulpo-entero-cocido-400g-pulpo-troceado-250g-pata-de-pulpo-250g-2116735",
   "https://www.chollometro.com/ofertas/stanley-1913-adventure-stacking-beer-pint-047l-frost-arra-cerveza-acero-inoxidable-aislamiento-al-vacio-de-doble-pared-5-colores-2129047",
   "https://www.chollometro.com/ofertas/cama-tipo-tunel-para-gatos-para-interiores-plegable-2129046",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/gourde-isotherme-1l-en-acier-inoxydable-kollykolla-3492476",
   "https://www.chollometro.com/ofertas/estacion-de-carga-nacon-para-2-pares-de-joy-con-y-mando-pro-de-nintendo-switch-2-2129658",
   "https://www.chollometro.com/ofertas/joggers-columbia-street-tech-worldwide-negros-para-hombre-2129655",
-  "https://www.hotukdeals.com/deals/amazon-basics-vacuum-storage-bags-for-clothes-medium-5-pack-clear-5073355"
+  "https://www.hotukdeals.com/deals/amazon-basics-vacuum-storage-bags-for-clothes-medium-5-pack-clear-5073355",
+  "https://www.mydealz.de/gutscheine/hello-fresh-gratis-box-2901226",
+  "https://www.mydealz.de/deals/digital-watch-face-mb400-wearos-watchfacegoogle-play-store-2901225",
+  "https://www.chollometro.com/ofertas/dkny-be-delicious-ice-pop-berry-bliss-bruma-perfumada-para-mujer-fragancia-floral-afrutada-para-uso-diario-250-ml-2129665",
+  "https://www.chollometro.com/ofertas/asus-prime-h610m-d-ddr5-microatx-placa-base-1700-2129664",
+  "https://www.chollometro.com/ofertas/adidas-originals-pantalon-corto-vaquero-firebird-adicolor-2129663",
+  "https://www.chollometro.com/ofertas/kit-de-accesorios-hypershell-aeroflex-nylon-para-exoesqueleto-x-en-pccomponentes-2129662",
+  "https://www.chollometro.com/ofertas/no-controles-blu-ray-dvd-2129659",
+  "https://www.hotukdeals.com/deals/ghost-orb-of-night-50ml-50ml-refill-can-orb-elixir-10ml-mini-5073359"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798114845.3980398,
-  "ebay": 1798115766.6363022
+  "geizhals": 1798116687.2675478,
+  "ebay": 1798116687.2675478
  },
  "ebay_seen": {
   "187110721591": 139.1,
