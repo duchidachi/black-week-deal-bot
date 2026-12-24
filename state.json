@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/fiskars-astschere-powergear-lopper-bypass-scissor-s-l72-prime-2901140",
-  "https://www.mydealz.de/deals/edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139",
-  "https://www.mydealz.de/deals/diablo-iv-ps5-digital-playstation-store-metascore-86-2901138",
-  "https://www.dealabs.com/bons-plans/etudiantssur-reservation-distribution-alimentaire-gratuite-le-20-janvier-par-lassociation-cop1-villeurbanne-69-3492393",
-  "https://www.dealabs.com/bons-plans/set-lego-technic-dodge-charger-3492392",
-  "https://www.dealabs.com/bons-plans/sac-cabine-ellesse-giulia-23-l-3492391",
-  "https://www.dealabs.com/bons-plans/the-shadow-theater-la-legende-du-roi-singe-vf-3492390",
-  "https://www.chollometro.com/ofertas/monitor-lg-ultrawide-29u511a-b-29-wfhd-219-100hz-1ms-mbr-ips-hdr10-99-srgb-hdmi-displayport-2129499",
-  "https://www.chollometro.com/ofertas/lico-chaska-vs-zapatillas-de-gimnasia-junior-tallas-28-al-41-varios-colores-2129498",
-  "https://www.chollometro.com/ofertas/camiseta-de-rugby-tommy-jeans-a-rayas-rojas-y-azul-marino-para-hombre-2129497",
-  "https://www.chollometro.com/ofertas/monitor-gaming-msi-mag-274qpf-x32-27-wqhd-320hz-05ms-gtg-rapid-ips-hdr400-2hdmi-21-ergonomico-2129495",
   "https://www.chollometro.com/ofertas/taurus-bapi-1500-luxe-set-batidora-de-mano-1500w-con-picadora-y-varillas-2129491",
   "https://www.chollometro.com/ofertas/monitor-gaming-msi-mag-272qp-qd-oled-x50-265-wqhd-500hz-003ms-displayhdr-true-black-500-hdmi-21-2129490",
   "https://www.chollometro.com/ofertas/pack-de-4-cargadores-usb-duales-adaptador-de-corriente-conector-usb-para-iphone-16-15-14-plus-pro-max-13-12-11-se-samsung-2129489",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/brotatoe-nintendo-switch-switch-2-free-upgrade-5073679",
   "https://www.hotukdeals.com/deals/ugg-classic-ultra-mini-baby-shoes-free-delivery-for-flx-members-5073678",
   "https://www.mydealz.de/deals/dune-awakening-ps5-playstation-standard-edition-digital-usk-16-at-ps-store-2883110",
-  "https://www.hotukdeals.com/deals/philips-hue-festavia-string-lights-40m-500-leds-white-and-colour-ambience-waterproof-exterior-house-lights-smart-led-5073681"
+  "https://www.hotukdeals.com/deals/philips-hue-festavia-string-lights-40m-500-leds-white-and-colour-ambience-waterproof-exterior-house-lights-smart-led-5073681",
+  "https://www.mydealz.de/deals/the-lord-of-the-rings-war-in-the-north-legacy-edition-ps5-playstation-digital-aspyr-media-usk-18-rpg-at-ps-store-2856874",
+  "https://www.chollometro.com/ofertas/4-x-7-up-refresco-cero-de-lima-y-limon-sin-azucares-y-sin-calorias-botella-de-2-litros-2130114",
+  "https://www.chollometro.com/ofertas/bandai-tamagotchi-angel-mascota-virtual-lovely-2130106",
+  "https://www.chollometro.com/ofertas/columbia-provisions-ball-cap-gorra-de-beisbol-para-unisex-adulto-2130104",
+  "https://www.chollometro.com/ofertas/ty-winnie-the-pooh-floppy-20-cm-2130102",
+  "https://www.chollometro.com/ofertas/bolsa-tote-dickies-negra-con-estampado-de-caballo-2130099",
+  "https://www.chollometro.com/ofertas/sony-bravia-2-ii-65-pulgadas-tv-4k-smart-tv-google-tv-procesador-x1-escalado-4k-dolby-atmos-y-dtsx-compatible-con-ps5-65s20m2-2130098",
+  "https://www.chollometro.com/ofertas/deltaco-gaming-pm80-raton-optico-para-videojuegos-2130097",
+  "https://www.hotukdeals.com/deals/ps100-roblox-gift-cards-multipack-5-x-ps20-5073685",
+  "https://www.hotukdeals.com/deals/lor-barista-capsule-coffee-machine-5073683",
+  "https://www.hotukdeals.com/deals/sandisk-portable-ssd-2tb-5073682"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798154815.1643407,
-  "ebay": 1798155755.4033573
+  "geizhals": 1798156676.070712,
+  "ebay": 1798156676.070712
  },
  "ebay_seen": {
   "187110721591": 139.1,
