@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/parkside-nuts-bolts-assortment-nut-set-of-204scented-candlesscrew-set-68-pieceset-of-nuts-and-bolts-100-pieces-5067115",
-  "https://www.hotukdeals.com/deals/large-french-baguette-79p-was-99p-white-artisan-baguette-79p-3-almond-croissants-ps175-with-lidl-plus-24-30-dec-5072266",
-  "https://www.hotukdeals.com/deals/crivit-mini-massage-gun-5068051",
-  "https://www.hotukdeals.com/deals/parkside-electric-stapler-nailer-5067134",
-  "https://www.hotukdeals.com/deals/parkside-hand-sander-sandpaper-set-5067129",
-  "https://www.hotukdeals.com/deals/nhs-hsc-staff-two-free-ps15-uber-rides-ps15-free-uber-eats-meal-groceries-to-redeem-2425-december-5056920",
-  "https://www.hotukdeals.com/deals/celery-49p-red-onions-750g-55p-lemon-lime-5-pack-ps119-loose-pears-35p-cherry-tomatoes-250g-49p-gala-apples-6-pack-ps119-5067219",
   "https://www.hotukdeals.com/deals/parkside-chisel-set-5-pieces-5067135",
   "https://www.mydealz.de/deals/hotel-iv-jahreszeiten-in-zingst-ab-45eur-pp-inkl-fruhstuck-2900996",
   "https://www.preisjaeger.at/deals/philips-hue-wandschalter-smart-switch-2er-pack-374847",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/bulova-racer-chronograph-quartz-watch-5073402",
   "https://www.dealabs.com/bons-plans/alegria-el-mar-4-pension-complete-pour-2-personnes-6j5n-du-19-au-24-septembre-3492505",
   "https://nl.pepper.com/aanbiedingen/elektronische-schaakbord-met-ai-433665",
-  "https://www.hotukdeals.com/deals/gog-winter-sale-up-to-95-off-9000-drm-free-pc-games-eg-cyberpunk-2077-ps1499-witcher-3-remastered-ps1599-at-gog-5073407"
+  "https://www.hotukdeals.com/deals/gog-winter-sale-up-to-95-off-9000-drm-free-pc-games-eg-cyberpunk-2077-ps1499-witcher-3-remastered-ps1599-at-gog-5073407",
+  "https://www.mydealz.de/deals/roborock-qrevo-s-pro-set-saug-und-wischroboter-2901244",
+  "https://www.mydealz.de/deals/steam-chants-of-sennaar-pc-zum-bisherigen-steam-bestpreis-98-positive-bewertungen-puzzle-adventure-2901245",
+  "https://www.dealabs.com/bons-plans/les-4-brosses-a-dent-enfants-colgate-3492507",
+  "https://www.dealabs.com/bons-plans/bundle-des-classiques-ps2-de-rockstar-games-3492506",
+  "https://www.chollometro.com/ofertas/afeitadora-electrica-braun-series-9-pro-9660cc-negra-5-elementos-de-afeitado-recortadora-de-precision-centro-smartcare-en-seco-y-humedo-2129716",
+  "https://nl.pepper.com/aanbiedingen/albert-heijn-ah-excellent-chips-smaakparels-kerstboom-ijsjes-bao-bun-delicate-adventkalender-50-korting-433666",
+  "https://www.hotukdeals.com/deals/bulova-snorkel-sail-4th-quartz-hybrid-ceramic-watch-5073408"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798118528.675965,
-  "ebay": 1798119449.6429086
+  "geizhals": 1798120371.4398565,
+  "ebay": 1798120371.4398565
  },
  "ebay_seen": {
   "187110721591": 139.1,
