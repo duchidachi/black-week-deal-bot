@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-24T19:38:11+00:00"
+   "checked": "2026-12-24T20:10:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-24T19:37:58+00:00"
+   "checked": "2026-12-24T20:10:34+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-24T19:36:35+00:00"
+   "checked": "2026-12-24T20:09:49+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-24T19:36:23+00:00"
+   "checked": "2026-12-24T20:09:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-24T19:37:08+00:00"
+   "checked": "2026-12-24T20:11:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-24T19:37:26+00:00"
+   "checked": "2026-12-24T20:09:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-24T19:36:51+00:00"
+   "checked": "2026-12-24T20:10:47+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/hornillo-de-gas-portatil-con-un-quemador-de-hasta-25-kw-2129395",
-  "https://www.chollometro.com/ofertas/converse-omega-trainer-tallas-355-a-375-2129394",
-  "https://www.chollometro.com/ofertas/pasta-del-capitano-enjuague-bucal-proteccion-con-propoleo-400ml-2129393",
-  "https://www.chollometro.com/ofertas/adidas-womens-performance-running-top-2129392",
   "https://www.chollometro.com/ofertas/romancing-saga-2-revenge-of-the-seven-switch-sp-2129390",
   "https://www.chollometro.com/ofertas/bongamo-amazonian-bum-bum-cream-crema-corporal-hidratante-y-reafirmante-200-ml-2129389",
   "https://www.chollometro.com/ofertas/chaise-longue-con-cama-elia-izquierda-4-plazas-gris-2129388",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/decor-350ml-kids-insulated-food-flask-double-wall-stainless-steel-container-with-wide-opening-airtight-leakproof-lid-5073603",
   "https://www.mydealz.de/deals/bosch-unlimited-7-bks711pet-akku-staubsauger-2901340",
   "https://www.dealabs.com/bons-plans/tv-lg-55-oled55g66ls-3492636",
-  "https://www.dealabs.com/bons-plans/lot-de-4-figurines-funko-pop-animation-kpop-demon-hunters-zoey-mira-rumi-derpy-3492640"
+  "https://www.dealabs.com/bons-plans/lot-de-4-figurines-funko-pop-animation-kpop-demon-hunters-zoey-mira-rumi-derpy-3492640",
+  "https://www.dealabs.com/bons-plans/le-seigneur-des-anneaux-la-guerre-du-nord-edition-legacy-sur-xbox-series-xs-dematerialise-3492641",
+  "https://www.hotukdeals.com/deals/on-running-cloudswift-size-10-5073606",
+  "https://www.hotukdeals.com/deals/free-tickets-24-hr-unlimited-free-london-river-bus-4-routes-travel-if-born-1951-id-not-reqd-on-request-but-may-be-on-travel-day-5073605",
+  "https://www.hotukdeals.com/deals/lego-ideas-la-catrina-21372-5073604"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798140965.196876,
-  "ebay": 1798142018.8784347
+  "geizhals": 1798142946.1454177,
+  "ebay": 1798142946.1454177
  },
  "ebay_seen": {
   "187110721591": 139.1,
