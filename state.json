@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/zapatillas-adidas-supernova-rise-3-tallas-de-la-36-a-la-44-en-asos-app-cuentas-nuevas-2128477",
-  "https://www.chollometro.com/ofertas/playstation-ps5-a-plague-tale-innocence-2128473",
-  "https://www.chollometro.com/ofertas/aquilops-interactivo-jurassic-world-12eur-en-fnac-2128476",
-  "https://www.chollometro.com/ofertas/roborock-qrevo-edge-2-robot-aspirador-succion-extrema-de-25000-pa-negro-2128475",
-  "https://nl.pepper.com/aanbiedingen/dekamarkt-mora-mix-of-grootverpakking-11-gratis-koopmans-oliebollenmix-eur099-hollandse-goudreinet-50-korting-433547",
-  "https://nl.pepper.com/aanbiedingen/prijsmepper-tilburg-nescafe-dolce-gusto-grande-promo-pack-totaal-60-cups-433546",
-  "https://www.hotukdeals.com/deals/skittles-selection-box-144g-5072642",
-  "https://www.mydealz.de/deals/ios-appstore-uniform-3d-editor-2900793",
   "https://www.mydealz.de/deals/falke-damen-keep-warm-fusslinge-aus-merinowolle-schwarz-gr-35-41-prime-2900792",
   "https://www.preisjaeger.at/deals/hofer-disney-stitch-stofftiere-374857",
   "https://www.dealabs.com/bons-plans/veste-de-survetement-adidas-seasonal-essentials-camouflage-noir-10-avec-le-code-crazydec26-au-lieu-de-65eur-3491965",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/zapatillas-jordan-trunner-flow-negro-y-rojo-tallas-41-42-43-44-y-455-2129208",
   "https://www.hotukdeals.com/deals/hellraiser-revival-day-one-edition-ps5-pegi-18-free-click-collect-5073037",
   "https://www.hotukdeals.com/deals/staedtler-60-bk-4-noris-office-set-assorted-3-pencils-2-ballpoints-marker-eraser-sharpener-5073036",
-  "https://www.hotukdeals.com/deals/lego-disney-pixar-wall-e-and-eve-43279-5073035"
+  "https://www.hotukdeals.com/deals/lego-disney-pixar-wall-e-and-eve-43279-5073035",
+  "https://www.mydealz.de/deals/somat-5in1-klarspuler-750ml-prime-spar-abo-2851458",
+  "https://www.mydealz.de/deals/werner-beinhart-599eur-1-film-4k-uhd-digital-apple-tv-amazon-video-2901039",
+  "https://www.mydealz.de/deals/doppelherz-aktiv-omega-3-1400-kapseln-2901038",
+  "https://www.mydealz.de/deals/john-wick-the-equalizer-teil-123-je-499eur-4k-hdr-dv-digital-at-amazon-video-apple-tv-2901037",
+  "https://www.chollometro.com/ofertas/altavoz-portatil-ultimate-ears-boom-4-2129212",
+  "https://www.chollometro.com/ofertas/nike-free-metcon-7-2129211",
+  "https://www.chollometro.com/ofertas/skechers-zapatillas-mujer-varios-modelos-2129210",
+  "https://www.chollometro.com/ofertas/abus-candado-t65al40-mylock-aluminio-escribible-nivel-5-2129209"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798093095.9577594,
-  "ebay": 1798093095.9577594
+  "ebay": 1798094151.0565517
  },
  "ebay_seen": {
   "187110721591": 139.1,
