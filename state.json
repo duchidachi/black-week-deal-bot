@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lokal-thomas-philipps-three-sixty-vodka-15l-2901104",
-  "https://www.mydealz.de/deals/true-dates-cookie-dough-naturlich-aromatisierte-datteln-keks-spar-abo-prime-2901101",
-  "https://www.dealabs.com/bons-plans/guitare-electro-acoustique-taylor-academy-10e-dreadnought-table-massive-epicea-corps-koa-housse-incluse-3492317",
-  "https://www.dealabs.com/bons-plans/jeu-de-gestion-manhattan-project-war-machine-3492316",
-  "https://www.dealabs.com/bons-plans/boissons-chaudes-offertes-concert-dj-et-spectacle-de-drones-le-31-decembre-les-gets-74-3492315",
-  "https://www.dealabs.com/bons-plans/selection-de-batterie-de-cuisine-en-promotion-ex-set-complet-de-8-pieces-menastyl-iris-tous-feux-full-inox-3492312",
-  "https://www.dealabs.com/bons-plans/aspirateur-eau-et-poussiere-dewalt-dxv34pta-avec-pta-34-litres-3492305",
-  "https://www.dealabs.com/bons-plans/boissons-chaudes-offertes-descente-aux-flambeaux-et-feu-dartifice-meribel-73-3492314",
-  "https://www.dealabs.com/bons-plans/shampooing-pour-voiture-meguiars-bubblegum-senteur-pasteque-189l-3492313",
-  "https://www.dealabs.com/bons-plans/habitants-composteur-individuel-bioseau-gratuits-beauvais-60-3492311",
   "https://www.dealabs.com/bons-plans/baskets-new-balance-1906w-kaki-noir-plusieurs-tailles-disponibles-3492310",
   "https://www.chollometro.com/ofertas/gafas-de-sol-mujer-calvin-klein-2129378",
   "https://www.chollometro.com/ofertas/levis-munroe-trucker-jackettallas-s-a-xldescuento-aplicable-para-usuarios-nuevos-desde-aplicacion-precio-usuario-ya-registrados-4799eur-2129377",
@@ -1558,7 +1548,17 @@
   "https://www.preisjaeger.at/deals/alle-jahre-wieder-niederosterreich-card-123-aktion-374566",
   "https://www.dealabs.com/bons-plans/skate-3-sur-xbox-one-series-xs-dematerialise-3492632",
   "https://www.chollometro.com/ofertas/san-ignacio-pack-cocina-bateria-de-cocina-faro-7-piezas-acero-inox-apta-induccion-3-sartenes-3-utensilios-2130029",
-  "https://www.chollometro.com/ofertas/axe-gel-de-ducha-y-champu-para-hombre-dark-temptation-3en1-400ml-pack-de-4-el-bote-sale-a-225-2130028"
+  "https://www.chollometro.com/ofertas/axe-gel-de-ducha-y-champu-para-hombre-dark-temptation-3en1-400ml-pack-de-4-el-bote-sale-a-225-2130028",
+  "https://www.mydealz.de/deals/mi-store-xiaomi-robot-vacuum-x20-max-saug-wischroboter-8000-pa-ausfahrbarer-wischmopp-absaugstation-warmwasserreinigung-2901332",
+  "https://www.mydealz.de/deals/lightning-train-de-eisenbahn-strategiespiel-von-paul-dennen-dune-imperium-bgg-72-nur-heute-bei-allgames4you-2901331",
+  "https://www.dealabs.com/bons-plans/scooter-electrique-turbo-challenge-vespa-gts-vert-deau-des-18-mois-25-kg-max-3492633",
+  "https://www.dealabs.com/bons-plans/tv-70-avantage-carte-carrefour-multi-promo-3492634",
+  "https://www.chollometro.com/ofertas/schmidt-puzzle-brezal-al-atardecer-1000-piezas-premium-59768-2130035",
+  "https://www.chollometro.com/ofertas/pritto-prisoner-2130033",
+  "https://www.chollometro.com/ofertas/botas-de-montar-friends-like-these-negras-con-hebilla-para-mujer-2130031",
+  "https://nl.pepper.com/aanbiedingen/nivea-labello-11-gratis-bij-kruidvat-bijv-2x-nivea-creme-150ml-voor-eur499-eur250-ps-gratis-afhalen-tm-27-december-433698",
+  "https://www.hotukdeals.com/vouchers/ps20-off-ps60-first-online-grocery-order-ps10-off-next-4-orders-for-new-customers-with-code-new20-at-morrisons-5073592",
+  "https://www.hotukdeals.com/deals/tcl-50t6c-uk-50-inch-qled-4k-hdr-tv-fire-tv-smart-tv-with-dolby-vision-atmos-hdr10-press-ask-alexa-5073591"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798138984.9082348,
-  "ebay": 1798138984.9082348
+  "ebay": 1798140038.8201628
  },
  "ebay_seen": {
   "187110721591": 139.1,
