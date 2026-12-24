@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/10eur-offert-en-bon-dachat-pour-lachat-dune-carte-cadeau-de-60eur-minimum-3492254",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-force-1-07-tailles-du-405-au-475-3492253",
-  "https://www.chollometro.com/ofertas/adidas-womens-zapatilla-vl-court-30-2129257",
-  "https://www.chollometro.com/ofertas/hasbro-gaming-hundir-la-flota-juego-de-mesa-clasico-2129256",
-  "https://www.chollometro.com/ofertas/converse-chuck-taylor-all-star-wedge-platform-para-mujer-talla-36-a-color-blanco-2129255",
-  "https://www.chollometro.com/ofertas/cg-mobile-guess-auriculares-inalambricos-bluetooth-2129254",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-book6-14-laptop-copilot-pc-intel-core-ultra-7-16gb-ram-512gb-ssd-ps73297-delivered-was-ps1349-at-currys-5073060",
-  "https://www.hotukdeals.com/deals/2-birds-eye-mexican-fish-fillets-chilli-n-lime-farmfoods-bescot-national-5073059",
-  "https://www.mydealz.de/gutscheine/10-rabatt-auf-flughafenparken-bei-parkos-2901055",
-  "https://www.mydealz.de/deals/100eur-reisegutschein-fur-50eur-fur-wellnessurlaub-stadtereisen-museen-freizeitparks-uvm-2901053",
   "https://www.mydealz.de/deals/hot-wheels-the-super-mario-galaxy-wustenritt-3er-pack-nintendo-spielzeug-at-prime-2901054",
   "https://www.mydealz.de/deals/midea-inverter-klimaanlage-xtreme-pro-green-serie-12000-btu-2901040",
   "https://www.dealabs.com/bons-plans/the-red-ace-jasta-11-sur-pc-dematerialise-epic-games-3492257",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/flashforge-creator-5-pro-629eur-avec-coupon-de-70eur-a-activer-3492582",
   "https://www.chollometro.com/ofertas/mochila-trail-running-unisex-bolsa-agua-1l-incluida-kiprun-500-5l-verde-2129891",
   "https://www.hotukdeals.com/deals/blueredorange-stripe-pattern-bobble-hat-ps6-l-xl-free-cc-5073516",
-  "https://www.hotukdeals.com/deals/night-of-the-living-dead-4k-ultra-hd-blu-ray-5073515"
+  "https://www.hotukdeals.com/deals/night-of-the-living-dead-4k-ultra-hd-blu-ray-5073515",
+  "https://www.mydealz.de/deals/personalisiert-6m-gratis-bei-24m-3m-gratis-bei-12m-fur-sky-accounts-ohne-laufendes-abo-2901300",
+  "https://www.dealabs.com/bons-plans/eau-de-toilette-yves-saint-laurent-y-iced-cologne-60ml-3492587",
+  "https://www.dealabs.com/bons-plans/double-cd-joe-hisaishi-dream-songs-the-essential-joe-hisaishi-3492580",
+  "https://www.dealabs.com/bons-plans/webcam-razer-kiyo-v2-x-1440p-60-fps-autofocus-micro-integre-cache-de-confidentialite-noir-3492586",
+  "https://www.dealabs.com/bons-plans/resident-evil-2-sur-ps4-et-ps5-dematerialise-playstation-store-3492585",
+  "https://www.dealabs.com/bons-plans/tablette-honor-pad-x8b-3492584",
+  "https://www.chollometro.com/ofertas/2-sacacorchos-electricoabridor-de-botellas-del-vino-4en1tipo-c-inalambrico-y-recargable-apertura-automatica-practico-2129892",
+  "https://www.hotukdeals.com/deals/evercade-data-east-super-pocket-ps35-at-amazon-5073519",
+  "https://www.hotukdeals.com/deals/shark-powerdetect-speed-ia1241uk-cordless-vacuum-cleaner-ultramarine-5073518",
+  "https://www.hotukdeals.com/deals/aldi-metro-centre-5073517"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798129615.2773883,
-  "ebay": 1798130538.3568883
+  "geizhals": 1798131458.8891027,
+  "ebay": 1798131458.8891027
  },
  "ebay_seen": {
   "187110721591": 139.1,
