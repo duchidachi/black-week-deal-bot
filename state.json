@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/corsair-skiff-100-leise-gaming-tastatur-2900730",
-  "https://www.mydealz.de/deals/mullercbfiliallieferung-tom-ford-noir-eau-de-parfum-100ml-fur-nur-89-eur-o-9350-eur-mit-lieferung-o-99-eur-ohne-cb-inkl-lieferung-2900733",
-  "https://www.mydealz.de/deals/verfugbarkeits-del-ps5-1tb-mediamarkt-berlin-charlottenburg-2900731",
-  "https://www.preisjaeger.at/deals/inateck-hulle-mit-tastatur-fur-samsung-tab-a9-374850",
   "https://www.preisjaeger.at/deals/lego-technic-42228-mclaren-mcl39-f1-rennwagen-374851",
   "https://www.chollometro.com/ofertas/hasta-un-50-de-descuento-en-el-outlet-de-underarmour-2128416",
   "https://www.chollometro.com/ofertas/proyector-laser-hisense-m2-pro-4k-uhd-triple-laser-rgb-1300-lumenes-dolby-vision-hdr10-zoom-optico-65-a-200-gris-2128415",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/dlc-train-sim-world-7-the-holiday-express-runaway-elf-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5072977",
   "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5072985",
   "https://www.hotukdeals.com/deals/red-dead-redemption-2-pc-rockstar-games-launcher-key-5072984",
-  "https://www.hotukdeals.com/deals/trophy-indian-basmati-rice-10kg-akash-gold-basmati-rice-10kg-nectar-price-5072983"
+  "https://www.hotukdeals.com/deals/trophy-indian-basmati-rice-10kg-akash-gold-basmati-rice-10kg-nectar-price-5072983",
+  "https://www.mydealz.de/deals/iniu-2-in-1-abnehmbarer-mag-safe-ladegerat-2901008",
+  "https://www.dealabs.com/bons-plans/adidas-originals-veste-de-survetement-premium-studded-logo-3492210",
+  "https://www.hotukdeals.com/deals/fuhaya-qi22-25w-magnetic-wireless-charger-for-magsafe-40w-uk-power-adapter-sold-by-auku-uk-fba-5072987",
+  "https://www.hotukdeals.com/deals/lcd-carbon-monoxide-detector-with-replaceable-battery-accurate-co-detection-loud-alarm-sold-by-yzif-uk-fba-5072986"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798077292.8530965,
-  "ebay": 1798077292.8530965
+  "ebay": 1798078342.387178
  },
  "ebay_seen": {
   "187110721591": 139.1,
