@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-24T06:53:16+00:00"
+   "checked": "2026-12-24T07:25:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-24T06:52:58+00:00"
+   "checked": "2026-12-24T07:25:49+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-24T06:52:41+00:00"
+   "checked": "2026-12-24T07:26:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-24T06:53:33+00:00"
+   "checked": "2026-12-24T07:24:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.72,
-   "checked": "2026-12-24T06:52:23+00:00"
+   "checked": "2026-12-24T07:25:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-24T06:51:32+00:00"
+   "checked": "2026-12-24T07:26:25+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-24T06:52:03+00:00"
+   "checked": "2026-12-24T07:26:06+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ikea-brunnthal-lokal-uddarp-waschmaschine-ikea-300-7-kg-2900809",
-  "https://www.mydealz.de/deals/hsn-evowhey-2-kg-bestpreis-2900808",
-  "https://www.mydealz.de/deals/hades-ii-nintendo-switch-2-edition-at-eshop-2900807",
-  "https://www.preisjaeger.at/deals/neoh-15eur-rabatt-ab-35eur-374826",
-  "https://www.dealabs.com/bons-plans/playmobil-71020-ferrari-sf90-stradale-3491970",
-  "https://www.chollometro.com/ofertas/world-of-goo-2-para-nintendo-switch-2128526",
-  "https://www.chollometro.com/ofertas/mando-de-juego-gamesir-t7-alambrico-usb-c-xbox-one-xbox-series-sx-y-pc-2128525",
-  "https://nl.pepper.com/aanbiedingen/ikea-jolpen-433556",
-  "https://www.hotukdeals.com/deals/powera-nintendo-switch-2-travel-case-mario-friends-super-mario-protection-case-super-mario-protection-case-ps1499-free-cc-5072666",
   "https://www.hotukdeals.com/deals/by-amazon-chicken-gravy-granules-170g-pack-of-2-5072665",
   "https://www.mydealz.de/deals/mammut-utility-bomber-jacket-men-gr-s-bis-2xl-neukunden-fur-5999-2900814",
   "https://www.mydealz.de/deals/ecoflow-stream-sale-speicherlosungen-komplettset-angebote-2870950",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/cable-de-red-ethernet-rj45-cat-5e-de-15-metros-2129251",
   "https://www.chollometro.com/ofertas/asus-chromebook-cm14-cm1405cm4a-s60222-ordenador-portatil-14-full-hd-2129248",
   "https://www.chollometro.com/ofertas/2x-forro-polar-up-gris-con-cremallera-hombre-2a-unidad-al-50-en-sprinter-2129247",
-  "https://www.hotukdeals.com/deals/cif-lemon-cream-multipurpose-cleaner-500-ml-5073058"
+  "https://www.hotukdeals.com/deals/cif-lemon-cream-multipurpose-cleaner-500-ml-5073058",
+  "https://www.dealabs.com/bons-plans/recharge-a-1-ct-le-kwh-dans-de-nouvelles-stations-atlante-3492255",
+  "https://www.dealabs.com/bons-plans/10eur-offert-en-bon-dachat-pour-lachat-dune-carte-cadeau-de-60eur-minimum-3492254",
+  "https://www.dealabs.com/bons-plans/baskets-nike-air-force-1-07-tailles-du-405-au-475-3492253",
+  "https://www.chollometro.com/ofertas/adidas-womens-zapatilla-vl-court-30-2129257",
+  "https://www.chollometro.com/ofertas/hasbro-gaming-hundir-la-flota-juego-de-mesa-clasico-2129256",
+  "https://www.chollometro.com/ofertas/converse-chuck-taylor-all-star-wedge-platform-para-mujer-talla-36-a-color-blanco-2129255",
+  "https://www.chollometro.com/ofertas/cg-mobile-guess-auriculares-inalambricos-bluetooth-2129254",
+  "https://www.hotukdeals.com/deals/samsung-galaxy-book6-14-laptop-copilot-pc-intel-core-ultra-7-16gb-ram-512gb-ssd-ps73297-delivered-was-ps1349-at-currys-5073060",
+  "https://www.hotukdeals.com/deals/2-birds-eye-mexican-fish-fillets-chilli-n-lime-farmfoods-bescot-national-5073059"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798095076.6300874,
-  "ebay": 1798096139.082615
+  "geizhals": 1798097063.9371262,
+  "ebay": 1798097063.9371262
  },
  "ebay_seen": {
   "187110721591": 139.1,
