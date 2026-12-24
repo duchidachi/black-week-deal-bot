@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/skechers-womens-slip-on-trainers-2128690",
-  "https://www.chollometro.com/ofertas/mochila-para-ordenador-portatil-32l-2128689",
-  "https://www.chollometro.com/ofertas/benidorm-hotel-4-2-noches-pension-completa-desde-82eur-pp-febrero-2128692",
-  "https://nl.pepper.com/aanbiedingen/a-plague-tale-requiem-via-playstation-store-433565",
-  "https://www.hotukdeals.com/deals/foxs-chocolatey-fabulous-biscuit-selection-365g-5072744",
-  "https://www.hotukdeals.com/deals/whatook-electric-air-duster-250000-rpm-270-min-runtime-3-speeds-52ms-airflow-usb-c-charging-5072743",
-  "https://www.mydealz.de/deals/toniebox-2-bundle-mit-toniefigur-tonieplay-und-controller-cb-2900856",
-  "https://www.mydealz.de/deals/mediamarkt-sonos-ultra-ace-koln-marsdorf-lokal-2900855",
-  "https://www.preisjaeger.at/deals/jack-jones-herren-jeans-jjiglenn-jjoriginal-cb-814-noos-in-vielen-grossen-374860",
-  "https://www.dealabs.com/bons-plans/sika-traitement-algicide-et-fongicide-sikagard-126-stop-rouge-20l-3492039",
-  "https://www.chollometro.com/ofertas/tv-oled-55-lg-oled55b6elc-oled-4k-procesador-inteligente-8-ai-processor-4k-gen3-smart-tv-dvb-t2-h265-negro-2128698",
-  "https://www.chollometro.com/ofertas/tv-qned-mini-led-86-lg-86qned85b6b-uhd-4k-procesador-inteligente-a8-ai-processor-4k-gen3-smart-tv-negro-100eur-reembolso-incluido-2128697",
-  "https://www.chollometro.com/ofertas/skechers-womens-popupsmax-classic-low-top-trainers-2128696",
-  "https://www.chollometro.com/ofertas/bitzee-disney-precio-final-tras-recompensa-amazon-2128694",
   "https://www.chollometro.com/ofertas/babyliss-shape-smooth-cepillo-secador-de-pelo-800w-negro-2128695",
   "https://www.mydealz.de/deals/fallout-3-game-of-the-year-edition-2900857",
   "https://www.preisjaeger.at/deals/stanley-1913-quencher-h20-flowstate-trinkbecher-118l-sea-glass-aura-374832",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/tu-sale-womens-2-piece-pyjama-sets-from-ps650-eg-pink-slinky-100-cotton-pink-tea-party-print-ps7-christmas-snow-globes-ps8-free-cc-5073140",
   "https://www.hotukdeals.com/deals/sonos-playbar-home-cinema-sound-bar-grade-b-used-5-year-warranty-free-cc-only-5073139",
   "https://www.hotukdeals.com/deals/battlefield-6-phantom-edition-xbox-series-x-disc-standard-edition-ps1399-xbox-ps5-5073138",
-  "https://www.hotukdeals.com/deals/aquafresh-complete-care-whitening-fluoride-toothpaste-helps-restore-your-teeths-natural-whiteness-actively-deep-cleans-and-freshens-5073137"
+  "https://www.hotukdeals.com/deals/aquafresh-complete-care-whitening-fluoride-toothpaste-helps-restore-your-teeths-natural-whiteness-actively-deep-cleans-and-freshens-5073137",
+  "https://www.mydealz.de/deals/coolblue-bose-quietcomfort-ultra-earbuds-2-gen-anc-bluetooth-53-schwarz-fur-183-eur-2901113",
+  "https://www.mydealz.de/deals/command-conquer-remastered-collection-199eur-pc-strategiespiel-klassiker-ea-store-2901112",
+  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-lubluelu-s1000-10-000-pa-lidar-station-de-vidage-controle-via-application-3492340",
+  "https://www.dealabs.com/bons-plans/iphone-18-pro-max-512-go-3492339",
+  "https://www.dealabs.com/bons-plans/polaire-de-randonnee-chaude-femme-quechua-mh500-2-coloris-violet-ou-beige-3492319",
+  "https://www.dealabs.com/bons-plans/50-en-avantage-carte-sur-une-selection-de-jouets-leclerc-anet-28-3492338",
+  "https://www.dealabs.com/bons-plans/unicorn-overlord-edition-monarch-3492323",
+  "https://www.chollometro.com/ofertas/bolso-de-cuero-michael-kors-nolita-2129405",
+  "https://www.chollometro.com/ofertas/nike-shock-r4-blanco-2129402",
+  "https://www.chollometro.com/ofertas/tytan-magnetic-tiles-25-pcs-building-set-age-3-de-zuru-2129415",
+  "https://www.chollometro.com/ofertas/bolsa-impermeable-mil-tec-coyote-2129401",
+  "https://www.chollometro.com/ofertas/tytan-juego-de-16-cubos-magneticos-zuru-2129413",
+  "https://www.hotukdeals.com/deals/resident-evil-4-pc-europe-uk-key-5073142",
+  "https://www.hotukdeals.com/deals/adidas-vl-court-30-shoes-red-suede-5073141"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798102990.8226259,
-  "ebay": 1798102990.8226259
+  "ebay": 1798104050.3777025
  },
  "ebay_seen": {
   "187110721591": 139.1,
