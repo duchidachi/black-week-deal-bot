@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/smartwares-deckenleuchten-grau-metall-30cm-fur-799eur-schwarz-textilschirm-50-cm-fur-2199eur-amazon-prime-2900690",
-  "https://www.dealabs.com/bons-plans/baskets-nike-air-max-dn8-ltr-sp-tailles-40-a-47-3491896",
-  "https://www.dealabs.com/bons-plans/membres-paypal-10eur-offert-pour-3-transactions-de-10eur-avant-le-5-012027-3491898",
-  "https://www.chollometro.com/ofertas/baliza-v16-homologada-dgt-geolocalizada-help-flash-iot-en-leroy-merlin-de-oiartzun-2128346",
-  "https://nl.pepper.com/aanbiedingen/krups-xp441810-virtuoso-essential-koffiezetapparaat-433525",
-  "https://www.hotukdeals.com/deals/5-pack-biscoff-filled-centres-5072553",
-  "https://www.hotukdeals.com/deals/8x-nectar-points-at-esso-when-you-load-the-offer-to-your-card-ends-in-14-days-5072551",
-  "https://www.hotukdeals.com/deals/masterplug-sct04102-xd-10a-2-gang-4m-cable-reel-240v-free-cc-5072550",
-  "https://www.hotukdeals.com/deals/rubies-official-dc-deluxe-superman-costume-kids-superhero-fancy-dress-5072548",
-  "https://www.hotukdeals.com/deals/casio-vintage-mq-24b-3bef-teal-resin-strap-watch-w59155-5072547",
   "https://www.hotukdeals.com/deals/kemes-mens-boxers-10-pack-95-cotton-s-4xl-black-mix-5072545",
   "https://www.mydealz.de/deals/lokal-xxxlutz-boblingen-fackelmann-abfalleimer-rome-33-l-fur-60-eur-statt-75-eur-online-uvp-23999-eur-2900693",
   "https://www.mydealz.de/deals/philips-hue-wandschalter-smart-switch-2er-pack-smarte-lichtsteuerung-szenensteuerung-prime-2900692",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/pc-gamer-7800x3d-9070xt-3492185",
   "https://www.chollometro.com/ofertas/ocarina-of-time-el-combate-final-2129079",
   "https://nl.pepper.com/aanbiedingen/lego-sale-oa-black-falcon-50-korting-433591",
-  "https://www.hotukdeals.com/deals/16-x-330ml-2-x-8-cans-fanta-zero-orange-soft-drink-cans-with-voucher-ps495-ss-5072889"
+  "https://www.hotukdeals.com/deals/16-x-330ml-2-x-8-cans-fanta-zero-orange-soft-drink-cans-with-voucher-ps495-ss-5072889",
+  "https://www.mydealz.de/deals/veepee-berghaus-sale-zb-hoodies-sweater-longsleeves-prism-fleece-jacke-ridge-seeker-gore-tex-hillwalker-20-jacke-uvm-2900989",
+  "https://www.preisjaeger.at/deals/fitbit-edge-von-google-gehause-in-matte-blacksportarmband-in-obsidian-zum-top-preis-374845",
+  "https://www.dealabs.com/bons-plans/nike-running-acg-pegasus-trail-baskets-blanches-et-noires-tailles-39-au-45-3492186",
+  "https://www.chollometro.com/ofertas/turtle-beach-victrix-pro-ko-mando-de-lucha-sin-palanca-personalizable-2129085",
+  "https://www.chollometro.com/ofertas/avalon-hill-juego-de-mesa-talisman-alliancs-la-llamada-del-destino-juego-de-mesa-extension-talisman-2129084",
+  "https://nl.pepper.com/aanbiedingen/expeditions-bordspel-433592",
+  "https://www.hotukdeals.com/deals/16-x-330ml-2-x-8-fanta-orange-with-voucher-ps495-ss-lemon-also-available-5072893",
+  "https://www.hotukdeals.com/deals/argos-home-teddy-charcoal-shaggy-rug-120x170cm-other-colours-sizes-5072892",
+  "https://www.hotukdeals.com/deals/teclast-t65-tablet-134-120hz-android-22ghz-octa-core-6gb-128gb-dual-sim-4g-wi-fi-5g-widevine-l1-13mp-bt50-gps-wcoupon-5072891",
+  "https://www.hotukdeals.com/deals/xiaomi-tv-f-32-32-inch-81-cm-hd-smart-tv-fire-tv-dolby-audio-dts-virtualx-alexa-dts-hd-voice-control-works-with-apple-airplay-5072890"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798069388.1821382,
-  "ebay": 1798069388.1821382
+  "ebay": 1798070423.6876469
  },
  "ebay_seen": {
   "187110721591": 139.1,
