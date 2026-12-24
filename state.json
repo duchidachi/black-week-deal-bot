@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-24T20:44:05+00:00"
+   "checked": "2026-12-24T21:15:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-24T20:42:33+00:00"
+   "checked": "2026-12-24T21:16:39+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-24T20:42:47+00:00"
+   "checked": "2026-12-24T21:15:14+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-24T20:43:07+00:00"
+   "checked": "2026-12-24T21:16:51+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-24T20:43:19+00:00"
+   "checked": "2026-12-24T21:16:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-24T20:43:34+00:00"
+   "checked": "2026-12-24T21:15:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-24T20:43:53+00:00"
+   "checked": "2026-12-24T21:17:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/3x-nestle-caja-roja-creations-pistacho-112gr-399eur-unidad-2129424",
-  "https://www.chollometro.com/ofertas/valor-gama-rellenas-chocolate-con-almendras-y-crema-fundente-150-g-2129423",
-  "https://www.chollometro.com/ofertas/adidas-leggins-2129422",
-  "https://www.chollometro.com/ofertas/tsubaki-premium-ex-damage-care-repair-shampoo-450-ml-2129421",
   "https://www.chollometro.com/ofertas/juego-de-llaves-inglesas-o-juego-de-alicates-para-bombas-de-agua-parkside-2129420",
   "https://www.chollometro.com/ofertas/taza-the-grinch-cambia-de-diseno-con-la-temperatura-2129419",
   "https://www.chollometro.com/ofertas/zefal-arctica-75-termo-750-ml-color-plateado-y-negro-2129418",
@@ -1558,7 +1554,11 @@
   "https://www.preisjaeger.at/deals/lg-75qned7eb3a-75-zoll-4k-qned-mini-led-smart-tv-mit-a7-gen9-prozessor-webos-26-374875",
   "https://nl.pepper.com/aanbiedingen/gamesir-nova-2-lite-wireless-controller-midnight-gray-spelpad-laagste-prijs-ooit-433696",
   "https://www.hotukdeals.com/deals/bully-scholarship-edition-pcsteam-5073630",
-  "https://www.hotukdeals.com/deals/overcooked-ps4-5073629"
+  "https://www.hotukdeals.com/deals/overcooked-ps4-5073629",
+  "https://www.mydealz.de/deals/radolfzell-am-bodensee-stadtbus-gratis-auf-allen-linien-statt-1-eur-pro-fahrt-24-2612-und-3112-0201-2901353",
+  "https://www.dealabs.com/bons-plans/chaise-haute-kindercraft-3492660",
+  "https://www.hotukdeals.com/deals/ultimate-marvel-vs-capcom-3-pc-europe-uk-key-5073632",
+  "https://www.hotukdeals.com/deals/versace-oud-noir-eau-de-parfum-spray-100ml-wcode-blue-light-card-5073631"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798144919.8047833,
-  "ebay": 1798145969.4006772
+  "geizhals": 1798146895.9211602,
+  "ebay": 1798146895.9211602
  },
  "ebay_seen": {
   "187110721591": 139.1,
