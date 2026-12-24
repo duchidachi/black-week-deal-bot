@@ -41,7 +41,7 @@
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-24T22:54:07+00:00"
+   "checked": "2026-12-24T23:27:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/crua-49-inch-dqhd-165hz-curved-ultrawide-gaming-monitor-5120x1440-black-329-super-ultrawide-1500r-5073176",
-  "https://www.hotukdeals.com/deals/crane-smart-hula-hoop-5073175",
-  "https://www.hotukdeals.com/deals/jaws-4k-ultra-hd-5073174",
-  "https://www.hotukdeals.com/deals/the-second-great-dune-trilogy-by-frank-herbert-kindle-edition-5073173",
-  "https://www.mydealz.de/deals/wolfenstein-alternativwelt-kollektion-4-spiele-fur-playstation-xbox-je-1399eur-1509eur-fur-steam-uncut-playstation-4-ps4-xbox-one-2901133",
-  "https://www.mydealz.de/deals/einhell-erdbohrer-zubehor-120-mm-mortelruhrer-erdbohrer-passend-fur-den-einhell-akku-erdbohrer-gp-ea-18150-li-bl-2901137",
-  "https://www.mydealz.de/deals/slay-the-spire-android-google-play-2901136",
   "https://www.mydealz.de/deals/adidas-herren-sportswear-basic-3-stripes-tricot-tracksuit-dayready-trainingsanzug-3750eur-prime-auch-bei-adidas-mit-cb-30eur-2901134",
   "https://www.dealabs.com/bons-plans/membres-la-redoute-ventes-privees-mode-maison-la-redoute-jusqua-50-3492389",
   "https://www.dealabs.com/bons-plans/selection-de-vols-a-partir-de-32eur-du-23-avril-2027-au-29-octobre-2027-plusieurs-villes-et-aeroports-3492384",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/casque-sans-fil-sony-wh-1000xm5-etui-de-voyage-rigide-reduction-active-du-bruit-3492684",
   "https://www.dealabs.com/bons-plans/montre-casio-ae-1500wh-8bvef-digitale-quartz-3492682",
   "https://www.hotukdeals.com/deals/inflatable-dinosaur-costumes-adult-size-t-rex-ride-costume-funny-dino-blow-up-costume-sold-by-rafalacy-fba-5073670",
-  "https://www.hotukdeals.com/deals/ooni-fyra-12-wood-pellet-pizza-oven-5073669"
+  "https://www.hotukdeals.com/deals/ooni-fyra-12-wood-pellet-pizza-oven-5073669",
+  "https://www.mydealz.de/deals/bs-nike-quest-7-laufschuh-whitemidnight-navygreen-spark-gr-41-bis-46-fur-3599eur-versand-2896172",
+  "https://www.mydealz.de/deals/bs-nike-air-max-invigor-gr-40-bis-495-in-3-farben-fur-5439eur-und-nike-sneaker-air-max-90-fur-6639eur7199eur-2896134",
+  "https://www.mydealz.de/deals/bestsecret-nike-air-max-90-4-farben-6399eur-7199eur-sammeldeal-2888578",
+  "https://www.dealabs.com/bons-plans/beats-360-rose-ou-bleu-3492687",
+  "https://www.dealabs.com/bons-plans/lot-de-2-draps-housse-90-100x200cm100-coton-3492686",
+  "https://nl.pepper.com/aanbiedingen/apo-c260-beveiligingscamera-binnen-4k-8mp-433710",
+  "https://nl.pepper.com/aanbiedingen/albert-heijn-nieuw-in-het-schap-50-korting-oa-tonys-chocolonely-melk-crunchy-popcornsmaak-pringles-aviko-meer-433714"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798152830.355805,
-  "ebay": 1798153873.8314629
+  "geizhals": 1798154815.1643407,
+  "ebay": 1798154815.1643407
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2204,5 +2204,9 @@
   "https://www.mydealz.de/deals/kostenlos-dlc-bis-311226-dave-the-diver-godzilla-content-pack-dlc-steam-nintendo-switch-playstation-xbox-pc-epic-games-2781606",
   "https://www.mydealz.de/deals/london-england-harry-potter-studio-tour-inkl-1-nacht-im-hotel-inkl-fruhstuck-258eur-fur-2-personen-129eur-pp-gutschein-fur-2027-2871464"
  ],
- "geizhals": {}
+ "geizhals": {
+  "blocks": 1,
+  "pause_until": 1798158434.6003878,
+  "blocked_since": 1798154834.6003897
+ }
 }
