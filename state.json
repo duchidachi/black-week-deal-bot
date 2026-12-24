@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/sanitas-heated-blanket-various-colours-red-beige-grey-lidl-plus-membership-5072920",
-  "https://www.mydealz.de/deals/severin-kompakt-kaffeemaschine-fur-bis-zu-4-tassen-filterkaffeemaschine-mit-permanent-schwenkfilter-edelstahlschwarz-4808-2900998",
-  "https://www.chollometro.com/ofertas/famosa-puppetronic-minions-peluche-interactivo-2129100",
-  "https://www.chollometro.com/ofertas/squishmallows-peluche-nichelle-the-parasaurolophus-20cm-2129099",
-  "https://www.hotukdeals.com/deals/parkside-stair-climbing-truck-5072926",
-  "https://www.hotukdeals.com/deals/kikkoman-teriyaki-marinade-975-ml-5072925",
   "https://www.hotukdeals.com/deals/philips-hue-festavia-led-string-light-20m-5072924",
   "https://www.hotukdeals.com/deals/silvercrest-food-storage-containers-dark-red-beige-5072923",
   "https://www.mydealz.de/deals/prime-verbatim-140-w-gan-ladegerat-mit-display-3-usb-c-usb-a-ladekabel-und-reiseadaptern-30240-2900999",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/crime-thriller-andrew-barrett-the-pain-of-strangers-killing-them-since-1987-csi-eddie-collins-book-1-kindle-edition-5073417",
   "https://www.hotukdeals.com/deals/toshiba-black-microwave-20-liter-digital-800w-microwave-oven-with-1000w-grill-5-power-levels-8-auto-menus-5073416",
   "https://www.hotukdeals.com/deals/crofton-graters-5073415",
-  "https://www.hotukdeals.com/deals/hyperx-alloy-rise-75-wireless-hot-swappable-75-mechanical-gaming-keyboard-5073414"
+  "https://www.hotukdeals.com/deals/hyperx-alloy-rise-75-wireless-hot-swappable-75-mechanical-gaming-keyboard-5073414",
+  "https://www.mydealz.de/deals/lefeld-metabo-bs-18-akku-bohrschrauber-set-18-v-2x-15-ah-ladegerat-sc-30-koffer-b-ware-unbenutzt-fur-5589-eur-inkl-versand-2901253",
+  "https://www.mydealz.de/deals/about-you-the-north-face-ilti-liner-jacket-damen-khaki-stone-fur-4760-eur-inkl-versand-xs-s-m-2901251",
+  "https://www.dealabs.com/bons-plans/philips-tondeuse-a-barbe-serie-3000-lames-angles-arrondis-20-hauteurs-de-coupe-reglables-100-etanche-modele-bt361915-3492509",
+  "https://www.chollometro.com/ofertas/bianchi-impulso-comp-velomann-grx-carbon-gravel-bike-2027-verde-acqua-logo-menta-full-glossy-2129723",
+  "https://www.chollometro.com/ofertas/elara-botines-oferta-en-varias-tallas-y-colores-2129721",
+  "https://www.hotukdeals.com/deals/vin-strong-lone-survivor-an-alex-hawkins-action-thriller-book-1-kindle-edition-5073418"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798120371.4398565,
-  "ebay": 1798120371.4398565
+  "ebay": 1798121293.4957237
  },
  "ebay_seen": {
   "187110721591": 139.1,
