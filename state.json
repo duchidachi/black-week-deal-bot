@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bolsa-impermeable-mil-tec-coyote-2129401",
-  "https://www.chollometro.com/ofertas/tytan-juego-de-16-cubos-magneticos-zuru-2129413",
-  "https://www.hotukdeals.com/deals/resident-evil-4-pc-europe-uk-key-5073142",
-  "https://www.hotukdeals.com/deals/adidas-vl-court-30-shoes-red-suede-5073141",
   "https://www.mydealz.de/deals/fluge-kanarische-inseln-fuerteventura-von-koln-und-weeze-teneriffa-von-karlsruhe-lanzarote-von-weeze-jan-feb-lanzarote-nur-jan-2901117",
   "https://www.mydealz.de/deals/io-v-laphroaig-2010-scotch-universe-526-single-malt-scotch-whisky-whiskybase-8738-2901116",
   "https://www.mydealz.de/deals/winter-im-kleinen-inselhotel-hinterm-deich-inseltraume-auf-amrum-2-ebook-kindle-2901115",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/blade-runner-enhanced-edition-3492652",
   "https://www.hotukdeals.com/deals/philips-series-4400-ep444670-coffee-machine-black-5073624",
   "https://www.hotukdeals.com/deals/lg-oled83g64lw-83-4k-oled-evo-ai-wall-mount-version-smart-tv-5073623",
-  "https://www.hotukdeals.com/deals/playmobil-71343-magnum-pi-ferrari-308-gts-71020-ferrari-sf90-stradale-costco-edinburgh-instore-only-5073609"
+  "https://www.hotukdeals.com/deals/playmobil-71343-magnum-pi-ferrari-308-gts-71020-ferrari-sf90-stradale-costco-edinburgh-instore-only-5073609",
+  "https://www.mydealz.de/deals/cb-deal-new-balance-608v5-weit-x-weit-xx-weit-405-475-blau-fur-4772eur-obermaterial-leder-2901348",
+  "https://nl.pepper.com/aanbiedingen/macna-mundial-433703",
+  "https://www.hotukdeals.com/deals/resident-evil-requiem-steam-deck-verified-pcsteam-5073626",
+  "https://www.hotukdeals.com/deals/apple-macbook-neo-13-a18-pro-processor-8gb-ram-256gb-ssd-blush-5073625"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798144919.8047833,
-  "ebay": 1798144919.8047833
+  "ebay": 1798145969.4006772
  },
  "ebay_seen": {
   "187110721591": 139.1,
