@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/switch-hades-fur-624eur-hades-2-fur-1799eur-2900753",
-  "https://www.mydealz.de/deals/ios-iptv-fredstream-premium-1-jahr-gratis-statt-1699-eur-erste-100-neuabonnenten-2900751",
-  "https://www.mydealz.de/deals/blooms-deco-abo-6-ausgaben-fur-4060-eur-mit-35-eur-bestchoice-universalgutschein-2900622",
-  "https://www.dealabs.com/bons-plans/sos-ops-pc-steam-3491940",
   "https://www.chollometro.com/ofertas/miel-de-cana-frigiliana-bote-antigoteo-500-g-ingenio-ntra-sra-del-carmen-2128439",
   "https://www.chollometro.com/ofertas/hades-2128438",
   "https://www.hotukdeals.com/deals/lego-star-wars-venator-class-attack-cruiser-75441-5072605",
@@ -1558,7 +1554,11 @@
   "https://www.dealabs.com/bons-plans/polaire-de-randonnee-femme-quechua-mh500-full-zip-vert-ou-blanc-beige-taille-xs-au-2xl-3492221",
   "https://www.hotukdeals.com/deals/forge-steel-mixed-angle-screwdriver-set-112-pieces-free-cc-5073018",
   "https://www.hotukdeals.com/deals/forge-steel-mixed-screwdriver-set-52-pieces-free-cc-5073017",
-  "https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650"
+  "https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650",
+  "https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943",
+  "https://www.mydealz.de/deals/emsa-travel-cup-02-liter-doppelwandiger-edelstahl-spulmaschinenfest-drehverschluss-360-grad-trinkoffnung-prime-2901025",
+  "https://www.mydealz.de/deals/lego-sale-bis-zu-50-rabatt-auf-zahlreiche-sets-im-lego-onlineshop-2900997",
+  "https://www.hotukdeals.com/deals/directive-8020-playstation-5-5073019"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798089147.804362,
-  "ebay": 1798089147.804362
+  "ebay": 1798090197.8317404
  },
  "ebay_seen": {
   "187110721591": 139.1,
