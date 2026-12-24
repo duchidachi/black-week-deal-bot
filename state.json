@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-24T00:17:03+00:00"
+   "checked": "2026-12-24T00:49:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-24T00:16:36+00:00"
+   "checked": "2026-12-24T00:50:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-24T00:16:25+00:00"
+   "checked": "2026-12-24T00:50:40+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-24T00:17:22+00:00"
+   "checked": "2026-12-24T00:50:26+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-24T00:16:07+00:00"
+   "checked": "2026-12-24T00:49:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-24T00:17:40+00:00"
+   "checked": "2026-12-24T00:49:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-24T00:16:49+00:00"
+   "checked": "2026-12-24T00:49:19+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/logitech-g502-x-wired-gaming-mouse-5072574",
-  "https://www.hotukdeals.com/deals/tesco-finest-caramelised-onion-pork-stuffing-wrapped-in-bacon-360g-frozen-clubcard-price-5072573",
-  "https://www.mydealz.de/deals/70mai-dashcam-m500-1944p-5mp-170-weitwinkel-64-gb-emmc-intern-gps-hdr-nachtsicht-adas-app-steuerung-keine-sd-karte-notig-2900716",
-  "https://www.mydealz.de/deals/irland-dublin-ab-1-nacht-fur-2-personen-im-maldron-hotel-merrion-road-4-inkl-fruhstuck-late-check-out-januar-bis-juni-2027-2900627",
-  "https://www.mydealz.de/deals/super-meat-boy-3d-steam-gog-pc-1399eur-2888294",
-  "https://www.dealabs.com/bons-plans/arc-raiders-standard-edition-xbox-series-xspc-3491915",
-  "https://www.dealabs.com/bons-plans/atari-the-disney-afternoon-collection-switch-3491916",
-  "https://www.dealabs.com/codes-promo/15-de-remise-immediate-sur-une-selection-de-ram-ddr5-gskill-chez-ldlc-3491914",
   "https://www.chollometro.com/ofertas/everlast-flex-jacket-2128380",
   "https://www.chollometro.com/ofertas/raylu-paper-marcadores-fluorescentes-neon-con-punta-biselada-pack-de-6-subrayadores-con-trazo-de-1-4mm-x12-de-neon-y-pastel-964eur-2128378",
   "https://www.chollometro.com/ofertas/made-in-abyss-el-amanecer-del-alma-profunda-ed-coleccionista-blu-ray-en-game-2128376",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5072930",
   "https://www.hotukdeals.com/deals/deluxe-handcooked-crisps-150g-lidl-plus-price-5072929",
   "https://www.hotukdeals.com/deals/parkside-utility-knife-set-33-pieces-5072928",
-  "https://www.hotukdeals.com/deals/parkside-20v-cordless-drill-driver-starter-set-5072927"
+  "https://www.hotukdeals.com/deals/parkside-20v-cordless-drill-driver-starter-set-5072927",
+  "https://www.dealabs.com/bons-plans/pack-11-films-dceu-dc-extended-universe-dematerialise-3492192",
+  "https://www.hotukdeals.com/deals/livarno-multifunction-shower-head-with-shower-rail-5072937",
+  "https://www.hotukdeals.com/deals/alesto-xxl-walnuts-500gm-lidl-plus-price-5072936",
+  "https://www.hotukdeals.com/deals/the-grinch-faux-fur-lined-clogs-the-grinch-clogs-with-a-fluffy-faux-fur-lining-character-charms-and-adjustable-heel-straps-5072935",
+  "https://www.hotukdeals.com/deals/parkside-performance-angle-brackets-mending-plates-5072934",
+  "https://www.hotukdeals.com/deals/mid-rise-slim-fit-jeans-5072933",
+  "https://www.hotukdeals.com/deals/reflex-active-spectra-gps-strava-compatible-smart-watch-5072932",
+  "https://www.hotukdeals.com/deals/3m-duct-tape-grey-black-5072931"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798071349.5144339,
-  "ebay": 1798072399.1676614
+  "geizhals": 1798073325.8421257,
+  "ebay": 1798073325.8421257
  },
  "ebay_seen": {
   "187110721591": 139.1,
