@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-icons-der-herr-der-ringe-bruchtal-10316-vorbestellung-verfugbar-ende-jan-2027-2900875",
-  "https://www.mydealz.de/deals/fjallraven-unisex-rucksack-kanken-2900874",
-  "https://www.mydealz.de/deals/rolex-sea-dweller-deepsea-116660-automatik-taucheruhr-44-mm-box-papiere-2-jahre-handlergarantie-gebraucht-bei-ruschenbeck-2900868",
-  "https://www.hotukdeals.com/deals/cyberpower-amd-ryzen-5-16gb-ram-1tb-ssd-nvidia-geforce-rtx-5060-gaming-desktop-pc-5072771",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-book6-pro-16-core-ultra-7-16gb512gb-ps400-off-boxing-day-offer-at-samsung-5072770",
-  "https://www.hotukdeals.com/deals/resident-evil-requiem-echoes-of-spencer-dlc-pre-order-pcsteam-5072769",
-  "https://www.dealabs.com/bons-plans/decoration-suspendue-3d-dark-vador-star-wars-sd-toys-3492060",
-  "https://www.dealabs.com/bons-plans/distribution-de-cookies-et-de-chocolats-chauds-saint-galmier-42-3492059",
-  "https://www.chollometro.com/ofertas/zapatillas-vans-super-lowpro-tallas-36-a-445-2128772",
-  "https://www.chollometro.com/ofertas/luz-nocturna-de-enchufe-con-sensor-de-movimiento2-piezas-nocturna-infantil-2128770",
-  "https://www.chollometro.com/ofertas/bicentury-tortitas-de-maiz-sabor-queso-8-unidades-2128768",
   "https://www.chollometro.com/ofertas/sudadera-con-capucha-champion-sportswear-azul-para-hombre-tallas-m-l-y-xl-2128765",
   "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2128764",
   "https://www.chollometro.com/ofertas/zapatillas-nike-gamma-force-cuero-tallas-355-425-43-44-445-2128761",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/milka-choco-mini-stars-galletas-cubiertas-con-chocolate-150g-2129451",
   "https://www.hotukdeals.com/deals/the-last-of-us-2-sony-ps4-game-5073164",
   "https://www.hotukdeals.com/deals/king-kong-4k-ultra-hd-5073163",
-  "https://www.hotukdeals.com/deals/simple-smooth-exfoliating-gel-cleanser-with-aha-240ml-5073162"
+  "https://www.hotukdeals.com/deals/simple-smooth-exfoliating-gel-cleanser-with-aha-240ml-5073162",
+  "https://www.mydealz.de/deals/peak-pc-xbox-series-xs-xbox-store-pl-play-anywhere-metascore-82-2901126",
+  "https://www.mydealz.de/deals/old-spice-super-mario-galaxy-movie-special-edition-3-in-1-duschgel-fur-haar-gesicht-und-korper-1000-ml-prime-2901125",
+  "https://www.mydealz.de/deals/anker-solix-s2000-powerstation-2000-wh-lifepo4-1500-w-usv-app-im-set-mit-faltbarem-200-w-solarpanel-von-swarey-2901092",
+  "https://www.preisjaeger.at/deals/corsair-hs80-max-wireless-multiplattform-gaming-headset-374861",
+  "https://www.preisjaeger.at/deals/hofer-1140-wien-pocket-coffee-zum-refresh-preis-374862",
+  "https://www.dealabs.com/bons-plans/micro-usb-a-condensateur-apex-electronics-555-3492369",
+  "https://www.dealabs.com/bons-plans/refrigerateur-americain-tcl-rp503sse1-503-l-322-181-l-total-no-frost-inverter-distributeur-deau-37-db-classe-e-gris-3492368",
+  "https://www.chollometro.com/ofertas/vaso-termico-stanley-quencher-h20-flowstate-089l-conch-floral-por-35eur-en-amazon-2129463",
+  "https://www.chollometro.com/ofertas/camiseta-de-estar-por-casa-polo-ralph-lauren-azul-claro-para-hombre-tallas-xs-s-y-m-2129461",
+  "https://www.chollometro.com/ofertas/bissell-spotclean-proheat-advanced-1125w-por-14850eur-en-amazon-2129460",
+  "https://www.hotukdeals.com/deals/yaheetech-4ft6-double-metal-bed-frame-with-crown-inspired-design-black-135x190cm-500kg-weight-capacity-32cm-under-bed-storage-5073165"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798104976.4273412,
-  "ebay": 1798104976.4273412
+  "ebay": 1798106027.2101684
  },
  "ebay_seen": {
   "187110721591": 139.1,
