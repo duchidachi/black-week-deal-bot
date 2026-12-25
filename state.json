@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/barra-de-sonido-bose-lifestyle-ultra-512-dolby-atmos-a-739-eur-en-pccomponentes-2130209",
-  "https://www.chollometro.com/ofertas/peluche-mediano-pato-donald-papa-noel-33-cm-2130208",
-  "https://www.chollometro.com/ofertas/clementoni-netflix-k-pop-demon-hunters-puzzle-de-1000-piezas-para-adultos-edad-14-2130207",
-  "https://www.chollometro.com/ofertas/maletin-de-poker-muwo-all-in-con-300-fichas-2130206",
-  "https://www.chollometro.com/ofertas/patinete-electrico-navee-v40i-2130204",
-  "https://www.chollometro.com/ofertas/patinete-electrico-zt3-pro-e-2130203",
-  "https://www.chollometro.com/ofertas/2-x-packs-de-6-botellas-de-175-litros-zero-pepsi-refresco-de-cola-con-cero-azucar-y-cero-calorias-2130202",
-  "https://www.chollometro.com/ofertas/patinete-electrico-xiaomi-6-2130201",
-  "https://www.chollometro.com/ofertas/patinete-electrico-segway-ninebot-kickscooter-e2-pro-2130200",
-  "https://www.chollometro.com/ofertas/patinete-electrico-urbanglide-100-pro-2-2130199",
-  "https://www.chollometro.com/ofertas/cerave-gel-limpiador-espumoso-473-ml-2130198",
-  "https://www.chollometro.com/ofertas/3-x-pack-de-9-latas-de-330-ml-7-up-refresco-cero-de-lima-y-limon-sin-azucares-y-sin-calorias-2130197",
-  "https://www.chollometro.com/ofertas/pack-de-6-axe-desodorante-para-hombre-antitranspirante-dark-temptation-150ml-2130193",
-  "https://www.chollometro.com/ofertas/7-up-refresco-cero-de-lima-y-limon-sin-azucares-y-sin-calorias-bipack-dos-botellas-de-2-litros-4-litros-en-total-2130192",
   "https://www.chollometro.com/ofertas/braun-series-7-72-c7650cc-afeitadora-electrica-hombre-centro-smartcare-4-en-1-easyclick-oro-por-14998eur-en-amazon-2130191",
   "https://www.chollometro.com/ofertas/ai-game-maker-create-games-2130189",
   "https://www.chollometro.com/ofertas/prismaticos-alpen-chisos-10x42-ed-con-recubrimiento-pxa-42-mm-negro-2130188",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/x-2-heinz-salsa-curry-y-mango-225g-2130924",
   "https://www.chollometro.com/ofertas/wonder-boy-the-dragons-trap-steam-2130923",
   "https://www.hotukdeals.com/deals/ikea-nickgras-handmade-wool-rug-170x240cm-ps99-was-ps200-ps5-delivery-free-for-ikea-family-members-5074164",
-  "https://www.hotukdeals.com/deals/gfw-double-natural-hopsack-fabric-end-lift-ottoman-bed-with-bonnell-mattress-5074163"
+  "https://www.hotukdeals.com/deals/gfw-double-natural-hopsack-fabric-end-lift-ottoman-bed-with-bonnell-mattress-5074163",
+  "https://www.mydealz.de/deals/lattafa-asad-eau-de-parfum-100ml-2901783",
+  "https://www.mydealz.de/deals/fila-zack-retro-herren-hoodie-in-navy-mit-logo-print-grosse-s-l-2901782",
+  "https://www.mydealz.de/deals/chip-adventskalender-crashbots-action-arcade-spiel-mit-125-levels-pc-vollversion-drm-frei-ohne-registrierung-2901781",
+  "https://www.mydealz.de/deals/adidas-herren-d4t-power-essentials-workout-mesh-shorts-grosse-l-prime-2901779",
+  "https://www.dealabs.com/bons-plans/via-app-smartphone-699-redmi-note-17-5g-6256-go-120hz-batterie-7700mah-charge-45w-redmi-buds-6-play-blanc-via-50eur-dodr-3493046",
+  "https://www.dealabs.com/bons-plans/abonnes-canal-26-ans-abonnement-ugc-illimite-a-1195eurmois-engagement-6-mois-3493037",
+  "https://www.chollometro.com/ofertas/3x-dona-jimena-almendrados-crujientes-calidad-suprema-tipico-dulce-navideno-sabor-autentico-receta-artesanal-250g-2130934",
+  "https://www.chollometro.com/ofertas/vtech-vsmile-tv-new-generation-peppa-pig-consola-educativa-para-ninos-3-anos-aprende-a-contar-vocabulario-secuencias-numericas-2130933",
+  "https://www.chollometro.com/ofertas/cabecero-akari-con-2-mesitas-de-noche-y-4-cajones-conjunto-de-dormitorio-roble-canadian-y-gris-grafito-mesillas-con-almacenaje-2130931",
+  "https://www.chollometro.com/ofertas/monster-auriculares-bluetooth-ms-persona4-con-cancelacion-activa-de-ruido-70-horas-bluetooth-60-3-modos-de-musica-diseno-plegable-2130929",
+  "https://www.chollometro.com/ofertas/zapatillas-next-chunky-runner-marrones-para-hombre-2130926",
+  "https://www.chollometro.com/ofertas/tabasco-salsa-roja-sabor-suave-256-ml-cr-2130925",
+  "https://www.chollometro.com/ofertas/zapatillas-trail-running-nnormal-kjerag-v1-negro-vibram-megagrip-varias-tallas-2130922",
+  "https://www.hotukdeals.com/deals/pro-fitness-cable-crossover-5074166"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798234213.6058552,
-  "ebay": 1798234213.6058552
+  "ebay": 1798235237.6724539
  },
  "ebay_seen": {
   "187110721591": 139.1,
