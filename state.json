@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T18:12:03+00:00"
+   "checked": "2026-12-25T18:46:25+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T18:13:10+00:00"
+   "checked": "2026-12-25T18:45:39+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T18:12:31+00:00"
+   "checked": "2026-12-25T18:45:10+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T18:12:20+00:00"
+   "checked": "2026-12-25T18:45:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T18:13:47+00:00"
+   "checked": "2026-12-25T18:44:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T18:12:45+00:00"
+   "checked": "2026-12-25T18:46:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T18:12:56+00:00"
+   "checked": "2026-12-25T18:46:08+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/xmas-day-free-electricity-5058293",
-  "https://www.hotukdeals.com/deals/free-coffee-spar-christmas-day-5035081",
-  "https://www.hotukdeals.com/deals/boots-hot-water-bottle-cable-knit-cream-5073701",
-  "https://www.hotukdeals.com/deals/lugg-40cm-vacay-cabin-suitcase-abs-hard-shell-detachable-360-spin-wheels-5073700",
-  "https://www.hotukdeals.com/deals/ecoflow-stream-5kwh-expansion-battery-for-stream-5000-series-balcony-power-plant-with-code-sold-by-ecoflow-online-uk-mainalnd-5073699",
-  "https://www.mydealz.de/deals/philips-oneblade-360-face-elektrischer-rasierer-trimmer-2x-360-klingen-li-ion-akku-qp273430-prime-2901390",
   "https://www.preisjaeger.at/deals/artillery-pla-3d-drucker-filament-2-x-5kg-635eurkg-farb-bundles-in-zwei-verschiedenen-ausfuhrungen-374876",
   "https://www.dealabs.com/bons-plans/will-follow-the-light-dematerialise-xbox-series-xs-pc-3492698",
   "https://www.hotukdeals.com/deals/thermocafe-by-thermos-stainless-steel-flask-500ml9462931-5073708",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/montre-casio-g-shock-ga-2100-1a2er-resine-et-carbone-3492981",
   "https://www.chollometro.com/ofertas/melitta-one-cafetera-de-goteo-2130786",
   "https://www.chollometro.com/ofertas/taza-ceramica-3d-440-ml-en-caja-regalo-minecraft-2130784",
-  "https://www.hotukdeals.com/deals/citizen-eco-drive-military-black-fabric-strap-watch-at0205-01e-5074076"
+  "https://www.hotukdeals.com/deals/citizen-eco-drive-military-black-fabric-strap-watch-at0205-01e-5074076",
+  "https://www.dealabs.com/bons-plans/seche-linge-pompe-a-chaleur-bosch-wqg24502fr-serie-3492984",
+  "https://www.dealabs.com/bons-plans/eau-de-parfum-armaf-odyssey-mega-100-ml-3492983",
+  "https://www.dealabs.com/bons-plans/splitsecond-sur-xbox-one-series-xis-via-store-xbox-hongrie-ou-454eur-sur-le-store-fr-ou-682eur-sur-pc-steam-dematerialise-3492982",
+  "https://www.chollometro.com/ofertas/desigual-bolso-de-hombro-para-mujer-bandolera-obsidian-leiria-mini-shoulder-bag-middle-2130788",
+  "https://www.hotukdeals.com/deals/byoma-the-barrier-boosting-lab-kit-5074080",
+  "https://www.hotukdeals.com/deals/silentnight-airmax-mattress-topper-5cm-double-5074079"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798222302.827888,
-  "ebay": 1798223350.2284923
+  "geizhals": 1798224277.2744207,
+  "ebay": 1798224277.2744207
  },
  "ebay_seen": {
   "187110721591": 139.1,
