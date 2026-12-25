@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/roborock-qrevo-maxv-robotstofzuiger-dweilrobot-met-zelfreinigend-station-zwart-433697",
-  "https://www.hotukdeals.com/deals/lego-sweetheart-tweety-bird-5073570",
-  "https://www.hotukdeals.com/deals/samsung-qe65s90h-65-oled-glare-free-vision-ai-smart-tv-and-claim-10-cashback-free-5year-warranty-via-redemption-5073567",
   "https://www.dealabs.com/bons-plans/mylene-farmer-anamorphosee-vinyle-3492628",
   "https://www.chollometro.com/ofertas/sarten-tefal-ingenio-excellence-fusion-28-cm-compatible-mango-extraible-induccion-amazon-2130000",
   "https://www.chollometro.com/ofertas/calvin-klein-ls-ltwt-nylon-padded-hooded-puff-cazadora-acolchada-hombre-2129998",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/memoria-2130621",
   "https://www.chollometro.com/cupones/ikea-5eur-de-descuento-en-compras-superiores-a-60eur-web-y-app-2130620",
   "https://www.chollometro.com/ofertas/afeitadora-braun-series-9-pro-9410s-por-21425-eur-con-codigo-sale-en-notino-2130613",
-  "https://www.hotukdeals.com/deals/pc-memoria-free-to-keep-5073993"
+  "https://www.hotukdeals.com/deals/pc-memoria-free-to-keep-5073993",
+  "https://www.dealabs.com/bons-plans/barbie-playdoo-3492893",
+  "https://www.dealabs.com/bons-plans/jouet-pat-patrouille-marcus-3492892",
+  "https://nl.pepper.com/aanbiedingen/gratis-te-claimen-memoria-gogcom-433750"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798208447.9589112,
-  "ebay": 1798208447.9589112
+  "ebay": 1798209491.9380617
  },
  "ebay_seen": {
   "187110721591": 139.1,
