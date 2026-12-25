@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T14:21:29+00:00"
+   "checked": "2026-12-25T14:54:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T14:21:46+00:00"
+   "checked": "2026-12-25T14:55:04+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T14:22:05+00:00"
+   "checked": "2026-12-25T14:55:29+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T14:21:16+00:00"
+   "checked": "2026-12-25T14:55:18+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T14:22:51+00:00"
+   "checked": "2026-12-25T14:54:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T14:22:37+00:00"
+   "checked": "2026-12-25T14:53:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T14:21:01+00:00"
+   "checked": "2026-12-25T14:54:03+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/new-balance-1890-mens-trainers-black-sizes-8-105-wcode-5073577",
-  "https://www.hotukdeals.com/deals/new-balance-740-free-delivery-for-flx-members-5073576",
-  "https://www.hotukdeals.com/deals/armani-exchange-fall-winter-sale-40-off-eg-down-jacket-ps132-was-ps220-sweatshirt-ps90-was-ps150-5073575",
-  "https://www.hotukdeals.com/deals/victorinox-swiss-army-knife-swiss-champ-5073573",
   "https://www.mydealz.de/deals/razer-ornata-v3-tkl-low-profile-gaming-tastatur-qwertz-layout-8-zonen-rgb-beleuchtung-ohne-nummernblock-2901319",
   "https://www.mydealz.de/deals/ios-appstore-fractal-space-kostenlos-2901318",
   "https://www.mydealz.de/deals/oura-ring-5-black-size-6-2901317",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/audio-technica-ath-m20x-auriculares-de-estudio-dinamicos-cerrados-circumaurales-negros-2130388",
   "https://www.chollometro.com/ofertas/bidon-aluminio-seleccion-espanola-primaprix-2130625",
   "https://www.chollometro.com/ofertas/desigual-bolso-mujer-2130624",
-  "https://www.chollometro.com/ofertas/captain-tsubasa-2-world-fighters-ps5-2130609"
+  "https://www.chollometro.com/ofertas/captain-tsubasa-2-world-fighters-ps5-2130609",
+  "https://www.mydealz.de/deals/cozy-stickerville-de-brettspiel-zum-spiel-des-jahres-nominiert-amazones-2901621",
+  "https://www.chollometro.com/ofertas/monitor-benq-mobiuz-ex271-27-ips-fullhd-180hz-hdr400-freesync-con-altavoces-minimo-historico-2130628",
+  "https://www.hotukdeals.com/deals/amazon-basics-qi22-25w-2-in-1-foldable-magsafe-certified-wireless-charging-station-15m-dual-usb-c-cable-45w-adapter-black-5073996",
+  "https://www.hotukdeals.com/deals/amazon-basics-qi22-25w-certified-3-in-1-foldable-wireless-charging-station-45w-adapter-15m-dual-usb-c-cable-white-5073995"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798208447.9589112,
-  "ebay": 1798209491.9380617
+  "geizhals": 1798210414.4849427,
+  "ebay": 1798210414.4849427
  },
  "ebay_seen": {
   "187110721591": 139.1,
