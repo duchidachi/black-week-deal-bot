@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ps25-xbox-gift-card-5073218",
-  "https://www.hotukdeals.com/deals/lego-botanicals-sunflower-bouquet-11502-set-for-adults-artificial-flowers-wvoucher-5073217",
-  "https://www.hotukdeals.com/deals/haribo-supermix-assorted-sweets-drum-1kg-classic-fruit-foam-pick-mix-sharing-party-tub-5073216",
-  "https://www.hotukdeals.com/deals/google-pixel-watch-2-smartwatch-wi-fi-lte-41mm-various-refurbished-very-good-with-code-sold-by-red-rock-uk-ltd-5073215",
-  "https://www.mydealz.de/deals/italien-sudtirol-ab-2-nachten-fur-2-personen-im-myparadies-4-in-sulden-inkl-fruhstuck-spa-mit-skypool-dez-2026-bis-juli-2027-2895937",
   "https://www.mydealz.de/deals/odol-med3-zahnpasta-extreme-fresh-4x-75-ml-2901147",
   "https://www.mydealz.de/deals/mathmos-lavalampe-50-rabatt-auf-ersatz-flaschen-und-kerzen-mbw-79eur-2901146",
   "https://www.preisjaeger.at/deals/clair-obscur-expedition-2689-374865",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/claim-a-free-medium-pizza-coupon-today-christmas-day-to-redeem-in-january-for-both-new-existing-app-users-via-advent-calendar-5073711",
   "https://www.hotukdeals.com/deals/call-of-duty-black-ops-6-ps5-ps2499-clearance-collection-only-at-argos-5073710",
   "https://www.hotukdeals.com/deals/electric-cement-mixer-70-litre-220w-mortar-concrete-mixer-mixing-portable-230v-with-code-apex-brands-5073709",
-  "https://www.hotukdeals.com/deals/ps10-bonus-when-you-opt-in-and-spend-ps50-or-more-global-bonus-5073692"
+  "https://www.hotukdeals.com/deals/ps10-bonus-when-you-opt-in-and-spend-ps50-or-more-global-bonus-5073692",
+  "https://www.dealabs.com/bons-plans/chaussures-de-randonnee-merrell-bryce-radius-mid-gore-tex-impermeables-homme-et-femme-plusieurs-tailles-3492701",
+  "https://www.dealabs.com/bons-plans/application-chemist-by-thix-gratuite-sur-iphone-et-ipad-laboratoire-de-chimie-virtuel-dematerialise-3492700",
+  "https://www.hotukdeals.com/deals/michael-kors-sheila-backpack-ps7500-and-many-more-5073714",
+  "https://www.hotukdeals.com/deals/4x-fully-fitted-goodyear-eagle-f1-asymmetric-3-22545-r17-91w-ev-rp-tyres-with-code-5073713",
+  "https://www.hotukdeals.com/deals/pack-of-2-ninja-blast-cordless-portable-blender-open-box-bc151ukeugv-5073712"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798156676.070712,
-  "ebay": 1798157596.6418753
+  "geizhals": 1798158516.5964923,
+  "ebay": 1798158516.5964923
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2205,8 +2205,8 @@
   "https://www.mydealz.de/deals/london-england-harry-potter-studio-tour-inkl-1-nacht-im-hotel-inkl-fruhstuck-258eur-fur-2-personen-129eur-pp-gutschein-fur-2027-2871464"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1798158434.6003878,
+  "blocks": 2,
+  "pause_until": 1798165717.1758058,
   "blocked_since": 1798154834.6003897
  }
 }
