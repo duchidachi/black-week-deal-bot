@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/skechers-mens-go-walk-max-focalslip-on-trainers-black-various-sizes-available-5073222",
-  "https://www.hotukdeals.com/deals/homcom-16l-mini-1400w-countertop-oven-with-code-5073221",
-  "https://www.mydealz.de/deals/nur-heute-animod-adventskalender-premier-inn-multigutschein-1-nacht-fur-2-personen-inkl-fruhstuck-uber-70-hotels-69-eur-zusatznacht-2901150",
   "https://www.dealabs.com/bons-plans/sac-a-dos-nike-heritage-air-max-25-l-noir-3492412",
   "https://www.dealabs.com/bons-plans/bureau-electrique-assis-debout-joyfurnos-140-x-60-cm-4-prereglages-memoire-usb-c-marron-vintage-via-coupon-3492411",
   "https://www.dealabs.com/bons-plans/emmental-rape-500g-chene-dargent-30-sur-le-2eme-lidl-de-la-timone-13005-marseille-3492403",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/bargain-pair-worx-fit-batteries-5073724",
   "https://www.dealabs.com/bons-plans/einhell-perceuse-visseuse-a-percussion-te-cd-1840-li-i-64-2x20-ah-3492705",
   "https://www.dealabs.com/bons-plans/defense-zone-hd-1-et-2-gratuit-sur-android-dematerialise-play-store-3492704",
-  "https://www.hotukdeals.com/deals/fridgemaster-mc55265de-180cm-7030-fridge-freezer-white-e-rated-5073726"
+  "https://www.hotukdeals.com/deals/fridgemaster-mc55265de-180cm-7030-fridge-freezer-white-e-rated-5073726",
+  "https://www.mydealz.de/deals/penny-jacobs-auslese-kaffee-500g-1kg-998eur-gemahlen-verschiedene-sorten-2901397",
+  "https://www.hotukdeals.com/deals/samsung-50-4k-ultra-hd-smart-tv-2026-ue50u8000h-5073728",
+  "https://www.hotukdeals.com/deals/zara-xmas-sale-1800-5073727"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798158516.5964923,
-  "ebay": 1798159437.3513377
+  "geizhals": 1798160357.6665807,
+  "ebay": 1798160357.6665807
  },
  "ebay_seen": {
   "187110721591": 139.1,
