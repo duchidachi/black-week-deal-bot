@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T08:53:54+00:00"
+   "checked": "2026-12-25T09:26:37+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T08:54:58+00:00"
+   "checked": "2026-12-25T09:26:21+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T08:54:13+00:00"
+   "checked": "2026-12-25T09:27:06+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T08:53:29+00:00"
+   "checked": "2026-12-25T09:26:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T08:53:12+00:00"
+   "checked": "2026-12-25T09:26:07+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T08:53:39+00:00"
+   "checked": "2026-12-25T09:27:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T08:54:30+00:00"
+   "checked": "2026-12-25T09:25:56+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bizak-super-wubble-impacto-luminoso-cambia-de-color-cuando-choca-parece-una-burbuja-y-se-juega-como-una-pelota-gigante-2129698",
-  "https://www.dealabs.com/bons-plans/4-pyjamas-tailles-122-et-134-3492504",
-  "https://www.dealabs.com/bons-plans/maillot-france-rugby-120y-3492503",
-  "https://www.dealabs.com/bons-plans/veste-polaire-en-teddy-tailles-m-xxl-diverses-couleurs-3492502",
   "https://www.dealabs.com/bons-plans/3-maxi-rouleaux-essuie-tout-cuisine-sopalin-ultrabsorb-2-plis-130-feuilles-chacun-3492500",
   "https://www.chollometro.com/ofertas/proyector-laser-hisense-c3-trichroma-4k-2500-lumenes-ansi-hasta-300-dolby-vision-imax-enhanced-vidaa-u9-jbl-2x10-w-hdmi-21-2129711",
   "https://www.chollometro.com/ofertas/galletas-cuetara-krit-24-unidades-2129710",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/yaberauto-jump-starter-power-pack-7000a-with-obd2-scanner-5073853",
   "https://www.hotukdeals.com/deals/free-worldwide-live-webcams-cities-wildlife-beaches-airports-space-more-no-signup-ads-or-uk-tv-licence-required-5073852",
   "https://www.hotukdeals.com/deals/zara-winter-sale-online-6pm-christmas-day-25-dec-in-stores-26-dec-40-50-off-eg-blazer-ps2999-was-ps5999-trousers-ps1439-free-cc-5073851",
-  "https://www.hotukdeals.com/deals/fatal-frame-ii-nintendo-switch-2-game-5073850"
+  "https://www.hotukdeals.com/deals/fatal-frame-ii-nintendo-switch-2-game-5073850",
+  "https://www.mydealz.de/deals/only-sons-regular-fit-jeans-onsweft-reg-one-mbd-5094-tai-dnm-von-w3030-bis-3832-fur-1699eur-primeasos-2901492",
+  "https://www.dealabs.com/bons-plans/chargeur-ev-portable-vevor-16a-37kw-3492787",
+  "https://www.dealabs.com/bons-plans/baskets-nike-air-180-joker-tailles-du-38-au-405-3492786",
+  "https://www.hotukdeals.com/deals/obsession-2026-4k-uhd-prime-video-to-buy-5073854"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798188776.12715,
-  "ebay": 1798189823.0181808
+  "geizhals": 1798190745.7879348,
+  "ebay": 1798190745.7879348
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2206,7 +2206,8 @@
   "https://www.mydealz.de/deals/wera-05133164001-9509-hex-plus-multicolour-2-winkelschlusselsatz-metrisch-blacklaser-9-teilig-prime-2874886",
   "https://www.mydealz.de/deals/eisenbahnen-train-simulator-2876671",
   "https://www.mydealz.de/deals/hoka-mafate-speed-4-lite-vibram-megagrip-sohle-gr-36-bis-48-neukunden-fur-5199-2887241",
-  "https://www.mydealz.de/deals/cb10-extra-auf-den-sale-adidas-run-70s-20-adidas-response-2-adidas-terrex-anylander-mid-uvm-2898446"
+  "https://www.mydealz.de/deals/cb10-extra-auf-den-sale-adidas-run-70s-20-adidas-response-2-adidas-terrex-anylander-mid-uvm-2898446",
+  "https://www.mydealz.de/deals/dell-optiplex-7000-micro-mini-pc-intel-i5-12500t-16gb-ddr4-ram-2x-m2-ssd-slot-usb-c-refurbished-office-pc-diy-proxmox-server-2875384"
  ],
  "geizhals": {}
 }
