@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/journee-givree-vin-chaud-chocolat-chaud-et-beignets-offerts-chateaurenard-13-3492426",
   "https://www.dealabs.com/bons-plans/sejour-4-nuits-hammamet-hotel-houda-yasmine-4-2-ad-lastminutecom-vols-paris-1002-au-14022027-des-266-eurpers-hammam-3492422",
   "https://www.hotukdeals.com/deals/smooth-praline-belgian-chocolate-150g-5073248",
   "https://www.hotukdeals.com/deals/adidas-winter-sale-up-to-25-off-sale-egjapan-shoes-for-ps57-adizero-boston-13-for-ps70-plus-extra-115-off-with-giftcards-5073247",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/coolshopde-januar-sale-nintendo-switch-2901409",
   "https://www.mydealz.de/deals/bsnike-pegasus-premium-laufschuhe-sammeldeal-ab-5999eur-bis-80eur-flx-mitglied-asos-neukunde-8071eur-2901408",
   "https://www.hotukdeals.com/deals/casio-analog-g-100-series-mens-watch-mpn-g-100-1bvmur-free-cc-5073744",
-  "https://www.dealabs.com/bons-plans/sopalin-love-6-rouleaux-dessuie-tout-cuisine-2-plis-47-feuilles-par-rouleau-3492724"
+  "https://www.dealabs.com/bons-plans/sopalin-love-6-rouleaux-dessuie-tout-cuisine-2-plis-47-feuilles-par-rouleau-3492724",
+  "https://www.dealabs.com/bons-plans/star-wars-battlefront-classic-collection-sur-pc-steam-3492725"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798167730.761893,
-  "ebay": 1798167730.761893
+  "ebay": 1798168648.5750241
  },
  "ebay_seen": {
   "187110721591": 139.1,
