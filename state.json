@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T21:30:29+00:00"
+   "checked": "2026-12-25T22:03:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T21:31:07+00:00"
+   "checked": "2026-12-25T22:03:34+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T21:31:31+00:00"
+   "checked": "2026-12-25T22:04:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T21:30:55+00:00"
+   "checked": "2026-12-25T22:04:21+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T21:31:19+00:00"
+   "checked": "2026-12-25T22:03:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T21:31:55+00:00"
+   "checked": "2026-12-25T22:02:59+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T21:31:44+00:00"
+   "checked": "2026-12-25T22:03:11+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/kingdom-come-deliverance-ii-pc-steam-voor-eur1799-433723",
-  "https://nl.pepper.com/aanbiedingen/total-war-warhammer-iii-pc-steam-voor-eur599-433722",
-  "https://www.hotukdeals.com/deals/red-dead-redemption-nintendo-switch-switch-2-free-upgrade-to-4k-60fps-5073803",
-  "https://www.chollometro.com/ofertas/balon-de-juguete-textil-suave-para-bebes-multicolor-11-cm-2130272",
-  "https://www.chollometro.com/ofertas/oppo-reno-16-fs-5g-657-512gb-ram-8-gb-negro-2130273",
-  "https://www.chollometro.com/ofertas/cepillo-de-dientes-electrico-philips-sonicare-diamondclean-9900-prestige-hx981592-negro-cuarzo-2130271",
-  "https://www.chollometro.com/ofertas/4-botellas-senorio-de-sarria-reserva-especial-2019-10eur-descuento-en-primera-compra-2130270",
-  "https://www.chollometro.com/ofertas/starbites-deluxe-edition-nintendo-switch-2130269",
-  "https://www.chollometro.com/ofertas/funda-folio-targus-click-in-oro-rosa-ipad-10a-gen-68-minimo-historico-en-pccomponentes-2130267",
-  "https://www.chollometro.com/ofertas/camiseta-de-punto-gofrado-calvin-klein-negra-con-logo-en-el-pecho-para-hombre-2130266",
-  "https://www.chollometro.com/ofertas/polo-izas-chase-hombre-naranja-o-gris-talla-s-75-en-el-corte-ingles-2130265",
   "https://www.chollometro.com/ofertas/50-capsulas-dobles-lor-barista-ristretto-intensidad-11-2130263",
   "https://www.chollometro.com/ofertas/playmobil-junior-accion-de-superheroes-72085-2130261",
   "https://www.chollometro.com/ofertas/olay-regenerist-crema-facial-de-noche-50-ml-2130260",
@@ -1558,7 +1547,18 @@
   "https://www.mydealz.de/deals/kratzbaum-karlie-banana-leaf-iii-l-103-cm-b-58-cm-h-158-cm-beige-2901784",
   "https://www.dealabs.com/bons-plans/manette-sans-fil-pour-nintendo-switch-2-switch-noire-3493048",
   "https://www.chollometro.com/ofertas/chaqueta-moto-ixs-2130936",
-  "https://www.hotukdeals.com/deals/life-is-strange-collection-ps5-5074169"
+  "https://www.hotukdeals.com/deals/life-is-strange-collection-ps5-5074169",
+  "https://www.mydealz.de/deals/humble-bundle-winter-indie-horrors-6-steam-spiele-fur-1100-eur-u-a-gylt-bad-cheese-loretta-2901785",
+  "https://www.mydealz.de/deals/gog-dragon-age-origins-ultimate-edition-pc-drm-frei-fur-549-eur-2888568",
+  "https://www.dealabs.com/bons-plans/redmi-watch-6-nfc-promotion-continue-3493045",
+  "https://www.chollometro.com/ofertas/mini-proyector-portatil-akiyo-o1-con-wifi-bluetooth-hdmi-y-resolucion-hd-720p-2130941",
+  "https://www.chollometro.com/ofertas/sudadera-con-capucha-y-cremallera-nike-tech-boreas-marron-para-hombre-2130939",
+  "https://www.chollometro.com/ofertas/2x-marques-de-riscal-sauvignon-blanc-vino-blanco-sauvignon-blanc-denominacion-de-origen-rueda-variedad-100-sauvignon-804eur-unidad-2130938",
+  "https://www.chollometro.com/ofertas/ugreen-revodok-pro-1061-hub-usb-c-6-en-1-con-hdmi-4k-ethernet-gigabit-y-carga-de-100-w-2130937",
+  "https://nl.pepper.com/aanbiedingen/gratis-hallmark-foto-kaart-433768",
+  "https://www.hotukdeals.com/deals/ratchet-clank-rift-apart-pc-key-5074172",
+  "https://www.hotukdeals.com/deals/g-shock-ga-2100k-1aer-smoked-light-black-dial-grey-resin-strap-watch-free-cc-5074171",
+  "https://www.hotukdeals.com/deals/marvels-spider-man-2-deluxe-edition-ps2799-pc-europe-uk-key-5074170"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798234213.6058552,
-  "ebay": 1798235237.6724539
+  "geizhals": 1798236159.4556596,
+  "ebay": 1798236159.4556596
  },
  "ebay_seen": {
   "187110721591": 139.1,
