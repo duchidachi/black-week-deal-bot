@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lenovo-cb-moto-g77-pantone-shaded-spruce-8-gb-512-gb-2901158",
   "https://www.mydealz.de/deals/cas-savings-37-fg-2-jahre-ab-30k-200eur-weihnachtsbonus-2901157",
   "https://www.dealabs.com/bons-plans/a-venir-70-cagnottes-sur-les-produits-sun-des-15eur-dachat-jusqua-35eur-sur-carte-waaoh-auchan-3492431",
   "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-3492428",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/nintendo-eshop-agent-a-ratsel-in-verkleidung-fur-nintendo-switch-metacritic-79-75-jpn-058eur-swe-089eur-kostenlose-demo-2901411",
   "https://www.hotukdeals.com/deals/old-spice-captain-3-piece-travel-set-deodorant-stick-spray-shower-gel-5073745",
   "https://www.hotukdeals.com/deals/ea-sports-fc-27-standard-edition-nintendo-switch-cartridge-5073746",
-  "https://www.mydealz.de/deals/minisforum-minisforumpceu-m2-air-304-barebone-intel-core-3-304-1p4lpe5t-dual-25g-usb4-usb-c-pd-2901412"
+  "https://www.mydealz.de/deals/minisforum-minisforumpceu-m2-air-304-barebone-intel-core-3-304-1p4lpe5t-dual-25g-usb4-usb-c-pd-2901412",
+  "https://www.mydealz.de/deals/wreckfest-drive-hard-die-last-ps5-playstation-disc-usk-6-thq-nordic-at-prime-2901413"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798171407.3229253,
-  "ebay": 1798171407.3229253
+  "ebay": 1798172328.7084017
  },
  "ebay_seen": {
   "187110721591": 139.1,
