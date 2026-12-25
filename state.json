@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/henry-westons-vintage-glass-bottles-82-abv-12-x-500ml-multipack-refreshing-medium-dry-sparkling-cider-5073265",
-  "https://www.hotukdeals.com/deals/lego-77259-audi-revolut-f1-team-r26-race-car-5073264",
-  "https://www.mydealz.de/deals/ios-photowoven-fotogallerie-fur-nas-und-cloudspeicher-wie-koofr-kostenlos-statt-999-2901173",
   "https://www.mydealz.de/deals/asus-rog-strix-xg27aqdmes-gaming-monitor-265-qd-oled-25601440-240-hz-003-ms-gtg-99-dci-p3-hdr10-galaxus-2901172",
   "https://www.mydealz.de/deals/blumenzwiebeln-stark-reduziert-50-cent-2901166",
   "https://www.mydealz.de/deals/50-auf-alle-weihnachtsartikel-auch-kustliche-tannenbaume-2901167",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/mammut-ducan-hardshell-hooded-jacket-men-wassersaule-20000-mm-m-l-xl-2901426",
   "https://www.mydealz.de/deals/gratis-bocholt-kostenloser-yoga-tag-mit-kakaozeremonie-familienyoga-poweryoga-und-moonyoga-am-23012027-2901425",
   "https://www.dealabs.com/bons-plans/rulebound-gratuit-sur-pc-dematerialise-3492738",
-  "https://www.hotukdeals.com/deals/sainsburys-fresh-stonebaked-pizzas-9-varieties-265g-315g-nectar-price-5073762"
+  "https://www.hotukdeals.com/deals/sainsburys-fresh-stonebaked-pizzas-9-varieties-265g-315g-nectar-price-5073762",
+  "https://www.dealabs.com/bons-plans/trine-enchanted-edition-sur-nintendo-switch-dematerialise-3492741",
+  "https://www.dealabs.com/bons-plans/lidl-10-de-remise-des-50eur-dachat-sur-tout-le-site-de-10h-a-15h-3492740",
+  "https://www.hotukdeals.com/deals/ben-jerrys-sundae-5-varieties-nectar-price-5073763"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798178911.4546232,
-  "ebay": 1798178911.4546232
+  "ebay": 1798179960.843338
  },
  "ebay_seen": {
   "187110721591": 139.1,
