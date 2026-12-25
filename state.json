@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T17:07:09+00:00"
+   "checked": "2026-12-25T17:40:17+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T17:06:38+00:00"
+   "checked": "2026-12-25T17:39:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T17:07:30+00:00"
+   "checked": "2026-12-25T17:39:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T17:07:42+00:00"
+   "checked": "2026-12-25T17:40:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T17:06:57+00:00"
+   "checked": "2026-12-25T17:38:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T17:05:46+00:00"
+   "checked": "2026-12-25T17:40:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T17:06:21+00:00"
+   "checked": "2026-12-25T17:40:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/bs-resterampe-nike-air-force-1-07-sammeldeal-4899eur-7199eur-2888073",
-  "https://www.mydealz.de/deals/bs-20-rabatt-auch-auf-stanley-1913-zb-isolierte-trinkflasche-118l-quencher-h2o-flowstate-tumbler-in-4-farben-fur-je-2399eur-2893227",
-  "https://www.mydealz.de/deals/life-of-the-amazonia-mini-erweiterung-de-brettspiel-bundle-von-strohmann-games-bgg-81-milan-spiele-2901379",
-  "https://www.mydealz.de/deals/bunde-lwl-museum-fur-erdgeschichte-gratis-statt-8-eur-am-29-3012-fossilien-sonderausstellung-alleskonner-wald-2901378",
-  "https://www.dealabs.com/bons-plans/manteaux-temps-froid-quicksilver-beige-3492681",
-  "https://www.chollometro.com/ofertas/spatial-soma-cube-juego-de-142-cubos-tematicos-para-ninos-a-partir-de-5-anos-2130107",
-  "https://www.chollometro.com/ofertas/tv-tcl-75q7d-pro-75-pulgadas-sqd-mini-led-4k-hdr10-smart-tv-2000-nits-dolby-vision-iq-atmos-sonido-onkyo-21-144hz-vrr-2130103",
-  "https://www.chollometro.com/ofertas/star-wars-the-black-series-maul-shadow-lord-rook-kast-15-cm-2130105",
-  "https://www.hotukdeals.com/deals/moet-chandon-brut-imperial-champagne-gift-box-75cl-collect-voucher-ps3190-max-ss-5073668",
-  "https://www.mydealz.de/deals/wellensteyn-beatbox-beat-666-herren-daunenjacke-gr-l-xxl-bestsecret-2901380",
   "https://www.dealabs.com/bons-plans/precommande-double-vinyle-dore-joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-3492683",
   "https://www.dealabs.com/bons-plans/casque-sans-fil-sony-wh-1000xm5-etui-de-voyage-rigide-reduction-active-du-bruit-3492684",
   "https://www.dealabs.com/bons-plans/montre-casio-ae-1500wh-8bvef-digitale-quartz-3492682",
@@ -1558,7 +1548,17 @@
   "https://www.hotukdeals.com/deals/sainsburys-british-pork-cocktail-sausages-taste-the-difference-x18-270g-nectar-price-5074054",
   "https://www.hotukdeals.com/deals/adidas-hoops-shoes-royal-blue-royal-blue-cloud-white-size-4-5074053",
   "https://www.hotukdeals.com/deals/pack-of-10-christmas-bath-buddies-set-of-5-bath-finger-puppets-free-cc-only-5074052",
-  "https://www.hotukdeals.com/deals/citizen-tsuyosa-red-dial-automatic-watch-5074051"
+  "https://www.hotukdeals.com/deals/citizen-tsuyosa-red-dial-automatic-watch-5074051",
+  "https://www.mydealz.de/deals/google-pixel-11-pro-inkl-google-fitbit-abzuglich-150eur-ankauf-2901694",
+  "https://www.mydealz.de/deals/microsft-365-family-2901693",
+  "https://www.preisjaeger.at/deals/last-minute-weihnachtsgeschenk-travelcircus-100eur-gutschein-um-nur-50eur-374830",
+  "https://www.dealabs.com/bons-plans/oneblade-360visage-qp273431-3492966",
+  "https://www.dealabs.com/bons-plans/skechers-chaussures-a-enfiler-le-coussin-de-talon-maintient-votre-pied-en-securite-semelle-interieure-en-mousse-a-memoire-de-forme-3492965",
+  "https://www.dealabs.com/bons-plans/007-first-light-dematerialise-pcps5-xbox-3492964",
+  "https://www.chollometro.com/ofertas/reloj-armani-exchange-2130737",
+  "https://www.hotukdeals.com/deals/sainsburys-butchers-choice-british-pork-british-bacon-pigs-in-blankets-x12-260g-nectar-price-5074057",
+  "https://www.hotukdeals.com/deals/sainsburys-butchers-choice-british-pork-sausagemeat-400g-nectar-price-5074056",
+  "https://www.hotukdeals.com/deals/adidas-hoops-shoes-cloud-white-core-black-bright-red-size-5-various-sizes-similar-prices-5074055"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798218331.367382,
-  "ebay": 1798219387.5853343
+  "geizhals": 1798220313.0622447,
+  "ebay": 1798220313.0622447
  },
  "ebay_seen": {
   "187110721591": 139.1,
