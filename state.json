@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T20:57:28+00:00"
+   "checked": "2026-12-25T21:30:29+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T20:58:21+00:00"
+   "checked": "2026-12-25T21:31:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T20:57:08+00:00"
+   "checked": "2026-12-25T21:31:31+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T20:58:04+00:00"
+   "checked": "2026-12-25T21:30:55+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T20:57:48+00:00"
+   "checked": "2026-12-25T21:31:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T20:58:49+00:00"
+   "checked": "2026-12-25T21:31:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T20:58:33+00:00"
+   "checked": "2026-12-25T21:31:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/la-espada-magica-dvd-2130160",
-  "https://www.chollometro.com/ofertas/el-mejor-verano-de-mi-vida-dvd-2130159",
-  "https://www.chollometro.com/ofertas/adaptador-de-corriente-belkin-connect-usb-c-gan-de-100-w-negro-2130158",
-  "https://www.chollometro.com/ofertas/nivea-men-protect-care-desodorante-enrollable-sin-aluminio-50-ml-2130156",
-  "https://www.chollometro.com/ofertas/poker-para-dummies-dvd-2130155",
-  "https://www.chollometro.com/ofertas/hummel-hombre-hmlcore-xk-poly-pantalones-cortos-2130152",
-  "https://www.chollometro.com/ofertas/peluche-nici-glubschis-hobson-mono-15-cm-2130151",
   "https://www.chollometro.com/ofertas/corsair-k70-core-tkl-wireless-rgb-mlx-red-teclado-mecanico-para-juegos-2130149",
   "https://www.chollometro.com/ofertas/adidas-zapatillas-de-senderismo-terrex-ax4-mujer-tallas-36-a-42-2130147",
   "https://www.chollometro.com/ofertas/3-meses-game-pass-ultimate-2130146",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/mad-max-pc-key-5074157",
   "https://www.hotukdeals.com/deals/titan-tti1257com-18v-2-x-20ah-li-ion-txp-cordless-combi-drill-5074156",
   "https://www.dealabs.com/bons-plans/oreiller-cervical-2-hauteurs-1013-cm-3493040",
-  "https://www.chollometro.com/ofertas/gorra-dc-shoes-dc-cap-star-vintage-strapback-para-hombre-2130915"
+  "https://www.chollometro.com/ofertas/gorra-dc-shoes-dc-cap-star-vintage-strapback-para-hombre-2130915",
+  "https://www.dealabs.com/bons-plans/selection-de-produits-philips-en-promotion-via-code-gift20-ex-brosse-a-dents-electrique-sonicare-diamondclean-smart-9400-3493042",
+  "https://www.chollometro.com/ofertas/jack-jones-jprblaparker-detail-ls-shirt-noos-hombre-pack-de-1-2130921",
+  "https://www.chollometro.com/ofertas/shiseido-eudermine-activating-essence-145-ml-2130920",
+  "https://www.chollometro.com/ofertas/robot-aspirador-severin-rb-7025-2130919",
+  "https://www.chollometro.com/ofertas/jupesa-lata-3-balsamos-labiales-yummy-2130917",
+  "https://www.chollometro.com/ofertas/columpio-nido-relaxdays-redondo-azul-o-80-cm-hasta-100-kg-agarres-acolchados-y-altura-ajustable-2130916",
+  "https://www.hotukdeals.com/deals/pc-the-seven-enchantments-free-to-keep-epic-games-5074158"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798232209.7266417,
-  "ebay": 1798233277.0163946
+  "geizhals": 1798234213.6058552,
+  "ebay": 1798234213.6058552
  },
  "ebay_seen": {
   "187110721591": 139.1,
