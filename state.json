@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/neo-geo-aes-konsole-schwarz-inkl-arcade-stick-plaion-vorbestellung-erscheint-16092027-2901445",
-  "https://www.preisjaeger.at/deals/silit-alicante-kochtopfset-6-teilig-edelstahl-glasdeckel-silitherm-allherdboden-induktionsgeeignet-spulmaschinenfest-374414",
-  "https://www.preisjaeger.at/deals/philips-sonicare-advanced-clean-hx379211-schallzahnburste-schwarz-5-putzprogramme-display-drucksensor-31000-bewegungenmin-374880",
-  "https://www.dealabs.com/bons-plans/peluche-pokemon-noctali-multicouleur-selection-de-magasins-3492749",
-  "https://www.hotukdeals.com/deals/sterling-safecan-heinz-spaghetti-diversion-safe-can-hidden-storage-stash-can-for-cash-keys-valuables-5073789",
   "https://www.hotukdeals.com/deals/resident-evil-requiem-nintendo-switch-2-5073788",
   "https://www.hotukdeals.com/deals/star-wars-outlaws-gold-edition-nintendo-switch-2-or-cronos-the-new-dawn-nintendo-switch-2-pegi-12-16-5073787",
   "https://www.hotukdeals.com/deals/little-tikes-tobi-robot-smartwatch-for-kids-with-digital-camera-video-games-activities-5073786",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/powerbank-cellularline-10000mah-con-pantalla-lcd-3-puertos-y-salida-18w-2130885",
   "https://www.chollometro.com/ofertas/nike-zapatillas-de-correr-star-runner-5-para-ninos-2130884",
   "https://www.chollometro.com/ofertas/botines-con-cordones-next-marron-chocolate-para-mujer-2130882",
-  "https://www.hotukdeals.com/deals/john-lewis-winter-sale-now-live-up-to-62-off-examples-free-delivery-over-ps50-5074142"
+  "https://www.hotukdeals.com/deals/john-lewis-winter-sale-now-live-up-to-62-off-examples-free-delivery-over-ps50-5074142",
+  "https://www.mydealz.de/deals/adidas-womens-vl-court-bold-schuh-farbenfroh-bequem-und-nachhaltig-adidas-jq5643-plateau-sneaker-fu-damen-in-38-12-2901749",
+  "https://www.preisjaeger.at/deals/canon-eos-r8-body-vollformat-systemkamera-fur-97900-eur-bei-kamera-express-374900",
+  "https://www.dealabs.com/bons-plans/seances-de-cinema-screen-x-a-8eur-et-4dximax-a-10eur-3493026",
+  "https://www.chollometro.com/ofertas/topi-games-lucky-saloon-juego-de-mesa-a-partir-de-10-anos-2130889",
+  "https://www.hotukdeals.com/deals/lakeland-sale-now-live-up-to-67-off-examples-free-delivery-over-ps60-5074143"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798230220.2154982,
-  "ebay": 1798230220.2154982
+  "ebay": 1798231283.8942325
  },
  "ebay_seen": {
   "187110721591": 139.1,
