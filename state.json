@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T16:34:39+00:00"
+   "checked": "2026-12-25T17:07:09+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T16:34:02+00:00"
+   "checked": "2026-12-25T17:06:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T16:33:30+00:00"
+   "checked": "2026-12-25T17:07:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T16:33:11+00:00"
+   "checked": "2026-12-25T17:07:42+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T16:32:38+00:00"
+   "checked": "2026-12-25T17:06:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T16:32:50+00:00"
+   "checked": "2026-12-25T17:05:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T16:34:23+00:00"
+   "checked": "2026-12-25T17:06:21+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mallorca-kostenlose-nachtfahrten-mit-der-historischen-strassenbahn-in-soller-an-silvester-2901366",
-  "https://www.mydealz.de/deals/melitta-bellacrema-intenso-kaffeebohnen-starke-45-1kg-spar-abo-prime-2900634",
-  "https://www.dealabs.com/bons-plans/vol-allerretour-paris-charles-de-gaulle-cdg-bangkok-bkk-thailande-du-3-au-17-mai-2027-condor-1-escale-economy-zero-3492671",
-  "https://www.chollometro.com/ofertas/expediente-warren-el-ultimo-rito-en-4k-uhd-blu-ray-2130057",
-  "https://www.chollometro.com/ofertas/luz-nocturna-infantil-2000mah-silicona-8-colores-regulable-temporizador-2130055",
-  "https://www.chollometro.com/ofertas/enchufe-inteligente-hama-matter-3680-w-con-control-por-app-y-voz-2130054",
-  "https://www.hotukdeals.com/deals/free-bus-travel-on-christmas-day-liverpool-merseyside-both-mersey-tunnels-toll-free-xmas-eve-10pm-to-boxing-day-6am-merseytravel-5067526",
-  "https://www.mydealz.de/deals/freundin-jahresabo-rechnerisch-gratis-2901365",
-  "https://www.hotukdeals.com/deals/zool-redimensioned-ps4-5073652",
-  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-5-pieces-tefal-ingenio-emotion-acier-inoxydable-poignee-amovible-couvercle-hermetique-3492674",
-  "https://www.dealabs.com/bons-plans/tetes-de-remplacement-philips-head-shaver-pro-3492673",
-  "https://www.hotukdeals.com/deals/middle-earth-the-shadow-bundle-pc-key-5073653",
   "https://www.mydealz.de/deals/london-england-harry-potter-studio-tour-inkl-1-nacht-im-hotel-inkl-fruhstuck-258eur-fur-2-personen-129eur-pp-gutschein-fur-2027-2871464",
   "https://www.mydealz.de/deals/lokal-hildesheim-kostenlos-busfahren-an-allen-samstagen-auch-im-gesamten-jahr-2027-2901369",
   "https://www.mydealz.de/deals/heute-schon-am-dezemer-2027-denken-metabo-fahrrad-adventdkalender-2901368",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/honor-magicbook-16-2026-version-5074040",
   "https://www.hotukdeals.com/deals/songmics-ottoman-storage-boxes-set-of-2-foldable-22-l-pouffe-stool-light-grey-set-of-2-30-x-30-x-30-cm-5074038",
   "https://www.hotukdeals.com/deals/carrera-valour-mens-mountain-bike-grey-xssml-5074037",
-  "https://www.hotukdeals.com/deals/hoka-clifton-8-mens-running-trainers-blue-sizes-75-9-only-free-cc-5074036"
+  "https://www.hotukdeals.com/deals/hoka-clifton-8-mens-running-trainers-blue-sizes-75-9-only-free-cc-5074036",
+  "https://www.mydealz.de/deals/nero-platinum-suite-2027-winter-bundle-jahreslizenz-2995-eur-unbegrenzt-8295-eur-inkl-audials-one-5-weitere-apps-64-gb-usb-stick-30-2901673",
+  "https://www.mydealz.de/deals/schmidt-spiele-mensch-argere-dich-nicht-metalldose-499eur-noris-spieleklassiker-4-er-reihe-fur-299eur-spar-abo-284eur-prime-51204-2901672",
+  "https://www.dealabs.com/bons-plans/set-de-6-couteaux-victorinox-3492946",
+  "https://www.dealabs.com/bons-plans/entree-en-salle-descalade-materiel-inclus-du-4-au-10-janvier-dans-26-salles-climb-up-ex-paris-porte-ditalie-75-3492944",
+  "https://www.chollometro.com/ofertas/paw-patrol-pat-patrulla-canina-vehiculo-figura-de-ruben-fire-rescue-mission-bomberos-figura-coleccionable-2130710",
+  "https://www.chollometro.com/ofertas/karactermania-barrio-sesamo-abby-cadabby-face-mochila-preescolar-joy-rosa-22-x-27-cm-capacidad-5-l-imagenes-2130709",
+  "https://www.chollometro.com/ofertas/swisse-ultivit-multivitaminico-mujer-con-vitamina-c-d-a-y-zinc-para-el-sistema-inmunitario-2130708",
+  "https://www.chollometro.com/ofertas/milan-vuelos-directos-desde-madrid-3-noches-hotel-4-con-desayuno-por-120-eurpersona-en-enero-2130707",
+  "https://www.chollometro.com/ofertas/arrma-17-introction-6s-blx-v2-all-road-rc-camion-rtr-transmisor-y-receptor-incluidos-2130706",
+  "https://www.chollometro.com/ofertas/planta-artificial-tipo-cactus-day-useful-everyday-con-maceta-de-plastico-15-19-cm-varios-tipos-varios-precios-en-caja-de-descripcion-2130705",
+  "https://www.hotukdeals.com/deals/x3-dr-beckmann-travel-wash-clean-laundry-on-the-go-100ml-ps212-max-ss-or-ps189-wvoucher-extra-10-off-ss-5074043",
+  "https://www.hotukdeals.com/vouchers/boxing-day-sale-codes-december-2026-selected-items-5071763"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798216339.7675529,
-  "ebay": 1798217405.4564993
+  "geizhals": 1798218331.367382,
+  "ebay": 1798218331.367382
  },
  "ebay_seen": {
   "187110721591": 139.1,
