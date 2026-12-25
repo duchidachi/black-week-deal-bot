@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/7up-zero-pink-lemonade-2l-bottle-50p-at-asda-washington-5073351",
-  "https://www.hotukdeals.com/deals/sonos-era-300-pair-5073350",
-  "https://www.mydealz.de/deals/voelknerde-fanttik-slim-v8-classic-akku-handstaubsauger-19000-pa-45-aw-2901224",
-  "https://www.mydealz.de/deals/apple-imac-m6-grun-mh084da-2901223",
-  "https://www.mydealz.de/deals/piko-71171-spur-h0-elektrolokomotive-br-151-der-db-ag-epoche-v-mit-sound-dc-2901222",
   "https://www.mydealz.de/deals/hyperx-pulsefire-haste-3-pro-wireless-gaming-maus-42000-dpi-8k-polling-47-g-carbon-dual-wireless-schwarz-2901221",
   "https://www.dealabs.com/bons-plans/habitants-spectacle-eric-antoine-gratuit-galette-des-rois-offerte-nogent-sur-marne-94-3492477",
   "https://www.dealabs.com/bons-plans/gourde-isotherme-1l-en-acier-inoxydable-kollykolla-3492476",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/vouchers/save-15-on-selected-intel-chromebook-plus-wcode-5073813",
   "https://www.hotukdeals.com/deals/lancome-beauty-box-holiday-limited-edition-wcode-5073812",
   "https://www.hotukdeals.com/deals/oppo-find-x10-256gb-5g-smartphone-with-coupon-ps100-extra-trade-in-ps56415-with-trade-5073811",
-  "https://www.hotukdeals.com/deals/pack-of-36-snapper-plastic-pegs-5073810"
+  "https://www.hotukdeals.com/deals/pack-of-36-snapper-plastic-pegs-5073810",
+  "https://www.mydealz.de/deals/elgato-stream-deck-xl-erweiterter-studio-controller-32-tasten-eigene-icon-packs-macpc-2901470",
+  "https://www.mydealz.de/deals/wien-4-tage-clarion-vienna-south-4-inkl-flug-fruhstuck-ab-259-eur-pp-518-eur-fur-2-januar-ab-dusseldorfhamburgkolnstuttgart-2901469",
+  "https://www.hotukdeals.com/deals/ipad-air-2025-5073821",
+  "https://www.hotukdeals.com/deals/lg-xboom-360-xo2-portable-bluetooth-multi-directional-speaker-15h-battery-life-ip55-waterproof-biege-5073820",
+  "https://www.hotukdeals.com/deals/minecraft-java-bedrock-edition-pc-windows-5073819"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798186812.719809,
-  "ebay": 1798186812.719809
+  "ebay": 1798187853.9382236
  },
  "ebay_seen": {
   "187110721591": 139.1,
