@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/asus-prime-b760m-k-placa-base-micro-atx-socket-intel-1700-2129563",
   "https://www.hotukdeals.com/deals/aberfeldy-21-yr-old-argentinian-malbec-cask-single-malt-whisky-70cl-46-5073263",
   "https://www.hotukdeals.com/deals/mr-kipling-frosty-fancies-8-pack-5073262",
   "https://www.hotukdeals.com/deals/belmont-shortbread-selection-380g-5073261",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/resident-evil-requiem-ps5-5073755",
   "https://www.preisjaeger.at/deals/salzburg-stylisches-hotel-inkl-fruhstuck-parkplatz-fur-nur-89-eur-zu-zweit-374878",
   "https://www.hotukdeals.com/deals/kids-superhero-pjs-with-cape-and-mask-5-12-years-5073756",
-  "https://www.preisjaeger.at/deals/steam-echtzeitstrategie-klassiker-command-conquer-remastered-collection-pc-inkl-alarmstufe-rot-3-add-ons-374901"
+  "https://www.preisjaeger.at/deals/steam-echtzeitstrategie-klassiker-command-conquer-remastered-collection-pc-inkl-alarmstufe-rot-3-add-ons-374901",
+  "https://www.hotukdeals.com/deals/blancpain-villeret-quantieme-complet-mens-watch-6664-3642-55b-5073757"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798176945.9934402,
-  "ebay": 1798176945.9934402
+  "ebay": 1798177989.7467103
  },
  "ebay_seen": {
   "187110721591": 139.1,
