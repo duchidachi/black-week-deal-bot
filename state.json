@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-24T22:54:51+00:00"
+   "checked": "2026-12-25T05:36:42+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-24T22:55:47+00:00"
+   "checked": "2026-12-25T05:36:26+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-24T22:54:21+00:00"
+   "checked": "2026-12-25T05:36:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-24T22:55:33+00:00"
+   "checked": "2026-12-25T05:37:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T02:31:31+00:00"
+   "checked": "2026-12-25T05:37:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-24T22:55:05+00:00"
+   "checked": "2026-12-25T05:37:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-24T22:55:21+00:00"
+   "checked": "2026-12-25T05:37:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/salzburg-stylisches-hotel-inkl-fruhstuck-parkplatz-fur-nur-89-eur-zu-zweit-374878",
-  "https://www.dealabs.com/bons-plans/clash-of-clans-heros-controlable-dematerialiser-evenement-special-noel-2026-3492433",
   "https://www.chollometro.com/ofertas/alpha-industries-basic-polo-sl-camiseta-polo-hombre-tambien-en-blanco-y-en-azul-2129566",
   "https://www.chollometro.com/ofertas/juguete-volador-ball-lite-mini-dron-con-control-de-movimiento-de-ia-y-giro-de-360-dron-recargable-para-ninos-y-adultos-2129565",
   "https://www.chollometro.com/ofertas/bianchi-cuadro-de-carretera-specialissima-rc-disc-2024-carbono-tallas-47-57-y-59-2129564",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/mortal-kombat-1-standard-edition-ps5-playstation-warner-brothers-digital-ps-erforderlich-usk-18-at-ps-store-2873316",
   "https://www.mydealz.de/deals/valheim-ps5-playstation-coffee-stain-publ-usk-16-digital-fantasy-at-ps-store-2865673",
   "https://www.dealabs.com/bons-plans/baskets-nike-air-max-sunder-gore-tex-noir-3492734",
-  "https://www.hotukdeals.com/deals/kids-padded-water-resistant-cagoule-coat-sizes-4-10-years-5073754"
+  "https://www.hotukdeals.com/deals/kids-padded-water-resistant-cagoule-coat-sizes-4-10-years-5073754",
+  "https://www.dealabs.com/bons-plans/bundle-standard-dji-osmo-360-camera-sport-360-3492736",
+  "https://www.hotukdeals.com/deals/resident-evil-requiem-ps5-5073755"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798175098.192419,
-  "ebay": 1798176022.5512912
+  "geizhals": 1798176945.9934402,
+  "ebay": 1798176945.9934402
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2205,9 +2205,5 @@
   "https://www.mydealz.de/deals/london-england-harry-potter-studio-tour-inkl-1-nacht-im-hotel-inkl-fruhstuck-258eur-fur-2-personen-129eur-pp-gutschein-fur-2027-2871464",
   "https://www.mydealz.de/deals/wera-05133164001-9509-hex-plus-multicolour-2-winkelschlusselsatz-metrisch-blacklaser-9-teilig-prime-2874886"
  ],
- "geizhals": {
-  "blocks": 2,
-  "pause_until": 1798176767.954349,
-  "blocked_since": 1798165892.0614905
- }
+ "geizhals": {}
 }
