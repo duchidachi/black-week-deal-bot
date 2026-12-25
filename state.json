@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/cas-savings-37-fg-2-jahre-ab-30k-200eur-weihnachtsbonus-2901157",
-  "https://www.dealabs.com/bons-plans/a-venir-70-cagnottes-sur-les-produits-sun-des-15eur-dachat-jusqua-35eur-sur-carte-waaoh-auchan-3492431",
-  "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-3492428",
-  "https://www.dealabs.com/bons-plans/vinyle-pascal-obispo-superflu-3492430",
   "https://www.dealabs.com/bons-plans/reveillon-solidaire-gratuit-boissons-offertes-yssingeaux-43-3492429",
   "https://www.dealabs.com/bons-plans/destockage-amazon-sur-la-gamme-samsung-galaxy-s26-s26-ultra-buds-4-pro-tv-miniled-3492427",
   "https://www.chollometro.com/ofertas/camisa-de-manga-corta-levis-a-cuadros-azul-oscuro-para-hombre-tallas-s-m-y-l-2129562",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/old-spice-captain-3-piece-travel-set-deodorant-stick-spray-shower-gel-5073745",
   "https://www.hotukdeals.com/deals/ea-sports-fc-27-standard-edition-nintendo-switch-cartridge-5073746",
   "https://www.mydealz.de/deals/minisforum-minisforumpceu-m2-air-304-barebone-intel-core-3-304-1p4lpe5t-dual-25g-usb4-usb-c-pd-2901412",
-  "https://www.mydealz.de/deals/wreckfest-drive-hard-die-last-ps5-playstation-disc-usk-6-thq-nordic-at-prime-2901413"
+  "https://www.mydealz.de/deals/wreckfest-drive-hard-die-last-ps5-playstation-disc-usk-6-thq-nordic-at-prime-2901413",
+  "https://www.mydealz.de/deals/lego-herr-der-ringe-minas-tirith-11377-fur-50648eur-bei-alza-versand-an-abholstation-2901414",
+  "https://nl.pepper.com/aanbiedingen/zara-sale-433719",
+  "https://www.hotukdeals.com/deals/one-off-payment-of-ps100-to-households-across-uk-in-council-band-a-to-d-5073749",
+  "https://www.hotukdeals.com/deals/samsung-odyssey-g5-ls32fg502e-32-inch-180hz-quad-hd-hdr-led-gaming-monitor-with-code-5073748"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798171407.3229253,
-  "ebay": 1798172328.7084017
+  "geizhals": 1798173245.5374935,
+  "ebay": 1798173245.5374935
  },
  "ebay_seen": {
   "187110721591": 139.1,
