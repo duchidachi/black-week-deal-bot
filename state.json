@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T13:16:47+00:00"
+   "checked": "2026-12-25T13:49:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T13:15:41+00:00"
+   "checked": "2026-12-25T13:49:05+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T13:16:19+00:00"
+   "checked": "2026-12-25T13:48:33+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T13:16:35+00:00"
+   "checked": "2026-12-25T13:48:51+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T13:15:22+00:00"
+   "checked": "2026-12-25T13:50:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T13:17:17+00:00"
+   "checked": "2026-12-25T13:48:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T13:17:03+00:00"
+   "checked": "2026-12-25T13:49:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/razer-basilisk-v3-pro-35k-phantom-green-edition-raton-de-juego-rgb-ergonomico-inalambrico-totalmente-personalizable-rueda-de-4-2129959",
-  "https://www.chollometro.com/ofertas/stanley-1913-quencher-h20-flowstate-trinkbecher-118l-apricot-court-geo-termo-conserva-el-frio-11-horas-helada-durante-48-horas-2129958",
-  "https://www.chollometro.com/ofertas/mammut-aconcagua-ml-chaqueta-polar-hombre-sablunbeige-secado-rapido-2129956",
   "https://nl.pepper.com/aanbiedingen/ninja-sizzle-pro-xl-elektrische-grill-bakplaat-433694",
   "https://nl.pepper.com/kortingscode/eur32-korting-bij-silvercreek-vanaf-eur7995-433685",
   "https://nl.pepper.com/aanbiedingen/gratis-parkeren-in-het-centrum-van-middelburg-tm-3-januari-2027-ook-in-gemeentelijke-parkeergarages-433683",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/sur-inscription-distribution-gratuite-de-composteur-et-de-bioseau-talence-33-3492876",
   "https://www.dealabs.com/bons-plans/lait-uht-viva-candia-8-x-1l-format-familial-3492874",
   "https://www.dealabs.com/bons-plans/jeu-de-societe-sea-salt-paper-3492875",
-  "https://www.hotukdeals.com/deals/philips-hue-festavia-500-mini-leds-string-light-40m-with-code-5073969"
+  "https://www.hotukdeals.com/deals/philips-hue-festavia-500-mini-leds-string-light-40m-with-code-5073969",
+  "https://www.mydealz.de/deals/wera-744041-kraftform-drehmomentschraubendreher-satz-26-teilig-prime-2901608",
+  "https://www.dealabs.com/bons-plans/casque-de-protection-dewalt-fm-radio-3492877",
+  "https://www.hotukdeals.com/deals/philips-hue-play-smart-light-bar-white-pack-of-2-with-code-5073971"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798204504.2545164,
-  "ebay": 1798205559.6835597
+  "geizhals": 1798206482.2339208,
+  "ebay": 1798206482.2339208
  },
  "ebay_seen": {
   "187110721591": 139.1,
