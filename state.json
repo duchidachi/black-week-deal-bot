@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T12:42:30+00:00"
+   "checked": "2026-12-25T13:16:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T12:43:15+00:00"
+   "checked": "2026-12-25T13:15:41+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T12:43:02+00:00"
+   "checked": "2026-12-25T13:16:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T12:42:45+00:00"
+   "checked": "2026-12-25T13:16:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T12:44:17+00:00"
+   "checked": "2026-12-25T13:15:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T12:43:46+00:00"
+   "checked": "2026-12-25T13:17:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T12:43:27+00:00"
+   "checked": "2026-12-25T13:17:03+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/tmezon-timbre-inalambrico-exterior-impermeable-con-receptor-usb60-melodias5-volumentimbre-rgb-2129924",
-  "https://www.chollometro.com/ofertas/microondas-ok-omw-2022-w-700-w-5-niveles-20-l-timer-blanco-2129922",
-  "https://www.mydealz.de/deals/congstar-kennenlern-tarif-2901306",
-  "https://www.dealabs.com/bons-plans/sweat-a-capuche-zippe-en-coton-puma-homme-noir-gris-ou-marron-du-s-au-2xl-3492605",
-  "https://www.chollometro.com/ofertas/american-crew-anti-hairloss-shampoo-champu-anticaida-para-hombre-2129926",
   "https://www.chollometro.com/ofertas/mammut-zapatos-de-trekking-kento-advanced-high-gtx-cuero-mujer-2129925",
   "https://www.hotukdeals.com/deals/ariana-grande-ari-eau-de-parfum-spray-100ml-5073546",
   "https://www.hotukdeals.com/deals/goodyear-luxury-heated-car-seat-cushion-heater-aftermarket-universal-fit-12v-5073545",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/cb-wmf-kuchenminis-aroma-kaffeemaschine-thermo-to-go-tiefster-preis-laut-idealo-2901595",
   "https://www.mydealz.de/deals/nintendo-eshop-dragon-quest-xi-s-streiter-des-schicksals-definitive-edition-1999eur-nintendo-switch-1-switch-2-edition-2901594",
   "https://www.preisjaeger.at/deals/tivonas-ab10-audio-babyphone-374916",
-  "https://www.dealabs.com/bons-plans/videoprojecteur-yaber-k2s-pro-premium-full-hd-1080p-800-1000-ansi-son-jbl-20w-dolby-audio-subwoofer-3492869"
+  "https://www.dealabs.com/bons-plans/videoprojecteur-yaber-k2s-pro-premium-full-hd-1080p-800-1000-ansi-son-jbl-20w-dolby-audio-subwoofer-3492869",
+  "https://www.mydealz.de/deals/the-north-face-lhotse-insulated-weste-herren-in-schwarz-nf0a8jrkjk3-gr-xs-xl-windwall-fur-5999-eur-inkl-versand-asos-2901599",
+  "https://www.mydealz.de/deals/hyperx-omen-16-am2770ng-eff-144886eur-mit-topcashback-und-cb-rtx5070-u7-270-hx-24gb-1tb-25k-ips-m-240hz-2901598",
+  "https://www.mydealz.de/deals/hoymiles-hibattery-4020-x-balkonkraftwerk-komplettset-2000-4000-wp-4-8-500-w-402-1206-kwh-2891331",
+  "https://www.mydealz.de/deals/the-north-face-lhotse-lt-insulated-jacke-herren-in-khaki-gr-xs-2xl-wattiert-windwall-fur-6999-eur-inkl-versand-asos-2901597",
+  "https://nl.pepper.com/aanbiedingen/een-gouden-korstje-elke-ochtend-weer-tefal-incluedo-2-slot-toaster-720-850-w-433745"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798202536.8877943,
-  "ebay": 1798203580.1430457
+  "geizhals": 1798204504.2545164,
+  "ebay": 1798204504.2545164
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2209,7 +2209,8 @@
   "https://www.mydealz.de/deals/cb10-extra-auf-den-sale-adidas-run-70s-20-adidas-response-2-adidas-terrex-anylander-mid-uvm-2898446",
   "https://www.mydealz.de/deals/dell-optiplex-7000-micro-mini-pc-intel-i5-12500t-16gb-ddr4-ram-2x-m2-ssd-slot-usb-c-refurbished-office-pc-diy-proxmox-server-2875384",
   "https://www.mydealz.de/deals/kurt-der-fussballmanager-1999-at-gog-pc-2871083",
-  "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381"
+  "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381",
+  "https://www.mydealz.de/deals/hoymiles-hibattery-4020-x-balkonkraftwerk-komplettset-2000-4000-wp-4-8-500-w-402-1206-kwh-2891331"
  ],
  "geizhals": {}
 }
