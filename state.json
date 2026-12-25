@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T19:19:32+00:00"
+   "checked": "2026-12-25T19:51:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T19:19:01+00:00"
+   "checked": "2026-12-25T19:52:52+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T19:18:10+00:00"
+   "checked": "2026-12-25T19:52:13+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T19:19:13+00:00"
+   "checked": "2026-12-25T19:51:24+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T19:18:42+00:00"
+   "checked": "2026-12-25T19:52:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T19:18:25+00:00"
+   "checked": "2026-12-25T19:51:37+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T19:19:48+00:00"
+   "checked": "2026-12-25T19:51:10+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/hand-warmers-rechargeable-2-pack-magnetic-design-ce-certified3-heating-levels-sold-by-mosswood-garden-fba-with-coupon-5073751",
-  "https://www.mydealz.de/deals/gisam-1800-drehschlagschrauber-2901407",
-  "https://www.mydealz.de/deals/galaxus-deal-of-the-day-nikon-z5ii-vollformat-kit-mit-24-50mm-objektiv-fur-1599eur-inkl-versand-nur-15-stuck-nur-heute-2901396",
-  "https://www.dealabs.com/bons-plans/cadran-montre-connectee-ml2u-253-watch-face-gratuit-sur-android-dematerialise-play-store-3492731",
-  "https://www.hotukdeals.com/deals/cybex-balios-s-lux-pushchair-5073752",
-  "https://www.mydealz.de/deals/nintendo-eshop-down-in-bermuda-fur-nintendo-switch-jpn-057eur-nor-090eur-kostenlose-demo-2860750",
-  "https://www.mydealz.de/deals/nintendo-eshop-agent-a-ratsel-in-verkleidung-fur-nintendo-switch-metacritic-79-75-jpn-057eur-swe-090eur-kostenlose-demo-2860720",
-  "https://www.dealabs.com/bons-plans/lets-sing-2025-sur-nintendo-switch-3492733",
-  "https://www.hotukdeals.com/deals/dress-your-cat-up-ready-for-a-western-5073753",
-  "https://www.mydealz.de/deals/wera-05133164001-9509-hex-plus-multicolour-2-winkelschlusselsatz-metrisch-blacklaser-9-teilig-prime-2874886",
-  "https://www.mydealz.de/deals/philips-oneblade-360-face-body-3x-360-klingen-versch-aufsatze-elektrischer-rasierer-2888421",
-  "https://www.mydealz.de/deals/nier-automata-game-of-the-yorha-edition-ps4-playstation-square-enix-digital-usk16-at-ps-store-2856880",
-  "https://www.mydealz.de/deals/mortal-kombat-1-standard-edition-ps5-playstation-warner-brothers-digital-ps-erforderlich-usk-18-at-ps-store-2873316",
   "https://www.mydealz.de/deals/valheim-ps5-playstation-coffee-stain-publ-usk-16-digital-fantasy-at-ps-store-2865673",
   "https://www.dealabs.com/bons-plans/baskets-nike-air-max-sunder-gore-tex-noir-3492734",
   "https://www.hotukdeals.com/deals/kids-padded-water-resistant-cagoule-coat-sizes-4-10-years-5073754",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/incekum-turkey-7-nights-in-4-aska-bayview-resort-incl-flights-all-inclusive-2-travelers-ps499pp-aqua-park-beach-may-7-14-5074111",
   "https://www.hotukdeals.com/deals/iniu-wireless-charger-stand-15w-fast-charging-dock-phone-charger-with-led-sleep-friendly-adaptive-light-exclusive-tempguard-5074110",
   "https://www.hotukdeals.com/deals/fizzy-christmas-jelly-mix-sweets-5074109",
-  "https://www.hotukdeals.com/deals/ohs-teddy-fleece-pillowcases-charcoal-5074108"
+  "https://www.hotukdeals.com/deals/ohs-teddy-fleece-pillowcases-charcoal-5074108",
+  "https://www.dealabs.com/bons-plans/pc-fixe-hp-omen-gt19-0027nf-ryzen-9-9900x3d-rtx-5080-16-go-ram-32-go-ddr5-ssd-1-to-b850-1000w-80-gold-tapis-de-souris-3493007",
+  "https://www.dealabs.com/bons-plans/machine-a-expresso-manuelle-delonghi-dedica-style-ec685r-15-bars-compacte-15-cm-buse-vapeur-cappuccino-rouge-3493006",
+  "https://www.dealabs.com/bons-plans/bouteille-de-70cl-de-whisky-japonais-nikka-coffey-grain-45-3493005",
+  "https://www.chollometro.com/ofertas/sudadera-con-capucha-jackjones-corte-relaxed-fit-tallas-de-xs-a-xxl-varios-colores-segun-talla-2130836",
+  "https://www.chollometro.com/ofertas/estuche-rare-beauty-de-selena-gomez-con-perfume-rare-edp-50-ml-y-colorete-soft-pinch-75-ml-2130835",
+  "https://www.chollometro.com/ofertas/unisex-zapatillas-blanco-2130834",
+  "https://www.chollometro.com/ofertas/mr-wonderful-bloc-de-pegatinas-transparentes-stick-and-decorate-900-stickers-para-agenda-y-planner-2130832",
+  "https://www.chollometro.com/ofertas/quttin-molde-desmontable-antiadherente-con-tapa-de-26-cm-para-horno-2130831",
+  "https://www.hotukdeals.com/deals/wera-allen-keys-9509-hex-plus-multicolour-2-9pc-l-key-set-05133164001-5074116",
+  "https://www.hotukdeals.com/deals/evanescence-fallen-vinyl-w-code-5074115",
+  "https://www.hotukdeals.com/deals/striped-wide-leg-trousers-5074114",
+  "https://www.hotukdeals.com/deals/spencer-baum-the-tetradome-run-kindle-edition-5074113",
+  "https://www.hotukdeals.com/deals/christmas-mallows-150g-5074112"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798226253.7910974,
-  "ebay": 1798227313.3897676
+  "geizhals": 1798228237.8567255,
+  "ebay": 1798228237.8567255
  },
  "ebay_seen": {
   "187110721591": 139.1,
