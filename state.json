@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T16:00:41+00:00"
+   "checked": "2026-12-25T16:34:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T15:59:36+00:00"
+   "checked": "2026-12-25T16:34:02+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T16:01:12+00:00"
+   "checked": "2026-12-25T16:33:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T16:00:05+00:00"
+   "checked": "2026-12-25T16:33:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T16:01:26+00:00"
+   "checked": "2026-12-25T16:32:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T15:59:48+00:00"
+   "checked": "2026-12-25T16:32:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T16:00:25+00:00"
+   "checked": "2026-12-25T16:34:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/blade-runner-enhanced-edition-3492652",
-  "https://www.hotukdeals.com/deals/philips-series-4400-ep444670-coffee-machine-black-5073624",
   "https://www.hotukdeals.com/deals/lg-oled83g64lw-83-4k-oled-evo-ai-wall-mount-version-smart-tv-5073623",
   "https://www.hotukdeals.com/deals/playmobil-71343-magnum-pi-ferrari-308-gts-71020-ferrari-sf90-stradale-costco-edinburgh-instore-only-5073609",
   "https://www.mydealz.de/deals/cb-deal-new-balance-608v5-weit-x-weit-xx-weit-405-475-blau-fur-4772eur-obermaterial-leder-2901348",
@@ -1558,7 +1556,9 @@
   "https://www.mydealz.de/deals/paw-patrol-horspielbox-2-zehn-episoden-auf-drei-cds-horspiele-prime-2901660",
   "https://www.preisjaeger.at/deals/scaleable-capital-steuereinfach-dank-niederlassung-in-osterreich-26-und-ab-1-janner-285-variabler-zinssatz-auf-das-tagesgeld-374925",
   "https://www.dealabs.com/bons-plans/epic-game-deathloop-3492927",
-  "https://www.dealabs.com/bons-plans/lot-de-2-savons-dove-beauty-bar-noix-de-coco-mains-visage-et-corps-100-ingredients-hydratants-dorigine-naturelle-3492926"
+  "https://www.dealabs.com/bons-plans/lot-de-2-savons-dove-beauty-bar-noix-de-coco-mains-visage-et-corps-100-ingredients-hydratants-dorigine-naturelle-3492926",
+  "https://www.mydealz.de/deals/cube-agree-c62-slt-rennrad-carbon-4iiii-powermeter-shimano-dura-ace-di2-gr60-76kg-cb-2847184",
+  "https://www.hotukdeals.com/deals/new-year-trip-flights-from-london-stn-to-milan-mxp-bgy-from-ps15-31st-dec-5074026"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798214364.8748126,
-  "ebay": 1798215412.3554614
+  "geizhals": 1798216339.7675529,
+  "ebay": 1798216339.7675529
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2212,7 +2212,8 @@
   "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381",
   "https://www.mydealz.de/deals/hoymiles-hibattery-4020-x-balkonkraftwerk-komplettset-2000-4000-wp-4-8-500-w-402-1206-kwh-2891331",
   "https://www.mydealz.de/deals/epic-games-store-kostenlos-deathloop-2901626",
-  "https://www.mydealz.de/deals/kostenlos-memoria-gog-pc-macos-linux-2901619"
+  "https://www.mydealz.de/deals/kostenlos-memoria-gog-pc-macos-linux-2901619",
+  "https://www.mydealz.de/deals/cube-agree-c62-slt-rennrad-carbon-4iiii-powermeter-shimano-dura-ace-di2-gr60-76kg-cb-2847184"
  ],
  "geizhals": {}
 }
