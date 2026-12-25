@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/aamzon-kindle-mord-vor-zwolf-sybil-potts-ermittelt-1-cosy-krimi-abgeschlossener-fall-ebook-41680-bew-2901238",
-  "https://www.chollometro.com/ofertas/tostadora-smeg-tsf01creu-crema-2-ranuras-950w-pccomponentes-envio-gratis-2129697",
-  "https://www.chollometro.com/ofertas/dodot-panales-bebe-activity-talla-4-9-14-kg-174-panales-nuestro-no1-en-absorcion-y-comodidad-2129288",
-  "https://www.chollometro.com/ofertas/lego-technic-superdeportivo-lamborghini-revuelto-2129695",
-  "https://www.chollometro.com/ofertas/the-house-of-oud-sacred-groove-eau-de-parfum-unisex-75-ml-con-codigo-sale-2129693",
-  "https://www.chollometro.com/ofertas/regleta-emos-uberspannungsschutz-steckdosenleiste-con-led-anzeige-2129694",
   "https://www.chollometro.com/ofertas/set-benefit-beneville-blossoms-trio-maquillaje-sephora-recogida-gratis-en-2h-2129692",
   "https://www.chollometro.com/ofertas/the-house-of-oud-dates-delight-eau-de-parfum-unisex-75-ml-con-codigo-sale-2129691",
   "https://www.chollometro.com/ofertas/abrigo-mujer-lana-doble-botonadura-mango-outlet-tallas-xs-xl-envio-gratis-2129689",
@@ -1558,7 +1552,13 @@
   "https://nl.pepper.com/aanbiedingen/hema-takkie-en-siepie-kerstartikelen-11-gratis-en-veel-meer-433724",
   "https://www.hotukdeals.com/deals/natures-pick-sweet-potatoes-1kg-in-store-rugby-5073842",
   "https://www.hotukdeals.com/deals/budweiser-beer-20-x-300ml-bottles-5073841",
-  "https://www.hotukdeals.com/deals/7nts-sc-2-adults-and-2-children-san-marcial-apartments-puerto-del-carmen-from-manchester-12-feb-flight-hotel-and-small-bag-inc-ps339pp-5073840"
+  "https://www.hotukdeals.com/deals/7nts-sc-2-adults-and-2-children-san-marcial-apartments-puerto-del-carmen-from-manchester-12-feb-flight-hotel-and-small-bag-inc-ps339pp-5073840",
+  "https://www.mydealz.de/deals/hummel-hoodie-hmlmover-cotton-fur-727eur-495eur-vsk-2-farbvarianten-verfugbar-grossen-m-bis-xl-2855201",
+  "https://www.mydealz.de/deals/netto-md-lavazza-ganze-kaffeebohnen-1-kg-nur-999-eur-am-090127-2901487",
+  "https://www.dealabs.com/bons-plans/sejour-4j3n-pour-2-pers-a-istanbul-turquie-hotel-4-hamitbey-hotel-yenikapi-pdj-inclus-du-21-au-24-janvier-3492782",
+  "https://nl.pepper.com/aanbiedingen/belkin-connect-core-6-in-1-usb-c-gan-dock-inc018-96-w-pd-bij-ibood-433725",
+  "https://www.hotukdeals.com/vouchers/extra-5-off-selected-lorus-watches-wcode-5073844",
+  "https://www.hotukdeals.com/deals/blades-of-the-guardians-wind-rises-in-the-desert-4k-uhd-blu-ray-with-code-5073843"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798188776.12715,
-  "ebay": 1798188776.12715
+  "ebay": 1798189823.0181808
  },
  "ebay_seen": {
   "187110721591": 139.1,
