@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T15:27:40+00:00"
+   "checked": "2026-12-25T16:00:41+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T15:26:37+00:00"
+   "checked": "2026-12-25T15:59:36+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T15:26:52+00:00"
+   "checked": "2026-12-25T16:01:12+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T15:27:27+00:00"
+   "checked": "2026-12-25T16:00:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T15:27:54+00:00"
+   "checked": "2026-12-25T16:01:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T15:27:06+00:00"
+   "checked": "2026-12-25T15:59:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T15:28:05+00:00"
+   "checked": "2026-12-25T16:00:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/last-minute-weihnachtsgeschenk-travelcircus-100eur-gutschein-um-nur-50eur-374830",
-  "https://www.hotukdeals.com/deals/decor-350ml-kids-insulated-food-flask-double-wall-stainless-steel-container-with-wide-opening-airtight-leakproof-lid-5073603",
-  "https://www.mydealz.de/deals/bosch-unlimited-7-bks711pet-akku-staubsauger-2901340",
-  "https://www.dealabs.com/bons-plans/tv-lg-55-oled55g66ls-3492636",
-  "https://www.dealabs.com/bons-plans/lot-de-4-figurines-funko-pop-animation-kpop-demon-hunters-zoey-mira-rumi-derpy-3492640",
-  "https://www.dealabs.com/bons-plans/le-seigneur-des-anneaux-la-guerre-du-nord-edition-legacy-sur-xbox-series-xs-dematerialise-3492641",
-  "https://www.hotukdeals.com/deals/on-running-cloudswift-size-10-5073606",
   "https://www.hotukdeals.com/deals/free-tickets-24-hr-unlimited-free-london-river-bus-4-routes-travel-if-born-1951-id-not-reqd-on-request-but-may-be-on-travel-day-5073605",
   "https://www.hotukdeals.com/deals/lego-ideas-la-catrina-21372-5073604",
   "https://www.dealabs.com/bons-plans/gants-tactiles-dhiver-unisex-doublure-en-polaire-thermique-coupe-vent-poignee-en-silicone-antiderapante-tactile-gants-sport-respirants-3492645",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/brooks-catamount-4-sneaker-tallas-355-al-445-2130665",
   "https://www.chollometro.com/ofertas/oh-my-pop-shiba-taza-amarillo-2130664",
   "https://www.hotukdeals.com/deals/anine-bing-leather-trousers-house-of-fraser-5074013",
-  "https://www.hotukdeals.com/deals/merrell-womens-polar-fleece-lined-pant-5074012"
+  "https://www.hotukdeals.com/deals/merrell-womens-polar-fleece-lined-pant-5074012",
+  "https://www.mydealz.de/deals/artsauna-fasssauna-spitzbergen-220-6-personen-8-kw-ofen-zubehor-fichtenholz-sauna-2901652",
+  "https://www.mydealz.de/deals/decathlon-jbl-lauf-kopfhorer-kabellos-wasserdicht-jbl-endurance-race-2-2901650",
+  "https://www.mydealz.de/deals/steam-two-point-hospital-basisspiel-299eur-two-point-hospital-full-health-collection-2799eur-2901649",
+  "https://www.dealabs.com/bons-plans/litiere-connectee-autonettoyante-easyclean-catbot-k2i-3492915",
+  "https://www.chollometro.com/ofertas/zapatillas-adidas-park-st-20-2130668",
+  "https://www.chollometro.com/ofertas/songmics-cesto-para-ropa-sucia-90-l-50-x-50-x-46-cm-marron-camello-2130666",
+  "https://www.hotukdeals.com/deals/dualit-50-milk-chocolate-chunk-sachets-10-pack-31g-portions-ps697-amazon-5074014"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798212376.2139518,
-  "ebay": 1798213424.3512397
+  "geizhals": 1798214364.8748126,
+  "ebay": 1798214364.8748126
  },
  "ebay_seen": {
   "187110721591": 139.1,
