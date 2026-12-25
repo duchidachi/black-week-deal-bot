@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/petra-pt5196gwvde-freidora-de-aire-dual-de-76-l-2-cajones-con-ventanas-2-bandejas-xl-funcionan-por-separado-10-funciones-1700-w-2129608",
-  "https://www.chollometro.com/ofertas/orange-exclusivo-online-hasta-100eur-de-descuento-con-el-cupon-orange10xiaomi-2129607",
-  "https://www.hotukdeals.com/deals/juno-reactor-transmissions-double-vinyl-album-5073301",
-  "https://www.hotukdeals.com/deals/2-x-sonos-arc-white-smart-soundbar-dolby-atmos-airplay-2-certified-refurbished-add-2-to-basket-sold-by-sonos-uk-official-store-5073300",
-  "https://www.hotukdeals.com/deals/aldi-specially-selected-hazelnut-cracker-400g-5073299",
-  "https://www.hotukdeals.com/deals/pxplay-playstation-console-remote-play-android-app-5073298",
-  "https://www.mydealz.de/deals/dazn-expertenschuhe-adidas-originals-stan-smith-sneaker-2901187",
-  "https://www.mydealz.de/deals/thalia-25-rabatt-auf-digitale-horbuch-downloads-mit-xmashoeren25-kein-mbw-bis-2712-2901186",
-  "https://www.mydealz.de/deals/50-rabatt-auf-pampers-premium-protection-grosse-3-ca-143-cent-pro-windel-2901185",
-  "https://www.preisjaeger.at/deals/umtausch-ruckgabefristen-der-grossen-handler-und-start-der-wintersales-alle-infos-374885",
-  "https://www.preisjaeger.at/deals/ring-intercom-audio-ring-innenkamera-hd-374884",
-  "https://www.dealabs.com/bons-plans/vinyle-la-la-land-3492456",
   "https://www.dealabs.com/bons-plans/freegun-maillot-dragon-ball-z-super-saiyan-taille-enfants-10ans-jusqua-16ans-3492454",
   "https://www.dealabs.com/bons-plans/realisez-votre-film-gratuitement-dans-lusine-de-michel-gondry-duree-3h-la-cite-du-cinema-plusieurs-dates-3492455",
   "https://www.chollometro.com/ofertas/cepillo-dental-electrico-philips-sonicare-5300-con-sensor-de-presion-y-dos-intensidades-2129621",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/coffret-doutils-wera-tool-check-plus-2-39-pieces-3492755",
   "https://www.chollometro.com/ofertas/zapatillas-hummel-slimmer-stadil-tonal-low-tallas-40-a-45-2130262",
   "https://www.hotukdeals.com/deals/serenity-red-beautiful-small-mini-keepsake-urn-for-human-ashes-set-of-4-with-satin-lined-case-and-4-pouches-voucher-price-5073799",
-  "https://www.hotukdeals.com/deals/andoer-digital-camera-1080p-44mp-compact-portable-photo-camera-32gb-memory-card-sold-by-alwaysfragrant-fba-5073798"
+  "https://www.hotukdeals.com/deals/andoer-digital-camera-1080p-44mp-compact-portable-photo-camera-32gb-memory-card-sold-by-alwaysfragrant-fba-5073798",
+  "https://www.mydealz.de/deals/generaluberholt-bambu-lab-p2s-combo-3d-drucker-fur-589-eur-neupreis-699-eur-2901458",
+  "https://www.mydealz.de/deals/veepee-fritz-hansen-skagerak-sammeldeal-bis-zu-45-gegenuber-pvg-z-b-tischleuchte-night-owl-von-nicholai-wiig-hansen-aus-2015-2901457",
+  "https://www.preisjaeger.at/deals/007-first-light-ps5-james-bond-abenteuer-von-den-hitman-machern-standard-edition-374883",
+  "https://www.preisjaeger.at/deals/baby-familie-rabatte-374882",
+  "https://www.dealabs.com/bons-plans/emote-archer-queen-offerte-sur-clash-royale-3492758",
+  "https://www.dealabs.com/bons-plans/billets-de-train-a-1eur-par-personne-en-region-occitanie-le-weekend-du-2-et-3-janvier-2027-3492757",
+  "https://www.chollometro.com/ofertas/bergner-recipiente-hermetico-de-vidrio-borosilicato-650ml-2130141",
+  "https://www.chollometro.com/ofertas/philips-hue-tento-panel-de-techo-cuadrado-pequeno-white-ambiance-negro-295-x-295-cm-2130140",
+  "https://www.chollometro.com/ofertas/zero-to-dance-hero-nintendo-switch-2130139",
+  "https://www.chollometro.com/ofertas/emos-regleta-de-4-enchufes-3m-con-interruptor-4-tomas-schuko-girado-45-250-v-16-a-3680-w-aislamiento-pvc-h05vv-f3g-15-mm2-2130138",
+  "https://www.chollometro.com/ofertas/chatgpt-plus-plan-business-por-0eur-original-21eurplaza-2130205",
+  "https://www.hotukdeals.com/deals/xiaomi-christmas-sale-2026-up-to-ps230-off-poco-f9-pro-ps569-xiaomi-17t-pro-ps649-free-delivery-over-ps59-at-xiaomi-uk-5073800"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798184834.3308334,
-  "ebay": 1798184834.3308334
+  "ebay": 1798185889.738018
  },
  "ebay_seen": {
   "187110721591": 139.1,
