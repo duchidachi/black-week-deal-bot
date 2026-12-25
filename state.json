@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/reloj-timex-e-line-automatic-38-mm-miyota-8215-tw6a00700-2130329",
-  "https://www.chollometro.com/ofertas/gdansk-vuelos-ida-y-vuelta-directos-9-noches-desde-madrid-37-eurpersona-del-2-al-11-de-febrero-de-2027-2130328",
-  "https://nl.pepper.com/aanbiedingen/grens-deal-erdinger-weissbier-kaufland-433729",
-  "https://www.hotukdeals.com/deals/samsung-bespoke-ai-tumble-dryer-series-9-ai-home-9kg-dv90f09f4su1-via-eep-and-code-5073856",
-  "https://www.mydealz.de/deals/fiat-600e-sport-mit-156-ps-54-kwh-und-398-km-wltp-1290eur-uf-warmepumpe-sitzheizung-acc-ruckfahrkamera-forderfahig-eu-neuwagen-2901503",
-  "https://www.mydealz.de/deals/amazon-fire-tv-stick-4k-2026-release-streaming-stick-schwarz-2901502",
-  "https://www.dealabs.com/bons-plans/bundle-magic-the-gathering-mtg-realite-fracture-3492793",
-  "https://www.dealabs.com/bons-plans/vevor-chargeur-voiture-electrique-36-kw-borne-recharge-vehicule-electrique-mobile-16-a-avec-cable-recharge-type-2-6-m-prise-schuko-16-a-3492791",
-  "https://nl.pepper.com/aanbiedingen/apple-mac-mini-m6-2026-16gb1tb-10gbe-voor-eur1299-bij-notebooksbilliger-433730",
-  "https://www.hotukdeals.com/deals/the-equalizer-3-movie-collection-4k-ultra-hd-wcode-5073857",
   "https://www.mydealz.de/deals/char-broil-elektrogrill-standgrill-mit-hybrid-power-2100w-bis-370c-tru-infrared-edelstahlrost-o-445-cm-mit-rollen-warmhalterost-2901506",
   "https://www.mydealz.de/deals/sensible-world-of-soccer-9697-at-gog-2901505",
   "https://www.mydealz.de/deals/netto-md-high-protein-milchgetrank-gutes-land-80g-12x1-liter-fur-12eur-gultig-vom-0701-09012027-2901504",
@@ -1558,7 +1548,17 @@
   "https://www.mydealz.de/deals/lidl-mix-match-3-spirituosen-kaufen-gunstigster-artikel-gratis-2901813",
   "https://www.chollometro.com/ofertas/cargador-universal-usb-c-de-130w-para-portatil-2131021",
   "https://www.chollometro.com/ofertas/telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020",
-  "https://www.hotukdeals.com/deals/russell-hobbs-28366-worcester-4-slice-toaster-grey-free-cc-5074199"
+  "https://www.hotukdeals.com/deals/russell-hobbs-28366-worcester-4-slice-toaster-grey-free-cc-5074199",
+  "https://www.mydealz.de/deals/gratis-geld-zuruck-oral-b-zahnpasta-2901816",
+  "https://www.mydealz.de/deals/wie-viel-kann-ich-ausgeben-premium-budget-app-kostenlos-google-play-storeandroid-2901815",
+  "https://www.dealabs.com/bons-plans/blasphemous-sur-nintendo-switch-dematerialise-3493103",
+  "https://www.chollometro.com/ofertas/le-creuset-sarten-baja-antiadherente-3-ply-acero-inoxidable-28-cm-2131027",
+  "https://www.chollometro.com/ofertas/logitech-mx-ergo-s-trackball-inalambrico-ergonomico-2048-dpi-bluetooth-logi-bolt-usb-c-6-botones-clic-silencioso-120-dias-pcmac-2131026",
+  "https://www.chollometro.com/ofertas/puzzle-3d-kikkerland-craneo-de-madera-64-4eur-antes-11eur-en-el-corte-ingles-2131025",
+  "https://www.chollometro.com/ofertas/zapatillas-nike-mujer-pacific-ltr-2131023",
+  "https://www.hotukdeals.com/deals/guinness-world-records-2027-5074204",
+  "https://www.hotukdeals.com/deals/lego-speed-champions-77260-the-fast-and-the-furious-toyota-supra-mk4-5074203",
+  "https://www.hotukdeals.com/deals/clarkes-stanway-lo-waterproof-mens-5074202"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798242055.6097329,
-  "ebay": 1798242055.6097329
+  "ebay": 1798243093.6380346
  },
  "ebay_seen": {
   "187110721591": 139.1,
