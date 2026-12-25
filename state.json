@@ -41,7 +41,7 @@
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-24T23:27:14+00:00"
+   "checked": "2026-12-25T02:31:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/nwa-straight-outta-compton-vinyl-album-5073232",
-  "https://www.hotukdeals.com/deals/eufy-g50-hybrid-robot-vacuum-and-mop-4000pa-strong-suction-dynamic-navigation-wcode-5073231",
   "https://www.mydealz.de/deals/e-mtb-pivot-shuttle-sl-team-xtr-carbon-rahmenlrslenkersattelfox-36-factoryfloattransferfazua-430whxtr179kg-2-farben-xl-2901156",
   "https://www.mydealz.de/deals/sharkoon-mk7-argb-micro-atx-gehause-mit-drei-argb-luftern-fur-2999-eur-inkl-versand-2901155",
   "https://www.mydealz.de/deals/syndicate-plus-nur-noch-095eur-echtzeit-strategie-taktik-spiel-in-deutsch-nur-auf-gog-pc-mac-preservation-programm-2845404",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-pack-of-2-5073741",
   "https://www.dealabs.com/bons-plans/winter-animated-watch-face-gratuit-sur-android-dematerialise-play-store-3492721",
   "https://www.hotukdeals.com/deals/invicta-grand-diver-deep-garrison-nh35a-automatic-mens-watch-47mm-3047-travel-case-5073742",
-  "https://www.mydealz.de/deals/tropic-thunder-399eur-uhd-digital-apple-tv-amazon-video-2901405"
+  "https://www.mydealz.de/deals/tropic-thunder-399eur-uhd-digital-apple-tv-amazon-video-2901405",
+  "https://www.mydealz.de/deals/oral-b-io-series-10-duo-edition-in-cosmic-black-2-handstucke-2-io-sense-ladestationen-und-4-aufsteckbursten-2901406",
+  "https://www.dealabs.com/bons-plans/star-wars-the-black-series-figurine-stormtrooper-15-cm-3492722"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798164039.7984278,
-  "ebay": 1798164960.51654
+  "geizhals": 1798165881.2283869,
+  "ebay": 1798165881.2283869
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2205,8 +2205,8 @@
   "https://www.mydealz.de/deals/london-england-harry-potter-studio-tour-inkl-1-nacht-im-hotel-inkl-fruhstuck-258eur-fur-2-personen-129eur-pp-gutschein-fur-2027-2871464"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1798165717.1758058,
-  "blocked_since": 1798154834.6003897
+  "blocks": 1,
+  "pause_until": 1798169492.0614889,
+  "blocked_since": 1798165892.0614905
  }
 }
