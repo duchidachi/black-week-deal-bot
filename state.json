@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-25T09:59:44+00:00"
+   "checked": "2026-12-25T10:31:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-25T09:59:03+00:00"
+   "checked": "2026-12-25T10:32:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-25T09:58:31+00:00"
+   "checked": "2026-12-25T10:31:53+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-25T09:59:26+00:00"
+   "checked": "2026-12-25T10:32:52+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-25T09:59:15+00:00"
+   "checked": "2026-12-25T10:32:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-25T10:00:07+00:00"
+   "checked": "2026-12-25T10:31:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-25T09:58:44+00:00"
+   "checked": "2026-12-25T10:32:08+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/vouchers/ps125-off-ps1200-or-more-bookings-at-turkish-airlines-holidays-5073452",
-  "https://www.mydealz.de/deals/coursera-plus-monatlich-fur-ca-1263-eur-uber-turkischen-app-store-statt-6099-eur-2901273",
-  "https://www.mydealz.de/deals/assassins-creed-mirage-1477eur-disc-playstation-5-ps5-amazon-prime-2900540",
-  "https://www.mydealz.de/deals/pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272",
-  "https://www.mydealz.de/deals/clash-royale-kostenloser-pass-royale-fur-alle-27122026-03012027-2901268",
-  "https://www.mydealz.de/deals/4-paar-sneakersocken-lotto-70-baumwolle-28-polyester-2-elastan-3538-4346-fur-299-euro-aldi-nord-2901264",
-  "https://www.hotukdeals.com/deals/mens-emb-stag-t-shirt-size-small-only-5073458",
-  "https://www.mydealz.de/deals/crailsheim-tiefgarage-schweinemarktplatz-gratis-bis-10012027-ab-1101-1-eurstd-2901278",
-  "https://www.mydealz.de/deals/hisense-px4-pro-4k-laser-tv-beamer-ultrakurzdistanz-3500-ansi-lumen-dolby-vision-2901277",
-  "https://www.mydealz.de/deals/ibood-philips-sonicare-advancedclean-limited-edition-hx379211-schallzahnburste-mit-smart-screen-und-5-putzmodi-2901275",
-  "https://www.dealabs.com/bons-plans/turtle-beach-afterglow-wave-manette-filaire-rgb-pour-nintendo-switch-2-3492527",
-  "https://www.dealabs.com/bons-plans/lenovo-legion-34w-2c-34-wqhd-240-hz-05ms-gaming-34401440-resolution-2k-3492526",
-  "https://www.dealabs.com/bons-plans/ubisoft-hasbro-family-fun-pack-3492525",
-  "https://www.dealabs.com/bons-plans/selection-de-t-shirts-et-polos-domyos-kiprun-et-van-rysel-homme-en-promotion-3492532",
   "https://www.chollometro.com/ofertas/caja-atx-asus-prime-ap303-tg-blanca-44-l-cristal-templado-gpu-hasta-360-mm-radiador-360-mm-soporte-para-grafica-usb-c-20-gbps-2129768",
   "https://www.chollometro.com/ofertas/clementoni-cartas-de-yoga-juego-de-mesa-familiar-juego-dinamico-2129767",
   "https://www.chollometro.com/ofertas/grey-goose-lorange-vodka-frances-premium-con-aroma-de-naranja-40-1l-2129766",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/lisen-54w-usb-c-car-charger-fast-charge-pd-36w-qc-30-with-60w-33ft-usb-c-cable-5073882",
   "https://www.hotukdeals.com/deals/regatta-mens-essential-polycotton-cargo-trousers-with-6-pockets-in-black-or-navy-sizes-28-46-wcode-free-delivery-with-free-sign-up-5073881",
   "https://www.hotukdeals.com/deals/gear-club-unlimited-3-nintendo-switch-2-5073880",
-  "https://www.hotukdeals.com/deals/schuh-winter-sale-further-reductions-up-to-60-off-some-70-extra-10-for-students-eg-puma-mostro-og-junior-ps1999-free-cc-5073879"
+  "https://www.hotukdeals.com/deals/schuh-winter-sale-further-reductions-up-to-60-off-some-70-extra-10-for-students-eg-puma-mostro-og-junior-ps1999-free-cc-5073879",
+  "https://www.mydealz.de/deals/dyson-airwrap-plumcopper-gratis-paddelburste-pre-styling-serum-wert-99eur-corporate-benefits-2901537",
+  "https://www.mydealz.de/deals/einhell-akku-schlagbohrschrauber-set-te-cd-1840-li-i-64-2x20-ah-2901536",
+  "https://www.mydealz.de/deals/nici-glubschi-15cm-x-mas-rentier-fur-550eur-prime-2901535",
+  "https://www.dealabs.com/bons-plans/boitier-pc-corsair-2800x-rs-r-argb-micro-atx-blanc-3492821",
+  "https://www.chollometro.com/ofertas/cerda-batin-polar-real-madrid-con-cinturon-talla-5-anos-2130403",
+  "https://www.chollometro.com/ofertas/bburago-143-f1-ferrari-deluxe-set-de-regalo-con-expositor-soporte-2130399",
+  "https://www.chollometro.com/ofertas/gratis-bunnyhop-en-microsoft-store-pc-2130398",
+  "https://www.chollometro.com/ofertas/columbia-konos-trillium-atr-zapatillas-de-trail-running-color-verde-5490eur-2130395",
+  "https://www.chollometro.com/ofertas/sakuna-of-rice-and-ruin-estatua-pvc-17-princess-sakuna-re-run-22-cm-2130394",
+  "https://www.chollometro.com/ofertas/chaqueta-bomber-jack-jones-para-hombre-color-gris-castlerock-tallas-xs-s-m-l-y-xxl-2130393",
+  "https://www.chollometro.com/ofertas/chaqueta-de-antelina-jack-jones-beis-para-hombre-2130392",
+  "https://www.chollometro.com/ofertas/nutrichef-juego-de-utensilios-de-cocina-de-ceramica-antiadherente-14-piezas-ollas-y-sartenes-para-induccion-tapas-de-vidrio-2130390",
+  "https://www.hotukdeals.com/deals/dragons-dogma-ii-dark-arisen-master-edition-nintendo-switch-2-5073885",
+  "https://www.hotukdeals.com/deals/tp-link-deco-x55-ax3000-whole-home-mesh-wi-fi-6-system-3-pack-ps17999-at-amazon-5073884"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798192697.2267249,
-  "ebay": 1798193730.879549
+  "geizhals": 1798194672.8788867,
+  "ebay": 1798194672.8788867
  },
  "ebay_seen": {
   "187110721591": 139.1,
