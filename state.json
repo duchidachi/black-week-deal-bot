@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/asics-zapatillas-de-tenis-de-mujer-game-ff-clayoc-moradas-solo-tallas-36-y-405-2129556",
-  "https://www.chollometro.com/ofertas/set-de-semillas-de-calabaza-70-capsulas-blandas-y-vitamina-b12-500-comprimidos-energia-cansancio-y-fatiga-una-al-dia-2129555",
   "https://www.chollometro.com/ofertas/ron-flor-de-cana-centenario-18-anos-70-cl-por-3956eur-12-2129553",
   "https://www.chollometro.com/ofertas/62-madejas-de-hilo-acrilico-2129551",
   "https://www.chollometro.com/ofertas/littmann-lightweight-ii-se-estetoscopio-profesional-2451-tubo-burdeos-2129548",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/free-madri-00-oneills-pubs-new-and-existing-accounts-appwebsite-5073750",
   "https://www.mydealz.de/gutscheine/ibood-750-eur-rabatt-ab-2-deals-75-eur-mbw-2901415",
   "https://www.mydealz.de/deals/xiaomi-gaming-monitor-g27i-2026-27-zoll-165-hz-fur-10298-eur-inkl-versand-bei-x-kom-2901416",
-  "https://www.hotukdeals.com/deals/hand-warmers-rechargeable-2-pack-magnetic-design-ce-certified3-heating-levels-sold-by-mosswood-garden-fba-with-coupon-5073751"
+  "https://www.hotukdeals.com/deals/hand-warmers-rechargeable-2-pack-magnetic-design-ce-certified3-heating-levels-sold-by-mosswood-garden-fba-with-coupon-5073751",
+  "https://www.mydealz.de/deals/gisam-1800-drehschlagschrauber-2901407",
+  "https://www.mydealz.de/deals/galaxus-deal-of-the-day-nikon-z5ii-vollformat-kit-mit-24-50mm-objektiv-fur-1599eur-inkl-versand-nur-15-stuck-nur-heute-2901396"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798173245.5374935,
-  "ebay": 1798174177.2987099
+  "geizhals": 1798175098.192419,
+  "ebay": 1798175098.192419
  },
  "ebay_seen": {
   "187110721591": 139.1,
