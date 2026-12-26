@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T12:17:41+00:00"
+   "checked": "2026-12-26T12:49:48+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T12:18:33+00:00"
+   "checked": "2026-12-26T12:51:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T12:17:54+00:00"
+   "checked": "2026-12-26T12:49:59+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T12:18:06+00:00"
+   "checked": "2026-12-26T12:51:20+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T12:17:14+00:00"
+   "checked": "2026-12-26T12:49:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T12:17:28+00:00"
+   "checked": "2026-12-26T12:50:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T12:17:00+00:00"
+   "checked": "2026-12-26T12:50:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pc-the-seven-enchantments-free-to-keep-epic-games-5074158",
-  "https://www.preisjaeger.at/deals/mediamarkt-samsung-cashback-xmas-aktion-bestpreise-nach-cashback-bei-s26-und-den-tablets-374931",
-  "https://www.dealabs.com/bons-plans/crocs-classic-sabot-blanc-enfant-du-28-au-39-3493043",
-  "https://www.dealabs.com/bons-plans/pc-portable-samsung-galaxy-book4-edge-se-156-fhd-60hz-copilotpc-snapdragon-x-8-go-ram-256-3493041",
-  "https://www.chollometro.com/ofertas/go-tan-salsa-sriracha-mild-suave-de-pimientos-chiles-rojos-y-ajo-6-botes-de-215ml-2130918",
-  "https://www.hotukdeals.com/deals/minisforum-deg1-oculink-egpu-dock-station-5074162",
-  "https://www.hotukdeals.com/deals/weezer-weezer-blue-vinyl-5074161",
-  "https://www.hotukdeals.com/deals/vitabiotics-ultra-vitamin-d3-1000iu-vitamin-d3-tablets-96-tablets-5074160",
-  "https://www.hotukdeals.com/deals/sgs-workstation-5074159",
   "https://www.mydealz.de/deals/2-tage-1-nacht-im-4-superior-hilton-dusseldorf-inkl-fruhstuck-fur-nur-99eur-fur-2-personen-2901778",
   "https://www.mydealz.de/deals/canyon-inflite-al-slx-6-se-cyclocross-bike-mint-alu-rahmen-carbon-gabel-sram-apex-xplr-1x12-dt-swiss-2901777",
   "https://www.mydealz.de/deals/panasonic-lumix-s-24mm-f18-l-mount-vollformat-fur-effektiv-599-eur-inkl-versand-nach-cashback-2901776",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/pulsera-fossil-heritage-d-link-para-hombre-en-acero-inoxidable-jf04770040-2131501",
   "https://www.chollometro.com/ofertas/zapatillas-new-balance-1906-unisex-en-color-shipyardoregano-2131500",
   "https://www.hotukdeals.com/deals/free-parsnips-and-brussell-sprouts-asda-peterborough-rivergate-5074616",
-  "https://www.hotukdeals.com/deals/the-omega-man-1971-arrow-video-4k-uhd-blu-ray-limited-edition-pre-order-wcode-sold-by-rarewaves-outlet-5074613"
+  "https://www.hotukdeals.com/deals/the-omega-man-1971-arrow-video-4k-uhd-blu-ray-limited-edition-pre-order-wcode-sold-by-rarewaves-outlet-5074613",
+  "https://www.mydealz.de/deals/ibood-2x-woodwick-ellipse-duftkerzen-evening-onyx-mit-knisterndem-holzdocht-je-50-std-brenndauer-2045-eurstuck-2902065",
+  "https://www.dealabs.com/bons-plans/meuleuse-dangle-brushless-bosch-professional-gws-18v-8-l-boxx-06019n9001-sans-chargeur-ni-batterie-3493295",
+  "https://www.dealabs.com/bons-plans/pc-portable-15-microsoft-surface-laptop-snapdragon-x-elite-16-go-ram-1-to-ssd-noir-3493294",
+  "https://www.dealabs.com/bons-plans/lindt-lindor-bouchees-de-chocolat-au-lait-et-pistache-200g-clayes-souilly-77-3493290",
+  "https://www.chollometro.com/ofertas/esdemarca-con-descuentos-adicionales-de-hasta-un-20-con-envio-express-2131508",
+  "https://www.chollometro.com/ofertas/herramienta-aplicadora-de-silicona-2131505",
+  "https://nl.pepper.com/aanbiedingen/aquapark-io-standaardeditie-gratis-ps4-game-met-trophies-433810",
+  "https://www.hotukdeals.com/deals/triplast-essential-cable-ties-black-200mm-x-25mm-pack-of-100-5074618",
+  "https://www.hotukdeals.com/deals/mega-man-battle-network-legacy-collection-vol1-vol2-pcsteam-5074617"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798287402.2906854,
-  "ebay": 1798288434.6995645
+  "geizhals": 1798289356.9557788,
+  "ebay": 1798289356.9557788
  },
  "ebay_seen": {
   "187110721591": 139.1,
