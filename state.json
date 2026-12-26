@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/nici-glubschi-15cm-x-mas-rentier-fur-550eur-prime-2901535",
-  "https://www.dealabs.com/bons-plans/boitier-pc-corsair-2800x-rs-r-argb-micro-atx-blanc-3492821",
-  "https://www.chollometro.com/ofertas/cerda-batin-polar-real-madrid-con-cinturon-talla-5-anos-2130403",
-  "https://www.chollometro.com/ofertas/bburago-143-f1-ferrari-deluxe-set-de-regalo-con-expositor-soporte-2130399",
-  "https://www.chollometro.com/ofertas/gratis-bunnyhop-en-microsoft-store-pc-2130398",
-  "https://www.chollometro.com/ofertas/columbia-konos-trillium-atr-zapatillas-de-trail-running-color-verde-5490eur-2130395",
   "https://www.chollometro.com/ofertas/sakuna-of-rice-and-ruin-estatua-pvc-17-princess-sakuna-re-run-22-cm-2130394",
   "https://www.chollometro.com/ofertas/chaqueta-bomber-jack-jones-para-hombre-color-gris-castlerock-tallas-xs-s-m-l-y-xxl-2130393",
   "https://www.chollometro.com/ofertas/chaqueta-de-antelina-jack-jones-beis-para-hombre-2130392",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/titan-multi-spray-gun-free-cc-5074263",
   "https://www.hotukdeals.com/deals/rushing-beat-x-return-of-the-brawl-brothers-switch-2-5074262",
   "https://www.hotukdeals.com/deals/salter-smart-scale-pro-1193-bfx-kitchen-scale-10kg-5074261",
-  "https://www.hotukdeals.com/deals/11-non-verbal-reasoning-practice-papers-500-question-at-amazon-boxing-day-sale-5074267"
+  "https://www.hotukdeals.com/deals/11-non-verbal-reasoning-practice-papers-500-question-at-amazon-boxing-day-sale-5074267",
+  "https://www.mydealz.de/deals/calvin-klein-herren-ss-classic-monogram-tee-2pk-lv04rd001g-t-shirts-2er-pack-grosse-l-prime-2901842",
+  "https://www.mydealz.de/deals/apple-airtag-2-generation-tracker-prime-2901841",
+  "https://nl.pepper.com/aanbiedingen/007-first-light-legacy-edition-incl-replica-golden-gun-xbox-series-433775",
+  "https://www.hotukdeals.com/deals/baby-room-offer-ps10-off-every-ps50-spent-on-baby-essentials-car-seats-cots-cribs-travel-5074271",
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-gift-bar-extra-large-850-g-5074270",
+  "https://www.hotukdeals.com/deals/powera-advantage-wireless-controller-for-nintendo-switch-2-mario-yoshi-5074269"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798247940.6742268,
-  "ebay": 1798247940.6742268
+  "ebay": 1798248984.5256789
  },
  "ebay_seen": {
   "187110721591": 139.1,
