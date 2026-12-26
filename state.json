@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T00:47:26+00:00"
+   "checked": "2026-12-26T01:20:25+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T00:48:16+00:00"
+   "checked": "2026-12-26T01:20:13+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T00:47:09+00:00"
+   "checked": "2026-12-26T01:19:44+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T00:46:49+00:00"
+   "checked": "2026-12-26T01:19:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T00:47:37+00:00"
+   "checked": "2026-12-26T01:19:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T00:48:02+00:00"
+   "checked": "2026-12-26T01:20:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T00:46:30+00:00"
+   "checked": "2026-12-26T01:19:32+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/aujourdhui-uniquement-15eur-offerts-des-200eur-dachats-sur-le-son-linformatique-et-le-petit-electromenager-via-code-noel15-3492817",
-  "https://www.dealabs.com/bons-plans/guitare-electrique-epiphone-les-paul-standard-60s-figured-fuchsia-gig-bag-inclus-3492816",
   "https://www.dealabs.com/bons-plans/jeu-de-societe-asmodee-killer-party-3492815",
   "https://www.dealabs.com/bons-plans/disque-vinyle-akhenaton-meteque-et-mat-titres-rares-et-inedits-edition-limitee-3492814",
   "https://www.hotukdeals.com/deals/granblue-fantasy-relink-endless-ragnarok-day-one-edition-nintendo-switch-2-5073883",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/ventes-privees-jusqua-40-sur-une-selection-darticles-3493110",
   "https://www.dealabs.com/bons-plans/cadran-montre-connectee-dadam45-graphic-watch-face-gratuit-sur-android-dematerialise-play-store-3493109",
   "https://www.hotukdeals.com/deals/lacuna-nintendo-switch-digital-download-ps089-at-nintendo-eshop-5074258",
-  "https://www.hotukdeals.com/deals/lego-creator-3in1-haunted-mansion-31167-5074257"
+  "https://www.hotukdeals.com/deals/lego-creator-3in1-haunted-mansion-31167-5074257",
+  "https://www.hotukdeals.com/deals/nike-football-tottenham-hotspurs-2627-third-shirt-size-xs-xl-home-shirt-ps4499-size-xs-xxl-5074260",
+  "https://www.hotukdeals.com/deals/9-night-w2-adults-2-kids-half-term-all-inclusive-5-star-resort-12-22-feb-nr-sharm-el-sheikh-ps4833pppn-incl-london-luton-flights-5074259"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798245979.1359131,
-  "ebay": 1798247019.0126934
+  "geizhals": 1798247940.6742268,
+  "ebay": 1798247940.6742268
  },
  "ebay_seen": {
   "187110721591": 139.1,
