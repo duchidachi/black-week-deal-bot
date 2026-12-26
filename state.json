@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T06:15:06+00:00"
+   "checked": "2026-12-26T06:48:19+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T06:15:42+00:00"
+   "checked": "2026-12-26T06:49:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T06:16:27+00:00"
+   "checked": "2026-12-26T06:48:05+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T06:15:24+00:00"
+   "checked": "2026-12-26T06:48:52+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T06:15:56+00:00"
+   "checked": "2026-12-26T06:48:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T06:16:57+00:00"
+   "checked": "2026-12-26T06:49:10+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T06:16:38+00:00"
+   "checked": "2026-12-26T06:50:05+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/pack-tablette-tactile-samsung-galaxy-tab-a11-11-128-go-gris-enceinte-jbl-clip5-noir-3492838",
-  "https://www.chollometro.com/ofertas/team-ninja-nioh-3-para-ps5-en-formato-fisico-version-pal-europa-2130484",
-  "https://www.chollometro.com/ofertas/swing-coche-antiguo-mini-cooper-con-caja-de-regalo-2130483",
-  "https://www.chollometro.com/ofertas/tenda-re3l-wi-fi-7-router-be3600-de-doble-banda-wifi-mesh-3-x-puertos-gigabit-wanlan-5-antenas-verticales-4k-qam-mlo-nfc-2130479",
-  "https://www.chollometro.com/ofertas/vinilo-muchachito-bombo-infierno-2130477",
-  "https://www.chollometro.com/ofertas/nike-mens-barcelona-regular-fit-track-jacket-2130476",
-  "https://www.chollometro.com/ofertas/burrito-blanco-juego-de-sabanas-diseno-545-para-cama-150-160-cm-color-coral-2130474",
-  "https://www.chollometro.com/ofertas/vinilo-magyar-posse-ramdom-avenger-2130473",
   "https://www.chollometro.com/ofertas/pantalon-verde-reebok-2130472",
   "https://www.chollometro.com/ofertas/on-zapatillas-de-running-cloudsurfer-trail-2-wp-2130469",
   "https://www.chollometro.com/ofertas/sfc-super-figure-collection-abystyle-studio-figura-grendizer-2130467",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/sale-further-reductions-up-to-60-off-new-styles-added-womens-mens-kids-home-beauty-5074332",
   "https://www.hotukdeals.com/deals/the-north-face-glacier-full-zip-fleece-jacket-in-navy-sizes-s-m-xl-2xl-free-delivery-5074337",
   "https://www.dealabs.com/bons-plans/home-trainer-tacx-neo-2t-smart-avec-zwift-cog-and-click-3493141",
-  "https://www.hotukdeals.com/deals/workpro-46pcs-stabby-ratchet-set-with-dfc-code-free-c-c-5074338"
+  "https://www.hotukdeals.com/deals/workpro-46pcs-stabby-ratchet-set-with-dfc-code-free-c-c-5074338",
+  "https://www.mydealz.de/deals/bullrich-salz-bei-sodbrennen-magenbeschwerden-50-tabletten-prime-spar-abo-2901867",
+  "https://www.preisjaeger.at/deals/ninja-autobarista-pro-ae1052eu-siebtrager-vollautomat-kegelmahlwerk-13-getranke-cold-brew-2-bohnenbehalter-2-kg-kaffee-gratis-374912",
+  "https://www.dealabs.com/bons-plans/ace-combat-8-wings-of-theve-edition-deluxe-sur-ps5-3493143",
+  "https://www.dealabs.com/bons-plans/spta-eponge-de-polissage-set-de-polissage-5-pieces-125mm-hex-logic-pad-eponge-polir-kit-pour-voiture-3493140",
+  "https://www.dealabs.com/bons-plans/climatiseur-local-mobile-midea-mppxa-09crn7-qb6-9000-btu-blanc-3493142",
+  "https://www.dealabs.com/bons-plans/boomerang-fu-version-dematerialisee-3493137",
+  "https://www.hotukdeals.com/deals/lego-brickheadz-transformers-megatron-robot-vehicle-40924-5074340",
+  "https://www.hotukdeals.com/deals/titan-nail-gun-stapler-electric-ttb970nst-32mm-second-fix-straight-soft-grip-refurbished-with-code-iforcemarket-uk-mainland-5074339"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798265692.17799,
-  "ebay": 1798266742.3521824
+  "geizhals": 1798267665.8963761,
+  "ebay": 1798267665.8963761
  },
  "ebay_seen": {
   "187110721591": 139.1,
