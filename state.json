@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T17:14:43+00:00"
+   "checked": "2026-12-26T17:47:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T17:13:27+00:00"
+   "checked": "2026-12-26T17:45:44+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T17:14:09+00:00"
+   "checked": "2026-12-26T17:47:24+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T17:13:58+00:00"
+   "checked": "2026-12-26T17:46:23+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T17:13:46+00:00"
+   "checked": "2026-12-26T17:46:09+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T17:13:08+00:00"
+   "checked": "2026-12-26T17:46:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T17:14:25+00:00"
+   "checked": "2026-12-26T17:46:53+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/gutschein/ibood-750eur-rabatt-ab-2-artikeln-75eur-bestellwert-374915",
-  "https://www.dealabs.com/bons-plans/cables-de-demarrage-access-25-mm2-35-m-3493153",
-  "https://www.chollometro.com/ofertas/recopilacion-ultimas-oportunidades-en-atida-con-cupon-extra50-2131169",
-  "https://www.chollometro.com/ofertas/safta-mochila-infantil-con-asas-safta-pinguino-azul-2131168",
-  "https://www.chollometro.com/ofertas/stanley-quencher-h2o-flowstate-tumbler-118l-2131166",
-  "https://www.chollometro.com/ofertas/adidas-essentials-linear-hoodie-sudadera-con-capucha-mujer-2131167",
-  "https://www.hotukdeals.com/deals/lucozade-sport-orange-sports-drink-4-x-500ml-5074372",
   "https://www.hotukdeals.com/deals/cartwright-butler-brilliantly-buttery-chocolate-orange-shortbread-rounds-in-tin-150g-5074371",
   "https://www.hotukdeals.com/deals/smart-sunglasses-5074370",
   "https://www.mydealz.de/deals/silent-service-12-1985-at-gog-pc-u-boot-sim-2901897",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/philips-cabezales-de-recambio-para-afeitadora-electrica-compatibles-con-series-1000-y-3000autoafiladas-3-piezas-modelo-sh3050-2131768",
   "https://nl.pepper.com/aanbiedingen/gratis-lego-peperkoektrein-bij-eur75-uitgave-433784",
   "https://www.hotukdeals.com/deals/gap-mens-oregon-boots-tan-or-black-5074867",
-  "https://www.hotukdeals.com/deals/9-x-mr-muscle-oven-cleaner-300ml-3-x-pack-of-3-heavy-duty-no-scrub-formula-ps1237-ps1080-ss-5074866"
+  "https://www.hotukdeals.com/deals/9-x-mr-muscle-oven-cleaner-300ml-3-x-pack-of-3-heavy-duty-no-scrub-formula-ps1237-ps1080-ss-5074866",
+  "https://www.mydealz.de/deals/fissler-topfset-original-profi-collection-5-tlg-2902171",
+  "https://www.dealabs.com/bons-plans/range-moto-rothewald-charge-maximale-250-kg-pour-bequille-centrale-3493412",
+  "https://www.dealabs.com/bons-plans/cafe-lavazza-en-grains-decafeine-2-paquets-pour-le-prix-d1-3493411",
+  "https://www.chollometro.com/ofertas/especieros-para-cocina-de-acero-al-carbono-negro-de-2-niveles-2131776",
+  "https://www.chollometro.com/ofertas/afeitadora-electrica-philips-serie-5000-s546618-con-recortadora-de-precision-cabezal-flexible-360-y-funda-2131775",
+  "https://www.chollometro.com/ofertas/seiko-clock-reloj-de-pared-color-dorado-perla-l-368an-x-368al-centimetros-2131774",
+  "https://www.chollometro.com/ofertas/aspirador-de-tapicerias-shark-powerpro-sin-cable-100-w-para-liquidos-y-manchas-inalambrico-edicion-mascotas-blanco-2131773"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798305153.4731607,
-  "ebay": 1798306206.2146862
+  "geizhals": 1798307127.9444203,
+  "ebay": 1798307127.9444203
  },
  "ebay_seen": {
   "187110721591": 139.1,
