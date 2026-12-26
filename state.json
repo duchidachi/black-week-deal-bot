@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T05:43:32+00:00"
+   "checked": "2026-12-26T06:15:06+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T05:42:51+00:00"
+   "checked": "2026-12-26T06:15:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T05:42:22+00:00"
+   "checked": "2026-12-26T06:16:27+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T05:43:46+00:00"
+   "checked": "2026-12-26T06:15:24+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T05:42:36+00:00"
+   "checked": "2026-12-26T06:15:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T05:43:21+00:00"
+   "checked": "2026-12-26T06:16:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T05:44:00+00:00"
+   "checked": "2026-12-26T06:16:38+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/xiaomi-gaming-monitor-g24i-2026-2130449",
-  "https://www.chollometro.com/ofertas/piano-infantil-con-microfono-con-grabacion-2130448",
-  "https://www.chollometro.com/ofertas/rrecopilacion-zapatillas-adidas-para-nin-at-s-2130442",
-  "https://www.hotukdeals.com/deals/yellowstone-season-one-amazon-prime-video-5073904",
-  "https://www.mydealz.de/deals/rivarossi-hr2891acs-dampflok-schlepptenderlok-5620-drg-ac-digital-sound-spur-h0-2901554",
-  "https://www.mydealz.de/deals/penny-monster-energy-05-l-versch-sorten-fur-088-eur-mit-app-099-eur-ohne-app-statt-159-eur-uvp-zzgl-025-eur-pfand-2901553",
   "https://www.preisjaeger.at/deals/billa-25-markerl-in-kronen-zeitung-inkl-immer-clever-preise-374911",
   "https://www.preisjaeger.at/deals/lokal-fisher-price-schlummer-otter-einschlafhilfe-mit-atembewegung-musik-und-licht-ab-0-monaten-374910",
   "https://www.preisjaeger.at/deals/xxxlutz-steakwochen-ab-9-eur-374893",
@@ -1558,7 +1552,13 @@
   "https://www.mydealz.de/deals/dyson-v8-cyclone-2026-akku-staubsauger-150-aw-bis-60-min-054-l-inkl-6-aufsatzen-21199-eur-inkl-versand-at-enzinger-2901861",
   "https://www.hotukdeals.com/deals/alex-kidd-in-miracle-world-dx-ps4-ps5-digital-playstation-store-5074316",
   "https://www.hotukdeals.com/deals/4x-fully-fitted-michelin-crossclimate-2-24540-r19-xl-ev-all-weather-tyres-wcode-5074315",
-  "https://www.hotukdeals.com/deals/garmin-edge-out-front-bike-mount-5074314"
+  "https://www.hotukdeals.com/deals/garmin-edge-out-front-bike-mount-5074314",
+  "https://www.mydealz.de/deals/gratis-berlin-kostenlose-technikworkshops-fur-kinder-lego-roboter-bauen-eigene-gamecontroller-programmieren-3d-design-vieles-mehr-2901862",
+  "https://nl.pepper.com/aanbiedingen/rituals-winter-sale-tm-50-433780",
+  "https://www.hotukdeals.com/deals/lego-star-wars-at-at-with-snowspeeder-75440-5074320",
+  "https://www.hotukdeals.com/deals/koss-kph30i-clear-on-ear-open-back-headphones-with-microphone-5074319",
+  "https://www.hotukdeals.com/deals/deluxe-christmas-crackers-10-pack-5074318",
+  "https://www.hotukdeals.com/deals/jason-bourne-4k-ultra-hd-blu-ray-5074317"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798263723.1476116,
-  "ebay": 1798264766.8342302
+  "geizhals": 1798265692.17799,
+  "ebay": 1798265692.17799
  },
  "ebay_seen": {
   "187110721591": 139.1,
