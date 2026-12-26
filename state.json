@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/segway-ninebot-patinete-electrico-modelo-zt3-pro-e-2130441",
   "https://www.chollometro.com/ofertas/nike-sneakers-injected-phylon-blanco-2130439",
   "https://www.chollometro.com/ofertas/milan-estuche-portatodo-ovalado-serie-especial-sports-2130438",
   "https://www.chollometro.com/ofertas/beurer-sc-11-aqua-blue-bob-esponja-cepillo-de-dientes-electrico-para-ninos-2130436",
@@ -1558,7 +1557,8 @@
   "https://nl.pepper.com/aanbiedingen/walibi-family-friends-deal-vanaf-4-personen-eur-68-pp-433777",
   "https://www.hotukdeals.com/deals/nike-utility-laptop-backpack-37l-black-5074303",
   "https://www.chollometro.com/ofertas/crashbots-2131097",
-  "https://www.hotukdeals.com/deals/thule-travel-packing-cube-set-of-4-pond-grey-5074304"
+  "https://www.hotukdeals.com/deals/thule-travel-packing-cube-set-of-4-pond-grey-5074304",
+  "https://www.chollometro.com/ofertas/shatterwall-2131098"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798257819.7671974,
-  "ebay": 1798257819.7671974
+  "ebay": 1798258866.4410934
  },
  "ebay_seen": {
   "187110721591": 139.1,
