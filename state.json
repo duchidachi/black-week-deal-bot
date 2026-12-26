@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/denkriesen-stadt-land-vollpfosten-party-edition-374926",
-  "https://www.dealabs.com/bons-plans/iniu-allume-cigare-usb-c-60w-chargeur-voiture-avec-1m-100w-cable-usb-c-3493216",
-  "https://www.dealabs.com/bons-plans/party-games-for-the-holidays-8-jeux-steam-humble-bundle-3493214",
-  "https://www.chollometro.com/ofertas/atomic-heart-gold-edition-ps4ps5-2131345",
-  "https://www.chollometro.com/ofertas/apple-watch-se-3-gps-40mm-blanco-estrella-chip-s10-64gb-pantalla-always-on-temperatura-18h-50m-2131347",
-  "https://www.chollometro.com/ofertas/borras-el-juego-de-laliga-2526-juego-de-mesa-de-estrategia-basado-en-la-ea-sports-2131344",
-  "https://www.chollometro.com/ofertas/pack-schesir-grill-filetes-de-caballa-y-sardina-con-calamar-en-salsa-para-gatos-adultos-12-x-70-g-total-840-g-cad-31102027-2131343",
-  "https://www.chollometro.com/ofertas/beurer-bc-27-tensiometro-de-muneca-con-deteccion-de-arritmias-indicador-de-riesgo-en-color-muneca-14-195-cm-2131342",
   "https://nl.pepper.com/aanbiedingen/11-steam-games-incl-bluey-spongebob-paw-patrol-big-family-fun-bundle-433756",
   "https://www.hotukdeals.com/deals/nike-football-psg-2627-home-jersey-all-sizes-5074460",
   "https://www.hotukdeals.com/deals/tianxia-board-game-board-and-dice-t-series-5074459",
@@ -1558,7 +1550,15 @@
   "https://www.mydealz.de/deals/parfumeden-armaf-odyssey-homme-white-editon-eau-de-parfum-100ml-suss-wurziger-herrenduft-1985eur-o-2150eur-im-ebay-otto-store-2902235",
   "https://www.dealabs.com/bons-plans/sac-de-voyage-north-face-base-camp-duffel-s-3493476",
   "https://www.chollometro.com/ofertas/schmidt-spiele-juego-de-mesa-para-1-jugador-51231-importado-de-alemania-2131922",
-  "https://www.chollometro.com/ofertas/jack-jones-sobrecamisa-ontario-2-colores-2131921"
+  "https://www.chollometro.com/ofertas/jack-jones-sobrecamisa-ontario-2-colores-2131921",
+  "https://www.dealabs.com/bons-plans/logitech-g-pro-x2-superstrike-lightspeed-souris-gaming-3493484",
+  "https://www.dealabs.com/bons-plans/lypumso-lot-de-3-boites-cadeau-lumineux-noel-3493482",
+  "https://www.chollometro.com/ofertas/pyramid-international-super-mario-tech-sticker-mushroom-kingdom-rd-rs461456-2131926",
+  "https://www.chollometro.com/ofertas/sonic-super-stars-pc-2131925",
+  "https://www.chollometro.com/ofertas/caja-draft-night-magic-the-gathering-tortugas-ninja-en-ingles-2131923",
+  "https://www.hotukdeals.com/deals/ecoflow-stream-micro-inverter-5074982",
+  "https://www.hotukdeals.com/deals/crew-clothing-mia-pinafore-dress-navy-check-5074981",
+  "https://www.hotukdeals.com/deals/lindt-santa-advent-calendar-160g-50p-was-ps850-at-morrisons-5074980"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798316989.814427,
-  "ebay": 1798316989.814427
+  "ebay": 1798318054.8273032
  },
  "ebay_seen": {
   "187110721591": 139.1,
