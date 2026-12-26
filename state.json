@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/edeka-nordwest-red-bull-energy-drink-versch-sorten-250ml-dose-2901793",
-  "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-sur-ps5-dematerialise-3493070",
-  "https://www.dealabs.com/bons-plans/raquette-padel-nox-at10-pro-cup-soft-2027-3493069",
-  "https://www.dealabs.com/bons-plans/film-le-mans-66-4k-ultra-hd-blu-ray-3493068",
-  "https://www.hotukdeals.com/deals/einhell-tp-cd-1860-li-i-bl-18v-brushless-combi-drill-40ah-18v-slimline-power-x-change-plus-li-ion-battery-5074182",
-  "https://www.mydealz.de/deals/gigabyte-b650m-aorus-elute-ax-ice-am5-mainboard-2901798",
-  "https://www.dealabs.com/bons-plans/pc-portable-samsung-galaxy-book6-pro-16-32-go-1-to-3493073",
-  "https://www.dealabs.com/bons-plans/samsung-galaxy-s22-128-go-noir-5g-3493071",
-  "https://www.dealabs.com/bons-plans/robot-multifonctions-continental-edison-cerm600b-3493072",
-  "https://www.chollometro.com/ofertas/puppetronic-disney-buzz-lightyear-muneco-animatronico-interactivo-2130981",
-  "https://www.chollometro.com/ofertas/pack-de-4-figuras-tomy-super-mario-squirtlers-mario-goomba-champinon-y-flor-de-fuego-2130979",
-  "https://www.chollometro.com/ofertas/stor-taza-de-ceramica-3d-patrulla-canina-500ml-2130978",
   "https://nl.pepper.com/aanbiedingen/gratis-op-pc-the-seven-enchantments-at-epic-games-store-433772",
   "https://www.mydealz.de/deals/lee-herren-jeans-straight-fit-extreme-motion-regular-passform-2901797",
   "https://www.mydealz.de/deals/thrustmaster-tca-captain-pack-x-airbus-edition-xbox-pc-prime-2901795",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/2-for-1-nights-sale-inc-breakfast-2-people-36-hotels-eg-4-lumley-castle-2-nights-w-breakfast-from-ps110-ps55-per-nt-solo-ps45-per-nt-5074660",
   "https://www.hotukdeals.com/deals/mcvities-victoria-biscuits-5074659",
   "https://www.hotukdeals.com/deals/alan-wake-epic-games-5074658",
-  "https://www.hotukdeals.com/deals/european-sleeper-train-sale-brussels-prague-paris-berlin-brussels-milan-shared-bed-ps26pp-private-up-to-5-ps128-janfeb-travel-5074657"
+  "https://www.hotukdeals.com/deals/european-sleeper-train-sale-brussels-prague-paris-berlin-brussels-milan-shared-bed-ps26pp-private-up-to-5-ps128-janfeb-travel-5074657",
+  "https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087",
+  "https://www.chollometro.com/ofertas/cuisinart-cleanburn-fogon-sin-humo-50-cm-para-jardin-camping-y-playa-minimo-humo-maximo-calor-doble-combustible-lena-y-pellets-9kg-2131546",
+  "https://www.chollometro.com/ofertas/okyuk-calendario-de-adviento-2026-calendario-adviento-de-dinosaurios-para-ninos-con-16-dinosaurios-unicos-2131544",
+  "https://www.chollometro.com/ofertas/dielisa-royal-vit-jalea-real-colageno-acido-hialuronico-complemento-alimenticio-con-500mg-de-jalea-real-20-viales-2131543",
+  "https://www.chollometro.com/ofertas/sennheiser-rs175-sistema-de-auriculares-inalambricos-digitales-on-ear-2131542",
+  "https://www.chollometro.com/ofertas/d-link-g416c-router-wi-fi-6-ax1500-4g-lte-router-movil-con-ranura-sim-lte-cat-6-hasta-15-gbps-2131540",
+  "https://www.hotukdeals.com/deals/russell-hobbs-17l-manual-microwave-rhmm731b-as-instore-asda-5074666",
+  "https://www.hotukdeals.com/deals/frog-tape-green-multi-surface-painters-masking-tape-indoor-painting-and-decorating-for-sharp-lines-and-no-paint-bleed-48mm-x-55m-5074665",
+  "https://www.hotukdeals.com/deals/ben-hur-4k-ultra-hd-wcode-5074663",
+  "https://www.hotukdeals.com/deals/amouage-reflection-20-off-5074664",
+  "https://www.hotukdeals.com/deals/belkin-boostcharge-30w-usb-c-to-c-wall-charger-plus-cable-white-free-cc-5074662",
+  "https://www.hotukdeals.com/deals/acer-ce270ux-27-inch-qd-oled-2560x1440-240hz-003ms-white-monitor-5074661"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798291324.7810528,
-  "ebay": 1798291324.7810528
+  "ebay": 1798292381.0886953
  },
  "ebay_seen": {
   "187110721591": 139.1,
