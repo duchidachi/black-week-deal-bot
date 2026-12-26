@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T18:19:17+00:00"
+   "checked": "2026-12-26T18:51:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T18:18:42+00:00"
+   "checked": "2026-12-26T18:52:12+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T18:20:05+00:00"
+   "checked": "2026-12-26T18:53:08+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T18:19:36+00:00"
+   "checked": "2026-12-26T18:51:47+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T18:18:57+00:00"
+   "checked": "2026-12-26T18:51:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T18:19:48+00:00"
+   "checked": "2026-12-26T18:52:48+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T18:18:28+00:00"
+   "checked": "2026-12-26T18:52:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sonos-ace-auriculares-inalambricos-bluetooth-con-cancelacion-activa-de-ruido-2131234",
-  "https://www.chollometro.com/ofertas/reloj-seiko-prospex-samurai-hbb001k1-145th-anniversary-ed-limitada-9999-piezas-mov-automatico-caja-417mm-20atm200m-2131239",
-  "https://www.chollometro.com/ofertas/zapatillas-casa-snoopy-peluche-tallas-36-a-41-2131238",
-  "https://www.chollometro.com/ofertas/pack-6200g-cafe-molido-starbucks-house-blend-tostado-medio-12-kg-total-100-arabica-toffee-y-cacao-2131237",
-  "https://www.chollometro.com/ofertas/pijama-largo-polar-snoopy-tallas-xs-a-xl-2131236",
-  "https://www.chollometro.com/ofertas/gafas-inteligentes-oakley-meta-hstn-negrotransparente-12mp-3k-meta-ai-32gb-ipx4-bateria-8h48h-2131235",
-  "https://www.chollometro.com/ofertas/the-north-face-bolsa-de-viaje-31-l-2131233",
-  "https://www.chollometro.com/ofertas/munich-open-01-zapatillas-hombre-tallas-41-al-46-2131232",
-  "https://www.chollometro.com/ofertas/pijama-largo-mickey-algodon-tallas-xs-a-xl-2131231",
-  "https://www.chollometro.com/ofertas/reloj-citizen-tsuyosa-two-tone-nj0154-80h-mov-automatico-zafiro-caja-40mm-2131230",
-  "https://www.chollometro.com/ofertas/atril-de-tela-2131229",
-  "https://www.chollometro.com/ofertas/samsung-galaxy-watch8-40mm-bluetooth-plata-galaxy-ai-exynos-w1000-3nm-32gb-zafiro-gps-dual-31-anos-2131228",
   "https://www.chollometro.com/ofertas/adidas-womens-zapatilla-barreda-lo-2131227",
   "https://www.chollometro.com/ofertas/reloj-citizen-tsuyosa-shore-nj0231-56l-turquesa-y-nj0230-59l-azul-mov-automatico-zafiro-caja-40mm-2131226",
   "https://www.chollometro.com/ofertas/depiladora-philips-serie-8000-bre70900-wet-dry-32-pinzas-ceramicas-proguide-luz-led-360-60-min-2131225",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/sci-fi-thriller-rd-brady-extinction-threshold-the-vostok-virus-series-book-1-kindle-edition-5074898",
   "https://www.hotukdeals.com/deals/white-stuff-womens-lois-print-cardigan-natural-multi-sizes-8-20-5074897",
   "https://www.hotukdeals.com/deals/solarpunk-full-game-on-card-switch-2-5074896",
-  "https://www.hotukdeals.com/deals/up-to-50-off-mens-womens-kids-clothing-sale-with-20-extra-off-with-code-5074895"
+  "https://www.hotukdeals.com/deals/up-to-50-off-mens-womens-kids-clothing-sale-with-20-extra-off-with-code-5074895",
+  "https://www.mydealz.de/deals/mediamarktsaturn-lg-50qned72b6b-50-4k-qned-mini-led-smart-tv-2026-60-hz-webos-26-fur-399-eur-inkl-versand-2902191",
+  "https://www.mydealz.de/deals/kaufland-red-bull-verschiedene-sorten-025-liter-2902190",
+  "https://www.mydealz.de/deals/doppelherz-omega-3-1000-vegan-120-kapseln-hochdosierte-omega-3-2902189",
+  "https://www.chollometro.com/ofertas/camiseta-interior-de-manga-larga-abanderado-thermal-color-blanco-2131829",
+  "https://www.chollometro.com/ofertas/auriculares-gaming-corsair-virtuoso-max-wireless-anc-bluetooth-dolby-atmos-pcps5mac-carbono-2131828",
+  "https://www.chollometro.com/ofertas/miquelrius-calendario-2027-de-pared-a3-espanol-completo-12-meses-vista-mensual-espacio-para-anotar-festivos-santoral-fases-lunares-2131827",
+  "https://www.chollometro.com/ofertas/united-colors-of-benetton-sisterland-blush-cherry-estuche-de-eau-de-toilette-80-ml-para-mujer-y-locion-corporal-75-ml-2131826",
+  "https://www.hotukdeals.com/deals/superdry-womens-baggy-parachute-pants-black-sizes-xss-xl-5074905",
+  "https://www.hotukdeals.com/deals/plateup-collectors-edition-ps5-5074904",
+  "https://www.hotukdeals.com/deals/shimano-pd-r8000-ultegra-spd-sl-carbon-road-pedals-black-pair-5074903",
+  "https://www.hotukdeals.com/deals/star-trek-voyager-across-the-unknown-deluxe-edition-ps5-5074902",
+  "https://www.hotukdeals.com/deals/oliver-bonas-womens-blue-green-checked-v-neck-collar-cotton-midi-dress-sizes-4-18-5074901"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798309096.4562047,
-  "ebay": 1798310145.1786702
+  "geizhals": 1798311067.2034426,
+  "ebay": 1798311067.2034426
  },
  "ebay_seen": {
   "187110721591": 139.1,
