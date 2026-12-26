@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T16:08:21+00:00"
+   "checked": "2026-12-26T16:41:18+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T16:07:16+00:00"
+   "checked": "2026-12-26T16:41:38+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T16:07:03+00:00"
+   "checked": "2026-12-26T16:40:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T16:08:04+00:00"
+   "checked": "2026-12-26T16:39:53+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T16:08:36+00:00"
+   "checked": "2026-12-26T16:40:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T16:08:53+00:00"
+   "checked": "2026-12-26T16:41:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T16:07:45+00:00"
+   "checked": "2026-12-26T16:40:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/geox-zapatillas-sin-cordones-ciberdron-zapatillas-ninos-tallas-24-al-35-2131073",
-  "https://www.chollometro.com/ofertas/otterbox-funda-react-necklace-magsafe-iphone-15-plus14-plus-2131072",
-  "https://www.hotukdeals.com/deals/ms-evelyn-wooden-bobbin-table-lamp-5074347",
-  "https://www.hotukdeals.com/deals/the-daily-bakery-4-christmas-donuts-212g-5074346",
-  "https://www.mydealz.de/deals/ford-explorer-premium-rwd-mit-286-ps-79-kwh-und-555-km-wltp-pano-hud-360-warmepumpe-ahk-bo-21-zoll-forderfahig-dt-neuwagen-2901807",
-  "https://www.mydealz.de/deals/adidas-unisex-kids-disney-micky-maus-t-shirt-in-grau-diverse-grossen-2901874",
-  "https://www.mydealz.de/deals/rewe-perwoll-renew-7-weichspuler-780-ml-39-wl-11-gratis-2-flaschen-fur-349-eur-eff-175-eurst-ab-2812-2901873",
-  "https://www.mydealz.de/deals/mainz-kunsthalle-sonderausstellung-fabrik-der-begehrlichkeiten-gratis-statt-8-eur-regularer-eintritt-2901-23052027-2901872",
-  "https://www.mydealz.de/deals/philips-sonicare-diamondclean-9000-elektrische-zahnbursten-2x-schwarz-prime-2901871",
-  "https://www.dealabs.com/bons-plans/lot-2-plaquettes-de-beurre-moule-paysan-breton-plusieurs-varietes-2-x-250-gr-3493146",
-  "https://www.chollometro.com/ofertas/star-trek-voyager-across-the-unknown-deluxe-edition-ps5-xbox-series-x-2131128",
-  "https://www.chollometro.com/ofertas/mavi-adriana-jeans-para-mujer-pantalones-vaqueros-push-up-mujer-2131127",
   "https://www.chollometro.com/ofertas/toms-alpargata-mocasines-planos-hombre-tallas-39-al-47-2131126",
   "https://www.chollometro.com/ofertas/vaso-termico-stanley-1913-quencher-h20-flowstate-089-l-cornflower-gloss-limited-acero-inoxidable-sin-bpa-2131125",
   "https://www.chollometro.com/ofertas/adidas-hombre-response-2-zapatillas-de-correr-tallas-39-al-50-2131124",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/caly-tim-bird-pajaro-mecanico-volador-de-40-cm-con-alcance-de-hasta-50-metros-2131708",
   "https://www.hotukdeals.com/deals/tcl-75q7d-uk-75-inch-rgb-mini-led-4k-hdr10-smart-tv-2000-nits-5074832",
   "https://www.hotukdeals.com/deals/crocs-getaway-triangle-flip-selected-sizes-5074831",
-  "https://www.hotukdeals.com/deals/thoughtfully-gourmet-foods-festive-coffee-syrups-gift-set-gingerbread-cinnamon-hazelnut-135ml-5074830"
+  "https://www.hotukdeals.com/deals/thoughtfully-gourmet-foods-festive-coffee-syrups-gift-set-gingerbread-cinnamon-hazelnut-135ml-5074830",
+  "https://www.mydealz.de/deals/beesi-biene-wildbienenhotel-bambus-schilf-modular-2902150",
+  "https://www.mydealz.de/deals/pokemon-wellewind-nintendo-switch-2-vorbesteller-preisgarantie-2902148",
+  "https://www.mydealz.de/deals/al-ko-382-li-easy-113842-akku-rasenmaher-38-cm-inkl-2-18-v4-ah-und-ladegerat-bosch-home-garden-2902149",
+  "https://www.dealabs.com/bons-plans/casque-steelseries-arctis-nova-1-son-spatial-360-pour-pc-et-consoles-3493391",
+  "https://www.chollometro.com/ofertas/littlest-pet-shop-estuche-sweet-and-style-tienda-4-en-1-pack-de-3-animales-15-accesorios-1-tarjeta-1-codigo-roblox-2131717",
+  "https://www.chollometro.com/ofertas/aspirador-escoba-dyson-v8-advanced-2-en-1-130-aw-054l-40-min-bateria-motorbar-antienredos-254kg-2131711",
+  "https://www.chollometro.com/ofertas/baileys-original-irish-cream-pack-taza-de-regalo-licor-de-crema-de-whisky-irlandesa-con-certificacion-b-corp-700-ml-cr-2131715",
+  "https://www.chollometro.com/ofertas/teazers-vibrador-mujer-conejito-2131714",
+  "https://www.chollometro.com/ofertas/skip-ultimate-45-dosis-mimosin-azul-vital-56-dosis-por-1484-eur-en-el-corte-ingles-con-codigo-limpiezadto-recogida-gratis-2131713",
+  "https://www.chollometro.com/ofertas/figuras-star-wars-the-black-series-luke-skywalker-y-grogu-hasbro-15-cm-9-accesorios-2131712",
+  "https://www.hotukdeals.com/deals/alpine-trek-boxing-day-sale-up-to-86-off-from-68p-to-ps1249-15076-items-reduced-5074836",
+  "https://www.hotukdeals.com/deals/baileys-extra-thick-pouring-cream-250ml-clubcard-price-5074835"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798301203.2606392,
-  "ebay": 1798302256.8549168
+  "geizhals": 1798303179.0164406,
+  "ebay": 1798303179.0164406
  },
  "ebay_seen": {
   "187110721591": 139.1,
