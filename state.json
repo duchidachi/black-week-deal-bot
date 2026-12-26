@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T19:24:28+00:00"
+   "checked": "2026-12-26T19:58:39+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T19:24:46+00:00"
+   "checked": "2026-12-26T19:57:31+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T19:25:14+00:00"
+   "checked": "2026-12-26T19:57:19+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T19:25:34+00:00"
+   "checked": "2026-12-26T19:58:12+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T19:25:03+00:00"
+   "checked": "2026-12-26T19:58:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T19:24:05+00:00"
+   "checked": "2026-12-26T19:57:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T19:24:18+00:00"
+   "checked": "2026-12-26T19:57:59+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/zapatillas-under-armour-charged-bandit-trail-4-negro-marron-verde-todas-las-tallas-2131310",
-  "https://www.chollometro.com/ofertas/dolce-gabbana-dolce-rose-eau-de-toilette-50ml-2131309",
-  "https://www.chollometro.com/ofertas/cargador-de-coche-electrico-onexus-ox1-trifasico-22-kw-balanceo-de-carga-app-y-cable-de-75-m-2131308",
-  "https://www.chollometro.com/ofertas/kinzo-49353-raspador-2131302",
-  "https://www.chollometro.com/ofertas/apli-kids-20142-pizarra-lcd-infantil-con-40-plantillas-letras-y-numeros-pantalla-lcd-de-83-pulgadas-lapiz-2131305",
-  "https://www.chollometro.com/ofertas/womensecret-pijama-hombre-sudadera-dibujo-tallas-s-a-xxl-hay-que-registrarse-para-aplicar-el-codigo-2131301",
-  "https://www.hotukdeals.com/deals/rosamo-luggage-sets-3-piecesuitcase-set-202428hardsideluggage-with-spinner-wheelstravel-luggage22x14x9-airline-approved-5074440",
-  "https://www.hotukdeals.com/deals/nutrichef-13-piece-non-stick-pots-pans-set-for-gas-electric-hob-black-5074439",
-  "https://www.hotukdeals.com/deals/diesel-only-the-brave-eau-de-toilette-125ml-5074438",
-  "https://www.hotukdeals.com/deals/argon-tableware-blue-green-ombre-pack-of-6-bone-china-coffee-mugs-330ml-sbrinkit-ltdfba-5074437",
   "https://www.hotukdeals.com/deals/ryobi-18v-one-lithium-40ah-20ah-battery-dual-pack-5074436",
   "https://www.hotukdeals.com/deals/bottom-the-complete-series-1-3-dvd-2005-adrian-edmondson-cert-15-3-discs-wcode-5074429",
   "https://www.hotukdeals.com/deals/nike-running-acg-pegasus-trail-trainers-in-white-black-sizes-75-to-13-wcode-5074435",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/brandit-bw-parka-flag-chaqueta-negro-2131881",
   "https://www.hotukdeals.com/deals/carolina-herrera-bad-boy-cobalt-elixir-eau-de-parfum-150ml-5074952",
   "https://www.hotukdeals.com/deals/limp-bizkit-greatest-hits-cd-5074951",
-  "https://www.hotukdeals.com/deals/mcvities-victoria-biscuit-selection-490g-in-store-north-london-stamford-hill-morrisons-5074950"
+  "https://www.hotukdeals.com/deals/mcvities-victoria-biscuit-selection-490g-in-store-north-london-stamford-hill-morrisons-5074950",
+  "https://www.mydealz.de/deals/actionharibo-banane-105-kg-499eur-475-eurkg-2902219",
+  "https://www.mydealz.de/deals/super-duolingo-12-monate-individual-abo-fur-nur-5-eur-statt-7190-eur-neukunden-ohne-aktives-abo-via-egypt-vpn-2902218",
+  "https://www.preisjaeger.at/deals/memoria-pc-kostenlos-bei-gog-holen-und-behalten-374924",
+  "https://www.chollometro.com/ofertas/vaqueros-de-mujer-twiggy-lulu-por-1121eur-en-varias-tallas-y-colores-2131888",
+  "https://www.chollometro.com/ofertas/amig-sarten-de-hierro-fundido-o31-cm-reparto-uniforme-del-calor-y-alta-resistencia-2131887",
+  "https://nl.pepper.com/aanbiedingen/duo-lingo-70-korting-bij-jaarabonnement-433826",
+  "https://www.hotukdeals.com/deals/gardena-secateurs-premiumcut-fresh-wood-precision-5074957",
+  "https://www.hotukdeals.com/deals/wild-feet-mens-christmas-socks-gift-pack-3-pairs-size-7-11-with-code-5074956",
+  "https://www.hotukdeals.com/deals/d-mobile-120gb-unlim-minutes-and-texts-5074954",
+  "https://www.hotukdeals.com/deals/gloworb-led-glass-stag-christmas-decoration-h95mm-free-cc-only-5074953"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798313034.150526,
-  "ebay": 1798314094.4932995
+  "geizhals": 1798315020.3830562,
+  "ebay": 1798315020.3830562
  },
  "ebay_seen": {
   "187110721591": 139.1,
