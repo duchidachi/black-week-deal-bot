@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/vodafone-netz-sim-only-eff-5-monate-0eur-spusu-allnetsms-flat-10gb-5g-200mbits-schweiz-roaming-1000-minuten-in-die-eu-fur-590eurmonat-2901548",
-  "https://www.preisjaeger.at/deals/turtle-beach-recon-70-gaming-headset-weiss-fur-nintendo-switch-40-mm-treiber-klapp-mikrofon-mit-mute-35-mm-klinke-374909",
   "https://www.chollometro.com/ofertas/nike-sneakers-air-skyline-low-cuero-nike-air-rosa-2130457",
   "https://www.chollometro.com/ofertas/cable-de-red-cat-6-ethernet-sftp-rj45-15-metros-2130456",
   "https://www.chollometro.com/ofertas/refrigeracion-liquida-argb-2130454",
@@ -1558,7 +1556,9 @@
   "https://www.preisjaeger.at/deals/google-play-store-bei-mydealz-gesehen-pdf-reader-editor-pro-kostenlos-statt-1099-374934",
   "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-ultra-remis-a-neuf-3493135",
   "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-remis-a-neuf-3493134",
-  "https://nl.pepper.com/aanbiedingen/newbalnce-fuelcell-rebel-v5-hardloopschoenen-433778"
+  "https://nl.pepper.com/aanbiedingen/newbalnce-fuelcell-rebel-v5-hardloopschoenen-433778",
+  "https://www.mydealz.de/deals/conscript-directors-cut-nintendo-eshop-neuer-bestpreis-549eur-oder-die-deluxe-edition-fur-624eur-metacritic-74-userscore-78-2901860",
+  "https://nl.pepper.com/aanbiedingen/asics-novablast-6-hardloopschoenen-433779"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798263723.1476116,
-  "ebay": 1798263723.1476116
+  "ebay": 1798264766.8342302
  },
  "ebay_seen": {
   "187110721591": 139.1,
