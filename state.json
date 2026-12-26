@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T15:02:49+00:00"
+   "checked": "2026-12-26T15:34:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T15:01:58+00:00"
+   "checked": "2026-12-26T15:35:35+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T15:02:11+00:00"
+   "checked": "2026-12-26T15:35:06+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T15:02:37+00:00"
+   "checked": "2026-12-26T15:35:22+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T15:01:24+00:00"
+   "checked": "2026-12-26T15:34:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T15:03:01+00:00"
+   "checked": "2026-12-26T15:35:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T15:01:40+00:00"
+   "checked": "2026-12-26T15:33:58+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-chocolate-gift-bar-extra-large-850-g-5074270",
-  "https://www.hotukdeals.com/deals/powera-advantage-wireless-controller-for-nintendo-switch-2-mario-yoshi-5074269",
-  "https://www.mydealz.de/deals/thermocafe-thermobecher-05-l-9-std-heiss-18-std-kalt-spulmaschinenfest-prime-2901844",
-  "https://www.mydealz.de/deals/siemens-iq500-gefrierschrank-161-x-70-cm-290-l-coupon-13079eur-63920eur-prime-2901843",
-  "https://www.hotukdeals.com/deals/vivanco-bti-6080-tilt-tv-wall-mount-bracket-up-to-85-inch-5074274",
-  "https://www.hotukdeals.com/deals/beats-studio-pro-over-ear-headphones-40h-battery-anc-sandstone-5074273",
-  "https://www.hotukdeals.com/deals/beats-360-wireless-overear-headphones-black-pink-cloud-sky-5074272",
   "https://www.dealabs.com/bons-plans/batterie-de-cuisine-tefal-ingenio-emotion-l896s504-tous-feux-dont-induction-inox-3493111",
   "https://www.hotukdeals.com/deals/david-beckham-bold-instinct-eau-de-parfum-for-men-notes-of-laurel-leaf-nutmeg-and-smoky-woo-75ml-5074277",
   "https://www.hotukdeals.com/deals/siramico-coatings-anti-mould-paint-10-years-resistant-1-litre-ps1273-wvoucher-10-at-checkout-and-max-ss-5074276",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/ugreen-ws220-dots-wireless-earbuds-bluetooth-60-ear-buds-light-weight-headphonesdeep-bass-sound-35h-play-earphones-with-app-with-code-5074788",
   "https://www.hotukdeals.com/deals/animal-lisbon-mens-waterproof-parka-navy-5074787",
   "https://www.hotukdeals.com/deals/splatoon-raiders-nintendo-switch-2-5074786",
-  "https://www.hotukdeals.com/deals/unbeatable-free-to-keep-from-2612-5074784"
+  "https://www.hotukdeals.com/deals/unbeatable-free-to-keep-from-2612-5074784",
+  "https://www.dealabs.com/bons-plans/interrupteur-sans-fil-zigbee-30-sonoff-snzb-01p-3-options-de-controle-compatible-avec-alexa-smartthings-ifttt-3493359",
+  "https://www.dealabs.com/bons-plans/oreiller-moelleux-anti-acariens-60x60cm-proneem-tex-home-3493358",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-priorities-edition-famille-3493356",
+  "https://www.chollometro.com/ofertas/10-marcadores-naranja-neon-faber-castell-2131650",
+  "https://www.chollometro.com/ofertas/maqueta-autobus-valencia-cf-2131651",
+  "https://www.hotukdeals.com/deals/glinet-comet-pro-gl-rm10-remote-kvm-wi-fi-6-4k-at-30hz-passthrough-touchscreen-32gb-emmc-with-code-glinet-official-store-5074790",
+  "https://www.hotukdeals.com/deals/diesel-only-the-brave-eau-de-toilette-125ml-5074789"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798297267.4355426,
-  "ebay": 1798298304.3348842
+  "geizhals": 1798299225.744579,
+  "ebay": 1798299225.744579
  },
  "ebay_seen": {
   "187110721591": 139.1,
