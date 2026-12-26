@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T04:04:06+00:00"
+   "checked": "2026-12-26T04:37:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T04:04:18+00:00"
+   "checked": "2026-12-26T04:36:52+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T04:05:06+00:00"
+   "checked": "2026-12-26T04:38:34+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T04:05:25+00:00"
+   "checked": "2026-12-26T04:38:21+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T04:03:53+00:00"
+   "checked": "2026-12-26T04:37:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T04:04:34+00:00"
+   "checked": "2026-12-26T04:38:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T04:04:47+00:00"
+   "checked": "2026-12-26T04:37:21+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/strikesphere-kick-tracker-famosa-entrenador-de-toques-con-pelota-y-pantalla-led-mrk00002-2130435",
   "https://www.chollometro.com/ofertas/zapatillas-le-coq-sportif-hombre-veloce-i-2130433",
   "https://www.chollometro.com/ofertas/rockrider-bicicleta-de-montana-doble-suspension-aluminio-xc-race-700-s-azul-2130432",
   "https://nl.pepper.com/aanbiedingen/40-kerstkorting-op-bosrandnl-vondels-disney-lemax-efteling-annas-collection-ornamenten-kerstdorpen-verlichting-en-kunstkerstbomen-433732",
@@ -1558,7 +1557,8 @@
   "https://www.chollometro.com/ofertas/shatterwall-2131098",
   "https://www.dealabs.com/bons-plans/ecran-pc-gaming-27-gigabyte-go27q32-dalle-oled-resolution-2k-qhd-3493122",
   "https://www.dealabs.com/bons-plans/dragonkin-the-banished-sur-pc-steam-dematerialise-3493121",
-  "https://www.chollometro.com/ofertas/blasphemous-2131101"
+  "https://www.chollometro.com/ofertas/blasphemous-2131101",
+  "https://www.hotukdeals.com/deals/11-non-verbal-reasoning-practice-papers-crack-the-pattern-500-challenging-nvr-questions-at-amazon-5074305"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798257819.7671974,
-  "ebay": 1798258866.4410934
+  "geizhals": 1798259790.7697527,
+  "ebay": 1798259790.7697527
  },
  "ebay_seen": {
   "187110721591": 139.1,
