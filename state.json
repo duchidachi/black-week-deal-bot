@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T05:10:28+00:00"
+   "checked": "2026-12-26T05:43:32+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T05:10:47+00:00"
+   "checked": "2026-12-26T05:42:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T05:10:16+00:00"
+   "checked": "2026-12-26T05:42:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T05:10:05+00:00"
+   "checked": "2026-12-26T05:43:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T05:09:32+00:00"
+   "checked": "2026-12-26T05:42:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T05:11:13+00:00"
+   "checked": "2026-12-26T05:43:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T05:09:46+00:00"
+   "checked": "2026-12-26T05:44:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/versablast-4-blackpure-silver-sizes-555-5073903",
-  "https://www.hotukdeals.com/deals/ps25-off-first-time-fast-charging-at-fastned-5073902",
-  "https://www.hotukdeals.com/deals/cheap-boxing-day-turkey-in-sainsburys-forestside-5073901",
   "https://www.hotukdeals.com/deals/regatta-mens-dover-fleece-lined-waterproof-insulated-bomber-jacket-4-colours-size-xs-4xl-wcode-free-delivery-for-members-5073900",
   "https://www.hotukdeals.com/deals/coyote-vs-acme-4k-ultra-hd-5073899",
   "https://www.hotukdeals.com/deals/msi-refurbished-claw-a8-bz2em-043uk-handheld-gaming-console-amd-ryzen-z2-extreme-1-tb-ssd-very-good-condition-5073898",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/womens-alexander-hooded-polartec-fleece-5074307",
   "https://www.mydealz.de/deals/pdf-reader-editor-pro-google-playstore-2901857",
   "https://www.mydealz.de/deals/amazon-citizen-eco-drive-herrenuhr-91-gramm-super-titanium-saphire-glas-solar-10-bar-wasserdicht-240-tage-gangreserve-2901858",
-  "https://www.hotukdeals.com/deals/cherry-dw-9100-slim-wireless-keyboard-and-mouse-set-silverwhite-uk-layout-5074310"
+  "https://www.hotukdeals.com/deals/cherry-dw-9100-slim-wireless-keyboard-and-mouse-set-silverwhite-uk-layout-5074310",
+  "https://www.dealabs.com/bons-plans/titan-quest-sur-android-3493130",
+  "https://www.dealabs.com/bons-plans/garmin-edge-1040-gps-velo-3493129",
+  "https://www.hotukdeals.com/deals/fairy-30-minute-miracle-platinum-plus-dishwasher-tablets-82-capsules-5074311"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798261759.999675,
-  "ebay": 1798262797.384604
+  "geizhals": 1798263723.1476116,
+  "ebay": 1798263723.1476116
  },
  "ebay_seen": {
   "187110721591": 139.1,
