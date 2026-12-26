@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T13:57:13+00:00"
+   "checked": "2026-12-26T14:29:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T13:55:52+00:00"
+   "checked": "2026-12-26T14:29:07+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T13:56:41+00:00"
+   "checked": "2026-12-26T14:30:22+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T13:56:54+00:00"
+   "checked": "2026-12-26T14:28:48+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T13:55:23+00:00"
+   "checked": "2026-12-26T14:30:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T13:56:25+00:00"
+   "checked": "2026-12-26T14:29:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T13:55:34+00:00"
+   "checked": "2026-12-26T14:28:29+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pelle-sol-heavy-duty-floor-scrubbing-brush-yard-brush-with-telescopic-handle-5074198",
-  "https://www.hotukdeals.com/deals/blueys-happy-snaps-deluxe-edition-xbox-series-x-5074197",
-  "https://www.hotukdeals.com/deals/netac-nv3000-2tb-nvme-ssd-pcie-30-m2-2280mm-internal-solid-state-drive-up-to-3100mbs-high-performance-for-pc-notebook-5074196",
-  "https://www.hotukdeals.com/deals/samsung-galaxy-z-fold8-ultra-512gb-violet-shadow-ai-smartphone-12gb-5000mah-battery-200mp-camera-3-year-warranty-uk-version-5074195",
-  "https://www.mydealz.de/deals/karcher-nass-trockensauger-wd-3-s-v-17420-1000-watt-2901814",
-  "https://www.mydealz.de/deals/lidl-mix-match-3-spirituosen-kaufen-gunstigster-artikel-gratis-2901813",
-  "https://www.chollometro.com/ofertas/cargador-universal-usb-c-de-130w-para-portatil-2131021",
-  "https://www.chollometro.com/ofertas/telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020",
-  "https://www.hotukdeals.com/deals/russell-hobbs-28366-worcester-4-slice-toaster-grey-free-cc-5074199",
-  "https://www.mydealz.de/deals/gratis-geld-zuruck-oral-b-zahnpasta-2901816",
-  "https://www.mydealz.de/deals/wie-viel-kann-ich-ausgeben-premium-budget-app-kostenlos-google-play-storeandroid-2901815",
-  "https://www.dealabs.com/bons-plans/blasphemous-sur-nintendo-switch-dematerialise-3493103",
-  "https://www.chollometro.com/ofertas/le-creuset-sarten-baja-antiadherente-3-ply-acero-inoxidable-28-cm-2131027",
-  "https://www.chollometro.com/ofertas/logitech-mx-ergo-s-trackball-inalambrico-ergonomico-2048-dpi-bluetooth-logi-bolt-usb-c-6-botones-clic-silencioso-120-dias-pcmac-2131026",
-  "https://www.chollometro.com/ofertas/puzzle-3d-kikkerland-craneo-de-madera-64-4eur-antes-11eur-en-el-corte-ingles-2131025",
   "https://www.chollometro.com/ofertas/zapatillas-nike-mujer-pacific-ltr-2131023",
   "https://www.hotukdeals.com/deals/guinness-world-records-2027-5074204",
   "https://www.hotukdeals.com/deals/lego-speed-champions-77260-the-fast-and-the-furious-toyota-supra-mk4-5074203",
@@ -1558,7 +1543,22 @@
   "https://www.hotukdeals.com/deals/maveek-magnetic-men-6-pcs-poseable-magnetic-people-desk-decor-office-gifts-5074720",
   "https://www.hotukdeals.com/deals/5-black-forest-gateau-hot-drinking-chocolate-sachets-5074719",
   "https://www.hotukdeals.com/deals/den-of-thieves-pantera-4k-uhd-blu-ray-5074718",
-  "https://www.hotukdeals.com/deals/smeg-smf04cruk-50s-style-stand-mixer-cream-5074717"
+  "https://www.hotukdeals.com/deals/smeg-smf04cruk-50s-style-stand-mixer-cream-5074717",
+  "https://www.mydealz.de/deals/samsung-65-zoll-micro-rgb-tv-r95h-2026-4k-bis-165-hz-gmr65r95hatxzg-kauflandexpertdeutschland-2902111",
+  "https://www.mydealz.de/deals/only-sons-herren-onsraff-quilt-jacket-otw-vd-onsraff-quilt-jacket-otw-vd-1er-pack-grosse-m-prime-2902110",
+  "https://www.mydealz.de/deals/korg-nutekt-nts-1-digital-synth-kit-diy-bausatz-ohne-loten-monophoner-synth-multimode-filter-3-effekte-arpeggiator-midiaudio-in-2902109",
+  "https://www.dealabs.com/bons-plans/pc-portable-asus-vivobook-16-ryzen-5-16-go-ram-256-go-ssd-avec-code-adherents-fnac-3493333",
+  "https://www.dealabs.com/bons-plans/dragon-quest-iii-hd-2d-remake-sur-nintendo-switch-3493332",
+  "https://www.chollometro.com/ofertas/pack-logitech-g923-trueforce-pedales-playseat-challenge-x-logitech-edition-ps5ps4pc-envio-gratis-2131593",
+  "https://www.chollometro.com/ofertas/revolution-pro-aceite-milagroso-aceite-facial-nutritivo-y-reafirmante-suavizante-con-colageno-botanico-30-ml-2131592",
+  "https://www.chollometro.com/ofertas/birba-galletas-camprodon-280-gr-2131587",
+  "https://www.hotukdeals.com/deals/5-tier-heavy-duty-galvanised-adjustable-shelf-racking-unit-storage-rack-875kg-capacity-2-sets-for-ps2434-see-op-5074730",
+  "https://www.hotukdeals.com/deals/cadbury-mini-snow-balls-bar-350g-5074729",
+  "https://www.hotukdeals.com/deals/homcom-electric-fireplace-freestanding-stove-with-led-flame-thermostat-2000w-with-code-aosom-mhstar-uk-store-5074728",
+  "https://www.hotukdeals.com/deals/kingdom-come-deliverance-ii-pc-key-5074727",
+  "https://www.hotukdeals.com/deals/gingerbread-reversible-duvet-cover-and-pillowcase-set-single-cot-bed-ps350-or-double-ps5-clearance-free-cc-5074726",
+  "https://www.hotukdeals.com/deals/castlevania-belmonts-curse-pc-key-5074725",
+  "https://www.hotukdeals.com/deals/3-peaks-durable-square-dog-bed-green-medium-5074715"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798293302.718517,
-  "ebay": 1798294373.8749583
+  "geizhals": 1798295295.1496382,
+  "ebay": 1798295295.1496382
  },
  "ebay_seen": {
   "187110721591": 139.1,
