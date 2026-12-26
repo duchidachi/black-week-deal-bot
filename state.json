@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T20:32:06+00:00"
+   "checked": "2026-12-26T21:03:50+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T20:30:53+00:00"
+   "checked": "2026-12-26T21:04:26+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T20:31:12+00:00"
+   "checked": "2026-12-26T21:05:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T20:30:20+00:00"
+   "checked": "2026-12-26T21:04:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T20:30:34+00:00"
+   "checked": "2026-12-26T21:03:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T20:31:30+00:00"
+   "checked": "2026-12-26T21:03:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T20:31:50+00:00"
+   "checked": "2026-12-26T21:04:41+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lunettes-connectees-ia-ray-ban-meta-gen-2-skyler-noir-brillant-camera-12-mp-video-3k-autonomie-8h-3493222",
-  "https://www.dealabs.com/bons-plans/ventes-privees-devred-50-3493220",
-  "https://www.dealabs.com/bons-plans/pantalon-de-jogging-erima-ts-pour-hommes-enfants-3493218",
-  "https://www.chollometro.com/ofertas/jamonero-bejar-el-corte-ingles-de-madera-recogida-en-tienda-gratuita-2131356",
-  "https://www.chollometro.com/ofertas/picart-select-adult-sterilised-pollo-y-vacuno-comida-humeda-para-gatos-esterilizados-24-x-95-g-cad-20092027-2131355",
-  "https://www.chollometro.com/ofertas/recopilacion-salud-y-belleza-2131354",
   "https://nl.pepper.com/aanbiedingen/40-korting-op-diverse-kerstartikelen-433792",
   "https://www.hotukdeals.com/deals/adidas-originals-mens-superstar-trainers-white-size-12-only-wcode-5074468",
   "https://www.hotukdeals.com/deals/everdell-silverfrost-collectors-edition-5074467",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/my-protein-30-gelules-dhuile-de-noix-de-coco-et-de-collagene-3493485",
   "https://www.chollometro.com/ofertas/samsung-galaxy-buds3-fe-auriculares-inalambricos-audio-360-cancelacion-de-ruido-y-llamadas-claras-funcion-gemini-ai-negro-tb-en-gris-2131936",
   "https://www.chollometro.com/ofertas/icepeak-guantes-hayden-4-colores-en-oferta-2131934",
-  "https://www.hotukdeals.com/deals/crescent-pharma-paracetamol-500mg-16-caplets-29p-free-click-collect-at-savers-5074986"
+  "https://www.hotukdeals.com/deals/crescent-pharma-paracetamol-500mg-16-caplets-29p-free-click-collect-at-savers-5074986",
+  "https://www.mydealz.de/deals/actionkettle-intense-truffel-meersalz-100-g-089eur-890-eurkg-2902243",
+  "https://www.mydealz.de/deals/listerine-advanced-white-mundspulung-milder-geschmack-6-x-500-ml-2902242",
+  "https://www.mydealz.de/deals/toronto-kanada-direktflug-von-munchen-mit-air-canada-hin-ruckflug-ab-476eur-apr-mai-2902241",
+  "https://www.chollometro.com/ofertas/tous-llavero-oso-teddy-bear-dorado-2131939",
+  "https://www.chollometro.com/ofertas/audible-099eur-x-4meses-20eurbonus-2131938",
+  "https://www.hotukdeals.com/deals/dreo-dr-hsh035-whole-room-heater-725-in-black-discount-at-checkout-5074987"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798316989.814427,
-  "ebay": 1798318054.8273032
+  "geizhals": 1798318981.0617476,
+  "ebay": 1798318981.0617476
  },
  "ebay_seen": {
   "187110721591": 139.1,
