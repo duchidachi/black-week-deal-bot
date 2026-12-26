@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/lego-43026-nike-air-force-1-374930",
-  "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-athenes-ath-grece-du-21-au-28-mars-2027-bagage-inclus-transavia-france-3493001",
-  "https://www.dealabs.com/bons-plans/sweat-a-capuche-new-york-yankees-couleur-gris-m-et-l-3493000",
-  "https://www.dealabs.com/bons-plans/5-golden-keys-pour-tous-les-jeux-borderlands-et-tiny-tina-code-shift-hxftb-sk3rw-tj333-ttbtt-hkw53-3492999",
-  "https://www.dealabs.com/bons-plans/chaussettes-a-neige-textile-xl-perform-tools-tx9-homologuees-b26-3492998",
-  "https://www.chollometro.com/ofertas/zapatillas-mujer-viva-speed-tallas-37-a-44-excepto-43-2130826",
-  "https://www.chollometro.com/ofertas/superdry-hooded-faux-fur-fuji-mid-length-coat-abrigo-de-invierno-dark-oxblood-2130825",
-  "https://www.chollometro.com/ofertas/acer-swift-16-ai-oled-sf16-71t-78hv-16-tactil-intel-core-ultra-x7-358h-16gb-512gb-ssd-2130824",
-  "https://www.chollometro.com/ofertas/camiseta-hombre-levis-red-tab-vintage-tee-varios-colores-tallas-de-s-a-xl-2130823",
-  "https://www.chollometro.com/ofertas/essence-the-slim-stick-de-larga-duracion-cuidado-expresion-del-resultado-color-intenso-mate-17g-2130822",
-  "https://www.chollometro.com/ofertas/3-x-gallina-blanca-caldo-gourmet-de-pescado-con-bogavante-100-natural-1l-cada-unidad-2130821",
   "https://www.chollometro.com/ofertas/x-3-milka-favourites-biscoff-bombones-de-chocolate-edicion-navidadx-3-de-140g-bombones-milka-con-sabores-populares-y-el-sabor-biscoff-2130819",
   "https://www.chollometro.com/ofertas/camiseta-jackjones-jjeorganic-relaxed-tee-ss-o-neck-de-corte-relajado-tallas-de-xs-a-xxl-y-varios-colores-2130818",
   "https://www.hotukdeals.com/deals/ohs-adults-water-resistant-sherpa-drying-robe-monochrome-greenpink-burgundypink-5074107",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/kitory-cuchillo-jamonero-30-cm-acero-inoxidable-hoja-con-alveolos-2131428",
   "https://www.hotukdeals.com/deals/eidoct-10-pack-airtight-glass-food-containers-grey-or-black-prime-exclusive-sold-by-dashug-fba-5074545",
   "https://www.hotukdeals.com/deals/zeropan-16cm-non-stick-saucepan-with-lid-12l-hybrid-stock-pot-stay-cool-handle-pfas-free-oven-safe-all-hobs-silver-12-litre-5074544",
-  "https://www.hotukdeals.com/deals/waterpik-ultra-plus-water-flosser-wp-150uk-5074543"
+  "https://www.hotukdeals.com/deals/waterpik-ultra-plus-water-flosser-wp-150uk-5074543",
+  "https://www.mydealz.de/deals/pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-2902015",
+  "https://www.mydealz.de/deals/kaufland-card-xtra-k-classic-kalifornische-pistazien-gesalzen-oder-ungesalzen-250-g-fur-249-eur-996-eurkg-ab-2812-2902014",
+  "https://www.dealabs.com/bons-plans/super-duolingo-3493262",
+  "https://www.dealabs.com/bons-plans/air-fryer-ninja-dualzone-max-dz400eu-95-l-6-en-1-avec-code-3493261",
+  "https://www.chollometro.com/ofertas/new-balance-990v6-made-in-usa-u990rt6-grisrojo-varias-tallas-2131438",
+  "https://www.chollometro.com/ofertas/set-de-construccion-dragon-ball-casa-kame-2131437",
+  "https://www.chollometro.com/ofertas/mgas-miniverse-make-it-mini-mini-coleccionables-el-senor-de-los-anillos-sorpresa-diy-juego-de-resina-replicas-apto-para-coleccionistas-2131436",
+  "https://www.chollometro.com/ofertas/caja-htpc-silverstone-gd11-sst-gd11b-negra-2131434",
+  "https://nl.pepper.com/aanbiedingen/steam-against-the-storm-pc-eur299-433762",
+  "https://www.hotukdeals.com/deals/asda-cadbury-snowy-fingers-5074548",
+  "https://www.hotukdeals.com/deals/diablo-iv-cross-gen-bundle-xbox-series-xxbox-one-5074547"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798283472.5874865,
-  "ebay": 1798283472.5874865
+  "ebay": 1798284516.7554083
  },
  "ebay_seen": {
   "187110721591": 139.1,
