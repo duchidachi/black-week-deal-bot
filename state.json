@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/oneblade-360visage-qp273431-3492966",
-  "https://www.dealabs.com/bons-plans/skechers-chaussures-a-enfiler-le-coussin-de-talon-maintient-votre-pied-en-securite-semelle-interieure-en-mousse-a-memoire-de-forme-3492965",
-  "https://www.dealabs.com/bons-plans/007-first-light-dematerialise-pcps5-xbox-3492964",
-  "https://www.chollometro.com/ofertas/reloj-armani-exchange-2130737",
-  "https://www.hotukdeals.com/deals/sainsburys-butchers-choice-british-pork-british-bacon-pigs-in-blankets-x12-260g-nectar-price-5074057",
-  "https://www.hotukdeals.com/deals/sainsburys-butchers-choice-british-pork-sausagemeat-400g-nectar-price-5074056",
-  "https://www.hotukdeals.com/deals/adidas-hoops-shoes-cloud-white-core-black-bright-red-size-5-various-sizes-similar-prices-5074055",
-  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-severin-airfryer-fr2464-capacite-4l-10-programmes-dont-fonction-pizza-2100w-3492969",
-  "https://www.dealabs.com/bons-plans/erreur-de-prix-ssd-interne-samsung-860-evo-sata-iii-25-500-go-noir-3492968",
-  "https://www.dealabs.com/bons-plans/new-balance-u1906-baskets-basses-light-silver-coloured-metallic-alkaline-green-3492967",
-  "https://www.chollometro.com/ofertas/tv-philips-55pqs780112-55-qled-4k-uhd-60hz-hdr10-dolby-atmos-dtsx-titan-os-3-hdmi-earc-wi-fi-5-bluetooth-52-2130738",
-  "https://www.chollometro.com/ofertas/theo-klein-john-deere-tractor-124-juguete-motricidad-2130739",
-  "https://www.chollometro.com/ofertas/horno-multifuncion-teka-hcb-6370-de-70-l-7-funciones-a-y-guias-telescopicas-2130741",
   "https://www.chollometro.com/ofertas/sudadera-con-cremallera-jasper-pepe-jeans-en-azul-oscuro-2130740",
   "https://nl.pepper.com/aanbiedingen/v-rising-steam-code-pc-bij-loaded-433759",
   "https://www.mydealz.de/deals/life-of-the-amazonia-de-grundspiel-von-strohmann-games-fur-1-4-personen-bei-milan-spiele-versand-im-januar-2901695",
@@ -1558,7 +1545,20 @@
   "https://www.dealabs.com/bons-plans/mr-propre-nettoyant-sol-multi-usages-eucalyptus-bicarbonate-6-x-1-l-le-2-eme-lot-a-70-3493229",
   "https://www.chollometro.com/ofertas/campingaz-cr-5000-estufa-de-gas-para-interiores-con-ruedas-2131372",
   "https://www.hotukdeals.com/deals/haribo-scary-movie-night-sharing-box-380g-ps212-ss-5074483",
-  "https://www.hotukdeals.com/deals/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-upgrade-pack-dlc-europe-uk-key-5074481"
+  "https://www.hotukdeals.com/deals/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-upgrade-pack-dlc-europe-uk-key-5074481",
+  "https://www.mydealz.de/deals/wochenende-sammeldeal-angebot-fur-nintendo-switch-steam-playstation-4-5-xbox-gog-epic-games-retro-dreamcast-uvm-kostenloses-2901979",
+  "https://www.mydealz.de/deals/rowenta-instant-comfort-aqua-heizlufter-mit-zwei-heizstufen-2901978",
+  "https://www.mydealz.de/deals/bialetti-mini-express-espressokocher-fur-2-tassen-fur-1310-eur-bei-joybuy-mit-joyplus-dank-10-extra-rabatt-ohne-tassen-2901977",
+  "https://www.mydealz.de/deals/dyson-sale-zb-dyson-supersonic-nural-haartrockner-lila-2901976",
+  "https://www.preisjaeger.at/deals/dyson-big-ball-turbine-cy28-staubsauger-374938",
+  "https://www.preisjaeger.at/deals/last-minute-weihnachtsgeschenk-travelcircus-100eur-gutschein-um-nur-50eur-374830",
+  "https://www.dealabs.com/bons-plans/chaussons-sweeper-mop-go-3493234",
+  "https://www.dealabs.com/bons-plans/roguebook-pc-steam-3493233",
+  "https://www.chollometro.com/ofertas/levis-levis-tote-bag-mujer-4-colores-2131375",
+  "https://nl.pepper.com/aanbiedingen/didriksons-ilma-parka-8-dames-regenparka-blauw-433758",
+  "https://www.hotukdeals.com/deals/sportpursuit-boxing-day-sale-brooks-hyperion-3-ps4899-pegasus-42-ps5999-5074487",
+  "https://www.hotukdeals.com/deals/amazon-prime-half-price-if-you-receive-universal-credit-5074486",
+  "https://www.hotukdeals.com/deals/fable-standard-edition-pre-order-bonus-xbox-series-xspc-ww-key-5074485"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798279522.9930708,
-  "ebay": 1798279522.9930708
+  "ebay": 1798280590.717714
  },
  "ebay_seen": {
   "187110721591": 139.1,
