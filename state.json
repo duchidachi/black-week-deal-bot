@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T10:05:42+00:00"
+   "checked": "2026-12-26T10:40:28+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T10:06:01+00:00"
+   "checked": "2026-12-26T10:39:25+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T10:07:29+00:00"
+   "checked": "2026-12-26T10:39:43+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T10:06:20+00:00"
+   "checked": "2026-12-26T10:38:46+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T10:07:16+00:00"
+   "checked": "2026-12-26T10:40:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T10:06:57+00:00"
+   "checked": "2026-12-26T10:38:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T10:06:40+00:00"
+   "checked": "2026-12-26T10:39:13+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/pc-portable-16-hyperx-omen-max-ips-25k-240hz-rtx-5070-ti-12-go-140w-ultra-7-270hx-32-go-ddr5-ssd-1-to-win-11-3492974",
-  "https://www.chollometro.com/ofertas/intel-cm8071504821107-core-i5-13400f-procesador-20-mb-smart-cache-tray-2130761",
-  "https://www.mydealz.de/deals/jack-jones-herren-jjiglenn-jjicon-jj-057-50sps-noos-slim-jeans-diverse-grossen-2901706",
-  "https://www.mydealz.de/deals/tenda-re3l-wi-fi-7-dual-band-router-be3600-3x-gigabit-lan-mlo-4k-qam-mesh-nfc-5-antennen-2901705",
-  "https://www.dealabs.com/bons-plans/disque-ssd-interne-samsung-860-evo-sata-iii-25-500-go-noir-3492977",
-  "https://www.dealabs.com/bons-plans/lego-pokemon-bisaflor-glurak-and-turtok-72153-3492975",
-  "https://www.dealabs.com/bons-plans/final-fantasy-vii-sur-switch-dematerialise-nintendo-eshop-3492976",
-  "https://www.chollometro.com/ofertas/zapatillas-reebok-finale-2130770",
-  "https://www.chollometro.com/ofertas/lego-star-wars-pack-de-combate-asedio-de-mandalore-figuras-de-accion-moto-speeder-4-minifiguras-y-blasters-116-piezas-2130769",
-  "https://www.chollometro.com/ofertas/calvin-klein-ssnl-mono-plaque-35mm-fixed-lv04d7086g-cinturones-hombre-2130768",
-  "https://www.chollometro.com/ofertas/reebok-reebok-forte-lounger-2130767",
   "https://www.chollometro.com/ofertas/funko-mystery-mini-star-wars-the-mandalorian-grogu-merchandising-oficial-mini-figura-de-vinilo-en-caja-sorpresa-regalo-misterioso-cr-2130765",
   "https://www.chollometro.com/ofertas/juego-de-ajedrez-the-noble-collection-harry-potter-2130764",
   "https://www.chollometro.com/ofertas/silverstone-fara-311-caja-torre-atx-negra-ventana-cristal-templado-2-ventiladores-argb-2130763",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/levis-mens-cristobal-garage-jacket-blue-sizes-s-xl-free-inpost-click-and-collect-wcode-5074499",
   "https://www.hotukdeals.com/deals/silver-playmobil-vespa-80th-anniversary-5074498",
   "https://www.hotukdeals.com/deals/bombay-sapphire-gin-1-litre-nectar-price-5074497",
-  "https://www.hotukdeals.com/deals/loreal-men-expert-beard-oil-30ml-2-pack-ps1298-3-pack-ps1947-5074496"
+  "https://www.hotukdeals.com/deals/loreal-men-expert-beard-oil-30ml-2-pack-ps1298-3-pack-ps1947-5074496",
+  "https://www.dealabs.com/bons-plans/pack-jeux-ps5-3493243",
+  "https://www.chollometro.com/ofertas/fragrance-world-belle-dolce-eau-de-parfum-100-ml-para-mujer-aroma-afrutado-y-floral-femenino-coro-2131394",
+  "https://www.chollometro.com/ofertas/zapatillas-de-trail-under-armour-explor-trail-8-tallas-de-la-355-a-la-495-2131393",
+  "https://www.chollometro.com/ofertas/sonos-barra-de-sonido-arc-ultra-con-dolby-atmos-y-control-por-voz-sonido-envolvente-914-para-la-tele-y-la-musica-blanco-2131391",
+  "https://www.chollometro.com/ofertas/endling-extinction-is-forever-steam-2131390",
+  "https://www.chollometro.com/ofertas/fractal-design-meshify-3-white-rgb-tg-clear-tint-caja-e-atx-3-ventiladores-cristal-templado-paneles-malla-filtro-antipolvo-blanca-2131389",
+  "https://www.chollometro.com/ofertas/shimano-tourney-rd-ty200-cambio-trasero-para-bicicleta-de-67-velocidades-2131388",
+  "https://www.chollometro.com/ofertas/vaso-termo-xl-de-acero-inoxidable-sonic-de-940-ml-2131387",
+  "https://www.chollometro.com/ofertas/lost-soul-aside-ps5-2131382",
+  "https://www.hotukdeals.com/deals/dreame-l50s-pro-ultra-robot-vacuum-and-mop-white-5074502",
+  "https://www.hotukdeals.com/deals/nikon-action-8x42-binoculars-5074501"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798279522.9930708,
-  "ebay": 1798280590.717714
+  "geizhals": 1798281511.5862958,
+  "ebay": 1798281511.5862958
  },
  "ebay_seen": {
   "187110721591": 139.1,
