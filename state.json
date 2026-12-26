@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/6-botellas-vino-tinto-cru-la-maqueline-rotwein-bordeaux-2130425",
   "https://www.chollometro.com/ofertas/raimat-still-white-6-botellas-075l-8-vol-low-alcohol-perfecto-para-acompanar-aperitivos-pescados-blancos-y-ensaladas-mediterraneas-2130424",
   "https://www.chollometro.com/ofertas/the-north-face-anorak-m-huila-synthetic-regular-fit-tallas-s-y-m-2130423",
   "https://www.chollometro.com/ofertas/casco-integral-ls2-ff397-v-tech-monocolor-ece-2206-tricompuesto-hpfc-varios-colores-y-tallas-2130422",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/aspirateur-balai-tineco-one-floor-s9-artist-vendeur-tiers-3493119",
   "https://www.hotukdeals.com/deals/ikea-bolmso-dog-bed-outdoor-dark-grey-5074298",
   "https://www.hotukdeals.com/deals/procook-hand-painted-stripe-dinner-set-burgundy-12-piece-4-settings-5074297",
-  "https://www.hotukdeals.com/deals/ikea-enhet-base-frame-with-shelves-white-60x60x75cm-5074299"
+  "https://www.hotukdeals.com/deals/ikea-enhet-base-frame-with-shelves-white-60x60x75cm-5074299",
+  "https://www.mydealz.de/deals/amazon-prime-wmf-classic-line-fruhstucksmesser-set-6-teilig-23-cm-brotchenmesser-mit-wellenschliff-schwarz-2901851"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798255841.696342,
-  "ebay": 1798255841.696342
+  "ebay": 1798256895.7823603
  },
  "ebay_seen": {
   "187110721591": 139.1,
