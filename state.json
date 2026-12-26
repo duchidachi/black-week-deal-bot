@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T01:20:25+00:00"
+   "checked": "2026-12-26T01:52:21+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T01:20:13+00:00"
+   "checked": "2026-12-26T01:53:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T01:19:44+00:00"
+   "checked": "2026-12-26T01:53:38+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T01:19:12+00:00"
+   "checked": "2026-12-26T01:52:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T01:19:57+00:00"
+   "checked": "2026-12-26T01:53:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T01:20:43+00:00"
+   "checked": "2026-12-26T01:53:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T01:19:32+00:00"
+   "checked": "2026-12-26T01:52:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tp-link-deco-x55-ax3000-whole-home-mesh-wi-fi-6-system-3-pack-ps17999-at-amazon-5073884",
-  "https://www.mydealz.de/deals/queen-games-kingdom-builder-basisspiel-spiel-des-jahres-2012-kaufen-und-chili-island-top-ten-quiz-gratis-dazu-amazon-prime-2901539",
-  "https://www.mydealz.de/deals/lego-geburtstagstorte-40815-at-prime-alternate-2901538",
-  "https://www.preisjaeger.at/deals/apple-sport-loop-46-mm-original-armband-fur-die-apple-watch-klettverschluss-recyceltes-nylon-mehrere-farben-374907",
   "https://www.dealabs.com/bons-plans/sejour-a-porto-vol-inclus-marseille-mrs-porto-opopour-deux-du-3-au-6-fevrier-3492795",
   "https://www.dealabs.com/bons-plans/ballxpitt-switch-3492824",
   "https://www.dealabs.com/bons-plans/ventes-privees-nike-chaussures-mode-adidas-new-balance-timberland-spartoo-jusqua-50-3492823",
@@ -1558,7 +1554,11 @@
   "https://www.mydealz.de/deals/siemens-iq500-gefrierschrank-161-x-70-cm-290-l-coupon-13079eur-63920eur-prime-2901843",
   "https://www.hotukdeals.com/deals/vivanco-bti-6080-tilt-tv-wall-mount-bracket-up-to-85-inch-5074274",
   "https://www.hotukdeals.com/deals/beats-studio-pro-over-ear-headphones-40h-battery-anc-sandstone-5074273",
-  "https://www.hotukdeals.com/deals/beats-360-wireless-overear-headphones-black-pink-cloud-sky-5074272"
+  "https://www.hotukdeals.com/deals/beats-360-wireless-overear-headphones-black-pink-cloud-sky-5074272",
+  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-tefal-ingenio-emotion-l896s504-tous-feux-dont-induction-inox-3493111",
+  "https://www.hotukdeals.com/deals/david-beckham-bold-instinct-eau-de-parfum-for-men-notes-of-laurel-leaf-nutmeg-and-smoky-woo-75ml-5074277",
+  "https://www.hotukdeals.com/deals/siramico-coatings-anti-mould-paint-10-years-resistant-1-litre-ps1273-wvoucher-10-at-checkout-and-max-ss-5074276",
+  "https://www.hotukdeals.com/deals/einhell-power-x-change-18v-cordless-hedge-trimmer-46cm-with-20ah-battery-5074275"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798247940.6742268,
-  "ebay": 1798248984.5256789
+  "geizhals": 1798249905.7982993,
+  "ebay": 1798249905.7982993
  },
  "ebay_seen": {
   "187110721591": 139.1,
