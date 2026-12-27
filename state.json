@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T00:23:07+00:00"
+   "checked": "2026-12-27T00:54:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T00:21:58+00:00"
+   "checked": "2026-12-27T00:56:02+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T00:22:55+00:00"
+   "checked": "2026-12-27T00:55:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T00:21:32+00:00"
+   "checked": "2026-12-27T00:54:57+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T00:22:15+00:00"
+   "checked": "2026-12-27T00:55:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T00:22:40+00:00"
+   "checked": "2026-12-27T00:54:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T00:22:27+00:00"
+   "checked": "2026-12-27T00:56:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/minisforum-um880-plus-mini-pc-229eur-amd-ryzen-7-8845hs-barebone-2x-ddr5-2x-m2-radeon-780m-oculink-usb4-25g-lan-refurbished-2902052",
-  "https://www.mydealz.de/deals/skoda-peaq-selection-90-inkl-lieferung-86kwh-286ps-auch-als-sportline-oder-x-allrad-299-ps-5j-garantie-eu-neuwagen-forderfahig-2902050",
-  "https://www.chollometro.com/ofertas/masters-of-the-universe-castillo-de-grayskull-vintage-incluye-tapete-de-exposicion-y-figura-de-astronauta-2131495",
-  "https://www.chollometro.com/ofertas/merrell-sneakers-wrapt-cuero-vuelto-beige-2131494",
   "https://www.chollometro.com/ofertas/jada-dc-batman-figura-metal-7-cm-1-de-4-aleatoria-8-anos-incluye-1-figura-aleatoria-entre-4-personajes-de-batman-2131493",
   "https://www.chollometro.com/ofertas/small-foot-active-juego-de-punteria-con-escalera-de-madera-de-escalera-de-madera-para-toda-la-familia-75-cm-2131492",
   "https://www.chollometro.com/ofertas/gafas-de-sol-polarizadas-unisex-4-modelos-a-elegir-2131490",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/buzzballz-biggies-berry-cherry-limeade-ready-to-drink-cocktail-175l-5075116",
   "https://www.hotukdeals.com/deals/yale-maximum-security-bike-d-lock-free-click-collect-with-code-5075115",
   "https://www.hotukdeals.com/deals/3-x-500ml-mr-muscle-drain-unblocker-heavy-duty-fast-acting-gel-sink-unblocker-discount-at-checkout-ps146-each-ps375-ss-ps125-each-5075114",
-  "https://www.hotukdeals.com/deals/big-peat-blended-malt-scotch-whisky-536-winter-edition-2025-5075113"
+  "https://www.hotukdeals.com/deals/big-peat-blended-malt-scotch-whisky-536-winter-edition-2025-5075113",
+  "https://www.mydealz.de/deals/lidl-plus-alesto-walnusskerne-naturbelassen-200-g-fur-189-eur-945-eurkg-ab-0401-2902289",
+  "https://nl.pepper.com/aanbiedingen/saints-row-the-third-remastered-pc-incl-alle-dlc-bij-steam-433807",
+  "https://www.hotukdeals.com/deals/devil-may-cry-5-devil-hunter-edition-nintendo-switch-2-5075120",
+  "https://www.hotukdeals.com/deals/klein-bosch-kids-sink-with-water-function-and-hob-5075119"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798330870.8861687,
-  "ebay": 1798331914.956662
+  "geizhals": 1798332842.835982,
+  "ebay": 1798332842.835982
  },
  "ebay_seen": {
   "187110721591": 139.1,
