@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T10:47:24+00:00"
+   "checked": "2026-12-27T11:19:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T10:45:54+00:00"
+   "checked": "2026-12-27T11:20:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T10:46:22+00:00"
+   "checked": "2026-12-27T11:19:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T10:47:35+00:00"
+   "checked": "2026-12-27T11:19:43+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T10:46:56+00:00"
+   "checked": "2026-12-27T11:20:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T10:46:41+00:00"
+   "checked": "2026-12-27T11:18:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T10:47:07+00:00"
+   "checked": "2026-12-27T11:20:39+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/upcircle-eye-face-roller-1pc-metal-plastic-free-for-dark-circles-puffy-eyes-with-cooling-effect-to-boost-circulation-5074922",
-  "https://www.hotukdeals.com/deals/ohs-2-pack-plain-dyed-housewife-pillowcases-latte-5074921",
-  "https://www.hotukdeals.com/deals/furreal-handfuls-shy-the-panda-electronic-pet-5074920",
-  "https://www.hotukdeals.com/deals/cuktech-cp3-40w-usb-c-charger-pd30-foldable-gan-fast-charger-1m-braided-usb-c-cable-sold-by-cuktech-direct-fba-5074919",
-  "https://www.mydealz.de/deals/jd-sports-adidas-originals-handball-spezial-grau-fur-60-eur-5220-eur-mit-corporate-benefits-payback-auch-2902205",
-  "https://www.mydealz.de/deals/google-pixel-9-pro-256-gb-gebraucht-zustand-gut-back-market-2902203",
-  "https://www.mydealz.de/deals/halle-saale-stadtmuseum-ausstellung-begegnungen-von-bjorn-raupach-zur-eroffnung-gratis-statt-5-eur-2801-17-uhr-2902204",
-  "https://www.dealabs.com/bons-plans/diesel-loverdose-eau-de-parfum-pour-femme-75-ml-3493455",
-  "https://www.chollometro.com/ofertas/barra-de-sonido-samsung-hw-b400fzf-20ch-40w-woofer-integrado-bluetooth-game-mode-2131857",
-  "https://www.chollometro.com/ofertas/fury-shinai-s2-negro-silla-gaming-2131856",
-  "https://www.chollometro.com/ofertas/peluche-interactivo-furby-vibes-blue-razz-con-gafas-y-accesorios-2131855",
   "https://www.chollometro.com/ofertas/4-juegos-gratis-para-pc-en-steam-2131854",
   "https://www.chollometro.com/ofertas/reloj-citizen-super-titanium-chronograph-2131853",
   "https://www.chollometro.com/ofertas/cargador-de-pared-belkin-boostcharge-doble-usb-c-pps-60w-2-30w-carga-rapida-2131852",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/free-medium-fanta-no-added-sugar-when-you-spend-ps5-on-food-drink-via-mcdonalds-app-selected-accounts-5075346",
   "https://www.hotukdeals.com/deals/deluxe-lavish-body-spray-5075345",
   "https://www.hotukdeals.com/deals/jack-jones-mens-pablo-fit-straight-leg-jeans-27w28w-ps4-ps499-delivery-at-studio-5075344",
-  "https://www.hotukdeals.com/deals/large-french-vanilla-yankee-candle-5075343"
+  "https://www.hotukdeals.com/deals/large-french-vanilla-yankee-candle-5075343",
+  "https://www.mydealz.de/deals/parkside-ppwd-30-b2-werkstatt-sauger-mit-smart-app-steuerung-2902438",
+  "https://www.mydealz.de/deals/expert-midea-s8-saug-und-wischroboter-mit-automatischer-absaugstation-fur-22899-eur-inkl-versand-2902437",
+  "https://www.mydealz.de/deals/automatikuhr-mit-manufakturkaliber-aus-glashutte-nomos-tangente-neomatik-platingrau-ref-189-35mm-69mm-flach-am-leder-vom-konzi-2902436",
+  "https://www.dealabs.com/bons-plans/chaussettes-adidas-matelassees-mi-mollet-6-paires-3493702",
+  "https://www.dealabs.com/bons-plans/lave-linge-frontal-haier-i-pro-series-5-hw90-b14959s8u1-9-kg-1-400-trmin-a-wi-fi-3493700",
+  "https://www.dealabs.com/bons-plans/two-point-hospital-sur-pc-dematerialise-3493699",
+  "https://www.chollometro.com/ofertas/mopa-a-vapor-di4-steamclean-multi10-max-10-en-1-1500w-380-ml-elimina-el-999-de-virus-y-bacterias-envio-gratis-prime-2132508",
+  "https://www.chollometro.com/ofertas/x-2-vitroclen-limpiador-vitroceramica-e-induccion-en-crema-desincrusta-desengrasa-y-da-brillox-2-de-450-ml-2132507",
+  "https://www.chollometro.com/ofertas/warhammer-40000-space-marine-2-pcsteam-76-2132506",
+  "https://www.hotukdeals.com/deals/outrun-supreme-costco-instore-oldham-5075348",
+  "https://www.hotukdeals.com/deals/anker-67w-usb-c-fast-charger-pps-gan-3-port-compact-and-foldable-plug-by-anker-direct-fba-prime-price-5075347"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798368341.8473241,
-  "ebay": 1798369380.668073
+  "geizhals": 1798370305.5596766,
+  "ebay": 1798370305.5596766
  },
  "ebay_seen": {
   "187110721591": 139.1,
