@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T23:22:41+00:00"
+   "checked": "2026-12-27T23:56:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T23:23:39+00:00"
+   "checked": "2026-12-27T23:56:50+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T23:24:16+00:00"
+   "checked": "2026-12-27T23:56:17+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T23:23:00+00:00"
+   "checked": "2026-12-27T23:56:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T23:23:26+00:00"
+   "checked": "2026-12-27T23:57:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T23:23:56+00:00"
+   "checked": "2026-12-27T23:57:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T23:23:12+00:00"
+   "checked": "2026-12-27T23:57:07+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/superman-i-iv-collection-4k-ultra-hd-1978-2006-wcode-5075359",
-  "https://www.dealabs.com/bons-plans/blanco-evier-encastrable-1-bac-silgranit-3493722",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-ultra-hd-leon-de-luc-besson-1994-version-longue-3493721",
-  "https://nl.pepper.com/aanbiedingen/the-walking-dead-the-telltale-definitive-series-pcsteam-complete-serie-433861",
-  "https://www.hotukdeals.com/deals/craghoppers-womens-zayas-hybrid-insulating-jacket-in-navy-sizes-8-to-20-ps36-ps149-delivery-at-debenhams-5075365",
-  "https://www.hotukdeals.com/deals/peter-kays-diary-by-peter-kay-kindle-edition-5075364",
-  "https://www.hotukdeals.com/deals/tracer-trueshot-green-chalk-marker-free-cc-5075362",
-  "https://www.mydealz.de/deals/wellensteyn-parka-ocean-marine-2902448",
   "https://www.mydealz.de/deals/spar-abo-melitta-barista-crema-kaffeebohnen-starke-35-1kg-1104eur-im-5er-abo-2902447",
   "https://www.mydealz.de/deals/montech-mkey-pro-75-wireless-75-de-layout-gateron-brown-hot-swap-rgb-qmkvia-blauweiss-bei-alternate-2902446",
   "https://www.mydealz.de/deals/serengeti-park-wildcard-incl-parken-2902445",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/canon-rf-s-10-18mm-f45-63-is-stm-objetivo-portatil-calidad-imagen-gran-angular-para-paisajes-y-arquitectura-2133322",
   "https://www.chollometro.com/ofertas/marvel-spidey-and-his-amazing-friends-juguete-spidey-con-accesorio-figuras-de-accion-de-76-cm-juguetes-infantiles-de-superheroes-2133321",
   "https://www.chollometro.com/ofertas/philips-ultra-9v-baterias-alcalinas-6lr61-esenciales-para-detectores-de-humo-y-radios-paquete-de-20-2133318",
-  "https://www.chollometro.com/ofertas/almohada-de-viaje-cuello-viscoelastica-de-espuma-memoria-ajustable-y-compacta-con-mascara-de-ojos-tapones-y-bolsa-varios-colores-2133316"
+  "https://www.chollometro.com/ofertas/almohada-de-viaje-cuello-viscoelastica-de-espuma-memoria-ajustable-y-compacta-con-mascara-de-ojos-tapones-y-bolsa-varios-colores-2133316",
+  "https://www.mydealz.de/deals/personalisiert-rammstein-live-in-mexico-deluxe-edition-hardcoverbuch-256-seiten-inkl-2cd-und-br-2902725",
+  "https://www.chollometro.com/ofertas/guirnalda-luces-navidad-led-spinne-lucas-3-m-30-led-pilas-aa-varios-disenos-2133330",
+  "https://www.chollometro.com/ofertas/melissa-doug-marionetas-de-mano-amigos-del-safari-6-peluches-de-mano-de-jirafa-elefante-zebra-mono-y-mas-2133329",
+  "https://www.chollometro.com/ofertas/camara-compacta-para-vlogging-canon-powershot-v10-negro-kit-negro-2133328",
+  "https://www.chollometro.com/ofertas/placa-base-asrock-h610m-hdvm2-d5-socket-1700-ddr5-envio-no-incluido-2133315",
+  "https://www.chollometro.com/ofertas/animacion-de-one-piece-temporada-3-usopp-2133319",
+  "https://www.hotukdeals.com/deals/nice-smile-fruity-fluoride-toothpaste-peach-watermelon-and-grape-homebargains-rugby-5075679",
+  "https://www.hotukdeals.com/deals/turtle-beach-recon-70-wired-multiplatform-gaming-headset-nintendo-switch-2-switch-oled-5075678"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798413744.3055239,
-  "ebay": 1798414814.1377585
+  "geizhals": 1798415738.3930888,
+  "ebay": 1798415738.3930888
  },
  "ebay_seen": {
   "187110721591": 139.1,
