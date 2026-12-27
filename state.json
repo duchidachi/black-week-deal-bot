@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/camiseta-adidas-essentials-corte-boyfriend-2-colores-tallas-de-2xs-a-xl-2132166",
-  "https://www.chollometro.com/ofertas/reloj-orient-bambino-classic-ra-ac0026r30b-mov-automatico-f6724-caja-405mm-2132165",
-  "https://www.chollometro.com/ofertas/puma-speedcat-og-verde-claro-lila-y-rosa-tallas-de-la-425-a-la-46-2132164",
-  "https://www.chollometro.com/ofertas/asmodee-zombicide-segunda-edicion-juego-de-mesa-cooperativo-en-el-apocalipsis-zombi-2132162",
-  "https://www.chollometro.com/ofertas/reloj-orient-bambino-ra-ac0p02l30b-mov-automatico-caja-42mm-2132161",
-  "https://www.mydealz.de/deals/oppo-find-x10-5g-smartphone-12gb-ram-512gb-speicher-mist-grey-fur-105219eur-inkl-versand-at-amazon-2902327",
-  "https://www.mydealz.de/deals/momox-12-bonus-auf-den-verkauf-von-medien-und-fashion-ab-25eur35eur-2902326",
-  "https://www.mydealz.de/deals/edward-mit-den-scherenhanden-1990-4k-dv-hdr-digital-imdb-78-at-amazon-video-apple-tv-2902325",
-  "https://www.mydealz.de/deals/russell-hobbs-wasserkocher-glas-17-l-2400-watt-trasparente-und-nero-prime-2902324",
-  "https://www.mydealz.de/deals/der-terminator-1984-499eur-teil-2-tag-der-abrechung-599eur-digitaler-kaufstream-imdb-81-arnold-schwarzenegger-at-amazon-video-2902323",
   "https://www.dealabs.com/bons-plans/offre-dvd-3-20eur-5-30eur-10-50eur-20-80eur-3493594",
   "https://www.dealabs.com/bons-plans/duracell-cr2032-piles-boutons-au-lithium-3v-lot-de-2-3493593",
   "https://www.chollometro.com/ofertas/marvel-legends-series-capitan-america-avengers-twilight-figura-de-15-cm-con-carta-exclusiva-metalizada-2132178",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/mattel-universal-pictures-wicked-balloons-reveal-modelos-variados-2132937",
   "https://www.chollometro.com/ofertas/mattel-universal-pictures-wicked-glinda-juguete-burbuja-flotante-2132933",
   "https://nl.pepper.com/aanbiedingen/gratis-pdf-reader-editor-pro-android-at-google-play-433890",
-  "https://www.hotukdeals.com/deals/nike-p6000-premium-baroque-brown-sizes-7-11-what-i-saw-at-footlocker-bluewater-5075543"
+  "https://www.hotukdeals.com/deals/nike-p6000-premium-baroque-brown-sizes-7-11-what-i-saw-at-footlocker-bluewater-5075543",
+  "https://www.mydealz.de/deals/gude-arbeitsplattform-gaap760-fur-3120eur-globus-baumarkt-lokal-mit-bonuskarte-2902588",
+  "https://www.mydealz.de/deals/aldi-nord-ab-2812-weisser-riese-universal-waschpulver-90-waschladungen-fur-1199-eur-133-cent-pro-waschladung-2902587",
+  "https://www.dealabs.com/bons-plans/pack-6-accessoires-assassins-creed-shadows-coffet-legend-3493880",
+  "https://www.dealabs.com/bons-plans/ciseaux-de-cuisine-joseph-joseph-powergrip-3493879",
+  "https://www.chollometro.com/ofertas/philips-avent-natural-response-set-de-2-biberones-y-4-chupetes-ultra-air-amazon-francia-2132945",
+  "https://www.chollometro.com/ofertas/surfou-manta-electrica-grande-franela-suave-130x180cm-10-niveles-de-calor-temporizador-de-apagado-automatico-19-h-manta-termica-lavable-2132943",
+  "https://www.chollometro.com/ofertas/moroccan-argan-oil-hawaiian-silky-hydrating-sleek-mascarilla-de-reparacion-intensa-sin-sulfatosparabenos-340-g-cad-31032027-2132941",
+  "https://www.chollometro.com/ofertas/adidas-zapatillas-de-deporte-tenis-climacool-twistknit-tekwen-tallas-36-a-41-2132939",
+  "https://www.chollometro.com/ofertas/wd-40-aceite-multiusos-180-ml-2128930",
+  "https://www.hotukdeals.com/deals/xbox-game-pass-ultimate-1-month-membership-5075545"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798392021.8924534,
-  "ebay": 1798392021.8924534
+  "ebay": 1798393082.5874937
  },
  "ebay_seen": {
   "187110721591": 139.1,
