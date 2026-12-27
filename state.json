@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T00:54:36+00:00"
+   "checked": "2026-12-27T01:27:42+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T00:56:02+00:00"
+   "checked": "2026-12-27T01:29:22+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T00:55:45+00:00"
+   "checked": "2026-12-27T01:29:09+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T00:54:57+00:00"
+   "checked": "2026-12-27T01:28:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T00:55:14+00:00"
+   "checked": "2026-12-27T01:28:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T00:54:17+00:00"
+   "checked": "2026-12-27T01:28:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T00:56:18+00:00"
+   "checked": "2026-12-27T01:28:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/panettone-antonella-artesanal-chocolate-y-naranja-xxl-12-kg-por-1995eur-1663eurkg-en-amazon-2131497",
   "https://www.hotukdeals.com/deals/hisense-55e8stuk-55-inch-mini-led-4k-uhd-tv-5074605",
   "https://www.hotukdeals.com/deals/quake-1-2-bundle-ps5-5074604",
   "https://www.hotukdeals.com/deals/ring-battery-video-doorbell-4k-pro-newest-gen-5074603",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/lidl-plus-app-gratis-ciabatta-baguette-2902291",
   "https://www.hotukdeals.com/deals/divergent-series-box-set-books-1-4-a-nyt-bestselling-ya-dystopian-series-5075133",
   "https://www.hotukdeals.com/deals/virtua-fighter-5-revo-world-stage-30th-anniversary-edition-nintendo-switch-2-game-key-card-5075132",
-  "https://www.hotukdeals.com/deals/daemon-x-machina-titanic-scion-switch-2-full-key-card-amazon-eu-5075131"
+  "https://www.hotukdeals.com/deals/daemon-x-machina-titanic-scion-switch-2-full-key-card-amazon-eu-5075131",
+  "https://www.hotukdeals.com/deals/cronos-the-new-dawn-nintendo-switch-2-game-key-card-5075134"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798332842.835982,
-  "ebay": 1798333920.2250822
+  "geizhals": 1798334842.9969075,
+  "ebay": 1798334842.9969075
  },
  "ebay_seen": {
   "187110721591": 139.1,
