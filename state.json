@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-26T23:49:44+00:00"
+   "checked": "2026-12-27T00:23:07+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-26T23:50:01+00:00"
+   "checked": "2026-12-27T00:21:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-26T23:49:13+00:00"
+   "checked": "2026-12-27T00:22:55+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-26T23:48:57+00:00"
+   "checked": "2026-12-27T00:21:32+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-26T23:49:33+00:00"
+   "checked": "2026-12-27T00:22:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-26T23:48:39+00:00"
+   "checked": "2026-12-27T00:22:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-26T23:50:22+00:00"
+   "checked": "2026-12-27T00:22:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/new-beginnings-bundel-metro-2033-redux-tomb-raider-goty-deus-ex-human-revolution-directors-cut-pcsteam-433803",
-  "https://www.hotukdeals.com/deals/beyblade-x-rocket-griffon-h-ux-infinity-starter-pack-set-takara-tomy-balance-type-top-and-launcher-5074580",
-  "https://www.hotukdeals.com/deals/maxi-cosi-ava-highchair-beyond-grey-5074579",
-  "https://www.mydealz.de/deals/yeti-skala-rucksack-50l-herren-wanderrucksack-trekking-backpack-2902047",
-  "https://www.mydealz.de/deals/ibood-helly-hansen-vancouver-gefutterte-regenjacke-herren-54269-5-farben-gr-s-xxl-fur-7590-eur-inkl-versand-2902045",
-  "https://www.dealabs.com/bons-plans/koorui-g2741l-27-uhd-3840x2160-a-160hz-et-fhd-a-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3493282",
-  "https://www.chollometro.com/ofertas/10-cepillos-de-dientes-de-bambu-cerdas-suaves-naturales-ecologicas-y-100-biodegradables-tambien-para-ninos-2131475",
-  "https://www.chollometro.com/ofertas/ariel-detergente-lavadora-liquido-80-lavados-original-jabon-limpieza-mejorada-en-ciclos-mas-frios-con-limpieza-en-frio-cr-2131477",
   "https://www.chollometro.com/ofertas/oidea-reloj-de-ceramica-imitacion-mujerreloj-redondo-analogico-de-cuarzo-con-ceramica-imitacion-y-caja-completa-de-diamantes-2131476",
   "https://www.chollometro.com/ofertas/zapatillas-de-running-brooks-adrenaline-gts-24-para-mujer-tallas-355-36-365-38-y-385-2131474",
   "https://www.hotukdeals.com/deals/blue-spot-10-mm-fully-polished-chrome-vanadium-spanner-5074585",
@@ -1558,7 +1550,15 @@
   "https://nl.pepper.com/aanbiedingen/payday-2-pcsteam-alleen-de-basisgame-433801",
   "https://www.hotukdeals.com/deals/dumbbells-set-barbell-weights-set-10-kg-5075092",
   "https://www.hotukdeals.com/deals/adidas-technochaos-2000-shoes-95-various-sizes-and-colours-in-similar-price-range-5075091",
-  "https://www.hotukdeals.com/deals/procook-vegetable-patch-melamine-dinner-plates-set-of-4-27cm-5075090"
+  "https://www.hotukdeals.com/deals/procook-vegetable-patch-melamine-dinner-plates-set-of-4-27cm-5075090",
+  "https://www.mydealz.de/deals/timex-transcend-damenuhr-tw2u92900-31-mm-mesh-armband-fur-5711-eur-inkl-versand-2902286",
+  "https://www.dealabs.com/bons-plans/fit-oled-watch-face-gratuit-sur-android-dematerialise-play-store-3493547",
+  "https://www.dealabs.com/bons-plans/skechers-femme-go-walk-joy-baskets-3493546",
+  "https://www.dealabs.com/bons-plans/rummikub-edition-voyage-3493545",
+  "https://nl.pepper.com/aanbiedingen/fischer-duopower-6x30mm-100-stuks-amazon-433805",
+  "https://nl.pepper.com/aanbiedingen/50-procent-op-geselecteerde-producten-bij-de-lush-winkels-433804",
+  "https://www.hotukdeals.com/deals/scott-ransom-920-2025-enduro-full-suspension-mountain-bike-5075094",
+  "https://www.hotukdeals.com/deals/gran-turismo-7-playstation-5-disc-edition-5075093"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798328878.6817596,
-  "ebay": 1798329945.4873784
+  "geizhals": 1798330870.8861687,
+  "ebay": 1798330870.8861687
  },
  "ebay_seen": {
   "187110721591": 139.1,
