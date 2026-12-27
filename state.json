@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T03:38:56+00:00"
+   "checked": "2026-12-27T04:12:30+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T03:40:23+00:00"
+   "checked": "2026-12-27T04:11:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T03:40:07+00:00"
+   "checked": "2026-12-27T04:12:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T03:39:16+00:00"
+   "checked": "2026-12-27T04:12:04+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T03:39:47+00:00"
+   "checked": "2026-12-27T04:13:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T03:40:38+00:00"
+   "checked": "2026-12-27T04:13:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T03:39:27+00:00"
+   "checked": "2026-12-27T04:12:17+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/mediamarkt-samsung-cashback-xmas-aktion-bestpreise-nach-cashback-bei-s26-und-den-tablets-374931",
   "https://www.dealabs.com/bons-plans/gratuit-et-sur-inscription-escape-game-harry-potter-ni-vus-ni-retenue-meymac-19-3493297",
   "https://www.chollometro.com/ofertas/asmodee-times-up-family-verde-juego-con-palabras-2131512",
   "https://www.chollometro.com/ofertas/aeg-serie-6000-lavavajillas-60-cm-13-cubiertos-clase-c-44-db-ffb64607zm-brazo-aspersor-satelite-secado-airdry-y-motor-inverter-de-44-db-2131510",
@@ -1558,7 +1557,8 @@
   "https://nl.pepper.com/aanbiedingen/aquapark-io-standaardeditie-gratis-ps4-game-met-trophies-433810",
   "https://www.hotukdeals.com/deals/rock-oslo-8-wheel-hard-suitcase-medium-charcoal-and-orange-5075154",
   "https://www.hotukdeals.com/deals/tassimo-by-bosch-happy-pod-coffee-machine-black-5075153",
-  "https://www.mydealz.de/deals/predator-badlands-499eur-uhd-digital-apple-tv-amazon-video-rakuten-tv-2902299"
+  "https://www.mydealz.de/deals/predator-badlands-499eur-uhd-digital-apple-tv-amazon-video-rakuten-tv-2902299",
+  "https://www.hotukdeals.com/deals/catit-pixi-cat-water-fountain-white-25-litre-5075155"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798342702.427574,
-  "ebay": 1798343762.864249
+  "geizhals": 1798344683.351003,
+  "ebay": 1798344683.351003
  },
  "ebay_seen": {
   "187110721591": 139.1,
