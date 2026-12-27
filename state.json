@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/12-x-440ml-guinness-41-morrisons-5074636",
-  "https://www.hotukdeals.com/deals/samsung-book-cover-keyboard-slim-for-galaxy-tab-s12-black-5074635",
-  "https://www.hotukdeals.com/deals/philips-hue-gu10-white-ambience-6-pack-5074634",
-  "https://www.hotukdeals.com/deals/gluconavii-monitor-starter-kit-vat-relief-ps1333-ps399-delivery-at-diabetes-uk-5074633",
-  "https://www.mydealz.de/deals/adidas-mundial-team-tf-2902076",
   "https://www.mydealz.de/deals/systemceram-fino-kludi-l-ine-s-eco-hochdruckarmatur-schwarz-ausziehbar-ca-30-cm-hoch-5-jahre-garantie-2902075",
   "https://www.mydealz.de/deals/cb-deal-adidas-vl-court-30-sneaker-shadow-red-40-47-13-2902074",
   "https://www.mydealz.de/deals/ninja-fb265-frostvault-kuhlbox-61l-2902073",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/roots-of-pacha-half-price-5075168",
   "https://www.hotukdeals.com/deals/ring-battery-retinal-2k-video-doorbell-speckled-grey-5075167",
   "https://www.hotukdeals.com/deals/regatta-womens-frankie-borg-half-zip-fleece-bark-green-5075170",
-  "https://www.dealabs.com/bons-plans/merlin-boite-a-histoires-vert-amande-3493580"
+  "https://www.dealabs.com/bons-plans/merlin-boite-a-histoires-vert-amande-3493580",
+  "https://www.mydealz.de/deals/huawei-watch-gt5-46-mm-schwarz-fluorelastomer-fur-119-eur-inkl-versand-bei-mediamarkt-final-countdown-bis-3112-2902307",
+  "https://www.mydealz.de/deals/vodafone-gigazuhause-cablemax-1000-1000-mbits-4999-eurmonat-200-eur-cashback-eff-4416-eurmonat-24-monate-2902306",
+  "https://www.dealabs.com/bons-plans/apple-watch-series-12-gps-46mm-noir-ml-apple-3493582",
+  "https://www.dealabs.com/bons-plans/set-de-construction-lego-ideas-21367-la-fusee-de-tintin-1283-pieces-3493581",
+  "https://www.hotukdeals.com/deals/lee-mens-jeans-regular-straight-fit-5075171"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798350579.2227972,
-  "ebay": 1798350579.2227972
+  "ebay": 1798351624.1429393
  },
  "ebay_seen": {
   "187110721591": 139.1,
