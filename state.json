@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T22:18:41+00:00"
+   "checked": "2026-12-27T22:51:35+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T22:18:26+00:00"
+   "checked": "2026-12-27T22:50:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T22:18:59+00:00"
+   "checked": "2026-12-27T22:50:32+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T22:17:11+00:00"
+   "checked": "2026-12-27T22:51:09+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T22:17:42+00:00"
+   "checked": "2026-12-27T22:50:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T22:17:26+00:00"
+   "checked": "2026-12-27T22:50:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T22:18:15+00:00"
+   "checked": "2026-12-27T22:50:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-strutter-2132463",
-  "https://www.chollometro.com/ofertas/mandarina-duck-bolso-bandolera-de-hombro-hunter-crossover-2132462",
-  "https://www.chollometro.com/ofertas/zapatillas-hoka-clifton-10-mujer-color-negro-talla-eu-35-13-con-envio-gratis-2132461",
   "https://www.chollometro.com/ofertas/adidas-sl-72-rs-verde-pastel-2132460",
   "https://www.chollometro.com/ofertas/suunto-race-2-reloj-deportivo-gps-pantalla-amoled-15-con-115-modos-navegacion-mejorada-2132459",
   "https://www.chollometro.com/ofertas/reebok-reebok-glide-zapatillasmujer-2132458",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/black-decker-18v-cordless-hammer-drill-tool-and-bit-set-cc-5075669",
   "https://www.dealabs.com/bons-plans/middle-earth-shadow-bundle-3494004",
   "https://www.dealabs.com/bons-plans/coffret-philips-avent-natural-response-2-biberons-anti-coliques-260-ml-2-sucettes-ultra-air-3494003",
-  "https://www.hotukdeals.com/deals/longines-hydroconquest-black-automatic-mens-watch-5075671"
+  "https://www.hotukdeals.com/deals/longines-hydroconquest-black-automatic-mens-watch-5075671",
+  "https://www.chollometro.com/ofertas/bomann-frigorifico-y-congelador-de-acero-inoxidable-315l-kg7357-inox-frigorifico-219l-congelador-96l-2133248",
+  "https://www.chollometro.com/ofertas/oblepikha-serum-facial-con-vitamina-c-antioxidante-e-iluminador-suero-vitamina-c-para-la-cara-30-ml-2133247",
+  "https://www.chollometro.com/ofertas/puzzle-40000-piezas-mickey-mouse-ravensburger-2133243"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798409812.0881174,
-  "ebay": 1798410864.6605356
+  "geizhals": 1798411788.6270225,
+  "ebay": 1798411788.6270225
  },
  "ebay_seen": {
   "187110721591": 139.1,
