@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/center-parcs-lidl-plus-bis-zu-35-rabatt-15eur-extra-guthaben-im-park-2902283",
-  "https://www.mydealz.de/deals/under-armour-herren-edge-suede-trainersneaker-auch-in-schwarz-gr-405-bis-47-primeua-2902282",
-  "https://www.dealabs.com/bons-plans/lego-batman-lheritage-du-chevalier-noir-mise-a-niveau-vers-la-deluxe-edition-ps5-3493535",
-  "https://www.dealabs.com/bons-plans/montre-casio-mq-24-1blleg-3493536",
-  "https://nl.pepper.com/aanbiedingen/alleen-vandaag-geen-veilingkosten-at-vakantie-veilingen-433832",
-  "https://nl.pepper.com/aanbiedingen/ook-al-voorjaarskriebels-10-korting-op-alles-van-makkelijkemoestuinnl-433798",
-  "https://www.hotukdeals.com/deals/3-x-domestos-thick-bleach-original-2l-powerful-toilet-bathroom-cleaner-ps330-ps415-with-viucher-ss-5075060",
-  "https://www.chollometro.com/ofertas/cecotec-almohada-viscoelastica-flow-puresnow-90-cm-copos-de-viscoelastica-2132036",
-  "https://www.chollometro.com/ofertas/miniland-thermibag-funda-isotermica-para-termos-y-biberones-de-500-ml-2132035",
-  "https://www.chollometro.com/ofertas/control-ultimate-edition-ps5-2132034",
   "https://www.chollometro.com/ofertas/star-fox-nintendo-switch-2-2132033",
   "https://nl.pepper.com/aanbiedingen/esim-van-esimio-3-gigabyte-voor-eur070-433799",
   "https://www.hotukdeals.com/deals/sanctuary-spa-aqua-serenity-body-scrub-200ml-ss-ps356-5075061",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/funda-para-movil-uniphone-con-logo-tipo-bandolera-de-piel-2132716",
   "https://www.chollometro.com/ofertas/bvb-mochila-2026-negro-con-emblema-oficial-2132715",
   "https://www.chollometro.com/ofertas/queen-dem-soul-jazz-cd-recopilatorio-2132714",
-  "https://www.hotukdeals.com/deals/adidas-gazelle-lo-pro-womens-shoes-burgundy-sizes-uk-35-to-65-9-and-95-ps4750-delivered-at-adidas-5075452"
+  "https://www.hotukdeals.com/deals/adidas-gazelle-lo-pro-womens-shoes-burgundy-sizes-uk-35-to-65-9-and-95-ps4750-delivered-at-adidas-5075452",
+  "https://www.mydealz.de/deals/blink-mini-2k-innenkamera-mit-netzstecker-weiss-oder-schwarz-3-gen-alexa-prime-2902528",
+  "https://www.mydealz.de/deals/steam-door-kickers-2-task-force-north-steamdeck-verifiziert-2902527",
+  "https://www.dealabs.com/bons-plans/coffret-deluxe-water-art-3493817",
+  "https://www.dealabs.com/bons-plans/tablette-10-pouces-tablette-android-avec-14go-ram128go-romtf-1to-3493816",
+  "https://www.chollometro.com/ofertas/apostoles-palo-cortado-muy-viejo-vino-do-jerez-750-ml-2132732",
+  "https://www.chollometro.com/ofertas/pantalones-chinos-hombre-jack-jones-jpstmarco-bowie-noos-navy-blazer-2132731",
+  "https://www.chollometro.com/ofertas/cd-pomme-consolation-2132729",
+  "https://www.chollometro.com/ofertas/neceser-grande-snoopy-con-percha-interior-2132728",
+  "https://www.chollometro.com/ofertas/pantalon-de-entrenamiento-de-punto-essentials-all-set-3-stripes-2132719",
+  "https://nl.pepper.com/aanbiedingen/the-precinct-steam-433879"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798382161.3361535,
-  "ebay": 1798382161.3361535
+  "ebay": 1798383198.5255687
  },
  "ebay_seen": {
   "187110721591": 139.1,
