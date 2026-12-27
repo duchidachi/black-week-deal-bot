@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T12:25:54+00:00"
+   "checked": "2026-12-27T12:58:57+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T12:26:46+00:00"
+   "checked": "2026-12-27T12:58:26+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T12:26:27+00:00"
+   "checked": "2026-12-27T12:57:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T12:24:52+00:00"
+   "checked": "2026-12-27T12:58:45+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T12:26:08+00:00"
+   "checked": "2026-12-27T12:58:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T12:25:24+00:00"
+   "checked": "2026-12-27T12:59:15+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T12:25:37+00:00"
+   "checked": "2026-12-27T12:59:28+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/1137eurud-dona-jimena-gran-surtido-de-dulces-tradicionales-1000-gramos-especialidades-y-chocolates-mini-pralines-sabores-variados-2131949",
-  "https://www.hotukdeals.com/deals/8-agatha-christie-ebooks-at-99p-each-5074995",
-  "https://www.mydealz.de/deals/brawl-stars-kostenloser-pass-plus-fur-alle-community-ziel-2902253",
-  "https://www.dealabs.com/bons-plans/detecteur-de-fumee-connecte-wi-fi-netatmo-4995-eur-795-eur-de-livraison-3493491",
-  "https://www.dealabs.com/bons-plans/playmobil-spationaute-avec-vehicule-dexploration-spatiale-9491-10431-187-x-142-x-47-cm-3493490",
-  "https://www.dealabs.com/bons-plans/weber-original-kettle-premium-barbecue-a-charbon-57-cm-support-roues-3493489",
-  "https://www.chollometro.com/ofertas/multiherramienta-jardin-5-en-1-a-gasolina-2131952",
-  "https://www.chollometro.com/ofertas/soporte-insta360-de-asiento-de-bicicleta-invisible-para-tercera-persona-compatible-con-one-x2-x3-x4-x5-y-one-rrs-2131951",
-  "https://www.hotukdeals.com/deals/simba-cotton-percale-duvet-cover-double-light-cappuccino-5074999",
   "https://www.hotukdeals.com/deals/talkmobile-120gb-5g-sim-unlimited-minstexts-5gb-eu-roaming-ps225pm-x3-then-ps895pm-12mo-ps8730-total-ps728pm-avg-5074998",
   "https://www.mydealz.de/deals/ein-jahr-super-duolingo-fur-28999-egp-ca-5eur-agypten-vpn-2902255",
   "https://www.mydealz.de/deals/star-wars-outlaws-gold-edition-xbox-series-xs-xbox-live-key-eu-2902254",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/sandalias-crocs-zuecos-paw-patrol-playa-eva-chanclas-tallas-28-al-31-2132603",
   "https://www.chollometro.com/ofertas/playboy-goddess-complex-perfume-for-women-eau-de-toilette-100-ml-fragrance-2132602",
   "https://www.hotukdeals.com/deals/ssnic-hedgehog-arcade-machine-costco-farnborough-5075403",
-  "https://www.hotukdeals.com/deals/yankee-scented-candle-ciderhouse-large-jar-150-hours-ps1274-ss-5075402"
+  "https://www.hotukdeals.com/deals/yankee-scented-candle-ciderhouse-large-jar-150-hours-ps1274-ss-5075402",
+  "https://www.mydealz.de/deals/itchio-3-horrorspiele-kostenlos-rotten-slasher-circus-that-christmas-night-pc-bis-zu-455-sternen-2902485",
+  "https://www.mydealz.de/deals/20-auf-alles-bei-picksport-uber-die-app-2902481",
+  "https://www.dealabs.com/bons-plans/selection-de-vestes-polaires-patagonia-tailles-s-a-xl-3493761",
+  "https://www.chollometro.com/ofertas/garnier-delial-sensitive-advanced-spray-protector-corporal-fps50-270-ml-2132611",
+  "https://www.chollometro.com/ofertas/tommy-hilfiger-oliver-saffiano-35-am0am14573-cinturon-fijo-hombre-pack-de-1-2132608",
+  "https://www.hotukdeals.com/deals/super-meat-boy-3d-special-edition-playstation-5-5075408",
+  "https://www.hotukdeals.com/deals/woodwick-medium-scented-candles-gift-set-fireside-linen-60-hours-burn-time-each-ps2124-ss-5075407",
+  "https://www.hotukdeals.com/deals/free-super-six-veg-at-aldi-5075406",
+  "https://www.hotukdeals.com/deals/llgo-43033-costco-franborough-5075405"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798374278.376626,
-  "ebay": 1798375330.9305165
+  "geizhals": 1798376254.6204455,
+  "ebay": 1798376254.6204455
  },
  "ebay_seen": {
   "187110721591": 139.1,
