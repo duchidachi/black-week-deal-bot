@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/bosch-frigorifico-combi-serie-4-60-cm-total-nofrost-blanco-kgn39vwdc-2131498",
   "https://www.hotukdeals.com/deals/pringles-pigs-in-blankets-or-secret-santa-mystery-165g-bramford-road-ipswich-5074612",
   "https://www.hotukdeals.com/deals/cult-beauty-sale-up-to-40-off-selected-beauty-with-free-delivery-on-orders-over-ps30-5074611",
   "https://www.hotukdeals.com/deals/nike-juniper-trail-3-mens-trail-running-shoes-size-55-14-5074610",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/aldi-sud-philips-1000-series-dampfbugeleisen-dst102030-1800w-eco-modus-calc-clean-funktion-anti-haft-bugelsohle-2902293",
   "https://www.dealabs.com/bons-plans/pranarom-huile-vegetale-calendula-bio-100-ml-la-plus-douce-des-huiles-apaise-les-peaux-sensibles-et-les-demangeaisons-ideale-pour-bebe-3493559",
   "https://www.dealabs.com/bons-plans/final-fantasy-vii-rebirth-ps5-3493558",
-  "https://www.hotukdeals.com/deals/the-rougue-prince-of-persia-5075137"
+  "https://www.hotukdeals.com/deals/the-rougue-prince-of-persia-5075137",
+  "https://www.preisjaeger.at/deals/painkiller-black-edition-painkiller-rtx-edition-als-kostenlose-zugabe-oder-nur-dlc-gog-374953"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798334842.9969075,
-  "ebay": 1798334842.9969075
+  "ebay": 1798335884.6590242
  },
  "ebay_seen": {
   "187110721591": 139.1,
