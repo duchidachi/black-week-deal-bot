@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/motorola-edge-70-mit-gigakombi-vodafone-2902068",
   "https://www.preisjaeger.at/deals/the-seven-enchantments-pc-gratis-im-epic-games-store-bis-zum-29122026-374933",
   "https://www.dealabs.com/bons-plans/fender-telecaster-60s-made-in-japan-3493299",
   "https://www.dealabs.com/bons-plans/lunettes-connectees-ia-ray-ban-meta-gen-2-headliner-noir-mat-verres-polarises-camera-12-mp-video-3k-autonomie-8h-3493298",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/fila-trexler-5-mens-trainers-grey-uk-size-6-5075160",
   "https://www.mydealz.de/deals/vodafone-aktion-netflix-dauerhaft-2-eur-gunstiger-ab-499-eurmonat-statt-699-eur-alle-abos-12-monate-laufzeit-2902303",
   "https://www.dealabs.com/bons-plans/jeu-de-societe-le-roi-des-12-vf-263-eur-lunite-minimum-dachat-de-5-eur-3493572",
-  "https://www.hotukdeals.com/deals/marshalltown-pointing-trowel-6-inch-5075162"
+  "https://www.hotukdeals.com/deals/marshalltown-pointing-trowel-6-inch-5075162",
+  "https://www.hotukdeals.com/deals/dreo-20-db-silent-standing-fan-with-remote-white-5075163"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798346647.643141,
-  "ebay": 1798346647.643141
+  "ebay": 1798347697.5031796
  },
  "ebay_seen": {
   "187110721591": 139.1,
