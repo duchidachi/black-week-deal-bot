@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-27T14:05:00+00:00"
+   "checked": "2026-12-27T14:36:12+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-27T14:05:11+00:00"
+   "checked": "2026-12-27T14:36:51+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-27T14:04:03+00:00"
+   "checked": "2026-12-27T14:37:34+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-27T14:04:42+00:00"
+   "checked": "2026-12-27T14:37:07+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-27T14:04:19+00:00"
+   "checked": "2026-12-27T14:36:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-27T14:04:31+00:00"
+   "checked": "2026-12-27T14:37:53+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-27T14:03:52+00:00"
+   "checked": "2026-12-27T14:37:21+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/jojo-maman-bebe-pink-reversible-borg-lined-jacket-5075050",
-  "https://www.hotukdeals.com/deals/harry-potter-and-the-philosophers-stone-illustrated-edition-5075049",
-  "https://www.hotukdeals.com/deals/mens-slim-fit-undershirts-pack-of-6-xl-5075048",
-  "https://www.hotukdeals.com/deals/choral-blu-ray-5075047",
-  "https://www.hotukdeals.com/deals/on-the-beach-fly-to-barbados-arvia-cruise-carribean-to-sputhampton-price-for-2-people-inc-flights-5075039",
-  "https://www.mydealz.de/deals/lidl-plus-10-rabatt-auf-das-gesamte-vemondo-sortiment-gultig-per-lidl-plus-app-ab-4-januar-2902280",
   "https://www.preisjaeger.at/deals/sandisk-microsd-express-256gb-uhs-i-u3-a1-class-10-sd-express-ex-i-bis-zu-880-650-mbs-schreiben-374941",
   "https://www.preisjaeger.at/deals/lego-72423-shrek-esel-und-der-gestiefelte-kater-374929",
   "https://www.dealabs.com/bons-plans/jusqua-300-eur-offerts-en-bon-dachat-sur-une-selection-hi-fi-tv-et-home-cinema-chez-cobra-3493532",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/membres-selection-de-sweats-homme-celio-en-promotion-3493801",
   "https://www.chollometro.com/ofertas/bangkok-2-noches-en-banyan-tree-5-con-desayuno-acceso-al-club-lounge-y-coctel-en-rooftop-para-2-desde-349-eur-ene-dici-2132702",
   "https://www.chollometro.com/ofertas/sudadera-de-punto-adidas-firebird-mujer-warm-vanilla-tallas-2xs-a-2xl-2132696",
-  "https://www.chollometro.com/ofertas/hjc-casco-moto-modular-rpha-91-fensh-mc1-xs-2132695"
+  "https://www.chollometro.com/ofertas/hjc-casco-moto-modular-rpha-91-fensh-mc1-xs-2132695",
+  "https://www.mydealz.de/deals/zalando-lululemon-dance-studio-mid-rise-regular-damenhose-in-schwarz-s-bis-xxl-versandkostenfrei-2902520",
+  "https://www.dealabs.com/bons-plans/little-big-workshop-3493809",
+  "https://www.dealabs.com/bons-plans/50-en-bon-dachat-sur-les-jeux-videos-3493812",
+  "https://nl.pepper.com/aanbiedingen/ah-doosje-met-kiwi-schijfjes-lokaal-433877",
+  "https://nl.pepper.com/aanbiedingen/smartmi-verdampingsbevochtiger-3-5l-433876",
+  "https://www.hotukdeals.com/deals/dan-post-boot-company-mens-dan-post-cowboy-certified-over-the-calf-socks-4-pack-product-images-and-videos-ai-generated-alt-text-5075451"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798380196.3888443,
-  "ebay": 1798381237.131412
+  "geizhals": 1798382161.3361535,
+  "ebay": 1798382161.3361535
  },
  "ebay_seen": {
   "187110721591": 139.1,
