@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/stanley-1913-quencher-h20-flowstate-tumbler-089l-twilight-2131528",
-  "https://www.chollometro.com/ofertas/kristof-lampara-pie-kristof-o35xa145cm-acero-2131527",
-  "https://nl.pepper.com/aanbiedingen/hornbachbauhaus-laagste-prijs-garantie-makita-duc353z-kettingzaag-433813",
-  "https://www.hotukdeals.com/deals/delonghi-magnifica-s-ecam25033tb-bean-to-cup-coffee-machine-titanium-black-5074648",
-  "https://www.hotukdeals.com/deals/adidas-runvista-shoes-size-8-5074647",
-  "https://www.hotukdeals.com/deals/adidas-mens-street-talk-shoes-size-6-other-sizes-various-prices-eg-5-ps2186-7-ps2231-5074646",
-  "https://www.mydealz.de/deals/whey-mutant-protein-227kg-vanille-ice-cream-1656eurokg-2902083",
-  "https://www.mydealz.de/deals/hansgrohe-logis-190-waschtischmischer-chrom-ohne-ablaufgarnitur-comfortzone-190-ausladung-166-mm-5-lmin-keramikmischsystem-2902082",
   "https://www.mydealz.de/deals/vivo-spa-aurea-6-outdoor-whirlpool-2902080",
   "https://www.mydealz.de/deals/tesa-nopi-universal-paketklebeband-66-m-x-50-mm-braun-prime-spar-abo-2902081",
   "https://www.mydealz.de/deals/zug-um-zug-weltreise-brettspiel-2-5-spieler-ab-10-90-minuten-spielzeit-amazonit-2902079",
@@ -1558,7 +1550,15 @@
   "https://www.preisjaeger.at/deals/lidl-25-auf-gesamtes-sekt-sortiment-374958",
   "https://www.dealabs.com/bons-plans/traceur-ugreen-finetrack-2-design-football-bluetooth-apple-find-my-ios-110-db-ip68-fluorescent-noir-ou-bleu-vendeur-tiers-3493587",
   "https://www.dealabs.com/bons-plans/doudoune-de-randonnee-homme-the-north-face-erebus-down-pacific-tealtnf-black-taille-l-3493586",
-  "https://www.hotukdeals.com/deals/woodwick-large-hourglass-trilogy-scented-candle-calming-retreat-with-crackling-wick-burn-time-up-to-130-hours-5075185"
+  "https://www.hotukdeals.com/deals/woodwick-large-hourglass-trilogy-scented-candle-calming-retreat-with-crackling-wick-burn-time-up-to-130-hours-5075185",
+  "https://www.mydealz.de/deals/tesori-doriente-cremedusche-hammam-argan-ol-orangenblute-250-ml-prime-spar-abo-2902313",
+  "https://www.dealabs.com/bons-plans/membres-selection-d-articles-carhartt-wip-en-promotion-vestes-pantalons-sweats-t-shirts-3493570",
+  "https://www.dealabs.com/bons-plans/selection-de-vetements-et-accessoires-the-north-face-en-promotion-3493569",
+  "https://nl.pepper.com/aanbiedingen/stanley-twist-flip-07l-azure-4-dagen-koud-lekvrij-levenslange-garantie-433836",
+  "https://www.hotukdeals.com/deals/himimi-pre-lit-christmas-tree-6-ft-artificial-xmas-tree-warm-white-lights-5075189",
+  "https://www.hotukdeals.com/deals/lidl-northern-ireland-salad-trio-99p-baby-potatoes-69p-cucumber-59p-pears-35p-avocado-69p-tenderstem-89p-5075188",
+  "https://www.hotukdeals.com/deals/regatta-professional-kids-paddle-waterproof-breathable-lightweight-all-in-one-rain-suit-with-safety-reflective-detail-5075187",
+  "https://www.hotukdeals.com/deals/the-penguin-complete-series-hd-to-buy-prime-video-5075186"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798352548.37277,
-  "ebay": 1798352548.37277
+  "ebay": 1798353590.466569
  },
  "ebay_seen": {
   "187110721591": 139.1,
