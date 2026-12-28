@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T17:31:25+00:00"
+   "checked": "2026-12-28T18:05:25+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T17:32:36+00:00"
+   "checked": "2026-12-28T18:05:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T17:31:08+00:00"
+   "checked": "2026-12-28T18:04:38+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T17:31:43+00:00"
+   "checked": "2026-12-28T18:04:27+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T17:32:54+00:00"
+   "checked": "2026-12-28T18:05:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T17:31:56+00:00"
+   "checked": "2026-12-28T18:04:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T17:32:19+00:00"
+   "checked": "2026-12-28T18:04:09+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/faithfull-mini-sink-drain-plunger-115mm-412in-diameter-5075878",
-  "https://www.hotukdeals.com/deals/minecraft-collectors-steelbook-4k-ultra-hd-2025-parental-guidance-5075877",
-  "https://www.mydealz.de/deals/icepeak-alba-damen-outdoor-sneaker-mit-mesh-einsatzen-schnellschnurung-und-profilierter-sohle-gr-36-bis-39-fur-1111eurvsk-2902826",
-  "https://www.mydealz.de/deals/spta-auto-poliermaschine-da502-780w-exzenterpolierer-15-mm-hub-6-stufen-125-150-mm-polierschwamm-d-griff-seitengriff-4-m-kabel-2902825",
-  "https://www.mydealz.de/deals/lush-wintersale-50-rabatt-auf-fast-alles-2902824",
-  "https://www.preisjaeger.at/deals/nkd-20-ab-25eur-30-ab-50eur-374992",
-  "https://www.preisjaeger.at/deals/philips-qp44060-oneblade-360-rasierklingen-4-stuck-im-spar-abo-374971",
-  "https://www.dealabs.com/bons-plans/eufy-solocam-e30-3494197",
-  "https://www.dealabs.com/bons-plans/kit-philips-hue-play-lightstrip-gradient-65-sync-box-hdmi-4k-3494196",
   "https://www.dealabs.com/bons-plans/ilot-de-cuisine-table-extensible-urban-meuble-h-935-cm-x-l-70-cm-x-l-133-202-cm-via-remise-au-panier-3494195",
   "https://www.dealabs.com/bons-plans/lidl-selection-doutils-parkside-en-promotion-via-coupon-perceuse-visseuse-niveau-laser-batteries-nettoyeur-haute-pression-3494183",
   "https://www.dealabs.com/bons-plans/casque-razer-blackshark-v2-x-multiplateforme-haut-parleurs-triforce-de-50mm-son-71-surround-microphone-cardioide-noir-3494187",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/mini-pc-msi-cubi-nuc-13mqg-intel-core-i5-16-gb-ram-y-windows-11-pro-2134275",
   "https://nl.pepper.com/aanbiedingen/ulefone-armor-33-pro-5g-dual-screen-robuuste-telefoon-434010",
   "https://www.hotukdeals.com/deals/monitor-audio-silver-centre-8g-5076266",
-  "https://www.hotukdeals.com/deals/jus-rol-puff-sweet-shortcrust-pastry-425g-38p-heron-foods-newport-5076265"
+  "https://www.hotukdeals.com/deals/jus-rol-puff-sweet-shortcrust-pastry-425g-38p-heron-foods-newport-5076265",
+  "https://www.mydealz.de/deals/volbeat-god-of-angels-trust-danish-exclusive-red-white-vinyl-lp-edition-2903118",
+  "https://www.mydealz.de/deals/globus-50-rabatt-auf-weihnachtssusswaren-lindt-kinder-milka-haribo-trolli-lambertz-reber-u-v-m-2903116",
+  "https://www.mydealz.de/deals/kurzzeitzulassung-xpeng-l03-245ps-58kwh-440km-wltp-193kw-ladeleistung-pano-led-13-auf-alle-varianten-2903115",
+  "https://www.mydealz.de/deals/bundesweit-disney-junior-mitmach-kino-am-16-17012027-mitsingen-tanzen-und-ratseln-fur-ca-6-eur-lokal-5-eur-2903114",
+  "https://www.dealabs.com/bons-plans/badge-telepeage-fulli-nomade-13-mois-de-frais-de-gestion-en-france-mise-en-service-et-livraison-offerts-via-code-ornifulli-3494526",
+  "https://www.chollometro.com/ofertas/polo-joma-hobby-deportivo-hombre-2134284",
+  "https://www.chollometro.com/ofertas/portatil-lenovo-ideapad-slim-3-153-core-5-320-16-gb-ddr5-512-gb-ssd-w11-por-62910-eur-2134281",
+  "https://nl.pepper.com/aanbiedingen/ubiquiti-unifi-u7-pro-5-434011",
+  "https://www.hotukdeals.com/deals/phixero-25-inch-hard-drive-enclosure-5gbps-usb-30-to-sata-iii-usb-tool-free-ssd-external-hard-drive-case-usb-c-ps519-sb-phixero-uk-fba-5076267"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798479054.875651,
-  "ebay": 1798480102.7107966
+  "geizhals": 1798481031.6531415,
+  "ebay": 1798481031.6531415
  },
  "ebay_seen": {
   "187110721591": 139.1,
