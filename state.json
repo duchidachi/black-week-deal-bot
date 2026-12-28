@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T07:04:49+00:00"
+   "checked": "2026-12-28T07:37:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T07:06:25+00:00"
+   "checked": "2026-12-28T07:38:45+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T07:05:37+00:00"
+   "checked": "2026-12-28T07:39:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T07:05:23+00:00"
+   "checked": "2026-12-28T07:38:02+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T07:05:06+00:00"
+   "checked": "2026-12-28T07:37:50+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T07:04:30+00:00"
+   "checked": "2026-12-28T07:38:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T07:05:57+00:00"
+   "checked": "2026-12-28T07:39:04+00:00"
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/the-talos-principle-deluxe-edition-nintendo-switch-download-433878",
-  "https://www.hotukdeals.com/deals/cabin-luggage-bargain-5075450",
-  "https://www.mydealz.de/deals/vodafone-netz-otelo-allnetsms-flat-50gb-5g-fur-10eurmonat-29eur-fur-apple-airpods-5-oder-10eur-fur-pixel-buds-2a-2902526",
-  "https://www.mydealz.de/deals/bosch-45x-extra-hard-schrauberbit-set-auststeller-441tlg-prime-2902525",
-  "https://www.preisjaeger.at/deals/sandisk-microsd-express-256gb-uhs-i-u3-a1-class-10-sd-express-ex-i-bis-zu-880-650-mbs-schreiben-374941",
-  "https://www.chollometro.com/ofertas/adidas-zapatillas-adifom-sltn-azul-2132723",
-  "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-52-descuentos-del-68-al-37-como-nuevo-y-muy-bueno-2132722",
-  "https://www.chollometro.com/ofertas/dehner-best-nature-comida-para-gatos-para-adultos-corazones-de-aves-y-conejos-con-arandanos-calidad-premium-6-x-200-g-12-kg-2132721",
   "https://www.chollometro.com/ofertas/adult-contemporary-chromeo-cd-2132720",
   "https://www.chollometro.com/ofertas/japace-juego-montessori-juego-de-mesa-de-madera-juegos-de-dados-juguetes-educativos-matematicas-2132718",
   "https://www.chollometro.com/ofertas/barra-de-sonido-lg-s60t-31-340w-ai-sound-pro-dolby-digital-dts-y-subwoofer-inalambrico-13520-eur-desde-la-app-2132717",
@@ -1558,7 +1550,15 @@
   "https://www.dealabs.com/bons-plans/xenoblade-chronicles-x-definitive-edition-sur-nintendo-switch-via-retrait-dans-une-selection-de-magasins-3494112",
   "https://www.dealabs.com/bons-plans/the-legend-of-zelda-echoes-of-wisdom-sur-nintendo-switch-via-retrait-dans-une-selection-de-magasins-3494110",
   "https://www.chollometro.com/ofertas/pop-funko-movies-dungeons-dragons-dd-xenk-2133481",
-  "https://www.hotukdeals.com/deals/bedsure-pet-heating-pad-6-adjustable-temperature-timer-45x40cm-grey-sold-by-bedsure-comfy-pet-fba-5075794"
+  "https://www.hotukdeals.com/deals/bedsure-pet-heating-pad-6-adjustable-temperature-timer-45x40cm-grey-sold-by-bedsure-comfy-pet-fba-5075794",
+  "https://www.mydealz.de/deals/ikea-knutschein-bei-einkauf-ab-100-eur-einen-20-eur-gutschein-fur-den-nachsten-einkauf-erhalten-ikea-family-bei-nutzung-von-shopgo-2902778",
+  "https://www.mydealz.de/deals/prime-bosch-schrauberbit-und-ratschen-set-26-tlg-aluminium-26-teile-5-bit-typen-fur-1403-eur-statt-1842-eur-2902777",
+  "https://www.chollometro.com/ofertas/lidel-uva-2133486",
+  "https://www.chollometro.com/ofertas/2x1-turrones-polvorones-mantecados-duices-navidenos-marca-corte-ingles-online-y-en-tienda-hipercor-tambien-2133485",
+  "https://www.chollometro.com/ofertas/topper-viscoelastico-135x190-cm-10-cm-con-gel-y-diseno-transpirable-dos-capas-suave-acolchado-y-transpirable-con-4-bandas-elasticas-2133484",
+  "https://www.chollometro.com/ofertas/beaba-bolsa-de-comida-isotermica-gran-formato-gran-capacidad-plegable-tela-impermeable-color-leopardo-gris-y-negro-2133483",
+  "https://www.chollometro.com/ofertas/calligraphe-18060amzc-juego-de-9-cuadernos-grapados-incoloros-marca-clairefontaine-24x32-cm-48-paginas-cuadrados-grandes-2133482",
+  "https://nl.pepper.com/aanbiedingen/sockwaddles-merino-wandelsokken-dames-heren-merino-wool-433933"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798441455.96755,
-  "ebay": 1798442513.6932487
+  "geizhals": 1798443441.8655577,
+  "ebay": 1798443441.8655577
  },
  "ebay_seen": {
   "187110721591": 139.1,
