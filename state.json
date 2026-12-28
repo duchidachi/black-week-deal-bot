@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T23:02:39+00:00"
+   "checked": "2026-12-28T23:33:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T23:02:05+00:00"
+   "checked": "2026-12-28T23:34:43+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T23:01:25+00:00"
+   "checked": "2026-12-28T23:34:27+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,39 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T23:01:52+00:00"
+   "checked": "2026-12-28T23:35:48+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T23:01:41+00:00"
+   "checked": "2026-12-28T23:35:28+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T23:02:58+00:00"
+   "checked": "2026-12-28T23:35:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T23:02:21+00:00"
+   "checked": "2026-12-28T23:34:15+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/weider-32-riegel-24x60g-2902995",
-  "https://www.mydealz.de/deals/lokal-fn-zen-doner-fur-1eur-2902992",
-  "https://www.mydealz.de/deals/lokal-berlin-friedrichshain-chicken-doner-099-eur-steak-doner-299-eur-bei-selos-doner-house-2902991",
-  "https://www.mydealz.de/deals/100w-usb-c-mehrfachstecker-2902990",
-  "https://www.preisjaeger.at/deals/playmobil-71020-cars-ferrari-sf90-stradale-mit-lichteffekten-bei-amazon-375007",
-  "https://www.dealabs.com/bons-plans/aspirateur-balai-laveur-dyson-v12s-detect-submarine-60-min-3494369",
-  "https://www.dealabs.com/bons-plans/bundle-magic-the-gathering-les-secrets-de-strixhaven-3494368",
-  "https://www.dealabs.com/bons-plans/sneakers-unisexes-puma-easy-rider-vintage-noirblanc-plusieurs-tailles-disponibles-3494367",
   "https://www.dealabs.com/bons-plans/tableau-schneider-2-rangees-pre-equipe-et-precable-auto-resi9-xe-3494366",
   "https://www.dealabs.com/bons-plans/retraites-de-plus-de-60-ans-galette-des-rois-offerte-le-17-janvier-chateauneuf-les-martigues-13-3494365",
   "https://www.dealabs.com/bons-plans/chargeur-repliable-usb-c-belkin-100w-blanc-ou-noir-gan-via-12eur-dodr-3494362",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/chaqueta-con-capucha-3-en-1-de-hombre-mono-triclimate-carto-the-north-face-2134614",
   "https://www.chollometro.com/ofertas/collar-tennis-swarovski-x-ariana-grande-cristales-en-forma-de-corazon-bano-de-rodio-2134644",
   "https://www.chollometro.com/ofertas/oral-b-io-5-cepillos-de-dientes-electricos-negros-pack-de-2-2134640",
-  "https://www.hotukdeals.com/deals/regatta-kids-hot-shot-ii-fleece-ps480-at-amazon-5076474"
+  "https://www.hotukdeals.com/deals/regatta-kids-hot-shot-ii-fleece-ps480-at-amazon-5076474",
+  "https://www.mydealz.de/deals/dauerhaft-8-rabatt-auf-alles-bei-jpc-durch-musikexpress-code-2903243",
+  "https://www.mydealz.de/deals/die-mumie-trilogie-3x-4k-uhd-blu-ray-3x-blu-ray-prime-2903242",
+  "https://www.mydealz.de/deals/stanley-1913-quencher-h20-flowstate-trinkbecher-089l-cranberry-2903241",
+  "https://www.chollometro.com/ofertas/recopilacion-amazon-40-gastando-40eur-en-juguetes-seleccionados-packs-desde-2458eur-hasta-22012027-2134647",
+  "https://www.chollometro.com/ofertas/pack-2-pantalones-jogger-de-algodon-para-hombre-gris-negro-todas-las-tallas-2134646",
+  "https://www.chollometro.com/ofertas/silla-gaming-vertagear-sl1800-con-soporte-lumbar-contourmax-negra-y-rojo-burdeos-2134645",
+  "https://www.hotukdeals.com/deals/quality-street-creme-selection-chocolate-bag-281g-york-5076486",
+  "https://www.hotukdeals.com/deals/nivea-derma-skin-clear-serum-ps5-was-ps999-at-amazon-5076475"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798498845.8985705,
-  "ebay": 1798499900.3280845
+  "geizhals": 1798500821.3772492,
+  "ebay": 1798500821.3772492
  },
  "ebay_seen": {
   "187110721591": 139.1,
