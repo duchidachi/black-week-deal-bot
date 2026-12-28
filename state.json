@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/set-guerlain-terracotta-kisskiss-bee-glow-oil-druni-2133361",
-  "https://www.chollometro.com/ofertas/bosch-cortacesped-a-bateria-rotak18v2-43-ancho-de-corte-43-cm-altura-de-corte-30-75-mm-incl-2-baterias-18v-y-cargador-2133359",
-  "https://www.chollometro.com/ofertas/tcl-p80-5g-8128-2133357",
-  "https://www.chollometro.com/ofertas/oferta-flash-pegasus-juego-de-cartas-de-3-a-6-jugadores-2133355",
-  "https://www.chollometro.com/ofertas/samsung-galaxy-s25-edge-512gb-telefono-movil-fino-con-ia-galaxy-ai-12gb-ram-camara-200mp-2133353",
-  "https://www.chollometro.com/ofertas/yoshi-super-mario-yoshi-interactivo-sale-del-huevo-con-luces-2133347",
-  "https://www.chollometro.com/ofertas/garmin-forerunner-170-reloj-deportivo-gps-amoled-garmin-pay-10-dias-autonomia-negro-2133345",
-  "https://www.chollometro.com/ofertas/calvin-klein-reloj-analogico-para-mujer-de-acero-inoxidable-geometric-elegance-2133343",
-  "https://www.chollometro.com/ofertas/kerastase-nutritive-duo-champu-bain-satin-250-ml-acondicionador-lait-vital-200-ml-con-cupon-lfbonus-2133341",
-  "https://www.chollometro.com/ofertas/reloj-de-mujer-bering-12934-con-cristal-de-zafiro-y-correa-milanesa-2-colores-en-oferta-2133388",
-  "https://www.chollometro.com/ofertas/diablo-iv-deluxe-edition-united-states-xbox-one-xbox-series-xs-xbox-live-digital-key-2133386",
-  "https://www.chollometro.com/ofertas/funda-telefono-tommy-hilfiger-negra-65-3495eur-precio-medio-mes-9995eur-envio-gratis-en-zalando-2133384",
   "https://www.chollometro.com/ofertas/gothic-2-classic-ps5-2133380",
   "https://www.chollometro.com/ofertas/educa-my-model-nature-style-muneca-para-vestir-y-peinar-6-anos-muneca-articulada-para-disenar-ropa-sin-coser-y-crear-mas-de-150-looks-2133378",
   "https://www.chollometro.com/ofertas/pulsera-pandora-moments-cadena-caja-cordon-azul-593816c01-plata-envio-gratis-2133372",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/pop-funko-animation-one-piece-usopp-2133994",
   "https://www.chollometro.com/ofertas/energy-sistem-soundbliss-altavoz-bluetooth-cloud-altavoz-bluetooth-potente-40w-y-portatil-tws-12h-autonomia-ipx6-resistente-agua-2133993",
   "https://www.hotukdeals.com/deals/hm-womens-pile-lined-jacket-in-dark-beige-sizes-xxs-to-xxl-ps14-was-ps4499-free-store-delivery-5076149",
-  "https://www.hotukdeals.com/deals/anker-zolo-50w-usb-c-plug-4-port-gan-fast-charger-2-usb-c-2-usb-a-black-or-white-5076148"
+  "https://www.hotukdeals.com/deals/anker-zolo-50w-usb-c-plug-4-port-gan-fast-charger-2-usb-c-2-usb-a-black-or-white-5076148",
+  "https://www.mydealz.de/deals/furs-angrillen-hela-gewurz-ketchup-curry-delikat-300-ml-30-weniger-zucker-ohne-sussungsmittel-prime-spar-abo-2903025",
+  "https://www.mydealz.de/deals/prime-amazon-basics-usb-maus-3-tasten-kabelgebunden-scrollrad-schwarz-2903024",
+  "https://www.mydealz.de/deals/osram-ledil404-headtorch250-akku-stirnlampe-250-lm-usb-c-bewegungssensor-ip54-ik08-amazon-prime-kfzteile24-abholung-2903023",
+  "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397",
+  "https://www.dealabs.com/bons-plans/bosch-professional-10x-forets-helicoidaux-hss-pointteq-pour-metal-15-x-18-x-40-mm-accessoires-pour-perceuses-visseuses-3494396",
+  "https://www.dealabs.com/bons-plans/mafia-gangster-bundle-sur-pc-dematerialise-3494395",
+  "https://www.chollometro.com/ofertas/philips-serie-3000-afeitadora-electrica-hombre-maquina-de-afeitar-barba-con-cortapatillas-27-cuchillas-cuida-la-piel-60min-2134004",
+  "https://www.chollometro.com/ofertas/playmobil-magic-unicorns-71838-casa-de-hadas-con-unicornio-dorado-y-establo-178-piezas-40-de-descuento-al-tramitar-pedido-2134002",
+  "https://www.chollometro.com/ofertas/star-wars-the-black-series-rook-kast-maul-shadow-lord-figura-de-accion-premium-coleccionable-de-15-cm-2134001",
+  "https://www.chollometro.com/ofertas/banco-de-jardineria-plegable-nature-et-decouvertes-2133997",
+  "https://www.hotukdeals.com/deals/calvin-klein-mens-trunk-3pk-0000u2662g-5076151",
+  "https://www.hotukdeals.com/deals/protein-works-vegan-protein-360-gold-chocolate-silk-500g-5076150"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798467188.1307764,
-  "ebay": 1798467188.1307764
+  "ebay": 1798468237.4613984
  },
  "ebay_seen": {
   "187110721591": 139.1,
