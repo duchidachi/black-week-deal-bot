@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T00:29:58+00:00"
+   "checked": "2026-12-28T01:03:17+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T00:30:12+00:00"
+   "checked": "2026-12-28T01:01:52+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T00:28:53+00:00"
+   "checked": "2026-12-28T01:02:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T00:28:41+00:00"
+   "checked": "2026-12-28T01:01:41+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T00:29:25+00:00"
+   "checked": "2026-12-28T01:02:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T00:29:10+00:00"
+   "checked": "2026-12-28T01:03:01+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T00:29:39+00:00"
+   "checked": "2026-12-28T01:02:03+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/love-moschino-bolso-mujer-2132581",
-  "https://www.chollometro.com/ofertas/love-moschino-bolso-mujer-2132579",
-  "https://www.chollometro.com/ofertas/reloj-de-hombre-police-2132578",
-  "https://www.hotukdeals.com/deals/zoflora-mountain-air-multipurpose-disinfectant-trigger-spray-800ml-ps389-ss-5075378",
   "https://www.mydealz.de/deals/steinehelden-lego-technic-mclaren-p1-42172-18-supercar-3893-teile-fur-29191-eur-inkl-versand-statt-44999-eur-uvp-35-rabatt-2902469",
   "https://www.mydealz.de/deals/sachsen-raum-dresden-10-eur-kostenlos-bus-bahn-fahren-mit-fairtiq-neukunden-bis-3112-2902468",
   "https://www.dealabs.com/bons-plans/dune-sweat-bleu-xs-a-l-et-xxl-dispos-3493747",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/metz-55mqf7500zuk-55-4k-ultra-hd-hdr-smart-qled-tv-dolby-vision-dolby-atmos-5-year-warranty-free-mebs60-wireless-speaker-in-store-5075716",
   "https://www.hotukdeals.com/deals/toomax-multibox-woodys-280-wood-effect-garden-storage-box-anthracite-5075715",
   "https://www.hotukdeals.com/deals/ugreen-sd-card-reader-usb-170mbs-to-tfsd-cards-adapter-dual-slot-read-sold-by-ugreen-group-ltd-uk-fba-5075714",
-  "https://www.hotukdeals.com/deals/bosch-43x-extra-hard-screwdriver-bit-set-43-pcs-5075713"
+  "https://www.hotukdeals.com/deals/bosch-43x-extra-hard-screwdriver-bit-set-43-pcs-5075713",
+  "https://www.dealabs.com/bons-plans/jouet-lego-halloween-40822-la-camionnette-de-la-citrouille-dhalloween-3494051",
+  "https://www.hotukdeals.com/deals/final-fantasy-vii-remake-intergrade-ps5-5075720",
+  "https://www.hotukdeals.com/deals/ghost-in-the-shell-25th-anniversary-edition-1995-manga-anime-4k-digital-w-itunes-extras-behind-scenes-documentary-interviews-5075719",
+  "https://www.hotukdeals.com/deals/ultra-soft-reversible-duvet-cover-set-hidden-zip-corner-ties-bedding-single-double-ps1657-king-ps17-super-king-ps1785-5075718"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798417706.343457,
-  "ebay": 1798418755.292445
+  "geizhals": 1798419680.5259368,
+  "ebay": 1798419680.5259368
  },
  "ebay_seen": {
   "187110721591": 139.1,
