@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/bosgame-e5-plus-mini-pc-ryzen-5400u-8gb-ram-256gb-ssd-win-11-pro-4k-triple-display-discount-at-checkout-sold-by-bosgame-fba-5075974",
-  "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-central-chest-stripe-hoodie-size-s-5075973",
-  "https://www.hotukdeals.com/deals/6x-starbucks-rich-black-iced-coffee-6x-starbucks-signature-caramel-iced-coffee-concentrates-makes-up-to-48-glasses-per-case-96-in-total-5075972",
-  "https://www.hotukdeals.com/deals/ugreen-25w-gan-usb-c-charger-pd-30-pps-sfc-1m-100w-dual-usb-c-cable-sold-by-ugreen-group-limited-uk-fba-5075971",
-  "https://www.hotukdeals.com/deals/pet-shop-boys-disco-5-double-vinyl-album-5075969",
-  "https://www.hotukdeals.com/deals/habitat-set-of-4-matte-stoneware-mugs-navy-white-grey-sage-5075968",
-  "https://www.hotukdeals.com/deals/canon-eos-r50v-5075967",
-  "https://www.mydealz.de/deals/the-legend-of-zelda-ocarina-of-time-switch-2-lokal-expert-hem-2902871",
-  "https://www.mydealz.de/deals/mauk-karlsruhegrotzingen-weihnachtsstern-zu-verschenken-2902870",
-  "https://www.mydealz.de/deals/fressnapf-15-als-member-2902869",
-  "https://www.mydealz.de/deals/parfum-zentrum-mancera-intense-french-riviera-extrait-de-parfum-120ml-frisch-aquatisches-extrait-2902867",
-  "https://www.preisjaeger.at/deals/apple-airpods-max-kabellose-kopfhorer-aktive-gerauschunterdruckung-auf-pro-level-transparenzmodus-personalisiertes-3d-audio-usb-c-blau-374998",
   "https://www.dealabs.com/bons-plans/cafetiere-nespresso-vertuo-plus-yy3916fd-blanc-krups-3494229",
   "https://www.dealabs.com/bons-plans/casque-a-conduction-osseuse-shokz-openrun-usb-c-noir-3494265",
   "https://www.dealabs.com/bons-plans/tenaille-russe-gainee-ks-tools-1161401-9-l-220-mm-3494264",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/peluche-el-juego-del-calamar-2-gi-hun-23-cm-2134402",
   "https://www.chollometro.com/ofertas/lona-acolchada-naranja-para-hamaca-nature-et-decouvertes-350x140-cm-80-11eur-antes-55eur-recogida-gratis-en-fnac-2134401",
   "https://www.chollometro.com/ofertas/pop-funko-star-wars-mandalorian-grogu-grogu-mudhorn-armor-2134400",
-  "https://www.hotukdeals.com/deals/eufy-refurbished-security-video-doorbell-c31-2k-fhd-battery-or-hardwire-powered-easy-to-install-live-video-call-247-recording-5076314"
+  "https://www.hotukdeals.com/deals/eufy-refurbished-security-video-doorbell-c31-2k-fhd-battery-or-hardwire-powered-easy-to-install-live-video-call-247-recording-5076314",
+  "https://www.mydealz.de/deals/expertviersen-und-online-samsung-galaxy-z-flip8-256-gb-pink-fur-723eur-bei-abholung699eur-vsk-2903168",
+  "https://www.mydealz.de/deals/lidl-sirup-squeeze-flasche-mit-hochkonzentriertem-zuckerfreiem-getrankesirup-zero-sirup-fur-159eur-2903167",
+  "https://www.mydealz.de/deals/amazon-fire-tv-stick-4k-plus-zertifiziert-und-generaluberholt-2903166",
+  "https://www.dealabs.com/bons-plans/endura-maillot-polaire-homme-singletrack-noir-3494605",
+  "https://www.chollometro.com/ofertas/zapatillas-de-running-under-armour-charged-turbulence-3-para-mujer-tallas-36-365-40-405-y-42-2134414",
+  "https://www.chollometro.com/ofertas/juego-ropa-de-cama-155x220cm-2134413",
+  "https://www.chollometro.com/ofertas/jack-jones-mom-fit-jeans-jxlisbon-mom-hw-jeans-r4040-dnm-noos-tallas-25w-32l-30w-30l-y-32w-30l-2134411",
+  "https://www.chollometro.com/ofertas/nemesis-now-jarra-rohan-el-senor-de-los-anillos-155-cm-resina-pintada-a-mano-diseno-exclusivo-oficial-2134410",
+  "https://www.chollometro.com/ofertas/jamonero-de-madera-con-cuchillo-chaira-cubre-jamon-ibercut-1000-2134409",
+  "https://www.hotukdeals.com/deals/jacobs-mini-cheddars-260g-heron-foods-redcar-5076317",
+  "https://www.hotukdeals.com/deals/rome-italy-2-nights-in-4-the-hoxton-rome-incl-flights-breakfast-2-travelers-ps193-free-upgrade-10-off-food-drink-feb-3-5-5076316",
+  "https://www.hotukdeals.com/deals/super-fast-charger-for-samsung-45w-usb-c-charger-plug-uk-and-cable-2m-for-galaxy-s26-s25-s24-s23-s22-s21-a32-5076315"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798486962.9806023,
-  "ebay": 1798486962.9806023
+  "ebay": 1798488009.772915
  },
  "ebay_seen": {
   "187110721591": 139.1,
