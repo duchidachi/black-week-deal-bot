@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/only-dames-jeans-onlroyal-high-sk-pim600-noos-15093134-433866",
-  "https://www.hotukdeals.com/deals/clarks-mens-porlock-lace-suede-shoes-tan-sizes-6-11-limited-time-free-delivery-5075380",
   "https://www.hotukdeals.com/deals/3-x-domestos-power-5-magnolia-toilet-rim-blocks-2-x-50-g-ps388-ss-5075379",
   "https://www.mydealz.de/deals/certina-ds-action-gmt-powermatic-80-2902475",
   "https://www.mydealz.de/deals/15-ryanair-gutschein-mit-der-esncard-erasmus-programm-2902474",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/brosse-chien-et-chat-professionnel-3494052",
   "https://www.hotukdeals.com/deals/lego-star-wars-75425-smart-play-mos-eisley-cantina-set-incl-3-smart-tags-and-5-minifigures-5075726",
   "https://www.hotukdeals.com/deals/tucker-n-dale-vs-evil-itunes-to-own-5075725",
-  "https://www.hotukdeals.com/deals/omega-seamaster-diver-300m-americas-cup-edition-42mm-white-dial-blue-rubber-strap-watch-5075724"
+  "https://www.hotukdeals.com/deals/omega-seamaster-diver-300m-americas-cup-edition-42mm-white-dial-blue-rubber-strap-watch-5075724",
+  "https://www.hotukdeals.com/deals/flomasta-straight-flexible-compression-hose-with-isolating-valve-22mm-x-34-x-300mm-free-cc-5075728",
+  "https://www.hotukdeals.com/deals/ugreen-150w-retractable-car-charger-4-in-1-cigarette-lighter-usb-charger-5075727"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798419680.5259368,
-  "ebay": 1798419680.5259368
+  "ebay": 1798420723.593273
  },
  "ebay_seen": {
   "187110721591": 139.1,
