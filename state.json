@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T03:46:45+00:00"
+   "checked": "2026-12-28T04:20:57+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T03:47:03+00:00"
+   "checked": "2026-12-28T04:19:43+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T03:47:18+00:00"
+   "checked": "2026-12-28T04:19:55+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T03:47:50+00:00"
+   "checked": "2026-12-28T04:20:06+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T03:46:09+00:00"
+   "checked": "2026-12-28T04:19:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T03:47:33+00:00"
+   "checked": "2026-12-28T04:20:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T03:46:29+00:00"
+   "checked": "2026-12-28T04:20:41+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/resident-evil-requiem-pc-steam-key-5075397",
-  "https://www.hotukdeals.com/deals/dolce-gabbana-q-parfum-womens-perfume-spray-30ml-at-perfumedirect-47-off-saving-ps3801-5075396",
   "https://www.hotukdeals.com/deals/pepsi-vanilla-cherry-3-for-ps1home-bargains-belle-vale-5075395",
   "https://www.hotukdeals.com/deals/tom-tailor-womens-alexa-slim-jeans-5075394",
   "https://www.mydealz.de/deals/fluge-nach-australien-sydney-ab-408eur-oneway-686eur-mit-ruckflug-inkl-2x-23kg-gepack-china-southern-frankfurt-mar-mai-jun-aug-2889107",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/pepsi-max-caffeine-free-cola-330ml-can-24-pack-50p-off-at-checkout-ps680-ss-5075748",
   "https://www.mydealz.de/deals/lokalikea-hamburg-altona-grosse-zimmerpalmen-zum-halben-preis-bergpalme-110-cm-1249-eur-kentiapalme-140-cm-2499-eur-2902746",
   "https://www.mydealz.de/deals/the-equalizer-teil-12-2-movie-collection-2-blu-rays-amazon-prime-2902745",
-  "https://www.dealabs.com/bons-plans/lisseur-a-plaques-fines-remington-airvive-s8930-air-ionique-via-70eur-sur-la-carte-fidelite-3494066"
+  "https://www.dealabs.com/bons-plans/lisseur-a-plaques-fines-remington-airvive-s8930-air-ionique-via-70eur-sur-la-carte-fidelite-3494066",
+  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-moulinex-easy-fry-mega-ez855bf0-75l-via-2799eur-sur-la-carte-selection-de-magasins-3494068",
+  "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-joyselect-z9-pro-dossier-en-maille-accoudoirs-5d-appui-tete-4d-repose-pieds-3494067"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798429554.9420016,
-  "ebay": 1798430615.812928
+  "geizhals": 1798431538.66303,
+  "ebay": 1798431538.66303
  },
  "ebay_seen": {
   "187110721591": 139.1,
