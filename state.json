@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tom-tailor-womens-alexa-slim-jeans-5075394",
   "https://www.mydealz.de/deals/fluge-nach-australien-sydney-ab-408eur-oneway-686eur-mit-ruckflug-inkl-2x-23kg-gepack-china-southern-frankfurt-mar-mai-jun-aug-2889107",
   "https://www.mydealz.de/deals/7-stuck-jack-jones-bixershort-jaclichfield-amazon-prime-2902482",
   "https://www.mydealz.de/gutscheine/20-auf-alles-bei-picksport-uber-die-app-2902481",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/lisseur-a-plaques-fines-remington-airvive-s8930-air-ionique-via-70eur-sur-la-carte-fidelite-3494066",
   "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-moulinex-easy-fry-mega-ez855bf0-75l-via-2799eur-sur-la-carte-selection-de-magasins-3494068",
   "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-joyselect-z9-pro-dossier-en-maille-accoudoirs-5d-appui-tete-4d-repose-pieds-3494067",
-  "https://www.dealabs.com/bons-plans/lunettes-connectees-ray-ban-meta-gen-2-wayfarer-3494069"
+  "https://www.dealabs.com/bons-plans/lunettes-connectees-ray-ban-meta-gen-2-wayfarer-3494069",
+  "https://www.mydealz.de/deals/es-gibt-50-auf-glaser-und-die-3-eigenmarken-gestelke-2902747"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798431538.66303,
-  "ebay": 1798431538.66303
+  "ebay": 1798432582.608114
  },
  "ebay_seen": {
   "187110721591": 139.1,
