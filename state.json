@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T04:20:57+00:00"
+   "checked": "2026-12-28T04:53:49+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T04:19:43+00:00"
+   "checked": "2026-12-28T04:52:43+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T04:19:55+00:00"
+   "checked": "2026-12-28T04:52:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,33 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T04:20:06+00:00"
+   "checked": "2026-12-28T04:53:23+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T04:19:11+00:00"
+   "checked": "2026-12-28T04:52:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T04:20:26+00:00"
+   "checked": "2026-12-28T04:53:03+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T04:20:41+00:00"
+   "checked": "2026-12-28T04:53:34+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/7-stuck-jack-jones-bixershort-jaclichfield-amazon-prime-2902482",
-  "https://www.mydealz.de/gutscheine/20-auf-alles-bei-picksport-uber-die-app-2902481",
   "https://www.mydealz.de/deals/adidas-herren-boxer-brief-3-pack-active-micro-flex-boxershorts-grosse-l-prime-2902480",
   "https://www.dealabs.com/bons-plans/ventes-privees-jusqua-40-de-reduction-sur-une-selection-darticles-aux-galeries-lafayette-membres-mes-galeries-inscription-gratuite-3493759",
   "https://www.dealabs.com/bons-plans/ventes-privees-jusqua-50-livraison-offerte-des-20eur-dachat-yves-rocher-avec-le-code-bienv20-3493758",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-joyselect-z9-pro-dossier-en-maille-accoudoirs-5d-appui-tete-4d-repose-pieds-3494067",
   "https://www.dealabs.com/bons-plans/lunettes-connectees-ray-ban-meta-gen-2-wayfarer-3494069",
   "https://www.mydealz.de/deals/es-gibt-50-auf-glaser-und-die-3-eigenmarken-gestelke-2902747",
-  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-samsung-galaxy-buds-fe-reduction-active-du-bruit-graphite-via-4999eur-sur-la-carte-selection-de-magasins-3494071"
+  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-samsung-galaxy-buds-fe-reduction-active-du-bruit-graphite-via-4999eur-sur-la-carte-selection-de-magasins-3494071",
+  "https://www.dealabs.com/codes-promo/15eur-de-reduction-des-150eur-dachat-30eur-des-500eur-livraison-uniquement-hors-marketplace-3494073",
+  "https://www.dealabs.com/bons-plans/friteuse-sans-huile-fagor-3494072"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798431538.66303,
-  "ebay": 1798432582.608114
+  "geizhals": 1798433505.398126,
+  "ebay": 1798433505.398126
  },
  "ebay_seen": {
   "187110721591": 139.1,
