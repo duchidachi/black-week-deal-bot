@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/logitech-g-pro-x2-superstrike-gaming-maus-kabellos-lightspeed-24-ghz-usb-c-hero-2-sensor-44000-dpi-8000-hz-bis-zu-90-std-5-tasten-2902511",
-  "https://www.dealabs.com/bons-plans/veste-polaire-homme-parkside-differentes-tailles-et-coloris-3493800",
-  "https://www.chollometro.com/ofertas/sudadera-alpinestars-sessions-v3-2132671",
-  "https://www.chollometro.com/ofertas/marc-jacobs-the-snapshot-handbag-bolso-de-mujer-2132666",
-  "https://www.chollometro.com/ofertas/qwertee-todas-las-camisetas-a-6eur-muchos-modelos-disponibles-2132665",
-  "https://www.chollometro.com/ofertas/love-moschino-bolso-de-hombro-de-mujer-2132664",
-  "https://www.hotukdeals.com/deals/ikea-billy-bookcase-white-40x28x202-white-5075438",
   "https://www.hotukdeals.com/deals/nescafe-dolce-gusto-delonghi-piccolo-xs-edg210bgy-coffee-capsule-machine-with-compact-design-automatic-shutdown-5075437",
   "https://www.mydealz.de/deals/logitech-g-pro-2-lightspeed-kabellose-gaming-maus-beidhandig-44k-dpi-hero-2-sensor-4-magnetische-seitentasten-bis-zu-95-std-usb-c-2902514",
   "https://www.mydealz.de/deals/lidl-ab-1101-parkside-pwbka-b2-warmebildkamera-ip54-20-bis-1000-c-28-zoll-display-2902513",
@@ -1558,7 +1551,14 @@
   "https://www.mydealz.de/deals/amazon-nanoleaf-pegboard-gaming-dock-3-in-1-rgbic-tischlampe-controller-headset-halter-usb-c-hub-musik-bildschirm-sync-2902765",
   "https://www.preisjaeger.at/deals/sabro-b-ware-sale-bis-zu-30-auf-ausgewahlte-retourenware-auslaufmodelle-und-aktionsartikel-374970",
   "https://www.dealabs.com/bons-plans/hoka-mach-6-chaussures-de-running-enfants-3494089",
-  "https://www.hotukdeals.com/deals/spear-jackson-razorsharp-advantage-large-bypass-pruning-shear-5075775"
+  "https://www.hotukdeals.com/deals/spear-jackson-razorsharp-advantage-large-bypass-pruning-shear-5075775",
+  "https://www.dealabs.com/bons-plans/ninja-gaiden-2-black-sur-ps5-dematerialise-3494092",
+  "https://www.chollometro.com/ofertas/reloj-citizen-promaster-ny0086-16lc-mov-automatico-caja-42mm-20atm200m-2133452",
+  "https://www.chollometro.com/ofertas/botella-termica-500ml-botella-agua-acero-inoxidable-termo-con-pared-doble-aislamient-de-fugas-conserva-12-horas-caliente-24-frio-2133451",
+  "https://www.chollometro.com/ofertas/usb-c-kvm-switch-para-2-ordenadores-y-1-monitor-4k-at-60hz-conmutador-kvm-con-2-puertos-usb-a-y-1-puerto-usb-c-2133450",
+  "https://www.chollometro.com/ofertas/pack-de-3-boxers-reebok-varios-modelos-desde-799eur-2133449",
+  "https://nl.pepper.com/aanbiedingen/baseus-c03s-mobiele-telefoonhouder-automagneet-433931",
+  "https://www.hotukdeals.com/deals/weetabix-honey-chocolate-caramel-flavour-malted-wheats-500g-box-75p-asda-in-store-5075776"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798439469.8730042,
-  "ebay": 1798439469.8730042
+  "ebay": 1798440529.3089359
  },
  "ebay_seen": {
   "187110721591": 139.1,
