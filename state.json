@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/mjs-diner-large-gammon-shank-12kg-frozen-5075991",
-  "https://www.hotukdeals.com/deals/tesco-finest-premier-cru-brut-champagne-club-card-price-5075990",
-  "https://www.hotukdeals.com/deals/leg-of-lamb-ps2499-in-store-at-farmfoods-5075989",
-  "https://www.mydealz.de/deals/logitech-g-astro-a50-gen-5-schwarz-oder-weiss-gaming-headset-gratis-logitech-g840-xxl-mauspad-2902881",
-  "https://www.mydealz.de/deals/uncle-sam-herren-arbeitshose-im-camouflage-look-cargo-und-werkzeugtaschen-regular-fit-oeko-tex-standard-100-gr-m-xxl-fur-999eurvsk-2902880",
-  "https://www.mydealz.de/deals/astra-schmutzfangmatte-entra-2er-set-beige-40x60cm-2902879",
-  "https://www.mydealz.de/deals/beastie-boys-licensed-to-ill-vinyl-lp-2902878",
-  "https://www.mydealz.de/deals/play-doh-bunter-blumenspass-knetset-5-dosen-gartnerbox-blumenformen-ab-3-jahren-prime-2902877",
-  "https://www.mydealz.de/deals/cecotec-zubehorset-fur-5-bis-65l-heissluftfritteuse-cecofry-pack-accessories-8-zubehorteile-antihaftbeschichtung-prime-2902874",
-  "https://www.mydealz.de/deals/50-rabatt-bei-dm-auf-alle-weihnachtsartikeln-2902876",
-  "https://www.mydealz.de/deals/peugeot-208-gt-hybrid-110-e-dcs6-mit-110-ps-und-automatik-acc-navi-360-ruckfahrkamera-led-keyless-klimaautomatik-dt-neuwagen-2902852",
   "https://www.dealabs.com/bons-plans/lot-de-6-paires-de-chaussettes-le-coq-sportif-noir-ou-blanche-3494280",
   "https://www.dealabs.com/bons-plans/lego-marvel-buste-diron-spider-man-76326-lego-3494278",
   "https://www.dealabs.com/bons-plans/pull-col-roule-100-cachemire-uniqlo-5-coloris-tailles-du-xs-au-3xl-3494277",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/switch-please-fix-the-road-ritual-of-raven-behind-the-screen-lyrica-y-18-juegos-mas-desde-099-eur-en-espana-2134433",
   "https://www.chollometro.com/ofertas/set-de-50-platos-de-carton-para-pasteleria-garcia-de-pou-32-cm-blanco-2134432",
   "https://www.hotukdeals.com/deals/rainbocorns-magicorn-series-1-pigeon-by-zuru-5076323",
-  "https://www.hotukdeals.com/deals/lindt-lindor-milk-and-white-chocolate-truffles-200-g-gift-box-price-at-checkout-with-voucher-5076322"
+  "https://www.hotukdeals.com/deals/lindt-lindor-milk-and-white-chocolate-truffles-200-g-gift-box-price-at-checkout-with-voucher-5076322",
+  "https://www.mydealz.de/deals/play-doh-marvel-spider-man-netz-action-set-2-spielfiguren-und-vielen-knetformen-4-dosen-modelliermasse-in-passenden-farben-prime-2903186",
+  "https://www.mydealz.de/deals/schmand-oder-schoko-kostenlos-mit-app-2903185",
+  "https://www.dealabs.com/bons-plans/belkin-gaming-pochette-batterie-externe-10k-nintendo-switch-2-gris-3494625",
+  "https://www.dealabs.com/bons-plans/magasins-participants-50-de-reduction-sur-le-deuxieme-jeu-ou-jouet-le-2-janvier-2027-3494624",
+  "https://www.dealabs.com/bons-plans/doudoune-sans-manches-homme-puma-essentials-noir-plusieurs-tailles-disponibles-xs-a-xxl-3494623",
+  "https://www.dealabs.com/bons-plans/racket-du-sang-sur-la-tamise-edition-digipack-4k-uhd-blu-ray-livre-3494622",
+  "https://www.dealabs.com/bons-plans/sous-vetements-casey-kevin-string-homme-vendeur-tiers-3494621",
+  "https://www.dealabs.com/bons-plans/jbl-quantum-100x-casque-de-gaming-filaire-avec-microphone-a-perche-detachable-concu-pour-la-xbox-compatible-avec-les-autres-consoles-3494620",
+  "https://www.chollometro.com/ofertas/cuisinart-molino-de-cafe-electrico-conico-35-ajustes-molienda-tolva-225g-tapa-sellada-selector-1-14-tazas-incluye-cuchara-2134444",
+  "https://www.chollometro.com/ofertas/asmodee-star-wars-unlimited-tcg-ashes-of-the-empire-booster-display-24-sobres-2134443",
+  "https://www.chollometro.com/ofertas/belkin-bpd008btwh-10000mah-blanca-powerbank-magnetica-con-qi2-2134441"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798488938.3790705,
-  "ebay": 1798488938.3790705
+  "ebay": 1798489989.4159074
  },
  "ebay_seen": {
   "187110721591": 139.1,
