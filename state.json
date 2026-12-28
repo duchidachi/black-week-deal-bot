@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T15:52:51+00:00"
+   "checked": "2026-12-28T16:26:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T15:53:47+00:00"
+   "checked": "2026-12-28T16:27:21+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T15:52:33+00:00"
+   "checked": "2026-12-28T16:27:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T15:53:16+00:00"
+   "checked": "2026-12-28T16:25:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T15:53:04+00:00"
+   "checked": "2026-12-28T16:26:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T15:53:30+00:00"
+   "checked": "2026-12-28T16:25:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T15:52:10+00:00"
+   "checked": "2026-12-28T16:25:22+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/recopilatorio-nocheviejareyes-baileys-999-eur-36-caja-roja-815-eur-y-gambas-cocidas-499-eur-solo-el-3012-2126015",
-  "https://www.chollometro.com/ofertas/cafetera-espresso-superautomatica-krups-serenity-2133531",
-  "https://www.chollometro.com/ofertas/auriculares-inalambricos-sonos-ace-supraaurales-inalambricos-30-horas-de-autonomia-cancelacion-de-ruido-negro-2133529",
-  "https://www.chollometro.com/ofertas/gorra-nike-club-blanca-100-algodon-2133528",
-  "https://www.chollometro.com/ofertas/adidas-unisex-ninos-essentials-climacool-shorts-tallas-desde-7-a-15-anos-2133526",
-  "https://nl.pepper.com/aanbiedingen/joyic-loungebank-met-chaise-longue-en-losse-kussens-grijs-160-cm-433936",
-  "https://nl.pepper.com/aanbiedingen/sandisk-extreme-pro-dual-drive-256gb-zwart-433939",
-  "https://www.hotukdeals.com/deals/ridgemonkey-cozee-toilet-seat-full-kit-free-cc-5075825",
-  "https://www.hotukdeals.com/deals/feonase-fabric-5-drawer-storage-cabinet-with-side-pocket-wide-dresser-chest-for-bedroom-hallway-nursery-closet-5075824",
-  "https://www.hotukdeals.com/deals/our-essentials-by-amazon-toilet-tissue-classic-roll-2-ply-24-rolls-200-sheets-per-roll-discount-at-checkout-via-amazon-haul-5075822",
-  "https://www.mydealz.de/deals/prime-adidas-unisex-classic-3bars-backpack-blackwhite-2859712",
-  "https://www.mydealz.de/deals/paypal-100-cashback-bei-netflix-standart-1-monat-2902790",
-  "https://www.preisjaeger.at/deals/tefal-b55590-easy-cook-clean-bratpfannen-set-2-tlg-374984",
   "https://www.dealabs.com/bons-plans/evowhey-protein-vanille-dispo-en-differents-formats-et-saveurs-en-promo-3494145",
   "https://www.dealabs.com/bons-plans/lot-de-2-chargeurs-iniu-30w-avec-cable-60w-2-ports-usb-cusb-a-gan-via-remise-panier-vendeur-tiers-3494144",
   "https://www.chollometro.com/ofertas/adidas-zapatilla-de-running-supernova-glide-talla-36-al-45-2133548",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/seleccion-de-cursos-online-gratuitos-cisco-copilot-claude-sketchup-airtable-angular-n8n-hermes-ai-etc-2134147",
   "https://nl.pepper.com/aanbiedingen/clearasil-toner-gezichtsreiniger-200-ml-tegen-puistjes-en-mee-eters-434008",
   "https://www.hotukdeals.com/deals/mestek-dm100c-all-in-one-trms-multimeter-new-cat-iii-10000-counts1000v-dc-20c1000c-support-at-shenzhen-mestek-electronics-co-ltd-5076221",
-  "https://www.hotukdeals.com/deals/gant-regular-oxford-banker-shirt-light-blue-sizes-m-xxxl-at-john-lewis-5076220"
+  "https://www.hotukdeals.com/deals/gant-regular-oxford-banker-shirt-light-blue-sizes-m-xxxl-at-john-lewis-5076220",
+  "https://www.mydealz.de/deals/sunlu-rapid-pla-3d-druck-filament-schwarz-1-kg-fur-1119-eur-high-speed-bis-600-mms-175-mm-2903070",
+  "https://www.mydealz.de/deals/aldi-sud-tortilla-chips-300g-sun-snacls-versch-sorten-297eurkg-2903069",
+  "https://www.mydealz.de/deals/100eur-psn-guthaben-fur-8347eur-faktor-083-uber-driffle-2903068",
+  "https://www.dealabs.com/bons-plans/chaussures-adidas-toy-story-du-20-au-255-3494471",
+  "https://www.dealabs.com/bons-plans/seagate-disque-dur-1to-portable-expansion-usb30-noir-3494469",
+  "https://www.chollometro.com/ofertas/lampara-16-millones-de-colores-con-temporizador180sincronizacion-de-musica-para-fotografia-selfie-2134161",
+  "https://www.chollometro.com/ofertas/sacaleches-manos-libres-momcozy-mobile-style-m6-2134162",
+  "https://www.chollometro.com/ofertas/joseph-joseph-fridgestore-separador-y-organizador-de-frigorifico-movil-para-latas-y-botellas-sin-bpa-2134158",
+  "https://www.chollometro.com/ofertas/gafas-de-lectura-polaroid-0036rbb-2134157",
+  "https://www.chollometro.com/ofertas/smartwatch-xiaomi-redmi-watch-6-active-amoled-185-44mm-llamadas-bt-12-18-dias-ip68-99mm-26g-2134156",
+  "https://www.chollometro.com/ofertas/soporte-de-pared-para-tv-de-305-cm-120-a-100-kg-distancia-a-la-pared-de-28cm-2134155",
+  "https://www.chollometro.com/ofertas/dodot-activity-panales-talla-5-11-16-kg-152-unidades-2134154",
+  "https://www.hotukdeals.com/deals/ugreen-6gbps-25-inch-hard-drive-enclosure-usb-c-31-external-hdd-case-uasp-supported-compatible-with-25-inch-sata-ssd-hdd-up-to-10tb-5076222"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798473110.0593047,
-  "ebay": 1798474172.5179777
+  "geizhals": 1798475103.6355836,
+  "ebay": 1798475103.6355836
  },
  "ebay_seen": {
   "187110721591": 139.1,
