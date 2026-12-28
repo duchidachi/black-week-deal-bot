@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T14:46:30+00:00"
+   "checked": "2026-12-28T15:19:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T14:46:17+00:00"
+   "checked": "2026-12-28T15:19:06+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T14:47:57+00:00"
+   "checked": "2026-12-28T15:19:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T14:47:41+00:00"
+   "checked": "2026-12-28T15:20:58+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T14:47:26+00:00"
+   "checked": "2026-12-28T15:20:08+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T14:46:45+00:00"
+   "checked": "2026-12-28T15:20:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T14:47:16+00:00"
+   "checked": "2026-12-28T15:19:19+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/freidora-de-aire-cuisinart-clearview-38l-cesta-de-vidrio-borosilicato-1600w-5-en-1-sin-pfas-compacta-2133459",
-  "https://www.chollometro.com/ofertas/reloj-citizen-promaster-ny0120-01ee-mov-automatico-caja-41mm-20atm200m-2133456",
-  "https://nl.pepper.com/aanbiedingen/star-wars-outlaws-gold-edition-switch-2-voor-eur-2439-at-amazonde-433932",
-  "https://www.hotukdeals.com/deals/lego-decorative-easter-egg-40816-5075779",
-  "https://www.mydealz.de/deals/nbb-angebote-der-woche-5326-z-b-aoc-cu34p2a-34-curved-uwqhd-monitor-100-hz-va-hohenverstellbar-auch-hp-notebooks-2900678",
-  "https://www.dealabs.com/bons-plans/jeux-de-police-tycoonidle-pro-sur-android-3494094",
-  "https://www.chollometro.com/ofertas/the-nightmare-box-vol-1-ps5-the-nightmare-box-vol-2-ps5-2133465",
-  "https://www.chollometro.com/ofertas/sleepy-hollow-1999-tim-burton-blu-ray-2133464",
-  "https://www.chollometro.com/ofertas/crivit-chaqueta-termica-de-invierno-para-mujer-negro-l4648-2133463",
-  "https://www.chollometro.com/ofertas/avatar-ed-remasterizada-2022-4k-uhd-blu-ray-blu-ray-extras-disco-4k-uhd-en-dolby-vision-blu-ray-2133461",
-  "https://www.hotukdeals.com/deals/fury-4k-uhd-hdr-to-buy-prime-video-5075781",
   "https://www.hotukdeals.com/deals/homcom-400mlday-dehumidifier-rgb-mood-light-82h-running-time-with-voucher-shipped-and-sold-by-aosom-mhstar-uk-5075780",
   "https://www.mydealz.de/deals/peppa-pig-park-gunzburg-undatierte-tageskarte-2027-fur-20-eur-statt-32-eur-tageskasse-bis-3101-kinder-ab-2-j-2902772",
   "https://www.mydealz.de/deals/sprite-04l-gratis-evtl-personalisiert-2902771",
@@ -1558,7 +1547,18 @@
   "https://www.dealabs.com/bons-plans/echoes-of-dread-sur-pc-dematerialise-3494418",
   "https://nl.pepper.com/aanbiedingen/superdry-campus-padded-harrington-jas-434002",
   "https://www.hotukdeals.com/deals/pc-alien-isolation-free-to-keep-epic-games-5076172",
-  "https://www.hotukdeals.com/deals/lego-star-wars-jango-fetts-starship-75433-5076179"
+  "https://www.hotukdeals.com/deals/lego-star-wars-jango-fetts-starship-75433-5076179",
+  "https://www.mydealz.de/deals/making-it-so-a-memoir-patrick-stewart-picard-aus-star-trek-tb-englisch-at-thalia-kultklub-2893741",
+  "https://www.mydealz.de/deals/lego-city-60464-f1-williams-racing-und-haas-f1-rennautos-prime-2903037",
+  "https://www.preisjaeger.at/deals/blink-outdoor-4-kamera-1080p-hd-nur-zusatzkamera-kabellose-smarte-uberwachungskamera-bis-zu-zwei-jahre-batterielaufzeit-zwei-wege-audio-375013",
+  "https://www.preisjaeger.at/deals/meta-glasses-fury-ai-glasses-schwarz-glaser-braun-mit-farbverlauf-375012",
+  "https://www.dealabs.com/bons-plans/3-tonies-achetes-le-4eme-offert-3494426",
+  "https://www.dealabs.com/bons-plans/skechers-homme-glide-step-pro-slip-on-natural-meshhotmelt-45-3494425",
+  "https://www.dealabs.com/bons-plans/sfera-sur-pc-dematerialise-3494424",
+  "https://www.dealabs.com/bons-plans/abonnement-a-vie-headway-premium-resumes-de-livres-1-utilisateur-3494422",
+  "https://www.chollometro.com/ofertas/mallorca-hotel-ferry-media-pension-desde-183eur-marzo-2134068",
+  "https://nl.pepper.com/aanbiedingen/rotterdam-elke-1e-woensdagmiddag-gratis-naar-het-natuurhistorisch-museum-434003",
+  "https://www.hotukdeals.com/deals/ted-baker-hailey-enamel-heart-stud-earrings-for-women-5076180"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798469160.1494894,
-  "ebay": 1798470202.4652464
+  "geizhals": 1798471127.1664205,
+  "ebay": 1798471127.1664205
  },
  "ebay_seen": {
   "187110721591": 139.1,
