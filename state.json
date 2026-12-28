@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T06:00:10+00:00"
+   "checked": "2026-12-28T06:32:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T05:58:54+00:00"
+   "checked": "2026-12-28T06:31:42+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T05:58:22+00:00"
+   "checked": "2026-12-28T06:31:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T05:59:19+00:00"
+   "checked": "2026-12-28T06:32:33+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.73,
-   "checked": "2026-12-28T05:59:35+00:00"
+   "last": 513.72,
+   "checked": "2026-12-28T06:33:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T05:59:08+00:00"
+   "checked": "2026-12-28T06:33:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T05:58:35+00:00"
+   "checked": "2026-12-28T06:32:45+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/pcfixehpomen-ryzen-7-8700f-rtx-5080-16g-ram-32g-ddr5-6000-ssd-2to-b650-1000w-80-gold-refroidissement-liquide-lcd-tapis-de-souris-3493790",
-  "https://www.dealabs.com/bons-plans/ecran-pc-gaming-27-samsung-odyssey-g4-g40h-ls27hg402euxen-full-hd-fast-ips-300-hz-1-ms-freesync-premium-pied-reglable-3493789",
-  "https://www.chollometro.com/ofertas/cuchillo-pan-ice-force-20-cm-tefal-2132651",
-  "https://www.mydealz.de/deals/fractal-design-scape-dark-kabelloses-gaming-headset-bluetooth-53-24-ghz-usb-dongle-bis-zu-40-stunden-akku-memory-foam-ohrpolster-2891516",
-  "https://www.mydealz.de/deals/asetek-simsports-initium-direct-drive-wheelbase-fur-pc-55-nm-auf-8-nm-aufrustbar-14-bit-encoder-racer-hub-mit-5-anschlussen-ebay-2902507",
-  "https://nl.pepper.com/aanbiedingen/quaker-cruesli-zero-sugar-of-protein-at-dirk-433873",
-  "https://www.hotukdeals.com/deals/canon-eos-r100-beginner-friendly-mirrorless-camera-241mp-image-quality-5075434",
   "https://www.mydealz.de/deals/rituals-sale-bis-zu-50-rabatt-gratis-versand-ab-35eur-zb-duftkerze-the-ritual-of-seshen-290g-fur-1445eur-490eur-versand-2902509",
   "https://www.mydealz.de/deals/nacon-joy-con-battery-pack-fur-switch-2-externer-akku-mit-display-alza-lieferung-paketshop-2902508",
   "https://www.dealabs.com/bons-plans/des-25eur-dachats-lessive-liquide-ariel-original-la-bouteille-de-135l-via-1039-cagnotte-fidelite-3493798",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/reloj-citizen-tsuyosa-nj0151-88m-tiffanys-blue-mov-automatico-zafiro-caja-40mm-2133434",
   "https://www.chollometro.com/ofertas/timberland-euro-rock-mid-hiker-wildled-botines-negros-tallas-40-41-415-y-45-2133433",
   "https://www.chollometro.com/ofertas/reloj-citizen-tsuyosa-60-small-seconds-nk5010-51x-mov-automatico-zafiro-caja-40mm-2133431",
-  "https://www.hotukdeals.com/deals/blukar-gen-2-mini-torch-rechargeable-edc-2-colour-8-lighting-modes-ipx6-waterproof-black-sold-by-flying-store-fba-5075767"
+  "https://www.hotukdeals.com/deals/blukar-gen-2-mini-torch-rechargeable-edc-2-colour-8-lighting-modes-ipx6-waterproof-black-sold-by-flying-store-fba-5075767",
+  "https://www.mydealz.de/deals/kinder-uberraschung-weihnachtsedition-20-g-abverkauf-059-eur-lokal-kaufland-2902764",
+  "https://www.dealabs.com/bons-plans/aerateur-de-vin-electrique-rechargeable-avec-bouchon-sous-vide-3494088",
+  "https://www.chollometro.com/ofertas/specialized-luz-trasera-stix-elite-2-negro-2133440",
+  "https://www.chollometro.com/ofertas/imanes-para-pizarra-nevera-48u-2133439",
+  "https://www.chollometro.com/ofertas/ecco-biom-energi-sneaker-zapatillas-grises-tallas-39-40-y-42-2133438",
+  "https://www.hotukdeals.com/deals/mmaster-of-the-universe-bluray-5075769",
+  "https://www.hotukdeals.com/deals/iceland-luxury-perfect-turkey-crown-topped-with-smoked-bacon-232kg-5075768"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798437481.8122945,
-  "ebay": 1798438539.2874
+  "geizhals": 1798439469.8730042,
+  "ebay": 1798439469.8730042
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2241,7 +2241,8 @@
   "https://www.mydealz.de/deals/mediamarkt-abholung-daemon-x-machina-titanic-scion-nintendo-switch-2-2893049",
   "https://www.mydealz.de/deals/ugreen-20gbps-nvme-ssd-dockingstation-dual-bay-m2-ssd-gehause-mit-offline-klonfunktion-2878073",
   "https://www.mydealz.de/deals/prime-ugreen-6-stuck-magnetische-kabelhalter-bis-75mm-selbstklebend-kabelclips-klein-praktisch-2891405",
-  "https://www.mydealz.de/deals/ikea-knut-schlussverkauf-bis-zu-50-rabatt-auf-div-artikel-20eur-gutschein-ab-100eur-mew-per-shopgo-im-markt-bis-17127-2902710"
+  "https://www.mydealz.de/deals/ikea-knut-schlussverkauf-bis-zu-50-rabatt-auf-div-artikel-20eur-gutschein-ab-100eur-mew-per-shopgo-im-markt-bis-17127-2902710",
+  "https://www.mydealz.de/deals/victorinox-swiss-classic-schal-und-gemusemesser-set-2tlg-590eur-tomatenmesser-und-gemusemesser-set-2-tlg-790eur-set-mit-sparschaler-750-2902719"
  ],
  "geizhals": {}
 }
