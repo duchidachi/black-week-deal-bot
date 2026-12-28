@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T21:55:58+00:00"
+   "checked": "2026-12-28T22:28:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T21:55:41+00:00"
+   "checked": "2026-12-28T22:29:39+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T21:56:33+00:00"
+   "checked": "2026-12-28T22:29:06+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T21:56:46+00:00"
+   "checked": "2026-12-28T22:30:02+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T21:56:13+00:00"
+   "checked": "2026-12-28T22:29:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T21:55:29+00:00"
+   "checked": "2026-12-28T22:28:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T21:57:04+00:00"
+   "checked": "2026-12-28T22:29:50+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/adidas-damen-sunset-rhythms-2-in-1-glitzer-shorts-2902960",
-  "https://www.mydealz.de/deals/hasbro-beyblade-x-victory-grip-starter-set-saber-samurai-2-70l-rechtsdrehend-x-celerator-ab-8-jahren-amazon-prime-2902959",
-  "https://www.mydealz.de/deals/ninja-dualzone-xl-heissluftfritteuse-dz950eu-2902954",
-  "https://www.preisjaeger.at/deals/glade-eins-nachfullbarer-raumspray-374972",
-  "https://www.dealabs.com/bons-plans/pc-gamer-ez-vice-rx-9070xt-16go-ryzen-7-7800x3d-32-go-ddr5-3494338",
-  "https://www.chollometro.com/ofertas/tenerife-vuelos-directos-hotel-4-con-media-pension-4-piscinas-y-ninos-al-50-desde-173eur-enero-2133909",
-  "https://nl.pepper.com/aanbiedingen/jysk-aanbiedingen-tot-60-korting-op-meubels-en-woonartikelen-433975",
   "https://www.hotukdeals.com/deals/low-memory-prices-instore-currys-ssd-etc-clearance-5076082",
   "https://www.mydealz.de/deals/karcher-stein-und-fassadenreiniger-rm-611-1-liter-3-in-1-fur-hochdruckreiniger-gegen-algen-und-strassenschmutz-prime-2902928",
   "https://www.mydealz.de/deals/malzer-fu-aldi-sued-2902962",
@@ -1558,7 +1551,14 @@
   "https://www.preisjaeger.at/deals/muller-billa-weihnachtsware-50-375004",
   "https://www.dealabs.com/bons-plans/module-de-jeu-video-pour-flipper-zero-rp2040-carte-de-developpement-avec-sortie-video-et-detecteur-de-mouvement-6-axes-3494677",
   "https://www.hotukdeals.com/deals/it-takes-two-ps4-5076434",
-  "https://www.hotukdeals.com/deals/diesel-mens-s-athos-slip-on-trainers-black-ps60-was-ps200-at-studio-uk-6-8-5076433"
+  "https://www.hotukdeals.com/deals/diesel-mens-s-athos-slip-on-trainers-black-ps60-was-ps200-at-studio-uk-6-8-5076433",
+  "https://www.mydealz.de/deals/signal-zahnpasta-kids-0-6-jahre-75-ml-milde-kinderzahnpasta-speziell-fur-milchzahne-entwickelt-prime-2896871",
+  "https://www.mydealz.de/deals/lg-oled48b6elc-48-zoll-4k-oled-tv-2026-mit-120-hz-vrr-und-dolby-vision-fur-728-eur-inkl-versand-2903224",
+  "https://www.dealabs.com/bons-plans/steelrising-pc-cle-steam-edition-standard-3494679",
+  "https://www.dealabs.com/bons-plans/capcom-fighting-collection-sur-xbox-one-series-xs-dematerialise-3494678",
+  "https://www.hotukdeals.com/deals/lego-icons-cherry-blossoms-40725-ps779-was-ps1299-at-lego-5076437",
+  "https://www.hotukdeals.com/deals/oris-aquis-5076436",
+  "https://www.hotukdeals.com/deals/lego-icons-megatron-40924-ps999-was-ps1999-at-lego-5076435"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798494913.1567762,
-  "ebay": 1798495960.7586205
+  "geizhals": 1798496881.7956283,
+  "ebay": 1798496881.7956283
  },
  "ebay_seen": {
   "187110721591": 139.1,
