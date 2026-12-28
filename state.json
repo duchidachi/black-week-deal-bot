@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T09:17:11+00:00"
+   "checked": "2026-12-28T09:49:53+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T09:17:26+00:00"
+   "checked": "2026-12-28T09:50:30+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T09:18:08+00:00"
+   "checked": "2026-12-28T09:50:45+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,37 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T09:17:39+00:00"
+   "checked": "2026-12-28T09:50:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T09:17:56+00:00"
+   "checked": "2026-12-28T09:51:17+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T09:16:56+00:00"
+   "checked": "2026-12-28T09:50:12+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T09:18:41+00:00"
+   "checked": "2026-12-28T09:51:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/carro-de-mano-plegable-muwo-100-l-max-110-kg-verde-2132974",
-  "https://www.chollometro.com/ofertas/el-escudero-valiente-the-plucky-squire-para-nintendo-switch-digital-por-749eur-en-nintendo-eshop-2132973",
-  "https://www.chollometro.com/ofertas/arcade-retro-con-monedas-2132972",
-  "https://www.chollometro.com/ofertas/running-y-trail-40-articulos-de-nike-new-balance-y-under-armour-2132970",
-  "https://nl.pepper.com/aanbiedingen/qwertee-en-dof-2026-sale-alle-t-shirts-6-euro-433895",
-  "https://nl.pepper.com/aanbiedingen/bever-sale-tot-50-korting-op-oa-the-north-face-merrell-en-patagonia-at-bever-433893",
   "https://nl.pepper.com/aanbiedingen/10-dagen-onbeperkt-reizen-met-alle-qbuzz-bussen-in-friesland-at-qbuzz-433892",
   "https://www.hotukdeals.com/deals/pcsteam-dungeons-degenerate-gamblers-windows-macos-steamos-linux-steam-deck-verified-5075556",
   "https://www.hotukdeals.com/deals/halfords-adjustable-pipe-wrench-250mm-2-yrs-warranty-with-dfc-code-free-cc-5075555",
@@ -1558,7 +1552,13 @@
   "https://www.chollometro.com/ofertas/te-matcha-ceremonial-en-polvo-vahdam-uji-japon-30-g-textura-ultrafina-y-sabor-suave-2133664",
   "https://www.chollometro.com/ofertas/lavasecadora-haier-x5-hwd120-bp14357u1-128-kg-1400-rpm-clase-a-lavado-motor-inverter-bpm-wi-fi-hon-vapor-e-i-refresh-2133663",
   "https://www.hotukdeals.com/deals/days-gone-ps4-used-no-dlc-free-cc-5075896",
-  "https://www.hotukdeals.com/deals/new-era-williams-jackets-all-sizes-race-special-navy-collared-varsity-ps78-rain-ps78-windbreaker-ps94-5075895"
+  "https://www.hotukdeals.com/deals/new-era-williams-jackets-all-sizes-race-special-navy-collared-varsity-ps78-rain-ps78-windbreaker-ps94-5075895",
+  "https://www.mydealz.de/deals/char-broil-patio-bistro-cube-e-elektrogrill-schwarz-oder-grau-1500-w-bis-320-c-edelstahlrost-deckelthermometer-3-m-kabel-2902836",
+  "https://www.mydealz.de/deals/jacobs-barista-crema-intense-2902835",
+  "https://www.dealabs.com/bons-plans/membres-journees-privileges-intersport-jusqua-50-sur-une-selection-darticles-3494213",
+  "https://www.dealabs.com/bons-plans/membres-veste-softshell-north-face-insulated-tailles-s-a-2xl-3494209",
+  "https://www.hotukdeals.com/deals/mokin-thunderbolt-4-cable-33ft-8k4k-displays-240w-40gbps-data-transfer-5075898",
+  "https://www.hotukdeals.com/deals/tp-link-tapo-l530e-smart-wi-fi-multicolour-dimmable-led-bulb-e27-806-lumens-no-hub-required-ps749-at-amazon-5075897"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798449400.242895,
-  "ebay": 1798450448.7036648
+  "geizhals": 1798451377.5444636,
+  "ebay": 1798451377.5444636
  },
  "ebay_seen": {
   "187110721591": 139.1,
