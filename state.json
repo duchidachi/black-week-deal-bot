@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/miles-davis-miles-56-remastered-2026-180g-limited-deluxe-edition-4lp-vinyl-imusic-2902518",
-  "https://www.dealabs.com/bons-plans/membres-selection-de-sweats-homme-celio-en-promotion-3493801",
-  "https://www.chollometro.com/ofertas/bangkok-2-noches-en-banyan-tree-5-con-desayuno-acceso-al-club-lounge-y-coctel-en-rooftop-para-2-desde-349-eur-ene-dici-2132702",
-  "https://www.chollometro.com/ofertas/sudadera-de-punto-adidas-firebird-mujer-warm-vanilla-tallas-2xs-a-2xl-2132696",
-  "https://www.chollometro.com/ofertas/hjc-casco-moto-modular-rpha-91-fensh-mc1-xs-2132695",
-  "https://www.mydealz.de/deals/zalando-lululemon-dance-studio-mid-rise-regular-damenhose-in-schwarz-s-bis-xxl-versandkostenfrei-2902520",
-  "https://www.dealabs.com/bons-plans/little-big-workshop-3493809",
-  "https://www.dealabs.com/bons-plans/50-en-bon-dachat-sur-les-jeux-videos-3493812",
-  "https://nl.pepper.com/aanbiedingen/ah-doosje-met-kiwi-schijfjes-lokaal-433877",
-  "https://nl.pepper.com/aanbiedingen/smartmi-verdampingsbevochtiger-3-5l-433876",
   "https://www.hotukdeals.com/deals/dan-post-boot-company-mens-dan-post-cowboy-certified-over-the-calf-socks-4-pack-product-images-and-videos-ai-generated-alt-text-5075451",
   "https://www.mydealz.de/deals/rewe-nahkauf-becks-pils-versch-sorten-nur-20x05-2902524",
   "https://www.mydealz.de/deals/steam-replaced-steamdeck-verifiziert-2902523",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/halo-5-guardians-sur-xbox-one-et-xbox-series-xis-dematerialise-3494102",
   "https://www.dealabs.com/bons-plans/orbitals-sur-nintendo-switch-2-3494101",
   "https://www.dealabs.com/bons-plans/kit-de-batterie-pearl-roadshow-rock-22-pack-sabian-solar-burnt-orange-sparkle-egalement-dispo-en-fusion-20-3494100",
-  "https://www.chollometro.com/ofertas/clair-obscur-expedition-33-ps5-2133470"
+  "https://www.chollometro.com/ofertas/clair-obscur-expedition-33-ps5-2133470",
+  "https://www.dealabs.com/bons-plans/ducktales-remastered-sur-xbox-one-xbox-series-xs-dematerialise-3494104",
+  "https://www.dealabs.com/bons-plans/mini-lampe-de-poche-brennenstuhl-mtl-600-a-600-lm-rechargeable-3494103",
+  "https://www.chollometro.com/ofertas/bolso-hugo-millie-2133474",
+  "https://www.chollometro.com/ofertas/mandarina-duck-cuero-bolso-bandolera-mellow-leather-hunting-bag-2133473",
+  "https://www.chollometro.com/ofertas/robocop-rogue-city-collection-ps5-2133472",
+  "https://www.chollometro.com/ofertas/the-crown-of-wu-standard-edition-ps5-2133471",
+  "https://www.hotukdeals.com/deals/a-beautiful-mind-hd-to-buy-prime-video-5075791",
+  "https://www.hotukdeals.com/deals/casio-world-map-multifunction-337mm-digital-dial-white-bio-based-resin-strap-watch-exdisplay-lf-30w-8aef-exdisplay-5075790",
+  "https://www.hotukdeals.com/deals/mega-man-11-pc-steam-key-ps319-at-green-man-gaming-was-ps2498-87-off-5075789",
+  "https://www.hotukdeals.com/deals/mens-nike-air-max-joga-bonito-trainers-sizes-6-12-price-at-checkout-5075788"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798441455.96755,
-  "ebay": 1798441455.96755
+  "ebay": 1798442513.6932487
  },
  "ebay_seen": {
   "187110721591": 139.1,
