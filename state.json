@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/sony-wh-1000xm5-sa-softcase-schwarz-premium-noise-cancelling-wireless-over-ear-kopfhorer-2902728",
-  "https://www.mydealz.de/deals/der-cb-code-ist-mit-dem-end-of-year-code-kombinierbar-25-rabatt-2902727",
-  "https://www.mydealz.de/deals/amazon-marketplace-hasbro-family-fun-pack-ps4-2902726",
-  "https://www.dealabs.com/bons-plans/machine-a-cafe-expresso-broyeur-delonghi-eletta-explore-ecam45257g-gris-3494033",
-  "https://www.dealabs.com/bons-plans/couture-gilet-ladakh-cours-video-gratuit-patron-inclus-latelier-des-gourdes-3494032",
-  "https://www.chollometro.com/ofertas/gorra-billabong-all-day-flexfit-para-hombre-color-black-2133339",
-  "https://www.chollometro.com/ofertas/asics-netburner-ballistic-ff-4-sneaker-hombre-2133338",
-  "https://www.chollometro.com/ofertas/termometro-lcd-marca-otio-para-interiores-blanco-2133336",
-  "https://www.chollometro.com/ofertas/jura-ena-8-full-nordic-white-cafetera-superautomatica-compacta-con-molinillo-15-bebidas-one-touch-y-pantalla-tactil-28-2133337",
-  "https://www.chollometro.com/ofertas/amazfit-cheetah-2-ultra-reloj-inteligente-gps-running-47mm-bateria-30-dias-cristal-zafiro-2133335",
-  "https://www.chollometro.com/ofertas/breville-barista-classic-vcf186x-cafetera-espresso-con-molinillo-integrado-15-bar-portafiltro-58-mm-negro-y-plata-2133332",
-  "https://www.hotukdeals.com/deals/ps10-bonus-when-you-opt-in-and-take-out-a-new-sim-only-contract-at-talkmobile-sim-only-5075685",
-  "https://www.hotukdeals.com/deals/resident-evil-7-biohazard-gold-edition-switch-2-download-5075683",
   "https://www.hotukdeals.com/deals/myheritage-dna-test-kit-bundle-30-day-free-trial-ps1990-was-ps79-delivered-at-myheritage-5075682",
   "https://www.hotukdeals.com/deals/star-wars-thrawn-series-by-timothy-zahn-3-books-collection-set-fiction-paperback-5075680",
   "https://www.mydealz.de/deals/prime-thalia-filialabholung-lego-star-wars-75420-smart-play-lukes-landspeeder-2902724",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/google-pixel-11-pro-256gb-pro-xl-a-849eur-2133935",
   "https://www.chollometro.com/ofertas/sylvanian-families-5858-fairytale-tower-dollhouse-playsets-2133934",
   "https://www.hotukdeals.com/vouchers/airport-car-parking-discount-5076097",
-  "https://www.hotukdeals.com/deals/coats-jackets-winter-sale-the-north-face-barbour-berghaus-more-eg-mens-firetrap-gilet-xs-soulcal-puffer-ps35-tnf-antora-ps92-5076091"
+  "https://www.hotukdeals.com/deals/coats-jackets-winter-sale-the-north-face-barbour-berghaus-more-eg-mens-firetrap-gilet-xs-soulcal-puffer-ps35-tnf-antora-ps92-5076091",
+  "https://www.mydealz.de/deals/razer-barracuda-pro-kabelloses-gaming-headset-mit-hybrid-anc-thx-achromatic-audio-amplifier-triforce-50mm-treiber-noise-cancelling-mic-2902984",
+  "https://www.mydealz.de/deals/grohe-plus-2-loch-waschtischbatterie-ausladung-147-mm-29303-chrom-2902983",
+  "https://www.mydealz.de/deals/iwf-abn-isacwatch-wearos-watchfacegoogle-play-store-2902982",
+  "https://www.mydealz.de/deals/prime-ecoflow-rapid-powerbank-20000mah-45w-led-mit-25cm-integriertem-kabel-pps-x-guard-sicherheit-usb-c-usb-a-schnellladen-power-bank-2891554",
+  "https://www.mydealz.de/deals/dacia-spring-electric-80-expression-neues-modell-2027-82-ps-275kwh-lfp-246km-wltp-journey-19690eur-konfigurierbarforderfahig-2902981",
+  "https://www.dealabs.com/bons-plans/selection-de-pantalons-homme-jules-en-promotion-chinos-flanelle-velours-5-poches-du-34-au-48-3494355",
+  "https://www.dealabs.com/bons-plans/pyjama-harry-potter-enfant-esmara-kids-3494356",
+  "https://www.dealabs.com/bons-plans/bundle-montre-connectee-samsung-galaxy-watch-9-40mm-bt-creme-bracelet-confort-noir-bracelet-milanais-argent-3494354",
+  "https://nl.pepper.com/kortingscode/20-korting-op-alle-kaarten-cadeaus-bloemen-en-planten-433980",
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-little-robins-77g-at-asda-bridge-of-dee-in-store-5076101",
+  "https://www.hotukdeals.com/deals/amazon-essentials-slim-fit-cotton-crew-neck-pack-of-6-5076100",
+  "https://www.hotukdeals.com/deals/hallmark-mickey-mouse-and-oversized-jumper-hanging-ornament-green-disney-5076099",
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-mini-snow-balls-chocolate-bar-110g-in-store-clearance-aberdeen-bridge-of-dee-5076098"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798463251.5093431,
-  "ebay": 1798463251.5093431
+  "ebay": 1798464283.854342
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2252,7 +2252,8 @@
   "https://www.mydealz.de/deals/15-tage-14un-turkei-side-inkl-fluge-transfer-neueroffnung-5-hotel-all-inclusive-ultra-ab-850eur-pp-aprilmai-2858829",
   "https://www.mydealz.de/deals/ugreen-80gbps-m2-nvme-ssd-gehause-mit-passivem-kuhlsystem-kompatibel-mit-thunderbolt-5-4-usb4-bis-zu-7000mbs-inkl-50cm-kabel-2863333",
   "https://www.mydealz.de/deals/mg-cyberster-xpower-77kwh-510ps-wltp-443-km-awd-acc-bose-360-shz-20z-keyless-led-dt-neufahrzeug-mit-tz-2895296",
-  "https://www.mydealz.de/deals/gigabyte-gs32qca-315-curved-gaming-monitor-wqhd-2560x1440-va-180-hz-1-ms-mprt-freesync-premium-hdr10-displayport-2x-hdmi-1500r-2888458"
+  "https://www.mydealz.de/deals/gigabyte-gs32qca-315-curved-gaming-monitor-wqhd-2560x1440-va-180-hz-1-ms-mprt-freesync-premium-hdr10-displayport-2x-hdmi-1500r-2888458",
+  "https://www.mydealz.de/deals/pumuckl-meister-eder-und-sein-pumuckl-staffel-12-52-folgen-6-blu-rays-fur-3314eur-thalia-kultclub-2894496"
  ],
  "geizhals": {}
 }
