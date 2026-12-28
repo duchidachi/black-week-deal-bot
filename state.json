@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pop-funko-movies-dungeons-dragons-dd-xenk-2133481",
-  "https://www.hotukdeals.com/deals/bedsure-pet-heating-pad-6-adjustable-temperature-timer-45x40cm-grey-sold-by-bedsure-comfy-pet-fba-5075794",
-  "https://www.mydealz.de/deals/ikea-knutschein-bei-einkauf-ab-100-eur-einen-20-eur-gutschein-fur-den-nachsten-einkauf-erhalten-ikea-family-bei-nutzung-von-shopgo-2902778",
-  "https://www.mydealz.de/deals/prime-bosch-schrauberbit-und-ratschen-set-26-tlg-aluminium-26-teile-5-bit-typen-fur-1403-eur-statt-1842-eur-2902777",
-  "https://www.chollometro.com/ofertas/lidel-uva-2133486",
-  "https://www.chollometro.com/ofertas/2x1-turrones-polvorones-mantecados-duices-navidenos-marca-corte-ingles-online-y-en-tienda-hipercor-tambien-2133485",
-  "https://www.chollometro.com/ofertas/topper-viscoelastico-135x190-cm-10-cm-con-gel-y-diseno-transpirable-dos-capas-suave-acolchado-y-transpirable-con-4-bandas-elasticas-2133484",
   "https://www.chollometro.com/ofertas/beaba-bolsa-de-comida-isotermica-gran-formato-gran-capacidad-plegable-tela-impermeable-color-leopardo-gris-y-negro-2133483",
   "https://www.chollometro.com/ofertas/calligraphe-18060amzc-juego-de-9-cuadernos-grapados-incoloros-marca-clairefontaine-24x32-cm-48-paginas-cuadrados-grandes-2133482",
   "https://nl.pepper.com/aanbiedingen/sockwaddles-merino-wandelsokken-dames-heren-merino-wool-433933",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/ugreen-hitune-s3-open-ear-headphones-wvoucher-bluetooth-54-ipx5-quick-charge-upto-30h-at-ugreenfba-5076192",
   "https://www.hotukdeals.com/deals/celebrations-chocolate-5076190",
   "https://www.hotukdeals.com/deals/hustle-flow-4k-uhd-blu-ray-5076189",
-  "https://www.hotukdeals.com/deals/goodhome-ghpyovtc72-built-in-single-multi-function-pyrolytic-electric-oven-gloss-black-ps199-ps15-delivery-at-bq-5076188"
+  "https://www.hotukdeals.com/deals/goodhome-ghpyovtc72-built-in-single-multi-function-pyrolytic-electric-oven-gloss-black-ps199-ps15-delivery-at-bq-5076188",
+  "https://www.mydealz.de/deals/muller-geschenkkarten-mit-bis-zu-15-rabatt-5-ab-250-eur-10-ab-500-eur-15-ab-5000-eur-ohne-cb-mind-11-karten-2903045",
+  "https://www.preisjaeger.at/deals/hasbro-transformers-cyberworld-grimlock-chomp-battle-spielfigur-375006",
+  "https://www.dealabs.com/bons-plans/disque-dur-externe-1to-usb-3-32-noir-3494444",
+  "https://www.dealabs.com/bons-plans/lot-de-2-draps-housses-linvosges-jersey-extensible-plusieurs-tailles-et-coloris-3494443",
+  "https://nl.pepper.com/aanbiedingen/gymshark-winter-sale-tot-70-korting-op-sportkleding-voor-dames-en-heren-433997",
+  "https://www.hotukdeals.com/deals/15-off-on-all-sale-items-hollister-uk-5076196",
+  "https://www.hotukdeals.com/deals/lee-mens-jeans-regular-straight-fit-extreme-motion-maddox-5076193"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798471127.1664205,
-  "ebay": 1798471127.1664205
+  "ebay": 1798472183.7610128
  },
  "ebay_seen": {
   "187110721591": 139.1,
