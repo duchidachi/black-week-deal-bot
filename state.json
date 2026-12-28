@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T04:53:49+00:00"
+   "checked": "2026-12-28T05:25:31+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T04:52:43+00:00"
+   "checked": "2026-12-28T05:26:46+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T04:52:16+00:00"
+   "checked": "2026-12-28T05:26:20+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T04:53:23+00:00"
+   "checked": "2026-12-28T05:26:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T04:52:02+00:00"
+   "checked": "2026-12-28T05:27:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T04:53:03+00:00"
+   "checked": "2026-12-28T05:25:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T04:53:34+00:00"
+   "checked": "2026-12-28T05:26:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/krakau-polen-3-nachte-im-3-abella-suites-apartments-inkl-flug-ab-memmingen-stadtetrip-ab-83eur-pp-mit-therme-ab-135eur-jan-2902483",
   "https://www.dealabs.com/bons-plans/metro-redux-metro-2033-redux-comprend-metro-last-light-et-redux-sur-xbox-series-xs-pc-dematerialise-3493760",
   "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-technochaos-2000-talla-39-al-49-2132607",
   "https://www.chollometro.com/ofertas/6-pares-2-packs-de-3-de-calcetines-adidas-3-stripes-linear-half-crew-cushioned-talla-43-45-2132606",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/tapis-de-marche-pliable-domyos-w500b-8-kmh-bande-40-x-100-cm-compact-sans-montage-chez-decathlon-3494075",
   "https://www.mydealz.de/deals/prime-die-maus-jubilaumsedition-eine-zeitreise-durch-50-jahre-mit-der-maus-2902752",
   "https://www.mydealz.de/deals/dune-2021-1699eur-blade-runner-2049-1550eur-mad-max-fury-road-1527eur-4k-blu-ray-at-prime-2902751",
-  "https://www.mydealz.de/deals/prime-ugreen-bluetooth-54-transmitter-flugzeug-adapter-2-kopfhorerairpods-gleichzeitig-35-mm-aux-19-std-laufzeit-2-std-ladezeit-2890864"
+  "https://www.mydealz.de/deals/prime-ugreen-bluetooth-54-transmitter-flugzeug-adapter-2-kopfhorerairpods-gleichzeitig-35-mm-aux-19-std-laufzeit-2-std-ladezeit-2890864",
+  "https://www.mydealz.de/deals/the-legend-of-zelda-breath-of-the-wild-tears-of-the-kingdom-je-4799eur-nintendo-switch-prime-mymms-abholpreis-2902753"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798433505.398126,
-  "ebay": 1798434572.278499
+  "geizhals": 1798435500.1877942,
+  "ebay": 1798435500.1877942
  },
  "ebay_seen": {
   "187110721591": 139.1,
