@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/one-piece-pirate-warriors-4-nintendo-switch-2-5075381",
-  "https://www.mydealz.de/gutscheine/decathlon-app-20-rabatt-auf-ausgewahlte-damen-herren-sportswear-ab-30-eur-einkaufswert-nur-noch-heute-mit-sport20-2902478",
   "https://www.mydealz.de/deals/tsuyosa-automatik-fur-herren-eine-ikonische-citizen-herren-uhr-mit-gelborangenen-ziffernblatt-2902477",
   "https://www.mydealz.de/deals/supermicro-1u-server-barebone-125eur-diy-nas-im-19-rack-2x-intel-xeon-e5-2630l-v3-4x-35-hot-swap-10x-sata-ipmi-atx-refurbished-2902476",
   "https://www.dealabs.com/bons-plans/casque-de-ski-salomon-adulte-pioneer-lt-access-noir-taille-s-a-xl-3493754",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/evier-en-quartz-et-resine-1-bac-50-x-78-cm-vidage-inclus-lima-noir-3494063",
   "https://www.dealabs.com/bons-plans/marteau-perforateur-sans-fil-pbhap-12-a1-11-j-12-v-3494062",
   "https://www.dealabs.com/bons-plans/trottinette-electrique-navee-v40i-autonomie-annoncee-40-km-noir-via-996eur-sur-la-carte-fidelite-3494061",
-  "https://www.hotukdeals.com/deals/run-lola-run-1999-4k-dolby-vision-to-buy-5075744"
+  "https://www.hotukdeals.com/deals/run-lola-run-1999-4k-dolby-vision-to-buy-5075744",
+  "https://www.mydealz.de/deals/brennenstuhl-garant-kompakt-ip44-kabeltrommel-15m-kurzfristig-aussenbereich-3343eur-garant-kompakt-kabeltrommel-15m-indoor-2399eur-prime-2902742",
+  "https://www.hotukdeals.com/deals/the-big-lebowski-1998-4k-hdr-to-buy-5075745"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798425605.0100157,
-  "ebay": 1798425605.0100157
+  "ebay": 1798426651.9279985
  },
  "ebay_seen": {
   "187110721591": 139.1,
