@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T02:40:32+00:00"
+   "checked": "2026-12-28T03:15:05+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T02:41:33+00:00"
+   "checked": "2026-12-28T03:14:37+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T02:41:03+00:00"
+   "checked": "2026-12-28T03:13:44+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T02:40:47+00:00"
+   "checked": "2026-12-28T03:14:54+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T02:42:08+00:00"
+   "checked": "2026-12-28T03:14:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T02:41:50+00:00"
+   "checked": "2026-12-28T03:14:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T02:41:21+00:00"
+   "checked": "2026-12-28T03:13:13+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/tsuyosa-automatik-fur-herren-eine-ikonische-citizen-herren-uhr-mit-gelborangenen-ziffernblatt-2902477",
   "https://www.mydealz.de/deals/supermicro-1u-server-barebone-125eur-diy-nas-im-19-rack-2x-intel-xeon-e5-2630l-v3-4x-35-hot-swap-10x-sata-ipmi-atx-refurbished-2902476",
   "https://www.dealabs.com/bons-plans/casque-de-ski-salomon-adulte-pioneer-lt-access-noir-taille-s-a-xl-3493754",
   "https://www.dealabs.com/bons-plans/membres-selection-de-vetements-calvin-klein-homme-en-promotion-chez-black-store-ex-sweat-a-capuche-350-terry-monogram-3493746",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/trottinette-electrique-navee-v40i-autonomie-annoncee-40-km-noir-via-996eur-sur-la-carte-fidelite-3494061",
   "https://www.hotukdeals.com/deals/run-lola-run-1999-4k-dolby-vision-to-buy-5075744",
   "https://www.mydealz.de/deals/brennenstuhl-garant-kompakt-ip44-kabeltrommel-15m-kurzfristig-aussenbereich-3343eur-garant-kompakt-kabeltrommel-15m-indoor-2399eur-prime-2902742",
-  "https://www.hotukdeals.com/deals/the-big-lebowski-1998-4k-hdr-to-buy-5075745"
+  "https://www.hotukdeals.com/deals/the-big-lebowski-1998-4k-hdr-to-buy-5075745",
+  "https://www.dealabs.com/bons-plans/jdm-japanese-drift-master-sur-pc-cle-steam-dematerialisee-avec-le-code-ggd-3494064"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798425605.0100157,
-  "ebay": 1798426651.9279985
+  "geizhals": 1798427574.6640985,
+  "ebay": 1798427574.6640985
  },
  "ebay_seen": {
   "187110721591": 139.1,
