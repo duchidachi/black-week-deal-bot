@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-28T01:35:43+00:00"
+   "checked": "2026-12-28T02:07:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-28T01:34:24+00:00"
+   "checked": "2026-12-28T02:08:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-28T01:36:17+00:00"
+   "checked": "2026-12-28T02:08:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-28T01:36:03+00:00"
+   "checked": "2026-12-28T02:07:37+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-28T01:34:40+00:00"
+   "checked": "2026-12-28T02:07:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-28T01:34:53+00:00"
+   "checked": "2026-12-28T02:08:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-28T01:35:23+00:00"
+   "checked": "2026-12-28T02:09:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/recopilacion-juegos-en-oferta-pc-gog-2132586",
   "https://nl.pepper.com/aanbiedingen/lokaal-frient-door-sensor-hornbach-433857",
   "https://nl.pepper.com/aanbiedingen/axe-gold-temptation-150ml-222-met-korting-stack-5-voor-6eur-433864",
   "https://www.hotukdeals.com/deals/hades-ii-nintendo-switch-2-5075391",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/primus-essential-trek-pot-set-1l-fry-panlid-05l-strainerlid-5075738",
   "https://www.dealabs.com/bons-plans/tournevis-electrique-sans-fil-3494057",
   "https://www.dealabs.com/bons-plans/perceuse-visseuse-sans-fil-parkside-batterie-chargeur-3494056",
-  "https://www.hotukdeals.com/deals/sonos-ace-active-noise-cancelling-over-ear-bluetooth-headphones-black-5075739"
+  "https://www.hotukdeals.com/deals/sonos-ace-active-noise-cancelling-over-ear-bluetooth-headphones-black-5075739",
+  "https://www.dealabs.com/bons-plans/meuleuse-dangle-chargeur-batterie-3494058"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798421648.0628078,
-  "ebay": 1798422702.185775
+  "geizhals": 1798423626.6421494,
+  "ebay": 1798423626.6421494
  },
  "ebay_seen": {
   "187110721591": 139.1,
