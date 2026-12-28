@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mestek-dm100c-digitalmultimeter-true-rms-10000-counts-auto-range-beruhrungsloser-spannungsprufer-temperatur-2902993",
-  "https://www.mydealz.de/deals/petpivot-autoscooper-12-lite-offene-selbstreinigende-katzentoilette-einzelgerat-eu-versand-2902999",
-  "https://www.preisjaeger.at/deals/wochenend-fluge-5-72-ab-2995-eur-hin-retour-zb-barcelona-rom-mailand-palermo-malta-palma-zypern-ab-wien-bratislava-375008",
-  "https://www.dealabs.com/bons-plans/jbl-flip-7-enceinte-bluetooth-etanche-ip68-8699-eur-au-lieu-de-14999-eur-42-3494377",
-  "https://www.dealabs.com/bons-plans/hoodie-homme-a-12-zip-puma-class-noir-plusieurs-tailles-disponibles-xs-a-xxl-3494376",
-  "https://www.dealabs.com/bons-plans/50-sur-le-coffret-loreal-men-expert-derma-control-gel-nettoyant-serums-1090eur-au-lieu-de-2191eur-50-3494375",
   "https://www.dealabs.com/bons-plans/sejour-a-porto-3j2n-pour-2-yotel-porto-4-petit-dej-salle-de-sport-hotel-seul-8246eurp-janvier-fevrier-mars-3494374",
   "https://www.dealabs.com/bons-plans/filament-pla-esun-differents-couleurs-disponibles-3494373",
   "https://www.dealabs.com/bons-plans/raccompagnement-gratuit-en-voiture-la-nuit-du-31-decembre-de-22h-a-7h-haute-savoie-74-3494372",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/stray-sur-pc-dematerialise-compatible-steam-deck-3494715",
   "https://www.hotukdeals.com/deals/monster-high-clawdeen-wolf-doll-with-pet-wolf-5076494",
   "https://www.hotukdeals.com/deals/salomon-active-skin-12-no-flasks-easy-hydration-vest-chest-pockets-sensifit-comfort-ultra-trail-optimized-storage-for-secure-gear-5076493",
-  "https://www.hotukdeals.com/deals/maybelline-lash-sensational-body-mascara-ps608-was-ps1399-at-amazon-5076485"
+  "https://www.hotukdeals.com/deals/maybelline-lash-sensational-body-mascara-ps608-was-ps1399-at-amazon-5076485",
+  "https://www.dealabs.com/bons-plans/intex-rectangulaire-frame-220x150x60cm-piscine-rose-3494717",
+  "https://www.chollometro.com/ofertas/pack-6-calcetines-largos-corazones-y-rayas-algodon-2134652",
+  "https://www.chollometro.com/ofertas/oral-b-io-2-cepillos-de-dientes-electricos-pack-de-2-2134650",
+  "https://www.chollometro.com/ofertas/zapatillas-salomon-xc-roam-azules-unisex-por-60eur-50-tallas-42-a-47-2134648",
+  "https://www.hotukdeals.com/deals/monster-high-skulltimate-secrets-clawdeen-wolf-doll-set-destination-cabin-slay-cation-unboxing-set-with-suitcase-and-19-surprises-5076496",
+  "https://www.hotukdeals.com/deals/olay-total-effects-7-in-1-bb-cream-spf15-vitamin-c-niacinamide-50ml-5076495"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798500821.3772492,
-  "ebay": 1798500821.3772492
+  "ebay": 1798501870.3924575
  },
  "ebay_seen": {
   "187110721591": 139.1,
