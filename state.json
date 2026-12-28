@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/fitbit-charge-6-coralchampagne-gold-3494130",
-  "https://www.chollometro.com/ofertas/convector-radiador-electrico-bajo-consumo-2000w-calefactor-electrico-con-termostato-regulable-estufa-electrica-con-3-niveles-2133522",
-  "https://www.chollometro.com/ofertas/pack-de-4-copas-de-vino-tinto-ikea-dyrgrip-58-cl-a-299-eurud-con-ikea-family-2133521",
-  "https://www.chollometro.com/ofertas/placa-base-gigabyte-h610m-d3w-ddr4-micro-atx-lga1700-para-intel-core-14a-gen-m2-pcie-30-y-usb-32-2133520",
-  "https://www.chollometro.com/ofertas/logitech-m240-silencioso-bluetooth-raton-inalambrico-compacto-portatil-seguimiento-suave-bateria-18-meses-windows-macos-chromeos-2133518",
-  "https://nl.pepper.com/aanbiedingen/kruidvat-belgie-krrruitverkoopkoppelverkoop-433938",
-  "https://www.hotukdeals.com/deals/3-pack-67in-scissors-set-discount-at-checkout-at-amazon-haul-5075816",
-  "https://www.hotukdeals.com/deals/silentnight-gel-pillow-top-2000-double-mattress-5075815",
-  "https://www.hotukdeals.com/deals/masterpro-2ton-folding-axle-stand-pair-tuv-and-gs-approved-free-cc-5075814",
-  "https://www.hotukdeals.com/deals/fury-2014-4k-dolby-vision-atmos-itunes-extras-to-but-5075813",
-  "https://www.hotukdeals.com/deals/leakproof-bpa-free-red-black-discount-at-checkout-sold-dispatched-by-amazon-haul-global-5075812",
-  "https://www.mydealz.de/deals/okyuk-luftentfeuchter-10l-fur-7999eur-20-rabatt-2902787",
   "https://www.mydealz.de/deals/10-eur-lidl-plus-filial-coupon-ab-60-eur-einkaufswert-aus-black-week-cashback-nur-fur-berechtigte-accounts-filiale-bis-3112-2902786",
   "https://www.mydealz.de/deals/smeg-smf04-kuchenmaschine-in-schwarz-oder-creme-800-w-48-l-edelstahlschussel-direktantrieb-10-stufen-2902785",
   "https://www.dealabs.com/bons-plans/casserole-basse-18-cm-de-diametre-acier-inoxydable-1810-3494138",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/jack-daniels-fire-seasoning-140g-fiery-bbq-seasoning-with-chilli-spices-5076216",
   "https://www.hotukdeals.com/deals/luigis-mansion-2-nintendo-3ds-game-5076215",
   "https://www.hotukdeals.com/deals/betron-emr90-wireless-bluetooth-over-ear-headphones-sold-by-betron-fba-5076214",
-  "https://www.hotukdeals.com/deals/quansheng-uv-k5-full-band-walkie-talkie-ham-radio-new-accounts-am-uhf-vhf-two-way-radio-at-fujian-quansheng-electronics-co-ltd-5076213"
+  "https://www.hotukdeals.com/deals/quansheng-uv-k5-full-band-walkie-talkie-ham-radio-new-accounts-am-uhf-vhf-two-way-radio-at-fujian-quansheng-electronics-co-ltd-5076213",
+  "https://www.mydealz.de/deals/sunlu-3d-druck-filament-1-kg-pa6-gf-25-glasfaser-wert-3514-eur-gratis-beim-kauf-von-2-rollen-pla-petg-oder-tpu-3-kg-ab-886-eurkg-2903063",
+  "https://www.mydealz.de/deals/apple-iphone-17-pro-max-256gb-orange-vodafone-smart-lite-80gb-5g-gigakombi-5224-eurm-eff-093-eurm-2903061",
+  "https://www.mydealz.de/deals/nike-kobe-air-force-1-low-sneaker-grossen-405-495-15-verschiedene-farben-af1-sonderedition-2903060",
+  "https://www.mydealz.de/deals/corsair-k65-rgb-mini-60-mechanische-gaming-tastatur-prime-2903058",
+  "https://www.dealabs.com/bons-plans/ugreen-finetrack-mini-2-3494462",
+  "https://www.chollometro.com/ofertas/sharpie-marcadores-rotuladores-acrilicos-creativos-de-con-punta-redonda-base-agua-escribe-en-la-mayoria-de-superficies-2134134",
+  "https://www.chollometro.com/ofertas/tarjeta-regalo-ikea-500-eur-key-spain-2134131",
+  "https://www.chollometro.com/ofertas/national-geographic-telescopio-reflector-76700-eq-national-geographic-con-adaptador-de-fotos-cd-2134129",
+  "https://www.chollometro.com/ofertas/switch-y-ps5-unpetrified-echoes-of-nature-2134128",
+  "https://www.chollometro.com/ofertas/logitech-m185-raton-inalambrico-24ghz-con-mini-receptor-usb-2134130",
+  "https://www.chollometro.com/ofertas/ghost-of-tsushima-directors-cut-ps5-2134127",
+  "https://www.hotukdeals.com/deals/oakley-flight-deck-l-ski-snowboarding-goggles-green-at-sportpursuit-5076217"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798473110.0593047,
-  "ebay": 1798473110.0593047
+  "ebay": 1798474172.5179777
  },
  "ebay_seen": {
   "187110721591": 139.1,
