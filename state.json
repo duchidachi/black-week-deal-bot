@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T21:39:47+00:00"
+   "checked": "2026-12-29T22:12:42+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T21:40:04+00:00"
+   "checked": "2026-12-29T22:11:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T21:38:40+00:00"
+   "checked": "2026-12-29T22:11:44+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,34 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T21:39:07+00:00"
+   "checked": "2026-12-29T22:12:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T21:38:29+00:00"
+   "checked": "2026-12-29T22:13:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T21:40:17+00:00"
+   "checked": "2026-12-29T22:12:13+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T21:38:51+00:00"
+   "checked": "2026-12-29T22:11:31+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/ginebra-bombay-saphire-2135182",
-  "https://www.chollometro.com/ofertas/hot-wheels-pack-inicial-creador-de-pistas-y-coche-de-juguete-164-3-metros-de-pista-y-2-adaptadores-2116935",
-  "https://www.chollometro.com/ofertas/tripode-de-video-vanguard-alta-pro-3vrl-303at-2135181",
   "https://www.chollometro.com/ofertas/set-de-juego-playmobil-miraculous-panaderia-francesa-71863-2135180",
   "https://www.chollometro.com/ofertas/duo-playmobil-junior-junior-71702-camion-de-donut-junior-71692-heroes-del-dia-a-dia-2135179",
   "https://www.hotukdeals.com/deals/juice-super-max-100w-20000mah-portable-power-bank-black-free-cc-5076822",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/orbegozo-tem-8000-termometro-infrarrojos-corporal-y-superficie-pantalla-lcd-2135889",
   "https://www.chollometro.com/ofertas/aspiradora-sin-cable-shark-powerdetect-ia1241eu-2135888",
   "https://www.chollometro.com/ofertas/jabra-evolve3-75-auriculares-bluetooth-inalambricos-con-micro-gris-calido-optimizado-para-microsoft-teams-2135887",
-  "https://www.hotukdeals.com/deals/riki-8bit-game-collection-for-nintendo-switch-nintendo-switch-5077164"
+  "https://www.hotukdeals.com/deals/riki-8bit-game-collection-for-nintendo-switch-nintendo-switch-5077164",
+  "https://www.mydealz.de/deals/mckinley-palola-herren-outdoor-funktionshemd-uv-schutz-50-muckenschutz-gr-s-3xl-2903730",
+  "https://www.dealabs.com/bons-plans/casque-audio-sonos-ace-noir-3495346",
+  "https://www.hotukdeals.com/deals/shark-neverchange5-air-purifier-5-year-hepa-filter-quartz-hp072ukpk-5077165"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798580294.9044507,
-  "ebay": 1798581346.046976
+  "geizhals": 1798582271.9680836,
+  "ebay": 1798582271.9680836
  },
  "ebay_seen": {
   "187110721591": 139.1,
