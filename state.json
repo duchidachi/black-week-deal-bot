@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T22:46:08+00:00"
+   "checked": "2026-12-29T23:19:05+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T22:45:06+00:00"
+   "checked": "2026-12-29T23:18:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T22:45:50+00:00"
+   "checked": "2026-12-29T23:18:42+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T22:44:50+00:00"
+   "checked": "2026-12-29T23:17:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T22:44:30+00:00"
+   "checked": "2026-12-29T23:18:54+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T22:46:22+00:00"
+   "checked": "2026-12-29T23:19:24+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T22:45:19+00:00"
+   "checked": "2026-12-29T23:18:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/weleda-cuts-grazes-spray-with-calendula-traditional-remedy-20-ml-5076849",
-  "https://www.mydealz.de/deals/barcelona-2-nachte-5-hotel-ohla-designzimmer-mit-fruhstuck-cava-ab-53180-eur-fur-2-inkl-city-tax-jan-dez-2027-2903405",
-  "https://www.mydealz.de/deals/januar-sale-bei-imusic-bis-zu-70-rabatt-auf-vinyl-2903481",
-  "https://www.mydealz.de/deals/pantasy-85049-bavarian-beer-hall-modular-3246-klemmbausteine-gobricks-integrierte-led-beleuchtung-43-prints-39ctteil-2903480",
-  "https://www.mydealz.de/deals/canon-eos-r5-mark-ii-body-45-mp-vollformat-8k60-raw-30-bs-nach-600eur-sofortrabatt-bei-meinfotoladen-wichern-2903479",
-  "https://www.preisjaeger.at/gutschein/pagro-libro-minus-50-auf-weihnachtsartikel-375040",
-  "https://www.dealabs.com/bons-plans/casse-tete-rubiks-cubers-batman-3-x-3-avec-socle-de-presentation-3495055",
-  "https://www.dealabs.com/bons-plans/bottes-pressotherapie-circulation-sanguine-soulage-la-douleur-3495054",
-  "https://www.dealabs.com/bons-plans/funko-mystery-mini-disney-stitch-3495053",
-  "https://www.dealabs.com/bons-plans/arbre-a-chat-feandrea-pct161w01-4-poteaux-a-griffer-2-plateformes-1-niche-1-hamac-2-pompons-55-x-45-x-143-cm-coloris-varies-3495052",
   "https://www.dealabs.com/bons-plans/robinet-de-cuisine-rabattable-avec-douchette-lave-verre-3495050",
   "https://www.dealabs.com/bons-plans/entree-gratuite-chateau-dangers-49-maine-et-loire-3495049",
   "https://www.chollometro.com/ofertas/sudadera-de-padel-bullpadel-boyal-para-hombre-tallas-s-m-y-l-2135243",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/hasbro-games-junior-collection-2135955",
   "https://www.chollometro.com/ofertas/bioshock-legacy-edition-nintendo-switch-2135952",
   "https://www.chollometro.com/ofertas/pala-para-pizza-pala-para-pizza-plegable-cortador-de-pizza-cepillo-para-horno-de-pizza-2135951",
-  "https://www.chollometro.com/ofertas/alentino-uomo-born-in-roma-coral-2135950"
+  "https://www.chollometro.com/ofertas/alentino-uomo-born-in-roma-coral-2135950",
+  "https://www.preisjaeger.at/deals/meross-smart-matter-rauchmelder-mit-magnethalterung-6er-set-inklsuive-msh450-hub-375039",
+  "https://www.chollometro.com/ofertas/4-x-ruffles-jamon-patatas-fritas-con-sabor-a-jamon-producto-de-aperitivo-bolsa-individual-150gr-112eurunidad-2135961",
+  "https://www.chollometro.com/ofertas/lego-dc-super-villanos-nintendo-switch-2135960",
+  "https://www.chollometro.com/ofertas/calvin-klein-ck-buckle-40mm-fixed-lv04d7085g-cinturones-hombre-2135959",
+  "https://www.chollometro.com/ofertas/rayhaan-italia-100ml-2135958",
+  "https://www.chollometro.com/ofertas/relaxdays-mueble-bajo-lavabo-blanco-2135957",
+  "https://www.chollometro.com/ofertas/spyro-reignited-trilogy-nintendo-switch-2135956",
+  "https://www.chollometro.com/ofertas/botas-de-nieve-aspiradora-lampara-chaqueta-pijamas-y-mas-factori-lidl-2133447",
+  "https://www.chollometro.com/ofertas/robot-aspirador-por-5999eur-en-aldi-2128057",
+  "https://www.hotukdeals.com/deals/gails-classic-chocolate-sourdough-panettone-500g-clearance-75-off-5077184"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798584253.4833987,
-  "ebay": 1798585307.59822
+  "geizhals": 1798586238.3809173,
+  "ebay": 1798586238.3809173
  },
  "ebay_seen": {
   "187110721591": 139.1,
