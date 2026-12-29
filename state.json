@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T06:08:53+00:00"
+   "checked": "2026-12-29T06:41:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T06:08:28+00:00"
+   "checked": "2026-12-29T06:40:20+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T06:09:20+00:00"
+   "checked": "2026-12-29T06:40:54+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T06:08:40+00:00"
+   "checked": "2026-12-29T06:40:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.72,
-   "checked": "2026-12-29T06:08:02+00:00"
+   "checked": "2026-12-29T06:42:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T06:08:13+00:00"
+   "checked": "2026-12-29T06:41:14+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T06:07:42+00:00"
+   "checked": "2026-12-29T06:41:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/eastpak-unisex-ultimate-ultimate-pack-of-1-5076186",
-  "https://www.hotukdeals.com/deals/nordvpn-100-cashback-excl-vat-basic-plan-27-months-ps1183-effective-cost-44pmonth-at-topcashback-5076184",
-  "https://www.hotukdeals.com/deals/columbia-mens-steens-mountain-full-zip-20-full-zip-fleece-jacket-size-s-5076185",
-  "https://www.hotukdeals.com/deals/oral-b-io2-duo-electric-toothbrushes-5076183",
-  "https://www.hotukdeals.com/deals/turtle-beach-recon-50-wired-multiplatform-gaming-headset-for-xbox-ps5-pc-amazon-business-5076181",
-  "https://www.mydealz.de/deals/30-tage-usa-rail-pass-fur-250-usd-ca-235eur-mit-10-beliebigen-fahrten-im-amtrak-streckennetz-2903044",
-  "https://www.dealabs.com/bons-plans/selection-de-cours-en-ligne-gratuits-cisco-copilot-claude-sketchup-airtable-angular-n8n-hermes-ai-etc-dematerialise-anglais-3494441",
-  "https://www.dealabs.com/bons-plans/the-last-man-survivor-sur-pc-dematerialise-3494440",
-  "https://www.dealabs.com/bons-plans/beats-cable-tisse-usb-c-vers-usb-c-charge-rapide-15-m-noir-intense-et-gris-eclair-3494437",
-  "https://www.chollometro.com/ofertas/adidas-sneakers-italia-70s-cuero-gris-talla-355-al-39-2134083",
   "https://www.chollometro.com/ofertas/adidas-zapatillas-forum-2000-cuero-talla-36-al-49-2134081",
   "https://www.chollometro.com/ofertas/oneal-mayhem-crank-pantalones-de-motocross-2134080",
   "https://www.hotukdeals.com/deals/ugreen-hitune-s3-open-ear-headphones-wvoucher-bluetooth-54-ipx5-quick-charge-upto-30h-at-ugreenfba-5076192",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/100-rembourse-en-2-bons-dachat-des-35eur-dachat-dans-la-limite-de-45eur-sur-le-rayon-beaute-3494768",
   "https://www.hotukdeals.com/deals/pc-steam-metal-gear-solid-v-the-definitive-experience-or-metal-gear-solid-master-collection-vol-1-ps903-pegi-16-with-code-5076578",
   "https://www.hotukdeals.com/deals/grand-theft-auto-vi-gta-6-a3-double-sided-poster-pre-order-bonus-vintage-vice-city-pack-ps5-5076574",
-  "https://www.hotukdeals.com/vouchers/deliveroo-ps20-off-ps50-morrisons-5076567"
+  "https://www.hotukdeals.com/vouchers/deliveroo-ps20-off-ps50-morrisons-5076567",
+  "https://www.mydealz.de/deals/veepee-artemide-designleuchten-sale-dalu-von-vico-magistretti-1965-7799-eur-statt-108-eur-melampo-39999-eur-takku-19999-eur-2903290",
+  "https://www.dealabs.com/bons-plans/t-shirt-homme-pokemon-altaria-blanc-du-xxs-au-xxl-3494773",
+  "https://www.dealabs.com/bons-plans/carte-mere-asus-prime-b850-plus-wifi-am5-ddr5-a-14875-eur-livree-3494772",
+  "https://www.dealabs.com/bons-plans/collant-chaud-de-running-kiprun-run-100-warm-noir-taille-s-au-2xl-3494771",
+  "https://www.chollometro.com/ofertas/playmobil-junior-71691-puesto-de-mercado-y-carretilla-elevadora-con-carrito-y-cajas-1-ano-2134758",
+  "https://www.chollometro.com/ofertas/barbie-puppy-pool-party-muneca-con-2-perritos-y-accesorios-2120404",
+  "https://nl.pepper.com/aanbiedingen/hema-40-korting-op-percal-en-satijn-dekbedovertrekken-lakens-en-slopen-434037",
+  "https://www.hotukdeals.com/deals/lego-city-the-lego-van-with-2-minifigures-trolley-accessories-60500-5076593",
+  "https://www.hotukdeals.com/deals/very-big-sale-up-to-60-off-tech-home-beauty-toys-fashion-free-delivery-on-orders-ps75-free-cc-ps30-5076592",
+  "https://www.hotukdeals.com/deals/matrix-4-film-collection-4k-ultra-hd-blu-ray-5076590"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798524450.985241,
-  "ebay": 1798525482.154406
+  "geizhals": 1798526404.096346,
+  "ebay": 1798526404.096346
  },
  "ebay_seen": {
   "187110721591": 139.1,
