@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/steam-super-catboy-plattformer-steam-deck-verifiziert-90-rabatt-bei-steam-und-fanatical-2852014",
-  "https://www.mydealz.de/deals/prime-joop-homme-eau-de-parfum-75-ml-fur-2150-eur-versandfrei-bei-amazon-vergleich-2399-eur-2903032",
   "https://www.preisjaeger.at/deals/ikea-late-night-shopping-mit-10eur-gutschein-fur-nachsten-einkauf-bei-einkauf-ab-10eur-374643",
   "https://www.dealabs.com/bons-plans/litiere-chat-autonettoyante-feelneedy-3494407",
   "https://www.dealabs.com/bons-plans/10-x-savon-dalep-100-olive-de-najel-pain-de-200g-3494406",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/mafia-trilogy-pc-steam-key-ps799-at-loaded-includes-mafia-definitive-edition-mafia-ii-definitive-edition-and-mafia-iii-definitive-edition-5076569",
   "https://www.mydealz.de/deals/100er-pack-gr-l-spontex-extra-black-einmalhandschuhe-aus-vinyl-ungepudert-und-latexfrei-vielseitig-einsetzbar-in-praktischer-spenderbox-2903266",
   "https://www.mydealz.de/deals/mymediamarkt-lego-technic-42212-ferrari-fxx-k-fur-3399eur-versandfrei-ohne-mymediamarkt-3999eur-2903267",
-  "https://www.hotukdeals.com/deals/dire-straits-brothers-in-arms-40th-anniversary-vinyl-5076570"
+  "https://www.hotukdeals.com/deals/dire-straits-brothers-in-arms-40th-anniversary-vinyl-5076570",
+  "https://nl.pepper.com/aanbiedingen/only-damesjas-grijs-434035",
+  "https://www.hotukdeals.com/deals/core-black-cloud-white-cloud-white-kids-addidas-trainers-sizes-12-1-and-2-5076571"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798516566.8556516,
-  "ebay": 1798516566.8556516
+  "ebay": 1798517627.1522567
  },
  "ebay_seen": {
   "187110721591": 139.1,
