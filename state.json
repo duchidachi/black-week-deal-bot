@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/mosquitera-1-plaza-nature-et-decouvertes-2134003",
   "https://nl.pepper.com/aanbiedingen/center-parcs-de-eemhof-8-dagen-met-4-personen-in-februari-at-vakantiepiraten-433993",
   "https://nl.pepper.com/aanbiedingen/new-balance-abzorb-2000-maat-36-tm-40-at-footlocker-433994",
   "https://nl.pepper.com/aanbiedingen/weekend-5-7-feb-retourvluchten-vanaf-eur50-malaga-palermo-barcelona-rome-milaan-en-9-andere-amsterdam-weeze-dusseldorf-charleroi-433992",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/ps10-tuesday-loreal-no7-lumene-soap-glory-nipfab-more-ps150-cc-5076555",
   "https://www.dealabs.com/bons-plans/10-airbnb-etudiants-3494743",
   "https://www.hotukdeals.com/deals/playstation5-digital-edition-console-825gb-grand-theft-auto-vi-with-additional-dualsense-wireless-controller-white-5076558",
-  "https://www.mydealz.de/deals/lenovo-cb-motorola-edge-70-max-pantone-ice-melt-8-gb-256-gb-2903261"
+  "https://www.mydealz.de/deals/lenovo-cb-motorola-edge-70-max-pantone-ice-melt-8-gb-256-gb-2903261",
+  "https://www.mydealz.de/deals/sennheiser-hd-450bt-bluetooth-kopfhorer-mit-anc-amzonsennheiser-2903262"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798508688.3492587,
-  "ebay": 1798508688.3492587
+  "ebay": 1798509738.8775625
  },
  "ebay_seen": {
   "187110721591": 139.1,
