@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/tcl-43s5l-43-zoll-full-hd-qled-android-tv-375019",
-  "https://www.dealabs.com/bons-plans/kit-recharge-greenup-encastre-pour-voiture-electrique-prise-legrand-16a-coffret-ip65-protection-complete-montage-pret-3495010",
-  "https://www.dealabs.com/bons-plans/poussette-de-voyage-cybex-orfeo-3495018",
-  "https://www.dealabs.com/bons-plans/veste-longue-impermeable-et-coupe-vent-voile-500-tailles-s-a-3xl-3495017",
-  "https://www.dealabs.com/bons-plans/sac-banane-carhartt-wip-jake-hip-3495015",
-  "https://www.dealabs.com/bons-plans/huile-de-douche-bioderma-atoderm-1l-peau-tres-seche-flacon-pompe-via-378eur-sur-la-carte-fidelite-3495016",
-  "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-bigzzia-hauteur-ajustable-50-x-50-x-92-102cm-poids-max-150kg-vendeur-tiers-3495014",
-  "https://www.dealabs.com/bons-plans/extension-destinies-mer-de-sable-vf-3495013",
-  "https://nl.pepper.com/aanbiedingen/8-daagse-vakantie-sardinie-vlucht-appartement-at-vakantiepiraten-434062",
-  "https://nl.pepper.com/aanbiedingen/samsung-s26-blauw-met-gratis-galaxy-watch-7-lte-434074",
   "https://www.hotukdeals.com/deals/hydro-flask-micro-hydro-200-ml-67-oz-leakproof-insulated-20hrs-cold-7hrs-hot-birchgreygreenpurpleburgundy-5076819",
   "https://www.hotukdeals.com/deals/crofton-multifunction-chopper-5076818",
   "https://www.hotukdeals.com/deals/knightsacoustic-curved-acoustic-foam-wall-panels-sound-absorbing-soundproofing-tiles-for-studios-offices-and-home-blackgrey-2in-24-pack-5076817",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/carte-mere-asus-prime-b850m-a-wifi-am5-micro-atx-ddr5-wi-fi-6e-3495340",
   "https://www.dealabs.com/bons-plans/chauffe-main-6000mah-chaufferette-main-rechargeable-2-en-1-3495338",
   "https://nl.pepper.com/aanbiedingen/grand-theft-auto-vi-bonus-ps5-europe-excl-uk-key-434139",
-  "https://www.hotukdeals.com/deals/kinder-chalet-advent-calendar-184g-5077159"
+  "https://www.hotukdeals.com/deals/kinder-chalet-advent-calendar-184g-5077159",
+  "https://www.dealabs.com/bons-plans/selection-dequipements-de-running-trail-kiprun-en-promotion-3495342",
+  "https://www.chollometro.com/ofertas/acer-gaming-predator-xb273uv3bmiiprzx-27-led-ips-qhd-180hz-05ms-hdr-400-freesync-premium-2135882",
+  "https://www.chollometro.com/ofertas/recopilacion-decathlon-montana-e-invierno-16-productos-de-33-a-50-desde-799eur-chaqueta-mt50-999eur-impermeable-nh500-1999eur-2135874",
+  "https://www.chollometro.com/ofertas/karcher-limpiadora-de-vapor-sc-1-upright-tiempo-calentamiento-30-s-cobertura-30-m2-deposito-02-l-peso-21-kg-2135880",
+  "https://www.chollometro.com/ofertas/4x-central-lechera-asturiana-leche-semidesnatada-uht-botella-1-litro-4-litros-2135879",
+  "https://www.chollometro.com/ofertas/monitor-curvo-27-lg-27u421a-b-full-hd-panel-va-1500r-100-hz-5-ms-hdr10-99-srgb-usb-c-15w-hdmi-20-modo-lectura-y-vesa-2135877",
+  "https://www.chollometro.com/ofertas/caja-plegable-con-tapa-30x30-cm-diferentes-variantes-disponible-del-3012-al-0501-2135876",
+  "https://www.chollometro.com/ofertas/ssd-silicon-power-slim-s55-de-240-gb-sata-de-25-pulgadas-2135875",
+  "https://www.chollometro.com/ofertas/tatay-tupper-hermetico-top-flex-184x97x178-cm-plastico-libre-de-bpa-2135873",
+  "https://www.hotukdeals.com/deals/slow-cooked-wagyu-shin-191-kg-5077161"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798580294.9044507,
-  "ebay": 1798580294.9044507
+  "ebay": 1798581346.046976
  },
  "ebay_seen": {
   "187110721591": 139.1,
