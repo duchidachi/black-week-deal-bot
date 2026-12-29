@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T09:59:15+00:00"
+   "checked": "2026-12-29T10:30:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T09:58:16+00:00"
+   "checked": "2026-12-29T10:31:33+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T09:57:58+00:00"
+   "checked": "2026-12-29T10:30:30+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,51 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T09:58:35+00:00"
+   "checked": "2026-12-29T10:32:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T09:58:47+00:00"
+   "checked": "2026-12-29T10:31:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T09:58:58+00:00"
+   "checked": "2026-12-29T10:31:02+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T09:59:28+00:00"
+   "checked": "2026-12-29T10:32:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lexar-thor-pro-ssd-m2-2280-pcie-gen4-nvme-ssd-512go-3494602",
-  "https://www.chollometro.com/ofertas/skechers-zapatillas-mujer-talla-35-39-y-41-2134408",
-  "https://www.chollometro.com/ofertas/gillette-blue3-smooth-maquinillas-de-afeitar-desechables-2134407",
-  "https://www.chollometro.com/ofertas/muitomas-taza-termica-de-viaje-de-acero-con-pajita-2134406",
-  "https://www.chollometro.com/ofertas/vaporizador-de-vidrio-para-plantas-nature-et-decouvertes-80-399eur-antes-1995eur-recogida-gratis-en-fnac-2134405",
-  "https://www.chollometro.com/ofertas/sarten-30cm-calidad-gastro-extra-pesado-2134403",
-  "https://www.chollometro.com/ofertas/zapatillas-skechers-zapatillas-flex-appeal-50-mujer-2134404",
-  "https://www.chollometro.com/ofertas/peluche-el-juego-del-calamar-2-gi-hun-23-cm-2134402",
-  "https://www.chollometro.com/ofertas/lona-acolchada-naranja-para-hamaca-nature-et-decouvertes-350x140-cm-80-11eur-antes-55eur-recogida-gratis-en-fnac-2134401",
-  "https://www.chollometro.com/ofertas/pop-funko-star-wars-mandalorian-grogu-grogu-mudhorn-armor-2134400",
-  "https://www.hotukdeals.com/deals/eufy-refurbished-security-video-doorbell-c31-2k-fhd-battery-or-hardwire-powered-easy-to-install-live-video-call-247-recording-5076314",
-  "https://www.mydealz.de/deals/expertviersen-und-online-samsung-galaxy-z-flip8-256-gb-pink-fur-723eur-bei-abholung699eur-vsk-2903168",
-  "https://www.mydealz.de/deals/lidl-sirup-squeeze-flasche-mit-hochkonzentriertem-zuckerfreiem-getrankesirup-zero-sirup-fur-159eur-2903167",
-  "https://www.mydealz.de/deals/amazon-fire-tv-stick-4k-plus-zertifiziert-und-generaluberholt-2903166",
-  "https://www.dealabs.com/bons-plans/endura-maillot-polaire-homme-singletrack-noir-3494605",
-  "https://www.chollometro.com/ofertas/zapatillas-de-running-under-armour-charged-turbulence-3-para-mujer-tallas-36-365-40-405-y-42-2134414",
-  "https://www.chollometro.com/ofertas/juego-ropa-de-cama-155x220cm-2134413",
-  "https://www.chollometro.com/ofertas/jack-jones-mom-fit-jeans-jxlisbon-mom-hw-jeans-r4040-dnm-noos-tallas-25w-32l-30w-30l-y-32w-30l-2134411",
-  "https://www.chollometro.com/ofertas/nemesis-now-jarra-rohan-el-senor-de-los-anillos-155-cm-resina-pintada-a-mano-diseno-exclusivo-oficial-2134410",
-  "https://www.chollometro.com/ofertas/jamonero-de-madera-con-cuchillo-chaira-cubre-jamon-ibercut-1000-2134409",
   "https://www.hotukdeals.com/deals/jacobs-mini-cheddars-260g-heron-foods-redcar-5076317",
   "https://www.hotukdeals.com/deals/rome-italy-2-nights-in-4-the-hoxton-rome-incl-flights-breakfast-2-travelers-ps193-free-upgrade-10-off-food-drink-feb-3-5-5076316",
   "https://www.hotukdeals.com/deals/super-fast-charger-for-samsung-45w-usb-c-charger-plug-uk-and-cable-2m-for-galaxy-s26-s25-s24-s23-s22-s21-a32-5076315",
@@ -1558,7 +1538,27 @@
   "https://nl.pepper.com/aanbiedingen/ah-heel-bakkersbrood-voor-99ct-434068",
   "https://www.hotukdeals.com/deals/pampers-premium-protection-new-baby-size-1-50-nappies-essential-pack-5076739",
   "https://www.hotukdeals.com/deals/womens-asics-game-ff-padel-whiteorange-glow-size-35-55-9-5076738",
-  "https://www.hotukdeals.com/deals/suidek-nvme-and-sata-hard-drive-external-adapter-5076736"
+  "https://www.hotukdeals.com/deals/suidek-nvme-and-sata-hard-drive-external-adapter-5076736",
+  "https://www.mydealz.de/deals/aliexpress-ab-0101-zendure-solarflow-800-pro-2-speicher-1920-wh-800w-on-grid-1000w-off-grid-bis-2640-w-pv-1152-kwh-erweiterbar-2903393",
+  "https://www.mydealz.de/deals/samsung-s39c-32-fullhd-fur-das-buro-und-das-gaste-haus-2903392",
+  "https://www.mydealz.de/deals/brennenstuhl-eco-line-1153904314-uberspannungsschutz-steckdosenleiste-4-fach-15-m-schwarz-franzosisches-steckersystem-typ-e-prime-2903391",
+  "https://www.mydealz.de/deals/aarstr-212-65232-taunusstein-total-energies-super-e10-fur-155eur-und-dieselfur-174eur-und-e5-fur-161eur-2903390",
+  "https://www.mydealz.de/deals/oral-b-io-aufsteckbursten-sanfte-reinigung-schwarz-10-stuck-prime-sparabo-2903388",
+  "https://www.dealabs.com/bons-plans/carte-psn-100eur-3494940",
+  "https://www.dealabs.com/bons-plans/grounded-sur-pc-dematerialise-3494939",
+  "https://www.dealabs.com/bons-plans/cardigan-maille-dentelle-ecru-3494938",
+  "https://www.dealabs.com/bons-plans/produits-soin-du-linge-lessive-adoucissant-etc-jusqua-100-remboursee-3494937",
+  "https://www.dealabs.com/bons-plans/spin-master-games-devine-tete-classique-jeu-de-societe-familial-3494918",
+  "https://www.dealabs.com/bons-plans/prolongateur-2pt-5m-16a-zenitech-3494932",
+  "https://www.chollometro.com/ofertas/tv-oled-65-sony-bravia-6-4k-smart-tvgoogle-tv-con-gemini-4k-120hzvrrallm-dolby-atmos-google-cast-ultra-delgado-65a65-2135057",
+  "https://www.chollometro.com/ofertas/tranjis-games-monster-kit-juego-de-mesa-2135058",
+  "https://www.chollometro.com/ofertas/taurus-batidora-de-mano-2300w-velocidad-variable-turbo-vaso-1-l-2135056",
+  "https://www.chollometro.com/ofertas/robot-aspirador-y-mopa-dji-romo-p-2135055",
+  "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-k-argb-socket-lga-1700-ddr5-hasta-96gb-pcie-40-micro-atx-2135054",
+  "https://www.chollometro.com/ofertas/jazztel-fibra-600-2-lineas-ilimitadas-tv-hbo-prime-2135051",
+  "https://www.chollometro.com/ofertas/thermaltake-ct120-argb-sync-pack-de-2-ventilador-pc-pwm-120mm-argb-5v-conexion-daisy-chain-gestion-de-cables-optimizada-2135050",
+  "https://nl.pepper.com/aanbiedingen/stanley-torpedo-waterpas-23-cm-magnetisch-schokbestendig-434069",
+  "https://www.hotukdeals.com/deals/flat-mop-and-bucket-set-with-3-chamber-clean-and-dirty-water-separation-3-microfibre-pads-25-l-26-x-17-x-36-cm-using-code-5076740"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798538249.3681629,
-  "ebay": 1798539291.6290302
+  "geizhals": 1798540215.137923,
+  "ebay": 1798540215.137923
  },
  "ebay_seen": {
   "187110721591": 139.1,
