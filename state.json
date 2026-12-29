@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/carte-psn-valeur-150eur-dematerialise-3494977",
-  "https://www.chollometro.com/ofertas/beta-1370t-300-martillos-de-mecanico-tipo-aleman-mangos-en-fibra-2135142",
-  "https://www.chollometro.com/ofertas/saros-ps5-2135141",
-  "https://www.chollometro.com/ofertas/relojes-y-cronografos-48-articulos-de-timex-fossil-y-daniel-wellington-en-prive-by-zalando-2135140",
-  "https://www.chollometro.com/ofertas/nespresso-delonghi-vertuo-pop-cafetera-de-capsulas-4-tamanos-negra-2135139",
-  "https://www.chollometro.com/ofertas/razer-blackshark-v2-x-auriculares-gaming-2135138",
-  "https://www.chollometro.com/ofertas/vaqueros-mujer-jjxx-jxsydney-skinny-hw-s774-tiro-alto-tallas-xs-a-xl-light-blue-denim-2135137",
-  "https://www.chollometro.com/ofertas/placa-base-asus-prime-b760-plus-socket-1700-2135136",
-  "https://www.chollometro.com/ofertas/loreal-paris-paradise-big-deal-mascara-de-pestanas-waterproof-negro-2135135",
-  "https://www.chollometro.com/ofertas/afeitadora-electrica-braun-series-3-310s-azul-en-amazon-envio-gratis-prime-2135133",
-  "https://www.chollometro.com/ofertas/under-armour-hg-armour-comp-ss-camiseta-para-hombre-hombre-varios-colores-2135132",
-  "https://www.hotukdeals.com/deals/veracosy-mens-suede-moccasin-slippers-chocolate-tan-memory-foam-sherpa-lined-anti-skid-8910-sb-veracosy-direct-fba-5076782",
-  "https://www.hotukdeals.com/deals/valis-the-fantasm-soldier-collection-2-limited-run-162-5076781",
-  "https://www.hotukdeals.com/deals/vichy-normaderm-intensive-purifying-foaming-cleanser-gel-face-body-200ml-5076780",
   "https://www.hotukdeals.com/deals/valis-the-fantasm-soldier-collection-switch-limited-run-137-nintendo-switch-5076779",
   "https://www.mydealz.de/deals/fragrade-sale-zb-maison-alhambra-jean-lowe-summer-vibes-azure-immortel-je-2393eur-o-vibe-noir-je-2474eur-2903424",
   "https://www.mydealz.de/deals/zuggeist-coole-schach-app-zum-lernen-von-schach-und-eroffnungen-google-play-store-2903422",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/lenovo-ideapad-slim-5-copilot-pc-snapdragon-x2-plus-16gb-ram-512gb-ssd-133-inch-laptop-83rk000vuk-5077131",
   "https://www.hotukdeals.com/deals/pyrex-glass-measuring-jug-1l-5077130",
   "https://www.hotukdeals.com/deals/accurist-76000-aviation-bracelet-watch-100m-wr-ps59-rrp-ps169-at-fhinds-5077129",
-  "https://www.hotukdeals.com/deals/aldi-big-seasonal-savings-champagne-ps999-was-ps1399-prosecco-ps439-in-store-until-31-dec-5077125"
+  "https://www.hotukdeals.com/deals/aldi-big-seasonal-savings-champagne-ps999-was-ps1399-prosecco-ps439-in-store-until-31-dec-5077125",
+  "https://www.mydealz.de/deals/clementoni-star-wars-metamorphic-art-collection-episode-7-9-520-teile-puzzle-mit-rgb-led-rahmen-35163-prime-2903711",
+  "https://www.mydealz.de/deals/guess-amorette-2-in-1-tote-guess-tragetasche-2903710",
+  "https://www.chollometro.com/ofertas/kit-funda-y-accesorios-heystop-para-nintendo-switch-2-estuche-gran-capacidad-carcasa-pctpu-vidrio-templado-hd-6-grips-2135821",
+  "https://www.chollometro.com/ofertas/nerf-star-wars-the-mandalorian-mira-telescopica-canon-culata-para-guardar-dardos-2135820",
+  "https://www.chollometro.com/ofertas/bolsa-de-deporte-under-armour-undeniable-50-2135819",
+  "https://www.chollometro.com/ofertas/levis-red-tab-vintage-tee-camiseta-hombre-2135818",
+  "https://www.chollometro.com/ofertas/pack-2-cintas-metricas-stanley-tylon-5-m-y-8-m-sta998985-2135817",
+  "https://www.chollometro.com/ofertas/levis-red-tab-vintage-tee-camiseta-hombre-2135816",
+  "https://www.chollometro.com/ofertas/dynasonic-3o-generacion-karaoke-con-microfono-2135815",
+  "https://www.chollometro.com/ofertas/sacacorchos-electrico-inalambrico-mafiti-3-en-1-con-cortador-de-capsulas-bomba-de-vacio-apertura-automatica-sin-esfuerzo-e-ideal-regalo-2135814",
+  "https://www.chollometro.com/ofertas/chaquetas-puma-de-invierno-en-deporte-outlet-secret-sale-2135813",
+  "https://www.chollometro.com/ofertas/flashforge-creator-5-multicolor-impresora-3d-con-4-cabezales-independientes-2135812",
+  "https://www.hotukdeals.com/deals/adidas-vl-court-mer-shoes-65-uk-5077136",
+  "https://www.hotukdeals.com/deals/our-essentials-by-amazon-kitchen-towel-jumbo-roll-3-pack-2-ply-240-sheets-ss-ps334-ps354-5077134"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798576452.4408333,
-  "ebay": 1798576452.4408333
+  "ebay": 1798577379.9699974
  },
  "ebay_seen": {
   "187110721591": 139.1,
