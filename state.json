@@ -59,15 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/2500-mah-duracell-aa-rechargeable-batteries-4-pack-amazon-haul-5076824",
-  "https://www.hotukdeals.com/deals/drumond-park-articulate-for-kids-family-board-games-ages-6-5076823",
-  "https://www.mydealz.de/deals/x-sense-sma51-smart-briefkastensensor-push-alarm-per-app-100-db-ip65-4-jahre-batterie-sbs50-basisstation-notig-amazon-prime-2903455",
-  "https://www.mydealz.de/deals/privatleasing-volkswagen-golf-life-15-etsi-150-ps-automatik-fur-206eur-48-monate-10000-km-lf-051-gf-058-eff-23288eur-2903454",
-  "https://www.dealabs.com/bons-plans/multiprise-parafoudre-eaton-protection-strip-4-fr-4-prises-francaises-2500w-cable-1m-noir-ps4f-3495025",
-  "https://www.chollometro.com/ofertas/rom-barcelo-imperial-2135201",
-  "https://www.chollometro.com/ofertas/lindt-lindor-stick-chocolate-con-leche-y-caramelo-con-sal-cremosos-sticks-de-chocolate-con-leche-24-barritas-de-38gr-2135200",
-  "https://www.chollometro.com/ofertas/johnnie-walker-black-label-2135198",
-  "https://www.chollometro.com/ofertas/play-toyz-portatil-educativo-con-20-actividades-2135197",
   "https://nl.pepper.com/aanbiedingen/anwb-hn-opvouwbare-bolderkar-434082",
   "https://nl.pepper.com/aanbiedingen/lego-11512-botanicals-hangende-drakenklimop-laagste-prijs-ooit-434077",
   "https://www.hotukdeals.com/deals/remnant-ii-ultimate-edition-standard-edition-ps299-pc-steam-5076829",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/western-digital-purple-pro-wd102purp-hdd-10tb-7200rpm-512mb-35-sata3-2135905",
   "https://www.chollometro.com/ofertas/frigorifico-americano-samsung-family-hub-bespoke-ai-rs90f66betef-614-l-pantalla-215-twin-cooling-dispensador-clase-e-e-inox-2135904",
   "https://www.chollometro.com/ofertas/cassette-kmc-react-11-hg-speed-1150t-negro-para-mtb-11-velocidades-compatible-con-shimano-hg-pinones-de-acero-ligero-2135903",
-  "https://www.hotukdeals.com/deals/pro-h610m-g-5077168"
+  "https://www.hotukdeals.com/deals/pro-h610m-g-5077168",
+  "https://www.mydealz.de/deals/presseshop-capital-digital-e-paper-jahresabo-12-ausgaben-fur-8eur-statt-7999eur-2903732",
+  "https://www.dealabs.com/bons-plans/enceinte-portable-pill-noir-mat-beats-by-drdre-3495356",
+  "https://www.dealabs.com/bons-plans/opn-sound-casque-sans-fil-a-conduction-osseuse-osso-open-ear-noir-3495355",
+  "https://www.chollometro.com/ofertas/ps5-hell-is-us-2135910",
+  "https://www.chollometro.com/ofertas/mini-horno-sobremesa-cecotec-baketoast-1090-white-10-l-1000-w-hasta-230-oc-temporizador-60-min-doble-cristal-y-accesorios-2135909",
+  "https://www.chollometro.com/ofertas/pokemon-juego-de-cartas-primer-companero-30-aniversario-vol-2-edicion-en-chino-cartas-coleccionables-del-30-aniversario-2135908",
+  "https://www.chollometro.com/ofertas/eyes-wide-shut-steelbook-4k-uhd-blu-ray-edicion-alemania-pelicula-de-stanley-kubrick-en-caja-metalica-de-coleccionista-2135907",
+  "https://www.hotukdeals.com/deals/seabrook-160-variety-box-160-x-18g-5077170",
+  "https://www.hotukdeals.com/deals/27-april-11-may-14-nights-at-3-new-garden-luna-side-apartments-hotel-turkiye-flights-from-stansted-based-on-2-adults-ps159pp-5077169"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798582271.9680836,
-  "ebay": 1798582271.9680836
+  "ebay": 1798583327.0195222
  },
  "ebay_seen": {
   "187110721591": 139.1,
