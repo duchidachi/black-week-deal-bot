@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/nespresso-krups-inissia-blanche-3495056",
-  "https://www.chollometro.com/ofertas/lenovo-ideapad-slim-3-15amn8-156-full-hd-amd-ryzen-5-40-8gb-ram-512gb-ssd-radeon-610m-sin-sistema-operativo-sin-cargador-2135249",
-  "https://www.chollometro.com/ofertas/lenovo-ideapad-slim-3-15iwc11-153-wuxga-intel-core-5-315-8gb-ram-512gb-ssd-hd-graphics-sin-sistema-operativo-sin-cargador-gris-2135246",
-  "https://www.chollometro.com/ofertas/paletero-de-padel-adidas-control-negro-y-plata-2135245",
-  "https://www.chollometro.com/ofertas/pack-8-cabezales-oral-b-io-gentle-care-blanco-en-amazon-con-reembolso-del-50-en-la-cuponera-envio-gratis-prime-2135244",
-  "https://www.hotukdeals.com/deals/fairy-clean-and-fresh-washing-up-liquid-pomegranate-and-grapefruit-1450ml-ps3-ss-discount-at-checkout-5076863",
-  "https://www.hotukdeals.com/deals/wu-tang-clan-enter-the-wu-tang-36-chambers-cd-album-5076859",
-  "https://www.hotukdeals.com/deals/baileys-yule-log-480g-5076862",
-  "https://www.hotukdeals.com/deals/google-pixel-10-pro-xl-256-used-good-condition-5076861",
-  "https://www.hotukdeals.com/deals/tissot-seastar-1000-powermatic-80-40mm-black-two-tone-watch-5076860",
-  "https://www.hotukdeals.com/deals/glade-fragranced-bathroom-gel-bathroom-air-180g-cherry-ps150-5076858",
-  "https://www.hotukdeals.com/deals/aldi-chocolate-snow-balls-5076857",
-  "https://www.dealabs.com/bons-plans/veste-de-randonnee-impermeable-quechua-nh500-tailles-s-a-4xl-3495058",
   "https://www.chollometro.com/ofertas/thermaltake-ct140-reverse-argb-sync-pack-de-2-ventilador-pc-pwm-140mm-argb-5v-diseno-de-flujo-invertido-conexion-daisy-chain-2135260",
   "https://www.chollometro.com/ofertas/mattel-brick-shop-masters-del-universo-choque-en-snake-mountain-2135258",
   "https://www.chollometro.com/ofertas/tv-led-55-sony-bravia-2-ii-direct-led-4k-hdr-processor-x1-smart-tv-google-tv-tdt-hd-dvb-t2-dolby-atmos-chromecast-eco-55s25m2-2135256",
@@ -1558,7 +1545,20 @@
   "https://www.dealabs.com/bons-plans/ecran-pc-gigabyte-qd-oled-27-quad-hd-240hz-freesync-premium-reglable-3495379",
   "https://www.hotukdeals.com/deals/lindt-lindor-assorted-truffles-600gms-at-975-instite-tesco-5077187",
   "https://www.hotukdeals.com/deals/philips-sonicare-diamondclean-9000-electric-toothbrush-aquamarine-hx991188-or-pink-hx991184-possible-8019-with-student-discount-5077186",
-  "https://www.hotukdeals.com/deals/neo-the-world-ends-with-you-nintendo-switch-new-5077185"
+  "https://www.hotukdeals.com/deals/neo-the-world-ends-with-you-nintendo-switch-new-5077185",
+  "https://www.mydealz.de/deals/nintendo-eshop-lego-horizon-adventures-999eur-nintendo-switch-aus-857eur-2903758",
+  "https://www.mydealz.de/deals/oclean-elektrische-zahnburste-x-series-pro-elite-premium-7589eur-x-elite-10-set-7421eur-oclean-w10-munddusche-water-flosser-40eur-prime-2898166",
+  "https://www.dealabs.com/bons-plans/pc-de-bureau-beastcom-q5-amd-ryzen-7-5700x-32gb-1tb-ssd-rtx-5060-ti-windows-11-pro-wifi-5-3495386",
+  "https://www.dealabs.com/bons-plans/souris-de-jeu-sans-fil-steelseries-rival-3-gen-2-18-000-dpi-rgb-6-boutons-aqua-3495384",
+  "https://www.dealabs.com/bons-plans/resident-evil-4-remake-gold-edition-a-1050eur-sur-pc-dematerialise-steam-3495383",
+  "https://www.dealabs.com/bons-plans/tv-samsung-oled-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos-3495382",
+  "https://www.chollometro.com/ofertas/the-witcher-3-wild-hunt-switch-1-2135972",
+  "https://www.chollometro.com/ofertas/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2-2135971",
+  "https://www.chollometro.com/ofertas/bascula-de-bano-mecanica-salter-145-rgfeu16-estilo-consulta-medica-hasta-150-kg-oro-rosa-2135970",
+  "https://www.chollometro.com/ofertas/pepe-jeans-cocktail-edition-for-him-edt-50-ml-2135969",
+  "https://www.hotukdeals.com/deals/golden-tee-arcade-classics-switch-nintendo-switch-5077190",
+  "https://www.hotukdeals.com/deals/lost-sphear-nintendo-switch-game-5077189",
+  "https://www.hotukdeals.com/deals/return-flights-from-bournemouth-ps39-london-ps42-birmingham-ps46-liverpool-ps54-to-geneva-jan-feb-1-under-seat-bag-incl-5077188"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798586238.3809173,
-  "ebay": 1798586238.3809173
+  "ebay": 1798587290.3998437
  },
  "ebay_seen": {
   "187110721591": 139.1,
