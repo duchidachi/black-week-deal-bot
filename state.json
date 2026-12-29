@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/gxtrust-helox-usb-white-gaming-mouse-superlight-65g-5076773",
-  "https://www.hotukdeals.com/deals/snoopy-clothing-kids-sweatshirt-peanuts-t-shirt-ps7-kids-jumper-ps8-bow-or-ski-ps9-motors-tee-ps980-xmas-crew-ps10-pjs-ps14-free-cc-5076772",
-  "https://www.hotukdeals.com/deals/cerave-blemish-control-gel-moisturiser-with-2-salicylic-acid-niacinamide-40ml-nectar-card-price-5076771",
-  "https://www.mydealz.de/gutscheine/globus-20-rabatt-auf-alles-2912-3112-2903419",
-  "https://www.mydealz.de/deals/besv-ct-13-e-bike-mit-riemen-stufenloser-enviolo-shimano-ep600-85-nm-630-wh-diamantrahmen-in-s-m-l-xl-bike-discount-2903418",
-  "https://www.dealabs.com/bons-plans/hella-6zl-009-600-041-indicateur-de-pression-dhuile-12v-3494976",
   "https://www.dealabs.com/bons-plans/bosch-3x-lames-de-scie-sauteuse-t-118-a-basic-for-metal-pour-toles-en-acier-toles-en-acier-longueur-92-mm-3494975",
   "https://www.dealabs.com/bons-plans/devil-may-cry-franchise-pack-sur-pc-dematerialise-3494974",
   "https://www.chollometro.com/ofertas/casa-para-gatos-cama-gato-cueva-resistente-al-calor-y-al-frio-facil-de-limpiar-2135131",
@@ -1558,7 +1552,13 @@
   "https://www.dealabs.com/bons-plans/rubson-waterproof-spray-detancheite-exterieure-caoutchouc-300-ml-gris-colmate-fuites-fissuresadherence-multi-materiauxsechage-rapide-3495312",
   "https://www.chollometro.com/ofertas/smirnoff-no-21-vodka-rojo-1-l-2135799",
   "https://www.chollometro.com/ofertas/dreamworks-dragons-gronckle-trial-of-flame-pack-batallas-abrasadoras-con-catapulta-y-3-figuras-vikingas-de-como-entrenar-a-tu-dragon-2135796",
-  "https://www.chollometro.com/ofertas/ps5-dragon-ball-z-kakarot-2135795"
+  "https://www.chollometro.com/ofertas/ps5-dragon-ball-z-kakarot-2135795",
+  "https://www.mydealz.de/deals/power-surf-tarif-allnet-flat-100-gb-5-g-2903706",
+  "https://www.dealabs.com/bons-plans/balai-aspirateur-laveur-nettoyeur-vapeur-sans-fil-roborock-f25-steam-25kpa-3495315",
+  "https://www.chollometro.com/ofertas/desigual-ts-horse-lacroix-t-shirt-mujer-2135802",
+  "https://www.chollometro.com/ofertas/logitech-signature-m650-l-raton-inalambrico-de-tamano-normal-grafito-2135801",
+  "https://www.chollometro.com/ofertas/the-walking-dead-streets-of-survival-nintendo-switch-2-2135800",
+  "https://www.chollometro.com/ofertas/the-north-face-m-back-to-berkeley-iv-textile-wp-hiking-shoeshombre-2135798"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798574600.3464499,
-  "ebay": 1798575526.1065507
+  "geizhals": 1798576452.4408333,
+  "ebay": 1798576452.4408333
  },
  "ebay_seen": {
   "187110721591": 139.1,
