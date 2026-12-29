@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T08:20:45+00:00"
+   "checked": "2026-12-29T08:53:47+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T08:20:27+00:00"
+   "checked": "2026-12-29T08:52:03+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T08:20:10+00:00"
+   "checked": "2026-12-29T08:52:15+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,55 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T08:19:11+00:00"
+   "checked": "2026-12-29T08:53:31+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T08:19:38+00:00"
+   "checked": "2026-12-29T08:53:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T08:19:23+00:00"
+   "checked": "2026-12-29T08:52:27+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T08:19:51+00:00"
+   "checked": "2026-12-29T08:52:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cuencos-elevados-para-perros-soporte-ajustable-en-altura-con-dos-cuencos-de-acero-inoxidable-xl-2134252",
-  "https://www.chollometro.com/ofertas/4-con-2-desayunos-1-almuerzo-2-cenas-programacion-de-carnaval-o-calcotada-dese-57eurpp-febrero-2134250",
-  "https://nl.pepper.com/aanbiedingen/goedkoopste-75-inch-mini-led-samasung-tv-434009",
-  "https://www.hotukdeals.com/deals/songmics-bcb13y-adjustable-bamboo-3-layers-bathroom-shelf-wall-shelving-unit-kitchen-shelf-bookshelf-60-x-15-x-54-cm-natural-5076256",
-  "https://www.mydealz.de/deals/koral-epic-games-pc-steam-2857220",
-  "https://www.preisjaeger.at/deals/dreame-v20-pro-akkusauger-374989",
-  "https://www.chollometro.com/ofertas/auriculares-de-diadema-con-microfono-usb-c-ngs-vox805-2134262",
-  "https://www.chollometro.com/ofertas/kerastase-densifique-mascarilla-profesional-para-el-pelo-fino-200ml-2134263",
-  "https://www.chollometro.com/ofertas/portatil-acer-aspire-lite-15-al15-54p-56ut-intel-core-ultra-5-115u-16gb-lpddr5-512gb-ssd-156-fhd-2134260",
-  "https://www.chollometro.com/ofertas/nioh-3-para-ps5-2134259",
-  "https://www.hotukdeals.com/deals/8-oral-b-pro-precision-clean-toothbrush-heads-5076259",
-  "https://www.hotukdeals.com/deals/wilson-padel-balls-x3-5076258",
-  "https://www.mydealz.de/deals/das-boot-directors-cut-2903109",
-  "https://www.dealabs.com/bons-plans/tableau-electrique-legrand-2-rangees-63a-equipe-et-precable-drivia-13-3494519",
-  "https://www.dealabs.com/bons-plans/creature-kitchen-sur-pc-dematerialise-3494518",
-  "https://www.dealabs.com/bons-plans/samsung-hw-q930h-3494517",
-  "https://www.chollometro.com/ofertas/beach-cooler-cup-o-cool-body-hair-mist-100-ml-hydra-zen-gel-cream-30-ml-mini-lash-idole-flutter-extension-2134270",
-  "https://www.chollometro.com/ofertas/portatil-acer-swift-air-14v-intel-core-5-320-8gb-512gb-ssd-14-w11-verde-plata-2134272",
-  "https://www.chollometro.com/ofertas/microsoft-surface-laptop-7-core-ultra-5-16-gb-256-gb-qwerty-es-2134271",
-  "https://www.chollometro.com/ofertas/pokemon-mini-mundos-con-2-figuras-modelo-surtido-2134269",
-  "https://www.chollometro.com/ofertas/royal-canin-hair-skin-care-pienso-para-gatos-adultos-saco-de-10-kg-2134267",
-  "https://www.chollometro.com/ofertas/vtech-marble-rush-fun-fair-set-electronic-circuito-de-canicas-con-norias-electronicas-2134265",
-  "https://www.chollometro.com/ofertas/gorra-puma-unisex-ferrari-2026-cap-disponible-en-tambien-en-color-blanco-2134266",
-  "https://www.chollometro.com/ofertas/fifa-26-switch-2134264",
   "https://www.hotukdeals.com/deals/oho-pulse-sport-openear-smart-glasses-polarized-lens-bluetooth-sunglasses-5076262",
   "https://www.hotukdeals.com/deals/ultimate-speed-portable-jump-starter-with-power-bank-5076261",
   "https://www.hotukdeals.com/deals/under-armour-insulated-water-repellent-hybrid-jackets-just-ps3999-save-over-70-on-rrp-5076260",
@@ -1558,7 +1534,31 @@
   "https://www.hotukdeals.com/deals/kuikma-adult-padel-racket-pr-open-racket-red-or-blue-free-cc-5076681",
   "https://www.hotukdeals.com/deals/mcdonalds-any-wrap-ps249-via-app-pickup-only-5076680",
   "https://www.hotukdeals.com/deals/7nts-5-star-all-inclusive-turkey-beach-club-doganay-hotel-konakli-from-gatwick-9th-april-inc-flight-hotel-and-small-cabin-bag-ps245pp-5076679",
-  "https://www.hotukdeals.com/deals/philips-3000-series-na35200-9l-dual-basket-air-fryer-charcoal-grey-copper-5076677"
+  "https://www.hotukdeals.com/deals/philips-3000-series-na35200-9l-dual-basket-air-fryer-charcoal-grey-copper-5076677",
+  "https://www.mydealz.de/deals/philips-hue-aurelle-runde-led-panelleuchte-warmweisses-bis-kuhlweisses-licht-2903336",
+  "https://www.mydealz.de/deals/jbl-cinema-sb560mk2-31-soundbar-mit-kabellosem-subwoofer-fur-147eur-statt-24999eur-bei-expert-versandkostenfrei-2903335",
+  "https://www.mydealz.de/deals/lego-creator-31170-wilde-tiere-rosa-flamingo-2903333",
+  "https://www.dealabs.com/bons-plans/gel-wc-power-plus-750mlvia-prevoyez-et-economisez-3494844",
+  "https://www.dealabs.com/bons-plans/adherent-fnac-tv-lg-4k-oled-evo-oled55c6-2026-jusqua-1000eur-offert-3494847",
+  "https://www.dealabs.com/bons-plans/sejour-2j1n-pour-2-au-zoo-de-beauval-hotel-les-rivages-de-beauval-3-billets-zoo-petit-dej-du-29-au-30-mars-109eurpers-3494846",
+  "https://www.dealabs.com/bons-plans/quirkle-3494819",
+  "https://www.dealabs.com/bons-plans/cric-hydraulique-polyvalent-facom-3-tonnes-retrait-possible-dans-une-selection-de-magasins-3494843",
+  "https://www.chollometro.com/ofertas/botas-media-cana-de-mujer-tex-todas-las-tallas-y-varios-colores-2134915",
+  "https://www.chollometro.com/ofertas/edifier-atom-max-auriculares-bluetooth-con-cancelacion-de-ruido-2134914",
+  "https://www.chollometro.com/ofertas/caja-86-panales-braguita-dodot-activity-pants-talla-4-2134913",
+  "https://www.chollometro.com/ofertas/funko-pop-animation-dora-the-explorer-boots-2134912",
+  "https://www.chollometro.com/ofertas/maleta-de-cabina-trolley-rigida-55x40x20-cm-8-ruedas-roll-road-formentera-capacidad-39-l-varios-colores-2134911",
+  "https://www.chollometro.com/ofertas/patinete-plegable-2-ruedas-disney-wish-stamp-ruedas-120mm-ajustable-hasta-50-kg-2134910",
+  "https://www.chollometro.com/ofertas/17-cascos-de-moto-arai-al-40-modelos-quantic-integral-sporttouring-y-tour-x5-integral-adventuretouring-2134909",
+  "https://www.chollometro.com/ofertas/converse-essential-slide-sandalia-blanco-mujer-35-375-385-41-2134908",
+  "https://www.chollometro.com/ofertas/2x1-en-todas-las-sabanas-carrefour-2134907",
+  "https://nl.pepper.com/aanbiedingen/vasagle-buffetkast-met-stopcontacten-en-led-verlichting-434053",
+  "https://www.hotukdeals.com/deals/tefal-primary-non-stick-stainless-steel-wok-28cm-free-cc-5076688",
+  "https://www.hotukdeals.com/deals/kuikma-kids-beach-tennis-racket-btr-190-jr-blue-5076687",
+  "https://www.hotukdeals.com/deals/ysl-black-opium-eau-de-parfum-150ml-wcode-5076686",
+  "https://www.hotukdeals.com/deals/amazon-echo-dot-max-2025-smart-speaker-with-alexa-amethyst-5076685",
+  "https://www.hotukdeals.com/deals/worx-reciprocating-garden-saw-5076684",
+  "https://www.hotukdeals.com/deals/free-taste-of-microwave-rice-250g-at-lidl-selected-accounts-5076683"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798532311.9905376,
-  "ebay": 1798533367.1615155
+  "geizhals": 1798534303.277639,
+  "ebay": 1798534303.277639
  },
  "ebay_seen": {
   "187110721591": 139.1,
