@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T13:15:56+00:00"
+   "checked": "2026-12-29T13:49:42+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T13:15:41+00:00"
+   "checked": "2026-12-29T13:49:28+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T13:15:12+00:00"
+   "checked": "2026-12-29T13:48:56+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,50 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T13:16:44+00:00"
+   "checked": "2026-12-29T13:48:08+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T13:15:28+00:00"
+   "checked": "2026-12-29T13:48:20+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T13:16:13+00:00"
+   "checked": "2026-12-29T13:47:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T13:16:26+00:00"
+   "checked": "2026-12-29T13:48:36+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/pack-2-pantalones-jogger-de-algodon-para-hombre-gris-negro-todas-las-tallas-2134646",
-  "https://www.chollometro.com/ofertas/silla-gaming-vertagear-sl1800-con-soporte-lumbar-contourmax-negra-y-rojo-burdeos-2134645",
-  "https://www.hotukdeals.com/deals/quality-street-creme-selection-chocolate-bag-281g-york-5076486",
-  "https://www.hotukdeals.com/deals/nivea-derma-skin-clear-serum-ps5-was-ps999-at-amazon-5076475",
-  "https://www.preisjaeger.at/deals/playmobil-71020-cars-ferrari-sf90-stradale-mit-lichteffekten-bei-amazon-375007",
-  "https://www.dealabs.com/bons-plans/basket-basse-timberland-pointure-45-3494713",
-  "https://www.dealabs.com/bons-plans/god-of-war-sur-pc-dematerialise-steam-3494712",
-  "https://www.hotukdeals.com/deals/ps5-of-tesco-clubcard-points-when-you-purchase-a-ps50-one4all-giftcard-instore-5076490",
-  "https://www.hotukdeals.com/deals/asda-festive-sweet-mix-160g-york-5076489",
-  "https://www.hotukdeals.com/deals/mcvities-digestives-milk-chocolate-slices-124-g-5-slices-per-pack-5076488",
-  "https://www.hotukdeals.com/deals/toffifee-limited-edition-white-chocolate-15-pieces-125g-york-5076487",
-  "https://www.hotukdeals.com/deals/hm-kids-softshell-jacket-dinosaur-ps6-was-ps1999-at-hm-5076484",
-  "https://www.hotukdeals.com/deals/lego-city-ev-supercar-60486-ps599-was-ps899-at-joybuy-5076481",
-  "https://www.hotukdeals.com/deals/nivea-q10-firming-body-lotion-400ml-ps539-was-ps1137-at-amazon-5076477",
-  "https://www.dealabs.com/bons-plans/stray-sur-pc-dematerialise-compatible-steam-deck-3494715",
-  "https://www.hotukdeals.com/deals/monster-high-clawdeen-wolf-doll-with-pet-wolf-5076494",
-  "https://www.hotukdeals.com/deals/salomon-active-skin-12-no-flasks-easy-hydration-vest-chest-pockets-sensifit-comfort-ultra-trail-optimized-storage-for-secure-gear-5076493",
-  "https://www.hotukdeals.com/deals/maybelline-lash-sensational-body-mascara-ps608-was-ps1399-at-amazon-5076485",
-  "https://www.dealabs.com/bons-plans/intex-rectangulaire-frame-220x150x60cm-piscine-rose-3494717",
   "https://www.chollometro.com/ofertas/pack-6-calcetines-largos-corazones-y-rayas-algodon-2134652",
   "https://www.chollometro.com/ofertas/oral-b-io-2-cepillos-de-dientes-electricos-pack-de-2-2134650",
   "https://www.chollometro.com/ofertas/zapatillas-salomon-xc-roam-azules-unisex-por-60eur-50-tallas-42-a-47-2134648",
@@ -1558,7 +1539,26 @@
   "https://www.hotukdeals.com/deals/sony-a7r-vi-full-frame-high-resolution-camera-5076875",
   "https://www.hotukdeals.com/deals/subnautica-nintendo-switch-5076874",
   "https://www.hotukdeals.com/deals/moss-the-forgotten-relic-5076873",
-  "https://www.hotukdeals.com/deals/free-electricity-tonight-11pm-till-6am-power-perks-5076872"
+  "https://www.hotukdeals.com/deals/free-electricity-tonight-11pm-till-6am-power-perks-5076872",
+  "https://www.mydealz.de/deals/ankerkraut-freibad-pommes-gewurz-150g-im-korkenglas-2903503",
+  "https://www.mydealz.de/deals/revell-rc-scale-car-mclaren-765lt-rot-24-ghz-led-frontlicht-indooroutdoor-ab-8-jahren-mediamarkt-abholung-2903502",
+  "https://www.mydealz.de/deals/penny-50-auf-weihnachten-sussigkeiten-2903501",
+  "https://www.mydealz.de/deals/pkemon-tcg-hiroshima-tohoku-fukuoka-pokecenter-boxen-netto-online-2903499",
+  "https://www.mydealz.de/deals/revell-control-mini-rc-boot-blau-24-ghz-fernsteuerung-75-cm-selbstaufrichtend-wiederaufladbar-prime-mediamarkt-abholung-2903498",
+  "https://www.dealabs.com/bons-plans/sejour-8-jours-7-nuits-a-corfou-grece-vol-ar-compris-ex-depuis-lyon-en-apparthotel-du-23-au-30-mai-3495063",
+  "https://www.dealabs.com/bons-plans/booster-batterie-noco-gb45-3495071",
+  "https://www.dealabs.com/bons-plans/chargeur-usb-240w-blitzwolf-bw-s31-6-ports-4-usb-c-2-usb-a-gan-entrepot-eu-3495070",
+  "https://www.dealabs.com/bons-plans/thule-compression-packing-cube-taille-small-blanc-3495069",
+  "https://www.dealabs.com/bons-plans/ouvre-porte-de-garage-connecte-meross-compatible-homekitalexagoogle-homesmartthings-controle-a-distance-vendeur-tiers-via-coupon-3495068",
+  "https://nl.pepper.com/aanbiedingen/ing-videodeurbel-op-batterij-ring-binnencamera-plus-434095",
+  "https://nl.pepper.com/aanbiedingen/kruidvat-kruidvat-byoux-verrassingsbox-twv-eur8999-30-korting-eur1049-434094",
+  "https://nl.pepper.com/aanbiedingen/otterbox-thin-flex-hoes-voor-samsung-galaxy-z-flip5-peach-434093",
+  "https://nl.pepper.com/aanbiedingen/lol-surprise-haarkralen-salon-speelset-434092",
+  "https://www.hotukdeals.com/deals/holly-berries-cutters-set-of-2-using-voucher-5076881",
+  "https://www.hotukdeals.com/deals/guacamelee-super-turbo-championship-edition-5076880",
+  "https://www.hotukdeals.com/deals/maggi-3-minute-instant-noodles-4-pack-chow-mein-curry-chicken-5076879",
+  "https://www.hotukdeals.com/deals/virtua-fighter-5-revo-world-stage-nintendo-switch-2-5076878",
+  "https://www.hotukdeals.com/deals/ks-tools-ultimate-9201200-reversible-ratchet-12-5076876"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798550079.576158,
-  "ebay": 1798551127.4403229
+  "geizhals": 1798552050.610931,
+  "ebay": 1798552050.610931
  },
  "ebay_seen": {
   "187110721591": 139.1,
