@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T09:26:24+00:00"
+   "checked": "2026-12-29T09:59:15+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T09:25:01+00:00"
+   "checked": "2026-12-29T09:58:16+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T09:26:11+00:00"
+   "checked": "2026-12-29T09:57:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,54 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T09:25:35+00:00"
+   "checked": "2026-12-29T09:58:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T09:25:21+00:00"
+   "checked": "2026-12-29T09:58:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T09:25:55+00:00"
+   "checked": "2026-12-29T09:58:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T09:26:43+00:00"
+   "checked": "2026-12-29T09:59:28+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/rennrad-scott-addict-rc-30-carbon-rahmenlrs-syncros-10ss105-di276kg-2026-xs-bis-xxl-2903140",
-  "https://www.mydealz.de/deals/victron-blue-smart-ip65-1215-12v-15a-autobatterie-ladegerat-mit-bluetooth-erhaltungsladung-und-tiefentladungsfunktion-2903138",
-  "https://www.dealabs.com/bons-plans/barre-de-traction-3494573",
-  "https://www.dealabs.com/bons-plans/baskets-basses-unisexes-puma-caven-iii-bouleau-marron-blanc-3494572",
-  "https://www.dealabs.com/bons-plans/bendy-and-the-ink-machine-sur-android-dematerialise-3494571",
-  "https://www.dealabs.com/bons-plans/vol-allerretour-paris-praia-rai-cap-vert-du-15-au-23-mars-2027-bagage-inclus-3494568",
-  "https://nl.pepper.com/aanbiedingen/tot-60-korting-15-extra-met-code-op-dames-en-herenkleding-bij-g-star-433996",
-  "https://nl.pepper.com/aanbiedingen/van-haren-black-week-75-korting-winkel-online-manvrouwkids-434020",
-  "https://www.hotukdeals.com/deals/love-disney-mystery-colouring-books-with-this-discount-code-you-get-5-off-your-first-order-5076298",
-  "https://www.hotukdeals.com/deals/aaidas-samba-og-green-and-cream-5076297",
-  "https://www.hotukdeals.com/deals/hillington-car-dehumidifier-bags-reusable-1kg-with-anti-slip-pad-5076295",
-  "https://www.mydealz.de/deals/arcam-avp45-av-prozessor-b-ware-aber-satter-rabatt-2903143",
-  "https://www.mydealz.de/deals/volkswagen-vw-id-tiguan-trend-inkl-lieferung190-ps58-kwh-auch-life-o-style-mit-286ps-77kwh-o-299ps-77kwh-4motion-euforderfahig-2878726",
-  "https://www.mydealz.de/deals/rapesco-klebebandspender-2903139",
-  "https://www.preisjaeger.at/deals/bipa-linz-hbf-tiptoi-starterset-billiger-als-stift-alleine-375021",
-  "https://www.dealabs.com/bons-plans/selection-de-sweats-a-capuche-homme-nfl-mlb-et-nhl-fanatics-et-nike-en-vente-privee-raiders-yankees-dodgers-ravens-bengals-3494574",
-  "https://www.dealabs.com/bons-plans/adidas-kit-de-nettoyage-pour-chaussures-de-sport-brosse-et-chiffon-3494576",
-  "https://www.dealabs.com/bons-plans/thronefall-sur-android-et-pc-dematerialise-3494575",
-  "https://www.chollometro.com/ofertas/aeg-cx7-3-45eb-aspirador-2134363",
-  "https://www.chollometro.com/ofertas/hasbro-games-junior-collection-switch-2-2134361",
-  "https://www.chollometro.com/ofertas/lego-botanicals-cactus-en-flor-11509-2134360",
-  "https://www.chollometro.com/ofertas/frigorifico-dos-puertas-samsung-rt31cg5624s9es-no-frost-1715-cm-305l-all-around-cooling-power-cool-inox-2134359",
-  "https://www.chollometro.com/ofertas/casio-g-shock-dw-5900u-1dr-digital-resistencia-a-200-m-y-bateria-de-10-anos-2134358",
   "https://www.chollometro.com/ofertas/techly-webcam-usb-720p-con-microfono-2134357",
   "https://www.chollometro.com/ofertas/friking-camisetas-anime-serie-cine-videojuegos-sobre-musica-deportes-superheroes-retro-2134355",
   "https://www.chollometro.com/ofertas/garnier-skinactive-serum-de-noche-antimanchas-con-10-vitamina-c-pura-30ml-2134354",
@@ -1558,7 +1535,30 @@
   "https://www.dealabs.com/bons-plans/jeu-de-2-disques-de-frein-ventiles-bosch-bd1033-certification-ece-r90-3494894",
   "https://www.dealabs.com/bons-plans/star-fox-sur-nintendo-switch-2-via-450-eur-cagnottes-3494892",
   "https://www.dealabs.com/bons-plans/2-places-pour-le-match-de-foot-ac-milan-categorie-4-une-nuit-dans-un-hotel-4-sans-pension-en-janvier-2027-49eur-par-personne-3494890",
-  "https://www.hotukdeals.com/deals/harris-seriously-good-chisel-knife-ps259-ps232-ss-5076714"
+  "https://www.hotukdeals.com/deals/harris-seriously-good-chisel-knife-ps259-ps232-ss-5076714",
+  "https://www.mydealz.de/deals/7-nachte-zypern-im-5-sterne-hotel-inkl-flug-halbpension-ab-444-eur-p-p-2903374",
+  "https://www.mydealz.de/deals/aliexpress-ab-0101-anker-solix-bp2700-erweiterungsakku-2688-wh-lifepo4-1800-w-ip65-fur-solarbank-234-6000-ladezyklen-2903373",
+  "https://www.mydealz.de/deals/ugreen-magnetisches-handy-stativ-selfie-stick-aluminium-20-n52-magnete-14-20-gewinde-faltbar-auf-115-cm-118-g-magsafe-2903372",
+  "https://www.mydealz.de/deals/fragrade-lattafa-asad-polar-eau-de-parfum-100ml-neuer-2026er-wurzig-holziger-asad-flanker-2903370",
+  "https://www.dealabs.com/bons-plans/dashcam-viofo-a329t-3ch-gps-4k-avec-teleobjectif-4x-et-camera-arriere-3494901",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-candy-13-couverts-rapido-cf-3c7l0w-pose-libre-3494900",
+  "https://www.dealabs.com/bons-plans/ecouteurs-intra-auriculaires-sennheiser-ie-100-pro-3494899",
+  "https://www.dealabs.com/bons-plans/300-000-billets-ouigo-a-19eur-max-3494898",
+  "https://www.dealabs.com/bons-plans/final-fantasy-tactics-the-ivalice-chronicles-sur-ps5-selection-de-magasins-3494897",
+  "https://www.dealabs.com/bons-plans/double-vinyle-bjork-greatest-hits-3494893",
+  "https://www.dealabs.com/bons-plans/slay-the-princess-the-pristine-cut-sur-pc-dematerialise-3494896",
+  "https://www.dealabs.com/bons-plans/pantalon-droit-laine-melangee-3494895",
+  "https://www.chollometro.com/ofertas/pijama-ninos-camisero-cuadros-azul-de-franela-100-algodon-tallas-3-a-9-anos-2135011",
+  "https://www.chollometro.com/ofertas/lg-oled-gallery-65-pulgadas-a-139867-con-lgrecomendados10-lg74932-2135010",
+  "https://www.chollometro.com/ofertas/egipto-vuelos-de-ida-y-vuelta-por-solo-89eur-mar-nov-salidas-desde-madrid-2135009",
+  "https://www.chollometro.com/ofertas/einhell-juego-de-herramientas-a-bateria-te-tk-183-li-kit-pxc-18-v-taladroatornillador-te-cd-1840-amoladora-tc-ag-18115-2135008",
+  "https://www.chollometro.com/ofertas/stabilo-lapiz-de-color-acuarelable-stabiloaquacolor-arty-pack-de-36-2135007",
+  "https://www.chollometro.com/ofertas/reloj-citizen-chrono-racing-eco-drive-caja-395mm-10atm100m-2-colores-2135006",
+  "https://www.chollometro.com/ofertas/recopilacion-zalando-2135005",
+  "https://www.chollometro.com/ofertas/jbl-boombox-3-80-w-bluetooth-24-h-de-autonomia-e-ip67-2135004",
+  "https://www.hotukdeals.com/deals/citizen-nb6004-83e-promaster-automatic-super-titanium-divers-watch-5076717",
+  "https://www.hotukdeals.com/deals/the-best-sweet-pointed-peppers-morecard-morrisons-walsall-5076716",
+  "https://www.hotukdeals.com/deals/mafia-the-old-country-pc-key-5076715"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798536273.300657,
-  "ebay": 1798537326.0352304
+  "geizhals": 1798538249.3681629,
+  "ebay": 1798538249.3681629
  },
  "ebay_seen": {
   "187110721591": 139.1,
