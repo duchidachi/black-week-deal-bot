@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T07:47:21+00:00"
+   "checked": "2026-12-29T08:20:45+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T07:47:49+00:00"
+   "checked": "2026-12-29T08:20:27+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T07:47:33+00:00"
+   "checked": "2026-12-29T08:20:10+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,65 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T07:46:39+00:00"
+   "checked": "2026-12-29T08:19:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.72,
-   "checked": "2026-12-29T07:46:08+00:00"
+   "last": 513.74,
+   "checked": "2026-12-29T08:19:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T07:46:23+00:00"
+   "checked": "2026-12-29T08:19:23+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T07:46:58+00:00"
+   "checked": "2026-12-29T08:19:51+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/basic-fit-primeras-4-semanas-por-1-eur-mochila-de-regalo-en-planes-anuales-del-2812-al-0402-2134205",
-  "https://www.chollometro.com/ofertas/ikea-te-devuelven-399-eur-del-menu-infantil-en-un-cupon-para-gastar-en-tienda-2134204",
-  "https://www.chollometro.com/ofertas/nave-n-1-starfighter-star-wars-epic-hero-series-con-mandalorian-y-grogu-hasbro-2134203",
-  "https://www.chollometro.com/ofertas/portatil-hp-omnibook-3-16-bu0000ns-intel-core-5-120u-16gb-ddr5-512gb-ssd-16-wuxga-2k-w11-azul-2134202",
-  "https://www.chollometro.com/ofertas/seiko-reloj-despertador-digital-con-cronometro-deportivo-qhl098y-2134201",
-  "https://www.chollometro.com/ofertas/convertible-hp-omnibook-5-flip-14-fp0004nsx-intel-core-5-120u-16gb-lpddr5-512gb-ssd-14-2k-tactil-2134199",
-  "https://www.chollometro.com/ofertas/liquidacion-en-bicicletas-cannondale-entre-un-41-y-un-67-de-descuento-en-mtb-gravel-carretera-y-e-bikes-desde-1250eur-2134198",
-  "https://www.chollometro.com/ofertas/convertible-lenovo-ideapad-5-2-en-1-14-intel-core-5-315-16gb-ddr5-512gb-ssd-wuxga-tactil-w11-2134197",
-  "https://www.chollometro.com/ofertas/mr-wonderful-sacapuntas-con-deposito-abeja-2134196",
-  "https://www.chollometro.com/ofertas/foster-grant-french-connection-etta-gafas-de-sol-mujer-montura-redonda-efecto-carey-lentes-de-policarbonato-tintadas-proteccion-uv400-2134195",
-  "https://www.chollometro.com/ofertas/amazon-basics-altavoces-20-para-pc-o-portatil-entrada-auxiliar-de-35-mm-alimentacion-usb-1-par-color-negro-2134194",
-  "https://www.chollometro.com/ofertas/recopilacion-springfield-todo-50-hombre-y-mujer-chaquetas-desde-2999eur-jerseis-1999eur-y-parkas-3999eur-algunos-60-67-2134193",
-  "https://www.chollometro.com/ofertas/mr-wonderful-set-agenda-escolar-hello-kitty-2026-2027-semanal-pequena-3-boligrafos-borrables-2134192",
-  "https://www.hotukdeals.com/deals/canon-eos-r50-mirrorless-camera-kit-with-18-45mm-is-stm-lens-oled-evf-rf-mount-242mp-aps-c-5076238",
-  "https://www.hotukdeals.com/deals/no-mans-sky-nintendo-switch-12-game-free-switch-2-upgrade-pegi-12-5076237",
-  "https://www.hotukdeals.com/deals/final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-5076236",
-  "https://www.mydealz.de/deals/lego-42140-technic-app-gesteuertes-transformationsfahrzeug-2903083",
-  "https://www.mydealz.de/deals/joybuy-afnan-supremacy-silver-eau-de-parfum-geschenkset-100ml-edp-100ml-duschgel-100ml-after-shave-balsam-2903082",
-  "https://www.preisjaeger.at/deals/ugreen-magflow-qi2-25w-3-in-1-magnetisches-ladestation-374997",
-  "https://www.preisjaeger.at/deals/auswahl-kostenloser-online-kurse-cisco-copilot-claude-vba-sketchup-airtable-angular-n8n-hermes-ai-c-php-python-shopify-etc-375014",
-  "https://www.preisjaeger.at/deals/hofer-weihnachtsartikel-bis-90-sussigkeiten-bis-70-374988",
-  "https://www.dealabs.com/bons-plans/nintendo-labo-toy-con-kit-vehicules-nintendo-switch-marc-est-content-gravigny-27-3494489",
-  "https://www.dealabs.com/bons-plans/enceinte-radio-vintage-halterrego-bleue-3494488",
-  "https://www.chollometro.com/ofertas/pack-4-kg-filamento-pla-175mm-elegoo-rojo-azul-oscuro-amarillo-y-verde-claro-por-3790eur-10-2134209",
-  "https://www.chollometro.com/ofertas/funko-pop-en-carrefour-40-en-cupon-2a-ud-50-hoy-2812-disney-marvel-star-wars-anime-y-sonic-2134208",
-  "https://www.chollometro.com/ofertas/zapatillas-mujer-reebok-viva-speed-2134207",
-  "https://nl.pepper.com/aanbiedingen/unifi-ai-port-met-50-korting-434006",
-  "https://www.hotukdeals.com/deals/cadbury-delights-soft-nougat-orange-caramel-bars-5-x-22g-110g-ps111-99p-ss-5076240",
-  "https://www.hotukdeals.com/deals/true-story-doug-peterson-the-vanishing-woman-the-north-south-series-kindle-edition-5076239",
-  "https://www.mydealz.de/deals/bookmap-lifetime-2903085",
-  "https://www.mydealz.de/deals/lidl-plus-silvester-coupon-100-punkte-einlosen-2903084",
-  "https://www.preisjaeger.at/deals/sunlu-rapid-pla-3d-druck-filament-schwarz-1-kg-fur-1349-eur-high-speed-bis-600-mms-175-mm-375015",
-  "https://www.dealabs.com/bons-plans/forfait-mobile-lyca-s-200-go-5g-appelssms-illimites-vers-50-pays-11-go-uerusuisse-reseau-bouygues-sans-engagement-3494490",
-  "https://www.chollometro.com/ofertas/bicicleta-electrica-urbana-250-w-25-kmh-frenos-de-disco-dobles-capacidad-de-ascenso-de-25-grados-2134219",
   "https://www.chollometro.com/ofertas/juego-de-12-portavelas-de-te-de-cristal-67x55-cm-verde-2134218",
   "https://www.chollometro.com/ofertas/adidas-handball-spezial-sand-strataleopardo-4045eur-envio-gratis-en-zalando-tallas-355-a-38-23-2134217",
   "https://www.chollometro.com/ofertas/candado-65x22x235mm-inoxidable-2134216",
@@ -1558,7 +1524,41 @@
   "https://www.hotukdeals.com/deals/david-bowie-lets-dance-2018-remastered-vinyl-lp-5076649",
   "https://www.hotukdeals.com/deals/stanley-back-pack-5076648",
   "https://www.hotukdeals.com/deals/good-nite-fleece-throw-blanket-for-sofas-130x150cm-soft-warm-grey-5076647",
-  "https://www.hotukdeals.com/deals/tower-vortx-2l-air-fryer-black-rapid-air-circulation-30-minute-timer-1000w-t17228-5076646"
+  "https://www.hotukdeals.com/deals/tower-vortx-2l-air-fryer-black-rapid-air-circulation-30-minute-timer-1000w-t17228-5076646",
+  "https://www.mydealz.de/deals/tcl-rc593cse0am-multi-door-kuhl-gefrierkombination-grau-456-l-total-no-frost-variables-fach-78-l-35-db-833-cm-breit-2903321",
+  "https://www.mydealz.de/deals/alternate-sharkoon-rebel-c80m-rgb-atx-midi-tower-4x-pwm-argb-lufter-mesh-usb-c-gpu-bis-400-mm-2903320",
+  "https://www.mydealz.de/deals/philips-airfryer-1000-series-na15400-2903319",
+  "https://www.dealabs.com/bons-plans/fallout-4-vr-sur-pc-dematerialise-steam-a-1499eur-au-lieu-de-5999eur-casque-vr-requis-3494818",
+  "https://www.dealabs.com/bons-plans/edihome-pouf-rangement-pliable-avec-couvercle-en-tissu-38x76x38-cm-coffre-de-rangement-plusieurs-coloris-3494816",
+  "https://www.chollometro.com/ofertas/pack-de-2-altavoces-sonos-era-100-sl-sin-asistente-de-voz-wifi-estereo-negro-blanco-2134867",
+  "https://www.chollometro.com/ofertas/india-8d-7n-circuito-triangulo-de-oro-de-la-india-delhi-jaipur-y-agra-con-vuelos-incluidossalidas-de-enero-a-agosto-2027-2134866",
+  "https://www.chollometro.com/ofertas/kappa-conjunto-deportivo-salcito-varios-colores-1799eur-y-1899eur-2134864",
+  "https://www.chollometro.com/ofertas/gorra-levis-presidio-trucker-cool-yellow-2134862",
+  "https://www.chollometro.com/ofertas/marruecos-de-marrakech-al-sahara-circuito-de-4-noches-con-vuelos-directos-4-desayunos-2-cenas-y-noche-en-jaima-en-merzouga-2134861",
+  "https://www.chollometro.com/ofertas/aire-acondicionado-portatil-enfriador-y-humidificador-compacto-5-en-1-2134860",
+  "https://www.chollometro.com/ofertas/lego-creator-3-en-1-simpaticos-animales-cachorro-jugueton-31382-336-piezas-descuento-con-cupon-en-ficha-2134859",
+  "https://www.chollometro.com/ofertas/yakuza-like-a-dragon-ps5-pccomponentescom-2134858",
+  "https://www.chollometro.com/ofertas/ventilador-de-mano-portatil-shark-chillpill-3-funciones-negro-pulsera-shark-de-regalo-2134857",
+  "https://www.chollometro.com/ofertas/muneca-asha-wish-mattel-2134856",
+  "https://www.chollometro.com/ofertas/funda-de-silicona-oficial-samsung-para-galaxy-s24-blanca-2134855",
+  "https://www.chollometro.com/ofertas/conjunto-de-sudadera-con-cremallera-joggers-kappa4football-nasteco-azul-oscuro-2134854",
+  "https://www.chollometro.com/ofertas/bizak-jelly-bands-cereza-pack-de-pulseras-perfumadas-para-disenar-y-personalizar-incluye-abalorios-y-charms-3d-aroma-frutal-y-color-rojo-2134853",
+  "https://www.chollometro.com/ofertas/camiseta-de-mujer-pepe-jeans-cayetana-2-colores-tallas-s-m-y-l-2134852",
+  "https://www.chollometro.com/ofertas/isse-cadenas-coche-nieve-homologacion-en-16662-1-y-alta-seguridad-t-70-cadenas-nieve-textiles-faciles-de-instalar-2134851",
+  "https://www.chollometro.com/ofertas/spc-dickens-light-2-pro-lector-de-ebooks-6-tactil-con-luz-y-8gb-azul-2134850",
+  "https://www.chollometro.com/ofertas/reebok-zapatillas-de-nobuk-club-c-mujer-2134849",
+  "https://www.chollometro.com/ofertas/kappa-chaqueta-acolchada-kappa4football-narsecot-azul-oscuro-2134848",
+  "https://www.chollometro.com/ofertas/freidora-de-aire-doble-ninja-95-l-6-funciones-azul-pack-con-accesorios-2134847",
+  "https://www.chollometro.com/ofertas/amazon-basics-juego-de-3-sartenes-de-acero-inoxidable-con-revestimiento-de-aluminio-aptas-para-horno-y-lavavajillas-de-20-24-y-30-cm-2134846",
+  "https://www.chollometro.com/ofertas/turquia-8d7n-circuito-en-grupo-turquia-al-completo-salidas-de-abril-a-julio-2027-2134844",
+  "https://www.chollometro.com/ofertas/gratis-en-valencia-museo-nacional-de-ceramica-palacio-del-marques-de-dos-aguas-hasta-el-15-de-febrero-2134839",
+  "https://www.hotukdeals.com/deals/toni-guy-damage-repair-shampoo-250ml-5076657",
+  "https://www.hotukdeals.com/deals/waitrose-chocolate-reductions-upto-75-5076655",
+  "https://www.hotukdeals.com/deals/christmas-chocolate-clearance-in-store-eg-white-chocolate-coins-62p-milk-coins-75p-5076654",
+  "https://www.hotukdeals.com/deals/galaxy-selection-box-234g-in-store-5076653",
+  "https://www.hotukdeals.com/deals/by-amazon-super-absorbent-kitchen-towel-3-ply-3-rolls-1-pack-of-3-80-sheets-per-roll-discount-at-checkout-via-amazon-haul-5076652",
+  "https://www.hotukdeals.com/deals/tresemme-hydra-molecular-moisture-boost-hair-serum-100ml-5076651",
+  "https://www.hotukdeals.com/deals/oppo-reno13-5g-12gb-ram-256gb-rom-5076650"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798530356.7967455,
-  "ebay": 1798531390.6800005
+  "geizhals": 1798532311.9905376,
+  "ebay": 1798532311.9905376
  },
  "ebay_seen": {
   "187110721591": 139.1,
