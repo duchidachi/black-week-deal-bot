@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lenovo-multi-port-150w-gan-2140w-65w-pd-32avspps-inkl-240w-kabel-zum-black-friday-preis-2903308",
-  "https://www.dealabs.com/bons-plans/casquette-puma-ess-cat-bb-bleu-marine-taille-unique-3494808",
-  "https://www.dealabs.com/bons-plans/moto-roadster-neuve-ktm-125-duke-2024-orange-3494807",
-  "https://www.dealabs.com/bons-plans/coffret-5-cd-de-mobb-deep-3494806",
-  "https://www.dealabs.com/bons-plans/wicked-partie-2-edition-limitee-fnac-steelbook-3494805",
-  "https://www.chollometro.com/ofertas/panasonic-er-gb62-h503-trimmer-3-en-1-para-barba-cabello-y-cuerpo-2134836",
-  "https://www.chollometro.com/ofertas/puma-zapatillas-cuero-smash-30-crafted-unisex-tallas-36-a-48-2134835",
-  "https://www.chollometro.com/ofertas/pop-funko-games-pokemon-jolteon-2134831",
-  "https://www.chollometro.com/ofertas/licencia-permanente-de-morphoice-polymorph-sintetizador-analogico-virtual-2134830",
-  "https://www.chollometro.com/ofertas/boss-mochila-negro-2134829",
   "https://www.chollometro.com/ofertas/gratis-una-botella-de-vino-manifesto-reserva-o-verdejo-con-compras-de-80-eur-en-lidl-plus-2134827",
   "https://www.chollometro.com/ofertas/licencia-completa-para-siempre-de-yulit-plugin-para-reducir-resonancias-en-voces-y-mezclas-2134825",
   "https://www.chollometro.com/ofertas/recopilacion-zapatillas-nike-air-jordan-hasta-50-en-jordan-1-low-mid-se-element-mvp-92-y-skyline-low-hombre-mujer-y-ninoa-2134824",
@@ -1558,7 +1548,17 @@
   "https://www.dealabs.com/bons-plans/ordinateur-portable-samsung-galaxy-book-6-14-intel-core-5-315-8-go-ram-lpddr5x-ssd-256-go-via-odr-3495163",
   "https://www.hotukdeals.com/deals/cadbury-dairy-milk-lotus-biscoff-chocolate-bar-95g-in-store-wolverhampton-5076994",
   "https://www.hotukdeals.com/deals/winter-beanie-hats-scarf-touchscreen-gloves-set-for-men-women-5076993",
-  "https://www.hotukdeals.com/deals/bluey-wooden-tumbling-tower-game-54-blocks-5076992"
+  "https://www.hotukdeals.com/deals/bluey-wooden-tumbling-tower-game-54-blocks-5076992",
+  "https://www.mydealz.de/deals/edifier-es60-bluetooth-lautsprecher-tragbar-34-w-rms-bluetooth-54-ip66-usb-c-schwarz-bei-joybuy-2903602",
+  "https://www.mydealz.de/deals/msi-roamii-be-lite-mrbe50-wi-fi-7-wlan-router-mesh-1er-pack-be3600-25-gbit-wan-bei-joybuy-2903600",
+  "https://www.mydealz.de/deals/teil-gzg-berief-bio-tofu-2-eur-cashback-ab-dem-08022027-2903599",
+  "https://www.mydealz.de/deals/oppo-find-x10-256gb-blue-2903598",
+  "https://www.mydealz.de/deals/oral-b-pro-precision-clean-brush-heads-12-pack-for-eur-2443-eur-300-shipping-at-galaxus-eur-204-each-2903597",
+  "https://www.mydealz.de/deals/bosch-massband-5m-tieflochmarker-bleistift-prime-2903596",
+  "https://www.dealabs.com/bons-plans/novilla-matelas-160x200-cm-3495167",
+  "https://www.dealabs.com/bons-plans/qui-est-ce-bluey-3495166",
+  "https://www.chollometro.com/ofertas/astro-a50-gen-5-estacion-de-carga-2135503",
+  "https://www.hotukdeals.com/deals/adidas-terrex-ax4r-hiking-shoes-5076995"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798561612.058293,
-  "ebay": 1798561612.058293
+  "ebay": 1798562538.2067125
  },
  "ebay_seen": {
   "187110721591": 139.1,
