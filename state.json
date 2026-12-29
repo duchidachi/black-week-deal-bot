@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T05:03:21+00:00"
+   "checked": "2026-12-29T05:36:48+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T05:02:31+00:00"
+   "checked": "2026-12-29T05:34:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T05:02:09+00:00"
+   "checked": "2026-12-29T05:35:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,35 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T05:03:01+00:00"
+   "checked": "2026-12-29T05:36:13+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T05:02:20+00:00"
+   "checked": "2026-12-29T05:35:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T05:03:44+00:00"
+   "checked": "2026-12-29T05:36:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T05:03:32+00:00"
+   "checked": "2026-12-29T05:35:56+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/google-pixel-11-pro-obsidiana-512gb-16gb-ram-634-oled-google-tensor-g6-4850-mah-11-pro-xl-de-512-a-959-2134027",
-  "https://www.chollometro.com/ofertas/easysmx-mando-inalambrico-pc-joysticks-y-gatillos-de-efecto-hall-rgb-24gbluetoothcable-turbo-doble-vibracion-pcsteamswitchandroidios-2134026",
-  "https://www.chollometro.com/ofertas/vaqueros-de-hombre-y-mujer-40-articulos-de-diesel-jack-jones-y-only-2134025",
-  "https://www.hotukdeals.com/deals/fingerprint-padlock-ps499-halfords-5076168",
   "https://www.hotukdeals.com/deals/argos-home-bradley-2-3-seater-recliner-sofa-charcoal-5076167",
   "https://www.hotukdeals.com/deals/urban-classics-mens-block-swim-shorts-5076164",
   "https://www.mydealz.de/deals/sirui-venus-e100-100mm-t29-16x-anamorphotisches-vollformat-kinoobjektiv-sony-e-mount-manueller-fokus-2903033",
@@ -1558,7 +1554,11 @@
   "https://www.mydealz.de/deals/schone-bescherung-dvd-553eur-blu-ray-849eur-chevy-chase-prime-2903278",
   "https://www.mydealz.de/deals/amazon-prime-ledvance-smart-wifi-led-stehleuchte-klein-schwarz-2x-25w-2x-480lm-regulierbares-weiss-und-farblicht-2903277",
   "https://www.mydealz.de/deals/expedia-shoop-nur-heute-bis-zu-10-cashback-fur-deine-nachste-urlaubsbuchung-2903276",
-  "https://www.preisjaeger.at/deals/interspar-waschmaschine-11-kg-samsung-ww5000d-ww1edg5b25aeeg-1400-umin-eek-a-ecobubble-dampfprogramm-374286"
+  "https://www.preisjaeger.at/deals/interspar-waschmaschine-11-kg-samsung-ww5000d-ww1edg5b25aeeg-1400-umin-eek-a-ecobubble-dampfprogramm-374286",
+  "https://www.mydealz.de/deals/watership-down-unten-am-fluss-blu-ray-prime-2903280",
+  "https://www.mydealz.de/deals/mango-40fach-payback-punkte-auf-den-online-einkauf-20-rabatt-kombinierbar-mit-aktuellem-bis-50-sale-personalisiert-2903279",
+  "https://www.hotukdeals.com/deals/bicentennial-man-hd-to-buy-prime-video-5076576",
+  "https://www.hotukdeals.com/deals/bicentennial-man-hd-to-buy-5076575"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798520516.464604,
-  "ebay": 1798521546.5983381
+  "geizhals": 1798522469.2854085,
+  "ebay": 1798522469.2854085
  },
  "ebay_seen": {
   "187110721591": 139.1,
