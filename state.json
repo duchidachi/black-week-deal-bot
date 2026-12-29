@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T12:10:05+00:00"
+   "checked": "2026-12-29T12:41:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T12:09:31+00:00"
+   "checked": "2026-12-29T12:43:54+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T12:10:34+00:00"
+   "checked": "2026-12-29T12:43:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T12:10:54+00:00"
+   "checked": "2026-12-29T12:42:47+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T12:09:00+00:00"
+   "checked": "2026-12-29T12:43:22+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T12:10:23+00:00"
+   "checked": "2026-12-29T12:43:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T12:09:16+00:00"
+   "checked": "2026-12-29T12:42:28+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/kurt-geiger-london-sporty-runner-sneakers-ps3375-with-code-bf25-was-ps229-at-shoeaholics-5076431",
-  "https://www.hotukdeals.com/deals/parkside-bench-vice-100mm-jaws-5076430",
-  "https://www.hotukdeals.com/deals/kg-kurt-geiger-stella-boot-black-ps1875-with-code-bf25-was-ps149-at-shoeaholics-5076429",
-  "https://www.preisjaeger.at/deals/muller-billa-weihnachtsware-50-375004",
-  "https://www.dealabs.com/bons-plans/module-de-jeu-video-pour-flipper-zero-rp2040-carte-de-developpement-avec-sortie-video-et-detecteur-de-mouvement-6-axes-3494677",
-  "https://www.hotukdeals.com/deals/it-takes-two-ps4-5076434",
-  "https://www.hotukdeals.com/deals/diesel-mens-s-athos-slip-on-trainers-black-ps60-was-ps200-at-studio-uk-6-8-5076433",
-  "https://www.mydealz.de/deals/signal-zahnpasta-kids-0-6-jahre-75-ml-milde-kinderzahnpasta-speziell-fur-milchzahne-entwickelt-prime-2896871",
-  "https://www.mydealz.de/deals/lg-oled48b6elc-48-zoll-4k-oled-tv-2026-mit-120-hz-vrr-und-dolby-vision-fur-728-eur-inkl-versand-2903224",
-  "https://www.dealabs.com/bons-plans/steelrising-pc-cle-steam-edition-standard-3494679",
   "https://www.dealabs.com/bons-plans/capcom-fighting-collection-sur-xbox-one-series-xs-dematerialise-3494678",
   "https://www.hotukdeals.com/deals/lego-icons-cherry-blossoms-40725-ps779-was-ps1299-at-lego-5076437",
   "https://www.hotukdeals.com/deals/oris-aquis-5076436",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/renfield-dvd-nicolas-cage-2135214",
   "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-53-descuentos-del-86-al-37-como-nuevo-y-muy-bueno-2135213",
   "https://nl.pepper.com/aanbiedingen/babybeddengoed-bij-ikea-voor-eur599-434084",
-  "https://www.hotukdeals.com/deals/tissot-seastar-1000-powermatic-80-40mm-green-dial-5076838"
+  "https://www.hotukdeals.com/deals/tissot-seastar-1000-powermatic-80-40mm-green-dial-5076838",
+  "https://www.mydealz.de/deals/peugeot-traveller-22-active-l2-179-ps-automatik-8-sitzer-auch-als-allure-oder-l3-erhaltlich-auch-elektro-dt-neuwagen-kurz-2903467",
+  "https://www.mydealz.de/deals/jacobs-icepresso-eiskaffee-to-go-12x-250-ml-dosen-latte-classic-prime-2903469",
+  "https://www.mydealz.de/deals/endress-ese-206-hs-gt-benzin-stromerzeuger-25-kva-22-kw-honda-motor-stahl-grosstank-reversierstarter-ip23-41-kg-2903468",
+  "https://www.mydealz.de/deals/the-forest-watches-jetzt-dauerhaft-kostenlos-auf-steam-kurzes-psychologischer-horror-game-2903466",
+  "https://www.preisjaeger.at/deals/nintendo-eshop-100-eur-guthaben-fur-knapp-80-eur-375026",
+  "https://www.dealabs.com/bons-plans/visseuse-hychika-sans-fil-6-nm-2000mah-36v-avec-20-accessoires-lampe-led-3495035",
+  "https://www.dealabs.com/bons-plans/apple-airpods-pro-2-3495031",
+  "https://www.dealabs.com/bons-plans/elgato-wave-3-mk-2-3495036",
+  "https://nl.pepper.com/aanbiedingen/ikea-olserod-tafeltje-eur2499-ipv-eur3499-434086",
+  "https://www.hotukdeals.com/deals/ninja-thirsti-700ml-water-bottle-with-leak-proof-lid-white-5076839"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798546124.9312415,
-  "ebay": 1798547177.9648824
+  "geizhals": 1798548101.6183612,
+  "ebay": 1798548101.6183612
  },
  "ebay_seen": {
   "187110721591": 139.1,
