@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/cafetera-de-capsulas-krups-dolce-gusto-piccolo-xs-15-bares-08-l-taupe-2134039",
-  "https://www.chollometro.com/ofertas/feandrea-parque-plegable-de-acero-para-perros-interiorexterior-8-paneles-negro-ahumado-80-cm-2134036",
   "https://www.chollometro.com/ofertas/joma-chandal-academy-iv-chandal-ninos-disponible-en-negro-naranja-y-amarillo-2134035",
   "https://www.chollometro.com/ofertas/solagua-arbol-de-navidad-artificial-verde-extra-relleno-csoporte-metalico-2134034",
   "https://nl.pepper.com/aanbiedingen/ugg-wintersale-tot-60-korting-op-laarzen-pantoffels-en-klompen-433309",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/shaun-of-the-dead-4k-dolby-vision-atmos-extras-to-buy-5076580",
   "https://www.hotukdeals.com/deals/uncle-buck-hd-to-buy-prime-video-5076579",
   "https://www.hotukdeals.com/deals/uncle-buck-hd-to-buy-5076577",
-  "https://www.preisjaeger.at/deals/lg-oled-evo-ai-g6-oled65g69ls-smart-tv-zum-neuen-tiefstpreis-375010"
+  "https://www.preisjaeger.at/deals/lg-oled-evo-ai-g6-oled65g69ls-smart-tv-zum-neuen-tiefstpreis-375010",
+  "https://www.mydealz.de/deals/braveheart-4k-ultra-hd-blu-ray-2d-at-amazon-prime-2903283",
+  "https://www.hotukdeals.com/deals/pcsteam-deck-disco-elysium-the-final-cut-control-ultimate-edition-bundle-pegi-1816-5076581"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798522469.2854085,
-  "ebay": 1798522469.2854085
+  "ebay": 1798523529.5968466
  },
  "ebay_seen": {
   "187110721591": 139.1,
