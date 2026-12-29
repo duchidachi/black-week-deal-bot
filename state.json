@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/mattel-disney-prinses-ariel-434058",
-  "https://www.hotukdeals.com/deals/tomy-build-a-buddy-bluey-motorized-car-with-drill-5076702",
-  "https://www.hotukdeals.com/deals/om-system-mzuiko-17mm-f18-ii-wide-angle-lens-5076701",
-  "https://www.hotukdeals.com/deals/the-best-frozen-cauliflower-cheese-400g-morrisons-walsall-possibly-national-5076700",
-  "https://www.mydealz.de/deals/zillertal-2-nachte-4-neuhaus-zillertal-resort-mayrhofen-doppelzimmer-mit-halbpension-spa-53580-eur-fur-2-inkl-ortstaxe-april-2903059",
-  "https://www.mydealz.de/deals/hp-omnibook-5-laptop-14-2k-oled-intel-core-5-8gb-ram-256gb-ssd-2903357",
-  "https://www.mydealz.de/deals/nintendo-eshop-death-squared-fur-nintendo-switch-metacritic-78-77-nor-131eur-zaf-133eur-demo-verfugbar-2903356",
-  "https://www.mydealz.de/deals/asphaltgold-new-balance-204l-ribbon-pack-u204l6a6-reflectiontruffle-salt-fur-4895eur-inkl-versand-44eur-mit-santa20-2903355",
-  "https://www.preisjaeger.at/deals/nitecore-srt6i-taschenlampe-mit-2100-lm-375030",
-  "https://www.dealabs.com/bons-plans/parfums-divain-a-1199-3494870",
-  "https://www.dealabs.com/bons-plans/pantalon-double-chaud-uniqlo-marron-tailles-du-xs-au-3xl-3486164",
-  "https://www.chollometro.com/ofertas/pijama-largo-camisero-rayas-contraste-100-algodon-todas-las-tallas-2134964",
-  "https://www.chollometro.com/ofertas/lavadora-haier-x5-de-8-kg-1400-rpm-motor-inverter-2134963",
-  "https://nl.pepper.com/aanbiedingen/alptall-springmuis-knuffel-9-cm-lijkt-op-de-woestijnmuis-uit-dune-at-ikea-434061",
   "https://www.mydealz.de/deals/jetech-schutzfolie-fur-iphone-18-pro17-pro-3-stuck-2903359",
   "https://www.mydealz.de/deals/ryanair-janfeb-2027-memmingen-fmm-london-stansted-stn-hin-zuruck-ab-3262eur-basic-2903358",
   "https://www.mydealz.de/deals/dreame-mega-pro-drb400wmbceu-kuhl-gefrierkombination-409l-total-no-frost-inverter-39-db-energieklasse-c-185-cm-edelstahl-2884094",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/alfombra-de-bano-antideslizante-alfombrilla-de-bano-40-x-60-cmsuper-grueso-y-absorbente-con-espuma-viscoelastica-varios-colores-2135642",
   "https://www.chollometro.com/ofertas/bolso-cartera-valentino-2135643",
   "https://www.hotukdeals.com/deals/new-english-teas-song-thrush-tea-tin-with-240-breakfast-tea-bags-5077045",
-  "https://www.hotukdeals.com/deals/msc-preziosa-7-night-northern-european-cruise-5-feb-27-two-sharing-5077037"
+  "https://www.hotukdeals.com/deals/msc-preziosa-7-night-northern-european-cruise-5-feb-27-two-sharing-5077037",
+  "https://www.mydealz.de/deals/messe-asia-pacific-sourcing-koln-kostenlose-tickets-2903650",
+  "https://www.dealabs.com/bons-plans/asmodee-times-up-express-jeu-de-societe-vacances-3495235",
+  "https://www.dealabs.com/bons-plans/mouton-mouton-jeu-de-societe-dambiance-drole-et-rapide-des-12-ans-3495233",
+  "https://www.dealabs.com/bons-plans/piles-rechargeables-gp-aaa-950mah-4-pieces-3495232",
+  "https://www.chollometro.com/ofertas/dublin-entre-castillos-y-pubs-2-noches-vueloshotel-3-o-apartahotel-4-a-elegir-con-desayuno-en-pleno-centrofree-tour-irlanda-feb-2135656",
+  "https://www.chollometro.com/ofertas/fila-superbubble-zapatillasmujer-imagenes-y-videos-de-productos-oferta-en-casi-todas-sus-tallas-2135654",
+  "https://www.chollometro.com/ofertas/funko-pop-movies-harry-potter-severus-snape-with-patronus-merchandising-oficial-figura-de-vinilo-coleccionable-para-decoracion-2135655",
+  "https://www.chollometro.com/ofertas/pack-8-cabezales-oral-b-io-kids-marvel-spider-man-en-amazon-con-reembolso-la-cuponera-2135653",
+  "https://www.chollometro.com/ofertas/razer-quick-charging-stand-cosmic-red-base-de-carga-rapida-para-mando-inalambrico-de-ps5-2135652",
+  "https://nl.pepper.com/aanbiedingen/maxi-cosi-iora-2-beige-cosleeper-434125",
+  "https://nl.pepper.com/aanbiedingen/hema-thee-adventskalender-434118",
+  "https://www.hotukdeals.com/deals/containers-stackable-glass-food-storage-containers-set-with-airtight-lids-bpa-free-for-microwave-oven-freezer-and-dishwasher-5077048",
+  "https://www.hotukdeals.com/deals/snickers-peanut-caramel-nougat-milk-chocolate-bars-multipack-snack-8-pack-325g-x8-ps234-with-ss-5077047",
+  "https://www.hotukdeals.com/deals/cmp-mens-man-pant-rain-5077046"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798567166.9363315,
-  "ebay": 1798568109.1439166
+  "geizhals": 1798569034.5031545,
+  "ebay": 1798569034.5031545
  },
  "ebay_seen": {
   "187110721591": 139.1,
