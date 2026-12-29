@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-29T08:53:47+00:00"
+   "checked": "2026-12-29T09:26:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-29T08:52:03+00:00"
+   "checked": "2026-12-29T09:25:01+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-29T08:52:15+00:00"
+   "checked": "2026-12-29T09:26:11+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,41 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 351.62,
-   "checked": "2026-12-29T08:53:31+00:00"
+   "checked": "2026-12-29T09:25:35+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-29T08:53:04+00:00"
+   "checked": "2026-12-29T09:25:21+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-29T08:52:27+00:00"
+   "checked": "2026-12-29T09:25:55+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-29T08:52:44+00:00"
+   "checked": "2026-12-29T09:26:43+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/flexispot-sillon-relax-electrico-reclinable-sillon-reclinable-105-155-varios-colores-2134312",
-  "https://www.chollometro.com/ofertas/juego-de-construccion-droide-astromecanico-bb-8-lego-star-wars-75452-2134309",
-  "https://www.chollometro.com/ofertas/pop-funko-games-mortal-kombat-11-scorpion-2134310",
-  "https://nl.pepper.com/aanbiedingen/crua-49-inch-curved-ultrawide-monitor-5120x1440-165-hz-va-at-joybuy-433979",
-  "https://nl.pepper.com/aanbiedingen/makita-ga038gz04-xgt-accu-haakse-slijper-230-mm-voor-eur21208-bij-hornbach-via-laagsteprijsgarantie-gratis-20-ah-accu-434017",
-  "https://www.hotukdeals.com/deals/oxford-castle-prison-adult-pass-5076283",
-  "https://www.hotukdeals.com/deals/toffifee-white-chocolate-125g-clubcard-price-5076282",
-  "https://www.mydealz.de/deals/mepal-lernloffel-mio-turkis-2903131",
-  "https://www.mydealz.de/deals/epson-ecotank-et-2955-tintentankdrucker-scanner-kopieren-wlan-prime-2903129",
-  "https://www.preisjaeger.at/deals/stanley-iceflow-flip-straw-20-isolierflasche-710ml-violet-blossom-374994",
   "https://www.preisjaeger.at/deals/tcl-75p6k-2025-75-zoll-4k-hdr-google-tv-bei-mediamarkt-als-knaller-angebot-374993",
   "https://www.dealabs.com/bons-plans/the-room-3494546",
   "https://www.chollometro.com/ofertas/raqueta-de-tenis-babolat-pure-strike-98-18x20-305-g-sin-encordar-puno-2-2134322",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/mattel-disney-prinses-ariel-434058",
   "https://www.hotukdeals.com/deals/tomy-build-a-buddy-bluey-motorized-car-with-drill-5076702",
   "https://www.hotukdeals.com/deals/om-system-mzuiko-17mm-f18-ii-wide-angle-lens-5076701",
-  "https://www.hotukdeals.com/deals/the-best-frozen-cauliflower-cheese-400g-morrisons-walsall-possibly-national-5076700"
+  "https://www.hotukdeals.com/deals/the-best-frozen-cauliflower-cheese-400g-morrisons-walsall-possibly-national-5076700",
+  "https://www.mydealz.de/deals/zillertal-2-nachte-4-neuhaus-zillertal-resort-mayrhofen-doppelzimmer-mit-halbpension-spa-53580-eur-fur-2-inkl-ortstaxe-april-2903059",
+  "https://www.mydealz.de/deals/hp-omnibook-5-laptop-14-2k-oled-intel-core-5-8gb-ram-256gb-ssd-2903357",
+  "https://www.mydealz.de/deals/nintendo-eshop-death-squared-fur-nintendo-switch-metacritic-78-77-nor-131eur-zaf-133eur-demo-verfugbar-2903356",
+  "https://www.mydealz.de/deals/asphaltgold-new-balance-204l-ribbon-pack-u204l6a6-reflectiontruffle-salt-fur-4895eur-inkl-versand-44eur-mit-santa20-2903355",
+  "https://www.preisjaeger.at/deals/nitecore-srt6i-taschenlampe-mit-2100-lm-375030",
+  "https://www.dealabs.com/bons-plans/parfums-divain-a-1199-3494870",
+  "https://www.dealabs.com/bons-plans/pantalon-double-chaud-uniqlo-marron-tailles-du-xs-au-3xl-3486164",
+  "https://www.chollometro.com/ofertas/pijama-largo-camisero-rayas-contraste-100-algodon-todas-las-tallas-2134964",
+  "https://www.chollometro.com/ofertas/lavadora-haier-x5-de-8-kg-1400-rpm-motor-inverter-2134963",
+  "https://nl.pepper.com/aanbiedingen/alptall-springmuis-knuffel-9-cm-lijkt-op-de-woestijnmuis-uit-dune-at-ikea-434061"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798534303.277639,
-  "ebay": 1798535349.906221
+  "geizhals": 1798536273.300657,
+  "ebay": 1798536273.300657
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2259,7 +2259,8 @@
   "https://www.mydealz.de/deals/gartenhaus-sale-zb-gartenhaus-como-400-x-300-cm-fur-1199eur-gartenhaus-verona-400-x-400-cm-1399eur-uvm-2898619",
   "https://www.mydealz.de/deals/humble-choice-dezember-26-doom-the-dark-ages-echo-point-nova-und-mehr-2887149",
   "https://www.mydealz.de/deals/hofats-spin-air-900-tischfeuer-emaille-grunrot-6999-eur-spin-air-1200-in-drei-farben-8999-eur-veepee-2854667",
-  "https://www.mydealz.de/deals/woom-bis-zu-20-sale-auf-alle-modelle-farben-zb-woom-go-1-go4-explore-4-6-3kg-ab-15-jahre-2895794"
+  "https://www.mydealz.de/deals/woom-bis-zu-20-sale-auf-alle-modelle-farben-zb-woom-go-1-go4-explore-4-6-3kg-ab-15-jahre-2895794",
+  "https://www.mydealz.de/deals/marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316"
  ],
  "geizhals": {}
 }
