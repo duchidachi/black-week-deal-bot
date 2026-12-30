@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/carmencita-sazonador-barbacoa-sin-gluten-molinillo-regulable-58-g-2135367",
   "https://www.chollometro.com/ofertas/monitor-gaming-asus-tuf-gaming-vg279q5a-27-full-hd-fast-ips-200hz-03ms-g-sync-freesync-hdr10-2135366",
   "https://www.chollometro.com/ofertas/bomann-ks-7251-frigorifico-blanco-de-109-litros-2135365",
   "https://www.chollometro.com/ofertas/estuche-boss-bottled-edt-200-ml-desodorante-en-barra-75-ml-2135364",
@@ -1558,7 +1557,8 @@
   "https://www.mydealz.de/deals/vileda-universal-waschestander-18-m-trockenlange-fur-1999-eur-lidl-filiale-und-online-2903794",
   "https://www.hotukdeals.com/deals/28-days-later-4k-blu-ray-steelbook-5077302",
   "https://www.mydealz.de/deals/action-greenchef-bratpfannen-mit-keramikbeschichtung-20-cm-fur-667-eur-24-cm-fur-777-eur-und-28-cm-fur-997-eur-2903796",
-  "https://www.dealabs.com/bons-plans/combinaison-de-velo-route-van-rysel-rcr-r-decathlon-cma-cgm-replica-ete-3495444"
+  "https://www.dealabs.com/bons-plans/combinaison-de-velo-route-van-rysel-rcr-r-decathlon-cma-cgm-replica-ete-3495444",
+  "https://www.mydealz.de/deals/madonna-confessions-ii-premium-edition-bonus-tracks-cd-2903797"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798603556.9830267,
-  "ebay": 1798604482.7839687
+  "geizhals": 1798605403.0535069,
+  "ebay": 1798605403.0535069
  },
  "ebay_seen": {
   "187110721591": 139.1,
