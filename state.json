@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/gatineau-collagen-expert-hydra-essence-250ml-supersize-at-tk-maxx-5077016",
-  "https://www.mydealz.de/deals/lego-pokemon-bisaflor-glurak-und-turtok-72153-erstmalig-unter-50000-euro-amazon-2902592",
-  "https://www.mydealz.de/deals/telekom-netz-xiaomi-redmi-note-17-pro-max-256gb-80eur-cashback-freenet-allnetsms-flat-15gb-5g-fur-1499eurmonat-89eur-2903631",
-  "https://www.mydealz.de/deals/action-umzugskarton-in-der-50-liter-variante-48-x-34-x-33-cm-ab-6-januar-im-markt-2903630",
-  "https://www.preisjaeger.at/deals/hofer-5-eur-rabatt-ab-50-eur-einkaufswert-vom-2912-bis-09012027-375032",
-  "https://www.dealabs.com/bons-plans/coffret-mascara-yves-saint-laurent-3495203",
-  "https://www.dealabs.com/bons-plans/baskets-basses-timberland-emerson-street-dark-blue-tailles-36-a-42-3495202",
-  "https://www.dealabs.com/bons-plans/gnoce-bague-de-promesse-taille-eclat-rose-alliage-argent-plaque-platine-3495201",
-  "https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-gt-runner-2-bleu-orange-ou-noir-3495200",
-  "https://www.dealabs.com/bons-plans/coffret-mascara-mini-rouge-a-levres-3495198",
-  "https://www.dealabs.com/bons-plans/kirby-air-riders-nintendo-switch-2-frontaliers-belgique-3495197",
   "https://www.chollometro.com/ofertas/pack-12x500-ml-enjoy-limonada-san-benedetto-refresco-limon-sin-gas-bajo-en-calorias-2135598",
   "https://www.chollometro.com/ofertas/2-latas-con-galletas-whittard-chelsea-1886-disponibles-en-3-sabores-diferentes-en-supermercado-y-online-2135597",
   "https://www.chollometro.com/ofertas/chaqueta-cortavientos-de-ciclismo-scott-rc-weather-ultralight-wb-para-hombre-tallas-s-a-xxl-2135596",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/asics-novablast-6-2136238",
   "https://www.hotukdeals.com/deals/copenhagen-large-candle-up-to-75-hours-burn-time-5077403",
   "https://www.hotukdeals.com/deals/magnetic-power-bank-with-built-in-cables-10000mah-portable-charger-5077402",
-  "https://www.hotukdeals.com/deals/longines-spirit-zulu-dark-grey-dial-titanium-bracelet-watch-5077401"
+  "https://www.hotukdeals.com/deals/longines-spirit-zulu-dark-grey-dial-titanium-bracelet-watch-5077401",
+  "https://www.mydealz.de/deals/trippernl-museum-stars-of-the-galaxy-star-wars-in-monchengladbach-einzelticket-12-eur-oder-familienticket-3450-eur-2903868",
+  "https://www.mydealz.de/deals/insta360-ace-pro-action-kamera-leica-summarit-objektiv-113-sensor-ki-rauschunterdruckung-4k120fps-24-klappbildschirm-2886054",
+  "https://www.mydealz.de/deals/adidas-top-sala-competition-2-in-hallenfussballschuhe-jh6294-gr-40-46-fur-3098-eur-inkl-versand-mandm-2903867",
+  "https://www.preisjaeger.at/deals/tipp3-darts-wm-eur-5-freebet-mindestens-eur-5-mit-mindestens-150-setzen-375062",
+  "https://www.dealabs.com/bons-plans/schneider-job-150-lot-de-8-surligneurs-3495508",
+  "https://www.dealabs.com/bons-plans/alan-wake-remastered-sur-xbox-one-et-xbox-series-xs-dematerialise-3495507",
+  "https://www.hotukdeals.com/deals/morrisons-the-best-roasting-potatoes-morrisons-walsall-dated-jan-3rd-5077407",
+  "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-ps4-used-very-good-sold-by-musicmagpie-shop-5077406",
+  "https://www.hotukdeals.com/deals/benma-c210-is-usb-c-soldering-tweezers-80-450c-digital-display-5077399",
+  "https://www.hotukdeals.com/deals/acer-12-in-1-usb-c-docking-station-dual-hdmi-displayport-gigabit-ethernet-ps4999-delivered-at-acer-5077405",
+  "https://www.hotukdeals.com/deals/883-police-winter-sale-up-to-50-off-including-t-shirts-coats-jumpers-5077404"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798618376.3140342,
-  "ebay": 1798618376.3140342
+  "ebay": 1798619428.544318
  },
  "ebay_seen": {
   "187110721591": 139.1,
