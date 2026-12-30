@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-30T09:53:19+00:00"
+   "checked": "2026-12-30T10:25:51+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-30T09:53:04+00:00"
+   "checked": "2026-12-30T10:26:58+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-30T09:52:49+00:00"
+   "checked": "2026-12-30T10:25:02+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-30T09:53:52+00:00"
+   "checked": "2026-12-30T10:26:25+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-30T09:52:13+00:00"
+   "checked": "2026-12-30T10:25:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-30T09:53:38+00:00"
+   "checked": "2026-12-30T10:26:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-30T09:52:29+00:00"
+   "checked": "2026-12-30T10:25:14+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ferienhaus-in-ringkobing-danemark-fur-bis-zu-6-personen-fur-nur-15eur-pro-person-die-nacht-2903703",
-  "https://www.mydealz.de/deals/frank-millers-sin-city-volume-1-the-hard-goodbye-fourth-edition-graphic-novel-digital-2903702",
-  "https://www.preisjaeger.at/deals/adidas-herren-terrex-anylander-mid-hiking-shoes-wanderschuhe-375050",
-  "https://www.dealabs.com/bons-plans/chaussures-de-running-femme-decathlon-jogflow-1001-noir-3495309",
-  "https://www.dealabs.com/bons-plans/blouson-matelasse-3a-13a-3-coloris-3495306",
-  "https://www.dealabs.com/bons-plans/paire-de-gants-de-boxe-outshock-training-pour-adulte-du-8-au-14-oz-3495308",
-  "https://www.chollometro.com/ofertas/agenda-2027-semana-vista-familiar-18x25-cm-6-columnas-para-miembros-2135789",
-  "https://www.chollometro.com/ofertas/mr-wonderful-agenda-escolar-2026-2027-semanal-extragrande-con-pegatinas-y-extras-septiembre-2026-a-agosto-2027-2135788",
-  "https://www.chollometro.com/ofertas/duehome-silla-de-escritorio-candy-tapizada-ergonomica-altura-regulable-2135787",
-  "https://www.chollometro.com/ofertas/hammerite-esmalte-directo-sobre-hierro-y-oxido-liso-brillante-color-gris-plata-250-ml-2135786",
-  "https://www.chollometro.com/ofertas/invicta-speedway-reloj-de-cuarzo-para-hombre-acero-inoxidable-39-mm-2135785",
-  "https://www.chollometro.com/ofertas/huawei-freeclip-2-2135779",
-  "https://nl.pepper.com/aanbiedingen/knipex-bix-buissnijder-voor-kunststof-buizen-amazon-434135",
-  "https://www.hotukdeals.com/deals/the-ordinary-the-balance-set-with-50ml-cleanser-salicylic-acid-2-masque-50ml-niacinamide-10-zinc-1-30ml-moisturizing-factors-30ml-5077116",
   "https://www.hotukdeals.com/deals/canine-steam-pc-5077115",
   "https://www.mydealz.de/deals/wiha-softfinish-torx-schraubendreherset-7-tlg-362k7-2903705",
   "https://www.dealabs.com/bons-plans/casque-arceau-circum-aural-sans-fil-bluetooth-jbl-live-775nc-avec-reduction-du-bruit-adaptative-noir-3495311",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/olaplex-iconic-stylers-pro-set-100ml-no6-bond-smoother-30ml-bonding-oil-5077518",
   "https://www.hotukdeals.com/deals/applied-nutrition-beef-xp-clear-beef-protein-isolate-strawberry-raspberry-5077517",
   "https://www.hotukdeals.com/deals/breitling-endurance-pro-38mm-unisex-watch-white-rubber-mpn-x83310a71b1s1-5077516",
-  "https://www.hotukdeals.com/deals/transformers-studio-series-revenge-of-the-fallen-action-figure-3-pack-5077515"
+  "https://www.hotukdeals.com/deals/transformers-studio-series-revenge-of-the-fallen-action-figure-3-pack-5077515",
+  "https://www.mydealz.de/deals/ebook-matt-dinniman-carls-doomsday-scenario-deutsch-band-2-der-reihe-2903940",
+  "https://www.preisjaeger.at/deals/ninja-sl400eu-double-stack-xl-2-ebenen-heissluftfritteuse-95-l-374966",
+  "https://www.dealabs.com/bons-plans/bambu-lab-p2s-combo-reconditionnee-officielle-ams-2-pro-3495633",
+  "https://www.dealabs.com/bons-plans/tapis-deveil-lapinou-maika-80-x-80-cm-des-la-naissance-3495631",
+  "https://www.dealabs.com/bons-plans/booster-disney-lorcana-chapitre-12-via-retrait-dans-une-selection-de-magasins-3495630",
+  "https://www.dealabs.com/bons-plans/sejour-4j3n-pour-2-personnes-a-istanbul-turquie-en-hotel-5-radisson-hotel-istanbul-merter-du-21-au-24-janvier-3495629",
+  "https://www.dealabs.com/bons-plans/3-chemises-charlestyrwhitt-pour-99eur-3495628",
+  "https://www.dealabs.com/bons-plans/multicuiseur-rapide-cuit-vapeur-four-et-air-fryer-ninja-combi-12-en-1-3495622",
+  "https://www.chollometro.com/ofertas/comoda-sin-tiradores-de-6-cajones-1203975-cm-negro-y-roble-2136426",
+  "https://www.chollometro.com/ofertas/davidoff-cool-water-eau-de-toilette-200-ml-2136425",
+  "https://www.chollometro.com/ofertas/cronos-the-new-dawn-ps5-2136423",
+  "https://www.hotukdeals.com/deals/4-x-by-amazon-crunchy-100-peanut-butter-340g-ss-ps350-prime-members-5077521",
+  "https://www.hotukdeals.com/deals/lonsdale-mens-trainers-2-pairs-for-ps25-with-code-5077520",
+  "https://www.hotukdeals.com/deals/birra-morretti-12x330ml-bottles-morrisons-5077519"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798624297.5588923,
-  "ebay": 1798625356.8008022
+  "geizhals": 1798626283.0090387,
+  "ebay": 1798626283.0090387
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2276,7 +2276,8 @@
   "https://www.mydealz.de/deals/pepsi-lipton-7up-zero-gratis-testen-2903827",
   "https://www.mydealz.de/deals/robocop-rogue-city-unfinished-business-1541eur-disc-playstation-5-ps5-physisch-otto-up-2874241",
   "https://www.mydealz.de/deals/80-jahre-costa-141-tage-weltreise-kreuzfahrt-abbis-rom-inkl-getrankepaket-30-landausflugen-20000-extra-cclub-punkten-ab-19889eur-pp-2896198",
-  "https://www.mydealz.de/deals/joybuy-dji-osmo-mobile-8-smartphone-gimbal-inkl-multifunktionsmodul-magnetischer-handyhalterung-und-zubehor-black-friday-deal-2876541"
+  "https://www.mydealz.de/deals/joybuy-dji-osmo-mobile-8-smartphone-gimbal-inkl-multifunktionsmodul-magnetischer-handyhalterung-und-zubehor-black-friday-deal-2876541",
+  "https://www.mydealz.de/deals/bpb-das-grundgesetz-uber-die-grundrechte-uber-den-staat-grundrechte-und-staat-in-einfacher-sprache-erklart-gratis-ins-haus-2795526"
  ],
  "geizhals": {}
 }
