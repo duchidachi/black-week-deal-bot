@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/minimo-historico-teclado-mecanico-gaming-alienware-aw410k-cherry-mx-rgb-2136468",
-  "https://www.chollometro.com/ofertas/samsung-galaxy-buds4-blancos-2136467",
-  "https://www.hotukdeals.com/deals/ninja-luxe-cafe-premier-plus-series-espresso-machine-with-carafe-5077562",
-  "https://www.hotukdeals.com/deals/faith-in-nature-lavender-geranium-conditioner-5l-normal-hair-5077561",
-  "https://www.hotukdeals.com/deals/strata-curve-4-x-10l-plastic-storage-boxes-with-lid-clear-5077560",
-  "https://www.hotukdeals.com/deals/ninja-foodi-staysharp-6-piece-knife-block-with-integrated-sharpener-with-code-5077559",
-  "https://www.hotukdeals.com/deals/honda-dio-50-af27-af28-zx34-af34-af35-120km-odometer-meters-total-instrument-assembly-5077558",
-  "https://www.hotukdeals.com/deals/amd-ryzen-5-9600x-cpu-6-cores-12-threads-am5-cpu-tray-no-fan-wcode-possible-ps8-off-wpp-at-camhtoo-ltd-store-uk-stock-5077557",
-  "https://www.mydealz.de/deals/mckinley-hunu-ii-herren-funktionsshirt-gr-s-xxl-dry-plus-schnelltrocknend-fur-599-eur-zzgl-versand-picksport-2903970",
-  "https://www.mydealz.de/deals/ninja-flexdrawer-heissluftfritteuse-66-l-modell-af550eu-2903969",
-  "https://www.preisjaeger.at/deals/apple-13-ipad-air-gen-8-modell-2026-mit-m4-liquid-retina-display-512-gb-375073",
-  "https://www.dealabs.com/bons-plans/montre-connectee-honor-watch-x5i-ecran-amoled-197-8-mo-128-mo-autonomie-21j-vendeur-tiers-3495679",
   "https://www.dealabs.com/bons-plans/sorbetiere-moulinex-dolci-mj602af0-machine-a-glaces-3495677",
   "https://www.dealabs.com/bons-plans/machine-a-capsules-bialetti-gioia-rouge-32-capsules-offertes-3495676",
   "https://www.dealabs.com/bons-plans/cd-the-offspring-conspiracy-of-one-3495666",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/cooke-lewis-fs45dishuk-freestanding-slimline-dishwasher-white-5077980",
   "https://www.hotukdeals.com/deals/leeds-united-goalie-socks-half-price-5077979",
   "https://www.hotukdeals.com/deals/grand-seiko-5077978",
-  "https://www.hotukdeals.com/deals/habitat-otto-6-drawer-chest-white-5077977"
+  "https://www.hotukdeals.com/deals/habitat-otto-6-drawer-chest-white-5077977",
+  "https://www.mydealz.de/deals/gradient-ultra-watch-face-wearos-watchfacegoogle-play-store-2904251",
+  "https://www.mydealz.de/deals/lokal-stuhr-brinkum-marktkauf-apple-iphone-air-256-gb-fur-699-eur-iphone-16-128-gb-fur-499-eur-2904250",
+  "https://www.dealabs.com/bons-plans/logitech-mx-master-4-3496000",
+  "https://www.dealabs.com/bons-plans/machine-a-cafe-a-grains-krups-essential-ea2004e0-buse-vapeur-15-bars-en-magasin-3495999",
+  "https://www.dealabs.com/bons-plans/ugreen-station-daccueil-11-en-1-pour-mac-avec-boitier-ssd-nvme-3495997",
+  "https://www.dealabs.com/bons-plans/via-app-pull-col-roule-100-coton-lacoste-tailles-xs-a-xxl-3479112",
+  "https://www.dealabs.com/bons-plans/manette-sony-dualsense-ps5-3495996",
+  "https://www.dealabs.com/bons-plans/puma-caven-iii-3482085",
+  "https://www.hotukdeals.com/deals/leeds-united-goalie-socks-orange-half-price-all-sizes-5077985",
+  "https://www.hotukdeals.com/deals/clairefontaine-96052c-glued-pad-pastelmat-n7-12-sheets-special-card-for-dry-pastels-18x24-cm-360g-4-assorted-colors-5077983",
+  "https://www.hotukdeals.com/deals/garmin-fenix-8-signet-exclusive-colour-slate-grey-black-band-47mm-smartwatch-5077982",
+  "https://www.hotukdeals.com/deals/tp-link-archer-nx600-5g-router-with-sim-slot-ax3600-wifi6-dual-band-router-5077981"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798659686.3374555,
-  "ebay": 1798659686.3374555
+  "ebay": 1798660607.838649
  },
  "ebay_seen": {
   "187110721591": 139.1,
