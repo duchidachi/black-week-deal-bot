@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/nintendo-eshop-star-ocean-the-second-story-r-fur-2499eur-jrpg-klassiker-in-25d-switch-2-2863968",
-  "https://www.preisjaeger.at/deals/gastroback-42717-design-espresso-piccolo-weiss-375028",
-  "https://www.dealabs.com/bons-plans/blu-ray-le-crime-de-lorient-express-2017-3495162",
-  "https://www.chollometro.com/ofertas/eagle-beak-cortaunas-oblicuo-negro-lima-nano-y-limpiador-de-unas-2135507",
-  "https://www.chollometro.com/ofertas/presoterapia-para-piernas-12-niveles-control-independiente-4-zonas-inalambrico-3-tallas-2135505",
-  "https://www.chollometro.com/ofertas/tienda-de-dosel-instantanea-con-cortina-de-privacidad-instalacion-rapida-2135502",
-  "https://nl.pepper.com/aanbiedingen/gratis-kerstcadeaupapier-434117",
-  "https://www.hotukdeals.com/deals/sniper-ghost-warrior-contracts-2-base-game-ps5-ps4-digital-download-5076991",
-  "https://www.mydealz.de/deals/info-stromsteuersenkung-ab-01012027-2321-eur-ersparnis-je-1000-kwh-stromverbrauch-und-zahlerstand-zum-jahreswechsel-melden-2903595",
-  "https://www.dealabs.com/bons-plans/castlevania-belmonts-curse-midnight-edition-sur-ps5-3495165",
-  "https://www.dealabs.com/bons-plans/puma-teamgoal-casuals-hooded-jacket-sweats-a-capuche-zippe-mixte-lot-de-1-gris-ou-noir-du-s-au-3xl-3495164",
   "https://www.dealabs.com/bons-plans/ordinateur-portable-samsung-galaxy-book-6-14-intel-core-5-315-8-go-ram-lpddr5x-ssd-256-go-via-odr-3495163",
   "https://www.hotukdeals.com/deals/cadbury-dairy-milk-lotus-biscoff-chocolate-bar-95g-in-store-wolverhampton-5076994",
   "https://www.hotukdeals.com/deals/winter-beanie-hats-scarf-touchscreen-gloves-set-for-men-women-5076993",
@@ -1558,7 +1547,18 @@
   "https://www.preisjaeger.at/deals/oppo-watch-x3-ltpo-amoled-15-titan-bei-amazon-375057",
   "https://www.hotukdeals.com/deals/carnac-waterproof-crab-hand-winter-cycling-gloves-black-5077344",
   "https://www.hotukdeals.com/deals/argos-tefal-ingenio-4-piece-stainless-steel-cookware-set-with-code-home30-ps5250-free-collection-5077343",
-  "https://www.hotukdeals.com/deals/2-pack-amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-various-colours-sizes-ps456-ss-5077342"
+  "https://www.hotukdeals.com/deals/2-pack-amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-various-colours-sizes-ps456-ss-5077342",
+  "https://www.mydealz.de/deals/samsung-oled-tv-48-zoll-s95h-4-shoop-31eur-zahlung-mit-wero-55-zoll-s90h-959-65-s95h-1463-2903842",
+  "https://www.mydealz.de/deals/payback-15fach-punkte-bei-dm-ab-einem-einkaufswert-von-2eur-gultig-bis-zum-15012027-2903841",
+  "https://www.dealabs.com/bons-plans/plaque-induction-hotte-integree-whirlpool-wvhs80ffbbm-80-cm-via-odr-300eur-vendeur-darty-via-fnac-3495481",
+  "https://www.chollometro.com/ofertas/nike-atletico-madrid-camiseta-mujer-2a-equipacion-2425-2136179",
+  "https://www.chollometro.com/cupones/5-extra-en-auriculares-portatiles-y-smartwatches-samsung-galaxy-para-miembros-mimediamarkt-gratis-hasta-3112-9h-2136178",
+  "https://www.chollometro.com/ofertas/samsung-tv-crystal-4k-ai-u7005h-50-smart-tv-con-ia-2136177",
+  "https://www.hotukdeals.com/deals/garmin-forerunner-165-gps-smartwatch-slate-grey-selected-ee-one-customers-5077349",
+  "https://www.hotukdeals.com/deals/brabantia-sort-go-food-waste-bin-6l-grey-5077348",
+  "https://www.hotukdeals.com/deals/on-one-seamless-merino-cycling-armwarmers-5077347",
+  "https://www.hotukdeals.com/deals/free-ps5-boots-voucher-selected-ee-one-up-customer-only-5077346",
+  "https://www.hotukdeals.com/deals/guinness-zero-at-ocado-ps950-for-10-cans-5077345"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798614678.3316228,
-  "ebay": 1798615603.6929731
+  "geizhals": 1798616527.1297994,
+  "ebay": 1798616527.1297994
  },
  "ebay_seen": {
   "187110721591": 139.1,
