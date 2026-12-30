@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/offre-a-duree-limitee-kloveo-bouchon-champagne-garde-bulles-fabrique-en-italie-convient-aux-bouteilles-de-750-ml-sans-pompe-a-pression-3495773",
-  "https://www.dealabs.com/bons-plans/jusqua-100-rembourses-en-bons-dachat-sur-le-soin-du-linge-carte-fidelite-3495779",
-  "https://www.chollometro.com/ofertas/despertador-inteligente-amazon-echo-time-negro-con-alexa-y-pantalla-a-color-2136681",
-  "https://www.chollometro.com/ofertas/lego-botanicals-ramo-de-rosas-rosadas-10374-789-piezas-precio-al-tramitar-pedido-2136680",
-  "https://nl.pepper.com/aanbiedingen/g-star-double-collar-half-zip-trui-heren-met-code-wit-xs-tm-xxl-434192",
   "https://nl.pepper.com/aanbiedingen/gerookte-zalm-100gram-at-dirk-lokaal-almere-buiten-434233",
   "https://www.hotukdeals.com/deals/kilner-set-of-6-kids-jars-5077669",
   "https://www.hotukdeals.com/deals/gabbys-dollhouse-the-movie-garden-gabby-doll-with-removable-cat-ears-hairband-sunglasses-5077668",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/nintendo-switch-sports-resort-2137282",
   "https://www.hotukdeals.com/deals/nescafe-azera-90g-morrisons-5078086",
   "https://www.hotukdeals.com/deals/lindt-lindor-milk-cracker-100g-online-exclusive-5078085",
-  "https://www.hotukdeals.com/deals/syntherapy-pcsteam-5078084"
+  "https://www.hotukdeals.com/deals/syntherapy-pcsteam-5078084",
+  "https://www.dealabs.com/bons-plans/jju-ps4-the-last-of-us-3496102",
+  "https://www.chollometro.com/ofertas/recopilacion-30-articulos-de-bebe-en-outlet-pc-2137286",
+  "https://www.chollometro.com/ofertas/cecotec-campana-extractora-en-isla-extractor-bolero-flux-ict-388000-inox-a-210w-2137285",
+  "https://www.hotukdeals.com/deals/gressingham-chinese-duck-pancakes-x12-115g-with-nectar-5078088",
+  "https://www.hotukdeals.com/deals/24-pack-of-330ml-irn-bru-cans-5078087"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798672601.791661,
-  "ebay": 1798672601.791661
+  "ebay": 1798673522.8841522
  },
  "ebay_seen": {
   "187110721591": 139.1,
