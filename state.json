@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lave-linge-frontal-serie-bpro-500-8kg-2000-w-74-db-classe-a-blanc-3495468",
-  "https://www.dealabs.com/bons-plans/couteau-de-poche-suisse-victorinox-escort-6-fonctions-3495465",
-  "https://www.chollometro.com/ofertas/tocadiscos-muse-mt-106bt-2136121",
-  "https://www.chollometro.com/ofertas/sudaderas-nike-jordan-junior-varios-modelos-desde-1390eur-2136120",
-  "https://www.chollometro.com/ofertas/mascara-de-gorila-con-sonido-22-cm-2136119",
-  "https://www.chollometro.com/ofertas/juego-de-cacerolas-redstone-7-piezas-2136117",
-  "https://www.chollometro.com/ofertas/auriculares-inalambricos-fresh-n-rebel-2136116",
-  "https://www.chollometro.com/ofertas/dickies-pantalon-de-trabajo-para-dickies-action-flex-trouser-dk0a4xsjnv0-2136115",
-  "https://www.chollometro.com/ofertas/rasuradora-code-homme-7-piezas-2-vatios-2136114",
-  "https://www.chollometro.com/ofertas/iluminacion-de-pared-3d-para-gaming-6-piezas-rgb-y-luz-blanca-2136112",
-  "https://www.hotukdeals.com/deals/strata-heavy-duty-black-storage-110l-ps1350-175l-ps1725-190l-ps2613-free-cc-5077324",
-  "https://www.hotukdeals.com/deals/beldray-dyno-digital-cordless-hand-vacuum-cleaner-storage-tools-inc-hepa-condition-new-5077323",
-  "https://www.mydealz.de/deals/bauhaus-tpg-gloria-protex-sd-6-e-schaum-feuerloscher-6-l-fluorfrei-6-le-fur-4568-eur-globus-20-12-tpg-2903832",
-  "https://www.mydealz.de/deals/pepsi-lipton-7up-zero-gratis-testen-2903827",
   "https://www.preisjaeger.at/deals/dyson-big-ball-turbine-cy28-staubsauger-375053",
   "https://www.dealabs.com/bons-plans/petg-transparent-forshape-premium-175mm-1kg-3495470",
   "https://www.dealabs.com/bons-plans/ordinateur-portable-lenovo-yoga-slim-7-14q8y11-14-oled-snapdragon-x2-plus-16-go-ram-lpddr5x-ssd-512-go-3495469",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/relaxdays-mesita-de-noche-infantil-cajon-abierto-40x30x30-cm-2136722",
   "https://nl.pepper.com/aanbiedingen/etna-akv6178zwa-amerikaanse-koel-vriescombinatie-434241",
   "https://nl.pepper.com/aanbiedingen/kenwood-go-kzm35000rd-roze-metalen-keukenmachine-434239",
-  "https://www.hotukdeals.com/deals/laphroaig-30-yr-old-single-malt-whisky-70cl-458-5077715"
+  "https://www.hotukdeals.com/deals/laphroaig-30-yr-old-single-malt-whisky-70cl-458-5077715",
+  "https://www.mydealz.de/deals/gear4music-presonus-quantum-hd-8-audiointerface-8-mikrofonvorverstarker-fur-475eur-inkl-versand-sonst-ab-699eur-2904066",
+  "https://www.mydealz.de/gutscheine/roteinriegel-fitness-snacks-stark-reduziert-maxi-nutrition-waffle-bars-fur-10-eur-esn-barebells-mehr-5-eur-gutscheincode-2904051",
+  "https://www.dealabs.com/bons-plans/sejour-spa-2j1n-en-normandie-pour-2-eden-park-a-pont-leveque-petits-dej-sauna-et-bain-nordique-privatises-ex-8-au-9-janvier-2027-3495824",
+  "https://www.dealabs.com/bons-plans/aspirateur-shark-powerpro-pet-3495822",
+  "https://www.dealabs.com/bons-plans/disney-epic-mickey-rebrushed-sur-nintendo-switch-dematerialise-3495821",
+  "https://www.dealabs.com/bons-plans/masque-led-3495820",
+  "https://www.dealabs.com/bons-plans/motorola-signature-27-noir-512-go-3495819",
+  "https://www.chollometro.com/ofertas/schesir-silver-pollo-comida-humeda-para-gatos-senior-pack-11-12-x-70-g-total-084-kg-cad-23032027-2136728",
+  "https://www.chollometro.com/ofertas/zapatillas-reebok-classic-ultra-para-mujer-en-color-crema-tallas-35-a-425-envio-gratis-2136727",
+  "https://www.hotukdeals.com/deals/transformers-studio-series-age-of-extinction-grimlock-5077723",
+  "https://www.hotukdeals.com/deals/gucci-womens-wool-blend-lame-boucle-tweed-cardigan-ivorysilver-made-in-italy-ps1369-at-flannels-5077722",
+  "https://www.hotukdeals.com/deals/morcheeba-escape-the-chaos-vinyl-album-water-damaged-5077721",
+  "https://www.hotukdeals.com/deals/2-x-25kg-qualiko-halal-frozen-chicken-drumsticks-5kg-total-5077720",
+  "https://www.hotukdeals.com/deals/shark-thermacharged-powerdetect-wet-dry-robot-vacuum-5077718"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798640155.2266212,
-  "ebay": 1798640155.2266212
+  "ebay": 1798641213.94866
  },
  "ebay_seen": {
   "187110721591": 139.1,
