@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/psn-gift-card-ps70-uk-digital-code-ps5781-with-code-at-shopto-5076916",
-  "https://www.dealabs.com/bons-plans/onduleur-ups-nas-ugreen-120-w-batterie-12-000-mah-commutation-0-s-antisurtension-vendeur-tiers-3495110",
-  "https://www.dealabs.com/bons-plans/cable-usb-c-actif-ugreen-2-m-gen-3-40-gbits-240-w-pd-31-video-8k-60-hz-vendeur-tiers-3495111",
   "https://www.dealabs.com/bons-plans/samsung-galaxy-z-fold8-blanc-256go-3495112",
   "https://www.dealabs.com/bons-plans/dongle-bluetooth-54-ugreen-cle-usb-pc-faible-latence-5-appareils-plug-play-vendeur-tiers-3495107",
   "https://www.dealabs.com/bons-plans/lidl-88-capsules-lave-vaisselle-fairy-platinum-plus-015eurcapsule-1299eur-3495099",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/side-street-manchester-medlock-canteen-50-off-food-in-january-5077279",
   "https://www.hotukdeals.com/deals/sainsburys-lychees-200g-nectar-card-5077278",
   "https://www.hotukdeals.com/deals/buzzballz-biggies-lime-rita-margarita-cocktail-175l-5077277",
-  "https://www.hotukdeals.com/deals/lucky-saint-alcohol-free-hazy-ipa4x330ml-5077276"
+  "https://www.hotukdeals.com/deals/lucky-saint-alcohol-free-hazy-ipa4x330ml-5077276",
+  "https://www.dealabs.com/bons-plans/realme-supervooc-120w-power-adapter-white-3495441",
+  "https://www.dealabs.com/bons-plans/batterie-de-cuisine-tefal-ingenio-explore-7-pieces-3495440",
+  "https://www.hotukdeals.com/deals/mcvities-club-orange-mint-salted-caramel-biscuit-bars-7-bars-per-pack-nectar-card-price-5077282"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798596155.9175687,
-  "ebay": 1798597093.7067218
+  "geizhals": 1798598016.604591,
+  "ebay": 1798598016.604591
  },
  "ebay_seen": {
   "187110721591": 139.1,
