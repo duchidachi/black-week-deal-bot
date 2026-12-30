@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/hema-nijntje-chocoladefondueset-met-4-prikkers-434083",
-  "https://www.hotukdeals.com/deals/the-survivalists-pc-free-to-keep-epic-5076927",
-  "https://www.hotukdeals.com/deals/roasting-potatoes-15kg-5076925",
-  "https://www.hotukdeals.com/deals/kindle-edition-a-witch-for-christmas-5076924",
-  "https://www.mydealz.de/deals/schnell-noch-die-warmepumpen-forderung-beantragen-2903548",
   "https://www.mydealz.de/deals/vileda-steam-30-plus-dampfreiniger-dampfmopp-1550-w-fur-hartboden-fur-4119-eur-rossmann-5599-eur-joybuy-2903547",
   "https://www.mydealz.de/gutscheine/lieferando-gutschein-restaurant-7-code-evtl-personalisiert-2903546",
   "https://www.mydealz.de/deals/logitech-mx-brio-4k-webcam-k120-tastatur-m196-maus-50-rabatt-auf-webcams-beim-kauf-mit-tastatur-und-maus-2903545",
@@ -1558,7 +1553,12 @@
   "https://www.mydealz.de/deals/swirl-reissfest-dicht-mullbeutel-35l-3-x-11-beutel-tropfsichere-mullsacke-fur-den-hausmull-reissfeste-mulltuten-mit-zugband-spar-abo-pr-2903798",
   "https://www.mydealz.de/deals/2x-iniu-30w-usb-c-ladegerat-dual-port-gan-schnellladegerat-mit-15m-60w-kabel-2903779",
   "https://www.mydealz.de/deals/iniu-30w-usb-c-ladegerat-dual-port-gan-schnellladegerat-mit-15m-60w-kabel-2903778",
-  "https://www.mydealz.de/deals/cherry-dw-9100-slim-tastatur-maus-set-kabellos-bluetooth-24-ghz-qwertz-schwarzbronze-fur-6999-eur-2903799"
+  "https://www.mydealz.de/deals/cherry-dw-9100-slim-tastatur-maus-set-kabellos-bluetooth-24-ghz-qwertz-schwarzbronze-fur-6999-eur-2903799",
+  "https://www.mydealz.de/deals/microsoft-xbox-wireless-controller-velocity-green-fur-3999eur-joybuy-2882229",
+  "https://www.mydealz.de/deals/amazon-fjallraven-hoja-bike-frame-rahmentasche-27-l-190-g-fur-3492-eur-statt-5698-eur-fahrrad-gravel-bike-packing-2899191",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-coyote-vf-3495448",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-zoku-vf-3495447",
+  "https://www.dealabs.com/bons-plans/jeu-de-societe-summoner-wars-starter-set-vf-3495446"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798607246.7274978,
-  "ebay": 1798607246.7274978
+  "ebay": 1798608193.780708
  },
  "ebay_seen": {
   "187110721591": 139.1,
