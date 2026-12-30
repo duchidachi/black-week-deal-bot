@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/lego-star-wars-smart-play-la-cantina-de-mos-eisley-75425-3495716",
-  "https://www.dealabs.com/bons-plans/filtre-hepa-pour-aspirateurs-dyson-v15-detect-et-v12-3495715",
-  "https://www.dealabs.com/bons-plans/ecran-27-apple-studio-display-2026-retina-5k-verre-standard-support-a-inclinaison-et-hauteur-reglables-3495714",
-  "https://www.dealabs.com/bons-plans/casque-moto-integral-shark-aeron-gp-fim-racing-2-replica-zarco-gp-de-france-2026-carbone-tailles-au-choix-3495710",
-  "https://www.chollometro.com/ofertas/rs-shifter-handbrake-logitech-2136568",
-  "https://www.chollometro.com/ofertas/helly-hansen-botas-victoria-mujer-2136567",
-  "https://www.chollometro.com/ofertas/deportivas-nike-air-max-sunder-del-365-al-405-2136566",
-  "https://www.chollometro.com/ofertas/sarten-bra-efficient-18-cm-aluminio-fundido-apta-induccion-2136565",
-  "https://www.chollometro.com/ofertas/set-de-24-sellos-minecraft-2136564",
-  "https://www.chollometro.com/ofertas/joma-pantalon-largo-eco-championship-pantalon-deportivo-hombre-tallas-m-xxl-y-2xl-tallas-s-y-xl-a-1349eur-varios-colores-2136563",
-  "https://www.chollometro.com/ofertas/fractal-design-north-momentum-edition-cajatorre-atx-3-ventiladores-cristal-templado-panel-malla-2-filtros-antipolvo-usb-30c-negro-2136562",
-  "https://www.chollometro.com/cupones/se-acerca-el-dia-de-reyes-y-en-omotesando-plants-queremos-celebrarlo-con-un-20-de-descuento-especial-en-todos-nuestros-2136511",
-  "https://www.hotukdeals.com/deals/vasagle-6-tier-bookshelf-30-x-40-x-1875-cm-various-colours-w-code-5077603",
-  "https://www.hotukdeals.com/deals/official-samsung-galaxy-s26-rugged-magnet-case-black-5077602",
   "https://www.mydealz.de/deals/fanatec-clubsport-gt-cockpit-gt3-endurance-bundle-weiss-18-nm-komplettes-sim-racing-rig-fur-pcps5xbox-2904005",
   "https://www.mydealz.de/deals/polo-ralph-lauren-leinenhemd-custom-fit-herren-beige-gr-xs-xxl-versandkostenfrei-2904007",
   "https://www.mydealz.de/deals/adidas-herren-cloudfoam-flex-laces-sneaker-kj7279-semi-lucid-bluecore-whitedark-blue-2904006",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/lego-disney-stitch-angela-43257-2137167",
   "https://www.hotukdeals.com/deals/amazon-essentials-womens-turtleneck-long-sleeve-top-size-large-5078025",
   "https://www.hotukdeals.com/deals/prancer-natural-effect-hinged-full-artificial-christmas-tree-free-cc-5078024",
-  "https://www.hotukdeals.com/deals/amazon-essentials-womens-regular-fit-34-sleeve-v-neck-t-shirt-xl-5078023"
+  "https://www.hotukdeals.com/deals/amazon-essentials-womens-regular-fit-34-sleeve-v-neck-t-shirt-xl-5078023",
+  "https://www.mydealz.de/deals/netto-md-skyr-500g-2904296",
+  "https://www.mydealz.de/deals/refurbished-bambu-lab-p1s-combo-3d-drucker-refurbished-direkt-vom-hersteller-und-2-jahr-garantie-2904295",
+  "https://www.mydealz.de/deals/inter-link-kinderschreibtischstuhl-bonnie-rosa-grau-ergonomischer-drehsessel-hohenverstellbar-mesh-bezug-verchromter-metallfuss-2904294",
+  "https://www.mydealz.de/gutscheine/10-prozent-rabatt-auf-sale-15-prozent-mit-beyond-2904293",
+  "https://www.preisjaeger.at/deals/netflix-standard-paket-fur-neue-accounts-474eur-indien-708eur-turkei-monatlich-ohne-werbung-375076",
+  "https://www.dealabs.com/bons-plans/refrigerateur-hisense-htn461wde-2-portes-467-l-avec-odr-chez-electro-depot-3496036",
+  "https://www.dealabs.com/bons-plans/lot-de-2-bidons-de-lessive-liquide-ariel-alpine-2-x-1350ml-via-2037eur-cagnotte-fidelite-3496035",
+  "https://www.dealabs.com/bons-plans/delonghi-magnifica-s-ecam22110w-blanc-3496034",
+  "https://www.dealabs.com/bons-plans/tv-tcl-65c89l-65-sqd-mini-led-4k-144-hz-avec-odr-chez-boulanger-retrait-gratuit-3496033",
+  "https://www.hotukdeals.com/deals/6-pairs-baby-grip-socks-non-slip-socks-soft-cotton-breathable-toddler-3-6-months-5078030",
+  "https://www.hotukdeals.com/deals/philips-5500-series-bean-to-cup-coffee-machine-lattego-20-hoticed-drinks-ps50-off-using-voucher-on-webpage-5078029",
+  "https://www.hotukdeals.com/deals/discos-6-pack-crisps-ps120-amazon-prime-5078028",
+  "https://www.hotukdeals.com/deals/philips-hue-gu10-42w-white-and-color-smart-light-bulb-pack-of-6-5078027",
+  "https://www.hotukdeals.com/deals/amazon-essentials-girls-easy-iron-long-sleeve-peter-pan-school-uniform-shirt-pack-of-2-5-6-years-5078026"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798663370.1717489,
-  "ebay": 1798664293.7169547
+  "geizhals": 1798665216.7551975,
+  "ebay": 1798665216.7551975
  },
  "ebay_seen": {
   "187110721591": 139.1,
