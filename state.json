@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/cave-story-south-africa-eshop-ps569-5077548",
-  "https://www.hotukdeals.com/deals/shark-classic-upright-pet-vacuum-nv603ukt-with-code-5077547",
-  "https://www.hotukdeals.com/deals/onkyo-icon-stereo-power-amplifier-network-streaming-pre-amplifier-m-80-p-80-5077546",
-  "https://www.hotukdeals.com/deals/garmin-ct10-full-set-20-off-5077545",
-  "https://www.hotukdeals.com/deals/echo-dot-kids-2022-model-kid-tuned-alexa-rainbow-swirl-tapo-l530ba-smart-bulb-5077544",
-  "https://www.hotukdeals.com/deals/acer-b7-vero-b277g-27-full-hd-ips-120hz-1ms-usb-c-height-adjustable-business-monitor-with-speakers-5077543",
-  "https://www.hotukdeals.com/deals/invicta-pro-diver-22047-mens-quartz-watch-5077542",
-  "https://www.mydealz.de/deals/pizza-und-getrank-fur-899-euro-am-01012027-2903968",
-  "https://www.mydealz.de/deals/ecovacs-deebot-t50-pro-omni-gen3-2903967",
-  "https://www.mydealz.de/deals/iphone-18-pro-256-gb-vodafone-smart-l-unlimited-ab-effektiv-5328-eurmonat-inkl-100-eur-wechselbonus-lokal-euronics-rattingen-2903964",
-  "https://www.mydealz.de/deals/adidas-herren-terrex-skychaser-ax5-mid-gore-tex-wanderschuhe-shadow-olive-carbon-bronze-strata-viele-grossen-2903966",
-  "https://www.mydealz.de/deals/the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-2903965",
-  "https://www.preisjaeger.at/deals/sammel-deal-action-silvesterangebote-zb-partybrille-um-079-euro-und-schokobrunnen-um-999-euro-375064",
   "https://www.dealabs.com/bons-plans/batte-de-baseball-muwo-3495674",
   "https://www.dealabs.com/bons-plans/carburant-a-prix-coutant-sp95-a-145eur-chez-leclerc-foetz-frontaliers-luxembourg-3495673",
   "https://www.dealabs.com/bons-plans/cd-blink-182-enema-of-the-states-3495671",
@@ -1558,7 +1545,20 @@
   "https://www.hotukdeals.com/deals/imperial-leather-foamburst-all-the-bubbles-gift-set-with-2x-foamburst-bath-bomb-and-shower-puff-5077967",
   "https://www.hotukdeals.com/deals/decent-worx-mini-chainsaw-pruner-kit-5077966",
   "https://www.hotukdeals.com/deals/nivea-time-to-be-cosy-gift-set-free-cc-5077965",
-  "https://www.hotukdeals.com/deals/guardians-of-the-galaxy-awesome-mix-vol-1-cd-album-5077964"
+  "https://www.hotukdeals.com/deals/guardians-of-the-galaxy-awesome-mix-vol-1-cd-album-5077964",
+  "https://www.mydealz.de/deals/parfumeden-armaf-aura-fresh-eau-de-parfum-100ml-o-ebay-store-1815eur-frisch-aquatischer-all-day-tauglicher-herrenduft-2904243",
+  "https://www.mydealz.de/deals/kesper-schneidebrett-aus-fsc-bambus-mit-saftrille-farbigem-rand-40-x-30-x-16-cm-prime-2904242",
+  "https://www.mydealz.de/deals/shure-mv7x-dynamisches-mikrofon-fur-podcast-und-aufnahmen-xlr-2904241",
+  "https://www.mydealz.de/deals/aktion-19-mwst-geschenkt-bei-mediamarkt-2904240",
+  "https://www.mydealz.de/deals/aldi-nord-haribo-xxl-beutel-300g-340g-z-b-goldbaren-color-rado-super-wummis-balla-balla-fur-119-eur-ab-0401-2904239",
+  "https://www.preisjaeger.at/deals/lidl-plus-coupon-25-auf-frischfleisch-und-frischgeflugel-nur-in-112-filialen-heute-und-morgen-375072",
+  "https://www.dealabs.com/codes-promo/15-sur-sourisclaviers-logitech-mx-avec-smooth-ue-miniroll-offerte-en-odr-livraison-gratuite-avec-zou-chez-ldlc-3495991",
+  "https://www.dealabs.com/bons-plans/vanilla-natura-50-gousses-de-vanille-grand-cru-14-a-16-cm-qualite-extra-souple-et-charnue-3495990",
+  "https://www.dealabs.com/bons-plans/souris-gamer-sans-fil-razer-orochi-v2-blanc-3495989",
+  "https://www.dealabs.com/bons-plans/aquaboulevard-de-paris-billet-journee-adulte-a-2134eur-enfant-a-970eur-ou-pass-annuel-illimite-des-10573eur-3495988",
+  "https://www.hotukdeals.com/deals/canon-gi-51-cyan-ink-cartridge-5077972",
+  "https://www.hotukdeals.com/deals/andrex-family-soft-toilet-tissue-24-rolls-ps9-with-clubcard-at-tesco-375p-per-roll-was-ps1175-5077971",
+  "https://www.hotukdeals.com/deals/brandy-butter-5077961"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798657841.1111567,
-  "ebay": 1798658764.626238
+  "geizhals": 1798659686.3374555,
+  "ebay": 1798659686.3374555
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2289,8 +2289,8 @@
   "https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1798659570.5199783,
+  "blocks": 2,
+  "pause_until": 1798666886.9416645,
   "blocked_since": 1798655970.51998
  }
 }
