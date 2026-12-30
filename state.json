@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798598016.604591,
-  "ebay": 1798598939.520302
+  "geizhals": 1798599860.8557422,
+  "ebay": 1798599860.8557422
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2273,8 +2273,8 @@
   "https://www.mydealz.de/deals/flying-goose-sriracha-chilisauce-mit-extra-chili-sehr-scharf-rote-kappe-aus-thailand-455-ml-spar-abo-prime-2897750"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1798599767.8952565,
+  "blocks": 2,
+  "pause_until": 1798607061.8650186,
   "blocked_since": 1798596167.8952584
  }
 }
