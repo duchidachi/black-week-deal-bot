@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/lego-star-wars-grogu-con-aerocuna-75403-2136686",
-  "https://www.chollometro.com/ofertas/lego-marvel-helitransporte-de-shield-76354-2136685",
-  "https://www.chollometro.com/ofertas/recopilacion-mercado-circular-ikea-electrodomesticos-sofas-descanso-pax-bano-y-mas-descuentos-entre-el-34-y-el-60-10-2136684",
-  "https://www.chollometro.com/ofertas/lego-city-taxi-amarillo-60487-122-piezas-2136683",
-  "https://www.hotukdeals.com/deals/monopoly-deal-kpop-demon-hunters-card-game-5077673",
   "https://www.hotukdeals.com/deals/whitney-k-bubble-vinyl-album-5077672",
   "https://www.hotukdeals.com/deals/talkmobile-90gb-sim-only-5g-data-unlimited-mins-texts-eu-roaming-monthly-rolling-plan-cancel-anytime-ps12-topcashback-5077671",
   "https://www.hotukdeals.com/deals/free-pedigree-dentastix-daily-dental-chews-small-7-sticks-medium-5-sticks-large-4-sticks-after-cashback-at-shopmium-5077670",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/chanclas-boss-aryeh-slid-para-hombre-2137290",
   "https://www.chollometro.com/ofertas/tonka-steel-classics-gran-grua-camion-de-construccion-de-acero-y-plastico-2137289",
   "https://www.chollometro.com/ofertas/pop-funko-games-pokemon-goomy-merchandising-oficial-figura-de-vinilo-coleccionable-para-decoracion-2137288",
-  "https://www.hotukdeals.com/deals/john-west-stir-serve-tuna-300g-various-flavours-morrisons-5078091"
+  "https://www.hotukdeals.com/deals/john-west-stir-serve-tuna-300g-various-flavours-morrisons-5078091",
+  "https://www.mydealz.de/deals/ray-ban-meta-wayfarer-gen-3-schwarz-matt-graue-glaser-grosse-m-50-mm-rw4011-601s87-2904356",
+  "https://www.preisjaeger.at/deals/shark-wd210eu-hydrovac-3-in-1-nass-und-trockensauger-375080",
+  "https://www.dealabs.com/bons-plans/emote-offerte-sur-clash-royale-dematerialise-3496108",
+  "https://www.dealabs.com/bons-plans/beurre-doux-le-hameau-1kg-3496107",
+  "https://nl.pepper.com/aanbiedingen/lidl-20-korting-op-parkside-performance-434278"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798672601.791661,
-  "ebay": 1798673522.8841522
+  "geizhals": 1798674445.7194724,
+  "ebay": 1798674445.7194724
  },
  "ebay_seen": {
   "187110721591": 139.1,
