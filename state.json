@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/coffret-jean-paul-gaultier-scandal-eau-de-parfum-lait-pour-le-corps-3495680",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-blu-ray-snatch-3495672",
-  "https://www.chollometro.com/ofertas/miquelrius-calendario-2027-de-pared-a3-espanol-chromat-multicolor-12-meses-vista-mensual-espacio-para-anotar-4-colores-festivos-2136503",
-  "https://www.chollometro.com/ofertas/cd-de-audio-jason-reed-the-redneck-truckers-live-from-thunder-road-sello-new-shot-records-rockcountry-en-directo-refcdnsr05102023-2136502",
-  "https://www.chollometro.com/ofertas/ram-corsair-vengeance-ddr5-16gb-2x8-5200mts-cl44-cmk8gx5m1e5200z44-2136501",
-  "https://www.chollometro.com/ofertas/trampolin-de-fitness-plegable-para-interiores-sportinator-ukarus-o-96-cm-carga-100kg-2136500",
-  "https://www.chollometro.com/ofertas/camiseta-adidas-entrada26-nin-at-s-tallas-de-3-a-16-anos-2136498",
-  "https://www.chollometro.com/ofertas/plaud-note-pin-64gb-usb-plata-lunar-accesorios-smartphone-2136497",
-  "https://www.chollometro.com/ofertas/samsung-galaxy-s26-ultra-5g-de-256-gb-y-12-gb-de-ram-negro-2136496",
-  "https://www.hotukdeals.com/deals/shark-breatheclear-with-neverchange6-air-purifier-dove-5077576",
-  "https://www.hotukdeals.com/deals/ninja-air-fryer-pro-47l-af140uk-with-code-5077575",
-  "https://www.hotukdeals.com/deals/epson-ecotank-664-ink-bottles-70ml-cyan-or-magenta-approx-6500-pages-each-free-cc-5077574",
-  "https://www.hotukdeals.com/deals/dji-power-1000-mini-portable-power-station-1008wh-1000w-max-output-possible-ps8-off-with-pp-wcode-at-uk-drone-gear-store-5077572",
-  "https://www.hotukdeals.com/deals/asda-thin-cut-21-day-matured-beef-steaks-600g-at-ps5-5077571",
   "https://www.hotukdeals.com/deals/barcelona-2-nights-4-h10-marina-barcelona-w-daily-breakfast-spa-access-2-people-jan-feb-2027-select-dates-hotel-only-5077570",
   "https://www.hotukdeals.com/deals/gardena-secateurs-premiumcut-fresh-wood-5077569",
   "https://www.mydealz.de/deals/calvin-klein-herren-t-shirt-micro-monologo-graphic-tee-lv04rb866g-in-weiss-grosse-l-2903977",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/chaqueta-vaquera-forrada-quiksilver-shaper-pad-lined-azul-para-hombre-2137102",
   "https://www.chollometro.com/ofertas/dino-crisis-2-ps4ps5-2137101",
   "https://www.hotukdeals.com/deals/ninja-slushi-max-frozen-drink-maker-5077988",
-  "https://www.hotukdeals.com/deals/metroid-ravenous-switch-2-pre-order-5077987"
+  "https://www.hotukdeals.com/deals/metroid-ravenous-switch-2-pre-order-5077987",
+  "https://www.mydealz.de/gutscheine/19-mwst-geschenkt1-bei-saturn-2904265",
+  "https://www.mydealz.de/deals/media-markt-ab-01012027-1200-uhr-19-mwst-2904263",
+  "https://www.mydealz.de/deals/tongfushop-acrylstifte-wasserfest-mit-pinselspitze-48-bis-288-stuck-ab-1667-eur-bis-zu-17-rabatt-2904262",
+  "https://www.mydealz.de/deals/kuchenmaschine-bosch-mum58258-2904261",
+  "https://www.dealabs.com/bons-plans/table-pliante-3496008",
+  "https://www.dealabs.com/bons-plans/frontaliers-suisse-disque-dur-externe-seagate-expansion-5-to-usb-30-stkn5000400-3496007",
+  "https://www.dealabs.com/bons-plans/ugreen-revodok-max-213-station-daccueil-thunderbolt-4-3496006",
+  "https://www.dealabs.com/bons-plans/pack-2-brosse-a-dents-oralb-io6-6-brossettes-3496005",
+  "https://www.chollometro.com/ofertas/vida-typhoon-carcasa-para-juegos-argb-negra-con-ventana-de-cristal-atx-malla-frontal-4-ventiladores-argb-2137115",
+  "https://www.chollometro.com/ofertas/baileys-crema-de-whisky-botella-1-litro-en-alcampo-por-1429eur-2137113",
+  "https://nl.pepper.com/aanbiedingen/kenwood-kmx751abk-434268",
+  "https://www.hotukdeals.com/deals/linwoods-sprouted-sunflower-seeds-125g-5077993",
+  "https://www.hotukdeals.com/deals/cassandra-hot-water-bottle-ribbed-surface-both-sides-18-litre-5-year-cassandra-guarantee-colour-received-varies-5077992",
+  "https://www.hotukdeals.com/deals/cosatto-all-in-one-extra-isize-360-car-seats-5077989"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798659686.3374555,
-  "ebay": 1798660607.838649
+  "geizhals": 1798661528.7221584,
+  "ebay": 1798661528.7221584
  },
  "ebay_seen": {
   "187110721591": 139.1,
