@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/prime-only-sons-herren-jeans-blue-denim-verschied-grossen-farben-onswarp-skinny-box-2903532",
-  "https://www.mydealz.de/deals/haspajoker-girokonto-bis-zu-250-eur-pramie-fur-neukunden-50-eur-startguthaben-100-eur-kwk-100-eur-fur-werber-ohne-geldeingang-2903531",
-  "https://www.dealabs.com/bons-plans/des-25eur-dachats-70-deconomies-sur-les-marques-always-head-shoulders-et-herbal-essence-3495118",
   "https://www.dealabs.com/bons-plans/emetteur-audio-ugreen-bluetooth-60-usb-c-le-audio-aptx-hd-ps5switch-2-pc-vendeur-tiers-3495116",
   "https://www.dealabs.com/bons-plans/station-charge-2-en-1-ugreen-zapix-magsafe-qi-iphone-75-w-airpods-5-w-90-3495113",
   "https://www.dealabs.com/bons-plans/servante-datelier-facom-roll5m3apb-5-tiroirs-coffret-de-5-tournevis-protwist-facom-at5pb-offert-via-remise-panier-et-100eurdodr-3495117",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-vulcanised-trainers-black-black-9-5077283",
   "https://www.dealabs.com/bons-plans/neo-the-world-ends-with-you-sur-nintendo-switch-3495442",
   "https://www.hotukdeals.com/deals/tcl-65-inch-144hz-mini-led-4k-premium-qd-mini-led-smart-tv-google-tv-65a400m-uk-2-year-warranty-with-code-sold-by-reliant-direct-5077287",
-  "https://www.hotukdeals.com/deals/calvin-klein-men-ls-long-length-hooded-nylon-puff-jacket-size-xl-5077286"
+  "https://www.hotukdeals.com/deals/calvin-klein-men-ls-long-length-hooded-nylon-puff-jacket-size-xl-5077286",
+  "https://www.mydealz.de/deals/aldi-sud-filiale-red-bull-energy-drink-250-ml-fur-075eur-zzgl-025eur-pfand-300eurl-ohne-app-2812-0201-2903787",
+  "https://www.mydealz.de/deals/kackmann-klopapier-gasteklo-deal-2903786",
+  "https://www.hotukdeals.com/deals/motorola-edge-70-fusion-5g-fifa-world-cup-2026-edition-xt2605-1-256gb-storage-8gb-ram-5200mah-android-16-pantone-moto-buds-5077288"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798598016.604591,
-  "ebay": 1798598016.604591
+  "ebay": 1798598939.520302
  },
  "ebay_seen": {
   "187110721591": 139.1,
