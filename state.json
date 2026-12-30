@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/star-wars-force-n-telling-yoda-figura-electronica-interactiva-15-cm-con-luces-y-sonidos-2136596",
-  "https://www.chollometro.com/ofertas/mandos-lexip-adventure-twin-pads-magic-switch-oled-2a-unidad-al-50-2136594",
-  "https://www.chollometro.com/ofertas/apple-beats-solo-buds-auriculares-inalambricos-18-horas-de-autonomia-bluetooth-2136593",
-  "https://www.chollometro.com/ofertas/ventilador-2-en-1-portatil-con-3-velocidades-luz-nocturna-y-humidificador-plegable-350-ml-varios-colores-2136592",
-  "https://www.chollometro.com/ofertas/serum-facial-hidratante-olay-hyaluronic-24-vitamin-b5-40-ml-2136591",
-  "https://www.chollometro.com/ofertas/cafetera-cremesso-brava-glossy-2136590",
-  "https://nl.pepper.com/aanbiedingen/lg-65qned8m-65-inch-4k-qned-tv-2026-eur699-incl-verzending-bij-mediamarkt-434225",
-  "https://www.hotukdeals.com/deals/bush-bagless-cylinder-corded-vacuum-cleaner-5077619",
-  "https://www.hotukdeals.com/deals/henry-bagged-corded-cylinder-vacuum-cleaner-red-5077617",
-  "https://www.mydealz.de/deals/sharkninja-ninja-creami-xl-11-in-1-eismaschine-blau-oder-lila-2904019",
-  "https://www.mydealz.de/deals/nzxt-h6-2026-all-white-pc-gehause-midi-tower-atx-dual-chamber-glas-usb-c-20-gbits-bei-mindstar-versandkostenfrei-2904018",
   "https://www.mydealz.de/deals/simond-merino-funktionsshirt-baselayer-14-zip-190-gm2-860-wolle-gr-s-xl-bei-abholung-2999eur-2904015",
   "https://www.dealabs.com/bons-plans/selection-de-pulls-et-cardigans-lacoste-homme-en-promotion-col-rond-col-v-torsade-ou-zippe-3495730",
   "https://www.dealabs.com/bons-plans/mammotion-yuka-mini-700-robot-tondeuse-sans-fil-peripherique-netrtkvision-3495731",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/unicorn-easy-score-dartboard-darts-board-5078045",
   "https://www.hotukdeals.com/deals/spontex-4-washups-non-scratch-sponge-scourers-ps085ps090-ss-5078044",
   "https://www.hotukdeals.com/deals/umbra-sinkin-dish-drying-rack-drainer-caddy-with-removable-cutlery-holder-5078043",
-  "https://www.hotukdeals.com/deals/shimano-m520-spd-clipless-mtb-pedals-will-outlive-kieth-richards-5078042"
+  "https://www.hotukdeals.com/deals/shimano-m520-spd-clipless-mtb-pedals-will-outlive-kieth-richards-5078042",
+  "https://www.mydealz.de/deals/monopoly-star-wars-heroes-vs-villains-nintendo-switch-2-key-card-2904313",
+  "https://www.mydealz.de/deals/bosch-bks711mall-unlimited-7-akku-staubsauger-kabellos-beutellos-akku-led-duse-u-zubehor-zzgl-25-shoop-cashback-2904312",
+  "https://www.mydealz.de/deals/primemediamarkt-joy-division-closer-vinyl-lp-2904311",
+  "https://www.preisjaeger.at/deals/fur-grenzganger-wieder-mal-best-price-375099",
+  "https://www.preisjaeger.at/deals/wmf-besteckset-corvo-30-teilig-edelstahl-matt-fur-6-personen-375078",
+  "https://www.dealabs.com/bons-plans/casque-audio-sans-fil-jbl-tune-530bt-blanc-beige-ou-bleu-3496049",
+  "https://www.chollometro.com/ofertas/nuasi-4g-lte-camara-vigilancia-exterior-con-panel-solar-inalambrica-2k-hd-2137192",
+  "https://www.chollometro.com/ofertas/kiko-milano-mini-precision-blender-kit-4-miniesponjas-de-maquillaje-2137191",
+  "https://www.chollometro.com/ofertas/tostadoras-de-la-marca-select-brands-modelo-tostadora-the-child-2137190",
+  "https://nl.pepper.com/aanbiedingen/50-korting-op-kinderkleding-spruit-kids-conceptstore-434272",
+  "https://www.hotukdeals.com/deals/5510-5078047"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798665216.7551975,
-  "ebay": 1798666137.4042604
+  "geizhals": 1798667058.0657556,
+  "ebay": 1798667058.0657556
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2289,8 +2289,8 @@
   "https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1798666886.9416645,
-  "blocked_since": 1798655970.51998
+  "blocks": 1,
+  "pause_until": 1798670673.2562497,
+  "blocked_since": 1798667073.2562516
  }
 }
