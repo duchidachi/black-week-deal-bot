@@ -48,7 +48,7 @@
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-30T18:07:29+00:00"
+   "checked": "2026-12-30T18:39:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/pac-land-arcade-archives-nintendo-switch-5077511",
-  "https://www.hotukdeals.com/deals/alyvisun-reading-light-rechargeable-80-hr-battery-lifewhite-5077510",
-  "https://www.hotukdeals.com/deals/versace-eros-eau-de-toilette-50ml-gift-set-wcode-blue-light-code-5077509",
-  "https://www.hotukdeals.com/deals/stanley-1913-iceflow-flip-straw-20-sports-water-bottle-07l-frost-ps2280-at-amazon-5077508",
-  "https://www.hotukdeals.com/deals/blukar-led-torch-rechargeable-ultra-high-lumens-super-bright-sold-by-flying-store-fba-5077507",
-  "https://www.dealabs.com/bons-plans/coussin-douillet-animo-reve-pour-chien-et-chat-60-cm-dehoussable-gris-3495618",
-  "https://www.dealabs.com/bons-plans/bundle-magic-the-gathering-teenage-mutant-ninja-turtles-3495616",
-  "https://www.dealabs.com/bons-plans/apple-macbook-air-15-pouces-portable-avec-puce-m5-ecran-liquid-retina-153-pouces-memoire-unifiee-16-go-ssd-512-go-ciel-3495615",
-  "https://www.dealabs.com/bons-plans/serviette-de-bain-3495614",
-  "https://www.mydealz.de/deals/epson-ecotank-et-2959-a4-multifunktionsdrucker-wlan-duplexdruck-37-cm-lcd-display-inkl-tinte-fur-bis-zu-3-jahre-prime-2903944",
   "https://www.mydealz.de/deals/steam-perlen-unter-1-eur-spiele-schnappchen-endspurt-2903943",
   "https://www.mydealz.de/deals/ninja-ninja-creami-scoop-swirl-13-in-1-softeis-und-eismaschine-2903937",
   "https://www.mydealz.de/gutscheine/lastminute-fruhbucherrabatt-bis-350eur-2903942",
@@ -1558,7 +1548,17 @@
   "https://www.chollometro.com/ofertas/juego-3-sartenes-aluminio-fundido-daily-pro-bra-negro-2137036",
   "https://www.hotukdeals.com/deals/tcl-c8l-55-inch-sqd-mini-led-tv-5077926",
   "https://www.hotukdeals.com/deals/power-bank-fast-charging-27000mah-high-capacity-battery-pack-5077922",
-  "https://www.hotukdeals.com/deals/colmar-france-2-nights-in-4-hotel-maison-turenne-incl-flights-to-lyon-diy-2-travelers-ps12250pp-old-town-spa-mar-15-17-5077923"
+  "https://www.hotukdeals.com/deals/colmar-france-2-nights-in-4-hotel-maison-turenne-incl-flights-to-lyon-diy-2-travelers-ps12250pp-old-town-spa-mar-15-17-5077923",
+  "https://www.mydealz.de/deals/lidl-schwip-schwap-7up-125-liter-fur-069-eur-055-eurl-ab-0801-2904207",
+  "https://www.mydealz.de/deals/schwarzwald-1-ubernachtung-im-parkhotel-luise-bad-herrenalb-inkl-fruhstuck-wellness-ab-99eur-fur-2-personen-bzw-105-eur-inkl-kurtaxe-2904206",
+  "https://www.dealabs.com/bons-plans/casque-moto-integral-roof-ro200-troyan-e22-05-tailles-du-l-au-2xl-3495955",
+  "https://www.dealabs.com/bons-plans/ctek-ct5-time-to-go-chargeur-de-batterie-12v-3495953",
+  "https://www.dealabs.com/bons-plans/saint-etienne-42-destockage-ikea-decorations-de-noel-vinterfint-a-1-eur-3495952",
+  "https://nl.pepper.com/aanbiedingen/httpswwwnintendocomnl-nlgamesnintendo-switch-gameslego-horizon-adventures-2670620html-434260",
+  "https://www.hotukdeals.com/deals/jbl-reflect-aero-noise-cancelling-earbuds-mint-ip68-free-cc-5077929",
+  "https://www.hotukdeals.com/deals/stanley-sort-master-multi-level-organiser-stst1-75540-5077927",
+  "https://www.hotukdeals.com/deals/space-marine-2-ultima-edition-ps5-5077925",
+  "https://www.hotukdeals.com/deals/schott-mens-beige-suede-bomber-jacket-100-leather-sizes-s-xxl-ps96-free-click-collect-at-tk-maxx-5077924"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798653978.4126816,
-  "ebay": 1798655032.6591208
+  "geizhals": 1798655956.022425,
+  "ebay": 1798655956.022425
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2288,5 +2288,9 @@
   "https://www.mydealz.de/deals/vaude-helm-unterziehmutze-bike-warm-cap-winddicht-gr-m-fur-1190eur-7-xs-1140eur-prime-2890677",
   "https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161"
  ],
- "geizhals": {}
+ "geizhals": {
+  "blocks": 1,
+  "pause_until": 1798659570.5199783,
+  "blocked_since": 1798655970.51998
+ }
 }
