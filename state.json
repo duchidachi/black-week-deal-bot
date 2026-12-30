@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-30T16:28:06+00:00"
+   "checked": "2026-12-30T17:00:59+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-30T16:28:45+00:00"
+   "checked": "2026-12-30T17:02:14+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-30T16:27:52+00:00"
+   "checked": "2026-12-30T17:00:35+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,43 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-30T16:28:17+00:00"
+   "checked": "2026-12-30T17:01:11+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-30T16:28:57+00:00"
+   "checked": "2026-12-30T17:01:29+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-30T16:29:20+00:00"
+   "checked": "2026-12-30T17:00:46+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-30T16:28:31+00:00"
+   "checked": "2026-12-30T17:02:03+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/mercedes-cla-180-dct-mit-136-ps-und-49-l-wltp-1310eur-uf-kurzzulassung-panoramadach-acc-navi-shz-weitere-modelle-dt-neuwagen-2903895",
-  "https://www.mydealz.de/deals/duffel-pro-roller-90-in-farbe-blau-tiefstpreis-2903893",
-  "https://www.dealabs.com/bons-plans/civilisation-vii-sur-ps5-3495547",
-  "https://www.dealabs.com/bons-plans/25-a-30-de-reduction-ou-30-a-34-de-cagnottage-sur-une-large-selection-de-produits-de-parapharmacie-3495542",
-  "https://www.dealabs.com/bons-plans/mario-mario-bros-wonder-switch-3495546",
-  "https://www.dealabs.com/bons-plans/doudoune-a-capuche-puma-essentials-homme-noire-tailles-xs-a-xxl-3495528",
-  "https://www.chollometro.com/ofertas/pack-de-cuidado-facial-nivea-q10-collagen-expert-crema-dia-y-noche-50-ml-serum-reparador-3-en-1-30-ml-2136306",
-  "https://www.chollometro.com/ofertas/egipto-8d7n-templos-con-abu-simbel-el-cairo-en-5-desde-mad-o-bcnsalidas-de-enero-a-septiembre-2027-2136305",
-  "https://nl.pepper.com/aanbiedingen/kassakorting-op-geselecteerde-tvs-met-code-bolkijkt10-434182",
-  "https://nl.pepper.com/aanbiedingen/palazzo-koffiebonen-dark-roast-weekaanbieding-week-1-2027-434181",
-  "https://www.hotukdeals.com/deals/tempur-cloud-medium-pillow-5077461",
-  "https://www.hotukdeals.com/deals/minecraft-12l-insulated-tumbler-mug-5077459",
   "https://www.hotukdeals.com/deals/charlies-harvey-mason-premium-gold-foliage-christmas-crackers-8-pack-125-inch-5077458",
   "https://www.hotukdeals.com/deals/vacuum-storage-bags-8-medium-5077456",
   "https://www.hotukdeals.com/deals/sistema-klip-it-food-storage-containers-set-2l-1l-2x-400ml-2x-200ml-5077457",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/amazon-basics-food-and-drink-can-organiser-for-fridge-or-pantry-2-piece-set-5077861",
   "https://www.hotukdeals.com/deals/ghost-of-yotei-ps5-5077860",
   "https://www.hotukdeals.com/deals/dr-pepper-coca-cola-zero-sugar-diet-coke-cola-sprite-lemon-lime-6-x-200ml-cans-5077859",
-  "https://www.hotukdeals.com/deals/transparent-packing-adhesive-tape-48cm-x-60m-clear-3-rolls-5077858"
+  "https://www.hotukdeals.com/deals/transparent-packing-adhesive-tape-48cm-x-60m-clear-3-rolls-5077858",
+  "https://www.mydealz.de/deals/logitech-mobi-fold-faltbare-reisemaus-in-graphit-bluetooth-4k-dpi-touch-scroll-leise-klicks-schnellladung-3-gerate-2904163",
+  "https://www.dealabs.com/bons-plans/baskets-unisexe-new-balance-u530-sea-salt-magnet-tailles-36-a-45-3495903",
+  "https://www.dealabs.com/bons-plans/sim-dherbe-ultra-realiste-sur-android-dematerialise-3495902",
+  "https://www.dealabs.com/bons-plans/degustation-gratuite-galette-cookie-du-chef-bouillet-3495901",
+  "https://www.dealabs.com/bons-plans/vestte-homme-impermeable-m-3495900",
+  "https://www.dealabs.com/bons-plans/sweat-shirt-lacoste-blanc-3495899",
+  "https://www.dealabs.com/bons-plans/accessoires-tefal-easy-fry-xxl-airfyer-3495898",
+  "https://www.chollometro.com/ofertas/adidas-terrex-multi-essentials-forro-polar-de-felpa-con-cierre-de-cremallera-xs-m-l-xl-2136931",
+  "https://www.hotukdeals.com/deals/really-useful-77l-christmas-tree-plastic-storage-box-clear-free-click-collect-5077869",
+  "https://www.hotukdeals.com/deals/judge-electricals-knife-honer-sharpener-5077868",
+  "https://www.hotukdeals.com/deals/gorilla-tape-handy-roll-black-9m-5077867",
+  "https://www.hotukdeals.com/deals/pro-breeze-12l-compressor-dehumidifier-with-built-in-humidistat-led-display-quiet-53phour-uk-mainland-5077866"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798648058.9595842,
-  "ebay": 1798649090.0431678
+  "geizhals": 1798650018.20393,
+  "ebay": 1798650018.20393
  },
  "ebay_seen": {
   "187110721591": 139.1,
