@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/estuche-boss-bottled-edt-200-ml-desodorante-en-barra-75-ml-2135364",
-  "https://www.chollometro.com/ofertas/hellraiser-revival-day-one-edition-playstation-5-2135363",
   "https://www.chollometro.com/ofertas/panasonic-smart-tv-65-pulgadas-w95c-4k-qd-mini-led-google-tv-2026-2135362",
   "https://www.chollometro.com/ofertas/candado-inteligente-para-el-control-de-la-castidad-con-temporizador-reaco-como-nuevo-2135360",
   "https://www.chollometro.com/ofertas/camara-evil-canon-eos-r6-mark-ii-cuerpo-2135354",
@@ -1558,7 +1556,9 @@
   "https://www.dealabs.com/bons-plans/combinaison-de-velo-route-van-rysel-rcr-r-decathlon-cma-cgm-replica-ete-3495444",
   "https://www.mydealz.de/deals/madonna-confessions-ii-premium-edition-bonus-tracks-cd-2903797",
   "https://www.hotukdeals.com/deals/hisense-55e8q-mini-led-4k-hdr-smart-vidaa-os-tv-55e8qtuk144hz-game-mode-pro-hi-view-ai-engine-built-in-subwoofer-joyplus-member-price-5077303",
-  "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-flexispot-ergox-duo-3495445"
+  "https://www.dealabs.com/bons-plans/chaise-de-bureau-ergonomique-flexispot-ergox-duo-3495445",
+  "https://www.mydealz.de/deals/wunschgutschein-club-10x-punkte-10-rabatt-auf-wunschgutscheine-bzw-amazon-guthaben-2903790",
+  "https://www.mydealz.de/deals/swirl-reissfest-dicht-mullbeutel-35l-3-x-11-beutel-tropfsichere-mullsacke-fur-den-hausmull-reissfeste-mulltuten-mit-zugband-spar-abo-pr-2903798"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798605403.0535069,
-  "ebay": 1798606324.329705
+  "geizhals": 1798607246.7274978,
+  "ebay": 1798607246.7274978
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2273,8 +2273,8 @@
   "https://www.mydealz.de/deals/flying-goose-sriracha-chilisauce-mit-extra-chili-sehr-scharf-rote-kappe-aus-thailand-455-ml-spar-abo-prime-2897750"
  ],
  "geizhals": {
-  "blocks": 2,
-  "pause_until": 1798607061.8650186,
-  "blocked_since": 1798596167.8952584
+  "blocks": 1,
+  "pause_until": 1798610868.950549,
+  "blocked_since": 1798607268.9505508
  }
 }
