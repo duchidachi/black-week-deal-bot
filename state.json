@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/vtt-tout-suspendu-carbone-xc-scott-spark-rc-team-2026-ml-120-mm-rockshox-sid-sram-s1000-eagle-axs-12v-tige-telescopique-125-kg-3495711",
-  "https://www.dealabs.com/bons-plans/ballon-de-football-nike-academy-taille-5-blanc-orange-3495718",
-  "https://www.dealabs.com/bons-plans/elo-route-carbone-colnago-v4-ultegra-di2-12v-noir-ou-rouge-485510530-mm-roues-carbone-vision-sc-45-t47-disques-160140-mm-3495707",
-  "https://www.chollometro.com/ofertas/lexip-controller-kakashi-design-by-tsume-naruto-shippuden-2136581",
-  "https://www.chollometro.com/ofertas/the-north-face-chaqueta-north-dome-wind-mujeres-2136579",
-  "https://www.chollometro.com/ofertas/lego-star-wars-speeder-de-cobb-vanth-75437-207-piezas-y-2-minifiguras-2136575",
-  "https://nl.pepper.com/aanbiedingen/g-star-deck-20-high-loose-jeans-dames-met-code-lichtblauw-w24-tm-w32-434196",
-  "https://nl.pepper.com/aanbiedingen/ninja-crispi-pro-xl-7-in-1-glazen-airfryer-voor-eur14175-met-code-434223",
-  "https://www.mydealz.de/deals/byd-seal-6-touring-dm-i-boost-mit-183-ps-10-kwh-und-57-km-wltp-1290eur-uf-tz-10-km-acc-ruckfahrkamera-el-heckklappe-eu-neuwagen-2904013",
-  "https://www.mydealz.de/deals/freenet-allnet-flat-200gb-im-telekom-netz-mit-5g-100mbit-und-waiputv-comfort-inklusive-mtl-kundbar-2904012",
-  "https://www.mydealz.de/deals/amazon-maxxis-premitra-all-season-ap3-suv-25555-r18-109w-xl-ganzjahresreifen-fur-5207eur-pro-stuck-inkl-versand-sonst-ab-ca-92eur-2904011",
-  "https://www.preisjaeger.at/deals/nur-heute-25-rabatt-auf-alles-375077",
   "https://www.dealabs.com/bons-plans/machine-a-granites-et-boissons-glacees-ninja-slushi-xl-moka-3495723",
   "https://www.dealabs.com/bons-plans/lego-star-wars-smart-play-la-hutte-de-yoda-et-lentrainement-jedi-75422-3495722",
   "https://www.dealabs.com/bons-plans/baskets-moto-homme-ixon-freaky-waterproof-noir-rouge-blanc-tailles-41-42-ou-45-3495721",
@@ -1558,7 +1546,19 @@
   "https://www.dealabs.com/bons-plans/jeu-de-societe-les-aventuriers-du-rail-europe-via-50-en-cagnotte-fidelite-moulins-les-metz-57-3496037",
   "https://nl.pepper.com/aanbiedingen/grensdeal-mediamarkt-saturn-btw-actie-oa-nintendo-434271",
   "https://www.hotukdeals.com/deals/echo-dot-5th-generation-with-alexa-early-access-upgrade-offer-without-returning-device-selected-accounts-who-currently-own-a-device-5078035",
-  "https://www.hotukdeals.com/deals/tommy-jeans-2734-5078034"
+  "https://www.hotukdeals.com/deals/tommy-jeans-2734-5078034",
+  "https://www.mydealz.de/deals/mcdonalds-app-2-klassiker-nach-wahl-fur-7eur-personalisiert-2904303",
+  "https://www.dealabs.com/bons-plans/album-photo-grupo-erik-paresseux-10x15cm-36-pochettes-3496046",
+  "https://www.dealabs.com/bons-plans/kit-memoire-ram-gskill-ripjaws-16-go-2x8-go-ddr4-3200-mhz-3496045",
+  "https://www.dealabs.com/bons-plans/sweat-homme-joma-faraon-manches-longues-3496044",
+  "https://www.dealabs.com/bons-plans/collier-chien-julius-k-9-avec-poignee-40mm-x-38-53cm-noir-gris-3496043",
+  "https://www.dealabs.com/bons-plans/cristiano-ronaldo-best-of-lego-editions-43012-3496042",
+  "https://www.dealabs.com/bons-plans/sneakers-nike-prix-membres-mycourir-3496041",
+  "https://www.dealabs.com/bons-plans/blush-bourjois-boite-ronde-34-rose-dor-pinceau-miroir-integre-3496039",
+  "https://www.hotukdeals.com/deals/staedtler-965-14lnbk-noris-scissors-for-children-left-handed-14-cm-ps101ps113-ss-extra-15-off-5-5078039",
+  "https://www.hotukdeals.com/deals/boss-hero-20-chronograph-43mm-steel-mens-watch-mpn-1514271-5078038",
+  "https://www.hotukdeals.com/deals/anitas-a4-chilled-pups-decoupage-sheet-accessories-supplies-for-craft-paper-craft-scrapbooking-card-making-5078037",
+  "https://www.hotukdeals.com/deals/2-pairs-manzi-childrens-striped-tights-opaque-striped-pattern-casual-pantyhose-4-6-years-5078036"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798665216.7551975,
-  "ebay": 1798665216.7551975
+  "ebay": 1798666137.4042604
  },
  "ebay_seen": {
   "187110721591": 139.1,
