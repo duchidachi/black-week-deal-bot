@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-31T09:40:21+00:00"
+   "checked": "2026-12-31T10:13:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-31T09:40:56+00:00"
+   "checked": "2026-12-31T10:12:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-31T09:39:04+00:00"
+   "checked": "2026-12-31T10:13:37+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,46 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-31T09:40:09+00:00"
+   "checked": "2026-12-31T10:13:53+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-31T09:39:39+00:00"
+   "checked": "2026-12-31T10:13:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-31T09:39:50+00:00"
+   "checked": "2026-12-31T10:12:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-31T09:39:20+00:00"
+   "checked": "2026-12-31T10:12:23+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/adidas-gorra-de-beisbol-unisex-algodon-negrablanca-2137084",
-  "https://www.chollometro.com/ofertas/chaqueta-bomber-negra-uaco-tallas-m-y-xl-tienda-oficial-del-real-betis-2137083",
-  "https://www.chollometro.com/ofertas/amazon-echo-dot-kids-5a-gen-dragon-wifi-altavoz-inteligente-alexa-2137082",
-  "https://www.hotukdeals.com/deals/9-pcs-hex-key-allen-wrench-set-multi-size-hexagon-wrench-set-with-38-316-516-116-and-more-discount-at-checkout-amazon-haul-5077962",
-  "https://www.hotukdeals.com/deals/disney-nightmare-before-christmas-my-busy-books-storybook-10-figurines-playmat-with-storybook-10-figurines-and-a-playmat-5077960",
-  "https://www.mydealz.de/deals/dead-island-2-ultimate-edition-playstation-5-prime-2904234",
-  "https://www.mydealz.de/deals/lego-40811-opferaltar-totenkopf-prime-2904230",
-  "https://www.mydealz.de/deals/keter-bar-shed-signature-ashwood-gartenbar-mit-theke-walnuss-279-218-cm-2864813",
-  "https://www.preisjaeger.at/deals/filiale-50-auf-bereits-reduzierte-artikel-375071",
-  "https://www.dealabs.com/bons-plans/netac-ssd-externe-2to-usb-c-32-3495985",
-  "https://nl.pepper.com/aanbiedingen/bowers-wilkins-am-1-buitenspeakers-wit-434261",
-  "https://www.mydealz.de/deals/lego-creator-31172-3in1-plattenspieler-mit-blumen-prime-2904236",
-  "https://www.mydealz.de/deals/12-monkeys-bruce-willis-digital-auch-prime-2904237",
-  "https://www.preisjaeger.at/deals/gratis-bioartikel-von-dm-bei-dmlive-am-1312027-ab-19-uhr-375097",
-  "https://www.dealabs.com/bons-plans/tv-55-tcl-55c7l-2026-sqd-mini-led-4k-144-hz-800-zones-dolby-vision-4x-hdmi-21-google-tv-via-odr-50eur-3495987",
   "https://www.chollometro.com/ofertas/dove-dove-mencare-gel-de-ducha-3-en-1-hidratante-para-cuerpo-cara-y-cabello-con-tecnologia-microhidratante-hidrata-las-24-horas-2137095",
   "https://www.chollometro.com/ofertas/polo-betis-2137088",
   "https://www.chollometro.com/ofertas/estacion-doble-de-carga-para-mandos-ps5-soporte-de-carga-con-indicador-led-rgb-2137093",
@@ -1558,7 +1543,22 @@
   "https://nl.pepper.com/aanbiedingen/mango-corduroy-slim-fit-broek-voor-heren-4-kleuren-maat-38-tm-48-434203",
   "https://www.hotukdeals.com/deals/funwhole-f9068-factory-house-of-music-building-set-with-light-kit-2654-pieces-5078344",
   "https://www.hotukdeals.com/deals/chunky-borg-lined-zip-through-hoodies-with-code-4-colours-available-5078342",
-  "https://www.hotukdeals.com/deals/russell-hobbs-upright-steam-mop-pink-5078341"
+  "https://www.hotukdeals.com/deals/russell-hobbs-upright-steam-mop-pink-5078341",
+  "https://www.mydealz.de/deals/yayo-pla-silk-11kg-2904503",
+  "https://www.dealabs.com/bons-plans/waterdrop-as13-filtre-sous-evier-en-inox-3496329",
+  "https://www.dealabs.com/bons-plans/dawnfolk-3496328",
+  "https://www.dealabs.com/bons-plans/via-paypal-velo-electrique-urbain-26-hillmiles-milecity-1-250-w-batterie-468-wh-7-vitesses-freins-a-disque-3496327",
+  "https://www.dealabs.com/bons-plans/veste-en-duvet-the-north-face-erebus-mineral-taille-xl-et-xxl-3496326",
+  "https://www.dealabs.com/bons-plans/lave-vaisselle-60-cm-siemens-sn23ec22ae-13-couverts-42-db-variospeed-plus-acier-brosse-noir-3496325",
+  "https://www.dealabs.com/bons-plans/cafe-en-grains-granaroma-caffe-vergnano-1882-1kg-via-coupon-3496314",
+  "https://www.dealabs.com/bons-plans/casier-a-bouteille-pour-72-bouteilles-couleur-noire-3496324",
+  "https://www.dealabs.com/bons-plans/xiaomi-18-pro-5g-dual-sim-noir-12-go256-go-3496323",
+  "https://www.dealabs.com/bons-plans/parka-piria-beige-zapa-femme-fourrure-veritable-de-tanuki-3496322",
+  "https://www.hotukdeals.com/deals/schwarzkopf-protect-repair-spray-150-ml-style-repair-up-to-230c-heat-protection-less-hair-breakage-heat-protectant-5078349",
+  "https://www.hotukdeals.com/deals/drumond-park-logo-mini-board-game-2nd-edition-5078348",
+  "https://www.hotukdeals.com/deals/handheld-shower-head-high-pressure-5-spray-mode-5078347",
+  "https://www.hotukdeals.com/deals/habitat-10-white-led-clip-on-candle-christmas-tree-lights-free-cc-5078346",
+  "https://www.hotukdeals.com/deals/ninja-staysharp-14-piece-stainless-steel-knife-set-charcoal-5078345"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798709932.7455325,
-  "ebay": 1798710985.6207237
+  "geizhals": 1798711914.710331,
+  "ebay": 1798711914.710331
  },
  "ebay_seen": {
   "187110721591": 139.1,
