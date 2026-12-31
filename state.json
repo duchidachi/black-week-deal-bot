@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/perfect-partners-2-garlic-baguettes-338g-at-farmfoods-5077752",
-  "https://www.mydealz.de/deals/instabank-m-januar-erhaltst-du-5-rabatt-auf-wohnen-einrichtung-und-mobel-2904096",
   "https://www.preisjaeger.at/deals/electronicpartner-irobot-roomba-combi-max-876-um-699-euro-onlinegeschaft-375088",
   "https://www.dealabs.com/bons-plans/dashcam-baseus-primetrip-vd1-3k-angle-140-gps-wi-fi-vision-nocturne-panneau-solaire-carte-microsd-32-go-3495850",
   "https://www.dealabs.com/bons-plans/razer-souris-gaming-sans-fil-basilisk-v3-x-hyperspeed-3495846",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/mcgregor-30l-steel-wet-and-dry-vacuum-cleaner774-free-cc-5078183",
   "https://www.hotukdeals.com/deals/asda-asda-folding-step-stool-5078187",
   "https://www.hotukdeals.com/deals/mcgregor-18v-2ah-cordless-drill-driver-free-cc-5078186",
-  "https://www.hotukdeals.com/deals/magnusson-workbench-640mm-free-cc-only-wcode-5078185"
+  "https://www.hotukdeals.com/deals/magnusson-workbench-640mm-free-cc-only-wcode-5078185",
+  "https://www.mydealz.de/deals/mediamarkt-19-2904377",
+  "https://www.hotukdeals.com/deals/dexter-double-oven-glove-free-cc-only-selected-stores-only-5078188"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798692088.372588,
-  "ebay": 1798692088.372588
+  "ebay": 1798693141.8074155
  },
  "ebay_seen": {
   "187110721591": 139.1,
