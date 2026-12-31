@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-31T21:09:15+00:00"
+   "checked": "2026-12-31T21:43:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-31T21:09:41+00:00"
+   "checked": "2026-12-31T21:42:50+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-31T21:10:20+00:00"
+   "checked": "2026-12-31T21:42:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-31T21:10:34+00:00"
+   "checked": "2026-12-31T21:41:52+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-31T21:09:29+00:00"
+   "checked": "2026-12-31T21:42:33+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-31T21:09:01+00:00"
+   "checked": "2026-12-31T21:43:04+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-31T21:10:52+00:00"
+   "checked": "2026-12-31T21:43:19+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/under-armour-curry-3z-25-unisex-zapatillas-de-baloncesto-varios-colores-2137727",
-  "https://www.chollometro.com/ofertas/pack-2xmattel-brick-shop-hot-wheels-cadillac-project-gtp-hypercar-maserati-mc20-2137726",
-  "https://www.chollometro.com/ofertas/everlast-mens-crossover-breathable-mesh-basketball-trainers-2137725",
-  "https://nl.pepper.com/aanbiedingen/creality-space-pi-v2-filament-dryer-filamentdroger-tot-75c-434309",
-  "https://www.hotukdeals.com/deals/abahub-heavy-duty-snow-tube-with-premium-canvas-cover-5078410",
-  "https://www.hotukdeals.com/deals/arran-sense-of-scotland-sale-5078409",
-  "https://www.hotukdeals.com/deals/harris-essentials-walls-ceilings-paint-brushes-3-brush-pack-1-15-2-5078408",
-  "https://www.hotukdeals.com/deals/disney-lilo-and-stitch-jewellery-kit-free-click-collect-5078407",
-  "https://www.hotukdeals.com/deals/veracosy-mens-suede-moccasin-slippers-memory-foam-sherpa-lined-anti-skid-size-9-chocolate-tan-sold-by-veracosy-direct-fba-5078406",
   "https://www.hotukdeals.com/deals/adidas-italy-dna-t-shirt-womens-blue-size-xxs-l-mens-white-size-s-xxl-ps2079-wcode-unidays-free-delivery-for-members-5078405",
   "https://www.hotukdeals.com/deals/levis-womens-heritage-jumpsuit-size-10-s-only-5078404",
   "https://www.mydealz.de/deals/makita-ddf-489-rtj-macpac-2x-5ah-ladegerat-2904538",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/ofertas/vahdam-te-oolong-del-himalaya-30-bolsitas-piramidales-2138317",
   "https://www.hotukdeals.com/deals/adidas-terrex-insulated-jacket-large-only-5078909",
   "https://www.hotukdeals.com/deals/q-pad-qh-20-gaming-headset-pc-playstation-xbox-switch-in-line-controls-rgb-5078910",
-  "https://www.hotukdeals.com/deals/20-off-selected-expert-skincare-with-code-skin20-5078911"
+  "https://www.hotukdeals.com/deals/20-off-selected-expert-skincare-with-code-skin20-5078911",
+  "https://www.mydealz.de/deals/lokal-bei-mainz-paul-baumann-sternwarte-kostenlos-teleskopsprechstunde-und-himmelsbeobachtung-am-9-und-10-januar-2027-2904736",
+  "https://www.mydealz.de/deals/bplatz-rasasi-hawas-ice-eau-de-parfum-fruchtig-frischer-duft-100ml-fur-2399-eur-inkl-versand-2904735",
+  "https://www.mydealz.de/deals/isterine-cool-mint-mundspulung-1000-ml-2872293",
+  "https://www.dealabs.com/bons-plans/chateau-de-coucy-entree-gratuite-les-3-janvier-7-fevrier-et-7-mars-2027-coucy-le-chateau-auffrique-02-3496685",
+  "https://www.chollometro.com/ofertas/loreal-paris-infaillible-matte-resistance-labial-liquido-2138319",
+  "https://www.chollometro.com/ofertas/felisept-home-comfort-frasco-de-recambio-feromonas-3-x-45ml-relajante-2138318",
+  "https://www.hotukdeals.com/deals/gearlite-led-torch-rechargeable-2-pack-2000lm-super-bright-adjustable-focus-flashlight-3-lighting-modes-waterproof-5078914",
+  "https://www.hotukdeals.com/deals/mrs-crimbles-large-choc-macaroons-225g-5078913",
+  "https://www.hotukdeals.com/deals/getd-ai-smart-translation-glasses-bluetooth-chatgpt-uv-protection-5078912"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798751325.3025708,
-  "ebay": 1798752375.1311371
+  "geizhals": 1798753298.0899026,
+  "ebay": 1798753298.0899026
  },
  "ebay_seen": {
   "187110721591": 139.1,
