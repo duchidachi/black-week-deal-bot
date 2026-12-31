@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-31T02:30:19+00:00"
+   "checked": "2026-12-31T03:03:18+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-31T02:30:55+00:00"
+   "checked": "2026-12-31T03:02:34+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-31T02:31:26+00:00"
+   "checked": "2026-12-31T03:03:48+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-31T02:31:10+00:00"
+   "checked": "2026-12-31T03:04:19+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-31T02:29:59+00:00"
+   "checked": "2026-12-31T03:03:00+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-31T02:30:38+00:00"
+   "checked": "2026-12-31T03:02:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-31T02:29:29+00:00"
+   "checked": "2026-12-31T03:03:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/nestle-quality-street-300g-at-farmfoods-5077738",
   "https://www.mydealz.de/deals/nzxt-h9-flow-rgb-2025-all-white-pc-gehause-midi-tower-4-lufter-dual-chamber-2x420-mm-radiator-gpu-bis-459-mm-bei-mindstar-2904091",
   "https://www.mydealz.de/deals/epic-games-store-pc-kostenlos-another-crabs-treasure-30122026-31122026-2904090",
   "https://www.mydealz.de/deals/nzxt-f360u-ultra-rgb-2026-gehauselufter-pc-lufter-weiss-3x120-mm-360-mm-rahmen-pwm-96-leds-bei-mindstar-versandkostenfrei-2904089",
@@ -1558,7 +1557,8 @@
   "https://www.dealabs.com/bons-plans/domyos-sweat-de-yoga-polaire-et-demi-zip-femme-bleu-3496152",
   "https://www.dealabs.com/bons-plans/decathlon-genouillere-de-maintien-droit-ou-gauche-avec-renforts-lateraux-3496151",
   "https://www.mydealz.de/deals/humble-bundle-gold-star-loadout-12-steam-spiele-fur-13-eur-u-a-moros-protocol-wildgate-renegade-edition-fobia-2904373",
-  "https://www.hotukdeals.com/deals/home-hero-12-pcs-cream-high-carbon-stainless-steel-kitchen-knife-set-5078156"
+  "https://www.hotukdeals.com/deals/home-hero-12-pcs-cream-high-carbon-stainless-steel-kitchen-knife-set-5078156",
+  "https://www.hotukdeals.com/deals/lidl-northern-ireland-avocado-69p-iceberg-lettuce-69p-organic-white-potatoes-ps149-gold-kiwi-99p-pink-onions-59p-organic-bananas-ps119-5078157"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798684157.4864602,
-  "ebay": 1798685213.930644
+  "geizhals": 1798686142.8216238,
+  "ebay": 1798686142.8216238
  },
  "ebay_seen": {
   "187110721591": 139.1,
