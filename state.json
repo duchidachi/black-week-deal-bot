@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-31T18:25:28+00:00"
+   "checked": "2026-12-31T18:58:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-31T18:26:36+00:00"
+   "checked": "2026-12-31T18:58:24+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-31T18:25:12+00:00"
+   "checked": "2026-12-31T18:57:56+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,51 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-31T18:26:10+00:00"
+   "checked": "2026-12-31T18:58:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-31T18:25:58+00:00"
+   "checked": "2026-12-31T18:58:49+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-31T18:25:46+00:00"
+   "checked": "2026-12-31T18:57:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-31T18:26:24+00:00"
+   "checked": "2026-12-31T18:59:21+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/casio-g-shock-metal-2100-series-44mm-bluetooth-solar-watch-with-code-5078321",
-  "https://www.hotukdeals.com/deals/boursin-garlic-herbs-soft-french-cream-cheese-150g-5078320",
-  "https://www.hotukdeals.com/deals/sweet-baby-rays-buffalo-wing-sauce-489g-ss-ps255-5078319",
-  "https://www.mydealz.de/deals/hava-r09-tischgeschirrspuler-3-massgedecke-5-liter-wassertank-ohne-festwasseranschluss-2904495",
-  "https://www.mydealz.de/deals/dr-martens-sale-extra-10-rabatt-auf-den-dms-sale-2904479",
-  "https://www.mydealz.de/deals/wurkkos-k1-taschenlampe-inkl-18650-akku-3000-mah-1850-lm-bis-400-m-spot-flut-rgb-licht-usb-c-magnet-ipx8-180-g-2904493",
-  "https://www.mydealz.de/deals/jahrlich-grusst-die-metabo-akku-aktion-2904492",
-  "https://www.preisjaeger.at/deals/tipp-apple-tv-4k-2026-4gen-128-gb-a19-chip-wi-fi-7-374587",
-  "https://www.preisjaeger.at/deals/spusu-50000-spezial-50gb1000-minsms-fur-7-monate-gratis-374927",
-  "https://www.preisjaeger.at/deals/educom-20-eur-gutscheincode-z-b-tarif-vamos-ole-5g-fur-001-eur-nutzen-nur-noch-bis-31122026-gultig-374979",
-  "https://www.preisjaeger.at/deals/payback-osterreich-8-fach-payback-punkte-4-cashback-beim-kauf-von-wunschgutscheinen-bis-26122026-374818",
-  "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-5700x-8-coeurs-16-threads-34-ghz-a-46-ghz-32-mo-de-cache-l3-65-w-socket-am4-3496297",
-  "https://www.dealabs.com/bons-plans/frontalier-belgique-ram-ddr5-1x8go-cl38-6000mhz-3496289",
-  "https://www.dealabs.com/bons-plans/chaussures-pour-homme-cat-caterpillar-hendon-fleece-en-nubuck-taille-405-au-445-3496283",
-  "https://www.dealabs.com/bons-plans/petkit-recharges-elimination-dodeurs-pura-max-et-x-4x50ml-3496295",
-  "https://www.dealabs.com/bons-plans/mini-pc-soyo-m5-ryzen-4300u-16-go-lpddr4-ssd-512-go-triple-ecran-4k-wi-fi-5-windows-11-pro-3496294",
-  "https://www.chollometro.com/ofertas/foreo-limpiador-facial-foreo-luna-4-play-de-silicona-con-8-intensidades-y-tecnologia-t-sonic-2137646",
-  "https://www.chollometro.com/ofertas/sudadera-con-capucha-puma-essentials-no-1-logo-mujer-negra-xs-l-xl-xxl-y-3xl-2200-eur-2137645",
-  "https://www.chollometro.com/ofertas/gabardina-negra-de-mujer-con-cinturon-en-rebajas-de-invierno-2137644",
-  "https://www.chollometro.com/ofertas/fizzy-pets-glow-up-pack-deluxe-de-bizak-mascota-interactiva-que-brilla-en-la-oscuridad-2137643",
   "https://nl.pepper.com/aanbiedingen/ere-via-stekkercom-standaard-15-commissie-met-vriendenkorting-te-verlagen-tot-10-434299",
   "https://nl.pepper.com/aanbiedingen/albert-heijn-alle-amuse-tylla-en-optifridge-bewaardozen-en-bekers-12-gratis-434298",
   "https://www.hotukdeals.com/deals/glenfiddich-12-year-old-single-malt-scotch-whisky-40-abv-70-cl-5078330",
@@ -1558,7 +1538,27 @@
   "https://www.hotukdeals.com/deals/haribo-supermix-sweets-party-tub-1kg-5078802",
   "https://www.hotukdeals.com/deals/ms-harry-potter-sorting-hat-light-up-snow-globe-5078801",
   "https://www.hotukdeals.com/deals/silver-cross-reef-2-accessory-bundle-caramel-5078800",
-  "https://www.hotukdeals.com/deals/honor-watch-6-smartwatch-fitness-tracker-dual-band-gps-with-code-samseuro-a-store-5078799"
+  "https://www.hotukdeals.com/deals/honor-watch-6-smartwatch-fitness-tracker-dual-band-gps-with-code-samseuro-a-store-5078799",
+  "https://www.mydealz.de/deals/breville-prima-latte-autoluxe-espressomaschine-weiss-2904716",
+  "https://www.mydealz.de/deals/gorewear-gore-tex-swiftride-grau-nur-xlxxl-2904715",
+  "https://www.dealabs.com/bons-plans/logitech-f710-3496649",
+  "https://www.dealabs.com/bons-plans/steelseries-arctis-nova-7-3496647",
+  "https://www.dealabs.com/bons-plans/jeu-concours-gratuit-sans-obligation-dachat-1000eur-en-carte-cadeau-the-bradery-valable-1-an-hors-collection-voyage-the-bradery-3496646",
+  "https://www.chollometro.com/ofertas/inside-cazadora-polipiel-capucha-2138206",
+  "https://www.chollometro.com/ofertas/milan-libreta-a5-encolada-papel-a-lineas-2138201",
+  "https://www.chollometro.com/ofertas/leggings-mujer-adidas-2138205",
+  "https://www.chollometro.com/ofertas/inside-chaqueta-efecto-piel-borreguito-2138204",
+  "https://www.chollometro.com/ofertas/roseisle-14y-special-release-2025-single-malt-whisky-07l-2138203",
+  "https://nl.pepper.com/aanbiedingen/amsterdam-bonaire-vanaf-eur380-retour-434297",
+  "https://www.hotukdeals.com/deals/comparethemarket-2-for-1-cinema-tickets-just-by-downloading-app-no-purchase-required-5078813",
+  "https://www.hotukdeals.com/deals/grand-theft-auto-the-trilogy-the-definitive-edition-xbox-one-xbox-series-xs-sold-by-ultimate-choice-w-code-5078812",
+  "https://www.hotukdeals.com/deals/asda-alpine-inspired-cheese-fondue-crisps-150g-5078811",
+  "https://www.hotukdeals.com/deals/cadbury-dairy-milk-lotus-biscoff-chocolate-bar-350-g-amazon-fresh-selected-locations-5078810",
+  "https://www.hotukdeals.com/deals/now-presents-clubland-cd-4-discs-w-code-delayed-despatch-free-cc-5078809",
+  "https://www.hotukdeals.com/deals/magcubic-l018-360-projector-650ansi-8k-android-14-native-1080p-with-auto-keystone-focus-wifi6-bt54-portable-outdoor-5078808",
+  "https://www.hotukdeals.com/deals/grand-theft-auto-the-trilogy-the-definitive-edition-nintendo-switch-sold-by-digital-imperium-w-code-5078807",
+  "https://www.hotukdeals.com/deals/cadbury-heroes-tub-475g-rollback-5078806",
+  "https://www.hotukdeals.com/deals/noco-gb20-500a-12v-boost-sport-jump-starter-5078805"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798741479.5275335,
-  "ebay": 1798742518.3886707
+  "geizhals": 1798743441.4356267,
+  "ebay": 1798743441.4356267
  },
  "ebay_seen": {
   "187110721591": 139.1,
