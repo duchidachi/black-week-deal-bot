@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/mega-recopilacion-productos-reacondicionados-amazon-2137600",
-  "https://www.chollometro.com/ofertas/dragon-ball-z-kakarot-daima-edition-ps5-2137599",
-  "https://www.chollometro.com/ofertas/croacia-vuelos-directos-de-ida-y-vuelta-a-dubrovnik-por-56-eur-marzo-desde-barcelona-2137597",
-  "https://www.chollometro.com/ofertas/motorola-razr-60-ultra-16-gb512-gb-snapdragon-8-elite-con-10-en-la-app-2137596",
-  "https://www.chollometro.com/ofertas/auriculares-gaming-corsair-hs55-stereo-pc-ps5-y-xbox-2137593",
   "https://www.hotukdeals.com/deals/by-amazon-baby-wipes-99-water-720-wipes-unscented-12-pack-of-60-ultra-sensitive-with-disney-ps840-ps714-ss-5078305",
   "https://www.hotukdeals.com/deals/hollow-knight-silksong-switch-2-5078304",
   "https://www.hotukdeals.com/deals/sunmer-folding-camping-chairs-extra-wide-lightweight-outdoor-chairs-with-armrests-and-cup-holder-120-kg-capacity-black-5078303",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/bosch-8x-pro-wood-brad-point-drill-bit-set-5078773",
   "https://www.hotukdeals.com/deals/battlefield-6-phantom-edition-xbox-series-x-disc-5078772",
   "https://www.hotukdeals.com/deals/tesco-brandy-butter-200g-clubcard-price-5078771",
-  "https://www.hotukdeals.com/deals/heinz-sriracha-sauces-sweet-mayo-spicy-400ml-heron-foods-newport-5078770"
+  "https://www.hotukdeals.com/deals/heinz-sriracha-sauces-sweet-mayo-spicy-400ml-heron-foods-newport-5078770",
+  "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g-pro-x-superlight-2-se-lightspeed-blanche-3496625",
+  "https://www.hotukdeals.com/deals/reeses-peanut-butter-cup-american-candy-snack-size-5-pack-77g-ps115-with-ss-5078777",
+  "https://www.hotukdeals.com/deals/ps5-bonus-cashback-when-you-opt-in-spend-ps25-on-takeaway-deliveroo-just-eat-dominos-5078776",
+  "https://www.hotukdeals.com/deals/adidas-football-5078775",
+  "https://www.hotukdeals.com/deals/mattel-disney-and-pixar-toy-story-5-interactables-forky-5078774"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798739521.6774042,
-  "ebay": 1798739521.6774042
+  "ebay": 1798740556.8089938
  },
  "ebay_seen": {
   "187110721591": 139.1,
