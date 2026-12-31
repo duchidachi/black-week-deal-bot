@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/last-minute-silvester-schnappchen-wellness-genusshotel-2904144",
-  "https://www.mydealz.de/deals/lidl-tanzender-roboter-inkl-gummibonbons-pralinen-fur-383eur-statt-1299eur-2904148",
-  "https://www.mydealz.de/deals/razer-ornata-v3-tkl-gaming-tastatur-mecha-membran-switches-mit-anti-uv-beschichtung-beleuchtete-separate-medientasten-2886159",
-  "https://www.mydealz.de/deals/deutsche-bahn-mit-dem-zug-nach-prag-ab-1499-eur-hin-und-ruckfahrt-ab-2998-eur-u27-ab-1399-eur-2904147",
-  "https://www.preisjaeger.at/deals/playstation-plus-januar-2027-375094",
-  "https://www.dealabs.com/bons-plans/ps-essentialextrapremium-kena-etc-offerts-sur-ps5ps4-3495883",
-  "https://www.dealabs.com/bons-plans/lot-de-4-panneaux-muraux-art3d-acoustiques-a-lattes-en-bois-60-x-30-x-1-cm-3495881",
   "https://www.dealabs.com/bons-plans/creme-riche-regenerante-lancome-absolue-precious-cells-60ml-via-code-lfbonus-3495882",
   "https://www.dealabs.com/bons-plans/oasis-lot-de-24-canettes-doasis-tropical-24-x-33-cl-3495871",
   "https://www.chollometro.com/ofertas/20-metros-cable-rj-45-cat7-2136906",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/chaqueta-beige-superdry-2137452",
   "https://www.hotukdeals.com/deals/hotel-chocolat-festive-favourites-stocking-filler-trio-330g-5078227",
   "https://www.hotukdeals.com/deals/longines-hydroquest-42mm-automatic-5078226",
-  "https://www.hotukdeals.com/deals/eufy-e340-floodlight-canera-5078108"
+  "https://www.hotukdeals.com/deals/eufy-e340-floodlight-canera-5078108",
+  "https://www.dealabs.com/bons-plans/watercooling-360mm-pccooler-ds360pro-digital-refroidissement-avec-moniteur-numeriquetdp-315w-3496214",
+  "https://www.dealabs.com/bons-plans/bouteille-d15l-de-pastis-ricard-45-vol-soit-1316eurl-via-1018eur-sur-carte-fidelite-3496204",
+  "https://www.dealabs.com/bons-plans/chariot-de-transport-pliable-muwo-100-l-max-110-kg-bleunoir-3496202",
+  "https://www.dealabs.com/bons-plans/sportinator-punching-ball-sur-pied-avec-poire-de-frappe-et-gants-de-boxe-3496203",
+  "https://www.chollometro.com/ofertas/jack-jones-trunks-10-pack-trunks-2137458",
+  "https://www.hotukdeals.com/deals/2012-4k-uhd-hdr-to-buy-prime-video-5078230",
+  "https://www.hotukdeals.com/deals/aquafresh-complete-care-whitening-fluoride-toothpaste-pack-of-4-x-75ml-5078228"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798702001.3078516,
-  "ebay": 1798702001.3078516
+  "ebay": 1798703045.961403
  },
  "ebay_seen": {
   "187110721591": 139.1,
