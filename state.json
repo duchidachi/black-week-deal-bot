@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/harvey-nichols-fragrance-calendar-in-the-sale-5077714",
-  "https://www.hotukdeals.com/deals/nemiroff-de-luxe-vodka-1l-ps1813-save-ps437-at-checkout-5077713",
-  "https://www.hotukdeals.com/deals/v-color-prism-pro-rgb-32gb-2x16gb-ddr4-3200mhz-c16-ps19999-next-best-ps22898-at-overclockers-5077711",
-  "https://www.hotukdeals.com/deals/corsair-k65-plus-wireless-75-rgb-mechanical-keyboard-mlx-red-ps9998-delivered-next-best-ps13999-at-scan-5077709",
-  "https://www.hotukdeals.com/deals/maybelline-mascara-lash-sensational-volumizing-5077710",
   "https://www.hotukdeals.com/deals/shadow-base-800-fx-black-argb-pc-case-ps7999-next-best-ps13999-at-awd-it-5077706",
   "https://www.hotukdeals.com/deals/rab-mens-superflux-fleece-jacket-tempest-blue-sizes-m-l-5077708",
   "https://www.hotukdeals.com/deals/sekiro-shadows-die-twice-goty-5077707",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/lego-harry-potter-76466-philosophers-stone-collectors-edition-happy-hour-deal-9pm-31122026-5078114",
   "https://www.hotukdeals.com/deals/floor-lamp-black-free-cc-5078113",
   "https://www.hotukdeals.com/deals/adidas-tokyo-shoes-various-colours-free-delivery-for-members-5078112",
-  "https://www.hotukdeals.com/deals/jam-filled-doughnut-3-for-ps1-5078110"
+  "https://www.hotukdeals.com/deals/jam-filled-doughnut-3-for-ps1-5078110",
+  "https://www.preisjaeger.at/deals/annas-quest-pc-kostenlos-bei-gog-holen-und-behalten-375086",
+  "https://www.chollometro.com/ofertas/final-fantasy-vii-rebirth-switch-2-pal-espana-game-key-card-juego-nuevo-original-precintado-para-nintendo-switch-2-2137337",
+  "https://www.hotukdeals.com/deals/mirrored-narrow-tallboy-white-free-cc-5078117",
+  "https://www.hotukdeals.com/deals/free-tesco-stonebaked-pizza-various-flavours-via-clubcard-app-selected-accounts-5078116",
+  "https://www.hotukdeals.com/deals/new-balance-1906-trainers-black-metallic-size-4-wcode-blue-light-card-free-cc-5078115"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798676317.1578462,
-  "ebay": 1798676317.1578462
+  "ebay": 1798677244.1289134
  },
  "ebay_seen": {
   "187110721591": 139.1,
