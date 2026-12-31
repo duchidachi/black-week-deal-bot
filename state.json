@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/grand-seiko-5077978",
-  "https://www.hotukdeals.com/deals/habitat-otto-6-drawer-chest-white-5077977",
-  "https://www.mydealz.de/deals/gradient-ultra-watch-face-wearos-watchfacegoogle-play-store-2904251",
-  "https://www.mydealz.de/deals/lokal-stuhr-brinkum-marktkauf-apple-iphone-air-256-gb-fur-699-eur-iphone-16-128-gb-fur-499-eur-2904250",
-  "https://www.dealabs.com/bons-plans/logitech-mx-master-4-3496000",
-  "https://www.dealabs.com/bons-plans/machine-a-cafe-a-grains-krups-essential-ea2004e0-buse-vapeur-15-bars-en-magasin-3495999",
-  "https://www.dealabs.com/bons-plans/ugreen-station-daccueil-11-en-1-pour-mac-avec-boitier-ssd-nvme-3495997",
-  "https://www.dealabs.com/bons-plans/via-app-pull-col-roule-100-coton-lacoste-tailles-xs-a-xxl-3479112",
-  "https://www.dealabs.com/bons-plans/manette-sony-dualsense-ps5-3495996",
-  "https://www.dealabs.com/bons-plans/puma-caven-iii-3482085",
-  "https://www.hotukdeals.com/deals/leeds-united-goalie-socks-orange-half-price-all-sizes-5077985",
-  "https://www.hotukdeals.com/deals/clairefontaine-96052c-glued-pad-pastelmat-n7-12-sheets-special-card-for-dry-pastels-18x24-cm-360g-4-assorted-colors-5077983",
-  "https://www.hotukdeals.com/deals/garmin-fenix-8-signet-exclusive-colour-slate-grey-black-band-47mm-smartwatch-5077982",
-  "https://www.hotukdeals.com/deals/tp-link-archer-nx600-5g-router-with-sim-slot-ax3600-wifi6-dual-band-router-5077981",
   "https://www.preisjaeger.at/deals/apple-13-ipad-air-gen-8-modell-2026-mit-m4-liquid-retina-display-512-gb-375073",
   "https://www.dealabs.com/bons-plans/quiz-stranger-things-3496001",
   "https://www.hotukdeals.com/deals/shark-neverchange5-air-purifier-compact-pro-hp072uk-whitelavendarmintquartz-5077986",
@@ -1558,7 +1544,21 @@
   "https://www.hotukdeals.com/deals/1above-strong-brown-wooden-made-by-natural-wood-and-non-slip-trouser-bar-coat-hangers-strong-shoulder-notches-20-5078361",
   "https://www.hotukdeals.com/deals/moncler-pour-home-sunrise-eau-de-parfum-100ml-fragrance-gift-set-5078360",
   "https://www.hotukdeals.com/deals/bellarom-xxl-caffe-crema-classico-12kg-5078359",
-  "https://www.hotukdeals.com/deals/hotel-chocolate-everything-5078358"
+  "https://www.hotukdeals.com/deals/hotel-chocolate-everything-5078358",
+  "https://www.mydealz.de/deals/borken-2-std-gratis-eislaufen-zur-eroffnung-der-echteisbahn-am-0801-16-18-uhr-regular-450-eur-2904516",
+  "https://www.mydealz.de/deals/penny-app-swiffer-dry-clean-fresh-trockene-bodentucher-wischtucher-90er-giga-pack-11-centstuck-bis-0201-2904515",
+  "https://www.mydealz.de/deals/prime-skechers-madchen-contour-foam-slip-inturnschuhe-grosse-275-2904514",
+  "https://www.mydealz.de/deals/parkside-langstiel-heckenschere-pehsl-800-a1-tagesangebot-2904513",
+  "https://www.mydealz.de/deals/rauchfrei-ins-neue-jahr-2-rauchstopp-apps-kostenlos-statt-bis-zu-231eur-90-tage-auf-rezept-gesetzliche-krankenkassen-2904512",
+  "https://www.mydealz.de/deals/steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511",
+  "https://www.dealabs.com/bons-plans/defroisseur-vapeur-steamone-euns150b-v2-karl-2000-w-pret-en-30-s-retrait-magasin-3496341",
+  "https://www.dealabs.com/bons-plans/disque-dhalterophilie-calibre-domyos-15-kg-a-lunite-alesage-50-mm-retrait-gratuit-en-magasin-3496340",
+  "https://www.chollometro.com/ofertas/linterna-proyector-para-ninos-con-24-imagenes-de-dinosaurios-y-resumen-del-nombre-2137688",
+  "https://www.hotukdeals.com/deals/sekonda-motion-plus-smart-watch-36mm-pink-silicone-strap-30224-ps3499-at-amazon-5078369",
+  "https://www.hotukdeals.com/deals/tronic-bladeless-fan-heater-with-air-purifier-5078368",
+  "https://www.hotukdeals.com/deals/free-lidl-bakery-treat-5078367",
+  "https://www.hotukdeals.com/deals/childrens-liquid-paracetamol-5078366",
+  "https://www.hotukdeals.com/deals/sekonda-palette-womens-analogue-watch-36mm-pink-silicone-strap-ps1799-at-amazon-5078365"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798711914.710331,
-  "ebay": 1798711914.710331
+  "ebay": 1798712960.5277965
  },
  "ebay_seen": {
   "187110721591": 139.1,
