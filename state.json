@@ -59,21 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sudadera-con-capucha-jack-jones-turbulence-tallas-xs-s-m-y-l-2137314",
-  "https://www.chollometro.com/ofertas/teclado-gaming-inalambrico-bluetooth-87-teclas-y-bateria-de-4000-mah-2137313",
-  "https://www.chollometro.com/ofertas/pop-funko-marvel-hawkeye-tv-show-maya-lopez-merchandising-oficial-de-superheroes-2137312",
-  "https://www.chollometro.com/ofertas/candado-de-seguridad-universal-startech-2-m-para-portatiles-por-1958-eur-habitual-4761-eur-2137311",
-  "https://www.chollometro.com/ofertas/carcasa-ssd-m2-maclean-mce443-compatible-nvme-y-sata-por-1076-eur-2137310",
-  "https://www.chollometro.com/ofertas/hub-usb-c-nilox-6-en-1-slim-por-1350-eur-habitual-2399-eur-2137309",
-  "https://www.chollometro.com/ofertas/call-of-duty-modern-warfare-4-switch-2-2137308",
-  "https://www.chollometro.com/ofertas/ubongo-juego-de-mesa-devir-2137307",
-  "https://www.hotukdeals.com/deals/epson-29-yellow-strawberry-genuine-claria-home-ink-5078096",
-  "https://www.mydealz.de/deals/nintendo-switch-lost-in-random-grusel-action-adventure-von-ea-nintendo-eshop-metacritic-78-73-2904360",
-  "https://www.mydealz.de/deals/the-end-of-oak-street-499eur-uhd-digital-apple-tv-2904359",
-  "https://www.dealabs.com/bons-plans/montre-casio-g-shock-classic-gbm-2100a-1a2er-3496112",
-  "https://www.chollometro.com/ofertas/chimenea-electrica-homavo-23g-2000-w-blanco-2137324",
-  "https://www.chollometro.com/ofertas/raton-gaming-hoopond-m1-ultraligero-de-69-g-7-botones-y-hasta-6400-dpi-2137322",
-  "https://www.chollometro.com/ofertas/ps5-suicide-squad-kill-the-justice-league-2137321",
   "https://www.chollometro.com/ofertas/pata-negra-sauvignon-blanc-vino-blanco-do-rueda-caja-de-6-botellas-x-750-ml-2137320",
   "https://www.chollometro.com/ofertas/dr-oetker-molde-para-hornear-con-forma-de-bolas-blanco-2137319",
   "https://www.chollometro.com/ofertas/webcam-angetube-4k-con-enfoque-automatico-pdaf-y-full-hd-a-60-fps-para-pc-y-streaming-2137317",
@@ -1558,7 +1543,22 @@
   "https://www.chollometro.com/ofertas/vaseline-locion-hidratante-de-aloe-vera-400ml-2137855",
   "https://www.hotukdeals.com/deals/kit-kat-chunky-giant-carton-320gyorkie-giant-carton-368g-in-store-sainsburys-enfield-5078550",
   "https://www.hotukdeals.com/deals/dr-pepper-cherry-crush-8x-can-pack-2-for-ps3-online-and-instore-5078549",
-  "https://www.hotukdeals.com/deals/clarks-outlet-up-to-70-off-extra-10-off-applied-at-checkout-free-delivery-porlock-lee-ps1980-ashcombe-gore-tex-ps3960-more-5078547"
+  "https://www.hotukdeals.com/deals/clarks-outlet-up-to-70-off-extra-10-off-applied-at-checkout-free-delivery-porlock-lee-ps1980-ashcombe-gore-tex-ps3960-more-5078547",
+  "https://www.mydealz.de/deals/xiaomi-smart-band-11-eu-warehouse-2904602",
+  "https://www.mydealz.de/deals/apple-airpods-pro-3-2904601",
+  "https://www.mydealz.de/deals/strom-zahler-heute-fotografieren-und-an-den-anbieter-melden-stromsteuer-sinkt-ab-112027-2904600",
+  "https://www.mydealz.de/deals/8-tage-7-un-turkei-side-inkl-fluge-transfer-5-hotel-all-inclusive-ab-516eur-pp-ende-april-anfang-mai-2901281",
+  "https://www.mydealz.de/deals/dyson-supersonic-nural-haartrockner-ceramic-pinkrosegold-1600-watt-fur-229-eur-inkl-versand-mediamarkt-2904599",
+  "https://www.dealabs.com/bons-plans/target-darts-k-flex-you-win-n2-court-3496450",
+  "https://www.dealabs.com/bons-plans/figurine-funko-pop-bluey-3496449",
+  "https://www.dealabs.com/bons-plans/figurine-funko-pop-toy-story-5-buzz-leclair-3496448",
+  "https://www.dealabs.com/bons-plans/kit-barrettes-memoire-32go-2x16go-dimm-ddr5-corsair-vengeance-5200mhz-amd-expo-noir-3496447",
+  "https://nl.pepper.com/aanbiedingen/g-star-washed-open-neck-gebreide-trui-dames-met-code-bruin-xxs-tm-xl-434197",
+  "https://www.hotukdeals.com/deals/yummiland-lip-gloss-doll-mystery-color-change-poppy-melonberry-includes-1-doll-diy-lip-gloss-removable-keychain-cosmetic-play-5078555",
+  "https://www.hotukdeals.com/deals/goodfellas-remastered-de-niro-pesci-liotta-1990-4k-digital-dolby-vision-5078554",
+  "https://www.hotukdeals.com/deals/stanley-fatmax-5m16-tape-measure-blade-armour-coating-33m-tape-standout-magnetic-hook-end-5078553",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-slim-fit-cotton-pique-polo-shirt-xl-rich-hazel-5078552",
+  "https://www.hotukdeals.com/deals/shark-chillpill-3-in-1-fan-with-travel-case-midnight-refurb-fa025uk-5078551"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -2290,7 +2290,8 @@
   "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
   "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
   "https://www.mydealz.de/deals/gratis-grundgesetz-fur-die-bundesrepublik-deutschland-kostenlos-bestellen-auch-auf-russisch-arabisch-und-turkisch-bestellbar-2688179",
-  "https://www.mydealz.de/deals/adidas-mens-terrex-eastrail-3-climaproof-wanderschuh-verschiede-grossen-und-farben-ab-4960eur-2870365"
+  "https://www.mydealz.de/deals/adidas-mens-terrex-eastrail-3-climaproof-wanderschuh-verschiede-grossen-und-farben-ab-4960eur-2870365",
+  "https://www.mydealz.de/deals/lg-27bp55u-b-4k-uhd-27-monitor-684-cm-3840-x-2160-pixel-ips-60-hz-300-cdm2-2x-hdmi-20-displayport-14-usb-c-2x-usb-30-2891930"
  ],
  "geizhals": {}
 }
