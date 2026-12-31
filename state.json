@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-31T12:24:49+00:00"
+   "checked": "2026-12-31T12:57:10+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-31T12:23:59+00:00"
+   "checked": "2026-12-31T12:57:44+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-31T12:23:48+00:00"
+   "checked": "2026-12-31T12:57:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-31T12:25:36+00:00"
+   "checked": "2026-12-31T12:58:14+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-31T12:24:35+00:00"
+   "checked": "2026-12-31T12:56:56+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-31T12:24:20+00:00"
+   "checked": "2026-12-31T12:56:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-31T12:25:21+00:00"
+   "checked": "2026-12-31T12:57:28+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/mixmashers-transformers-bumblebee-figura-de-accion-mix-and-match-y-accesorios-2137293",
-  "https://www.chollometro.com/ofertas/playstation-ratchet-clank-una-dimension-aparte-2137292",
-  "https://www.chollometro.com/ofertas/funko-pop-movies-ij5-indiana-jones-indiana-jones-5-2137291",
-  "https://www.hotukdeals.com/deals/philips-600i-series-air-purifier-5078094",
-  "https://www.hotukdeals.com/deals/neutradol-dustbin-odour-destroyer-citrus-fresh-5078093",
-  "https://www.hotukdeals.com/deals/angostura-1787-15-year-old-special-reserve-super-premium-caribbean-rum-40-abv-70cl-aged-15-years-in-charred-oak-casks-5078092",
-  "https://www.preisjaeger.at/gutschein/lidl-reisen-5-cashback-375085",
-  "https://www.dealabs.com/bons-plans/chaussures-femme-adidas-vl-court-30-blancargent-metallise-3496110",
-  "https://www.dealabs.com/bons-plans/precommande-tomb-raider-legacy-of-atlantis-deluxe-edition-nintendo-switch-2-10-cagnotte-sur-la-carte-3496111",
-  "https://www.chollometro.com/ofertas/the-shave-factory-comb-over-power-44-arcilla-pelo-mate-150-g-fijacion-55-y-brillo-15-textura-y-definicion-para-un-peinado-natural-2137316",
-  "https://www.chollometro.com/ofertas/jurassic-world-evolution-complete-edition-2137315",
   "https://www.chollometro.com/ofertas/sudadera-con-capucha-jack-jones-turbulence-tallas-xs-s-m-y-l-2137314",
   "https://www.chollometro.com/ofertas/teclado-gaming-inalambrico-bluetooth-87-teclas-y-bateria-de-4000-mah-2137313",
   "https://www.chollometro.com/ofertas/pop-funko-marvel-hawkeye-tv-show-maya-lopez-merchandising-oficial-de-superheroes-2137312",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/kef-lsx-ii-lt-wireless-hi-fi-speakers-sage-green-airplay-2-chromecast-usb-c-ethernet-5078544",
   "https://www.hotukdeals.com/deals/reissmat-john-lewis-sheepskin-ladies-leather-coat-5078543",
   "https://www.hotukdeals.com/deals/buffalo-springfield-buffalo-springfield-cd-album-5078542",
-  "https://www.hotukdeals.com/deals/canon-lens-rf-45mm-f12-stm-prime-camera-lens-with-super-fast-f12-aperture-5078541"
+  "https://www.hotukdeals.com/deals/canon-lens-rf-45mm-f12-stm-prime-camera-lens-with-super-fast-f12-aperture-5078541",
+  "https://www.mydealz.de/deals/lg-ultragear-evo-gx9-45gx950b-b-45-oled-monitor-5k2k-165330-hz-dual-mode-003-ms-800r-freesync-premium-pro-usb-c-90-w-2904598",
+  "https://www.mydealz.de/deals/eff-175478-lg77-zoll-lg-oled-evo-ai-c6e-4k-smart-tv-2026-2700-nits-tandem-oled-2-paypal-2904597",
+  "https://www.dealabs.com/bons-plans/filet-de-poulet-15-kg-3496445",
+  "https://www.dealabs.com/bons-plans/instant-pot-pro-3496444",
+  "https://www.chollometro.com/ofertas/recopilacion-quiksilver-al-50-en-su-web-oficial-25-articulos-desde-11eur-chaqueta-one-piece-50eur-camisetas-15eur-gore-tex-175eur-2137863",
+  "https://www.chollometro.com/ofertas/new-balance-fresh-foam-x-more-v6-zapatillas-running-asfalto-salt-water-2137862",
+  "https://www.chollometro.com/ofertas/x2nyx-professional-makeup-lip-lingerie-xxl-labial-liquido-mate-16-h-formula-ligera-no-se-agrieta-no-se-transfiere-lip-lingerie-xxl-2137856",
+  "https://www.chollometro.com/ofertas/vaseline-locion-hidratante-de-aloe-vera-400ml-2137855",
+  "https://www.hotukdeals.com/deals/kit-kat-chunky-giant-carton-320gyorkie-giant-carton-368g-in-store-sainsburys-enfield-5078550",
+  "https://www.hotukdeals.com/deals/dr-pepper-cherry-crush-8x-can-pack-2-for-ps3-online-and-instore-5078549",
+  "https://www.hotukdeals.com/deals/clarks-outlet-up-to-70-off-extra-10-off-applied-at-checkout-free-delivery-porlock-lee-ps1980-ashcombe-gore-tex-ps3960-more-5078547"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798719809.5527372,
-  "ebay": 1798720858.1841257
+  "geizhals": 1798721780.6949518,
+  "ebay": 1798721780.6949518
  },
  "ebay_seen": {
   "187110721591": 139.1,
