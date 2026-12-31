@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/braun-all-in-one-trimmer-style-kit-series-3-mgk3410-6-in-1-beard-hair-with-code-5078414",
-  "https://www.mydealz.de/deals/wieder-verfugbar-2904542",
-  "https://www.mydealz.de/deals/juist-7-nachte-4-nordseehotel-freese-doppelzimmer-mit-fruhstuck-hallenbad-sauna-478-eur-fur-2-anreise-11-30-jan-2904540",
   "https://www.mydealz.de/deals/volkswagen-vw-idbuzz-cargo-190-ps-58-kwh-auch-als-pro-286-ps-oder-4motion-mit-340ps-79-kwh-oder-lr-5j-garantie-dt-neuwagen-2904543",
   "https://www.dealabs.com/bons-plans/sharmeal-booster-batterie-voiture-10000a-demarreur-batterie-voiture-portabletout-essence-ou-10l-diesel-12v-jump-starter-vendeur-tiers-3496393",
   "https://www.dealabs.com/bons-plans/modelisme-ferroviaire-roco-71416-serie-420-3496392",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/tommy-hilfiger-herren-lightweight-knitted-runner-fm0fm05756-low-top-sneaker-in-blue-desert-sky-gr-40-405-42-455-prime-2904740",
   "https://www.mydealz.de/deals/loving-a-vampire-is-total-chaos-a-paranormal-dark-rom-com-gratis-ebook-amazon-kindle-42-6400-bewertungen-2904739",
   "https://www.chollometro.com/ofertas/oporto-2-noches-hotel-3-desayunos-crucero-visita-bodega-habitacion-superior-fechas-hasta-finales-de-marzo-2138330",
-  "https://www.hotukdeals.com/deals/realme-gt8-pro-16512gb-snapdragon-8-elite-gen-5-ricoh-gr-camera-system-200mp-telephoto-7000mah-battery-samseuro-store-ships-from-uk-5078917"
+  "https://www.hotukdeals.com/deals/realme-gt8-pro-16512gb-snapdragon-8-elite-gen-5-ricoh-gr-camera-system-200mp-telephoto-7000mah-battery-samseuro-store-ships-from-uk-5078917",
+  "https://www.mydealz.de/deals/peter-pan-die-komplette-serie-blu-ray-2889868",
+  "https://www.chollometro.com/ofertas/zuru-hug-a-lumps-baby-series-2-pack-de-3-peluches-con-peso-2138331",
+  "https://www.hotukdeals.com/deals/lg-55g64lw-4k-oled-tv-5078925"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798755269.582693,
-  "ebay": 1798755269.582693
+  "ebay": 1798756316.9801514
  },
  "ebay_seen": {
   "187110721591": 139.1,
