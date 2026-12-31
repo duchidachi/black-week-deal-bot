@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sudadera-levis-vintage-con-cuello-de-pico-gris-para-mujer-2136698",
-  "https://www.chollometro.com/ofertas/lego-dc-logotipo-de-batman-76330-2136697",
-  "https://www.chollometro.com/cupones/25-en-toda-la-web-de-sharkninja-excepto-accesorios-y-componentes-2136699",
-  "https://www.chollometro.com/ofertas/lego-star-wars-casco-de-jango-fett-75408-2136696",
-  "https://www.chollometro.com/ofertas/beurer-fm-90-masajeador-de-pies-shiatsu-con-calor-y-presion-de-aire-amazon-2136694",
-  "https://www.hotukdeals.com/deals/ninja-slushi-frozen-drink-maker-and-ninja-cold-press-juicer-bundle-5077682",
-  "https://www.hotukdeals.com/deals/lego-icons-mayors-mansion-11383-discount-at-checkout-5077681",
-  "https://www.mydealz.de/deals/shelly-smart-plug-s-gen3-bei-hornbach-2904053",
-  "https://www.mydealz.de/deals/tommy-hilfiger-damen-triangel-bh-gerippt-uw0uw06271-grey-light-grey-heather-grossen-xs-s-l-xl-prime-2904052",
-  "https://www.mydealz.de/deals/roteinriegel-fitness-snacks-stark-reduziert-maxi-nutrition-waffle-bars-fur-10-eur-esn-barebells-mehr-5-eur-gutscheincode-2904051",
-  "https://www.dealabs.com/bons-plans/veste-de-running-nike-air-homme-deperlante-plusieurs-coloris-du-xs-au-xxl-3495793",
-  "https://nl.pepper.com/aanbiedingen/dusseldorf-seattle-vanaf-eur366-retour-september-2027-434234",
   "https://www.hotukdeals.com/deals/microsoft-365-family-6-people-2-tb-cloud-storage-personal-sub-ps5949-1-year-subscription-annual-auto-renewing-amazon-sub-5077685",
   "https://www.hotukdeals.com/deals/robocop-rogue-city-collection-both-games-all-dlc-pc-steam-sold-by-keyverse-w-code-5077684",
   "https://www.dealabs.com/bons-plans/lego-marvel-lheliporteur-du-shield-76354-avec-coupon-de-111-euros-3495798",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/neutradol-dustbin-odour-destroyer-citrus-fresh-5078093",
   "https://www.hotukdeals.com/deals/angostura-1787-15-year-old-special-reserve-super-premium-caribbean-rum-40-abv-70cl-aged-15-years-in-charred-oak-casks-5078092",
   "https://www.preisjaeger.at/gutschein/lidl-reisen-5-cashback-375085",
-  "https://www.dealabs.com/bons-plans/chaussures-femme-adidas-vl-court-30-blancargent-metallise-3496110"
+  "https://www.dealabs.com/bons-plans/chaussures-femme-adidas-vl-court-30-blancargent-metallise-3496110",
+  "https://www.dealabs.com/bons-plans/precommande-tomb-raider-legacy-of-atlantis-deluxe-edition-nintendo-switch-2-10-cagnotte-sur-la-carte-3496111",
+  "https://www.chollometro.com/ofertas/the-shave-factory-comb-over-power-44-arcilla-pelo-mate-150-g-fijacion-55-y-brillo-15-textura-y-definicion-para-un-peinado-natural-2137316",
+  "https://www.chollometro.com/ofertas/jurassic-world-evolution-complete-edition-2137315",
+  "https://www.chollometro.com/ofertas/sudadera-con-capucha-jack-jones-turbulence-tallas-xs-s-m-y-l-2137314",
+  "https://www.chollometro.com/ofertas/teclado-gaming-inalambrico-bluetooth-87-teclas-y-bateria-de-4000-mah-2137313",
+  "https://www.chollometro.com/ofertas/pop-funko-marvel-hawkeye-tv-show-maya-lopez-merchandising-oficial-de-superheroes-2137312",
+  "https://www.chollometro.com/ofertas/candado-de-seguridad-universal-startech-2-m-para-portatiles-por-1958-eur-habitual-4761-eur-2137311",
+  "https://www.chollometro.com/ofertas/carcasa-ssd-m2-maclean-mce443-compatible-nvme-y-sata-por-1076-eur-2137310",
+  "https://www.chollometro.com/ofertas/hub-usb-c-nilox-6-en-1-slim-por-1350-eur-habitual-2399-eur-2137309",
+  "https://www.chollometro.com/ofertas/call-of-duty-modern-warfare-4-switch-2-2137308",
+  "https://www.chollometro.com/ofertas/ubongo-juego-de-mesa-devir-2137307",
+  "https://www.hotukdeals.com/deals/epson-29-yellow-strawberry-genuine-claria-home-ink-5078096"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798674445.7194724,
-  "ebay": 1798674445.7194724
+  "ebay": 1798675385.077127
  },
  "ebay_seen": {
   "187110721591": 139.1,
