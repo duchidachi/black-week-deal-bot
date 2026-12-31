@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/sistema-mesh-wi-fi-7-cudy-m3600-pack-de-2-be3600-3-puertos-gigabit-200-m2-2137678",
-  "https://www.chollometro.com/ofertas/panel-tactil-logitech-tap-para-meetup-usb-grafito-2137677",
-  "https://www.chollometro.com/ofertas/cecotec-bascula-de-cocina-10kg-acero-inoxidable-cook-control-20000-2137674",
   "https://www.chollometro.com/ofertas/wentronic-avk-195-adaptador-euroconector-scart-3-x-rca-negro-2137672",
   "https://www.chollometro.com/ofertas/taza-ceramica-325-ml-en-caja-regalo-2137671",
   "https://www.chollometro.com/ofertas/brennenstuhl-premium-line-duo-regleta-enchufes-de-8-tomas-con-proteccion-contra-sobretensiones-cable-de-3-m-proteccion-hasta-60000-a-2137670",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/pustefix-bubble-megafono-funcion-de-habla-distorsionador-de-voz-y-sirena-2138252",
   "https://www.hotukdeals.com/deals/xiaomi-17-5g-global-version-63-120hz-snapdragon-processor-8-elite-gen-5-dual-esim-50mp-camera-6330-5078846",
   "https://www.hotukdeals.com/deals/lego-the-legend-of-zelda-77093-ocarina-of-time-the-final-battle-5078844",
-  "https://www.hotukdeals.com/deals/bosch-30-piece-basic-for-wood-and-metal-jigsaw-blade-set-5078843"
+  "https://www.hotukdeals.com/deals/bosch-30-piece-basic-for-wood-and-metal-jigsaw-blade-set-5078843",
+  "https://www.chollometro.com/ofertas/kiko-milano-kind-by-kiko-glowy-hydra-lip-oil-aceite-de-labios-hidratante-2138253",
+  "https://www.hotukdeals.com/deals/lighthouse-bay-xxl-salmon-fishcakes-5078848",
+  "https://www.hotukdeals.com/deals/kawa-dash-cam-d11-4k-front-and-rear-2-channel-wifi-gps-video-recorder-ai-isp-color-night-vision-5078847"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798745407.5293834,
-  "ebay": 1798745407.5293834
+  "ebay": 1798746459.6384509
  },
  "ebay_seen": {
   "187110721591": 139.1,
