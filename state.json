@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/samorost-3-sur-android-dematerialise-3496366",
-  "https://www.dealabs.com/bons-plans/protection-hivernale-pour-plantes-160-x-240-cm-protection-contre-le-gel-reutilisable-avec-fermeture-eclair-cordon-de-serrage-3496365",
-  "https://www.dealabs.com/bons-plans/fanatec-gran-turismo-dd-pro-direct-drive-5-nm-compatible-pc-ps4-ps5-3496364",
   "https://www.chollometro.com/ofertas/eufy-security-smarttrack-card-no-compatible-con-android-funciona-con-buscar-de-apple-solo-ios-2137710",
   "https://www.chollometro.com/ofertas/shan-zu-cuchillos-cocina-profesional-cuchillo-acero-inoxidable-cuchillo-chef-classic-series-2137709",
   "https://www.chollometro.com/ofertas/nestle-extrafino-bombones-caja-roja-dinosaurus-116g-ahorra-50-en-1-al-comprar-2-2137708",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/diet-coke-coca-cola-zero-sugar-zero-sugar-cherry-24x330ml-ps750-with-nectar-at-sainsburys-5078890",
   "https://www.hotukdeals.com/deals/insta360-x4-air-8k-360-degree-action-camera-wcode-5078887",
   "https://www.hotukdeals.com/deals/tesco-finest-greek-style-yoghurt-1kg-also-0-fat-ps380-with-clubcard-from-1-jan-at-tesco-5078889",
-  "https://www.hotukdeals.com/deals/indika-deluxe-edition-pc-key-5078888"
+  "https://www.hotukdeals.com/deals/indika-deluxe-edition-pc-key-5078888",
+  "https://www.chollometro.com/ofertas/johnsons-baby-champu-desenredante-para-ninos-no-mas-tirones-500-ml-2138300",
+  "https://www.chollometro.com/ofertas/kensington-adaptador-de-usb-c-a-ethernet-thunderbolt-3-gigabit-101001000-compatible-con-windows-2138302",
+  "https://www.hotukdeals.com/deals/ampbank-h128-thermal-imaging-camera-handheld-thermal-camera-240-x-240-tisr-resolution-25-hz-infrared-ip54-waterproof-5078891"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798749357.0393364,
-  "ebay": 1798749357.0393364
+  "ebay": 1798750402.5826302
  },
  "ebay_seen": {
   "187110721591": 139.1,
