@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/tommy-hilfiger-tote-bag-redwhitenavy-5077786",
-  "https://www.mydealz.de/deals/in-6-wochen-bis-zu-4500-punkte-bei-decathlon-moglich-durch-per-fitnessband-dokumentiertes-training-2904115",
-  "https://www.mydealz.de/deals/12-x-1-liter-schwarzwaldmilch-protein-h-milch-75g-protein-01-fett-fur-15-euro-125-euro-liter-kaufland-2904114",
   "https://www.preisjaeger.at/deals/zgonc-einhell-systemkoffer-e-case-tower-um-70-euro-eventuell-63-euro-375090",
   "https://www.dealabs.com/bons-plans/vol-allerretour-paris-cdg-male-maldives-du-25-fevrier-au-12-mars-bagage-a-main-inclus-3495864",
   "https://www.dealabs.com/bons-plans/misolin-chaussons-femme-hiver-hommes-chauds-confortable-pantoufles-3495865",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/pack-5-calzoncillos-boxer-nino-jack-jones-jachuey-trunks-negro-algodon-organico-2137396",
   "https://www.chollometro.com/ofertas/elegamefy-switch-pro-controlador-portatil-con-turbo-1000-mah-gyro-de-6-ejes-vibracion-inalambrico-programable-para-nintendo-switcholed-2137395",
   "https://www.chollometro.com/ofertas/adidas-zapatillas-adizero-boston-tallas-36-23-38-38-23-40-40-23-2137394",
-  "https://nl.pepper.com/aanbiedingen/herenmode-outlet-sale-70-434285"
+  "https://nl.pepper.com/aanbiedingen/herenmode-outlet-sale-70-434285",
+  "https://www.mydealz.de/deals/digimon-story-time-stranger-switchswitch-2-fur-2828-eur-uber-hongkong-eshop-statt-4999-eur-bei-mediamarkt-43-sparen-2904407",
+  "https://www.hotukdeals.com/deals/70-off-hotel-chocolat-christmas-classic-chocolate-box-48-piece-5078201",
+  "https://www.hotukdeals.com/deals/joseph-joseph-cleantech-2-in-1-spray-mop-stone-65004-5078200"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798698020.669644,
-  "ebay": 1798698020.669644
+  "ebay": 1798699075.5249772
  },
  "ebay_seen": {
   "187110721591": 139.1,
