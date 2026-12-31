@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-31T15:08:03+00:00"
+   "checked": "2026-12-31T15:42:05+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-31T15:09:24+00:00"
+   "checked": "2026-12-31T15:41:11+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-31T15:08:21+00:00"
+   "checked": "2026-12-31T15:41:46+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-31T15:08:56+00:00"
+   "checked": "2026-12-31T15:42:18+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-31T15:07:44+00:00"
+   "checked": "2026-12-31T15:40:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-31T15:09:38+00:00"
+   "checked": "2026-12-31T15:42:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-31T15:08:38+00:00"
+   "checked": "2026-12-31T15:41:30+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/prime-2-kg-sunlu-filament-1kg-pla-rapid-1kg-nach-wahl-7eurkg-2904421",
-  "https://www.dealabs.com/bons-plans/manette-gaming-sans-fil-turtle-beach-rematch-star-pour-nintendo-switch-2-nintendo-switch-lite-oled-phosphorescent-3496208",
-  "https://www.dealabs.com/bons-plans/amazon-basics-metre-ruban-5-m-rose-existe-egalement-en-turquoise-3496187",
-  "https://www.dealabs.com/bons-plans/etui-clavier-pro-belkin-pour-ipad-10e-generation-avec-support-magnetique-retroeclaire-touches-multipoints-clavier-sans-fil-azerty-3496207",
-  "https://www.dealabs.com/bons-plans/derbies-crantees-en-cuir-graine-calvin-klein-3496206",
-  "https://www.dealabs.com/bons-plans/perles-de-cafe-au-chocolat-noir-380-unites-3496185",
-  "https://www.dealabs.com/bons-plans/ccoffret-5-cd-de-cypress-hill-original-album-classics-3496205",
-  "https://www.dealabs.com/bons-plans/bosch-1x-disque-fin-agglomere-pro-inoxmetal-longlife-x-lock-3496183",
-  "https://nl.pepper.com/aanbiedingen/duix-bright-2-434287",
-  "https://nl.pepper.com/aanbiedingen/jbl-partybox-320-434282",
-  "https://www.hotukdeals.com/deals/daewoo-cyclone-freedom-robot-vacuum-free-cc-5078224",
-  "https://www.hotukdeals.com/deals/lucozade-sport-raspberry-4-x-500ml-5078223",
-  "https://www.mydealz.de/deals/fire-hd-10-tablet-2023-13-generation-2904429",
-  "https://www.mydealz.de/deals/retoura-b-ware-fensterputzroboter-silvercrest-sfsr-72-a1-ab-4499eur-5198eur-inkl-winbot-w2-pro-omni-ab-25999eur-26698eur-inkl-2904428",
-  "https://www.mydealz.de/deals/ace-combat-8-wings-of-theve-fur-ps5-2904427",
-  "https://www.mydealz.de/deals/brother-dcp-j1460dw-3-in-1-tinten-multifunktionsdrucker-duplex-adf-touchscreen-wlan-fur-effektiv-9062-eur-nach-cashback-aktion-at-amazon-2904426",
   "https://www.mydealz.de/deals/mediamarkt-bosch-unlimited-7-proanimal-bks711pet-akku-staubsauger-3-ah-akku-schnellladegerat-tierhaarduse-2904424",
   "https://www.mydealz.de/deals/aqua-bunte-unterwasserwelten-de-fur-1-4-spieler-mit-solomodus-inkl-mindermengenzuschlag-2904423",
   "https://www.preisjaeger.at/deals/bestpreis-kaffeevollautomat-siemens-tp516dx3-eq500-classic-connect-375093",
@@ -1558,7 +1542,23 @@
   "https://www.chollometro.com/ofertas/pelota-gigante-50cm-bs-toys-2138001",
   "https://www.chollometro.com/ofertas/alfombra-de-navidad-fairystyle-120-x-170-cm-vintage-bosque-invernal-rojo-2138000",
   "https://www.hotukdeals.com/deals/unicorn-overload-nintendo-switch-5078693",
-  "https://www.hotukdeals.com/deals/thermos-king-dark-green-stainless-metal-travel-tumbler-470ml-ps13-clubcard-price-5078691"
+  "https://www.hotukdeals.com/deals/thermos-king-dark-green-stainless-metal-travel-tumbler-470ml-ps13-clubcard-price-5078691",
+  "https://www.mydealz.de/deals/voelknerde-ubiquiti-unifi-travel-router-utr-ieee-80211abgnac-24-ghz-5-ghz-fur-8029-eur-statt-8648-eur-2904665",
+  "https://www.mydealz.de/deals/10-nachte-kreuzfahrt-in-der-sudlichen-karibik-vision-of-the-seas-royal-caribbean-international-545eur-pro-person-bei-2-reisenden-2904664",
+  "https://www.mydealz.de/deals/20-extrapunkte-bei-lidl-plus-2904663",
+  "https://www.mydealz.de/deals/liqui-moly-octane-booster-200-ml-benzinadditiv-erhoht-die-oktanzahl-verbessert-beschleunigung-verbrennung-prime-2904662",
+  "https://www.preisjaeger.at/deals/grundig-ksm-4330-delisia-coffee-dc-3000-siebtrager-espressomaschine-15-bar-milchschaumduse-2-tassen-funktion-touch-375133",
+  "https://www.preisjaeger.at/deals/mmagenta-silvester-glucksrad-bis-500-herzen-gratis-bis-1127-375132",
+  "https://www.dealabs.com/bons-plans/buissons-sur-nintendo-switch-12-dematerialise-3496550",
+  "https://www.chollometro.com/ofertas/livoo-dispositivo-de-fondue-xxl-doc339-25l-1200w-libre-de-pfas-8-personas-2138033",
+  "https://www.chollometro.com/ofertas/alicates-multiusos-2-en-1-2138032",
+  "https://www.chollometro.com/ofertas/caja-de-herramientas-35-piezas-2138031",
+  "https://www.chollometro.com/ofertas/bolsa-isotermica-2138030",
+  "https://www.chollometro.com/ofertas/botiquin-de-viaje-2138028",
+  "https://www.chollometro.com/ofertas/google-pixel-11-pro-xl-512gb-2138027",
+  "https://www.chollometro.com/ofertas/alfombrillas-de-coche-protector-maletero-2138026",
+  "https://www.chollometro.com/ofertas/goodyear-gy480ap-purificador-de-aire-hepa-h13-con-luz-uv-c-para-alergicos-48m2-2138025",
+  "https://www.chollometro.com/ofertas/adidas-vibes-fragrance-hair-body-mist-dream-glaze-236ml-79oz-2138024"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798729647.3916695,
-  "ebay": 1798730700.7389314
+  "geizhals": 1798731622.832604,
+  "ebay": 1798731622.832604
  },
  "ebay_seen": {
   "187110721591": 139.1,
