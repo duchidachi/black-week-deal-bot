@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/steve-madden-euphoria-blanco-y-negro-tallas-40-41-42-43-44-y-45-2137392",
-  "https://www.chollometro.com/ofertas/aspirador-escoba-dyson-v8-advance-2-en-1-054-l-autonomia-bateria-40-min-2137391",
-  "https://www.chollometro.com/ofertas/nike-sb-code-58-azul-crema-y-negro-tallas-38-a-46-2137390",
-  "https://www.chollometro.com/ofertas/adidas-zapatillas-de-nobuk-lightblaze-hombre-2137389",
-  "https://www.chollometro.com/ofertas/yoshi-interactivo-de-super-mario-sale-del-huevo-con-luces-y-sonidos-2137388",
-  "https://www.chollometro.com/ofertas/fontaneda-yayitas-galletas-pepitas-de-chocolate-14-bolsas-de-250g-2137387",
-  "https://www.chollometro.com/ofertas/adidas-zapatillas-supernova-rise-tallas-37-13-38-23-39-13-2137386",
-  "https://nl.pepper.com/aanbiedingen/om-system-mzuiko-digital-14-42mm-f35-56-iii-micro-four-thirds-14-42mm-zoomlens-434283",
-  "https://www.hotukdeals.com/deals/tronic-premium-ceramic-fan-heater-lidlplus-price-5078198",
-  "https://www.mydealz.de/deals/elysium-2013-4k-blu-ray-matt-damon-at-amazon-prime-2904404",
-  "https://www.mydealz.de/deals/mississippi-burning-die-wurzel-des-hasses-4k-ultra-hd-blu-ray-gene-hackman-prime-2904403",
-  "https://www.mydealz.de/deals/once-upon-a-time-in-hollywood-blu-ray-673eur-4k-blu-ray-1797eur-at-prime-2904402",
   "https://www.preisjaeger.at/deals/amazon-laptop-powerbank-ecoflow-rapid-pro-20000-mah-230-w-integriertes-100-w-usb-c-kabel-375102",
   "https://www.preisjaeger.at/gutschein/bosch-home-bis-zu-200-euro-cashback-alle-moglichen-homekuchen-gerate-375089",
   "https://www.dealabs.com/bons-plans/figurine-comansi-sonic-knuckles-9-cm-3496180",
@@ -1558,7 +1546,19 @@
   "https://www.hotukdeals.com/deals/bw-pure-creatine-monohydrate-powder-1kg-unflavoured-ps1431-max-ss-5078660",
   "https://www.hotukdeals.com/deals/songmics-double-rod-clothes-rail-coat-rack-storage-shelf-110x465x1555cm-holds-90kg-2-lockable-wheels-wvoucher-2-colours-5078659",
   "https://www.hotukdeals.com/deals/two-point-hospital-nintendo-switch-5078658",
-  "https://www.hotukdeals.com/deals/medal-of-honor-allied-assault-warchest-5078657"
+  "https://www.hotukdeals.com/deals/medal-of-honor-allied-assault-warchest-5078657",
+  "https://www.mydealz.de/deals/battlefield-6-standard-edition-phantom-edition-playstation-5-xbox-series-x-disc-usk-18-ab-1599-eur-prime-2904644",
+  "https://www.mydealz.de/deals/the-cult-love-vinyl-lp-2904643",
+  "https://www.dealabs.com/bons-plans/corsair-rme-series-rm1000e-atx-31-pcie-51-1000-w-cybenetics-80-plus-gold-modulaire-blanc-3496519",
+  "https://www.chollometro.com/ofertas/casco-de-moto-integral-premier-hyper-sr-8-bm-fibra-carbonodyneemaaramida-ece2206-dd-con-pinlock-de-xs-a-2xl-2137952",
+  "https://www.chollometro.com/ofertas/the-north-face-sudadera-con-capucha-tallas-m-y-xl-2137951",
+  "https://www.chollometro.com/ofertas/gigabyte-b850m-ds3h-placa-base-procesadores-amd-ryzen-serie-9000-1622-fases-vrm-digitales-hasta-8200mhz-ddr5-oc-2137950",
+  "https://www.chollometro.com/ofertas/casco-de-moto-integral-suomy-track-1-error-404-tricarboco-ece2206-dd-con-pinlock-tallas-de-s-a-2xl-2137949",
+  "https://www.chollometro.com/ofertas/msi-mpg-velox-100p-airflow-caja-pc-mid-tower-capacidad-para-placa-base-puerta-de-vidrio-templado-optimizado-para-flujo-de-aire-2137947",
+  "https://www.hotukdeals.com/deals/samsung-ue50u8000h-2026-led-hdr-4k-ultra-hd-smart-tv-50-inch-black-free-delivery-using-code-5-year-guarantee-5078665",
+  "https://www.hotukdeals.com/deals/l-m-whitaker-the-crucible-of-steele-georgia-steele-thrillers-book-1-kindle-edition-5078664",
+  "https://www.hotukdeals.com/deals/taylors-ridge-cut-thai-sweet-chilli-crisps-5078663",
+  "https://www.hotukdeals.com/deals/brita-water-filter-cartridge-maxtra-pro-pure-performance-6-pack-5078662"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798727681.3272445,
-  "ebay": 1798727681.3272445
+  "ebay": 1798728725.211938
  },
  "ebay_seen": {
   "187110721591": 139.1,
