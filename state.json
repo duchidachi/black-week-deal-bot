@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/ryer-hybrid-2-in-1-nassaugerpolsterreiniger-und-dampfreiniger-2904530",
-  "https://www.mydealz.de/deals/salomon-slab-x-alpine-modular-2-herren-blacktranscend-blue-gr-39-13-bis-49-13-2904529",
-  "https://www.mydealz.de/deals/amazon-basics-mikrofaser-reinigungstucher-saugfahig-fusselfrei-kratzfrei-305cm-x-305cm-grau-24er-pack-prime-sparabo-2904528",
   "https://www.dealabs.com/bons-plans/crusader-kings-iii-sur-pc-dematerialise-steam-3496383",
   "https://www.dealabs.com/bons-plans/amazon-lego-marvel-lheliporteur-du-shield-76354-3496382",
   "https://www.dealabs.com/bons-plans/dungeons-of-dreadrock-2-3496381",
@@ -1558,7 +1555,10 @@
   "https://www.chollometro.com/ofertas/polarpro-thumbgrip-para-fuji-x100vi-negro-3590eur-2138314",
   "https://www.hotukdeals.com/deals/lego-2027-release-67014-ps1299911392-ps1199871054-ps10067006-67005-ps8043057-ps6575480-ps599875466-67008-ps499967022-ps4575470-ps30-5078906",
   "https://www.hotukdeals.com/deals/claim-your-free-honey-worth-ps999-a-full-260g-pot-of-immune-boosting-honey-on-us-5078905",
-  "https://www.hotukdeals.com/deals/cyndi-lauper-shes-so-unusual-180-grams-vinyl-5078904"
+  "https://www.hotukdeals.com/deals/cyndi-lauper-shes-so-unusual-180-grams-vinyl-5078904",
+  "https://www.dealabs.com/bons-plans/sapin-de-noel-artificiel-premium-180-cm-realisme-exceptionnel-branches-epaisses-livre-avec-support-en-bois-et-sac-de-rangement-3496683",
+  "https://www.hotukdeals.com/deals/pip-nut-crunchy-peanut-butter-300g-at-asda-queens-rd-ashton-under-lyne-5078908",
+  "https://www.hotukdeals.com/deals/outlast-2-steam-5078907"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798751325.3025708,
-  "ebay": 1798751325.3025708
+  "ebay": 1798752375.1311371
  },
  "ebay_seen": {
   "187110721591": 139.1,
