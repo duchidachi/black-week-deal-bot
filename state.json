@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/dyson-360-combi-hepaactivated-carbon-air-purifier-filter-down-to-ps45-from-ps75-5077744",
-  "https://www.hotukdeals.com/deals/farmfoods-large-king-prawns-red-shrimp-xxl-bags-5077743",
   "https://www.hotukdeals.com/deals/nestle-black-magic-348g-at-farmfoods-5077742",
   "https://www.mydealz.de/deals/fujifilm-instax-mini-evo-cinema-hybrid-sofortbildkamera-3-in-1-hybrid-kamera-fur-sofortbildere-videoaufnahmen-und-smartphon-druck-2904093",
   "https://www.mydealz.de/gutscheine/sirplus-44-auf-das-gesamte-sortiment-mhd-ware-bis-zu-443-rabatt-moglich-10-cashback-nk-oder-3-bk-via-shoop-2904092",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/saints-row-the-big-purple-package-nintendo-switch-5078167",
   "https://www.hotukdeals.com/deals/matein-travel-laptop-backpack-work-bag-lightweight-laptop-bag-grey-anti-theft-water-resistant-5078166",
   "https://nl.pepper.com/aanbiedingen/gratis-naar-het-concertgebouworkest-in-het-concertgebouw-4-maart-wekelijks-gratis-lunchconcerten-434280",
-  "https://www.hotukdeals.com/deals/adidas-mens-galaxy-8-running-shoes-5078169"
+  "https://www.hotukdeals.com/deals/adidas-mens-galaxy-8-running-shoes-5078169",
+  "https://www.hotukdeals.com/deals/burnout-paradise-remastered-nintendo-switch-5078171",
+  "https://www.hotukdeals.com/deals/need-for-speed-hot-pursuit-remastered-nintendo-switch-5078170"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798688116.6103246,
-  "ebay": 1798688116.6103246
+  "ebay": 1798689171.2733557
  },
  "ebay_seen": {
   "187110721591": 139.1,
