@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2026-12-30T18:07:57+00:00"
+   "checked": "2026-12-31T00:51:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2026-12-30T18:07:46+00:00"
+   "checked": "2026-12-31T00:50:12+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2026-12-30T18:06:50+00:00"
+   "checked": "2026-12-31T00:50:32+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,38 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2026-12-30T18:07:03+00:00"
+   "checked": "2026-12-31T00:51:44+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2026-12-30T18:06:34+00:00"
+   "checked": "2026-12-31T00:49:57+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2026-12-30T18:39:30+00:00"
+   "checked": "2026-12-31T00:49:45+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 519.99,
-   "checked": "2026-12-30T18:08:09+00:00"
+   "checked": "2026-12-31T00:51:25+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/codes-promo/10-de-reduction-supplementaire-sur-tout-le-site-des-40eur-dachats-3495816",
-  "https://www.chollometro.com/ofertas/2-ferrari-lego-speed-champions-con-46-descuento-gasto-minimo-40-euros-2136723",
-  "https://www.chollometro.com/ofertas/relaxdays-mesita-de-noche-infantil-cajon-abierto-40x30x30-cm-2136722",
-  "https://nl.pepper.com/aanbiedingen/etna-akv6178zwa-amerikaanse-koel-vriescombinatie-434241",
-  "https://nl.pepper.com/aanbiedingen/kenwood-go-kzm35000rd-roze-metalen-keukenmachine-434239",
-  "https://www.hotukdeals.com/deals/laphroaig-30-yr-old-single-malt-whisky-70cl-458-5077715",
-  "https://www.mydealz.de/deals/gear4music-presonus-quantum-hd-8-audiointerface-8-mikrofonvorverstarker-fur-475eur-inkl-versand-sonst-ab-699eur-2904066",
   "https://www.mydealz.de/gutscheine/roteinriegel-fitness-snacks-stark-reduziert-maxi-nutrition-waffle-bars-fur-10-eur-esn-barebells-mehr-5-eur-gutscheincode-2904051",
   "https://www.dealabs.com/bons-plans/sejour-spa-2j1n-en-normandie-pour-2-eden-park-a-pont-leveque-petits-dej-sauna-et-bain-nordique-privatises-ex-8-au-9-janvier-2027-3495824",
   "https://www.dealabs.com/bons-plans/aspirateur-shark-powerpro-pet-3495822",
@@ -1558,7 +1551,14 @@
   "https://www.chollometro.com/ofertas/honor-magic-7-pro-reaco-2137340",
   "https://www.chollometro.com/ofertas/cecotec-frigorifico-combi-bolero-coolmarket-combi-409-dark-e-409-l-altura-1846-cm-ancho-595-cm-2137339",
   "https://www.chollometro.com/ofertas/chollo-super-pack-medicos-con-estetoscopio-real-y-accesorios-de-madera-a-partir-de-3-anos-2137338",
-  "https://www.hotukdeals.com/deals/garmin-fenix-8-pro-51-mm-amoled-5078119"
+  "https://www.hotukdeals.com/deals/garmin-fenix-8-pro-51-mm-amoled-5078119",
+  "https://www.dealabs.com/bons-plans/god-of-war-3-remastered-sur-ps4-3496125",
+  "https://www.chollometro.com/ofertas/robot-solar-regalazo-de-reyes-para-pequenos-ingenieros-robot-solar-12-en-1-con-190-piezas-de-construccion-2137345",
+  "https://www.chollometro.com/ofertas/super-pack-de-2-walkie-talkies-infantiles-con-videollamada-y-bateria-recargable-2137344",
+  "https://www.chollometro.com/ofertas/pack-teclado-y-raton-inalambrico-ngs-euphoria-kit-24-ghz-qwerty-espanol-compatible-con-pc-mac-y-portatil-plug-play-pilas-incluidas-2137343",
+  "https://www.hotukdeals.com/deals/salter-timeless-collection-5-piece-stainless-steel-pan-set-induction-glass-lids-free-delivery-with-code-5078122",
+  "https://www.hotukdeals.com/deals/cadburys-buttons-selection-pack-340g-instore-chingford-plenty-of-stock-earlier-today-5078121",
+  "https://www.hotukdeals.com/deals/casio-g-shock-master-of-g-land-mudmaster-khaki-bluetooth-watch-gg-b100x-1a3er-5078120"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798676317.1578462,
-  "ebay": 1798677244.1289134
+  "geizhals": 1798678171.1605916,
+  "ebay": 1798678171.1605916
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2289,9 +2289,5 @@
   "https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161",
   "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768"
  ],
- "geizhals": {
-  "blocks": 2,
-  "pause_until": 1798677960.533444,
-  "blocked_since": 1798667073.2562516
- }
+ "geizhals": {}
 }
