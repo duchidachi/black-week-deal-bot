@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/boss-the-scent-magnetic-for-him-100ml-2136751",
-  "https://www.chollometro.com/ofertas/lego-disney-maceta-de-sally-43288-2136747",
-  "https://www.hotukdeals.com/deals/mcvities-penguin-club-7-bars-at-farmfoods-5077737",
   "https://www.hotukdeals.com/deals/febreze-3-volution-air-freshener-plug-in-refill-20-ml-cotton-fresh-5077734",
   "https://www.hotukdeals.com/deals/patersons-royal-edinburgh-shortbread-fingers-300g-at-farmfoods-5077736",
   "https://www.hotukdeals.com/deals/5-tenerife-7-nts-half-board-radisson-resort-residences-2-adults-junior-suite-with-balcony-may-2027-hotel-only-5077735",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/vouchers/sharkninja-sale-extra-15-off-sitewide-with-code-xmas-ends-3112-5078154",
   "https://www.dealabs.com/bons-plans/chaussure-de-course-crivit-3496139",
   "https://www.dealabs.com/bons-plans/surchemise-columbia-landroamer-half-zip-homme-beige-tailles-s-a-xxl-3496138",
-  "https://www.dealabs.com/bons-plans/bob-leponge-les-titans-des-marees-playstation-5-3496137"
+  "https://www.dealabs.com/bons-plans/bob-leponge-les-titans-des-marees-playstation-5-3496137",
+  "https://www.dealabs.com/bons-plans/plants-vs-zombies-replanted-sur-nintendo-switch-eshop-fr-dematerialise-3496142",
+  "https://www.dealabs.com/bons-plans/mycarbon-chauffage-dappoint-salle-de-bain-3496141",
+  "https://www.dealabs.com/bons-plans/blouson-enfant-the-north-face-dryvent-mono-mountain-marron-4-a-14-ans-3496140"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798682157.3594804,
-  "ebay": 1798682157.3594804
+  "ebay": 1798683229.4498274
  },
  "ebay_seen": {
   "187110721591": 139.1,
