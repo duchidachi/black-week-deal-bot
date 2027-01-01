@@ -59,11 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/coffret-dvd-les-freres-scott-one-tree-hill-integrale-saisons-1-a-9-3497105",
-  "https://www.dealabs.com/bons-plans/blouse-blanche-blouse-chimie-blanche-de-laboratoire-20-chapeaux-medicaux-a-dome-steriles-pour-femme-homme-medicale-unisexe-pour-lycee-3497099",
-  "https://www.chollometro.com/ofertas/cama-cesta-para-gato-felpa-beige-43x43x13-cm-2139004",
-  "https://www.chollometro.com/ofertas/pack-teclado-y-raton-inalambrico-cherry-dw-5100-24-ghz-negro-2139003",
-  "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-la-masia-garrafa-5l-339eurl-por-1695eur-en-alcampo-2139000",
   "https://www.chollometro.com/ofertas/ko-propo-ex-next-basic-ldt-24-ghz-emisora-rc-con-receptor-kr-242xt-y-telemetria-2138999",
   "https://www.chollometro.com/ofertas/funko-48466-kurogiri-figura-de-vinilo-coleccionable-multicolor-95cm-anime-2138997",
   "https://www.chollometro.com/ofertas/honor-magic6-pro-12512gb-reacondicionado-2138996",
@@ -1558,7 +1553,12 @@
   "https://www.chollometro.com/ofertas/paleta-color-icon-10-pan-paleta-de-sombras-de-ojos-10-colores-intensamente-pigmentados-para-el-maquillaje-diario-2139657",
   "https://nl.pepper.com/aanbiedingen/oral-b-io-ultimate-clean-opzetborstels-zwart-wit-10-stuks-gratis-verzending-434370",
   "https://www.hotukdeals.com/deals/dewars-double-double-21-year-old-50cl-whisky-5079717",
-  "https://www.hotukdeals.com/deals/yamazaki-islay-peated-tsukuriwake-2024-70cl-whisky-5079716"
+  "https://www.hotukdeals.com/deals/yamazaki-islay-peated-tsukuriwake-2024-70cl-whisky-5079716",
+  "https://www.mydealz.de/deals/mymediamarkt-mova-e50-ultra-saug-wischroboter-30000-pa-ausfahrbarer-mopp-lidar-absaug-reinigungsstation-5l-tank-2905402",
+  "https://www.dealabs.com/bons-plans/lego-icons-bob-leponge-bikini-bottom-11386-3497438",
+  "https://www.dealabs.com/bons-plans/10-de-reduction-mylittlebox-3497436",
+  "https://www.dealabs.com/bons-plans/mario-kart-mario-et-kart-standard-lego-super-mario-72037-3497435",
+  "https://www.hotukdeals.com/deals/paxo-pork-sausage-flavour-21p-asda-cribbs-causeway-5079719"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798840167.9109466,
-  "ebay": 1798840167.9109466
+  "ebay": 1798841223.320093
  },
  "ebay_seen": {
   "187110721591": 139.1,
