@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/objectif-om-system-mzuiko-digital-ed-40-150mm-f40-56-r-noir-a-119-eur-chez-photospecialist-3497050",
-  "https://www.dealabs.com/bons-plans/bureau-assis-debout-electrique-raplink-reglable-en-hauteur-120-x-60-cm-vendeur-tiers-3497049",
-  "https://www.dealabs.com/bons-plans/machine-a-glace-ninja-creami-14-l-800-w-catalogue-soldes-2027-en-magasin-3497048",
-  "https://www.dealabs.com/bons-plans/home-trainer-intelligent-thinkrider-x2-max-direct-drive-2000w-pente-18-precision-2-antbluetooth-3497047",
-  "https://www.dealabs.com/bons-plans/lave-linge-14kg-candy-prowash-3497046",
-  "https://www.hotukdeals.com/deals/barbarian-4k-blu-ray-5079314",
-  "https://www.mydealz.de/deals/samsung-rb34c600dsaef-spacemax-mit-ai-energy-mode-und-no-frost-kuhlgefrierkombination-d-344-l-1853-mm-hoch-premium-edelstahl-look-2904983",
-  "https://www.mydealz.de/deals/sigma-50-120mm-f28-dc-os-contemporary-fur-sony-e-mount-aps-c-objektiv-2904982",
-  "https://www.mydealz.de/deals/govee-uplighter-stehlampe-rgbww-2904981",
-  "https://www.mydealz.de/deals/mediamarkt-members-nine-inch-nails-the-downward-spiral-vinyl-2-lp-2904980",
-  "https://www.mydealz.de/deals/tide-geschaftskonto-zum-jahreswechsel-200-eur-pramie-bei-mind-800-eur-kartenumsatz-in-ersten-30-tagen-45-p-a-tagesgeld-4-monate-2904973",
-  "https://www.preisjaeger.at/deals/baue-ein-lego-tropischer-papagei-set-und-nimm-es-mit-nach-hause-375154",
   "https://www.dealabs.com/bons-plans/ninkear-a15-ordinateur-portable-156-pouces-ecran-fhd-ips-amd-ryzen-5-5500u-16go-ram-512go-ssd-windows-11-wifi-6-empreinte-digitale-3497055",
   "https://www.dealabs.com/bons-plans/t-shirt-de-fitness-manches-courtes-respirant-col-rond-homme-3497053",
   "https://www.dealabs.com/bons-plans/barbecue-electrique-et-fumoir-ninja-woodfire-og701eu-catalogue-soldes-2027-en-magasin-3497052",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/sicilia-catania-2-dias-desde-66eur-vuelos-alojamiento-en-febrero-desde-madrid-2139515",
   "https://nl.pepper.com/aanbiedingen/google-pixel-11-pro-256gb-voor-eur799-bij-mediamarkt-434364",
   "https://www.hotukdeals.com/deals/beldray-pvc-veneer-toilet-seat-18-inch-white-oak-damaged-packaging-sold-by-home-of-brands-5079661",
-  "https://www.hotukdeals.com/deals/runfalcon-addidas-kids-trainers-powder-plum-aurora-plum-lucid-5079660"
+  "https://www.hotukdeals.com/deals/runfalcon-addidas-kids-trainers-powder-plum-aurora-plum-lucid-5079660",
+  "https://www.mydealz.de/deals/canon-eos-r6-iii-body-2905347",
+  "https://www.mydealz.de/deals/aeg-mm300bspi-ou5pb40zsmto64ic00xbtr2lv-backofenset-herd-induktion-mymm-2905346",
+  "https://www.mydealz.de/deals/aliexpress-xiaomi-poco-f8-ultra-5g-12gb256gb-globale-version-snapdragon-8-elite-gen-5-69-120hz-amoled-6500mah-bose-21-2905341",
+  "https://www.preisjaeger.at/deals/lokal-mcdonalds-heiligenstadt-20er-nuggets-3-saucen-375135",
+  "https://www.dealabs.com/bons-plans/poele-en-aluminium-jamie-oliver-by-tefal-home-cook-o-24-cm-3497381",
+  "https://www.dealabs.com/bons-plans/ensemble-thermique-pour-lhiver-et-les-activites-quotidiennes-3497380",
+  "https://www.chollometro.com/ofertas/jack-jones-botines-jfwballentin-tallas-40-a-46-2139521",
+  "https://www.chollometro.com/ofertas/bosch-professional-1x-disco-de-corte-recto-standard-for-metal-para-metal-o-180-x-3-mm-accesorios-amoladora-2139520",
+  "https://www.hotukdeals.com/deals/dairylea-lunchers-ham-n-cheese-chicken-n-cheese-only-ps1-but-also-4-for-3-tesco-club-card-price-5079665",
+  "https://www.hotukdeals.com/deals/nicorette-cools-nicotine-lozenges-icy-mint-4mg-80-lozenges-ps640-with-voucher-5079662",
+  "https://www.hotukdeals.com/deals/toy-story-retro-roundup-toy-story-3-complete-edition-double-pack-ps5-5079664",
+  "https://www.hotukdeals.com/deals/tommy-jeans-mens-tjm-original-long-sleeve-top-l-ps1396-m-ps1525-s-white-ps1410-5079663"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798832217.2239704,
-  "ebay": 1798832217.2239704
+  "ebay": 1798833268.4346998
  },
  "ebay_seen": {
   "187110721591": 139.1,
