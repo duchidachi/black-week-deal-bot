@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T08:07:14+00:00"
+   "checked": "2027-01-01T08:40:17+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T08:06:59+00:00"
+   "checked": "2027-01-01T08:39:23+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T08:06:02+00:00"
+   "checked": "2027-01-01T08:39:56+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T08:06:46+00:00"
+   "checked": "2027-01-01T08:39:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T08:06:15+00:00"
+   "checked": "2027-01-01T08:38:44+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T08:06:35+00:00"
+   "checked": "2027-01-01T08:39:38+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T08:07:29+00:00"
+   "checked": "2027-01-01T08:38:57+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/the-north-face-chaqueta-w-diablo-dynamic-zip-in-tallas-m-l-xl-2137958",
-  "https://www.chollometro.com/ofertas/switch-cult-of-the-lamb-switch-2-serious-sam-hob-trek-to-yomi-thumper-y-75-juegos-mas-desde-099-eur-en-espana-2137957",
-  "https://www.chollometro.com/ofertas/tommy-hilfiger-hombre-cartera-eton-con-ranura-para-monedas-2137956",
-  "https://www.chollometro.com/ofertas/sony-wf-c510-truly-wireless-earbuds-2137954",
-  "https://www.chollometro.com/ofertas/gigabyte-h610m-h-v2-placa-base-compatible-con-procesadores-intel-core-14th-cpus-411-hybrid-digital-vrm-up-to-5600mhz-ddr5-2137953",
-  "https://www.hotukdeals.com/deals/microsoft-surface-pro-138-laptop-copilot-pc-refurb-a-5078671",
-  "https://www.hotukdeals.com/deals/seiko-5-gents-automatic-21-jewels-42mm-stainless-steel-watch-snkm83k1-2-year-guarantee-wcode-5078670",
-  "https://www.hotukdeals.com/deals/12-x-coca-cola-various-flavours-330ml-home-bargains-sterling-mills-5078669",
-  "https://www.hotukdeals.com/deals/tera-ev-charger-portable-type-2-ev-wallbox-for-outdoor-charging-7meter-charging-label-13a-3kw-uk-3pin-plug-5078668",
-  "https://www.hotukdeals.com/deals/nina-jarrett-caroline-saves-the-blacksmith-regency-christmas-romance-inconvenient-brides-book-5-kindle-edition-5078667",
-  "https://www.hotukdeals.com/deals/tag-heuer-aquaracer-professional-200-40mm-with-steel-bracelet-black-dial-5078666",
-  "https://www.mydealz.de/deals/karibu-saunahaus-seros-3-mit-ofen-9-kw-2899803",
-  "https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047",
-  "https://www.preisjaeger.at/deals/edustore-12-monate-norton-vpn-gratis-374281",
   "https://www.dealabs.com/bons-plans/sonos-era-300-3496529",
   "https://www.dealabs.com/bons-plans/lot-de-9-rubans-adhesifs-isolants-zenitech-15-mm-x-10-m-multicolore-3496528",
   "https://www.dealabs.com/bons-plans/selection-de-montres-orient-en-promotion-3496527",
@@ -1558,7 +1544,21 @@
   "https://nl.pepper.com/aanbiedingen/lego-technic-fast-and-furious-toyota-supra-mk4-434347",
   "https://www.hotukdeals.com/deals/ryobi-18v-one-volume-inflator-no-batterycharger-5079124",
   "https://www.hotukdeals.com/deals/2-x-dr-pepper-zero-cherry-crush-8x330ml-5079123",
-  "https://www.hotukdeals.com/deals/the-shawshank-redemption-the-green-mile-4k-uhd-blu-ray-5079122"
+  "https://www.hotukdeals.com/deals/the-shawshank-redemption-the-green-mile-4k-uhd-blu-ray-5079122",
+  "https://www.mydealz.de/deals/stanley-kubrick-collection-4-filme-auf-4k-blu-ray-dt-ton-2001-full-metal-jacket-shining-uhrwerk-orange-at-amazon-france-2904839",
+  "https://www.mydealz.de/deals/sea-to-summit-detour-camping-kochset-5-teilig-3-l-edelstahl-faltbar-2-personen-fur-8093-eur-inkl-vsk-bei-globetrotter-2904838",
+  "https://www.dealabs.com/bons-plans/s25-edge-modele-europeen-3496866",
+  "https://www.dealabs.com/bons-plans/mario-vs-donkey-kong-sur-nintendo-switch-selection-de-magasins-3496865",
+  "https://www.dealabs.com/bons-plans/lumiere-video-a-fixation-magnetique-ulanzi-lm18-3496864",
+  "https://www.dealabs.com/bons-plans/poco-pad-x1-version-globale-8-go-de-ram-512-go-de-stockage-3496860",
+  "https://www.chollometro.com/ofertas/ralph-lauren-estilo-para-la-mujer-eau-de-parfum-75-ml-2138472",
+  "https://www.chollometro.com/ofertas/gima-lector-profesional-de-prueba-de-drogas-examina-digitalmente-los-vasos-de-orina-doa-con-analisis-completo-en-pantalla-tactil-2138455",
+  "https://www.hotukdeals.com/deals/tudor-black-bay-pro-39mm-hybrid-strap-automatic-watch-5079130",
+  "https://www.hotukdeals.com/deals/5-x-ktc-chick-peas-400g-ps170-with-ss-5079129",
+  "https://www.hotukdeals.com/deals/victorinox-tinker-swiss-army-knife-pocket-multitool-12-functions-red-5079128",
+  "https://www.hotukdeals.com/deals/assassins-creed-shadows-switch-2-5079127",
+  "https://www.hotukdeals.com/deals/aoxun-metal-outdoor-log-store-heavy-duty-firewood-storage-242-x-35-x-114-cm-black-5079126",
+  "https://www.hotukdeals.com/deals/impossible-jig-saw-with-dfc-code-extra-4-off-with-giftcard-free-cc-5079125"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798790742.76703,
-  "ebay": 1798791785.7052748
+  "geizhals": 1798792709.3588774,
+  "ebay": 1798792709.3588774
  },
  "ebay_seen": {
   "187110721591": 139.1,
