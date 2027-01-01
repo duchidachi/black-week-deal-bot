@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T14:08:13+00:00"
+   "checked": "2027-01-01T14:41:25+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T14:08:32+00:00"
+   "checked": "2027-01-01T14:40:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T14:07:58+00:00"
+   "checked": "2027-01-01T14:41:51+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T14:07:32+00:00"
+   "checked": "2027-01-01T14:41:38+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T14:08:43+00:00"
+   "checked": "2027-01-01T14:41:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T14:09:16+00:00"
+   "checked": "2027-01-01T14:42:05+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T14:07:48+00:00"
+   "checked": "2027-01-01T14:40:18+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/the-wire-the-complete-series-blu-ray-5079082",
-  "https://www.hotukdeals.com/deals/lego-icons-williams-racing-fw14b-nigel-mansell-10353-5079081",
-  "https://www.hotukdeals.com/deals/arc-raiders-deluxe-edition-xbox-series-xspc-europe-uk-key-5079080",
-  "https://www.dealabs.com/bons-plans/blu-ray-larme-fatale-lintegrale-4-films-3496826",
-  "https://nl.pepper.com/aanbiedingen/7-eur-kortingsvoucher-thuisbezorgd-434320",
-  "https://www.hotukdeals.com/deals/dc-extended-universe-11-movies-blu-ray-5079083",
-  "https://www.mydealz.de/deals/borderlands-multi-shift-code-01012027-bl1-bl2-bl3-bl4-tps-wonderlands-2904810",
-  "https://www.hotukdeals.com/deals/kingdom-come-deliverance-ii-xbox-series-xs-europe-uk-key-5079085",
-  "https://www.hotukdeals.com/deals/aselected-10pcs-kitchen-door-cupboard-handles127mm-black-cabinet-door-pulls-handles-76mm-hole-spacing-st-steel-t-bar-handles-screws-5079084",
-  "https://www.mydealz.de/deals/esn-daily-raspberry-iced-tea-inkl-collagen-kreatin-spare-2968eur-bei-kauf-von-4-amazon-prime-2904811",
-  "https://www.mydealz.de/deals/new-era-herren-cap-league-essential-940-neyyan-schwarz-beige-pink-prime-2887769",
-  "https://www.hotukdeals.com/deals/mens-squadra-21-track-pants-blackwhite-5079086",
-  "https://www.mydealz.de/deals/gaming-monitor-alienware-aw3426dw-2904773",
-  "https://www.dealabs.com/bons-plans/aspirateur-laveur-dreame-h12-pro-flexlite-18-kpa-noir-3496829",
   "https://www.hotukdeals.com/deals/cast-iron-cookware-set-3-piece-free-delivery-5079089",
   "https://www.hotukdeals.com/deals/tayg-basic-line-case-with-movable-dividers-5079088",
   "https://www.hotukdeals.com/deals/joie-nitro-e-lightweight-umbrella-stroller-coal-free-cc-5079087",
@@ -1558,7 +1544,21 @@
   "https://www.dealabs.com/bons-plans/patriot-16-go-ddr5-6000-1x-16-go-latence-36-xmp-3497171",
   "https://www.dealabs.com/bons-plans/casque-fpv-dji-goggles-3-ecrans-micro-oled-transmission-video-o4-via-paypal-3497170",
   "https://www.hotukdeals.com/deals/maybelline-lash-sensational-body-mascara-lengthening-black-waterproof-360-degree-lash-by-lash-impact-24h-wear-clump-resistant-5079468",
-  "https://www.hotukdeals.com/deals/ofa-tilting-tv-bracket-for-tvs-32-65-free-cc-5079466"
+  "https://www.hotukdeals.com/deals/ofa-tilting-tv-bracket-for-tvs-32-65-free-cc-5079466",
+  "https://www.mydealz.de/deals/fujifilm-x-m5-silber-systemkamera-mit-15-45mm-f35-56-ois-pz-786eur-mit-cashback-moglich-2905135",
+  "https://www.mydealz.de/deals/samsung-galaxy-s26-256-gb-blacksky-bluewhite-63-120hz-fur-67143-eur-mymediamarkt-19-mwst-aktion-2905134",
+  "https://www.mydealz.de/deals/lachs-fur-die-katze-amazon-prime-2905132",
+  "https://www.mydealz.de/deals/philips-271b8q-27-zoll-monitor-fur-7490eur-inkl-versand-ab-2-stuck-je-69eur-ips-full-hd-pivot-hohenverstellbar-refurbished-gut-2905131",
+  "https://www.dealabs.com/bons-plans/offres-du-nouvel-an-ugreen-jusqua-45-12-des-2-articles-ex-chargeur-nexode-air-45w-gan-a-1598-eur-3497177",
+  "https://www.dealabs.com/bons-plans/smartphone-671-honor-magic-8-pro-5g-version-globale-12-go-ram-512-go-snapdragon-8-elite-gen-5-200-mp-7100-mah-100-w-via-paypal-3497176",
+  "https://www.dealabs.com/bons-plans/survetement-adidas-bleu-marine-3497175",
+  "https://www.chollometro.com/ofertas/consola-retro-portatil-anbernic-rg-ds-plus-doble-pantalla-43-ips-linux-2139079",
+  "https://www.chollometro.com/ofertas/play-fun-maquina-de-la-verdad-roulette-edition-en-esp-juego-de-fiesta-18-2139078",
+  "https://www.hotukdeals.com/deals/lenovo-idea-tab-8gb-ram-128gb-ufs-11-inch-tablet-with-pen-zafr1081gb-5079472",
+  "https://www.hotukdeals.com/deals/control-ultimate-edition-steam-deck-verified-pcsteam-wcode-5079471",
+  "https://www.hotukdeals.com/deals/herbal-essences-repair-moroccan-argan-oil-hair-mask-500ml-for-damaged-hair-intense-nourishment-for-softer-smoother-hair-5079470",
+  "https://www.hotukdeals.com/deals/pinnora-2027-diary-a5-week-to-view-5079467",
+  "https://www.hotukdeals.com/deals/reebok-split-flex-mens-training-shoes-5079469"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798812436.3782768,
-  "ebay": 1798813478.2442513
+  "geizhals": 1798814401.6122975,
+  "ebay": 1798814401.6122975
  },
  "ebay_seen": {
   "187110721591": 139.1,
