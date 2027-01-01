@@ -59,7 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/sejour-3-nuits-hotel-bernina-1865-4-samedan-suisse-pour-2-adultes-du-5-au-8-janvier-2027-chambre-confort-petits-dejeuners-3496464",
   "https://www.dealabs.com/bons-plans/target-darts-k-flex-star-war-r2-d2-3496463",
   "https://www.chollometro.com/ofertas/bolsas-para-excrementos-de-perro-con-dispensador-con-soporte-para-caca-270-unidades-18-rollos-2137892",
   "https://www.chollometro.com/ofertas/samsung-dw60m6050fwec-lavavajillas-independiente-14-cubiertos-lavavajillas-60-cm-2137891",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/lidl-plus-pick-of-the-week-live-until-6-jan-large-oranges-4-pack-ps129-was-ps189-avocados-700g-ps149-british-apples-99p-5079037",
   "https://www.hotukdeals.com/deals/adidas-wales-2026-home-socks-ps2-was-ps20-at-jd-sports-5079036",
   "https://www.hotukdeals.com/deals/boots-code-baby15-15-off-selected-baby-child-when-you-spend-ps40-online-4368-lines-parenting-club-8-points-per-ps1-5079035",
-  "https://www.hotukdeals.com/deals/tu-clothing-at-sainsburys-sale-live-up-to-70-off-1865-lines-nectar-points-examples-from-ps840-free-click-collect-ps10-5079034"
+  "https://www.hotukdeals.com/deals/tu-clothing-at-sainsburys-sale-live-up-to-70-off-1865-lines-nectar-points-examples-from-ps840-free-click-collect-ps10-5079034",
+  "https://www.chollometro.com/ofertas/zapatillas-skechers-go-run-consistent-20-2138518"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798769047.7012205,
-  "ebay": 1798769047.7012205
+  "ebay": 1798770092.1752076
  },
  "ebay_seen": {
   "187110721591": 139.1,
