@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T08:40:17+00:00"
+   "checked": "2027-01-01T09:12:17+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T08:39:23+00:00"
+   "checked": "2027-01-01T09:11:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T08:39:56+00:00"
+   "checked": "2027-01-01T09:11:38+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,54 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T08:39:10+00:00"
+   "checked": "2027-01-01T09:13:01+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T08:38:44+00:00"
+   "checked": "2027-01-01T09:13:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T08:39:38+00:00"
+   "checked": "2027-01-01T09:13:36+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T08:38:57+00:00"
+   "checked": "2027-01-01T09:12:33+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-one-piec-75637-zirkuszelt-von-buggy-dem-clown-anime-eol-122026-50-auf-uvp-2904666",
-  "https://www.preisjaeger.at/deals/rollei-easy-creator-quadpod-mit-ai-tracking-handy-stativ-bis-163-m-gesichtserkennung-360-drehung-ohne-app-375109",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-the-patriot-le-chemin-de-la-liberte-version-non-censuree-master-4k-3496563",
-  "https://www.dealabs.com/bons-plans/montre-casio-g-shock-solaire-homme-45mm-gm-b2100gd-5aer-3496567",
-  "https://www.dealabs.com/bons-plans/bague-roses-romance-doree-a-lor-fin-3496566",
-  "https://www.chollometro.com/ofertas/bomber-de-poliuretano-marron-oscuro-para-hombre-tallas-xs-a-xxl-2138055",
-  "https://www.chollometro.com/ofertas/maserati-automatico-2138054",
-  "https://www.chollometro.com/ofertas/las-alas-de-la-naturaleza-dvd-edicion-especial-2-discos-2138053",
-  "https://www.chollometro.com/ofertas/under-armour-ua-forge-96-luxe-tallas-36-365-375-10-de-descuento-con-codigo-2138052",
-  "https://www.chollometro.com/ofertas/pack-calendario-poster-2027-between-routines-tasks-set-de-3-bolis-borrables-bo-bo-giraffe-cow-and-sloth-2138050",
-  "https://www.hotukdeals.com/deals/stackable-modular-storage-box-with-lid-20l-free-cc-5078703",
-  "https://www.mydealz.de/deals/ios-appstore-rawfetcher-2904674",
-  "https://www.mydealz.de/deals/klipsch-rp-504c-center-lautsprecher-schwarz-2904673",
-  "https://www.dealabs.com/bons-plans/skull-and-bones-deluxe-edition-gratuit-sur-pc-dematerialise-3482975",
-  "https://www.chollometro.com/ofertas/pop-funko-movies-16-velas-jake-ryan-2138060",
-  "https://www.chollometro.com/ofertas/bolso-michael-kors-satchel-sienna-pequeno-en-colores-negro-o-marron-2138059",
-  "https://www.chollometro.com/ofertas/pack-de-4-sujetalibros-de-metal-pesado-aselected-2-pares-negro-2138058",
-  "https://www.chollometro.com/ofertas/rebajas-under-armour-web-oficial-hasta-50-15-extra-con-codigo-sin-pedido-minimo-sudaderas-chandales-zapatillas-2138057",
-  "https://www.hotukdeals.com/deals/stereophonics-just-enough-education-to-perform-180-g-black-vinyl-lp-5078704",
-  "https://www.preisjaeger.at/deals/marktgutu-030-eur-cashback-beim-einkauf-von-eine-flasche-sekt-375111",
-  "https://www.preisjaeger.at/deals/clatronic-rg-3757-raclette-grill-fur-8-personen-1400-w-abnehmbare-grillplatte-8-pfannchen-und-spatel-375110",
-  "https://www.dealabs.com/bons-plans/foie-gras-de-canard-entier-diamant-noir-180g-3496573",
-  "https://www.dealabs.com/bons-plans/selection-de-jeux-nintendo-switch-1-et-2-en-promotion-dematerialise-ex-okami-hd-3496572",
   "https://www.dealabs.com/bons-plans/google-pixel-11-pro-xl-smartphone-android-debloque-gris-brume-512-go-avec-lintelligence-gemini-3496571",
   "https://www.dealabs.com/bons-plans/fit-king-bottes-de-pressotherapie-pour-jambes-avec-4-zones-recup-sport-m-3496570",
   "https://www.chollometro.com/ofertas/bodum-vaso-de-viaje-travel-mug-set-de-regalo-2-en-1-2138064",
@@ -1558,7 +1535,30 @@
   "https://www.chollometro.com/ofertas/bulk-creatina-monohidrato-polvo-500-g-147-raciones-creatina-micronizada-pura-vainilla-vegano-y-halal-2138617",
   "https://nl.pepper.com/aanbiedingen/dji-osmo-pocket-4-434349",
   "https://www.hotukdeals.com/deals/pilgrims-choice-extra-maturemature-cheddar-550g-clubcard-price-5079142",
-  "https://www.hotukdeals.com/deals/max-build-more-premium-sushi-bar-collection-miso-soup-by-zuru-building-bricks-for-teens-adults-and-collectors-5079141"
+  "https://www.hotukdeals.com/deals/max-build-more-premium-sushi-bar-collection-miso-soup-by-zuru-building-bricks-for-teens-adults-and-collectors-5079141",
+  "https://www.mydealz.de/deals/pepsi-cola-oder-schwip-schwap-verschiedene-sorten-die-125l-flasche-fur-66-cent-kaufland-2904857",
+  "https://www.mydealz.de/deals/blukar-taschenlampe-led-mini-70-watt-1800-mah-edc-torch-mit-magnetbasis-clip-5-lichtmodi-memory-function-wasserdicht-2904856",
+  "https://www.mydealz.de/deals/realme-16-5g-eu-version-657-amoled-120hz-6550mah-50mp-ip69-dimensity-6400-fur-21918eur-at-aliexpress-2904855",
+  "https://www.preisjaeger.at/deals/xiaomi-redmi-pad-2-graphite-gray-4gb-ram-128gb-payback-deutschland-375145",
+  "https://www.dealabs.com/bons-plans/coffret-rabanne-1-million-eau-de-toilette-100ml-spray-de-poche-trousse-de-toilette-3496888",
+  "https://www.dealabs.com/bons-plans/httpsstoreplaystationcomfr-frproductep1470-ppsa28311-00-absolumdotemups5-3496887",
+  "https://www.dealabs.com/bons-plans/mini-pc-chuwi-larkbox-x-intel-i3-1220p-8-go-de-ram-ssd-256-go-wifi-6-ordinateur-de-bureau-3496884",
+  "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-technics-eah-az100e-anc-adaptative-ldac-hi-res-noir-argent-ou-or-3496886",
+  "https://www.chollometro.com/ofertas/new-balance-5030-grisnegro-en-asos-tallas-395-a-42-2138548",
+  "https://www.chollometro.com/ofertas/casco-de-ciclismo-lazer-tonic-kineticore-maillot-jaune-52-56-cm-envio-gratis-2138662",
+  "https://www.chollometro.com/ofertas/citizen-sleeper-2-starward-vector-pc-steam-por-249eur-2138660",
+  "https://www.chollometro.com/ofertas/reloj-komono-estelle-kom-w2701-para-mujer-2138659",
+  "https://www.chollometro.com/ofertas/delonghi-nescafe-dolce-gusto-piccolo-xl-cafetera-de-capsulas-edg220bgy-2138658",
+  "https://www.chollometro.com/ofertas/zapatillas-de-running-reebok-floatzig-2-hombre-negras-envio-gratis-2138656",
+  "https://nl.pepper.com/aanbiedingen/xreal-1s-ar-bril-augmented-reality-bril-434350",
+  "https://nl.pepper.com/aanbiedingen/levis-original-housemark-t-shirt-vintage-khaki-beige-434327",
+  "https://www.hotukdeals.com/deals/costco-aeropostale-mens-sweater-in-blackgraykhakinavy-limited-sizes-5079149",
+  "https://www.hotukdeals.com/deals/50-off-mains-at-carluccios-with-emailed-voucher-1-31-jan-eat-in-only-5079148",
+  "https://www.hotukdeals.com/deals/garmin-cirqa-smart-band-screenless-activity-tracker-lxl-mauve-5079147",
+  "https://www.hotukdeals.com/deals/christmas-special-price-drop-experience-indoor-skydiving-at-ifly-feel-the-rush-of-freefall-with-savings-of-up-to-71-5079121",
+  "https://www.hotukdeals.com/deals/lego-botanicals-lucky-bamboo-10344-5079146",
+  "https://www.hotukdeals.com/deals/costco-aeropostale-mens-cargo-jogger-in-dark-greykhakinavy-only-limited-size-available-5079145",
+  "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-xbox-oneseries-x-used-wcode-student-or-graduate-beans-5079144"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798792709.3588774,
-  "ebay": 1798793742.6483397
+  "geizhals": 1798794679.8272417,
+  "ebay": 1798794679.8272417
  },
  "ebay_seen": {
   "187110721591": 139.1,
