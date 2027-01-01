@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lokal-switchbot-ultra-max-vision-combo-smart-lock-max-keypad-vision-hub-mini-matter-3x-nfc-karten-ab-22574-eur-statt-249-eur-2905091",
-  "https://nl.pepper.com/aanbiedingen/hema-opbergboxen-11-gratis-434373",
-  "https://www.hotukdeals.com/deals/grifema-kitchen-sink-taps-mixer-stainless-steel-brushed-single-lever-tap-5079430",
-  "https://www.hotukdeals.com/deals/hot-wheels-cyclone-challenge-track-set-5079429",
-  "https://www.mydealz.de/deals/eam-ladestationen-dc-48-centkwh-ac-38-centkwh-laden-ad-hoc-2905102",
-  "https://www.mydealz.de/deals/sigma-contemporary-18-mm-50-mm-f28-dn-objektiv-fur-sony-e-mount-canon-r-mount-fuji-x-mount-effektiv-315eur-durch-80eur-cashback-2905100",
-  "https://www.mydealz.de/deals/nintendo-switch-critter-cafe-cozy-game-cafe-lebenssimulation-download-deutsch-2905099",
-  "https://www.mydealz.de/deals/lokal-netto-md-pokemon-mini-tin-box-2905095",
   "https://www.mydealz.de/deals/govee-cob-strip-light-pro-3m-h61e53d1-rgbicw-2905097",
   "https://www.dealabs.com/bons-plans/appareil-croque-monsieur-et-gaufres-tefal-3-en-1-3-jeux-de-plaques-3497153",
   "https://www.dealabs.com/bons-plans/veste-decontractee-doublee-sherpa-active-jac-super-dux-differents-coloris-et-tailles-3497152",
@@ -1558,7 +1550,15 @@
   "https://www.chollometro.com/ofertas/janod-jardin-maravilloso-kit-creativo-de-lentejuelas-para-pegar-a-partir-de-5-anos-2139719",
   "https://www.chollometro.com/ofertas/dodot-toallitas-sensitive-para-bebe-1296-toallitas-24-paquetes-de-54-toallitas-2139717",
   "https://www.chollometro.com/ofertas/panini-hot-wheels-trading-cards-starter-pack-con-album-2-sobres-1-carta-edicion-limitada-y-12-pegatinas-2139716",
-  "https://nl.pepper.com/aanbiedingen/google-fitbit-edge-activity-tracker-434402"
+  "https://nl.pepper.com/aanbiedingen/google-fitbit-edge-activity-tracker-434402",
+  "https://www.mydealz.de/deals/groupon-2-tickets-fur-den-weltballon-berlin-150-m-hohe-15-min-panorama-blick-fur-29-eur-statt-64-eur-2905447",
+  "https://www.mydealz.de/deals/lg-oled48c68la-121-cm-48-oled-evo-ai-tv-4k-ultra-hd-smart-tv-hdr-wiedergabe-120-hz-euronics-villingen-schwenningen-1-shoop-2905445",
+  "https://www.mydealz.de/deals/edeka-10fach-payback-punkte-auf-den-gesamten-einkauf-nur-am-21-2eur-mek-2905442",
+  "https://www.dealabs.com/bons-plans/ultimate-offrez-vous-le-meilleur-de-nos-avantages-3497495",
+  "https://www.dealabs.com/bons-plans/coffret-4k-resident-evil-la-saga-3497491",
+  "https://www.hotukdeals.com/deals/this-works-deep-sleep-pillow-spray-infused-with-lavender-camomile-and-vetivert-science-backed-natural-pillow-mist-to-aid-sleep-5079765",
+  "https://www.hotukdeals.com/deals/chaophraya-40-off-food-this-january-dine-in-only-various-locations-5079766",
+  "https://www.hotukdeals.com/deals/worx-wg264-bare-tool-5079764"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798846128.4905202,
-  "ebay": 1798846128.4905202
+  "ebay": 1798847203.3324635
  },
  "ebay_seen": {
   "187110721591": 139.1,
