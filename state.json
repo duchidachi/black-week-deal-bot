@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/xiaomi-tv-f-65-2026-3496458",
-  "https://www.dealabs.com/bons-plans/mario-kart-world-switch-2-version-francaise-3496456",
-  "https://www.chollometro.com/ofertas/bolas-navidenas-2137886",
   "https://www.chollometro.com/ofertas/sony-bravia-theatre-bar-9-ht-a9000-2137885",
   "https://www.chollometro.com/ofertas/pack-lego-speed-champions-superdeportivo-porsche-911-gt3-rs-77239-ferrari-sf-24-f1-77242-con-promo-40-2137884",
   "https://www.chollometro.com/ofertas/tales-of-arise-ps5-2137882",
@@ -1558,7 +1555,10 @@
   "https://www.hotukdeals.com/deals/calvin-klein-obsession-night-100ml-edp-free-cc-5079027",
   "https://www.hotukdeals.com/deals/5-golden-keys-for-borderlands-and-tiny-tina-wonderlands-5079026",
   "https://www.hotukdeals.com/deals/simple-soft-glow-essentials-gift-set-free-cc-5079025",
-  "https://www.hotukdeals.com/deals/sin-city-hd-to-buy-5079024"
+  "https://www.hotukdeals.com/deals/sin-city-hd-to-buy-5079024",
+  "https://www.preisjaeger.at/deals/oola-infinity-carbon-tischtennisschlager-carbon-holz-ittf-zugelassene-micron-belage-speed-120-spin-120-375127",
+  "https://www.chollometro.com/ofertas/poco-x8-pro-12512-2138501",
+  "https://www.chollometro.com/ofertas/frigorifico-combi-midea-mdrb509fge46-no-frost-201-cm-350-l-2-cajones-clase-e-inox-2138502"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798767076.5355256,
-  "ebay": 1798767076.5355256
+  "ebay": 1798768123.6764712
  },
  "ebay_seen": {
   "187110721591": 139.1,
