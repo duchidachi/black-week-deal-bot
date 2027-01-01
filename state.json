@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T15:14:19+00:00"
+   "checked": "2027-01-01T15:48:20+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T15:13:41+00:00"
+   "checked": "2027-01-01T15:46:57+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T15:15:08+00:00"
+   "checked": "2027-01-01T15:47:16+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,47 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T15:14:35+00:00"
+   "checked": "2027-01-01T15:48:02+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T15:14:47+00:00"
+   "checked": "2027-01-01T15:47:32+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T15:15:28+00:00"
+   "checked": "2027-01-01T15:46:30+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T15:13:59+00:00"
+   "checked": "2027-01-01T15:46:44+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/memoire-kingston-fury-beast-64gb-3200mts-ddr4-cl16-dimm-kits-de-4-vendeur-tiers-3496876",
-  "https://www.chollometro.com/ofertas/learning-resources-alphabet-cookie-jar-juego-alfabeto-3-anos-letras-mayusculas-26-galletas-con-pinza-y-tarro-educativo-2138585",
-  "https://www.chollometro.com/ofertas/renegade-power-rangers-deck-building-game-zeo-stronger-than-before-expansion-independiente-en-ingles-con-mas-de-175-cartas-2366eur-2138584",
-  "https://www.chollometro.com/ofertas/svr-collagen-biotic-creme-estuche-4-pz-2138583",
-  "https://www.chollometro.com/ofertas/eugy-650104-puzzle-3d-tortuga-para-montar-figura-diy-de-animales-para-ninos-y-adultos-desde-6-anos-1319eur-2138582",
-  "https://www.chollometro.com/ofertas/asterix-obelix-mission-babylon-day-one-edition-nintendo-switch-version-espana-2138581",
-  "https://www.chollometro.com/ofertas/milan-calculadora-de-sobremesa-duo-10-digitos-naranja-2138580",
-  "https://www.chollometro.com/ofertas/2999eur-cupon-descuento40-lego-marvel-groot-con-traje-de-saqueador-76341-por-4999-eur-40-en-cupon-en-carrefour-2138579",
-  "https://www.chollometro.com/ofertas/the-north-face-chaqueta-aislante-reversible-nino-talla-xl-y-xxl-2138578",
-  "https://nl.pepper.com/aanbiedingen/lego-architecture-21066-new-york-city-the-big-apple-laagste-ooit-434348",
-  "https://nl.pepper.com/aanbiedingen/het-12e-shirt-van-feyenoord-434321",
-  "https://www.hotukdeals.com/deals/lenovo-legion-go-s-8apu1-amd-ryzen-z1-extreme-steamos-32-gb-1-tb-ssd-8in-wuxga-nebula-nocturne-wcode-5079135",
-  "https://www.mydealz.de/deals/tosy-picture-cube-6-in-1-magnetisches-bilderpuzzle-5-motive-zur-auswahl-48-blocke-fur-949-eur-80-blocke-fur-1187-eur-prime-2904852",
-  "https://www.mydealz.de/deals/hamburg-2fur1-tickets-fur-ausgewahlte-vorstellungen-im-januar-zb-hamlet-effi-briest-laios-at-deutsches-schauspielhaus-2904851",
-  "https://www.mydealz.de/deals/samsung-galaxy-s26-ultra-256gb-12gb-ram-schwarz-fur-719eur-inkl-versand-weiss-oder-himmelblau-fur-759eur-pccomponentes-2904850",
-  "https://www.mydealz.de/deals/on-cloudsurfer-2-damen-glacierlimelight-gr-36-bis-42-2904849",
   "https://www.mydealz.de/deals/vattenfall-lime-6-x-5-freiminuten-2904848",
   "https://www.mydealz.de/deals/check24-5-calimera-hane-garden-evrensekiside-turkei-6-nachte-all-inclusive-fur-2-ab-dusseldorf-inkl-gepack-transfer-fur-870eur-2904847",
   "https://www.preisjaeger.at/deals/clatronic-eka-3338-einkochautomat-und-heissgetrankeautomat-25-liter-1800-w-zapfhahn-stufenlose-temperatur-375131",
@@ -1558,7 +1542,23 @@
   "https://www.chollometro.com/ofertas/mesa-de-comedor-con-tablero-de-chapa-de-roble-y-patas-negras-de-madera-maciza-madera-barnizada-para-una-mayor-durabilidad-80-x-130-x-75-cm-2139144",
   "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-sony-pulse-blanco-para-ps5-2139141",
   "https://www.chollometro.com/ofertas/adidas-mens-camiseta-essentials-linear-single-jersey-2139140",
-  "https://www.hotukdeals.com/deals/spam-fritters-includes-cheesy-300g-morrisons-5079509"
+  "https://www.hotukdeals.com/deals/spam-fritters-includes-cheesy-300g-morrisons-5079509",
+  "https://www.mydealz.de/deals/elitewheels-ent-20-disc-700c-carbon-laufradsatz-50-mm-tiefe-28-mm-breite-center-lock-shimano-10-11-12s-fur-31903-eur-2905181",
+  "https://www.mydealz.de/deals/cricut-maker-5-essential-bundle-plotter-2905180",
+  "https://www.mydealz.de/deals/philips-shaver-series-5000-s589879-fur-8995eur-595eur-vsk-elektrischer-nass-und-trockenrasierer-mit-reinigungsstation-und-oneblade-2905179",
+  "https://www.preisjaeger.at/deals/amazon-nortiv-8-damen-leichte-knochel-wanderschuhe-snhb241w-versch-farbengrossen-fur-3884eur-zzgl-ggf-240eur-paketsteuer-375161",
+  "https://www.dealabs.com/bons-plans/clavier-gamer-mecanique-cherry-mx-20s-rgb-azerty-noir-filaire-3497222",
+  "https://www.dealabs.com/bons-plans/perceuse-sans-fil-18-v-bosch-easydrill-18v-40-40-nm-2-batteries-2ah-3497221",
+  "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-sony-camuflaje-gris-ps5-2139154",
+  "https://www.chollometro.com/ofertas/sofa-de-2-plazas-de-tela-se-convierte-en-cama-patas-de-madera-maciza-superficie-para-dormir-112x200-cm-a222-x-a86-x-p86-cm-2139153",
+  "https://www.chollometro.com/ofertas/nike-zapatillas-deportivas-zoomx-vaporfly-next-4-running-azul-tallas-385-39-40-405-48-49-2139152",
+  "https://www.chollometro.com/ofertas/husqvarna-svartpilen-801-2139151",
+  "https://www.chollometro.com/ofertas/mando-ps5-sony-dualsense-midnight-black-cable-usb-2139150",
+  "https://www.chollometro.com/ofertas/cargador-usb-c-30w-iniu-2-puertos-usb-c-pd-usb-a-qc-2139149",
+  "https://www.hotukdeals.com/deals/clinique-even-better-all-over-full-coverage-concealer-cn-70-vanilla-eraser-for-dark-circles-with-voucher-5079513",
+  "https://www.hotukdeals.com/deals/lenovo-thinkpad-essential-wireless-mouse-4x30m56887-5079512",
+  "https://www.hotukdeals.com/deals/two-point-museum-standard-edition-ps5-5079511",
+  "https://www.hotukdeals.com/deals/asda-bedminster-christmas-chocolate-bits-5079510"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798816386.3611572,
-  "ebay": 1798817451.9596758
+  "geizhals": 1798818377.5188756,
+  "ebay": 1798818377.5188756
  },
  "ebay_seen": {
   "187110721591": 139.1,
