@@ -59,18 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/adidas-dfb-deutschland-wm-2026-authentic-auswartstrikot-jn2070-gr-s-fur-3709-eur-inkl-versand-bei-picksport-2904572",
-  "https://www.mydealz.de/deals/msi-mpg-velox-100p-airflow-midi-tower-atxe-atx-mesh-front-glasfenster-rgb-lufter-hinten-gpu-bis-380-mm-usb-c-20-gbits-2904571",
-  "https://www.dealabs.com/bons-plans/reobrix-18-maserati-voiture-de-sport-maquette-de-voiture-en-brique-adulte-vendeur-tiers-3496421",
-  "https://www.hotukdeals.com/deals/andis-envy-ii-cordless-clipper-using-voucher-5078496",
-  "https://www.hotukdeals.com/deals/flashforge-creator-5-pro-4-toolheads-enclosed-multi-color-3d-printer-corexy-600mms-high-speed-320c-flashforge-creator-5-ps449-5078495",
-  "https://www.hotukdeals.com/deals/widgets-watch-face-wearos-5078494",
-  "https://www.hotukdeals.com/deals/armani-power-of-you-eau-de-parfum-50ml10ml-gift-set-wcode-5078493",
-  "https://www.mydealz.de/deals/vorbestellung-bosch-bohrhammer-32-joule-pbh-3000-2-fre-0-603-394-200-2904578",
-  "https://www.mydealz.de/gutscheine/flaschenpost-10-eur-gutschein-fur-die-nachste-bestellung-ab-49-euro-2904577",
-  "https://www.mydealz.de/deals/phanteks-xt-m3-mini-tower-in-weiss-atx-glasfenster-3x-argb-lufter-vorinstalliert-gpu-bis-430-mm-360-mm-radiator-oben-usb-c-20-gbits-2904576",
-  "https://www.mydealz.de/deals/sportspar-neujahrs-sale-15-extra-rabatt-auf-ausgewahlte-artikel-ohne-mbw-495-eur-vsk-frei-ab-60-eur-2904575",
-  "https://www.dealabs.com/bons-plans/poubelle-automatique-avec-capteur-10l-ouverture-sans-contact-3496426",
   "https://www.dealabs.com/bons-plans/baskets-de-running-nike-en-promotion-zoom-fly-6-42-au-46-et-vomero-plus-41-au-46-3496420",
   "https://www.dealabs.com/bons-plans/serpillere-electrique-ambiano-38w-autonomie-50-min-reservoir-120-ml-3496424",
   "https://www.dealabs.com/bons-plans/aspirateur-robot-ambiano-11w-autonomie-60-a-80-min-3-modes-de-nettoyage-3496423",
@@ -1558,7 +1546,19 @@
   "https://www.chollometro.com/ofertas/apple-airpods-5-a-10483eur-en-alexpress-2138406",
   "https://www.chollometro.com/ofertas/nintendo-switch-2-pro-controller-the-legend-of-zelda-paypal-2138404",
   "https://nl.pepper.com/aanbiedingen/aldi-naltros-cava-brut-434312",
-  "https://www.hotukdeals.com/deals/ps299-for-3-steam-games-delivered-build-your-own-new-year-bundle-sniper-elite-v2-zombie-army-evil-genius-2-at-fanatical-5078964"
+  "https://www.hotukdeals.com/deals/ps299-for-3-steam-games-delivered-build-your-own-new-year-bundle-sniper-elite-v2-zombie-army-evil-genius-2-at-fanatical-5078964",
+  "https://www.mydealz.de/deals/ikea-family-doppelte-treuepunkte-beim-kuchenkauf-bereits-ab-35eur-pramien-sichern-bis-31-januar-2904769",
+  "https://www.mydealz.de/deals/serious-sam-collection-nintendo-switch-nintendo-eshop-2904768",
+  "https://www.mydealz.de/deals/marstek-jupiter-c-plus-erweiterungsakku-256-kwh-lifepo4-ip65-plug-play-fur-26852eur-inkl-versand-at-aliexpress-2904767",
+  "https://www.mydealz.de/deals/horizon-zero-dawn-remastered-5eur-fur-besitzer-von-horizon-zero-dawn-complete-edition-pc-steam-nischendeal-2904766",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-nintendo-switch-2-pro-3496757",
+  "https://www.chollometro.com/ofertas/colacao-turbo-cacao-instantaneo-formato-ahorro-xxl-48-kg-3-bolsas-2138423",
+  "https://nl.pepper.com/aanbiedingen/cherry-kw-9200-mini-premium-compact-draadloos-toetsenbord-qwerty-eu-layout-at-ibood-427440",
+  "https://www.hotukdeals.com/deals/whatook-electric-air-duster-250000-rpm-270-min-runtime-3-speeds-52ms-airflow-up-to-270-min-runtime-usb-c-charging-5078969",
+  "https://www.hotukdeals.com/deals/ps60-off-groceries-ps20-off-first-ps60-shop-ps10-off-next-4-orders-with-code-new20-at-morrisons-new-customers-5078968",
+  "https://www.hotukdeals.com/deals/terminator-2d-no-fate-nintendo-switch-5078967",
+  "https://www.hotukdeals.com/deals/playstation-store-gift-card-ps120-ps5-ps4-psn-uk-account-5078966",
+  "https://www.hotukdeals.com/deals/the-shining-by-stephen-king-kindle-edition-5078965"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798761188.5957854,
-  "ebay": 1798761188.5957854
+  "ebay": 1798762243.714781
  },
  "ebay_seen": {
   "187110721591": 139.1,
