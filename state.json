@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T10:51:27+00:00"
+   "checked": "2027-01-01T11:24:34+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T10:50:34+00:00"
+   "checked": "2027-01-01T11:24:18+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T10:50:19+00:00"
+   "checked": "2027-01-01T11:23:29+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,54 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T10:51:03+00:00"
+   "checked": "2027-01-01T11:24:05+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T10:52:00+00:00"
+   "checked": "2027-01-01T11:23:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T10:50:51+00:00"
+   "checked": "2027-01-01T11:24:51+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T10:51:17+00:00"
+   "checked": "2027-01-01T11:23:06+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/citizen-zenshin-titanium-automatic-mens-watch-blue-dial-41mm-nj0180-80l-sold-by-amazon-eu-5078866",
-  "https://www.hotukdeals.com/deals/baldurs-gate-3-xbox-series-xs-sold-by-neokey-w-code-5078865",
-  "https://www.hotukdeals.com/deals/silent-hill-townfall-pc-ps2573-wcode-playtime-expiring-tonight-5078863",
-  "https://www.mydealz.de/deals/parasite-finde-den-eindringling-blu-ray-imdb-854-oscars-prime-2904727",
-  "https://www.dealabs.com/codes-promo/10eur-offerts-sur-tout-achat-chez-site-boulanger-sans-conditions-dachats-3496666",
-  "https://www.dealabs.com/bons-plans/lot-de-3-spots-encastrables-blanc-chaud-briloner-noir-3496665",
-  "https://www.chollometro.com/ofertas/zapatillas-retro-negras-de-hombre-quedan-42-43-445-y-47-2138278",
-  "https://www.chollometro.com/ofertas/guantes-de-invierno-bering-fusion-gtx-gore-tex-por-69-eur-2138277",
-  "https://www.chollometro.com/ofertas/chaqueta-de-piel-tucano-urbano-massimo-por-159-eur-2138276",
-  "https://www.chollometro.com/ofertas/mono-vaquero-de-moto-overlap-tess-lady-por-29-eur-2138275",
-  "https://www.chollometro.com/ofertas/karactermania-barrio-sesamo-monstruo-de-las-galletas-7l-2138274",
-  "https://www.chollometro.com/ofertas/inia-glow-mascara-led-facial-luz-roja-y-azul-3-modos-220-leds-2138273",
-  "https://www.hotukdeals.com/deals/turbo-hatchback-time-attack-pcsteam-5078870",
-  "https://www.hotukdeals.com/deals/no-mans-sky-pcsteam-5078869",
-  "https://www.mydealz.de/deals/edeka-payback-10fach-punkte-2904728",
-  "https://www.dealabs.com/bons-plans/entree-gratuite-au-chateau-de-bussy-rabutin-et-a-son-parc-les-3-janvier-7-fevrier-et-7-mars-2027-bussy-le-grand-21-3496668",
-  "https://www.dealabs.com/bons-plans/ps5-super-chien-mission-impossible-3496670",
-  "https://www.dealabs.com/bons-plans/call-of-duty-black-ops-6-sur-ps4-selection-de-magasins-3496669",
-  "https://www.chollometro.com/ofertas/logitech-zone-wireless-2-es-business-auriculares-inalambricos-2138280",
-  "https://www.hotukdeals.com/deals/ks-tools-3400010-master-cleaning-brush-set-38-pcs-5078872",
-  "https://www.hotukdeals.com/deals/nike-acg-pegasus-trail-gore-tex-lace-up-sneakers-5078871",
-  "https://www.dealabs.com/bons-plans/parka-femme-esmara-matiere-legere-et-estivale-45-47-3496672",
-  "https://www.dealabs.com/bons-plans/lot-de-de-3-miroirs-irregulier-gouttes-edme-dumont-argent-12-14-et-17-cm-3496671",
   "https://www.chollometro.com/ofertas/mochila-infantil-jojo-factory-baby-popcorn-por-1995-eur-2138285",
   "https://www.chollometro.com/ofertas/tren-infantil-hape-viaje-por-la-selva-por-499-eur-2138284",
   "https://www.chollometro.com/ofertas/zapatillas-infantiles-de-lona-monneka-por-749-eur-4-modelos-2138283",
@@ -1558,7 +1535,30 @@
   "https://www.chollometro.com/ofertas/scott-ambit-ls-mascara-de-esqui-fotosensible-negro-y-blanco-lente-light-sensitive-red-chrome-2138835",
   "https://www.hotukdeals.com/deals/morrisons-the-best-pigs-in-blankets-ridge-cut-crisp-125g-morrisons-walsall-5079281",
   "https://www.hotukdeals.com/deals/asda-exceptional-festive-chutney-with-apple-fig-and-spices-220g-in-store-wrexham-5079280",
-  "https://www.hotukdeals.com/deals/mcvities-victoria-assortment-490g-ps175-with-more-card-was-ps5-at-morrisons-online-5079259"
+  "https://www.hotukdeals.com/deals/mcvities-victoria-assortment-490g-ps175-with-more-card-was-ps5-at-morrisons-online-5079259",
+  "https://www.mydealz.de/deals/philips-hue-gradient-signe-schwarze-stehleuchte-mehrfarbig-in-schwarz-fur-15966eur-als-tischleuchte-fur-10840eur-mediamarkt-mwst-aktion-2904948",
+  "https://www.mydealz.de/deals/neon-genesis-evangelion-komplettbox-bd-special-edition-blu-ray-10083eur-vorbestellung-mediamarkt-saturn-2904947",
+  "https://www.mydealz.de/deals/gourmet-gold-feine-pastete-mit-gemuse-katzenfutter-12-x-85-g-4-sorten-zur-auswahl-prime-2904946",
+  "https://www.mydealz.de/deals/aliexpress-zendure-solarflow-2400-pro-24-kwh-all-in-one-balkonkraftwerkspeicher-paypal-2904945",
+  "https://www.mydealz.de/deals/marshall-acton-iii-bluetooth-lautsprecher-60-w-bluetooth-35-mm-line-in-netzbetrieb-vsk-frei-mediamarkt-2904944",
+  "https://www.mydealz.de/deals/joybuy-orijen-original-prey-adult-hundefutter-114-kg-mhd-02052027-469-eurkg-2904943",
+  "https://www.mydealz.de/deals/montech-tg3-black-pc-gehause-midi-tower-atx-tempered-glass-argb-360-mm-unibody-120-mm-lufter-usb-c-bei-alternate-2904931",
+  "https://www.mydealz.de/deals/mmsaturn-fritzrepeater-3000-ax-wi-fi-6-wlan-mesh-repeater-fur-149eur-2904942",
+  "https://www.mydealz.de/deals/tcl-75c8k-qd-mini-led-tv-flat-75-zoll-1893-cm-qled-4k-smart-tv-2-shoop-2904941",
+  "https://www.mydealz.de/deals/mysaturn-soundboks-4-bluetoothspeaker-partyspeaker-2904940",
+  "https://www.dealabs.com/bons-plans/robot-aspirateur-laveur-irobot-roomba-plus-615-combo-base-wash-only-en-magasin-3497029",
+  "https://www.dealabs.com/bons-plans/nike-air-max-270-chaussure-3497026",
+  "https://www.dealabs.com/bons-plans/processeur-de-bureau-amd-ryzen-5-5600xt-6-coeurs-12-threads-am4-47-ghz-3497027",
+  "https://www.dealabs.com/bons-plans/fond-decran-my-nintendo-2027-offert-sur-smartphone-et-pc-dematerialise-3497025",
+  "https://www.dealabs.com/bons-plans/launch-x431-crp919e-bt-obd2-scanner-outil-de-diagnostic-bidirectionnel-sans-fil-2026-avec-codage-ecu-3497024",
+  "https://www.hotukdeals.com/deals/regaine-minoxidil-foam-for-men-hair-regrowth-foam-6-x-73ml-6-months-supply-5079289",
+  "https://www.hotukdeals.com/deals/costco-lego-minigfigures-series-30-model-71054-6-years-5079288",
+  "https://www.hotukdeals.com/deals/hugo-boss-bottled-bold-citrus-eau-de-parfum-100ml-5079287",
+  "https://www.hotukdeals.com/deals/jack-jones-denim-shorts-baggy-fit-denim-shorts-5079286",
+  "https://www.hotukdeals.com/deals/bosch-al-18v-44-all-alliance-battery-charger-5079285",
+  "https://www.hotukdeals.com/deals/amoudo-156-inch-1920x1080p-60hz-portable-monitor-wcode-at-anneita-limited-store-uk-stock-5079284",
+  "https://www.hotukdeals.com/deals/montblanc-legend-red-eau-de-parfum-200ml-5079283",
+  "https://www.hotukdeals.com/deals/ted-baker-mens-zeiter-short-sleeve-polo-shirt-white-sizes-xs-3xl-5079282"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798800601.1967692,
-  "ebay": 1798801642.0339792
+  "geizhals": 1798802566.5854154,
+  "ebay": 1798802566.5854154
  },
  "ebay_seen": {
   "187110721591": 139.1,
