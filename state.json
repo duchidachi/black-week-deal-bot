@@ -59,19 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.preisjaeger.at/deals/grundig-ksm-4330-delisia-coffee-dc-3000-siebtrager-espressomaschine-15-bar-milchschaumduse-2-tassen-funktion-touch-375133",
-  "https://www.dealabs.com/bons-plans/smartphone-683-poco-x8-pro-max-blanc-12256go-via-paypal-3496885",
-  "https://www.dealabs.com/bons-plans/xiaomi-redmi-note-17-pro-max-5g-8gb-256gb-3496883",
-  "https://www.chollometro.com/ofertas/battlefield-6-ps5-digital-en-playstation-store-por-1999eur-2138654",
-  "https://www.chollometro.com/ofertas/miel-de-flores-artesanal-y-natural-prodecente-de-la-sierra-de-salamanca-2-kg-marca-ar-melit-desde-europa-2138652",
-  "https://www.chollometro.com/ofertas/mando-dualsense-inalambrico-galactic-purple-2138651",
-  "https://www.chollometro.com/ofertas/camisola-hunkemoller-por-5-eur-75-el-proposito-de-madrugar-empieza-manana-2138650",
-  "https://www.chollometro.com/ofertas/smartphone-realme-16-5g-8gb256gb-amoled-120hz-dimensity-6400-turbo-camara-50mp-bateria-6550mah-y-carga-rapida-45w-2138647",
-  "https://www.chollometro.com/ofertas/sujetador-julia-hunkemoller-por-15-eur-72-el-unico-gasto-de-enero-que-levanta-el-animo-2138645",
-  "https://www.chollometro.com/ofertas/chaqueta-ciclismo-mujer-2138644",
-  "https://www.chollometro.com/ofertas/mando-inalambrico-playstation-dualsense-edicion-limitada-marathon-para-ps5-blanco-2138643",
-  "https://www.chollometro.com/ofertas/blazblue-entropy-effect-x-deluxe-edition-juego-switch-version-espana-2138642",
-  "https://www.chollometro.com/ofertas/hogwarts-legacy-standard-ps5-2138641",
   "https://www.chollometro.com/ofertas/mando-inalambrico-playstation-dualsense-edge-para-ps5-con-estuche-de-viaje-blanco-2138640",
   "https://www.chollometro.com/ofertas/guitarra-electrica-7-cuerdas-jackson-pro-series-mark-heylmun-rr24-7-fishman-fluence-floyd-rose-1000-ebano-2138639",
   "https://www.chollometro.com/ofertas/tubbz-mini-destiny-pato-coleccionable-5-cm-2138636",
@@ -1558,7 +1545,20 @@
   "https://www.chollometro.com/ofertas/pc-gaming-acer-nitro-n30-100-b85-amd-ryzen-7-8700f-16gb-ram-512gb-ssd-geforce-rtx-5060-windows-11-home-2139168",
   "https://www.chollometro.com/ofertas/lampara-de-pie-hugo-a154cm-negro-diametro-24-cm-altura-154-cm-2139166",
   "https://www.hotukdeals.com/deals/cadbury-roses-tub-475g-morrisons-in-store-stamford-hill-north-london-5079521",
-  "https://www.hotukdeals.com/deals/seiko-5-automatic-gold-dial-mens-watch-snxs80k1-ps14310-with-code-extra10-5079520"
+  "https://www.hotukdeals.com/deals/seiko-5-automatic-gold-dial-mens-watch-snxs80k1-ps14310-with-code-extra10-5079520",
+  "https://www.mydealz.de/deals/prime-sparabo-gin-mare-mediterranean-gin-07-l-427-vol-fur-2738-eur-pvg-3498-eur-22-ersparnis-2905190",
+  "https://www.mydealz.de/deals/mediamarktmwst-aktion-insta360-mic-pro-2-tx-1-rx-fur-23949-eur-effektiv-23046-eur-mit-shoop-pvg-28175-eur-2905189",
+  "https://www.preisjaeger.at/deals/redmi-note-17-pro-max-5g-smartphone-8256-gb-cloud-blush-9210-mah-akku-im-angebot-375160",
+  "https://www.dealabs.com/bons-plans/xiaomi-redmi-note-17-5g-version-europeenne-6-go-256-goecran-amoled-fhd-de-699-pouces-120-hz-appareil-photo-principal-de-50-mp-3497237",
+  "https://www.dealabs.com/bons-plans/carte-sim-free-pass-xl-350-go-5g-34-go-117-destinations-sans-engagement-3497232",
+  "https://www.chollometro.com/ofertas/fisura-cenicero-portatil-de-bolsillo-pto-vicio-cenicero-para-coche-aire-libre-y-de-viaje-bolsa-para-ceniza-original-reutilizable-2139182",
+  "https://www.chollometro.com/ofertas/mtb-doble-suspension-carbono-ridley-raft-xc-100mm-rockshox-sid-sram-gx-eagle-12v-2139181",
+  "https://www.chollometro.com/ofertas/xiaomi-watch-s5-46-mm-2139180",
+  "https://www.chollometro.com/ofertas/reloj-seiko-neo-classic-2139179",
+  "https://www.chollometro.com/ofertas/hasbro-nerf-super-soaker-power-drench-lanzador-de-agua-2104364",
+  "https://www.chollometro.com/ofertas/baseus-security-s1-lite-3-cam-camara-vigilancia-wifi-exterior-solar-ip67-135-vision-nocturna-a-color-sin-cargos-2139176",
+  "https://www.chollometro.com/ofertas/puzzle-1000-piezas-rick-y-morty-45x66cm-2139175",
+  "https://www.hotukdeals.com/deals/montane-fury-lite-womens-fleece-hooded-jacket-5079522"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798818377.5188756,
-  "ebay": 1798818377.5188756
+  "ebay": 1798819425.0491083
  },
  "ebay_seen": {
   "187110721591": 139.1,
