@@ -59,17 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/smartphone-657-realme-16-blanc-12256go-version-ue-3497071",
-  "https://www.dealabs.com/bons-plans/bouilloire-sans-fil-smeg-17-l-2400-w-style-annees-50-catalogue-soldes-2027-en-magasin-3497060",
-  "https://www.hotukdeals.com/deals/smash-stainless-steel-travel-coffee-mug-350m-free-cc-5079333",
-  "https://www.hotukdeals.com/deals/ravensburger-pictopia-harry-potter-edition-picture-trivia-family-game-5079332",
-  "https://www.hotukdeals.com/deals/sonic-racing-crossworlds-digital-deluxe-inc-year1-dlc-for-switch-1-ps2499-99p-to-upgrade-to-switch-2-5079331",
-  "https://www.mydealz.de/deals/segway-ninebot-max-g3-d-e-scooter-mwst-aktion-bei-mediamarkt-saturn-nur-mit-kostenlosem-kundenkonto-bis-0601-2905019",
-  "https://www.mydealz.de/deals/hitster-schlager-party-partyspiel-fur-erwachsene-mit-300-hits-ab-16-musikspiel-zum-scannen-erinnern-prime-2905017",
-  "https://www.mydealz.de/deals/garmin-index-bpm-blutdruckmessgerat-mit-mymedia-marktmy-saturn-2905022",
-  "https://www.mydealz.de/deals/wmf-lumero-gourmet-station-3-in-1-raclettegrill-1800w-8-pfannchen-alu-druckguss-platte-fonduefunktion-antihaftbeschichtung-2905021",
-  "https://www.mydealz.de/deals/gloria-power4all-18-v-4-ah-akku-7291020000-bosch-home-garden-fur-3324-eur-inkl-versand-bei-dealoase-2905020",
-  "https://www.mydealz.de/deals/bosch-wgg256z41-serie-6-waschmaschine-10-kg-1600-umin-eek-a-iron-assist-aquastop-abholung-19-mwst-geschenkt-mymediamarkt-2905018",
   "https://www.mydealz.de/deals/philips-hue-play-gradient-55-zoll-lightstrip-16-mio-farben-mymediamarkt-2905016",
   "https://www.mydealz.de/deals/garmin-forerunner-265-sportuhr-46-mm-schwarz-13-amoled-multi-band-gnss-bis-zu-13-tage-akku-5-atm-2905015",
   "https://www.mydealz.de/deals/abholung-jysk-sandby-esstisch-210x100-cm-eiche-naturschwarz-eichenfurnier-fur-325-eur-160x100-cm-fur-275-eur-auch-filiallieferung-2905014",
@@ -1558,7 +1547,18 @@
   "https://www.chollometro.com/ofertas/cdc-digi-caja-fuerte-azul-claro-con-ranura-para-monedas-y-teclado-digita-hucha-de-66-l-con-4-llaves-pequena-caja-fuerte-electronica-2139589",
   "https://www.chollometro.com/ofertas/botas-de-futbol-skechers-razor-2-colores-tallas-de-36-a-47-2139588",
   "https://www.chollometro.com/ofertas/hp-6qn28ab19-impresora-laser-blanco-doble-cara-43ppm-usb-ethernet-pantalla-color-caja-abierta-2139587",
-  "https://www.hotukdeals.com/deals/quechua-mens-waterproof-mountain-hiking-jacket-mh500-black-sizes-xs-3xl-5079692"
+  "https://www.hotukdeals.com/deals/quechua-mens-waterproof-mountain-hiking-jacket-mh500-black-sizes-xs-3xl-5079692",
+  "https://www.mydealz.de/deals/mymediamarkt-canon-eos-r100-systemkamera-mit-18-45mm-objektiv-64gb-sd-karte-fur-33529eur-aps-c-24-mp-4k-mwst-aktion-2905381",
+  "https://www.mydealz.de/deals/shoop-aliexpress-15-cashback-bis-zu-45eur-rabatt-2905379",
+  "https://www.mydealz.de/deals/canon-pixma-g4570-fur-effektiv-13907eur-18907eur-50eur-cashback-4-in-1-tintentank-drucker-mit-adf-fax-mediamarkt-mwst-aktion-2905378",
+  "https://www.dealabs.com/bons-plans/doudoune-sans-coutures-3497413",
+  "https://www.dealabs.com/bons-plans/lumines-remastered-sur-nintendo-switch-dematerialise-3497412",
+  "https://www.dealabs.com/bons-plans/dragon-ball-z-veste-oozaru-bleu-taille-xs-au-2xl-3497411",
+  "https://www.chollometro.com/ofertas/rimmel-london-natural-bronzer-bronceador-tono-2-sunbronze-14-g-2139595",
+  "https://www.chollometro.com/ofertas/zapatillas-adidas-supernova-glide-tallas-de-39-a-47-2139593",
+  "https://www.hotukdeals.com/deals/volden-citrus-multi-surface-wipes-pack-of-500-ps8-was-ps20-at-bq-free-click-collect-5079696",
+  "https://www.hotukdeals.com/vouchers/15-off-stays-of-2-consecutive-nights-book-by-11th-jan-stay-29th-jan-29th-apr-5079694",
+  "https://www.hotukdeals.com/deals/ripen-at-home-avocados-700g-with-lidl-plus-in-store-5079693"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798836188.5994177,
-  "ebay": 1798836188.5994177
+  "ebay": 1798837256.5004933
  },
  "ebay_seen": {
   "187110721591": 139.1,
