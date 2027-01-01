@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T07:00:39+00:00"
+   "checked": "2027-01-01T07:33:31+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T07:01:27+00:00"
+   "checked": "2027-01-01T07:34:56+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T07:00:55+00:00"
+   "checked": "2027-01-01T07:34:28+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,36 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T07:01:15+00:00"
+   "checked": "2027-01-01T07:34:10+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
-   "last": 513.72,
-   "checked": "2027-01-01T07:02:20+00:00"
+   "last": 513.74,
+   "checked": "2027-01-01T07:34:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T07:01:41+00:00"
+   "checked": "2027-01-01T07:33:52+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T07:01:56+00:00"
+   "checked": "2027-01-01T07:33:19+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/efootball-kick-off-sur-nintendo-switch-2-dematerialise-3496499",
-  "https://www.hotukdeals.com/deals/bench-elite-padded-jacket-5078638",
-  "https://www.hotukdeals.com/deals/philips-shaver-i9000-prestige-wet-dry-electric-shaver-5078640",
-  "https://www.hotukdeals.com/deals/jlab-jbuds-mini-anc-wireless-noise-cancelling-earbuds-black-5078639",
-  "https://www.hotukdeals.com/deals/lost-soul-aside-ps5-free-cc-5078637",
   "https://www.hotukdeals.com/deals/doom-2016-nintendo-switch-game-pegi-18-5078636",
   "https://www.hotukdeals.com/deals/philips-sonicare-5300-electric-toothbrush-sonic-toothbrush-with-2-intensity-levels-5078635",
   "https://www.hotukdeals.com/deals/technics-eah-az100-10mm-true-wireless-earbuds-with-magnetic-fluid-driver-adaptive-noise-cancelling-moonlight-lilac-5078634",
@@ -1558,7 +1553,12 @@
   "https://www.hotukdeals.com/deals/aselected-10pcs-kitchen-door-cupboard-handles127mm-black-cabinet-door-pulls-handles-76mm-hole-spacing-st-steel-t-bar-handles-screws-5079084",
   "https://www.mydealz.de/deals/esn-daily-raspberry-iced-tea-inkl-collagen-kreatin-spare-2968eur-bei-kauf-von-4-amazon-prime-2904811",
   "https://www.mydealz.de/deals/new-era-herren-cap-league-essential-940-neyyan-schwarz-beige-pink-prime-2887769",
-  "https://www.hotukdeals.com/deals/mens-squadra-21-track-pants-blackwhite-5079086"
+  "https://www.hotukdeals.com/deals/mens-squadra-21-track-pants-blackwhite-5079086",
+  "https://www.mydealz.de/deals/gaming-monitor-alienware-aw3426dw-2904773",
+  "https://www.dealabs.com/bons-plans/aspirateur-laveur-dreame-h12-pro-flexlite-18-kpa-noir-3496829",
+  "https://www.hotukdeals.com/deals/cast-iron-cookware-set-3-piece-free-delivery-5079089",
+  "https://www.hotukdeals.com/deals/tayg-basic-line-case-with-movable-dividers-5079088",
+  "https://www.hotukdeals.com/deals/joie-nitro-e-lightweight-umbrella-stroller-coal-free-cc-5079087"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798786826.6571321,
-  "ebay": 1798787862.9270773
+  "geizhals": 1798788784.8918114,
+  "ebay": 1798788784.8918114
  },
  "ebay_seen": {
   "187110721591": 139.1,
