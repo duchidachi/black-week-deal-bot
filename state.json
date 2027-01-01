@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T03:10:44+00:00"
+   "checked": "2027-01-01T03:43:24+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T03:12:02+00:00"
+   "checked": "2027-01-01T03:43:43+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T03:10:59+00:00"
+   "checked": "2027-01-01T03:44:10+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,32 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T03:11:45+00:00"
+   "checked": "2027-01-01T03:44:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T03:11:09+00:00"
+   "checked": "2027-01-01T03:43:58+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T03:10:06+00:00"
+   "checked": "2027-01-01T03:43:11+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T03:10:26+00:00"
+   "checked": "2027-01-01T03:45:01+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/target-darts-star-wars-darth-maul-k-flex-3496466",
   "https://www.chollometro.com/ofertas/piramido-por-9eur-y-21-juegos-de-mesa-mas-para-reyes-en-mathom-desde-3eur-dragones-del-mar-14eur-et-12eur-cuenta-cuentos-5eur-honey-5eur-2137895",
   "https://www.chollometro.com/ofertas/tiggerbox-mini-paquete-de-inicio-unicornio-tigermedia-tigerbox-mini-kalli-kauz-incluye-2-semanas-de-acceso-tigertone-2137894",
   "https://www.chollometro.com/ofertas/gel-de-ducha-original-source-de-leche-de-vainilla-y-frambuesa-con-fragancia-100-natural-vegano-formato-grande-sin-parabenos-6-de-500-ml-2137893",
@@ -1558,7 +1557,8 @@
   "https://www.hotukdeals.com/deals/apple-2026-macbook-pro-laptop-142-inch-proled-xdr-display-m5-pro-chip-5079043",
   "https://www.hotukdeals.com/deals/new-years-day-deals-up-to-70-off-extra-20-off-homeware-on-the-app-ends-midnight-5079042",
   "https://www.dealabs.com/bons-plans/coffret-blu-ray-le-hobbit-et-le-seigneur-des-anneaux-les-trilogies-version-cinema-3496796",
-  "https://www.hotukdeals.com/deals/songmics-post-box-wall-mounted-letterbox-viewing-windows-nameplate-with-voucher-5079044"
+  "https://www.hotukdeals.com/deals/songmics-post-box-wall-mounted-letterbox-viewing-windows-nameplate-with-voucher-5079044",
+  "https://www.dealabs.com/bons-plans/saints-row-iv-re-elected-sur-nintendo-switch-dematerialise-3496797"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798772987.9367592,
-  "ebay": 1798774045.2653186
+  "geizhals": 1798774980.6235223,
+  "ebay": 1798774980.6235223
  },
  "ebay_seen": {
   "187110721591": 139.1,
