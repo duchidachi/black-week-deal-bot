@@ -59,12 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/gear-club-unlimited-3-nintendo-switch-2-5079006",
-  "https://www.hotukdeals.com/deals/next-mens-the-set-quilted-bomber-jacket-black-sizes-xs-2xl-free-click-and-collect-5079005",
-  "https://www.hotukdeals.com/deals/mccain-crispy-french-fries-14kg-nectar-price-5079004",
-  "https://www.dealabs.com/bons-plans/terraforming-mars-edition-anglaise-stronghold-games-3496771",
-  "https://www.chollometro.com/ofertas/rowenta-stylis-recortadora-de-barba-cuchillas-inox-tn2804-2138489",
-  "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-white-2138488",
   "https://www.chollometro.com/ofertas/asus-lc-240-argb-refrigeracion-liquida-aio-de-240-mm-para-cpu-2138486",
   "https://www.chollometro.com/ofertas/netgear-nighthawk-repetidor-wifi-6-eax12-hasta-80-m2-16-gbits-2138487",
   "https://www.hotukdeals.com/deals/high5-zero-electrolyte-tablets-for-hydration-various-flavours-5079010",
@@ -1558,7 +1552,13 @@
   "https://www.hotukdeals.com/deals/skechers-herren-go-walk-max-athletic-air-mesh-slip-on-walking-shoe-turnschuh-5079395",
   "https://www.hotukdeals.com/vouchers/25-off-selected-full-price-lines-wcode-5079394",
   "https://www.hotukdeals.com/deals/tommy-hilfiger-wallet-bag-black-free-click-collect-5079393",
-  "https://www.hotukdeals.com/deals/puma-herren-boxer-boxer-2er-pack-xl-5079392"
+  "https://www.hotukdeals.com/deals/puma-herren-boxer-boxer-2er-pack-xl-5079392",
+  "https://www.mydealz.de/deals/sammeldeal-pokemon-pluschfiguren-20-cm-ab-1260-eur-evoli-flamara-aquana-blitza-mew-weitere-mediamarkt-saturn-bei-abholung-2905074",
+  "https://www.mydealz.de/deals/panasonic-dc-s5-ii-panasonic-lumix-s-24-60-mm-128-systemkamera-l-mount-2905075",
+  "https://www.dealabs.com/bons-plans/routeur-4g-lte-tenda-4g03-pro-cat4-150-mbits-wi-fi-n300-nano-sim-2-antennes-vendeur-tiers-3497127",
+  "https://www.dealabs.com/bons-plans/kyf-camera-exterieure-wi-fi-pt-rotative-double-capteur-2-3mp-carte-sd-16-go-incluse-3497128",
+  "https://www.hotukdeals.com/deals/power-pro-967784-wood-screws-10-x-5-premium-outdoor-deck-screws-rust-resistant-epoxy-coated-bronze-750pcs-box-5079404",
+  "https://www.hotukdeals.com/vouchers/rollersnakes-extra-20-off-sale-items-5079403"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798808491.9078417,
-  "ebay": 1798808491.9078417
+  "ebay": 1798809539.2146883
  },
  "ebay_seen": {
   "187110721591": 139.1,
