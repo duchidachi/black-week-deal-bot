@@ -59,16 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ravenswatch-ps5ps4-standard-edition-5078531",
-  "https://www.hotukdeals.com/deals/puma-orbita-3-tb-fifa-quality-size-5-football-5078530",
-  "https://www.hotukdeals.com/deals/bosch-professional-18v-system-cordless-rotary-hammer-gbh-18v-18-x-one-chuck-5078529",
-  "https://www.hotukdeals.com/deals/terrys-white-chocolate-orange-145g-sainsburys-spalding-5078528",
-  "https://www.hotukdeals.com/deals/amazon-basics-adhesive-stainless-steel-shower-caddy-black-set-of-5-5078527",
-  "https://www.hotukdeals.com/deals/pipers-crisps-very-short-date-29012027-5078526",
-  "https://www.hotukdeals.com/deals/adidas-originals-ny-90s-kids-shoes-with-code-5078525",
-  "https://www.mydealz.de/deals/schwerlastregal-75x175x30-2904593",
-  "https://www.mydealz.de/deals/adidas-mens-terrex-eastrail-3-climaproof-wanderschuh-verschiede-grossen-und-farben-ab-4960eur-2870365",
-  "https://www.dealabs.com/bons-plans/membres-pantalon-xx-cargo-straight-100-coton-levis-tailles-29-a-36-3496438",
   "https://www.dealabs.com/bons-plans/cmf-by-nothing-watch-3-pro-bluetooth-gps-47mm-amoled-gris-taille-unique-ip68-spo2-pulsometre-3496440",
   "https://www.dealabs.com/bons-plans/sachet-de-3-kg-carotte-3496439",
   "https://www.chollometro.com/ofertas/figura-el-rey-brujo-de-angmar-de-el-senor-de-los-anillos-weta-mini-epics-edicion-limitada-de-19-cm-2137852",
@@ -1558,7 +1548,17 @@
   "https://nl.pepper.com/aanbiedingen/2x-alecto-dvc126ip-wifi-binnencamera-434316",
   "https://nl.pepper.com/aanbiedingen/makita-geleiderail-voor-invalzaag-150-cm-lpg-434315",
   "https://www.hotukdeals.com/deals/habitat-supersoft-washable-135-tog-duvet-super-king-5078996",
-  "https://www.hotukdeals.com/deals/sainsburys-305g-meat-feast-stonebaked-pizza-nectar-price-5078995"
+  "https://www.hotukdeals.com/deals/sainsburys-305g-meat-feast-stonebaked-pizza-nectar-price-5078995",
+  "https://www.mydealz.de/deals/payback-dm-22fach-punkte-auf-ernahrung-11-cashback-bzw-rabatt-ggf-personalisiert-2904781",
+  "https://www.dealabs.com/bons-plans/enceinte-sans-fil-jbl-charge-5-bluetooth-avec-powerbank-integre-3496763",
+  "https://www.chollometro.com/ofertas/x-3-prima-salsa-barbacoa-cero-sin-azucares-anadidos-3-de-265-g-2138463",
+  "https://www.chollometro.com/ofertas/intel-core-ultra-5-procesador-para-equipos-de-sobremesa-225f-10-nucleos-6-p-cores-4-e-cores-hasta-49-ghz-2138466",
+  "https://www.chollometro.com/ofertas/wrebbit3d-harry-potter-mini-knight-bus-130pc-3d-puzzle-autobus-de-harry-potter-2138470",
+  "https://www.chollometro.com/ofertas/ryzen-7-9700x-2138464",
+  "https://www.chollometro.com/ofertas/sony-wh-1000xm6-2138462",
+  "https://www.chollometro.com/ofertas/sony-wh-1000xm5-con-sonido-hi-res-ldac-2138459",
+  "https://www.chollometro.com/ofertas/poco-x8-5g-12gb256gb-2138449",
+  "https://www.hotukdeals.com/deals/habitat-supersoft-washable-105-tog-duvet-single-double-ps12-king-ps14-super-king-ps16-5078997"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798763165.9664984,
-  "ebay": 1798763165.9664984
+  "ebay": 1798764193.1342194
  },
  "ebay_seen": {
   "187110721591": 139.1,
