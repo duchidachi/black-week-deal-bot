@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/selle-velo-prologo-dimension-ndr-nack-blanche-143-mm-3496471",
-  "https://www.dealabs.com/bons-plans/costume-de-pilote-de-jet-de-combat-combinaison-top-gun-bleu-marine-tailles-160-180-180-200cm-vendeur-tiers-3496470",
   "https://www.dealabs.com/bons-plans/monster-jam-steel-titans-2-sur-steam-pc-dematerialise-3496469",
   "https://www.dealabs.com/bons-plans/chaussures-de-football-adidas-copa-pure-iv-elite-terrain-gras-sg-3496468",
   "https://www.dealabs.com/bons-plans/target-darts-star-wars-darth-maul-k-flex-3496466",
@@ -1558,7 +1556,9 @@
   "https://www.chollometro.com/ofertas/marcadores-de-tiza-liquida-uni-ball-chalk-markers-caja-de-4-colores-surtidos-punta-media-18-25-mm-2138523",
   "https://www.dealabs.com/bons-plans/facom-decalaminage-moteur-diesel-preventif-3496793",
   "https://www.dealabs.com/bons-plans/nettoyant-jantes-ultimate-meguiars-709-ml-3496795",
-  "https://www.hotukdeals.com/deals/perlegear-rgb-led-tv-wall-bracket-for-26-65-inch-tvs-5079041"
+  "https://www.hotukdeals.com/deals/perlegear-rgb-led-tv-wall-bracket-for-26-65-inch-tvs-5079041",
+  "https://www.hotukdeals.com/deals/apple-2026-macbook-pro-laptop-142-inch-proled-xdr-display-m5-pro-chip-5079043",
+  "https://www.hotukdeals.com/deals/new-years-day-deals-up-to-70-off-extra-20-off-homeware-on-the-app-ends-midnight-5079042"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798772987.9367592,
-  "ebay": 1798772987.9367592
+  "ebay": 1798774045.2653186
  },
  "ebay_seen": {
   "187110721591": 139.1,
