@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T13:36:11+00:00"
+   "checked": "2027-01-01T14:08:13+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T13:34:53+00:00"
+   "checked": "2027-01-01T14:08:32+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T13:35:07+00:00"
+   "checked": "2027-01-01T14:07:58+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T13:35:59+00:00"
+   "checked": "2027-01-01T14:07:32+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T13:35:40+00:00"
+   "checked": "2027-01-01T14:08:43+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T13:35:26+00:00"
+   "checked": "2027-01-01T14:09:16+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T13:36:27+00:00"
+   "checked": "2027-01-01T14:07:48+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/staedtler-lumocolor-356-flipchart-markers-6-colours-20-mm-5079051",
-  "https://www.dealabs.com/bons-plans/image-converter-heic-to-jpg-gratuit-sur-android-dematerialise-play-store-3496801",
-  "https://www.hotukdeals.com/deals/bosch-series-6-stand-mixer-mums6zm00g-blacksilver-stainless-steel-5079053",
-  "https://www.dealabs.com/bons-plans/touret-a-meuler-avec-arbre-flexible-parkside-pdfw-120-b3-120w-3496802",
-  "https://www.hotukdeals.com/deals/bosch-professional-tripod-for-lasers-and-levels-bt-160-5079055",
-  "https://www.hotukdeals.com/deals/challenge-2kw-ceramic-fan-heater-nt20-20a-free-cc-limited-locations-5079054",
-  "https://www.chollometro.com/ofertas/tv-mini-led-75-xiaomi-tv-s-mini-led-75-2025-uhd-4k-smart-tv-con-google-144-hz-2138557",
-  "https://nl.pepper.com/aanbiedingen/lego-hagrid-en-harrys-ligusterlaan-ontsnapping-76459-laagste-prijs-ooit-434342",
-  "https://www.hotukdeals.com/deals/coca-cola-zero-sugar-6-x-200ml-5079056",
-  "https://www.dealabs.com/bons-plans/xenoblade-chronicles-3-sur-nintendo-switch-2-via-55eur-sur-la-carte-fidelite-3496803",
-  "https://nl.pepper.com/aanbiedingen/effet-thermosokken-2-paar-extra-dikke-warme-sokken-voor-dames-en-heren-434343",
   "https://www.mydealz.de/deals/realme-gt-8-pro-5g-2904800",
   "https://www.mydealz.de/deals/ritter-sport-nussklasse-100-g-fur-129-eur-ab-0401-bei-aldi-nord-verschiedene-sorten-ohne-app-2904803",
   "https://www.mydealz.de/deals/revolut-premium-bis-zu-12-monate-kostenlos-wert-ca-100-eur-2904802",
@@ -1558,7 +1547,18 @@
   "https://www.hotukdeals.com/deals/the-simpsons-family-sedan-playset-wcar-5-figures-wcode-free-cc-5079438",
   "https://www.hotukdeals.com/deals/kontrolfreek-no-slip-thumb-grips-for-switch-joy-con-pack-of-8-ps097-free-click-collect-at-currys-5079437",
   "https://www.hotukdeals.com/deals/taylors-thai-sweet-chilli-flavour-ridge-cut-potato-crisps-150g-5079436",
-  "https://www.hotukdeals.com/deals/marks-spencers-xmas-chocolates-and-sweets-lindt-terrys-percy-pig-reduced-to-clear-5079405"
+  "https://www.hotukdeals.com/deals/marks-spencers-xmas-chocolates-and-sweets-lindt-terrys-percy-pig-reduced-to-clear-5079405",
+  "https://www.mydealz.de/deals/inoffizielle-offline-coupon-ubersicht-2027-voraussichtlich-januar-2027-bis-dezember-2027-2905109",
+  "https://www.mydealz.de/deals/kassel-wellnesstage-am-unesco-bergpark-2-nachte-mit-abendessen-fur-2-personen-ab-338eur-2905116",
+  "https://www.mydealz.de/deals/lokal-karlsruhe-kostenlose-mitmach-werkstatt-bamlab-im-zkm-material-vor-ort-ohne-anmeldung-am-8-januar-2027-2905115",
+  "https://www.mydealz.de/deals/aidea-mikrofasertucher-streifenfrei-10-stuck-blau30-x-30-cm-allzweck-mikrofasertucher-wiederverwendbare-prime-2905112",
+  "https://www.mydealz.de/deals/thinkrider-xxpro-direct-drive-smart-bike-trainer-2500-w-schwarz-ohne-steckdose-25-steigung-antble-eu-versand-2905114",
+  "https://www.mydealz.de/deals/ravensburger-21-personalisiertes-1000-teile-fotopuzzle-gratis-beim-kauf-von-2-puzzles-im-laden-wert-2992-eur-ab-0201-2905113",
+  "https://www.dealabs.com/bons-plans/garmin-forerunner-265-montre-gps-de-course-gps-multi-bande-autonomie-de-13-jours-ecran-amoled-13-pouces-corning-gorilla-glass-3-3497157",
+  "https://www.hotukdeals.com/deals/the-girls-in-the-snow-a-completely-unputdownable-crime-thriller-nikki-hunt-book-1-free-kindle-book-5079445",
+  "https://www.hotukdeals.com/deals/mcvities-family-circle-biscuits-selection-400g-5079444",
+  "https://www.hotukdeals.com/deals/memoria-pc-mac-5079442",
+  "https://www.hotukdeals.com/deals/zoflora-grapefruit-lime-power-bathroom-cleaner-trigger-spray-800ml-5079441"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798810461.163909,
-  "ebay": 1798811509.3428073
+  "geizhals": 1798812436.3782768,
+  "ebay": 1798812436.3782768
  },
  "ebay_seen": {
   "187110721591": 139.1,
