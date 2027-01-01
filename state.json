@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T12:30:10+00:00"
+   "checked": "2027-01-01T13:03:36+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T12:29:21+00:00"
+   "checked": "2027-01-01T13:01:47+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T12:29:56+00:00"
+   "checked": "2027-01-01T13:03:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,48 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T12:29:02+00:00"
+   "checked": "2027-01-01T13:03:21+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T12:28:49+00:00"
+   "checked": "2027-01-01T13:02:39+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T12:29:41+00:00"
+   "checked": "2027-01-01T13:02:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T12:30:43+00:00"
+   "checked": "2027-01-01T13:02:05+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/sas-rogue-heroes-by-ben-macintyre-kindle-edition-5078989",
-  "https://www.hotukdeals.com/deals/anenji-4200w-24v-hybrid-solar-inverter-5078988",
-  "https://www.hotukdeals.com/deals/sim-free-honor-400-smart-4g-128gb-ai-mobile-phone-gold-256gb-gold-and-black-ps17999-free-cc-5078987",
-  "https://www.hotukdeals.com/deals/6-free-range-british-eggs-class-a-in-store-belper-5078977",
-  "https://www.mydealz.de/deals/eventuell-personalisiert-kostenloser-cafe-cappuccino-oder-espresso-small-in-mcdonalds-app-2904780",
-  "https://www.preisjaeger.at/gutschein/20-rabatt-auf-mode-und-mobel-375125",
-  "https://www.chollometro.com/ofertas/nyx-professional-makeup-wonder-snatch-concealer-nutmeg-corrector-liquido-hasta-24h-de-hidratacion-2138469",
-  "https://www.chollometro.com/ofertas/nyx-professional-makeup-fat-oil-lip-dripaceite-labial-hidratante-y-brillo-intenso-2138465",
-  "https://www.chollometro.com/ofertas/bata-media-star-wars-borreguito-tallas-s-a-xl-2138461",
-  "https://www.chollometro.com/ofertas/dell-27-plus-monitor-s2726hs-full-hd-1920x1080-165hz-ips-1ms-mprt-amd-freesync-2138460",
-  "https://www.chollometro.com/ofertas/tp-toys-explorer-marco-de-escalada-de-metal-edicion-negra-para-exteriores-y-jardin-2138457",
-  "https://www.chollometro.com/ofertas/consola-playstation-5-digital-825gb-blanco-2138442",
-  "https://www.chollometro.com/ofertas/reloj-lacoste-cronografo-para-hombre-boston-con-brazalete-2138458",
-  "https://www.chollometro.com/ofertas/stor-set-taza-ceramica-325ml-y-calcetines-harry-potter-caja-regalo-original-desayuno-y-complemento-textil-para-ninos-2138454",
-  "https://www.chollometro.com/ofertas/380ml-termico-cafetazas-termicas-viajetermo-botellas-aislantes-acero-inoxidablesin-bpaprueba-de-fugas-3-colores-a-elegir-2138450",
-  "https://www.chollometro.com/ofertas/stor-taza-de-acero-con-asa-y-tapa-pokemon-640ml-doble-pared-con-pitorro-antigoteo-para-ninos-2138456",
-  "https://www.chollometro.com/ofertas/loreal-paris-age-perfect-serum-le-duo-antiarrugas-rejuvenecedor-30ml-2138453",
   "https://www.chollometro.com/ofertas/joma-camiseta-deportiva-manga-corta-hombre-6xs-3xl-transpirable-y-secado-rapido-ideal-para-running-y-gym-combi-2138448",
   "https://www.chollometro.com/ofertas/joma-camiseta-deportiva-manga-corta-hombre-6xs-3xl-transpirable-y-secado-rapido-ideal-para-running-y-gym-combi-2138447",
   "https://www.chollometro.com/ofertas/joma-camiseta-deportiva-manga-corta-hombre-6xs-3xl-transpirable-y-secado-rapido-ideal-para-running-y-gym-combi-2138446",
@@ -1558,7 +1541,24 @@
   "https://www.hotukdeals.com/deals/jo-nesbo-the-redeemer-kindle-limited-time-offer-5079377",
   "https://www.hotukdeals.com/deals/rituals-up-to-half-price-sale-eg-jing-mini-gift-set-ps770-karma-mini-gift-set-ps1043-5079376",
   "https://www.hotukdeals.com/deals/jo-nesbo-the-bat-kindle-edition-5079375",
-  "https://www.hotukdeals.com/deals/surfshark-one-vpn-27-months-ps3352-via-brazil-trick-uk-price-ps58-with-vat-unlimited-devices-antivirus-5079373"
+  "https://www.hotukdeals.com/deals/surfshark-one-vpn-27-months-ps3352-via-brazil-trick-uk-price-ps58-with-vat-unlimited-devices-antivirus-5079373",
+  "https://www.mydealz.de/gutscheine/juskys-jahreswechsel-20-extra-auf-ausgewahlte-sale-artikel-mobel-haushalt-garten-fitness-versandkostenfrei-2905060",
+  "https://www.mydealz.de/deals/cosori-iconic-single-heissluftfritteuse-2905059",
+  "https://www.mydealz.de/deals/corporate-benefits-adidas10rabatt-auf-sale-artikel20auf-vollpreis13auf-gutscheineeffektiv217bzw304rabattvsk-frei-adiclub-2905058",
+  "https://www.mydealz.de/deals/chinesische-ulme-bonsai-baum-p15-2550eur-o-bonsai-baum-s-form-2999eur-2893698",
+  "https://www.mydealz.de/deals/artsport-profigym-3000-kraftstation-77-kg-latzug-butterfly-beinpresse-30660-eur-profigym-2000-40-kg-20440-eur-bei-juskys-2905055",
+  "https://www.dealabs.com/bons-plans/playmobil-city-action-72193-vehicule-de-secours-des-pompiers-via-remise-au-panier-3497115",
+  "https://www.dealabs.com/bons-plans/veste-de-randonnee-mckinley-femme-terang-taille-de-34-a-46-3497117",
+  "https://www.chollometro.com/ofertas/mega-recopilacion-productos-reacondicionados-amazon-2139024",
+  "https://www.chollometro.com/ofertas/funko-pop-star-wars-leia-organa-2139019",
+  "https://nl.pepper.com/aanbiedingen/picel-buds-2-pro-434371",
+  "https://www.hotukdeals.com/deals/anker-prime-usb-c-4-port-gan-charger-140w-fast-charging-wcode-5079386",
+  "https://www.hotukdeals.com/deals/anker-solix-solarbank-4-e5000-pro-51015kwh-home-battery-installation-0-vat-free-smart-meter-gen-2-5079385",
+  "https://www.hotukdeals.com/deals/iclosam-long-johns-for-men-fleece-lined-thermal-leggings-xl-5079384",
+  "https://www.hotukdeals.com/deals/iclosam-mens-thermal-top-long-sleeve-fleece-lined-base-layer-m-l-xl-5079383",
+  "https://www.hotukdeals.com/deals/ryobi-18v-one-lithium-40ah-battery-twin-pack-5079382",
+  "https://www.hotukdeals.com/deals/msi-vector-16-hx-ai-gaming-laptop-16-1610-qhd-240hz-500-nits-panel-intel-core-ultra-7-255hx-nvidia-geforce-rtx-5070-ti-16gb-ram-512gb-5079381",
+  "https://www.hotukdeals.com/deals/amazon-essentials-mens-long-sleeved-lightweight-fleece-french-terry-crew-neck-sweatshirt-large-5079379"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798806513.9739966,
-  "ebay": 1798807565.9445403
+  "geizhals": 1798808491.9078417,
+  "ebay": 1798808491.9078417
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2308,7 +2308,8 @@
   "https://www.mydealz.de/deals/trs-knoblauchpulver-100-reiner-knoblauch-gemahlen-100-g-spar-abo-mogl-primejoybuy-2865725",
   "https://www.mydealz.de/deals/game-of-thrones-die-komplette-serie-4k-blu-ray-deutscher-ton-at-amazon-france-2880158",
   "https://www.mydealz.de/deals/my-mmsaturn-logitech-mx-master-4-grafit-fur-8899eur-1111-punkte-2868461",
-  "https://www.mydealz.de/deals/221eur-eff-heco-victa-prime-702-standlautsprecher-schwarz-stuck-25mm170mm2x170mm-170-300-watt-25hz-40khz-205kg-25eur-cashback-2902168"
+  "https://www.mydealz.de/deals/221eur-eff-heco-victa-prime-702-standlautsprecher-schwarz-stuck-25mm170mm2x170mm-170-300-watt-25hz-40khz-205kg-25eur-cashback-2902168",
+  "https://www.mydealz.de/deals/chinesische-ulme-bonsai-baum-p15-2550eur-o-bonsai-baum-s-form-2999eur-2893698"
  ],
  "geizhals": {}
 }
