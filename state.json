@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/ninja-blender-with-auto-iq-dark-grey-model-bn500uk-5078583",
-  "https://www.hotukdeals.com/deals/lychico-electric-foot-file-hard-skin-remover-rechargeable-waterproof-callus-remover-foot-care-utensil-5078582",
-  "https://www.hotukdeals.com/deals/banderas-perfumes-the-golden-secret-eau-de-toilette-spray-for-men-100ml-ss-ps1147-5078581",
   "https://www.mydealz.de/deals/amazon-prime-cecotec-express-kaffeemaschine-power-espresso-20-coldbrew-latte-2904615",
   "https://www.mydealz.de/deals/tinder-platinum-fur-6-monate-bei-k4g-ohne-abofalle-2904614",
   "https://www.mydealz.de/deals/prime-tom-tailor-herren-ttmarvin-straight-jeans-98-baumwolle-gerades-bein-lassig-kein-slim-mit-stretch-denim-2904613",
@@ -1558,7 +1555,10 @@
   "https://www.dealabs.com/bons-plans/coffret-blu-ray-100-ans-de-warner-bros-volume-2-romances-et-comedies-musicales-25-films-3496789",
   "https://www.dealabs.com/bons-plans/coffret-blu-ray-100-ans-warner-collection-classiques-5-films-3496788",
   "https://www.chollometro.com/ofertas/nike-wmns-air-max-muse-zapatillas-de-deporte-mujer-2138522",
-  "https://www.mydealz.de/deals/uhrwerk-orange-399eur-uhd-digital-apple-tv-amazon-video-youtube-store-2904796"
+  "https://www.mydealz.de/deals/uhrwerk-orange-399eur-uhd-digital-apple-tv-amazon-video-youtube-store-2904796",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-v3-midnight-black-pour-ps5-cable-3496791",
+  "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-v2-3496790",
+  "https://nl.pepper.com/aanbiedingen/gta-6-xbox-series-sx-ps5-versie-voor-eur6096-eneba-434341"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798771015.2339363,
-  "ebay": 1798771015.2339363
+  "ebay": 1798772062.442499
  },
  "ebay_seen": {
   "187110721591": 139.1,
