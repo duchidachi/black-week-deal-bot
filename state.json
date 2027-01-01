@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T20:10:57+00:00"
+   "checked": "2027-01-01T20:44:16+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T20:11:14+00:00"
+   "checked": "2027-01-01T20:44:52+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T20:11:32+00:00"
+   "checked": "2027-01-01T20:45:10+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,45 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T20:10:43+00:00"
+   "checked": "2027-01-01T20:45:28+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T20:10:12+00:00"
+   "checked": "2027-01-01T20:43:41+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T20:12:06+00:00"
+   "checked": "2027-01-01T20:43:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T20:11:48+00:00"
+   "checked": "2027-01-01T20:44:35+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/casque-gamer-jbl-quantum-one-reduction-de-bruit-active-catalogue-eleclerc-en-magasin-3497054",
-  "https://www.chollometro.com/ofertas/geox-spherica-actif-cuero-plena-flor-negro-2138947",
-  "https://www.chollometro.com/ofertas/mantel-vichy-cuadro-pequeno-antimanchas-rectangular-240x140cm-2138944",
-  "https://www.chollometro.com/ofertas/funda-otterbox-react-magsafe-para-iphone-16-plus-transparente-por-1190eur-2138943",
-  "https://www.chollometro.com/ofertas/gafas-ninos-calvin-klein-2138942",
-  "https://www.chollometro.com/ofertas/loreal-paris-revitalift-filler-crema-de-noche-con-acido-hialuronico-50ml-2138941",
-  "https://www.chollometro.com/ofertas/pc-sobremesa-acer-aspire-xc-1725-barr-2138940",
-  "https://www.chollometro.com/ofertas/playmobil-4661-muchacho-especial-en-el-fregadero-por-1026eur-2138937",
-  "https://www.chollometro.com/ofertas/revolution-the-true-icon-palette-12-tonos-2138936",
-  "https://nl.pepper.com/aanbiedingen/grensdeal-homey-pro-2026-eur-37731-434367",
-  "https://www.hotukdeals.com/deals/sainsburys-west-country-mature-cruncher-cheddar-5079330",
-  "https://www.hotukdeals.com/deals/heinz-ketchup-295g-5079329",
-  "https://www.hotukdeals.com/deals/patagonia-p6-label-uprisal-hoodie-gravel-5079328",
-  "https://www.hotukdeals.com/deals/he-leftovers-the-complete-3-seasons-blu-ray-5079327",
   "https://www.hotukdeals.com/deals/ryobi-18v-one-volume-inflator-battery-charger-excluded-5079326",
   "https://www.mydealz.de/deals/calvin-klein-herren-umhangetasche-bold-camera-bag-elegant-blau-blue-nights-prime-2905013",
   "https://www.mydealz.de/deals/fitbit-google-fitbit-air-fitness-tracker-2905009",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/pack-de-4-bobinas-de-1-kg-elegoo-filamento-pla-175-4kg-marron-beige-negro-rojo-2139560",
   "https://www.chollometro.com/ofertas/tommy-jeans-hombre-tjm-scanton-cotton-twill-chino-dm0dm22404-chino-tallas-28w-36l-31w-36l-y-33w-36l-2139557",
   "https://nl.pepper.com/aanbiedingen/geoid-cc700-gps-fietscomputer-28-inch-kleurenscherm-wifi-navigatie-434366",
-  "https://www.hotukdeals.com/vouchers/40-off-selected-pizzas-new-year-offer-until-3rd-jan-5079688"
+  "https://www.hotukdeals.com/vouchers/40-off-selected-pizzas-new-year-offer-until-3rd-jan-5079688",
+  "https://www.mydealz.de/deals/wandpaneele-holzlamellen-akustikpaneele-verschiedene-farben-2905370",
+  "https://www.mydealz.de/deals/nintendo-eshop-ruiner-fur-249eur-statt-1999eur-knallharter-cyberpunk-twin-stick-shooter-nintendo-switch-2905375",
+  "https://www.mydealz.de/deals/fluge-bangkok-thailand-ab-549eur-inkl-gepack-ruckflug-von-frankfurt-gulf-air-jun-2905374",
+  "https://www.mydealz.de/deals/hyperx-cloud-iii-s-wireless-gaming-headset-2905373",
+  "https://www.dealabs.com/bons-plans/comics-marvel-devils-reign-tome-1-edition-collector-panini-comics-vf-176-pages-3497402",
+  "https://www.chollometro.com/ofertas/joma-sudadera-crew-v-hombre-sudadera-hombre-2139579",
+  "https://www.chollometro.com/ofertas/lego-botanicals-plantas-diminutas-con-9-flores-artificiales-10329-2139580",
+  "https://www.chollometro.com/ofertas/biorepair-cepillo-encias-cerdas-super-soft-pack-de-12-unidades-204-eurud-2139578",
+  "https://www.chollometro.com/ofertas/pasta-de-dientes-infantil-mr-white-mickey-y-amigos-75-ml-sabor-menta-suave-2139577",
+  "https://www.chollometro.com/ofertas/dulcesol-burger-brioche-pan-de-hamburguesa-gourmet-de-textura-pack-de-4-unidades-bolsa-340-g-2139574",
+  "https://www.chollometro.com/ofertas/bolsa-de-deporte-y-mochila-mier-45l-impermeable-verde-oscuro-compartimento-zapatillas-2139573",
+  "https://www.chollometro.com/ofertas/na-ive-tried-everything-but-ther-cd-2139571",
+  "https://www.hotukdeals.com/deals/mens-textured-weave-jacket-dark-grey-sizes-sm-5079690",
+  "https://www.hotukdeals.com/deals/pokemon-sets-reduced-to-clear-tk-maxx-staples-corner-5079689"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798834193.7363768,
-  "ebay": 1798835261.6617808
+  "geizhals": 1798836188.5994177,
+  "ebay": 1798836188.5994177
  },
  "ebay_seen": {
   "187110721591": 139.1,
