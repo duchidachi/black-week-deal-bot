@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-01T13:03:36+00:00"
+   "checked": "2027-01-01T13:36:11+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-01T13:01:47+00:00"
+   "checked": "2027-01-01T13:34:53+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-01T13:03:07+00:00"
+   "checked": "2027-01-01T13:35:07+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,44 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-01T13:03:21+00:00"
+   "checked": "2027-01-01T13:35:59+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-01T13:02:39+00:00"
+   "checked": "2027-01-01T13:35:40+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-01T13:02:26+00:00"
+   "checked": "2027-01-01T13:35:26+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 529.95,
-   "checked": "2027-01-01T13:02:05+00:00"
+   "checked": "2027-01-01T13:36:27+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/nike-air-max-95-sneaker-blue-sapphire-metallic-silver-light-smoke-size-6-12-5079021",
-  "https://www.hotukdeals.com/deals/lg-oled55g66ls-55-4k-oled-evo-ai-stand-version-smart-tv-plus-lg-portable-speaker-and-5-year-warranty-5079020",
-  "https://www.hotukdeals.com/deals/lily-obriens-xmas-dessert-box-285g-5079019",
-  "https://www.hotukdeals.com/deals/the-everly-brothers-4-bonus-tracks-limited-edition-180-gram-vinyl-lp-5079018",
-  "https://www.dealabs.com/bons-plans/coffret-blu-ray-true-detective-saisons-1-a-4-integrale-des-4-saisons-3496777",
-  "https://www.dealabs.com/bons-plans/total-war-warhammer-iii-sur-pc-dematerialise-steam-3496776",
-  "https://www.chollometro.com/ofertas/sudadera-con-cremallera-y-capucha-tallas-s-a-xl-2138500",
-  "https://nl.pepper.com/aanbiedingen/drakenherders-bordspel-434339",
-  "https://www.hotukdeals.com/deals/adidas-adistar-control-5-mens-trainers-black-ps38-was-ps8999-at-foot-locker-5079029",
-  "https://www.hotukdeals.com/deals/shaolin-soccer-hd-to-buy-5079028",
-  "https://www.hotukdeals.com/deals/calvin-klein-obsession-night-100ml-edp-free-cc-5079027",
-  "https://www.hotukdeals.com/deals/5-golden-keys-for-borderlands-and-tiny-tina-wonderlands-5079026",
-  "https://www.hotukdeals.com/deals/simple-soft-glow-essentials-gift-set-free-cc-5079025",
   "https://www.hotukdeals.com/deals/sin-city-hd-to-buy-5079024",
   "https://www.preisjaeger.at/deals/oola-infinity-carbon-tischtennisschlager-carbon-holz-ittf-zugelassene-micron-belage-speed-120-spin-120-375127",
   "https://www.chollometro.com/ofertas/poco-x8-pro-12512-2138501",
@@ -1558,7 +1545,20 @@
   "https://nl.pepper.com/aanbiedingen/hema-benodigde-punten-voor-gratis-producten-strek-gereduceerd-434372",
   "https://www.hotukdeals.com/deals/barneys-leathre-trousers-asos-chocolate-brown-5079413",
   "https://www.hotukdeals.com/deals/kohinoor-extra-long-basmati-rice-10kg-nectar-price-5079412",
-  "https://www.hotukdeals.com/deals/kohinoor-gold-basmati-rice-10kg-5079411"
+  "https://www.hotukdeals.com/deals/kohinoor-gold-basmati-rice-10kg-5079411",
+  "https://www.mydealz.de/deals/beyerdynamic-aventho-300-over-ear-bluetooth-anc-50h-dolby-atmos-fur-16723-eur-mymediamarkt-19-mwst-2905084",
+  "https://www.mydealz.de/deals/misdroy-ostsee-polen-3-baltic-view-resort-spa-inkl-spa-wellness-3850eur-pp-nacht-direkt-am-meer-meerblick-2866870",
+  "https://www.mydealz.de/deals/dynabook-portege-x30w-j-133-2-in-1-laptop-mit-touch-ca-1-kg-intel-i5-1135g7-8gb-ram-256gb-ssd-2x-usb-c-wifi-6-refurbished-2905083",
+  "https://www.mydealz.de/deals/6-cashback-bei-decathlon-2905082",
+  "https://www.preisjaeger.at/deals/epson-ecotank-et-2955-multifunktionsdrucker-tintentank-duplex-wlan-farbdisplay-airprint-375126",
+  "https://www.dealabs.com/bons-plans/gran-turismo-7-sur-ps4-3497146",
+  "https://www.dealabs.com/bons-plans/faguo-parka-cheverny-3497145",
+  "https://www.dealabs.com/bons-plans/evocreo-2-rpg-de-monstres-sur-android-dematerialise-3497144",
+  "https://www.dealabs.com/bons-plans/gran-turismo-7-sur-ps5-3497143",
+  "https://www.hotukdeals.com/deals/marvel-spider-man-web-3d-tumbler-for-kids-444ml-5079417",
+  "https://www.hotukdeals.com/deals/pink-bows-fleece-blanket-free-cc-5079416",
+  "https://www.hotukdeals.com/deals/regatta-professional-mens-mens-honestly-made-ecodown-water-repellent-bodywarmer-insulated-jacket-large-5079415",
+  "https://www.hotukdeals.com/deals/oakley-mens-snowdrift-mountain-fire-sherpa-jacket-sizes-xs-xxl-free-cc-wcode-5079414"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798808491.9078417,
-  "ebay": 1798809539.2146883
+  "geizhals": 1798810461.163909,
+  "ebay": 1798810461.163909
  },
  "ebay_seen": {
   "187110721591": 139.1,
