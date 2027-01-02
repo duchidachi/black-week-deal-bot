@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/placa-base-asrock-h810m-x-wifi-intel-h810-lga-1851-micro-atx-wifi-integrado-2139077",
-  "https://www.chollometro.com/ofertas/lampara-de-pared-led-activejet-aje-lungo-patina-90-cm-4000k-288-leds-oro-interior-2139076",
-  "https://www.chollometro.com/ofertas/camiseta-tommy-jeans-en-azul-2139074",
-  "https://www.chollometro.com/ofertas/brennenstuhl-bremounta-regleta-de-5-tomas-con-usb-c-con-funcion-de-carga-2139073",
   "https://www.chollometro.com/ofertas/juego-de-2-mancuernas-de-neopreno-2x4kg-antideslizantes-y-duraderas-2139072",
   "https://www.hotukdeals.com/deals/exchange-5000-mcdonalds-points-for-a-ps5-uber-rides-voucher-via-mcdonalds-rewards-app-5079465",
   "https://www.hotukdeals.com/deals/kate-gable-rivers-edge-addictive-crime-mystery-kindle-edition-5079463",
@@ -1558,7 +1554,11 @@
   "https://www.hotukdeals.com/deals/capcom-arcade-stadium-bundle-nintendo-switch-game-5079793",
   "https://www.hotukdeals.com/deals/bosch-42-piece-precision-screwdriver-bit-set-5079792",
   "https://www.hotukdeals.com/deals/cadbury-picnic-chocolate-bar-4-pack-multipack-152g-clubcard-5079791",
-  "https://www.hotukdeals.com/deals/bosch-103-pcs-mixed-screwdriver-and-drill-bit-titanium-accessory-set-for-wood-stone-metal-for-screwdrivers-and-drills-5079790"
+  "https://www.hotukdeals.com/deals/bosch-103-pcs-mixed-screwdriver-and-drill-bit-titanium-accessory-set-for-wood-stone-metal-for-screwdrivers-and-drills-5079790",
+  "https://www.dealabs.com/bons-plans/coffret-blu-ray-4k-ultra-hd-john-wick-les-4-chapitres-4-films-3497507",
+  "https://www.chollometro.com/ofertas/acer-aspire-lite-15-al15-54p-56ut-intel-core-ultra-5-115u-16-gb-ram-512-gb-ssd-y-pantalla-full-hd-de-156-pulgadas-2139762",
+  "https://www.chollometro.com/ofertas/stellar-blade-ps5-precio-en-cesta-2139761",
+  "https://www.chollometro.com/ofertas/hp-omnibook-5-ai-de-14-pulgadas-intel-core-5-16-gb-ram-512-gb-ssd-y-pantalla-oled-2k-tactil-2139760"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798850100.9587128,
-  "ebay": 1798850100.9587128
+  "ebay": 1798851150.1166956
  },
  "ebay_seen": {
   "187110721591": 139.1,
