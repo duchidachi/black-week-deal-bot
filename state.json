@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/kpn-1-maand-gratis-cinetree-434374",
-  "https://nl.pepper.com/aanbiedingen/effet-thermosokken-2-paar-extra-dikke-warme-sokken-voor-dames-en-heren-434343",
   "https://nl.pepper.com/aanbiedingen/lego-hagrid-en-harrys-ligusterlaan-ontsnapping-76459-laagste-prijs-ooit-434342",
   "https://www.hotukdeals.com/deals/eastpak-reader-m-travel-duffle-63-cm-515-l-black-5079449",
   "https://www.hotukdeals.com/deals/titan-tti936gdo-18v-li-ion-txp-cordless-15cm-pruning-saw-bare-wcode-free-cc-5079448",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/ps200-bonus-on-ps5000-spend-at-wendy-wu-tours-first-500-opt-ins-5079775",
   "https://www.hotukdeals.com/deals/willow-200g-in-store-5-day-special-2-to-6-january-at-farmfoods-5079337",
   "https://www.hotukdeals.com/deals/lidl-northern-ireland-salad-trio-99p-baby-potatoes-69p-cucumber-59p-pears-35p-avocado-69p-tenderstem-89p-5075188",
-  "https://www.hotukdeals.com/vouchers/50-off-mains-at-marco-pierre-white-restaurants-2-28-jan-min-2-courses-5079151"
+  "https://www.hotukdeals.com/vouchers/50-off-mains-at-marco-pierre-white-restaurants-2-28-jan-min-2-courses-5079151",
+  "https://www.mydealz.de/deals/groupon-ehrlich-brothers-wonderworld-tour-2027-preiskategorie-1-tickets-fur-die-neue-magie-show-fur-die-ganze-familie-2905455",
+  "https://www.hotukdeals.com/vouchers/ps20-off-ps60-first-order-then-4-x-ps10-off-ps60-via-code-5079782"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798848129.9334695,
-  "ebay": 1798848129.9334695
+  "ebay": 1798849173.738628
  },
  "ebay_seen": {
   "187110721591": 139.1,
