@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/gatis-cadeauttje-op-je-verjaardag-chips-434394",
-  "https://www.hotukdeals.com/deals/skechers-mens-arch-fit-motley-miloslip-on-5079709",
-  "https://www.hotukdeals.com/deals/new-york-bakery-sliced-protein-boost-nyc-bagels-5079708",
-  "https://www.mydealz.de/deals/mymediamarkt-philips-2200-ep222510-kaffeevollautomat-fur-20084eur-keramikmahlwerk-milchaufschaumer-mwst-aktion-2905399",
-  "https://www.mydealz.de/deals/mymediamarkt-hisense-dh3s802bw3-warmepumpentrockner-fur-33529eur-bei-abholung-8-kg-wlan-energieklasse-c-mwst-aktion-2905398",
-  "https://www.mydealz.de/deals/marshall-emberton-ii-black-steel-bluetooth-lautsprecher-outdoor-ip67-staub-und-wasserfest-bluetoothbox-bluetooth-2905397",
-  "https://www.dealabs.com/bons-plans/carte-ter-illico-liberte-gratuite-pour-les-titulaires-dune-carte-sncf-avantage-senior-en-cours-de-validite-au-31122026-3497428",
   "https://www.dealabs.com/bons-plans/carte-de-reductions-ter-illico-liberte-a-15-euros-illico-liberte-jeunes-a-5eur-ter-region-auvergne-rhone-alpes-3497427",
   "https://www.chollometro.com/ofertas/bolso-cuero-liebeskind-berlin-2139652",
   "https://www.chollometro.com/ofertas/hucha-ninos-madera-huchas-transparente-r-personalizada-hucha-creativa-para-regalo-de-cumpleanos-del-hogar-2139651",
@@ -1558,7 +1551,14 @@
   "https://www.hotukdeals.com/deals/nescafe-original-instant-coffee-xl-refill-pouch-250g-pack-of-1-5080038",
   "https://www.hotukdeals.com/deals/soundcore-anker-p20i-5080036",
   "https://www.hotukdeals.com/deals/clarks-womens-un-bay-walk-leather-ankle-boots-dark-brown-sizes-3-to-8-extra-10-off-free-delivery-5080037",
-  "https://www.hotukdeals.com/deals/bluesky-gel-nail-polish-10ml-oblivion-a067-dark-purple-5080035"
+  "https://www.hotukdeals.com/deals/bluesky-gel-nail-polish-10ml-oblivion-a067-dark-purple-5080035",
+  "https://www.dealabs.com/bons-plans/enceinte-bluetooth-sony-srs-xb100-la-flotte-en-re-3497765",
+  "https://www.dealabs.com/bons-plans/lego-ideas-21362-collection-de-mineraux-via-remise-au-panier-3497763",
+  "https://www.dealabs.com/bons-plans/iniu-batterie-externe-20-000-mah-65-w-3497764",
+  "https://www.chollometro.com/ofertas/bicicletas-electricas-etrail-scott-strike-eride-930-grey-2025-2140275",
+  "https://www.chollometro.com/ofertas/mrwonderful-llavero-buho-2140274",
+  "https://www.chollometro.com/ofertas/ruvanti-sabanas-100-algodon-sabanas-de-percal-frescas-para-cama-tamano-queen-2140271",
+  "https://www.chollometro.com/ofertas/manta-de-forro-220x240-2140273"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798890619.807125,
-  "ebay": 1798891544.012962
+  "geizhals": 1798892465.9580133,
+  "ebay": 1798892465.9580133
  },
  "ebay_seen": {
   "187110721591": 139.1,
