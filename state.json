@@ -59,20 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.dealabs.com/bons-plans/suicide-guy-sur-nintendo-switch-dematerialise-3497235",
-  "https://www.dealabs.com/bons-plans/selection-de-chaussures-de-running-new-balance-homme-en-promotion-520-arishi-v4-evoz-v4-et-more-3497234",
-  "https://www.dealabs.com/bons-plans/suicide-guy-sleepin-deeply-sur-nintendo-switch-dematerialise-3497233",
-  "https://www.chollometro.com/ofertas/zapatillas-de-trail-running-joma-sierra-para-mujer-tallas-37-a-41-2139191",
-  "https://www.chollometro.com/ofertas/2kg-amazon-crema-cafe-en-grano-de-tueste-natural-intensidad-4-medio-fuerte-1kg-paquete-de-2-1352eurkg-compra-recurrente-2139189",
-  "https://www.chollometro.com/ofertas/smartphone-motorola-edge-70-fusion-8gb256gb-678-amoled-144hz-5200mah-2139188",
-  "https://www.chollometro.com/ofertas/yucatan-juego-de-mesa-2139186",
-  "https://www.chollometro.com/ofertas/dreamhigh-calefactores-electrico-de-pared-bajo-consumo-500-w-2139184",
-  "https://www.hotukdeals.com/deals/sainsburys-gillette-labs-razor-with-exfoliating-bar-travel-case-and-blades-x2-5079529",
-  "https://www.mydealz.de/deals/kolberg-polen-5-nachte-im-maxymilian-unique-hotel-inkl-halbpension-willkommensdrink-wellness-199eur-pp-adults-only-feb-2027-2905199",
-  "https://www.mydealz.de/deals/balkon-solarstromspeichersystem-1636wh-lifepo4-1200w-bidirektional-ac-kuppliert-erweiterbare-notstromversorgung-2905198",
-  "https://www.mydealz.de/deals/nintendo-eshop-two-point-campus-fur-449eur-humorvolle-uni-aufbausimulation-nintendo-switch-2905197",
-  "https://www.mydealz.de/deals/edeka-10fach-payback-punkte-auf-obst-und-gemuse-ab-2eur-mek-2905196",
-  "https://www.mydealz.de/deals/specialized-ersatzakku-u2-fur-turbo-tero-vado-como-710-wh-2905195",
   "https://www.preisjaeger.at/deals/xiaomi-redmi-pad-2-graphite-gray-4gb-ram-128gb-payback-deutschland-375145",
   "https://www.dealabs.com/bons-plans/vovsoft-http-requester-67-pour-windows-offert-licence-a-vie-sans-mises-a-jour-3497249",
   "https://www.dealabs.com/bons-plans/lot-de-4-tubes-de-dentifrice-oral-b-complete-protege-nettoie-4-x-75-ml-3497230",
@@ -1558,7 +1544,21 @@
   "https://www.chollometro.com/ofertas/red-dead-redemption-2-ps4-precio-en-cesta-2139876",
   "https://www.chollometro.com/ofertas/soporte-magnetico-cuchillos-para-la-cocina-arcos-500mmx45-2139875",
   "https://www.hotukdeals.com/deals/screamer-collectors-edition-playstation-5-5079849",
-  "https://www.hotukdeals.com/deals/ronhill-stretch-running-gel-arm-pocket-black-ml-5079848"
+  "https://www.hotukdeals.com/deals/ronhill-stretch-running-gel-arm-pocket-black-ml-5079848",
+  "https://www.mydealz.de/deals/ea-sports-fc-27-nintendo-switch-2905523",
+  "https://www.chollometro.com/ofertas/pepe-jeans-gafas-de-sol-hombre-categoria-3-negro-negro-y-gris-un-modelos-y-marcas-2139886",
+  "https://www.chollometro.com/ofertas/rayman-30th-anniversary-edition-nintendo-switch-mismo-precio-en-ps5-precio-en-cesta-2139885",
+  "https://www.chollometro.com/ofertas/lifewit-organizador-armario-colgante-con-5-estantes-102cm-gris-2-piezas-2-ganchos-fuertes-estantes-de-almacenamiento-2139884",
+  "https://www.chollometro.com/ofertas/roll-player-aventuras-espanol-juego-de-mesa-cooperativo-narrativo-2139883",
+  "https://www.chollometro.com/ofertas/turtle-beach-vulcan-ii-mini-teclado-optico-para-juegos-65-con-iluminacion-rgb-personalizable-2139882",
+  "https://www.chollometro.com/ofertas/salomon-zapatillas-acs-pro-2139881",
+  "https://www.chollometro.com/ofertas/camisetas-manga-corta-joma-mujer-joma-varios-colores-y-disenos-2139880",
+  "https://www.chollometro.com/ofertas/salomon-mission-evr-mujer-tallas-de-36-23-a-42-2139879",
+  "https://www.chollometro.com/ofertas/soporte-magnetico-cuchillos-arcos-300x45mm-2139878",
+  "https://www.hotukdeals.com/deals/ogio-endurance-mens-running-jacket-l-xl-xxl-5079853",
+  "https://www.hotukdeals.com/deals/family-matching-kids-dark-red-christmas-tree-slinky-pyjamas-argos-5079852",
+  "https://www.hotukdeals.com/deals/2-x-palmolive-thermal-spa-shower-gel-400ml-radiant-oil-smooth-butter-discount-at-checkout-5079851",
+  "https://www.hotukdeals.com/deals/protocols-dr-andrew-huberman-kindle-edition-5079850"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798875831.966274,
-  "ebay": 1798876766.547437
+  "geizhals": 1798877688.3688724,
+  "ebay": 1798877688.3688724
  },
  "ebay_seen": {
   "187110721591": 139.1,
