@@ -59,13 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.chollometro.com/ofertas/juego-de-2-mancuernas-2kgx2-mancuernas-hexagonales-revestimiento-de-neopreno-2139585",
-  "https://www.chollometro.com/ofertas/essence-long-lasting-eye-pencil-01-black-fever-duradero-2139584",
-  "https://www.chollometro.com/ofertas/akg-n9-hybrid-auriculares-over-ear-con-cancelacion-de-ruido-2139583",
-  "https://www.chollometro.com/ofertas/set-de-10-llaves-fijas-con-carraca-bosch-professional-8-19-mm-acero-cromo-vanadio-2139582",
-  "https://www.chollometro.com/ofertas/junama-mocha-dream-mini-carro-de-munecas-cappucino-2139581",
-  "https://nl.pepper.com/aanbiedingen/grensdeal-homey-pro-2026-eur-37731-434367",
-  "https://www.hotukdeals.com/deals/fargklar-18-piece-dinner-set-matt-light-turquoise-5079691",
   "https://www.chollometro.com/ofertas/skechers-go-run-400-v2-quanta-stride-zapatillasninos-oferta-en-varias-tallas-2139591",
   "https://www.chollometro.com/ofertas/victory-heat-rally-champion-edition-nintendo-switch-fisico-descuento-con-cupon-2139590",
   "https://www.chollometro.com/ofertas/cdc-digi-caja-fuerte-azul-claro-con-ranura-para-monedas-y-teclado-digita-hucha-de-66-l-con-4-llaves-pequena-caja-fuerte-electronica-2139589",
@@ -1558,7 +1551,14 @@
   "https://www.dealabs.com/bons-plans/liquidation-avant-travaux-selection-darticles-en-promotion-nike-adidas-salomon-the-north-face-intersport-herblay-95-3497746",
   "https://www.dealabs.com/bons-plans/via-paypal-batterie-plug-play-solarbank-anker-solix-2-e1600-ac-16-kwh-3497744",
   "https://www.dealabs.com/bons-plans/tv-48-lg-oled48g66ls-g6-oled-2026-3497743",
-  "https://www.dealabs.com/bons-plans/blu-ray-4k-uhd-leaving-las-vegas-3497742"
+  "https://www.dealabs.com/bons-plans/blu-ray-4k-uhd-leaving-las-vegas-3497742",
+  "https://www.mydealz.de/deals/adidas-essentials-insulated-hooded-jacke-cb-adiclub-member-grosse-xs-s-m-2905665",
+  "https://www.mydealz.de/deals/playmobil-sky-trails-starter-kit-konstruktionsspielzeug-fur-fantasievolle-strecken-abenteuer-fur-kinder-ab-7-jahren-71969-prime-2905666",
+  "https://www.mydealz.de/deals/playstation-network-card-120-eur-de-fur-103eur-ink-aller-geburen-2905664",
+  "https://www.dealabs.com/bons-plans/centrale-vapeur-calor-express-airglide-sv8024c0-7-bars-via-22eur-sur-la-carte-de-fidelite-carrefour-selection-de-magasins-3497748",
+  "https://www.dealabs.com/bons-plans/smartphone-683-xiaomi-17t-12256-go-noirbleu-version-globale-3497747",
+  "https://www.dealabs.com/bons-plans/sac-de-croquettes-pour-chien-adulte-maxs-world-13-kg-2-varietes-au-choix-3497745",
+  "https://www.hotukdeals.com/deals/refurbished-corsair-k65-plus-wireless-rgb-75-mechanical-gaming-keyboard-5080024"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798888773.45975,
-  "ebay": 1798889695.4090126
+  "geizhals": 1798890619.807125,
+  "ebay": 1798890619.807125
  },
  "ebay_seen": {
   "187110721591": 139.1,
@@ -2319,8 +2319,8 @@
   "https://www.mydealz.de/deals/gps-map-area-measure-grundstucke-und-flachen-direkt-auf-der-karte-vermessen-google-play-storeandroid-2886722"
  ],
  "geizhals": {
-  "blocks": 1,
-  "pause_until": 1798890528.7647812,
+  "blocks": 2,
+  "pause_until": 1798897820.7826056,
   "blocked_since": 1798886928.7647831
  }
 }
