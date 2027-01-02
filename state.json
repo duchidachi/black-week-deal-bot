@@ -59,14 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.hotukdeals.com/deals/veld-vc30cb-super-fast-2-port-30-w-car-charger-free-cc-5079579",
-  "https://www.hotukdeals.com/deals/astonish-anti-bacterial-surface-spray-pomegranate-raspberry-12-x-750ml-works-out-68p-each-5079578",
-  "https://www.hotukdeals.com/deals/ecoflow-stream-ac-5000-home-battery-including-installation-10kwh-5079577",
-  "https://www.hotukdeals.com/deals/larhn-2-in-1-large-wooden-chopping-board-serving-tray-38x25x2cm-5079575",
-  "https://www.mydealz.de/deals/der-prinz-aus-zamunda-blu-ray-imdb-71-prime-2905256",
-  "https://www.mydealz.de/deals/mediamarkt-mwst-aktion-honor-600-smartphone-256-gb-black-dual-sim-fur-38572eur-2905255",
-  "https://www.mydealz.de/deals/terminator-lim-3-disc-uhd-mediabook-cover-a-4k-ultra-hd-blu-ray-2905252",
-  "https://www.mydealz.de/deals/sharkoon-skiller-sgm30w-kabellose-gaming-maus-6000-dpi-rgb-dual-mode-prime-2895333",
   "https://www.mydealz.de/deals/karup-design-roots-160-schlafsofa-160200-cm-massivholz-inkl-futonmatratze-eff-35927-eur-20-nl-cb-payback-2905253",
   "https://www.mydealz.de/deals/expert-klein-19-mwst-geschenkt-auf-vorratige-tv-hifi-und-haushaltsgerate-15966-rabatt-lokal-2905251",
   "https://www.mydealz.de/deals/regional-vodafone-netz-samsung-galaxy-s26-vodafone-allnetsms-20gb-5g-fur-2999eurmonat-ab-29eur-120eur-mit-gigakombi-2905245",
@@ -1558,7 +1550,15 @@
   "https://www.hotukdeals.com/deals/sistema-ultra-square-airtight-pantry-storage-containers-5-count-5079899",
   "https://www.hotukdeals.com/deals/edge-of-tomorrow-4k-uhd-blu-ray-steelbook-5079898",
   "https://www.hotukdeals.com/deals/baseus-45w-power-bank-20000mah-built-in-dual-usb-c-cable-fast-charging-wcodestore-coupon-sold-by-baseus-official-store-5079897",
-  "https://www.hotukdeals.com/deals/river-island-mens-trunks-blue-5-pack-size-xs-l-5079896"
+  "https://www.hotukdeals.com/deals/river-island-mens-trunks-blue-5-pack-size-xs-l-5079896",
+  "https://www.mydealz.de/deals/sonos-era-100-in-weiss-mit-sprachsteuerung-wlan-und-bluetooth-fur-16595-eur-inkl-versand-bei-amazon-2905558",
+  "https://www.mydealz.de/deals/ibood-flinq-smart-outdoor-video-doorbell-pro-wlan-turklingel-2k-170-ip65-5200-mah-personenerkennung-inkl-gong-2905557",
+  "https://www.mydealz.de/deals/besv-cpt-14-x-step-2025-kompakt-e-bike-fur-137909eur-inkl-versand-shimano-ep500-mittelmotor-60nm-531wh-20-zoll-grosse-46cm-2905552",
+  "https://www.mydealz.de/deals/lidl-ninja-double-stack-sl300eu-heissluftfritteuse-76-l-fur-139-eur-1401-bis-1601-2905556",
+  "https://www.preisjaeger.at/deals/sammel-deal-grafikkarten-stark-reduziert-bei-syswork-at-uber-den-mediamarkt-marketplace-nvidia-rtx-und-amd-rx-375149",
+  "https://www.dealabs.com/bons-plans/camera-de-surveillance-solaire-4g-exterieur-sans-fil-v380-vision-nocturne-360-3497609",
+  "https://www.dealabs.com/bons-plans/charm-pandora-disney-minnie-3497616",
+  "https://www.hotukdeals.com/deals/ninja-thirsti-water-bottle-and-flask-530-ml-with-leak-proof-lid-blue-5079904"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798879536.187649,
-  "ebay": 1798880458.4519231
+  "geizhals": 1798881380.6291697,
+  "ebay": 1798881380.6291697
  },
  "ebay_seen": {
   "187110721591": 139.1,
