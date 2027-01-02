@@ -59,8 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://nl.pepper.com/aanbiedingen/zendure-solarflow-ab3000x-434377",
-  "https://nl.pepper.com/aanbiedingen/68w-lenovo-usb-c-lader-434376",
   "https://nl.pepper.com/aanbiedingen/alleen-vandaag-een-scherpe-prijs-voor-elysium-entree-434375",
   "https://www.hotukdeals.com/deals/addis-grey-spin-mop-and-bucket-free-cc-5079477",
   "https://www.hotukdeals.com/deals/lg-oled48b65la-48-inch-oled-4k-ultra-hd-smart-tv-discount-at-script-5079475",
@@ -1558,7 +1556,9 @@
   "https://www.hotukdeals.com/deals/back-to-the-future-trilogy-4k-blu-ray-5079807",
   "https://www.dealabs.com/bons-plans/monster-survivors-gratuit-sur-android-dematerialise-play-store-3497518",
   "https://www.hotukdeals.com/deals/currys-glorious-gpbt-afterparty-keycaps-uk-layout-pbt-cherry-mx-5079808",
-  "https://www.hotukdeals.com/deals/jacobs-tuc-biscuits-original-150g-5079809"
+  "https://www.hotukdeals.com/deals/jacobs-tuc-biscuits-original-150g-5079809",
+  "https://www.hotukdeals.com/deals/the-making-of-karateka-xbox-one-xbox-series-xs-5079811",
+  "https://www.hotukdeals.com/deals/sky-full-fibre-gigafast-900mb-average-speed-ps2500-permonth-ps1330-avg-monthly-cost-no-setup-costs-24-month-contract-5079810"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798858033.6682189,
-  "ebay": 1798858033.6682189
+  "ebay": 1798859081.183385
  },
  "ebay_seen": {
   "187110721591": 139.1,
