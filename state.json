@@ -59,9 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/amazaon-adidas-unisex-kinder-adilette-aqua-kids-schwarz-weiss-core-black-2905166",
-  "https://www.mydealz.de/deals/philips-ambilight-tv-75pqs860112-qled-tv-flat-75-zoll-1905-cm-uhd-4k-smart-tv-ambilight-mymediamarkt-2905165",
-  "https://www.mydealz.de/deals/severin-sm-3588-induktions-milchaufschaumer-550-w-edelstahlbehalter-5-programme-3599-eur-inkl-vsk-2905162",
   "https://www.mydealz.de/deals/audi-a5-tfsi-s-tronic-virtual-cockpit-plus-sitzheizung-ruckfahrkamera-navi-frei-konfig-kurzzulassung-auch-avant-fur-3600450-2905161",
   "https://www.mydealz.de/deals/kipsta-damenherren-volleyballschuhe-vb900-stability-gr-46-47-48-2905157",
   "https://www.mydealz.de/deals/segway-gt3-pro-e-scooter-mwst-aktion-all-time-bestpreis-2905160",
@@ -1558,7 +1555,10 @@
   "https://www.mydealz.de/deals/lego-72055-super-mario-marios-strandabenteuer-2905486",
   "https://www.mydealz.de/deals/lg-gbbs726aev-kuhl-gefrierkombi-eek-a-29-db-375-l-nofrost-wlan-2905485",
   "https://www.dealabs.com/bons-plans/coffret-blu-ray-4k-ultra-hd-top-gun-collection-2-films-3497540",
-  "https://www.dealabs.com/bons-plans/alan-wake-remastered-xbox-one-et-series-dematerialise-store-islande-3497539"
+  "https://www.dealabs.com/bons-plans/alan-wake-remastered-xbox-one-et-series-dematerialise-store-islande-3497539",
+  "https://www.mydealz.de/deals/lego-72061-super-mario-feuer-luigi-gegen-koopa-2905487",
+  "https://nl.pepper.com/aanbiedingen/11-op-douwe-egberts-koffiecups-lungo-434412",
+  "https://www.hotukdeals.com/deals/the-elder-scrolls-iv-oblivion-game-of-the-year-edition-deluxe-pcsteam-5079836"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798871847.5234594,
-  "ebay": 1798871847.5234594
+  "ebay": 1798872892.5856934
  },
  "ebay_seen": {
   "187110721591": 139.1,
