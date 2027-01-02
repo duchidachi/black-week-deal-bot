@@ -59,10 +59,6 @@
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lego-72061-super-mario-feuer-luigi-gegen-koopa-2905487",
-  "https://nl.pepper.com/aanbiedingen/11-op-douwe-egberts-koffiecups-lungo-434412",
-  "https://www.hotukdeals.com/deals/the-elder-scrolls-iv-oblivion-game-of-the-year-edition-deluxe-pcsteam-5079836",
-  "https://www.mydealz.de/deals/amazon-prime-marvel-hulk-actionfigur-299-cm-spider-man-brand-new-day-hasbro-superhelden-spielzeug-2905491",
   "https://www.mydealz.de/deals/amazon-prime-marvel-legends-wolverine-deadpool-wolverine-actionfigur-15-cm-hasbro-sammlerfigur-2905490",
   "https://www.mydealz.de/deals/aldi-nord-sud-senken-ladepreise-ac-27cent-dc-42-cent-hpc-45-cent-2905489",
   "https://www.dealabs.com/bons-plans/rouleau-de-cannage-grille-40x100cm-3497542",
@@ -1558,7 +1554,11 @@
   "https://www.chollometro.com/ofertas/gillette-blue-ii-maquinillas-de-afeitar-desechables-hombre-paquete-de-20-cuchillas-2140444",
   "https://www.chollometro.com/ofertas/reloj-edox-les-bemonts-56003-37r-air-40mm-cuarzo-swiss-made-cristal-zafiro-oro-rosa-299eur-envio-gratis-en-timeshop24-2140443",
   "https://www.chollometro.com/ofertas/reebok-engine-lt-zapatillas-unisex-adulto-varios-colores-2140441",
-  "https://www.hotukdeals.com/deals/chicken-stuffing-wrap-chickenstuffingbacon-panini-with-soft-drink-ps2alcoholic-drink-ps353-wetherspoons-neath-5080156"
+  "https://www.hotukdeals.com/deals/chicken-stuffing-wrap-chickenstuffingbacon-panini-with-soft-drink-ps2alcoholic-drink-ps353-wetherspoons-neath-5080156",
+  "https://www.mydealz.de/deals/leica-leitzphone-by-xiaomi-smartphone-2905772",
+  "https://www.mydealz.de/deals/samsung-65-zoll-mini-led-4k-smart-tv-gu65m71hauxzg-fur-476-eur-offline-by-expert-dillingen-gunzburg-2905771",
+  "https://www.mydealz.de/deals/cecotec-chillin-ice-sphere-eiskugelmaschine-45-mm-eiskugeln-130w-12l-tank-fur-17690eur-statt-239eur-pvg-at-amazon-2905770",
+  "https://www.hotukdeals.com/deals/heroes-of-might-and-magic-3-complete-pc-drm-free-gog-5080157"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1571,7 +1571,7 @@
  ],
  "last_run": {
   "geizhals": 1798901969.6739042,
-  "ebay": 1798901969.6739042
+  "ebay": 1798903018.9516754
  },
  "ebay_seen": {
   "187110721591": 139.1,
