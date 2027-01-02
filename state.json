@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-02T15:01:33+00:00"
+   "checked": "2027-01-02T15:33:19+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-02T15:00:48+00:00"
+   "checked": "2027-01-02T15:33:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-02T15:00:04+00:00"
+   "checked": "2027-01-02T15:34:03+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,40 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-02T15:00:30+00:00"
+   "checked": "2027-01-02T15:33:36+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-02T15:00:19+00:00"
+   "checked": "2027-01-02T15:34:18+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-02T14:59:47+00:00"
+   "checked": "2027-01-02T15:34:31+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 528.0,
-   "checked": "2027-01-02T15:01:00+00:00"
+   "checked": "2027-01-02T15:32:39+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/schonach-fis-weltcup-schwarzwaldpokal-3-tage-fur-35-eur-statt-55-eur-22-2401-opnv-in-ganz-bw-inkl-bis-17-j-gratis-2905494",
-  "https://www.chollometro.com/ofertas/joma-pantalon-largo-deportivo-hombre-5xs-3xl-bolsillos-y-cintura-elastica-con-cordon-cleo-ii-2139816",
-  "https://www.chollometro.com/ofertas/maillot-scott-ms-trail-flow-zip-ss-2139817",
-  "https://www.chollometro.com/ofertas/nike-air-force-1-07-lv8-tech-tallas-de-385-a-495-2139815",
-  "https://www.chollometro.com/ofertas/jones-clocks-ketchup-reloj-de-pared-reloj-de-diner-redondo-retro-25cm-2139814",
-  "https://www.chollometro.com/ofertas/blade-last-lap-soporte-para-volante-y-caja-de-cambios-2139813",
-  "https://www.chollometro.com/ofertas/samsung-galaxy-fit-3-40-mm-gray-2139812",
-  "https://www.chollometro.com/ofertas/mugler-angel-eau-de-parfum-50ml-5820eur-con-mas-suscripciones-2139810",
-  "https://www.chollometro.com/ofertas/sogeshome-power-tower-estacion-de-dominadas-barra-de-dominadas-para-gimnasio-en-casa-gimnasio-estacion-de-inmersion-altura-ajustable-2139809",
   "https://www.chollometro.com/ofertas/adidas-mens-zapatilla-struttertallas-de-la-36-49-2139808",
   "https://www.chollometro.com/ofertas/zapatillas-mujer-reebok-nano-zero-2139806",
   "https://www.chollometro.com/ofertas/2-luz-nocturna-infantil-con-sensor-de-movimientode-enchufe-3000k-blanco-calido-3-modos-onautooff-brillo-regulable-control-tactil-2139805",
@@ -1558,7 +1549,16 @@
   "https://www.chollometro.com/cupones/myprotein-12-extra-en-toda-la-web-hasta-el-31-de-marzo-de-2027-2140449",
   "https://nl.pepper.com/kortingscode/rituals-15-korting-434462",
   "https://www.hotukdeals.com/deals/wendys-8-boneless-bites-chicken-regular-or-spicy-5080165",
-  "https://www.hotukdeals.com/deals/a-tale-of-two-cities-by-charles-dickends-kindle-edition-5080164"
+  "https://www.hotukdeals.com/deals/a-tale-of-two-cities-by-charles-dickends-kindle-edition-5080164",
+  "https://www.mydealz.de/deals/lokal-edeka-skyr-kurzes-mhd-2905781",
+  "https://www.mydealz.de/deals/clint-eastwood-western-4k-blu-ray-collection-fnac-2905780",
+  "https://www.mydealz.de/deals/prime-next-madchen-3er-pack-schlafanzuge-mit-print-grosse-116-122-2905779",
+  "https://www.mydealz.de/deals/bestsecrets-the-north-face-sarsen-insulated-jacket-herren-pacific-teal-tnf-black-2905778",
+  "https://www.dealabs.com/bons-plans/coffret-les-animaux-fantastiques-1-a-3-edition-speciale-fnac-blu-ray-4k-ultra-hd-3497878",
+  "https://www.dealabs.com/bons-plans/rowenta-x-pert-660-3497877",
+  "https://nl.pepper.com/aanbiedingen/bristol-a-la-carte-atessa-loungeset-incl-all-weather-kussens-teak-en-loungetafel-eur-148840-at-exterioo-434463",
+  "https://www.hotukdeals.com/deals/fairy-platinum-plus-all-in-one-54-dishwasher-tablets-breeze-xxl-pack-838g-clubcard-5080167",
+  "https://www.hotukdeals.com/deals/cmf-clip-pro-open-ear-wireless-bluetooth-headphone-light-blue-amazon-5080166"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798901969.6739042,
-  "ebay": 1798903018.9516754
+  "geizhals": 1798903943.8293912,
+  "ebay": 1798903943.8293912
  },
  "ebay_seen": {
   "187110721591": 139.1,
