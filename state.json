@@ -5,7 +5,7 @@
    "first_seen": "2026-11-10T20:04:15+00:00",
    "lowest": 499.99,
    "last": 499.99,
-   "checked": "2027-01-02T14:27:49+00:00"
+   "checked": "2027-01-02T15:01:33+00:00"
   },
   "https://geizhals.eu/wise-advanced-cfx-b-series-mk-ii-r1700-w1550-cfexpress-type-b-1tb-cfx-b1024m2-a3127875.html": {},
   "https://geizhals.eu/angelbird-av-pro-cfexpress-mk2-r1785-w1550-cfexpress-type-b-1tb-avp1t0cfxbmk2-a2683882.html": {
@@ -13,14 +13,14 @@
    "first_seen": "2026-11-10T20:04:25+00:00",
    "lowest": 499.0,
    "last": 499.0,
-   "checked": "2027-01-02T14:28:40+00:00"
+   "checked": "2027-01-02T15:00:48+00:00"
   },
   "https://geizhals.eu/lexar-professional-silver-4-0-r3600-w3000-cfexpress-type-b-1tb-lcxexs4001t-rneng-a3380198.html": {
    "baseline": 438.27,
    "first_seen": "2026-11-10T20:04:30+00:00",
    "lowest": 438.27,
    "last": 469.78,
-   "checked": "2027-01-02T14:28:10+00:00"
+   "checked": "2027-01-02T15:00:04+00:00"
   },
   "https://geizhals.eu/samsung-portable-ssd-t7-shield-schwarz-2tb-mu-pe2t0s-a2722502.html": {
    "baseline": 388.68,
@@ -34,42 +34,31 @@
    "first_seen": "2026-11-10T20:04:40+00:00",
    "lowest": 319.0,
    "last": 359.0,
-   "checked": "2027-01-02T14:26:48+00:00"
+   "checked": "2027-01-02T15:00:30+00:00"
   },
   "https://geizhals.eu/seagate-ironwolf-nas-hdd-12tb-st12000vn0008-a1888717.html": {
    "baseline": 469.9,
    "first_seen": "2026-11-10T20:04:45+00:00",
    "lowest": 469.0,
    "last": 513.74,
-   "checked": "2027-01-02T14:28:22+00:00"
+   "checked": "2027-01-02T15:00:19+00:00"
   },
   "https://geizhals.eu/western-digital-wd-red-plus-12tb-wd120efbx-a2425268.html": {
    "baseline": 609.0,
    "first_seen": "2026-11-10T20:04:50+00:00",
    "lowest": 599.9,
    "last": 599.9,
-   "checked": "2027-01-02T14:27:36+00:00"
+   "checked": "2027-01-02T14:59:47+00:00"
   },
   "https://geizhals.eu/western-digital-wd-elements-desktop-schwarz-20tb-wdbwlg0200hbk-a2694729.html": {
    "baseline": 514.9,
    "first_seen": "2026-11-23T21:52:43+00:00",
    "lowest": 452.14,
    "last": 528.0,
-   "checked": "2027-01-02T14:27:06+00:00"
+   "checked": "2027-01-02T15:01:00+00:00"
   }
  },
  "mydealz_seen": [
-  "https://www.mydealz.de/deals/lidl-filiale-wagner-steinofen-pizzaflammkuchen-doppelpack-2-stuck-299-eur-ab-0401-150-eur-pro-pizza-ohne-lidl-plus-2905473",
-  "https://www.dealabs.com/bons-plans/paquet-de-1-kg-de-cafe-en-grains-melitta-espresso-classique-via-899eur-en-bon-dachat-selection-de-magasins-3497529",
-  "https://www.dealabs.com/bons-plans/promosejours-jusqua-500-eur-de-remise-sur-les-voyages-2027-3497528",
-  "https://www.hotukdeals.com/deals/baileys-caramel-sauce-200ml-5079824",
-  "https://www.mydealz.de/deals/tori-amos-under-the-pink-vinyl-lp-2905479",
-  "https://www.mydealz.de/deals/mediamarkt-delonghi-eletta-explore-ecam45055g-kaffeevollautomat-58740-eur-versandkostenfrei-mwst-aktion-40-rezepte-2905478",
-  "https://nl.pepper.com/aanbiedingen/alle-thermokleding-11-gratis-hema-434410",
-  "https://www.hotukdeals.com/deals/12-x-amazon-sweet-corn-160g-ps337-ps297-ss-prime-members-only-5079827",
-  "https://www.hotukdeals.com/deals/tosy-picture-cube-floral-masterpieces-5079826",
-  "https://www.hotukdeals.com/deals/ts-foods-the-stuffing-company-savoury-breadcrumb-stuffing-283g-5079825",
-  "https://www.mydealz.de/deals/game-factory-dito-spiel-des-jahres-2026-fur-1535eur-pegasus-spiele-dorfromantik-sudsee-fur-2959eur-thalia-kultclub-2905480",
   "https://www.mydealz.de/deals/zwift-ride-mit-kickr-core-2-neujahrs-sale-2905475",
   "https://www.preisjaeger.at/deals/dyson-supersonic-haartrockner-nachtblaukupfer-1600-watt-bei-mediamarkt-zum-neuen-tiefstpreis-375142",
   "https://www.preisjaeger.at/deals/lego-star-wars-stormtrooper-helm-75495-375141",
@@ -1558,7 +1547,18 @@
   "https://www.dealabs.com/bons-plans/avec-code-promo-serum-visage-dior-sauvage-au-cactus-50-ml-3497839",
   "https://www.chollometro.com/ofertas/camisetas-manga-corta-joma-hombre-tallas-s-y-m-2140424",
   "https://www.chollometro.com/ofertas/asiento-de-coche-para-perros-extra-estable-trasero-para-pequenos-y-medianos-oxford-transpirable-lavable-plegable-dunkelgrau-l-2140423",
-  "https://www.hotukdeals.com/deals/eufy-s340-expandable-storage-5080134"
+  "https://www.hotukdeals.com/deals/eufy-s340-expandable-storage-5080134",
+  "https://www.mydealz.de/deals/tubolito-tpu-schlauch-s-tubo-road-700-18-28mm-reifenbreite-rennradschlauch-vk-frei-bei-filialabholung-2905764",
+  "https://www.preisjaeger.at/deals/elitewheels-ent-20-scheibenbremsen-laufradsatz-700c-carbon-laufrader-375150",
+  "https://www.dealabs.com/bons-plans/50-sur-les-chocolats-de-noel-hors-ferrero-10eur-par-tranche-de-20eur-3497864",
+  "https://www.dealabs.com/bons-plans/litiere-en-silice-pour-chat-spot-flash-38-l-15-kg-3497854",
+  "https://www.dealabs.com/bons-plans/coffret-blu-ray-hannibal-lecter-la-trilogie-3-films-3-disques-3497863",
+  "https://www.chollometro.com/ofertas/jada-figura-michelangelo-de-tortugas-ninja-articulada-10-cm-realizada-en-metal-fundido-a-presion-100-licencia-oficial-2140430",
+  "https://www.chollometro.com/ofertas/kosmos-exit-el-juego-kids-diversion-monstruosa-rompecabezas-2140428",
+  "https://www.chollometro.com/ofertas/estanteria-de-almacenamiento-con-9-cajas-de-tela-extraibles-2140427",
+  "https://www.chollometro.com/ofertas/tablet-xiaomi-redmi-pad-2-hyperos-97-2k-crystal-clear-4gb-ram-64gb-gran-bateria-de-7600-mah-graphite-gray-2140429",
+  "https://www.hotukdeals.com/deals/xiaomi-redmi-note-14-4g-smartphone-128gb256gb-mtk-helie-g99-ultra-amoled-display-667-120hz-108mp-main-camera-33w-chargi-5080153",
+  "https://www.hotukdeals.com/deals/star-wars-the-black-series-gaming-greats-republic-trooper-5080152"
  ],
  "errors": {},
  "feeds_bootstrapped": [
@@ -1570,8 +1570,8 @@
   "https://www.hotukdeals.com/rss/new"
  ],
  "last_run": {
-  "geizhals": 1798899994.974391,
-  "ebay": 1798901043.7305698
+  "geizhals": 1798901969.6739042,
+  "ebay": 1798901969.6739042
  },
  "ebay_seen": {
   "187110721591": 139.1,
